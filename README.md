@@ -68,6 +68,8 @@ CONTRIBUTING.md            # how to add a system or an app (with template)
 
 Using Claude Code, Codex, Cursor or another agent to install something on an old machine? Point it at [AGENTS.md](AGENTS.md): it explains the layout, the rules (never upgrade the OS, never bypass security controls) and the step-by-step method.
 
+**Not on Catalina?** The method is the same for other old systems: older macOS versions (Mojave, High Sierra…), old Linux distributions, Windows 7/8 or school computers. Give your AI agent this repo plus your system version and the exact error, and it can apply the same steps (check what the app needs, find the last compatible version, verify the signature, block updates, bridge or rebuild). If it works, add your guide.
+
 ## Contributing
 
 Got a modern app running on an old Mac or on EducandOS? Open a pull request following [CONTRIBUTING.md](CONTRIBUTING.md). Issues with your macOS version, Mac model and the exact error are welcome too.

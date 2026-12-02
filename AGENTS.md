@@ -2,6 +2,8 @@
 
 This repository documents how to run **modern apps on old operating systems without upgrading them**: currently **macOS 10.15 Catalina** on an Intel Mac (2013, no T2/Secure Enclave), and soon **EducandOS** (Linux for schools). Every guide is written from a real, tested installation and includes every command and script used.
 
+> **Other systems.** The method is not Catalina-specific. If the user is on another old OS (older macOS, old Linux, Windows 7/8, school machines), apply the same steps from `macos-catalina/README.en.md` ("Recurring techniques") to their system, adapting the tools (e.g. `ldd`/`objdump` and glibc versions on Linux, `dumpbin` and the Windows API level on Windows). Document the result as a new `<system>/<app>/` folder.
+
 > Respond to the user in their language. The docs are in Spanish (`README.md` in each app folder) with an English copy (`README.en.md`). The root `README.md` is English and `README.es.md` is Spanish.
 
 ## Layout

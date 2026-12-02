@@ -65,6 +65,8 @@ CONTRIBUTING.md            # cómo añadir un sistema o una app (con plantilla)
 
 ¿Usas Claude Code, Codex, Cursor u otro agente para instalar algo en un equipo antiguo? Dale [AGENTS.md](AGENTS.md): explica la estructura, las reglas (no actualizar el sistema, no saltarse controles de seguridad) y el método paso a paso.
 
+**¿No usas Catalina?** El método vale para otros sistemas antiguos: versiones viejas de macOS (Mojave, High Sierra…), distribuciones Linux antiguas, Windows 7/8 u ordenadores de instituto. Dale a tu agente de IA este repo, tu versión del sistema y el error exacto, y podrá aplicar los mismos pasos (mirar qué pide la app, buscar la última versión compatible, verificar la firma, bloquear actualizaciones, puentear o reconstruir). Si te funciona, añade tu guía.
+
 ## Contribuir
 
 ¿Has hecho funcionar una app moderna en un Mac antiguo o en EducandOS? Abre un pull request siguiendo [CONTRIBUTING.md](CONTRIBUTING.md). También se agradecen issues con tu versión de macOS, modelo de Mac y el error exacto.
