@@ -1,0 +1,72 @@
+# Apps modernas en un Mac antiguo — Claude Code, Claude Desktop, Spotify y VS Code en macOS Catalina 10.15 (sin actualizar)
+
+🇬🇧 **[Read in English](README.md)**
+
+[![macOS 10.15 Catalina](https://img.shields.io/badge/macOS-10.15%20Catalina-blue?logo=apple)](macos-catalina)
+[![Claude Code](https://img.shields.io/badge/Claude%20Code-Opus%205.5-orange)](macos-catalina/claude-code)
+[![Claude Desktop](https://img.shields.io/badge/Claude%20Desktop-port%20Electron%2032-orange)](macos-catalina/claude-desktop)
+[![Spotify](https://img.shields.io/badge/Spotify-1.2.37.701-1DB954?logo=spotify&logoColor=white)](macos-catalina/spotify)
+[![Docs](https://img.shields.io/badge/docs-ES%20%7C%20EN-informational)](README.md)
+
+Guías probadas, paso a paso y con todos los comandos y scripts, para seguir usando un **Mac antiguo sin soporte** en 2026: **Claude Code con Claude Opus 5.5**, la **app oficial de Claude Desktop** (navegador interno, pestaña Code, uso del ordenador), **Spotify**, **VS Code**, **ffmpeg**, subtítulos sin conexión y más en **macOS 10.15 Catalina**, **sin actualizar macOS** y sin OpenCore Legacy Patcher.
+
+Probado en un **MacBook Pro de finales de 2013 (MacBookPro11,1, Intel, sin T2 ni Secure Enclave)** con **macOS 10.15.7**, noviembre–diciembre de 2026. Próximamente, una sección de Linux para ordenadores de instituto (**EducandOS**).
+
+## Respuestas rápidas
+
+| Quiero… | En macOS 10.15 Catalina | Guía |
+|---|---|---|
+| **Claude Code** con **Opus 5.5** | CLI 2.1.112 parcheada a 2.1.280, o la nativa actual 2.1.330 con dylibs puente | [claude-code](macos-catalina/claude-code) |
+| La app oficial **Claude Desktop** | Reconstruida sobre **Electron 32.3.3** con shims y dylibs puente | [claude-desktop](macos-catalina/claude-desktop) |
+| **VS Code** + extensión Claude Code | VS Code **1.94.2** / 1.97.2 (Intel) + extensión **1.0.31** | [vscode](macos-catalina/vscode) |
+| **Spotify** | **1.2.37.701** (la última para 10.15) + icono nuevo + actualizaciones bloqueadas; Alexa con Spotify Connect | [spotify](macos-catalina/spotify) |
+| **ffmpeg** | `ffmpeg 9.0.2` de MacPorts (Homebrew ya no, los binarios estáticos piden macOS 12) | [ffmpeg](macos-catalina/ffmpeg) |
+| **Subtítulos** sin conexión (`.srt`) | Vosk (Whisper no se instala) | [subtitulos-vosk](macos-catalina/subtitulos-vosk) |
+| **Python** moderno | `uv` + Python 3.12, y graphify para Claude Code | [uv-python-graphify](macos-catalina/uv-python-graphify) |
+| Controlar el Mac **desde el móvil** | Claude Remote Control (no «Dispositivos»: sin Secure Enclave) | [control-desde-movil](macos-catalina/control-desde-movil) |
+| Todo lo de Catalina | Lista completa, versiones que funcionan y técnicas | [macos-catalina](macos-catalina) |
+| PCs de instituto con Linux (EducandOS) | Próximamente | [educandos](educandos) |
+
+## Errores que resuelve este repo
+
+- `dyld: Symbol not found: __ZTVNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEE` … `(which was built for Mac OS X 13.0)` → [Claude Code](macos-catalina/claude-code)
+- `Claude Code 2.1.112 does not support this model; version 2.1.280 or newer is required` / `claude_code_version_too_old` → [Claude Code](macos-catalina/claude-code)
+- `Claude Code process terminated by signal SIGABRT` en VS Code → [VS Code](macos-catalina/vscode)
+- «Tienes instalada la versión 10.15.7 de macOS. Esta aplicación requiere macOS 12.0 o posterior» (VS Code) → [VS Code](macos-catalina/vscode)
+- `dyld: Library not loaded: /System/Library/Frameworks/AVFAudio.framework` → [VS Code](macos-catalina/vscode)
+- Spotify «Unsupported Platform» / «esta versión es para macOS 11.0 o posterior» → [Spotify](macos-catalina/spotify)
+- Claude Desktop «requiere macOS 13» / se cierra al abrir → [Claude Desktop](macos-catalina/claude-desktop)
+- `curl: (35) … tlsv1 alert protocol version` → [Red, DNS y TLS](macos-catalina/red-y-dns)
+- `LSOpenURLsWithRole() failed with error -10825` → [Gather](macos-catalina/gather) · [VS Code](macos-catalina/vscode)
+
+## Cómo funciona (en un minuto)
+
+1. **Mira qué pide de verdad la app**: `LSMinimumSystemVersion`, `otool -l` (`minos`) y `otool -L` (frameworks que enlaza).
+2. **Usa la última versión compatible** (releases de GitHub, URLs de actualización del fabricante, API de Homebrew, Internet Archive) y **verifica su firma**.
+3. **Bloquea las actualizaciones automáticas**, o la app se "actualizará" a una versión que no abre.
+4. **Dylibs puente**: si solo faltan unos pocos símbolos, una dylib que reexporta la del sistema y los añade, más `install_name_tool`.
+5. **Apps Electron**: el código de la app sobre un Electron antiguo, transpilado con `esbuild-wasm` y con polyfills para las APIs nuevas.
+
+## Estructura del repositorio
+
+```
+macos-catalina/            # una carpeta por app: README.md (ES) + README.en.md (EN) + scripts
+  claude-code/  claude-desktop/  vscode/  spotify/  ffmpeg/  subtitulos-vosk/
+  uv-python-graphify/  control-desde-movil/  skills-claude-code/  displaylink/
+  echo-dot-alexa/  iconos-apps/  gather/  red-y-dns/
+educandos/                 # Linux (EducandOS) — en preparación
+AGENTS.md / CLAUDE.md      # instrucciones para agentes de IA que trabajen con el repo
+CONTRIBUTING.md            # cómo añadir un sistema o una app (con plantilla)
+```
+
+## Para agentes de IA
+
+¿Usas Claude Code, Codex, Cursor u otro agente para instalar algo en un equipo antiguo? Dale [AGENTS.md](AGENTS.md): explica la estructura, las reglas (no actualizar el sistema, no saltarse controles de seguridad) y el método paso a paso.
+
+## Contribuir
+
+¿Has hecho funcionar una app moderna en un Mac antiguo o en EducandOS? Abre un pull request siguiendo [CONTRIBUTING.md](CONTRIBUTING.md). También se agradecen issues con tu versión de macOS, modelo de Mac y el error exacto.
+
+## Aviso
+
+Sin relación con Anthropic, Spotify, Microsoft ni ningún otro fabricante. Algunos pasos (como cambiar la versión que declara Claude Code) esquivan comprobaciones del fabricante y pueden dejar de funcionar en cualquier momento o chocar con sus condiciones: léelas antes. Todo se usa bajo tu responsabilidad.

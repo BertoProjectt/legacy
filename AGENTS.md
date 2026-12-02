@@ -1,0 +1,37 @@
+# AGENTS.md — instructions for AI agents (Claude Code, Codex, Cursor, Copilot…)
+
+This repository documents how to run **modern apps on old operating systems without upgrading them**: currently **macOS 10.15 Catalina** on an Intel Mac (2013, no T2/Secure Enclave), and soon **EducandOS** (Linux for schools). Every guide is written from a real, tested installation and includes every command and script used.
+
+> Respond to the user in their language. The docs are in Spanish (`README.md` in each app folder) with an English copy (`README.en.md`). The root `README.md` is English and `README.es.md` is Spanish.
+
+## Layout
+
+```
+README.md / README.es.md          landing page (EN / ES), SEO-oriented, links to every guide
+<system>/README.md (+ .en.md)     system overview: hardware, app table, recurring techniques
+<system>/<app>/README.md (+ .en.md)  one app = one folder: status, versions, problem, solution,
+                                   step-by-step commands, problems table, how to revert, history
+<system>/<app>/*.sh|*.py|*.js|…   the exact scripts used (generic paths, no personal data)
+macos-catalina/claude-desktop/    full port of Claude Desktop to Electron 32 (setup.sh, build.sh,
+                                   update.sh, inject.js, shims/, compat/ bridge dylibs, icon/, signing/)
+educandos/                        Linux (EducandOS) section, template to be filled in
+CONTRIBUTING.md                   app template and rules
+```
+
+## Rules when helping a user install something on an old machine
+
+1. **Never upgrade the operating system** and never suggest OpenCore Legacy Patcher as the fix. Patch the app, find an older compatible version, or fill in the missing APIs. Keep trying until it works.
+2. **Never bypass security controls**: no disabling SIP, no faking Secure Enclave keys, no cracking licences, no binaries from untrusted sources. Verify code signatures (`codesign -dvv`, `codesign --verify --strict`).
+3. **Check before acting**: `sw_vers`, `uname -m`, the app's `LSMinimumSystemVersion`, `otool -l <binary> | grep -A3 LC_BUILD_VERSION` (`minos`), `otool -L <binary>` (frameworks such as `UniformTypeIdentifiers`/`AVFAudio` mean macOS 11+).
+4. **Read the matching guide first** (`<system>/<app>/README.md`). It lists versions that work, versions that do not, and known errors.
+5. **Always block auto-updates** after installing an old version (see each guide), otherwise it will update itself into a version that does not launch.
+6. **Back up before overwriting** (`.bak` copies of configs, move old apps to the Trash instead of `rm -rf`).
+7. On macOS Catalina: Homebrew is not available — use **MacPorts**; for Python use **uv** (Python 3.12); system `curl`/Python have **no TLS 1.3**; `pgrep` may not see some processes (use `ps -axo pid=,args=`); launchd cannot access `~/Desktop`.
+
+## Rules when editing this repository
+
+- One app = one folder, using the template in [CONTRIBUTING.md](CONTRIBUTING.md). Update both `README.md` (ES) and `README.en.md` (EN), plus the app tables in the system README and in the root READMEs.
+- Document **everything**: failed attempts, exact error messages (they are what people search for), versions, URLs, and the exact commands. Do not invent results; mark untested steps as untested.
+- **No personal data**: replace usernames, hostnames, emails and device names with `$HOME`, `TU_USUARIO`, `Mi MacBook`, etc.
+- Scripts must use generic paths (`$HOME`, `mktemp -d`), stop on errors (`set -euo pipefail`) and verify signatures/checksums where possible. Check syntax with `bash -n` / `python3 -m py_compile`.
+- Commit messages in Spanish, imperative, describing the change.

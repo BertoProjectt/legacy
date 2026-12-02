@@ -1,0 +1,168 @@
+# Spotify en macOS 10.15 Catalina
+
+🇬🇧 [English version](README.en.md)
+
+> **Estado: ✅ funciona** (instalado y arrancando; el inicio de sesión depende de que Spotify no bloquee esta versión en el futuro). Spotify **1.2.37.701**, la última versión que funciona en Catalina, con el **icono nuevo** y compatible con **Alexa / Echo** vía Spotify Connect.
+
+| | |
+|---|---|
+| Versión que funciona | **1.2.37.701** (`LSMinimumSystemVersion` 10.15.0, Intel x86_64, firmada por Spotify, equipo `2FNC3A47ZF`, sellada el 3 de mayo de 2024) |
+| No funciona | 1.2.38.720 en adelante (piden macOS 11; la actual 1.3.11 pide macOS 13) |
+| Fuente | Copia del CDN oficial `upgrade.scdn.co` guardada en el Internet Archive |
+| Icono | `AppIcon.icns` de la versión actual (cuadrado negro con el logo verde) |
+| Script | [`instalar-spotify-catalina.sh`](instalar-spotify-catalina.sh) |
+
+## Instalación rápida
+
+```bash
+curl -fsSLO https://raw.githubusercontent.com/BertoProyect/Usa-cualquier-modelo-en-un-Sistema-antiguo/main/macos-catalina/spotify/instalar-spotify-catalina.sh
+less instalar-spotify-catalina.sh     # léelo antes de ejecutarlo
+bash instalar-spotify-catalina.sh
+```
+
+## El problema
+
+- El instalador actual (`https://download.scdn.co/Spotify.dmg`, versión **1.3.11.2657**) exige **macOS 13.0** (`LSMinimumSystemVersion` 13.0, `minos 13.0`, SDK 27). Enlaza `UniformTypeIdentifiers.framework` (macOS 11+) y un Chromium Embedded Framework moderno: **no es portable** con dylibs puente como Claude Code (aquí el problema es el motor del navegador entero, no unos pocos símbolos).
+- En Catalina el instalador oficial dice "Unsupported Platform".
+- Las versiones antiguas ya no se pueden descargar del CDN de Spotify: `upgrade.scdn.co` devuelve **403 Forbidden** para todos los `.tbz` (también con el User-Agent de Spotify).
+
+## La solución
+
+Versión máxima por sistema (tabla de SpotX-Bash, confirmada mirando los binarios):
+
+| macOS | Última versión de Spotify |
+|---|---|
+| OS X 10.11 / macOS 10.12 | 1.1.89.862 |
+| macOS 10.13 / 10.14 | 1.2.20.1218 |
+| **macOS 10.15** | **1.2.37.701** |
+| macOS 11 | 1.2.66.447 |
+| macOS 12 | 1.2.98.301 |
+
+Comprobado aquí:
+
+| Versión | `LSMinimumSystemVersion` | Notas |
+|---|---|---|
+| 1.2.37.701 | 10.15.0 | ✅ la buena |
+| 1.2.38.720 | 11.0.0 | binario `minos 11.0`, enlaza `UniformTypeIdentifiers` |
+| 1.2.39.578 | 11.0.0 | |
+| 1.3.11.2657 | 13.0 | la actual (diciembre de 2026) |
+
+La URL oficial de la 1.2.37.701 (de la lista de [TBZify](https://github.com/jetfir3/TBZify)) es:
+
+```
+https://upgrade.scdn.co/upgrade/client/osx-x86_64/spotify-autoupdate-1.2.37.701.ge66eb7bc-1227.tbz
+```
+
+Ya da 403, pero el Internet Archive la guardó (snapshots `20250207073218` y `20260131143352`). Se descarga **el archivo original** añadiendo `id_` al timestamp:
+
+```bash
+curl -s 'https://archive.org/wayback/available?url=upgrade.scdn.co/upgrade/client/osx-x86_64/spotify-autoupdate-1.2.37.701.ge66eb7bc-1227.tbz'
+curl -fL -o sp.tbz 'https://web.archive.org/web/20250207073218id_/https://upgrade.scdn.co/upgrade/client/osx-x86_64/spotify-autoupdate-1.2.37.701.ge66eb7bc-1227.tbz'
+```
+
+Que sea una copia no importa: la firma de código de Spotify demuestra que los binarios no se han tocado (ver paso 2).
+
+## Paso a paso (lo que hace el script)
+
+### 1. Descargar y extraer
+
+```bash
+mkdir -p Spotify.app
+tar -xpf sp.tbz -C Spotify.app      # el .tbz trae directamente Contents/
+```
+
+### 2. Comprobar la firma
+
+```bash
+/usr/libexec/PlistBuddy -c 'Print CFBundleShortVersionString' -c 'Print LSMinimumSystemVersion' Spotify.app/Contents/Info.plist
+# 1.2.37.701.ge66eb7bc
+# 10.15.0
+codesign -dvv Spotify.app 2>&1 | grep -E "Authority|TeamIdentifier|Timestamp"
+# Authority=Developer ID Application: Spotify (2FNC3A47ZF)
+# Authority=Developer ID Certification Authority
+# Authority=Apple Root CA
+# Timestamp=3 May 2024 at 19:38:05
+# TeamIdentifier=2FNC3A47ZF
+for f in Spotify.app/Contents/Frameworks/*.app; do codesign --verify --strict "$f" && echo "OK $f"; done
+```
+
+Los helpers (`Spotify Helper`, `(GPU)`, `(Plugin)`, `(Renderer)`) y `sp_relauncher` verifican **OK**. Lo que falla es esto:
+
+```
+Spotify.app: code object is not signed at all
+In subcomponent: …/Contents/MacOS/Spotify.sig
+```
+
+`Contents/MacOS/Spotify.sig` y `Chromium Embedded Framework.framework/Chromium Embedded Framework.sig` son archivos de datos que Spotify **firma guardando la firma en atributos extendidos**. El formato `.tbz` del actualizador no lleva esos atributos, así que al extraer quedan "sin firmar". **No los borres**: están sellados en `CodeResources` (con cdhash) y si faltan la verificación dice `a sealed resource is missing or invalid`.
+
+### 3. Icono nuevo
+
+La versión actual trae `Contents/Resources/AppIcon.icns` (y `Assets.car`); la 1.2.37 usa `Contents/Resources/Icon.icns` (el círculo verde antiguo). Se convierte el nuevo a `.icns` completo (le falta el tamaño 256×256 a 1x) y se pone en lugar del antiguo:
+
+```bash
+hdiutil attach -nobrowse -readonly -mountpoint ./mnt Spotify.dmg
+iconutil -c iconset ./mnt/Spotify.app/Contents/Resources/AppIcon.icns -o new.iconset
+sips -z 256 256 new.iconset/icon_512x512.png --out new.iconset/icon_256x256.png
+iconutil -c icns new.iconset -o Spotify-new.icns
+ditto Spotify.app /Applications/Spotify.app
+cp Spotify-new.icns /Applications/Spotify.app/Contents/Resources/Icon.icns
+```
+
+### 4. Volver a firmar
+
+Por los `.sig` sin atributos y por el icono cambiado, la firma original ya no vale. Se firma ad-hoc (lo mismo que hacen herramientas como SpotX):
+
+```bash
+codesign --force --deep --sign - /Applications/Spotify.app
+codesign --verify --deep --strict -v /Applications/Spotify.app
+# valid on disk · satisfies its Designated Requirement
+xattr -dr com.apple.quarantine /Applications/Spotify.app
+```
+
+(El `xattr` puede dar `Permission denied` en `gpu_shader_cache.bin`; es de solo lectura y no lleva cuarentena, no pasa nada.)
+
+### 5. Bloquear las actualizaciones
+
+Si Spotify se actualiza solo, pasará a una versión que no abre en Catalina. El actualizador descarga en `PersistentCache/Update`; se deja esa carpeta bloqueada:
+
+```bash
+U="$HOME/Library/Application Support/Spotify/PersistentCache/Update"
+mkdir -p "$U" && chflags uchg "$U"
+ls -ldO "$U"     # debe mostrar "uchg"
+```
+
+Para desbloquearla: `chflags nouchg "$U"`.
+
+### 6. Abrir
+
+```bash
+open -a /Applications/Spotify.app
+```
+
+Al arrancar crea `~/Library/Application Support/Spotify/prefs` con `app.last-launched-version="1.2.37.701.ge66eb7bc"` y descarga `WidevineCdm` en `~/Library/Caches/com.spotify.client`.
+
+## Alexa / Echo Dot
+
+Hay dos formas:
+
+1. **Spotify Connect (recomendada).** Inicia sesión en Spotify. En la app **Alexa** del móvil: Ajustes → Música y pódcasts → **vincular Spotify** y ponerlo como servicio predeterminado. Desde entonces, el botón **Dispositivos** de Spotify en el Mac muestra tu Echo y puedes mandarle la música. También: "Alexa, pon … en Spotify".
+2. **Bluetooth.** Si el Echo Dot está emparejado por Bluetooth con el Mac pero el sonido sigue saliendo por el portátil: Preferencias del Sistema → Sonido → Salida → **Echo Dot** (o `Option` + clic en el icono de volumen). Ver [`../echo-dot-alexa`](../echo-dot-alexa).
+
+## Qué puede romperlo
+
+- Spotify **desactiva cada cierto tiempo las versiones muy antiguas** (en mayo de 2023 cortó todo lo anterior a cierta versión). Si un día no deja iniciar sesión, habrá que buscar otra versión que funcione entonces.
+- Si borras el bloqueo del paso 5, se actualizará a una versión que no abre.
+
+## Revertir
+
+```bash
+chflags nouchg "$HOME/Library/Application Support/Spotify/PersistentCache/Update"
+rm -rf /Applications/Spotify.app "$HOME/Library/Application Support/Spotify" "$HOME/Library/Caches/com.spotify.client"
+```
+
+## Fuentes
+
+- [SpotX-Bash FAQ: versión máxima por macOS](https://github.com/SpotX-Official/SpotX-Bash/wiki/SpotX%E2%80%90Bash-FAQ)
+- [Cronología de versiones de Spotify (SpotX-Bash)](https://github.com/SpotX-Official/SpotX-Bash/wiki/Spotify-Desktop-Client-Version-Timeline): "v1.2.37.701 — The last version of Spotify to work with macOS 10.15"
+- [TBZify `examples.txt`](https://github.com/jetfir3/TBZify): lista de URLs oficiales `upgrade.scdn.co`
+- [Comunidad de Spotify: Catalina 10.15.7](https://community.spotify.com/t5/Desktop-Mac/Cant-download-Spotify-on-Mac-OS-10-15-7/td-p/6993828)

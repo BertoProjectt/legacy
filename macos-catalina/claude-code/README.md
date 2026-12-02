@@ -1,0 +1,237 @@
+# Claude Code con Opus 5.5 en macOS 10.15 Catalina
+
+🇬🇧 [English version](README.en.md)
+
+> **Estado: ✅ funciona.** Claude Code en la terminal y en VS Code con los modelos actuales (`claude-opus-5-5`, Fable, Sonnet…) en un Mac con macOS 10.15 Catalina, **sin actualizar el sistema**.
+
+| | |
+|---|---|
+| Sistema | macOS 10.15.7 Catalina, Intel x86_64 |
+| Versión que funciona | CLI `@anthropic-ai/claude-code@2.1.112` (JS puro) con la versión parcheada a `2.1.280` · o el **Claude Code nativo actual (2.1.330)** con dylibs puente |
+| Editor | VS Code 1.94.2 / 1.97.2 + extensión Claude Code **1.0.31** → ver [`../vscode`](../vscode) |
+| Probado | noviembre de 2026 |
+
+Hay **dos caminos**, y se pueden tener los dos a la vez:
+
+1. **CLI 2.1.112 que se hace pasar por 2.1.280** (este documento, pasos 1–4). Es lo más sencillo: solo necesitas Node.js.
+2. **Claude Code nativo actual** (paso 5). Necesita el [port de Claude Desktop](../claude-desktop), que compila las librerías puente. Es la versión real más nueva, no un número de versión cambiado.
+
+---
+
+## El problema
+
+- A partir de `@anthropic-ai/claude-code@2.1.114`, la CLI dejó de ser JavaScript puro y pasó a envolver un **binario nativo** compilado para macOS 13+. En Catalina revienta con:
+  ```
+  dyld: Symbol not found: __ZTVNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEE
+  Referenced from: .../native-binary/claude (which was built for Mac OS X 13.0)
+  Expected in: /usr/lib/libc++.1.dylib
+  ```
+  Instalando `@latest` con npm, el mismo error sale desde `~/.nvm/versions/node/<versión>/bin/claude`. Y con `npm install -g @anthropic-ai/claude-code@2.1.280` la instalación ni siquiera trae `cli.js`; al ejecutarlo sale:
+  ```
+  Error: claude native binary not installed.
+  Either postinstall did not run (--ignore-scripts, some pnpm configs)
+  or the platform-native optional dependency was not downloaded
+  (--omit=optional).
+  ```
+- Lo mismo le pasa a la extensión de VS Code `anthropic.claude-code` a partir de la 2.x (por ejemplo 2.1.323 y 2.1.325): trae ese mismo binario y el panel muere con `Claude Code process terminated by signal SIGABRT`.
+- El backend de Anthropic exige **CLI ≥ 2.1.280** para hablar con `claude-opus-5-5`. Con la 2.1.112 responde:
+  ```
+  API Error: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Claude Code 2.1.112 does not support this model; version 2.1.280 or newer is required. Run 'claude update', or update the Claude desktop app, then try again.","details":{"error_code":"claude_code_version_too_old"}}}
+  ```
+
+Resumen: ni la CLI nueva ni la extensión nueva arrancan, y la CLI vieja la bloquea el servidor.
+
+## La solución
+
+1. **CLI Claude Code 2.1.112** (la última en JavaScript puro) con los **strings de versión cambiados a `2.1.280`**, para pasar la comprobación del servidor.
+2. **Extensión de VS Code 1.0.31** (la última sin binario nativo: llama al `claude` del `$PATH`).
+3. **Evitar que nada la vuelva a actualizar**: ni la CLI, ni VS Code, ni la propia CLI reinstalando la extensión.
+
+> ⚠️ El paso 1 cambia el número de versión para saltarse el bloqueo `claude_code_version_too_old`. Puede dejar de funcionar sin aviso si Anthropic empieza a comprobar algo más que el número, y conviene que leas sus condiciones de uso. El paso 5 (Claude Code nativo) no cambia ninguna versión.
+
+---
+
+## Paso a paso
+
+### 1. Node.js
+
+Cualquier Node ≥ 18 vale. En el Mac de pruebas había dos:
+
+- **nvm** con Node 22 (`~/.nvm/versions/node/v22.23.4`), cargado desde `~/.profile`.
+- **MacPorts** con `nodejs20` y `npm10` (`/opt/local/bin`).
+
+La CLI se instaló en un prefijo propio, `~/.npm-global` (por eso las rutas de abajo). Si usas otro, cambia las rutas.
+
+### 2. CLI Claude Code 2.1.112 con la versión parcheada
+
+```bash
+# Si tienes nvm, quita cualquier claude instalado en la versión activa
+npm uninstall -g @anthropic-ai/claude-code 2>/dev/null
+
+# Instala 2.1.112 en tu prefijo global (ajusta la ruta a tu npm prefix)
+npm install -g @anthropic-ai/claude-code@2.1.112
+
+# Localiza el paquete instalado (ejemplo con prefix ~/.npm-global)
+CC_DIR="$(npm root -g)/@anthropic-ai/claude-code"
+
+# Backup y parche: reescribe los strings "2.1.112" por "2.1.280"
+cp "$CC_DIR/cli.js" "$CC_DIR/cli.js.bak"
+sed -i '' 's/"2\.1\.112"/"2.1.280"/g' "$CC_DIR/cli.js"
+sed -i '' 's/"2\.1\.112"/"2.1.280"/g' "$CC_DIR/package.json"
+
+# Comprueba
+claude --version
+# Debe imprimir: 2.1.280 (Claude Code)
+```
+
+En `cli.js` de la 2.1.112 hay **68** apariciones de `2.1.112`; el `sed` las cambia todas.
+
+Con el prefijo `~/.npm-global` las rutas exactas fueron:
+
+```bash
+cp ~/.npm-global/lib/node_modules/@anthropic-ai/claude-code/cli.js ~/.npm-global/lib/node_modules/@anthropic-ai/claude-code/cli.js.bak
+sed -i '' 's/"2\.1\.112"/"2.1.280"/g' ~/.npm-global/lib/node_modules/@anthropic-ai/claude-code/cli.js
+sed -i '' 's/"2\.1\.112"/"2.1.280"/g' ~/.npm-global/lib/node_modules/@anthropic-ai/claude-code/package.json
+~/.npm-global/bin/claude --version   # 2.1.280 (Claude Code)
+```
+
+### 3. Que la terminal use siempre la CLI parcheada
+
+Si tienes **nvm**, puede haber dos `claude` y el `$PATH` coger el roto (`~/.nvm/.../bin/claude`). Síntoma: en VS Code sale "un texto raro rápido" y el panel se cierra. Compruébalo:
+
+```bash
+which claude
+# Debe apuntar al paquete parcheado, p. ej.: ~/.npm-global/bin/claude
+```
+
+Si apunta a nvm, quítalo de ahí:
+
+```bash
+npm uninstall -g @anthropic-ai/claude-code   # con el Node de nvm activo
+```
+
+Y deja `~/.npm-global/bin` **por delante** de nvm y las actualizaciones desactivadas. Final de `~/.profile` en el Mac de pruebas:
+
+```bash
+# MacPorts Installer addition on 2026-11-03_at_20:12:03: adding an appropriate PATH variable for use with MacPorts.
+export PATH="/opt/local/bin:/opt/local/sbin:$PATH"
+# Finished adapting your PATH environment variable for use with MacPorts.
+
+export PATH=$HOME/.npm-global/bin:$PATH
+
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+
+# Claude Code compatible con Catalina: debe ir por delante del bin de nvm
+export PATH=$HOME/.npm-global/bin:$PATH
+export DISABLE_AUTOUPDATER=1
+export CLAUDE_CODE_IDE_SKIP_AUTO_INSTALL=1
+```
+
+Y en `~/.claude/settings.json`:
+
+```json
+{
+  "model": "claude-opus-5-5",
+  "env": {
+    "DISABLE_AUTOUPDATER": "1",
+    "CLAUDE_CODE_IDE_SKIP_AUTO_INSTALL": "1"
+  }
+}
+```
+
+`"model": "claude-opus-5-5"` hace que cada sesión nueva arranque ya con Opus 5.5.
+
+> **No ejecutes** `claude update` ni `npm install -g @anthropic-ai/claude-code` (sin versión): instalarían una versión que no arranca en Catalina.
+
+### 4. Usar Opus 5.5 (y otros modelos nuevos)
+
+Abre VS Code → panel Claude Code (o lanza `claude` en la terminal) y escribe:
+
+```
+/model claude-opus-5-5
+```
+
+El menú interactivo (`/model` sin argumentos) solo lista los modelos que conocía la 2.1.112 (por ejemplo Fable 5.1), pero si escribes el ID exacto la API lo acepta. Ojo: es `/model claude-opus-5-5`, con espacio; `/model-opus-5-5` no existe.
+
+También vale al lanzar la CLI:
+
+```bash
+ANTHROPIC_MODEL=claude-opus-5-5 claude
+claude --model claude-opus-5-5
+```
+
+IDs que se pueden forzar a mano:
+
+| Modelo | ID |
+|---|---|
+| Opus 5.5 | `claude-opus-5-5` |
+| Fable 5.1 | `claude-fable-5-1` |
+| Sonnet 4.6 | `claude-sonnet-4-6` |
+| Opus 4.7 | `claude-opus-4-7` |
+| Haiku 4.5 | `claude-haiku-4-5` |
+
+> Si el modelo te responde "No existe el modelo claude-opus-5-5" pero la orden no da error 400, ya está funcionando: es el propio modelo antiguo de la sesión opinando antes del cambio. Funcionó a la primera tras el parche.
+
+### 5. Claude Code nativo actual (2.1.330) — opcional
+
+La pestaña **Code** del [port de Claude Desktop](../claude-desktop) descarga el Claude Code oficial actual en
+`~/Library/Application Support/Claude/claude-code/<versión>/<hash>/claude.app`. Es un binario para macOS 13 que en Catalina muere con `dyld: Symbol not found`.
+
+Cómo lo hacemos arrancar:
+
+1. **Dylibs puente** ([`../claude-desktop/compat/`](../claude-desktop/compat)), compiladas por `build.sh` en `/Applications/Claude.app/Contents/Frameworks/cc-compat/`. Cada una **reexporta** la librería del sistema y añade solo lo que falta (en total faltaban **37 símbolos**):
+   - `libcxxCompat.dylib` → `/usr/lib/libc++.1.dylib` + instancias de `std::basic_stringbuf` / `basic_stringstream` (el símbolo `__ZTVNSt3__115basic_stringbuf…` del error).
+   - `libSystemCompat.dylib` → `/usr/lib/libSystem.B.dylib` + `__ulock_wait2`, `posix_spawn_file_actions_addfchdir`, `preadv`/`pwritev` (y variantes `2`).
+   - `libicuCompat.dylib` → `/usr/lib/libicucore.A.dylib` + funciones ICU más nuevas (`ucal_getHostTimeZone`, `ulistfmt_openForType`, `unumrf_*`, `udtitvfmt_formatCalendarToResult`, `uplrules_selectForRange`…).
+2. **Reescritura automática del binario** (`__ccFixBin` en `shims/node-shim.js`): justo después de descargarlo y antes de ejecutarlo, la app hace `install_name_tool -change` de esas tres librerías a las dylibs puente y vuelve a firmar ad-hoc. Así cada versión nueva funciona sola.
+3. Polyfills de zstd (`fzstd`) y `fs.glob` en el proceso de Node de la app, que Electron 32 no trae y que hacen falta para descargar e instalar el paquete (`claude.app.tar.zst`).
+
+Ese mismo binario funciona en la terminal, porque ya está enlazado a las dylibs puente:
+
+```bash
+CC=$(ls -d ~/Library/Application\ Support/Claude/claude-code/*/*/claude.app/Contents/MacOS/claude | tail -1)
+"$CC" --version          # 2.1.330 (Claude Code)
+alias claude-new="\"$CC\""
+```
+
+Necesita que `/Applications/Claude.app` (el port) esté instalado. La CLI parcheada de los pasos 1–4 sigue siendo la que usa la extensión 1.0.31 de VS Code.
+
+---
+
+## Problemas que nos encontramos
+
+| Síntoma | Causa | Solución |
+|---|---|---|
+| `{"error_code":"claude_code_version_too_old"}` | El servidor exige CLI ≥ 2.1.280 | Parche de versión (paso 2) |
+| `dyld: Symbol not found: __ZTVNSt3__115basic_stringbuf…` | Binario nativo para macOS 13 | CLI 2.1.112 (JS) o dylibs puente (paso 5) |
+| `Error: claude native binary not installed` | `npm i -g …@2.1.280` en Catalina no trae `cli.js` | No instalar ≥ 2.1.114 por npm |
+| En VS Code "texto raro" y el panel se cierra | El `$PATH` encuentra el `claude` roto de nvm | Quitarlo de nvm y poner `~/.npm-global/bin` delante (paso 3) |
+| "Anoche funcionaba y esta mañana no" (vuelve el `dyld` en VS Code) | La CLI reinstala la extensión 2.x al conectarse a VS Code | `autoInstallIdeExtension: false` + `CLAUDE_CODE_IDE_SKIP_AUTO_INSTALL=1` (ver [`../vscode`](../vscode)) |
+| `Permission to use Bash has been denied because Claude Code is running in don't ask mode` | `defaultPermissionMode: dontAsk` en la configuración | `/config` → **defaultPermissionMode** = `default` o `acceptEdits`, o lanzar `claude --permission-mode default` (o `Shift+Tab` en la sesión) |
+| `You're out of extra usage · resets …` / `You've hit your limit` | Límite de uso de la cuenta | Esperar a la hora que indica |
+| La interfaz de Claude Code sale en inglés | No existe opción oficial de idioma para la interfaz | Las respuestas sí: pon en `~/.claude/CLAUDE.md` que responda en español |
+
+## Qué puede romperlo
+
+- Si Anthropic empieza a validar **capacidades reales** (no solo el número de versión), el parche del paso 2 deja de funcionar. Queda el paso 5.
+- Cada vez que VS Code, la extensión o la CLI se autoactualicen vuelves al punto de partida. Mantén desactivadas las actualizaciones (pasos 3 y [`../vscode`](../vscode)).
+
+## Revertir
+
+```bash
+# Restaurar la CLI original
+CC_DIR="$(npm root -g)/@anthropic-ai/claude-code"
+mv "$CC_DIR/cli.js.bak" "$CC_DIR/cli.js"
+
+# O reinstalar limpio (ojo: @latest no arranca en Catalina)
+npm install -g @anthropic-ai/claude-code@2.1.112
+```
+
+## Cómo llegamos aquí
+
+1. Se intentó instalar lo último (`npm install -g @anthropic-ai/claude-code@latest`): error `dyld` de libc++.
+2. Se volvió a la 2.1.112, que funcionaba, pero el servidor rechazaba Opus 5.5 (`claude_code_version_too_old`).
+3. `npm install -g @anthropic-ai/claude-code@2.1.280` se instaló en el Node de nvm sin `cli.js` (solo `cli-wrapper.cjs`/`install.cjs`): "native binary not installed".
+4. Se parchearon los 68 strings de versión de la 2.1.112 a 2.1.280 y Opus 5.5 funcionó.
+5. Más tarde, el [port de Claude Desktop](../claude-desktop) trajo las dylibs puente, con las que arranca el Claude Code nativo actual.

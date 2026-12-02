@@ -1,0 +1,92 @@
+# Controlar el Mac con Catalina desde el móvil (Claude Remote Control)
+
+🇬🇧 [English version](README.en.md)
+
+> **Estado: ⚠️ parcial.** Desde la app de Claude del móvil (sección **Code**) o claude.ai/code se puede usar este Mac: abrir sesiones nuevas en él y seguir las que están abiertas. **No** aparece en la lista **"Dispositivos"** del chat normal, porque un Mac de 2013 no tiene Secure Enclave.
+
+| | |
+|---|---|
+| Requisitos | [Claude Desktop portado](../claude-desktop) y/o Claude Code en la terminal |
+| Mantenerlo despierto | [`claude-despierto.sh`](claude-despierto.sh) + LaunchAgent [`com.usuario.claude-despierto.plist`](com.usuario.claude-despierto.plist) |
+
+## Qué funciona y qué no
+
+| Desde | Mac con chip T2 / Apple Silicon | Mac Intel sin T2 (como un MacBook Pro de 2013) |
+|---|---|---|
+| Chat normal (web/app) → «Dispositivos» | ✅ | ❌ (sin chip de seguridad) |
+| Claude Code (web/app) → sesiones abiertas (Remote Control) | ✅ | ✅ |
+| Claude Code (web/app) → crear sesión nueva en el Mac (`claude remote-control`) | ✅ | ✅ |
+
+### Por qué no sale en «Dispositivos»
+
+La lista se apoya en un registro de dispositivos que guarda una clave en el **Secure Enclave**. En un Mac sin T2 el log de Claude Desktop muestra:
+
+```
+hardwareKey: SecItemCopyMatching failed (OSStatus -34018)
+enclave key unavailable
+```
+
+y el Mac se conecta sin identificador (`device_id none`). El código tiene un camino de clave por software, pero solo para versiones de desarrollo ("dev software key reached in non-dev build"). Forzarlo sería saltarse un control de seguridad de Anthropic: **no se hace**.
+
+Conectar el Mac al chat normal con un conector propio a través de un túnel a internet sería posible, pero deja el ordenador accesible desde fuera solo para tener lo que Code ya da: no se recomienda.
+
+## 1. Remote Control en las sesiones
+
+- En una sesión de Claude Code (o en la pestaña Code de Claude Desktop) activa **Remote Control**.
+- En los ajustes de Claude Desktop activa **«Conectar nuevas sesiones a Remote Control»**: así cada sesión nueva sale en el móvil sin activarla a mano.
+
+En el móvil: app de Claude → **Code** → ahí aparecen las sesiones; puedes escribir y aprobar acciones.
+
+## 2. Abrir sesiones nuevas en el Mac desde el móvil
+
+```bash
+mkdir -p ~/claude-movil
+cd ~/claude-movil && claude          # acepta una vez la confianza de la carpeta y sal con /exit
+claude remote-control --name "Mi MacBook"
+```
+
+Al lanzarlo pide una confirmación única para activar Remote Control. Cuando dice `Connected`, en el móvil: **Code → sesión nueva → entorno «Mi MacBook»**.
+
+- La carpeta es `~/claude-movil` y no el Escritorio porque **launchd no puede entrar en `~/Desktop`** (privacidad de Catalina): da `uv_cwd ENOENT`.
+- Si matas el servidor y lo relanzas enseguida, sale un error **409**: el registro anterior en Anthropic tarda ~1 minuto en caducar. Reintenta. Mientras tanto pueden salir **dos** entornos con el mismo nombre; usa el más reciente, el viejo desaparece solo.
+
+## 3. Que se active solo mientras Claude Desktop esté abierto
+
+[`claude-despierto.sh`](claude-despierto.sh), lanzado por un LaunchAgent al iniciar sesión, cada 15 s mira si Claude Desktop está abierto y, mientras lo esté:
+
+1. **Mantiene el Mac despierto** con `caffeinate -i -s -w <pid de Claude>` (la pantalla sí puede apagarse).
+2. **Mantiene el servidor `claude remote-control`** encendido (como mucho un intento cada 5 minutos si falla). Se arranca con `script -q /dev/null` y un `sleep` como entrada para que tenga una terminal.
+
+Al cerrar Claude lo para todo. Detalles de Catalina:
+
+- `pgrep` no ve el proceso de Claude: se detecta con `ps -axo pid=,args=`.
+- Si cierras la tapa del portátil, se duerme igualmente.
+
+Instalación:
+
+```bash
+mkdir -p ~/bin ~/claude-movil
+cp claude-despierto.sh ~/bin/ && chmod +x ~/bin/claude-despierto.sh
+# Edita NOMBRE y la ruta de Node (PATH) dentro del script
+sed "s|/Users/TU_USUARIO|$HOME|g" com.usuario.claude-despierto.plist > ~/Library/LaunchAgents/com.usuario.claude-despierto.plist
+launchctl load -w ~/Library/LaunchAgents/com.usuario.claude-despierto.plist
+```
+
+Comprobar:
+
+```bash
+tail ~/Library/Logs/claude-despierto.log
+pmset -g assertions | grep -i caffeinate      # caffeinate impidiendo el reposo en nombre de Claude
+tail ~/Library/Logs/claude-remote-control-server.log
+```
+
+Quitarlo:
+
+```bash
+launchctl unload -w ~/Library/LaunchAgents/com.usuario.claude-despierto.plist
+rm ~/Library/LaunchAgents/com.usuario.claude-despierto.plist ~/bin/claude-despierto.sh
+```
+
+## Otras ideas que se descartaron
+
+- **Widget de uso de Claude en una Mi Band 8:** el cargador magnético solo da corriente (dos pines, sin datos), así que no se puede programar por USB. La única vía sin tocar el firmware sería Android + Gadgetbridge (con la clave de autenticación sacada de Mi Fitness) enviando el % de uso como un falso "tiempo". No se llegó a hacer.

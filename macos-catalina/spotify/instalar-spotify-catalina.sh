@@ -1,0 +1,56 @@
+#!/bin/bash
+# Instala Spotify 1.2.37.701 (la última versión que funciona en macOS 10.15 Catalina)
+# con el icono de la versión actual y las actualizaciones automáticas bloqueadas.
+#
+# Uso:  bash instalar-spotify-catalina.sh
+set -euo pipefail
+
+VER_URL="https://web.archive.org/web/20250207073218id_/https://upgrade.scdn.co/upgrade/client/osx-x86_64/spotify-autoupdate-1.2.37.701.ge66eb7bc-1227.tbz"
+DMG_ACTUAL="https://download.scdn.co/Spotify.dmg"   # solo para sacar el icono nuevo
+TEAM_SPOTIFY="2FNC3A47ZF"
+
+W="$(mktemp -d)"
+trap 'hdiutil detach "$W/mnt" >/dev/null 2>&1 || true; rm -rf "$W"' EXIT
+
+echo "1/6 Descargando Spotify 1.2.37.701 (copia archivada del CDN oficial)…"
+curl -fL --retry 3 -o "$W/sp.tbz" "$VER_URL"
+mkdir -p "$W/Spotify.app"
+tar -xpf "$W/sp.tbz" -C "$W/Spotify.app"
+
+echo "2/6 Comprobando que es el Spotify firmado por Spotify…"
+V=$(/usr/libexec/PlistBuddy -c 'Print CFBundleShortVersionString' "$W/Spotify.app/Contents/Info.plist")
+M=$(/usr/libexec/PlistBuddy -c 'Print LSMinimumSystemVersion' "$W/Spotify.app/Contents/Info.plist")
+T=$(codesign -dv "$W/Spotify.app" 2>&1 | sed -n 's/^TeamIdentifier=//p')
+echo "    versión $V · macOS mínimo $M · equipo $T"
+[ "$T" = "$TEAM_SPOTIFY" ] || { echo "La firma no es de Spotify ($T). Paro."; exit 1; }
+for h in "$W"/Spotify.app/Contents/Frameworks/*.app; do
+  codesign --verify --strict "$h" || { echo "Firma inválida en $h. Paro."; exit 1; }
+done
+
+echo "3/6 Sacando el icono de la versión actual…"
+curl -fL --retry 3 -o "$W/Spotify.dmg" "$DMG_ACTUAL"
+hdiutil attach -nobrowse -readonly -mountpoint "$W/mnt" "$W/Spotify.dmg" >/dev/null
+iconutil -c iconset "$W/mnt/Spotify.app/Contents/Resources/AppIcon.icns" -o "$W/new.iconset"
+[ -f "$W/new.iconset/icon_256x256.png" ] || sips -z 256 256 "$W/new.iconset/icon_512x512.png" --out "$W/new.iconset/icon_256x256.png" >/dev/null
+iconutil -c icns "$W/new.iconset" -o "$W/Spotify-new.icns"
+
+echo "4/6 Instalando en /Applications…"
+if [ -d /Applications/Spotify.app ]; then
+  osascript -e 'quit app "Spotify"' >/dev/null 2>&1 || true
+  mv /Applications/Spotify.app "$HOME/.Trash/Spotify-anterior-$(date +%s).app"
+fi
+ditto "$W/Spotify.app" /Applications/Spotify.app
+cp "$W/Spotify-new.icns" /Applications/Spotify.app/Contents/Resources/Icon.icns
+
+echo "5/6 Re-firmando (el .tbz pierde las firmas en atributos de los *.sig y el icono cambia el sello)…"
+codesign --force --deep --sign - /Applications/Spotify.app
+codesign --verify --deep --strict /Applications/Spotify.app
+xattr -dr com.apple.quarantine /Applications/Spotify.app 2>/dev/null || true
+touch /Applications/Spotify.app
+
+echo "6/6 Bloqueando las actualizaciones automáticas…"
+U="$HOME/Library/Application Support/Spotify/PersistentCache/Update"
+mkdir -p "$U"
+chflags uchg "$U"
+
+echo "Listo. Abre Spotify desde Aplicaciones e inicia sesión."

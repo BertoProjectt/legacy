@@ -1,0 +1,148 @@
+# Claude Desktop (app oficial) en macOS 10.15 Catalina
+
+🇬🇧 [English version](README.en.md)
+
+> **Estado: ✅ funciona.** La app oficial de Claude para Mac, con navegador interno, pestaña Code, notificaciones, uso del ordenador y menú de uso en la barra, reconstruida para arrancar en macOS 10.15 Catalina **sin actualizar el sistema**.
+
+| | |
+|---|---|
+| App oficial | Exige macOS 13 (Electron 45 + addon Swift `@ant/claude-swift`) |
+| Port | Mismo código de la app sobre **Electron 32.3.3** (el último que arranca en 10.15) |
+| Versión probada | Claude Desktop 6.28899.6 · Claude Code nativo 2.1.330 en la pestaña Code |
+| Todo el código | Esta carpeta: `setup.sh`, `build.sh`, `update.sh`, `inject.js`, `shims/`, `compat/`, `icon/`, `signing/`, `tools/` |
+
+## Qué hace el port
+
+| Pieza | Problema en Catalina | Solución |
+|---|---|---|
+| Electron 45 | Exige macOS 12+ | Se monta la app sobre **Electron 32.3.3** (último compatible con 10.15) |
+| Código JS moderno | Sintaxis/APIs que Chrome 128 / Node 20 no tienen | Se transpila todo `app.asar` (771 archivos) con **esbuild-wasm** (el esbuild nativo no arranca en 10.15) a `chrome128`/`node20.18` |
+| APIs de Node 22+ | `tls.getCACertificates`, `URL.parse`, zstd, `fs.glob` | Polyfills en `shims/node-shim.js` (zstd con `fzstd`) |
+| APIs de Electron 33–45 | `app.configureWebAuthn`, `session.registerPreloadScript`, `contextBridge.executeInMainWorld`, `net.WebSocket`, `clipboard.read()`/`ClipboardItem`, `View.setBorderRadius` | `shims/preload-shim.js`, `shims/main-shim.js` y parches en `inject.js` |
+| Addon `@ant/claude-swift` | Compilado para macOS 13 (AVFAudio, etc.) | Sustituido por `shims/claude-swift.js`: notificaciones con `Electron.Notification`, uso del ordenador con un helper propio (`compat/cuhelper.m`) + `claude-native` para ratón/teclado |
+| Uso del ordenador | La app lo bloquea por debajo de macOS 14 | Se parchea `isMacosBelowComputerUseFloor` a `false` |
+| Claude Code nativo (pestaña Code) | Binario para macOS 13: faltan símbolos de libc++, libSystem e ICU | Dylibs puente `compat/` + `install_name_tool` automático (ver [`../claude-code`](../claude-code#5-claude-code-nativo-actual-21330--opcional)) |
+| Firma | La firma ad-hoc cambia en cada build: pide el llavero, bloquea la red y pierde permisos | Identidad local estable **"Claude Port Local Signing"** |
+| Actualizaciones | El auto-updater instalaría la versión que no arranca | Desactivado (sin `SUFeedURL`); se actualiza con `update.sh` |
+| `node:sqlite` (Node 22) | La importación de cookies del navegador lo usa | Polyfill en `node-shim.js` sobre `/usr/bin/sqlite3` (modo `quote`, parámetros enlazados) |
+| Menú de la barra de menús | `trayUsage.popUp` es nativo (Swift) | Menú de Electron con barras de 5 horas y semanal + "Se restablece en…"; `inject.js` lo abre con clic izquierdo |
+| Icono | El original es Liquid Glass (dentro de `Assets.car`) | `icon/ext.m` lo renderiza a `.icns` desde el propio paquete oficial (`icon/flat.m` genera uno plano de respaldo) |
+
+## Requisitos
+
+- **Command Line Tools de Xcode** (para `clang`): `xcode-select --install`
+- **Node.js 18 o superior** (con nvm vale; probado con Node 22)
+- ~3 GB libres (app original + Electron + build)
+- No hace falta tener antes Claude Code, aunque es como lo construimos.
+
+## Instalar
+
+```bash
+git clone https://github.com/BertoProyect/Usa-cualquier-modelo-en-un-Sistema-antiguo.git
+cd Usa-cualquier-modelo-en-un-Sistema-antiguo/macos-catalina/claude-desktop
+./setup.sh
+```
+
+`setup.sh` hace, en orden:
+
+1. **Herramientas**: `npm ci` en `tools/` (`@electron/asar`, `esbuild-wasm`, `fzstd`).
+2. **Electron 32.3.3** desde GitHub (`electron-v32.3.3-darwin-x64.zip`) en `e32/`.
+3. **Identidad de firma local** "Claude Port Local Signing": crea un certificado autofirmado de firma de código (`signing/cs.cnf`) y lo importa en el llavero *login*. Si tu `openssl` es 3.x, exporta el `.p12` con algoritmos *legacy* (si no, `security import` falla con "MAC verification failed"). No hace falta marcarlo como de confianza: `codesign` lo acepta igual.
+4. **`update.sh --force`**: descarga la última Claude Desktop oficial (la URL se saca de la API de Homebrew, `formulae.brew.sh/api/cask/claude.json`, porque la descarga directa daba 403), la porta con `build.sh` y la instala en `/Applications/Claude.app`.
+
+`build.sh` (lo llama `update.sh`), paso a paso:
+
+1. Extrae `app.asar` del Claude.app oficial.
+2. Transpila `.vite/` y `node_modules/` a Chrome 128 / Node 20 (`tools/transpile.js`).
+3. Inyecta los shims y parches (`inject.js`). Debe imprimir `{ fixBinHook: 1 } { wsFix: 1 } { cuFix: 1 }`; si alguno falla, el build se para (señal de que Anthropic cambió el código y hay que ajustar el parche).
+4. Reempaqueta `app.asar` respetando los ficheros *unpacked* y copia los permisos de ejecución del original (si no, `node-pty/spawn-helper` pierde el `+x`).
+5. Monta el bundle: Electron 32 renombrado a Claude (ejecutable, helpers, bundle IDs `com.anthropic.claudefordesktop*`), `Info.plist` original con `LSMinimumSystemVersion` = 10.15 y sin `SUFeedURL`, recursos y `Helpers` originales.
+6. Compila las dylibs puente y `cuhelper` en `Contents/Frameworks/cc-compat`, y pone el icono.
+7. Firma con "Claude Port Local Signing" (o ad-hoc si no existe).
+
+## Primer arranque
+
+1. Abre Claude desde Aplicaciones e inicia sesión.
+2. Saldrá **"Claude quiere usar la información confidencial guardada en 'Claude Safe Storage'"**. Escribe tu contraseña y pulsa **Permitir siempre** (no solo "Permitir"; si no, volverá a pedirlo y mientras tanto la red de la app falla con `net::ERR_FAILED`).
+3. **Notificaciones**: Preferencias del Sistema → Notificaciones → Claude → permitir.
+4. **Uso del ordenador**:
+   - *Accesibilidad*: Preferencias del Sistema → Seguridad y privacidad → Privacidad → Accesibilidad → candado → marca Claude (o «+» → `/Applications/Claude.app`).
+   - *Grabación de pantalla*: misma ventana → Grabación de pantalla. En Catalina una app solo aparece en la lista después de intentar capturar; el port lo intenta solo al arrancar. Si aun así no sale, pulsa «+» y añade `/Applications/Claude.app`. Reinicia Claude después.
+5. **Navegador interno**: navegar, leer la página, clics, formularios, capturas, consola y red. Las capturas y `read_page` necesitan que el panel del navegador esté **visible**.
+6. **Importar sesiones de Firefox/Chrome** al navegador interno: funciona. Con Chrome, macOS pedirá acceso a "Chrome Safe Storage" (pulsa Permitir). Si el aviso de importar no aparece, casi siempre es que esa sesión arrancó con la red rota por el llavero: reinicia Claude.
+7. **Icono de la barra de menús**: al pulsarlo muestra el límite de 5 horas y el semanal, con el porcentaje y cuánto falta para que se restablezcan.
+
+> **Consejo de red:** si alguna web abre en `chrome-error` en el navegador interno, comprueba si el Mac la resuelve (`curl -I https://example.com`). Ver [`../red-y-dns`](../red-y-dns).
+
+## Actualizar
+
+No uses el actualizador de la app (está desactivado). Cuando salga una versión nueva:
+
+```bash
+cd Usa-cualquier-modelo-en-un-Sistema-antiguo/macos-catalina/claude-desktop
+git pull          # por si hay parches nuevos
+./update.sh       # descarga, porta e instala si hay versión nueva (--force para rehacerla igual)
+```
+
+Como la firma es siempre la misma, los permisos (Accesibilidad, Grabación de pantalla) se conservan entre versiones. El llavero, en cambio, autoriza por *cdhash* (cambia en cada build), así que `update.sh` te pide la contraseña de inicio de sesión para autorizar la nueva build en "Claude Safe Storage" (`security set-generic-password-partition-list`). Si te lo saltas, Claude pedirá el llavero al arrancar: pulsa **Permitir siempre** y **reinicia Claude** (esa primera sesión se queda sin red).
+
+Si tras actualizar algo falla, mira `~/Library/Logs/Claude/main.log` y busca `is not a function`, `Insufficient number of arguments`, `patch not applied` o `Sentry caught`: casi siempre es una API nueva de Electron que hay que rellenar en `shims/main-shim.js`. Para depurar, `main-shim.js` carga `~/.claude-port-debug.js` si existe (Claude se niega a arrancar con `--remote-debugging-port`; usa ese archivo + `executeJavaScript`).
+
+## Desinstalar
+
+```bash
+rm -rf /Applications/Claude.app
+security delete-identity -c "Claude Port Local Signing"   # opcional
+```
+
+## Problemas que nos encontramos y cómo se resolvieron
+
+| Síntoma | Causa | Solución |
+|---|---|---|
+| La descarga oficial da 403 | El enlace directo bloquea clientes no navegador | URL sacada de `formulae.brew.sh/api/cask/claude.json` |
+| La app oficial se cierra al arrancar | Electron 45 + addon Swift para macOS 13 | Port sobre Electron 32 (esta carpeta) |
+| `SyntaxError` al cargar el código | Sintaxis JS más nueva que Chrome 128 / Node 20 | Transpilado con esbuild-wasm |
+| `esbuild` no arranca | Binario nativo para macOS más nuevo | `esbuild-wasm` |
+| `dyld: Symbol not found: __ZTVNSt3__115basic_stringbuf…` (pestaña Code) | Binario nativo para macOS 13 | Dylibs puente + `install_name_tool` |
+| Pestaña Code: falla al descomprimir | Electron 32 no trae zstd | `fzstd` en `node-shim.js` |
+| Toda la red del proceso principal da `net::ERR_FAILED` y se congela 20–60 s | Aviso del llavero "Claude Safe Storage" al arrancar: su lista de particiones va por *cdhash*, que cambia en cada build | `update.sh` añade el cdhash nuevo con `security set-generic-password-partition-list`; si no, **Permitir siempre** y reiniciar |
+| El icono de la barra de menús no muestra nada | `trayUsage.popUp` era un stub; el clic izquierdo abría la entrada rápida | Menú propio en `claude-swift.js` + parche `trayFix` en `inject.js` |
+| Menú de uso: "Uso no disponible" | Sesión arrancada con la red rota (llavero) | Reiniciar Claude tras autorizar el llavero |
+| Importar cookies: `ERR_SQLITE_UNAVAILABLE` | Electron 32 (Node 20) no trae `node:sqlite` | Polyfill sobre `/usr/bin/sqlite3` |
+| Importar desde Chrome: "keychain binding unavailable" | Faltaba `keychain.deriveBrowserSafeStorageKey` en claude-swift | `security find-generic-password` + PBKDF2 (`saltysalt`, 1003, 16 bytes) |
+| No sale el aviso de importar cookies | Los flags remotos no cargan si la red está rota | Reiniciar Claude con la red bien |
+| "Conectar con tu ordenador" / navegador: bucle "transport flag flipped to net — reconnecting" (`u.net.WebSocket is not a constructor`) | Electron 32 no tiene `net.WebSocket` | `inject.js` fuerza el transporte `ws` (la función `Jra()` de "claude-bridge-ws" devuelve `false`) |
+| `TypeError: Cannot create proxy with a non-object` | El sustituto de claude-swift no tenía `vm` | Stub de `vm` (sin virtualización) |
+| Sin notificaciones | claude-swift no carga | Notificaciones con `Electron.Notification` |
+| Uso del ordenador "requiere macOS 14" | Suelo de versión en la app | Parche `isMacosBelowComputerUseFloor` → `false` |
+| Claude no aparece en Grabación de pantalla | En 10.15 solo aparece tras un intento de captura | Captura de prueba al arrancar (`desktopCapturer`) / añadir con «+» |
+| El panel del navegador se cierra o no se recoloca al cambiar a vista móvil o escritorio | `View.setBorderRadius` no existe en Electron 32 | Polyfill en `main-shim.js` |
+| `[ClipboardGuard] snapshot failed — Insufficient number of arguments` | `clipboard.read()` sin argumentos y `ClipboardItem` son de Electron 45 | Polyfill en `main-shim.js` |
+| `example.com` abre `chrome-error` | El DNS del operador no la resolvía | DNS 1.1.1.1 / 8.8.8.8 ([`../red-y-dns`](../red-y-dns)) |
+| `security import`: "MAC verification failed" | OpenSSL 3 exporta PKCS#12 moderno | Exportar con `-legacy` / 3DES / SHA1 |
+| "enclave key unavailable" / `OSStatus -34018` en el log | El Mac no tiene Secure Enclave | Normal; no afecta al uso (sí a la lista "Dispositivos", ver [`../control-desde-movil`](../control-desde-movil)) |
+| Terminal de la pestaña Code: "No se ha podido iniciar el shell" (`posix_spawn failed: Permission denied`) | `asar extract/pack` pierde el bit `+x` de `node-pty/spawn-helper` (y `github-mcp-server`) | `build.sh` copia los permisos de ejecución del paquete original |
+| "Cambios" de la pestaña Code vacío | La sesión no está en una carpeta con Git (el home no lo es) | Abrir la sesión en una carpeta con repositorio Git |
+| A veces la ventana se queda en el esqueleto gris al abrir; cerrando y abriendo vuelve | Al activar la ventana mientras arranca, la vista de claude.ai se queda marcada como oculta (`visibilityState: hidden`) y su compositor parado (`requestAnimationFrame` no avanza). Ni recargar ni ocultar/mostrar la ventana lo arreglan | `main-shim.js` lo vigila al arrancar: alterna la visibilidad de la vista y, si sigue parada, reinicia su renderer (`forcefullyCrashRenderer`, que nace ya visible). Se recupera solo en unos 15 s |
+
+## Qué no funciona (todavía)
+
+- **Dictado de acceso rápido** (el atajo global, macOS 14+). El dictado del chat sí funciona (es web).
+- **Máquina virtual / Cowork local** (requiere Virtualization.framework de macOS 13+).
+- **Lista "Dispositivos"** del chat normal: necesita Secure Enclave (ver [`../control-desde-movil`](../control-desde-movil)).
+- Con el panel del navegador **oculto**, `read_page` devuelve una página vacía (viewport 0×0) y las capturas fallan ("the Browser pane is not displayed"): hay que tenerlo visible.
+- Si Anthropic cambia el código interno, algún parche de `inject.js` puede dejar de aplicarse. El build se para y lo avisa.
+
+## Cómo llegamos aquí
+
+1. Se descargó la app oficial: la descarga directa daba **403**; se sacó la URL de la API de Homebrew. La app pide macOS 13 y usa Electron 45: se cerraba al arrancar.
+2. Primer apaño (descartado): un `Claude.app` que abría claude.ai en una ventana de Chrome (app web). El objetivo era la app de verdad, con navegador interno.
+3. Se extrajo `app.asar` y se ejecutó sobre Electron 32 sin cambios: fallaba por sintaxis moderna → transpilado con esbuild-wasm (el esbuild nativo tampoco arranca en Catalina). 771 archivos sin errores.
+4. Arrancó la pantalla de inicio de sesión. Faltaban APIs (`app.configureWebAuthn`, `registerPreloadScript`, `executeInMainWorld`, `URL.parse`…): se rellenaron en los shims.
+5. Se montó el bundle completo (Helpers, `chrome-native-host`, etc.) y se instaló en `/Applications`.
+6. Pestaña Code: el binario nativo de Claude Code 2.1.330 necesitaba solo **37 símbolos** que Catalina no tiene → tres dylibs puente compiladas con clang 12 + `install_name_tool`. Arrancó y respondió consultas reales.
+7. Navegador interno: `net.WebSocket` no existe en Electron 32 → se fuerza la ruta `ws`.
+8. Icono: el nuevo (Liquid Glass) viene ya renderizado en `Assets.car`; un programa Objective-C (`icon/ext.m`) lo extrae a `.icns`.
+9. `claude-swift` se reescribió en JS (`shims/claude-swift.js`) con un helper nativo compilado para 10.15 (`compat/cuhelper.m`) para capturas, ventanas y apps.
+10. Red rota tras cada build (`ERR_FAILED`, bloqueos de 20–60 s): se descartó proxy y certificados; la causa era el llavero ligado al *cdhash* de la firma ad-hoc → identidad de firma local estable.
+11. Después: menú de uso en la barra, importación de cookies (node:sqlite, Chrome Safe Storage), permisos `+x` perdidos y el esqueleto gris.

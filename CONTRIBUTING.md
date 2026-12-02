@@ -1,0 +1,47 @@
+# Contribuir · Contributing
+
+🇪🇸 ¿Has conseguido que una app moderna funcione en un sistema antiguo? Añádela.
+🇬🇧 Got a modern app running on an old system? Add it.
+
+1. Crea la carpeta `<sistema>/<app>/` (por ejemplo `macos-catalina/obs/` o `educandos/claude-code/`).
+2. Escribe `README.md` (español) y `README.en.md` (inglés) con la plantilla de abajo. *Write `README.md` (Spanish) and `README.en.md` (English) using the template below.*
+3. Añade los scripts exactos que usaste, con rutas genéricas (`$HOME`) y **sin datos personales**.
+4. Añade la app a la tabla de `<sistema>/README.md`, `<sistema>/README.en.md`, `README.md` y `README.es.md`.
+5. Abre un pull request indicando sistema, versión y modelo de equipo.
+
+Reglas: nada de actualizar el sistema como "solución", nada de saltarse controles de seguridad (SIP, firmas, claves de hardware), nada de binarios de origen dudoso. Documenta también lo que **no** funcionó y los mensajes de error exactos.
+
+## Plantilla
+
+````markdown
+# <App> en <sistema y versión>
+
+> **Estado: ✅ funciona / ⚠️ parcial / ❌ no se pudo.** Una frase con el resultado.
+
+| | |
+|---|---|
+| Versión que funciona | |
+| No funciona | |
+| Fuente | |
+| Scripts | |
+
+## El problema
+Mensajes de error exactos (en bloque de código).
+
+## La solución
+Idea general en 2–4 líneas.
+
+## Paso a paso
+```bash
+# comandos exactos
+```
+
+## Problemas que nos encontramos
+| Síntoma | Causa | Solución |
+|---|---|---|
+
+## Qué puede romperlo
+## Revertir
+## Cómo llegamos aquí (intentos fallidos)
+## Fuentes
+````

@@ -1,0 +1,67 @@
+# macOS 10.15 Catalina · modern apps without upgrading macOS
+
+🇪🇸 [Versión en español](README.md)
+
+Guides tested on a **late-2013 MacBook Pro** (MacBookPro11,1: dual-core Intel Core i5-4278U at 2.6 GHz, 8 GB, Intel Iris, **no T2 chip / no Secure Enclave**) running **macOS 10.15.7 Catalina** (19H2026), November–December 2026. Officially this Mac can go up to Big Sur, but this repo's rule is **never upgrade the OS** (not even with OpenCore Legacy Patcher): patch the apps, find older versions, or fill in the missing APIs.
+
+## Apps
+
+| App | Status | Version that works | Guide |
+|---|---|---|---|
+| **Claude Code** (CLI) | ✅ | 2.1.112 patched to 2.1.280 · or native 2.1.330 with bridge dylibs | [claude-code](claude-code/README.en.md) |
+| **Claude Desktop** | ✅ | Official app 6.28899.6 ported to Electron 32 | [claude-desktop](claude-desktop/README.en.md) |
+| **VS Code** + Claude Code extension | ✅ | VS Code 1.94.2 / 1.97.2 Intel + extension 1.0.31 | [vscode](vscode/README.en.md) |
+| **Spotify** | ✅ | 1.2.37.701 + new icon | [spotify](spotify/README.en.md) |
+| **ffmpeg** | ✅ | 9.0.2 via MacPorts | [ffmpeg](ffmpeg/README.en.md) |
+| **Automatic subtitles** | ✅ | Vosk (no Whisper) | [subtitulos-vosk](subtitulos-vosk/README.en.md) |
+| **uv + Python 3.12 + graphify** | ✅ | uv 0.13.10 · graphify 0.9.124 | [uv-python-graphify](uv-python-graphify/README.en.md) |
+| **Claude Code skills** | ✅ | 53 global skills | [skills-claude-code](skills-claude-code/README.en.md) |
+| **Control from your phone** | ⚠️ | Remote Control yes; "Devices" no (no Secure Enclave) | [control-desde-movil](control-desde-movil/README.en.md) |
+| **DisplayLink monitor** | ⚠️ | 60 Hz, stutters under CPU load | [displaylink](displaylink/README.en.md) |
+| **Echo Dot / Alexa** | ✅ | Spotify Connect or Bluetooth | [echo-dot-alexa](echo-dot-alexa/README.en.md) |
+| **Big Sur-style icons** | ✅ (reverted) | Reversible custom icon | [iconos-apps](iconos-apps/README.en.md) |
+| **Gather (Gather Town)** | ❌ | 1.18.0 opens but can't join 2.0 spaces → use the web app | [gather](gather/README.en.md) |
+| **Network, DNS & TLS** | — | Problems and fixes | [red-y-dns](red-y-dns/README.en.md) |
+
+### Other apps that work as-is on this Mac
+
+| App | Version | Minimum macOS |
+|---|---|---|
+| Google Chrome | 128.0.6613.138 | 10.15 |
+| Firefox | 161.0 | 10.15 |
+| CapCut | 9.9.0 | 10.14 |
+| LibreOffice | 7.6.2.1 | 10.15 |
+| Adobe Acrobat Reader | 24.003.20180 | 10.15 |
+| VLC | 3.0.8 | 10.7.5 |
+| The Unarchiver | 4.3.9 | 10.13 |
+| CleanMyMac X | 4.6.15 | 10.10 |
+| AutoFirma | 1.7.0 | 10.8 |
+| DisplayLink Manager | 1.4.0 | 10.15 |
+| Android File Transfer | 1.0.12 | 10.7 |
+| DURecorder | 1.0.3 | 10.13 |
+| Adobe Photoshop CC 2019 | — | — |
+
+Check any app's minimum:
+
+```bash
+/usr/libexec/PlistBuddy -c 'Print CFBundleShortVersionString' -c 'Print LSMinimumSystemVersion' "/Applications/App.app/Contents/Info.plist"
+```
+
+## Recurring techniques
+
+1. **See what it really requires.** `Info.plist` (`LSMinimumSystemVersion`) and the binary (`otool -l … | grep -A3 LC_BUILD_VERSION` → `minos`; `otool -L` → linked frameworks). Linking `UniformTypeIdentifiers` or `AVFAudio` means macOS 11+.
+2. **Find the last compatible version.** There almost always is one: VS Code 1.94.2, Spotify 1.2.37.701, Claude Code 2.1.112, Gather 1.18.0, Electron 32.3.3… Best sources: GitHub releases, `update.code.visualstudio.com/<version>/…`, Homebrew's API (`formulae.brew.sh/api/cask/<app>.json`) and the **Internet Archive** (`web.archive.org/web/<timestamp>id_/<url>` returns the original file).
+3. **Verify the signature**: `codesign -dvv App.app` (developer team) and `codesign --verify --strict` on each component.
+4. **Block auto-updates**, each app in its own way: `update.mode: none` (VS Code), `DISABLE_AUTOUPDATER=1` (Claude Code), removing `SUFeedURL` (Claude Desktop), `chflags uchg` on the updater's download folder (Spotify).
+5. **Few missing symbols → bridge dylibs.** A dylib that **re-exports** the system library and adds what's missing + `install_name_tool -change` + ad-hoc signing. That's how the native Claude Code for macOS 13 runs (37 symbols were missing). See [claude-desktop/compat](claude-desktop/compat).
+6. **Electron/JS app → swap the engine.** The app's code on an older Electron, transpiled with `esbuild-wasm`, with polyfills for newer APIs.
+7. **Stable signing.** An ad-hoc signature changes on every build and macOS loses permissions and keychain access. A local self-signed code-signing identity avoids that.
+8. **Tools that do work on Catalina:** MacPorts (not Homebrew), `uv` for modern Python, Xcode Command Line Tools (clang 12, swift), nvm for Node.
+9. **Don't:** disable SIP, bypass security controls (such as the Secure Enclave key) or install binaries from untrusted sources.
+
+## General requirements
+
+```bash
+xcode-select --install          # clang, swift, git 2.24
+sw_vers; uname -m               # 10.15.7, x86_64
+```
