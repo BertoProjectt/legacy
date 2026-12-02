@@ -4,6 +4,8 @@
 
 Guides tested on a **late-2013 MacBook Pro** (MacBookPro11,1: dual-core Intel Core i5-4278U at 2.6 GHz, 8 GB, Intel Iris, **no T2 chip / no Secure Enclave**) running **macOS 10.15.7 Catalina** (19H2026), November–December 2026. Officially this Mac can go up to Big Sur, but this repo's rule is **never upgrade the OS** (not even with OpenCore Legacy Patcher): patch the apps, find older versions, or fill in the missing APIs.
 
+> Everything in this repository, website included, was made from this very Mac, with the ported Claude Code and Claude Desktop.
+
 ## Apps
 
 | App | Status | Version that works | Guide |

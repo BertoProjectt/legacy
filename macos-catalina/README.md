@@ -4,6 +4,8 @@
 
 Guías probadas en un **MacBook Pro de finales de 2013** (MacBookPro11,1: Intel Core i5-4278U de doble núcleo a 2,6 GHz, 8 GB, Intel Iris, **sin chip T2 ni Secure Enclave**) con **macOS 10.15.7 Catalina** (19H2026), entre noviembre y diciembre de 2026. Oficialmente este Mac llega hasta Big Sur, pero la regla de este repo es **no actualizar el sistema** (ni con OpenCore Legacy Patcher): se parchean las apps, se buscan versiones antiguas o se rellenan las APIs que faltan.
 
+> Todo lo de este repositorio, incluida la web, se ha hecho desde este mismo Mac, con el Claude Code y el Claude Desktop portados.
+
 ## Apps
 
 | App | Estado | Versión que funciona | Guía |

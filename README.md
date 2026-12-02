@@ -13,6 +13,8 @@ Tested, step-by-step guides (with every command and script) to keep an **old, un
 
 Tested on a late-2013 **MacBook Pro (MacBookPro11,1, Intel, no T2 / no Secure Enclave)** with **macOS 10.15.7**, November–December 2026. A Linux section for school computers (**EducandOS**) is on the way.
 
+> **Made on that same Mac.** Every guide, script, the Claude Desktop port and the [website](https://legacy.bertoproject.com) were built on this 2013 MacBook Pro running Catalina, using the Claude Code and Claude Desktop the guides describe.
+
 ## Quick answers
 
 | I want… | On macOS 10.15 Catalina | Guide |

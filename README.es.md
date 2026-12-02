@@ -12,6 +12,8 @@ Guías probadas, paso a paso y con todos los comandos y scripts, para seguir usa
 
 Probado en un **MacBook Pro de finales de 2013 (MacBookPro11,1, Intel, sin T2 ni Secure Enclave)** con **macOS 10.15.7**, noviembre–diciembre de 2026. Próximamente, una sección de Linux para ordenadores de instituto (**EducandOS**).
 
+> **Hecho desde ese mismo Mac.** Todas las guías, los scripts, el port de Claude Desktop y la [web](https://legacy.bertoproject.com) se han hecho en este MacBook Pro de 2013 con Catalina, usando el Claude Code y el Claude Desktop que explican las guías.
+
 ## Respuestas rápidas
 
 | Quiero… | En macOS 10.15 Catalina | Guía |
