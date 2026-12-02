@@ -14,7 +14,7 @@
 ## Quick install
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/BertoProyect/Usa-cualquier-modelo-en-un-Sistema-antiguo/main/macos-catalina/spotify/instalar-spotify-catalina.sh
+curl -fsSLO https://raw.githubusercontent.com/BertoProyect/modern-apps-on-old-systems/main/macos-catalina/spotify/instalar-spotify-catalina.sh
 less instalar-spotify-catalina.sh     # read it before running
 bash instalar-spotify-catalina.sh
 ```

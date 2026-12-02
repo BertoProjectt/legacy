@@ -70,6 +70,22 @@ Using Claude Code, Codex, Cursor or another agent to install something on an old
 
 Got a modern app running on an old Mac or on EducandOS? Open a pull request following [CONTRIBUTING.md](CONTRIBUTING.md). Issues with your macOS version, Mac model and the exact error are welcome too.
 
+## Author
+
+Made by **[BertoProject](https://bertoproject.com)** — entrepreneurship, tech and personal growth.
+
+[![Website](https://img.shields.io/badge/web-bertoproject.com-1d1d1f)](https://bertoproject.com)
+[![TikTok](https://img.shields.io/badge/TikTok-@berto.project-000000?logo=tiktok&logoColor=white)](https://www.tiktok.com/@berto.project)
+[![Instagram](https://img.shields.io/badge/Instagram-@berto.project-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/berto.project)
+[![YouTube](https://img.shields.io/badge/YouTube-@BertoProjectt-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@bertoprojectt)
+[![Órbita Webs](https://img.shields.io/badge/Órbita%20Webs-orbitawebs.com-5b5bd6)](https://orbitawebs.com)
+
+If this saved your old Mac, **⭐ star the repo** and share it — that's how other people stuck on Catalina find it.
+
+## License
+
+[MIT](LICENSE) © 2026 BertoProject.
+
 ## Disclaimer
 
 Not affiliated with Anthropic, Spotify, Microsoft or any other vendor. Some steps (such as changing Claude Code's reported version) work around vendor checks and may stop working at any time or conflict with their terms; read them before using. You run everything at your own risk.

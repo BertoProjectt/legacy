@@ -67,6 +67,22 @@ CONTRIBUTING.md            # cómo añadir un sistema o una app (con plantilla)
 
 ¿Has hecho funcionar una app moderna en un Mac antiguo o en EducandOS? Abre un pull request siguiendo [CONTRIBUTING.md](CONTRIBUTING.md). También se agradecen issues con tu versión de macOS, modelo de Mac y el error exacto.
 
+## Autor
+
+Hecho por **[BertoProject](https://bertoproject.com)**: emprendimiento, tecnología y desarrollo personal.
+
+[![Web](https://img.shields.io/badge/web-bertoproject.com-1d1d1f)](https://bertoproject.com)
+[![TikTok](https://img.shields.io/badge/TikTok-@berto.project-000000?logo=tiktok&logoColor=white)](https://www.tiktok.com/@berto.project)
+[![Instagram](https://img.shields.io/badge/Instagram-@berto.project-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/berto.project)
+[![YouTube](https://img.shields.io/badge/YouTube-@BertoProjectt-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@bertoprojectt)
+[![Órbita Webs](https://img.shields.io/badge/Órbita%20Webs-orbitawebs.com-5b5bd6)](https://orbitawebs.com)
+
+Si te ha salvado el Mac, **dale una ⭐ al repo** y compártelo: así lo encuentra más gente atascada en Catalina.
+
+## Licencia
+
+[MIT](LICENSE) © 2026 BertoProject.
+
 ## Aviso
 
 Sin relación con Anthropic, Spotify, Microsoft ni ningún otro fabricante. Algunos pasos (como cambiar la versión que declara Claude Code) esquivan comprobaciones del fabricante y pueden dejar de funcionar en cualquier momento o chocar con sus condiciones: léelas antes. Todo se usa bajo tu responsabilidad.

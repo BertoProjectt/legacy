@@ -1,0 +1,53 @@
+title: Modern apps on old systems
+description: Run Claude Code, Claude Desktop, Spotify, VS Code and more on macOS 10.15 Catalina and old Macs without upgrading. Tested guides with every command.
+url: https://legacy.bertoproject.com
+baseurl: ""
+lang: en
+author: BertoProject
+logo: /assets/icon-512.png
+image: /assets/og.png
+twitter:
+  card: summary_large_image
+social:
+  name: BertoProject
+  links:
+    - https://bertoproject.com
+    - https://www.tiktok.com/@berto.project
+    - https://www.instagram.com/berto.project
+    - https://www.youtube.com/@bertoprojectt
+    - https://github.com/BertoProyect
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+  - jekyll-readme-index
+  - jekyll-optional-front-matter
+  - jekyll-titles-from-headings
+  - jekyll-default-layout
+
+relative_links:
+  enabled: true
+  collections: false
+
+titles_from_headings:
+  enabled: true
+  strip_title: false
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter_opts:
+    disable: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: guide
+
+exclude:
+  - CLAUDE.md
+  - "**/node_modules"
+  - "macos-catalina/claude-desktop/tools/package-lock.json"

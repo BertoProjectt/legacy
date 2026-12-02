@@ -1,0 +1,40 @@
+<!doctype html>
+{%- assign es = false -%}
+{%- if page.path contains "README.md" and page.path != "README.md" -%}{%- assign es = true -%}{%- endif -%}
+{%- if page.path == "README.es.md" or page.path contains "/es/" -%}{%- assign es = true -%}{%- endif -%}
+<html lang="{% if es %}es{% else %}en{% endif %}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111113" media="(prefers-color-scheme: dark)">
+  {% seo %}
+  <link rel="icon" href="{{ '/assets/icon-512.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body class="guide">
+  <a class="skip" href="#main">{% if es %}Saltar al contenido{% else %}Skip to content{% endif %}</a>
+  <header class="bar">
+    <div class="bar__in">
+      <a class="brand" href="{% if es %}{{ '/es/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">
+        <img src="{{ '/assets/icon-512.png' | relative_url }}" alt="" width="28" height="28">
+        <span>{% if es %}Apps modernas, sistemas antiguos{% else %}Modern apps, old systems{% endif %}</span>
+      </a>
+      <nav aria-label="{% if es %}Principal{% else %}Main{% endif %}">
+        <a href="{{ '/macos-catalina/' | relative_url }}{% unless es %}README.en.html{% endunless %}">macOS Catalina</a>
+        <a href="{{ '/educandos/' | relative_url }}{% unless es %}README.en.html{% endunless %}">EducandOS</a>
+        <a class="bar__gh" href="https://github.com/BertoProyect/modern-apps-on-old-systems">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="doc">
+    <p class="doc__src">
+      <a href="https://github.com/BertoProyect/modern-apps-on-old-systems/blob/main/{{ page.path }}">{% if es %}Ver en GitHub y descargar los scripts{% else %}View on GitHub and download the scripts{% endif %}</a>
+    </p>
+    {{ content }}
+  </main>
+
+  {% include footer.html es=es %}
+</body>
+</html>

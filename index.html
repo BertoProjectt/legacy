@@ -1,0 +1,177 @@
+---
+layout: null
+title: Run modern apps on old Macs (macOS Catalina 10.15)
+description: Claude Code with Opus 5.5, Claude Desktop, Spotify, VS Code and more on macOS 10.15 Catalina and old Intel Macs, without upgrading macOS. Tested guides with every command.
+lang: en
+permalink: /
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111113" media="(prefers-color-scheme: dark)">
+  {% seo %}
+  <link rel="alternate" hreflang="en" href="https://legacy.bertoproject.com/">
+  <link rel="alternate" hreflang="es" href="https://legacy.bertoproject.com/es/">
+  <link rel="alternate" hreflang="x-default" href="https://legacy.bertoproject.com/">
+  <link rel="icon" href="/assets/icon-512.png">
+  <link rel="apple-touch-icon" href="/assets/icon-512.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/light/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type": "Question", "name": "Can I run Claude Code with Claude Opus 5.5 on macOS 10.15 Catalina?",
+       "acceptedAnswer": {"@type": "Answer", "text": "Yes. Either the last pure-JavaScript CLI (2.1.112) with its reported version patched to 2.1.280, or the current native Claude Code (2.1.330) running through bridge dylibs that add the 37 symbols Catalina lacks."}},
+      {"@type": "Question", "name": "What is the last Spotify version for macOS Catalina?",
+       "acceptedAnswer": {"@type": "Answer", "text": "Spotify 1.2.37.701. Version 1.2.38.720 and later require macOS 11, and the current 1.3.x requires macOS 13."}},
+      {"@type": "Question", "name": "What is the last VS Code version for macOS 10.15?",
+       "acceptedAnswer": {"@type": "Answer", "text": "VS Code 1.94.2 (universal) or 1.97.2 (Intel build). Newer versions show 'requires macOS 12.0 or later'. Set update.mode to none so it does not update itself."}},
+      {"@type": "Question", "name": "Does the Claude Desktop app work on macOS Catalina?",
+       "acceptedAnswer": {"@type": "Answer", "text": "The official app requires macOS 13, but it can be rebuilt on Electron 32.3.3 with shims for the missing APIs. Internal browser, Code tab, notifications and computer use all work."}}
+    ]
+  }
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script defer src="/assets/site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <div class="bar__in">
+      <a class="brand" href="/"><img src="/assets/icon-512.png" alt="" width="28" height="28"><span>Modern apps, old systems</span></a>
+      <nav aria-label="Main">
+        <a href="#apps">Apps</a>
+        <a href="#errors">Errors</a>
+        <a href="https://github.com/BertoProyect/modern-apps-on-old-systems">GitHub</a>
+        <a class="lang" href="/es/" hreflang="es" lang="es">Español</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap hero">
+      <div>
+        <h1>Your old Mac can still run today's apps.</h1>
+        <p class="hero__sub">Claude Code with Opus 5.5, Claude Desktop, Spotify and VS Code on macOS Catalina. No OS upgrade, every command included.</p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#apps">Find your app<span class="btn__ico"><i class="ph-light ph-arrow-down" aria-hidden="true"></i></span></a>
+          <a class="btn btn--ghost" href="https://github.com/BertoProyect/modern-apps-on-old-systems">Star on GitHub</a>
+        </div>
+      </div>
+      <figure class="shell" aria-label="Before and after: the macOS 13 error on Catalina, then the working versions">
+        <div class="shell__in">
+          <div class="shell__head"><span>MacBook Pro 2013</span><span>macOS 10.15.7</span></div>
+          <div class="err-block">
+            <p class="cmd">claude --version</p>
+            <p class="err">dyld: Symbol not found: __ZTVNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEE</p>
+            <p class="dim">Referenced from: …/claude (which was built for Mac OS X 13.0)</p>
+            <p class="dim">Expected in: /usr/lib/libc++.1.dylib</p>
+            <span class="strike" aria-hidden="true"></span>
+          </div>
+          <div class="fix">
+            <p class="cmd">claude --version</p>
+            <p class="okline">2.1.330 (Claude Code)</p>
+            <div class="gap"></div>
+            <p class="cmd">PlistBuddy -c 'Print LSMinimumSystemVersion' Spotify.app/…/Info.plist</p>
+            <p class="okline">10.15.0</p>
+          </div>
+        </div>
+      </figure>
+    </section>
+
+    <section class="sec" id="apps">
+      <div class="wrap">
+        <h2>Tested on a 2013 MacBook Pro.</h2>
+        <p class="sec__lead">Each guide gives the version that works, the ones that don't, the exact errors and how to undo it. English and Spanish.</p>
+        <div class="apps">
+          <div class="group">
+            <p class="group__title">Works</p>
+            <div class="apps__grid">
+              <a class="app" href="/macos-catalina/claude-code/README.en.html"><i class="ph-light ph-terminal-window" aria-hidden="true"></i><div><strong>Claude Code</strong><span>Opus 5.5, 2.1.112 or native 2.1.330</span></div><em class="st-ok">Works</em></a>
+              <a class="app" href="/macos-catalina/claude-desktop/README.en.html"><i class="ph-light ph-desktop" aria-hidden="true"></i><div><strong>Claude Desktop</strong><span>Rebuilt on Electron 32.3.3</span></div><em class="st-ok">Works</em></a>
+              <a class="app" href="/macos-catalina/vscode/README.en.html"><i class="ph-light ph-code" aria-hidden="true"></i><div><strong>VS Code</strong><span>1.94.2 + Claude extension 1.0.31</span></div><em class="st-ok">Works</em></a>
+              <a class="app" href="/macos-catalina/spotify/README.en.html"><i class="ph-light ph-spotify-logo" aria-hidden="true"></i><div><strong>Spotify</strong><span>1.2.37.701 with the new icon</span></div><em class="st-ok">Works</em></a>
+              <a class="app" href="/macos-catalina/ffmpeg/README.en.html"><i class="ph-light ph-film-strip" aria-hidden="true"></i><div><strong>ffmpeg</strong><span>9.0.2 through MacPorts</span></div><em class="st-ok">Works</em></a>
+              <a class="app" href="/macos-catalina/subtitulos-vosk/README.en.html"><i class="ph-light ph-subtitles" aria-hidden="true"></i><div><strong>Subtitles</strong><span>Vosk, offline .srt</span></div><em class="st-ok">Works</em></a>
+              <a class="app" href="/macos-catalina/uv-python-graphify/README.en.html"><i class="ph-light ph-file-py" aria-hidden="true"></i><div><strong>Python 3.12</strong><span>uv, plus graphify</span></div><em class="st-ok">Works</em></a>
+              <a class="app" href="/macos-catalina/skills-claude-code/README.en.html"><i class="ph-light ph-puzzle-piece" aria-hidden="true"></i><div><strong>Claude Code skills</strong><span>53 skills from a Windows pack</span></div><em class="st-ok">Works</em></a>
+              <a class="app" href="/macos-catalina/echo-dot-alexa/README.en.html"><i class="ph-light ph-speaker-hifi" aria-hidden="true"></i><div><strong>Echo Dot</strong><span>Spotify Connect or Bluetooth</span></div><em class="st-ok">Works</em></a>
+              <a class="app" href="/macos-catalina/iconos-apps/README.en.html"><i class="ph-light ph-app-window" aria-hidden="true"></i><div><strong>Big Sur icons</strong><span>Reversible custom icons</span></div><em class="st-ok">Works</em></a>
+            </div>
+          </div>
+          <div class="side">
+            <div class="group">
+              <p class="group__title">Partly</p>
+              <a class="app" href="/macos-catalina/control-desde-movil/README.en.html"><i class="ph-light ph-device-mobile" aria-hidden="true"></i><div><strong>Control from phone</strong><span>Remote Control, not Devices</span></div><em class="st-warn">Partly</em></a>
+              <a class="app" href="/macos-catalina/displaylink/README.en.html"><i class="ph-light ph-monitor" aria-hidden="true"></i><div><strong>DisplayLink</strong><span>60 Hz, stutters under load</span></div><em class="st-warn">Partly</em></a>
+            </div>
+            <div class="group">
+              <p class="group__title">Didn't work</p>
+              <a class="app" href="/macos-catalina/gather/README.en.html"><i class="ph-light ph-users-three" aria-hidden="true"></i><div><strong>Gather</strong><span>Use the web app instead</span></div><em class="st-bad">No</em></a>
+            </div>
+            <div class="group">
+              <p class="group__title">Reference</p>
+              <a class="app" href="/macos-catalina/red-y-dns/README.en.html"><i class="ph-light ph-globe" aria-hidden="true"></i><div><strong>Network, DNS, TLS</strong><span>403s, TLS 1.3, ISP DNS</span></div><em class="st-ok">Fixes</em></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="errors">
+      <div class="wrap">
+        <h2>Searched for one of these?</h2>
+        <p class="sec__lead">These are the exact messages we hit on Catalina. Each one links to the fix.</p>
+        <ul class="errs">
+          <li><a href="/macos-catalina/claude-code/README.en.html"><code>dyld: Symbol not found: __ZTVNSt3__115basic_stringbuf… (built for Mac OS X 13.0)</code><span>Claude Code</span></a></li>
+          <li><a href="/macos-catalina/claude-code/README.en.html"><code>Claude Code 2.1.112 does not support this model; version 2.1.280 or newer is required</code><span>Claude Code</span></a></li>
+          <li><a href="/macos-catalina/vscode/README.en.html"><code>Claude Code process terminated by signal SIGABRT</code><span>VS Code</span></a></li>
+          <li><a href="/macos-catalina/vscode/README.en.html"><code>The application requires macOS 12.0 or later</code><span>VS Code</span></a></li>
+          <li><a href="/macos-catalina/vscode/README.en.html"><code>dyld: Library not loaded: /System/Library/Frameworks/AVFAudio.framework</code><span>VS Code</span></a></li>
+          <li><a href="/macos-catalina/spotify/README.en.html"><code>Unsupported Platform: this version of Spotify is for macOS 11.0 or later</code><span>Spotify</span></a></li>
+          <li><a href="/macos-catalina/red-y-dns/README.en.html"><code>curl: (35) error:1400442E … tlsv1 alert protocol version</code><span>Network</span></a></li>
+          <li><a href="/macos-catalina/gather/README.en.html"><code>LSOpenURLsWithRole() failed with error -10825</code><span>Any app</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap">
+        <h2>The method, in five steps.</h2>
+        <p class="sec__lead">The same moves worked for every app. Never upgrade the OS, never switch off a security control.</p>
+        <ol class="steps">
+          <li><h3>Check what it needs</h3><p><code>LSMinimumSystemVersion</code>, <code>otool -l</code> for <code>minos</code>, <code>otool -L</code> for frameworks.</p></li>
+          <li><h3>Find the last version</h3><p>GitHub releases, vendor update URLs, Homebrew's API or the Internet Archive.</p></li>
+          <li><h3>Verify the signature</h3><p><code>codesign -dvv</code> shows the real developer team before anything runs.</p></li>
+          <li><h3>Block updates</h3><p>Otherwise the app updates itself into a version that won't open.</p></li>
+          <li><h3>Bridge or rebuild</h3><p>Bridge dylibs for a few missing symbols, an older Electron for whole apps.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap band">
+        <div class="band__ai">
+          <h3>Using an AI agent?</h3>
+          <p>Point Claude Code, Codex or Cursor at <code>AGENTS.md</code>. It knows the layout, the rules and the method, so it installs things the way these guides do.</p>
+          <a class="btn btn--primary" style="background:#f5f5f7;color:#1d1d1f" href="https://github.com/BertoProyect/modern-apps-on-old-systems/blob/main/AGENTS.md">Open AGENTS.md</a>
+        </div>
+        <div class="band__edu">
+          <h3>EducandOS is next.</h3>
+          <p>School computers running EducandOS get the same treatment. Got something working on an old system? Add your guide.</p>
+          <a class="btn btn--ghost" href="https://github.com/BertoProyect/modern-apps-on-old-systems/blob/main/CONTRIBUTING.md">Add a guide</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  {% include footer.html es=false %}
+</body>
+</html>
