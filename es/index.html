@@ -18,9 +18,12 @@ permalink: /es/
   <link rel="alternate" hreflang="x-default" href="https://legacy.bertoproject.com/">
   <link rel="preconnect" href="https://unpkg.com" crossorigin>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-  <link rel="icon" href="/assets/icon-512.png">
+  <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+  <script type="module" src="/assets/macbook.js"></script>
+  <link rel="icon" type="image/png" href="/assets/icon-512.png">
   <link rel="apple-touch-icon" href="/assets/icon-512.png">
-  <link rel="stylesheet" href="/assets/site.css?v=4">
+  <link rel="stylesheet" href="/assets/site.css">
   <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/light/style.css">
   <script type="application/ld+json">
   {
@@ -41,7 +44,7 @@ permalink: /es/
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
-  <script defer src="/assets/site.js?v=4"></script>
+  <script defer src="/assets/site.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Saltar al contenido</a>
@@ -67,25 +70,7 @@ permalink: /es/
           <a class="btn btn--ghost" href="https://github.com/BertoProyect/modern-apps-on-old-systems">Estrella en GitHub</a>
         </div>
       </div>
-      <figure class="shell" aria-label="Antes y después: el error de macOS 13 en Catalina y luego las versiones que funcionan">
-        <div class="shell__in">
-          <div class="shell__head"><span>MacBook Pro 2013</span><span>macOS 10.15.7</span></div>
-          <div class="err-block">
-            <p class="cmd">claude --version</p>
-            <p class="err">dyld: Symbol not found: __ZTVNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEE</p>
-            <p class="dim">Referenced from: …/claude (which was built for Mac OS X 13.0)</p>
-            <p class="dim">Expected in: /usr/lib/libc++.1.dylib</p>
-            <span class="strike" aria-hidden="true"></span>
-          </div>
-          <div class="fix">
-            <p class="cmd">claude --version</p>
-            <p class="okline">2.1.330 (Claude Code)</p>
-            <div class="gap"></div>
-            <p class="cmd">PlistBuddy -c 'Print LSMinimumSystemVersion' Spotify.app/…/Info.plist</p>
-            <p class="okline">10.15.0</p>
-          </div>
-        </div>
-      </figure>
+      <div id="macbook" class="mac" role="img" aria-label="Laptop 3D girando con las apps de las guías"></div>
     </section>
 
     <section class="sec" id="apps">
@@ -131,6 +116,25 @@ permalink: /es/
       <div class="wrap">
         <h2>¿Has buscado alguno de estos?</h2>
         <p class="sec__lead">Son los mensajes exactos que nos salieron en Catalina. Cada uno lleva a su solución.</p>
+        <figure class="shell" aria-label="Antes y después: el error de macOS 13 en Catalina y luego las versiones que funcionan">
+        <div class="shell__in">
+          <div class="shell__head"><span>MacBook Pro 2013</span><span>macOS 10.15.7</span></div>
+          <div class="err-block">
+            <p class="cmd">claude --version</p>
+            <p class="err">dyld: Symbol not found: __ZTVNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEE</p>
+            <p class="dim">Referenced from: …/claude (which was built for Mac OS X 13.0)</p>
+            <p class="dim">Expected in: /usr/lib/libc++.1.dylib</p>
+            <span class="strike" aria-hidden="true"></span>
+          </div>
+          <div class="fix">
+            <p class="cmd">claude --version</p>
+            <p class="okline">2.1.330 (Claude Code)</p>
+            <div class="gap"></div>
+            <p class="cmd">PlistBuddy -c 'Print LSMinimumSystemVersion' Spotify.app/…/Info.plist</p>
+            <p class="okline">10.15.0</p>
+          </div>
+        </div>
+      </figure>
         <ul class="errs">
           <li><a href="/macos-catalina/claude-code/"><code>dyld: Symbol not found: __ZTVNSt3__115basic_stringbuf… (built for Mac OS X 13.0)</code><span>Claude Code</span></a></li>
           <li><a href="/macos-catalina/claude-code/"><code>Claude Code 2.1.112 does not support this model; version 2.1.280 or newer is required</code><span>Claude Code</span></a></li>
@@ -163,18 +167,18 @@ permalink: /es/
         <div class="band__ai">
           <h3>¿Usas un agente de IA?</h3>
           <p>Dale a Claude Code, Codex o Cursor el <code>AGENTS.md</code>. Conoce la estructura, las reglas y el método, así que instala las cosas como en estas guías. También sirve para otros sistemas antiguos: dale tu versión del sistema y el error exacto.</p>
-          <a class="btn btn--primary" style="background:#f5f5f7;color:#1d1d1f" href="https://github.com/BertoProyect/modern-apps-on-old-systems/blob/main/AGENTS.md">Abrir AGENTS.md</a>
+          <a class="btn btn--solo btn--light" href="https://github.com/BertoProyect/modern-apps-on-old-systems/blob/main/AGENTS.md">Abrir AGENTS.md</a>
         </div>
         <div class="band__edu">
           <h3>¿Otro sistema antiguo?</h3>
           <p>macOS más viejos, Linux antiguo, Windows 7 u 8: valen los mismos cinco pasos. ¿Has hecho funcionar algo? Añade tu guía para que la encuentre el siguiente.</p>
-          <a class="btn btn--ghost" href="https://github.com/BertoProyect/modern-apps-on-old-systems/blob/main/CONTRIBUTING.md">Añadir una guía</a>
+          <a class="btn btn--ghost btn--solo" href="https://github.com/BertoProyect/modern-apps-on-old-systems/blob/main/CONTRIBUTING.md">Añadir una guía</a>
         </div>
       </div>
     </section>
   </main>
 
   {% include footer.html es=true %}
-  <script src="/assets/links.js?v=1"></script>
+  <script src="/assets/links.js"></script>
 </body>
 </html>

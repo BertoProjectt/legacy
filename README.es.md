@@ -1,3 +1,5 @@
+<p align="center"><a href="https://legacy.bertoproject.com"><img src="assets/logo-animated.svg" alt="/legacy_ · Apps modernas en sistemas antiguos" width="100%"></a></p>
+
 # Apps modernas en un Mac antiguo — Claude Code, Claude Desktop, Spotify y VS Code en macOS Catalina 10.15 (sin actualizar)
 
 🇬🇧 **[Read in English](README.md)**

@@ -1,3 +1,5 @@
+<p align="center"><a href="https://legacy.bertoproject.com"><img src="assets/logo-animated.svg" alt="/legacy_ · Modern apps on old systems" width="100%"></a></p>
+
 # Run modern apps on old Macs — Claude Code, Claude Desktop, Spotify & VS Code on macOS Catalina 10.15 (no OS upgrade)
 
 🇪🇸 **[Leer en español](README.es.md)**

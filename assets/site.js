@@ -24,11 +24,16 @@
   // Hero: headline in, then the error gets struck through and the fix types in
   var tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
   tl.from('.hero h1, .hero__sub, .hero__cta', { y: 24, autoAlpha: 0, duration: 0.9, stagger: 0.08 })
-    .from('.shell', { y: 30, autoAlpha: 0, duration: 0.9 }, '-=0.6')
-    .to('.shell .strike', { scaleX: 1, duration: 0.6, ease: 'power2.inOut' }, '+=0.5')
-    .to('.shell .err-block', { opacity: 0.45, duration: 0.4 }, '<0.2');
-  if (fix) {
-    tl.from(fix.children, { autoAlpha: 0, y: 8, duration: 0.45, stagger: 0.18 }, '+=0.1');
+    .from('.mac', { y: 30, autoAlpha: 0, duration: 1.1 }, '-=0.6');
+
+  // Before/after terminal: plays when it scrolls into view
+  if (document.querySelector('.shell') && window.ScrollTrigger) {
+    gsap.registerPlugin(window.ScrollTrigger);
+    var st = gsap.timeline({ defaults: { ease: 'power3.out' }, scrollTrigger: { trigger: '.shell', start: 'top 80%', once: true } });
+    st.from('.shell', { y: 30, autoAlpha: 0, duration: 0.8 })
+      .to('.shell .strike', { scaleX: 1, duration: 0.6, ease: 'power2.inOut' }, '+=0.3')
+      .to('.shell .err-block', { opacity: 0.45, duration: 0.4 }, '<0.2');
+    if (fix) st.from(fix.children, { autoAlpha: 0, y: 8, duration: 0.45, stagger: 0.18 }, '+=0.1');
   }
 
   // Lists: reveal rows as they enter (one batch per screenful)

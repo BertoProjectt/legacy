@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="/legacy_ · Modern apps on old systems">
+<defs>
+<linearGradient id="bg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#8e8e93"/><stop offset=".35" stop-color="#3a3a3c"/><stop offset=".7" stop-color="#1d1d1f"/><stop offset="1" stop-color="#1d1d1f"/></linearGradient>
+<clipPath id="behind"><polygon points="407,90 1180,90 1180,320 340,320"/></clipPath>
+</defs>
+<style>
+.all{animation:all 2.2s cubic-bezier(.65,0,.35,1) both}
+.sl{transform-box:fill-box;transform-origin:center;animation:sl .6s ease-out both}
+.wd{animation:wd 2.2s cubic-bezier(.65,0,.35,1) both}
+.cu{opacity:0;animation:on 0s linear 2.5s forwards,blink 1.4s steps(1) 2.5s infinite}
+@keyframes all{0%,32%{transform:translateX(281px)}100%{transform:translateX(0)}}
+@keyframes sl{0%{opacity:0;transform:scale(.85)}100%{opacity:1;transform:scale(1)}}
+@keyframes wd{0%,32%{transform:translateX(-560px)}100%{transform:translateX(0)}}
+@keyframes on{to{opacity:1}}
+@keyframes blink{0%{opacity:1}50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.all,.sl,.wd{animation:none}.cu{animation:none;opacity:1}}
+</style>
+<rect width="1280" height="400" rx="28" fill="url(#bg)"/>
+<g class="all">
+<g clip-path="url(#behind)"><text class="wd" x="398" y="250" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="700" font-size="150" letter-spacing="-5" fill="#f5f5f7" textLength="468" lengthAdjust="spacingAndGlyphs">legacy</text></g>
+<polygon class="sl" points="329,250 355.5,250 390,140 363.5,140" fill="#f5f5f7"/>
+<rect class="cu" x="870" y="226" width="76" height="22" rx="2" fill="#2ea36a"/>
+</g>
+</svg>

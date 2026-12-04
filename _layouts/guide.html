@@ -21,9 +21,10 @@
   <link rel="alternate" hreflang="en" href="{{ en_url }}">
   <link rel="alternate" hreflang="x-default" href="{{ en_url }}">
   {%- endif %}
-  <link rel="icon" href="{{ '/assets/icon-512.png' | relative_url }}">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/icon.svg' | relative_url }}">
+  <link rel="icon" type="image/png" href="{{ '/assets/icon-512.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/icon-512.png' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v=4">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -85,6 +86,6 @@
   </main>
 
   {% include footer.html es=es %}
-  <script src="/assets/links.js?v=1"></script>
+  <script src="/assets/links.js"></script>
 </body>
 </html>
