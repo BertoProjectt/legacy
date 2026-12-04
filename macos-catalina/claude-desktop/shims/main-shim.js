@@ -85,41 +85,79 @@ app.whenReady().then(() => patchSession(electron.session.defaultSession));
 if (process.platform === "darwin") app.whenReady().then(() => setTimeout(() => {
   try { if (electron.systemPreferences.getMediaAccessStatus("screen") !== "granted") electron.desktopCapturer.getSources({ types: ["screen"], thumbnailSize: { width: 16, height: 16 } }).catch(() => {}); } catch (e) {}
 }, 4000));
-// En 10.15 la vista de claude.ai a veces nace con el compositor parado (visibilityState "hidden",
-// requestAnimationFrame no avanza) y la ventana se queda en el esqueleto. Pasa al activar la ventana mientras arranca.
-// Remedio: alternar la visibilidad de la vista (la marca visible) y, si sigue parada, reiniciar su renderer,
-// que nace ya visible. Ni recargar ni ocultar/mostrar la ventana lo arreglan.
-app.on("web-contents-created", (_e, wc) => {
-  let stage = 0;
-  const ownerWin = () => electron.BrowserWindow.getAllWindows().find(w => w.contentView && w.contentView.children.some(v => v.webContents === wc));
-  const probe = () => Promise.race([
-    wc.executeJavaScript("new Promise(r => { requestAnimationFrame(() => r('ok')); setTimeout(() => r('stuck'), 3000); })"),
-    new Promise(r => setTimeout(() => r("busy"), 8000)),
-  ]).catch(() => "busy");
-  const toggle = w => { const v = w.contentView.children.find(c => c.webContents === wc); if (v) { v.setVisible(false); v.setVisible(true); } };
-  wc.on("did-finish-load", () => {
-    if (!/^https:\/\/claude\.ai\//.test(wc.getURL()) || stage >= 3) return;
-    let n = 0, oks = 0;
-    const tick = async () => {
-      if (wc.isDestroyed() || ++n > 40) return;
-      const w = ownerWin();
-      if (!w || !w.isVisible() || w.isMinimized() || !w.isFocused()) return setTimeout(tick, 2000);
-      const r = await probe();
-      if (r === "ok") { if (++oks < 3) setTimeout(tick, 3000); return; }
-      oks = 0;
-      if (r === "busy") return setTimeout(tick, 2000);
-      if (stage >= 3) return;
-      if (stage === 1) {
-        stage = 2;
-        console.warn("[cc-port] vista de claude.ai sin pintar; reiniciando su renderer");
-        return wc.forcefullyCrashRenderer();
-      }
-      stage++;
-      toggle(w);
-      setTimeout(tick, 1500);
+// En 10.15 las vistas web a veces se quedan sin fotogramas estando visibles (requestAnimationFrame parado,
+// capturePage vacío): la vista principal se queda en el esqueleto y los paneles/menús que se abren salen en negro.
+// Vigilante para cualquier vista o ventana en primer plano: si está en pantalla y no pinta, se escala
+// alternar visibilidad (u ocultar/mostrar la ventana si se cree tapada) → volver a colgar la vista → reiniciar su renderer.
+(() => {
+  const { BrowserWindow, View } = electron;
+  const wait = ms => new Promise(r => setTimeout(r, ms));
+  const T = (p, ms, d) => Promise.race([Promise.resolve(p), wait(ms).then(() => d)]).catch(() => "busy");
+  const inIso = (wc, code, ms, d) => T(wc.executeJavaScriptInIsolatedWorld(999, [{ code }]), ms, d);
+  const state = new WeakMap();
+  const S = wc => { let s = state.get(wc); if (!s) state.set(wc, s = { stage: 0, strikes: 0, busy: false, last: 0 }); return s; };
+  const frontish = w => {
+    if (!w || w.isDestroyed() || !w.isVisible() || w.isMinimized()) return false;
+    const f = BrowserWindow.getFocusedWindow();
+    return w.isFocused() || (!!f && (w.isAlwaysOnTop() || (w.getParentWindow && w.getParentWindow() === f)));
+  };
+  const targets = w => {
+    const out = [], cb = w.getContentBounds();
+    if (w.webContents && !w.webContents.isDestroyed()) out.push({ w, wc: w.webContents });
+    const walk = (v, ox, oy, parent) => {
+      if (!v.isVisible()) return;
+      const b = v.getBounds(), x = ox + b.x, y = oy + b.y;
+      if (v.webContents && b.width >= 8 && b.height >= 8 && x < cb.width && y < cb.height && x + b.width > 0 && y + b.height > 0) out.push({ w, wc: v.webContents, v, parent });
+      for (const c of v.children || []) walk(c, x, y, v);
     };
-    setTimeout(tick, stage === 2 ? 1000 : 2000);
-  });
-});
+    if (w.contentView) for (const c of w.contentView.children || []) walk(c, 0, 0, w.contentView);
+    return out;
+  };
+  const remedy = async ({ w, wc, v, parent }, s, hidden) => {
+    const url = String(wc.getURL()).slice(0, 80);
+    if (s.stage === 0) {
+      s.stage = 1;
+      if (hidden) { console.warn("[cc-port] ventana marcada como tapada estando delante; ocultar/mostrar", url); const fo = w.isFocused(); w.hide(); await wait(80); fo ? w.show() : w.showInactive(); }
+      else if (v) { console.warn("[cc-port] vista sin pintar; alternando visibilidad", url); v.setVisible(false); await wait(30); v.setVisible(true); }
+      else wc.invalidate();
+      return;
+    }
+    if (s.stage === 1 && v && parent) {
+      s.stage = 2;
+      const i = parent.children.indexOf(v);
+      if (i >= 0) { console.warn("[cc-port] vista sin pintar; volviendo a colgarla", url); parent.removeChildView(v); parent.addChildView(v, i); return; }
+    }
+    s.stage = 3;
+    console.warn("[cc-port] vista sin pintar; reiniciando su renderer", url);
+    wc.forcefullyCrashRenderer();
+    await wait(2500);
+    if (!wc.isDestroyed() && wc.isCrashed()) wc.reload();
+  };
+  const check = async t => {
+    const { w, wc } = t, s = S(wc);
+    if (s.busy || wc.isDestroyed() || wc.isCrashed() || wc.isLoading() || (s.stage >= 3 && Date.now() - s.last < 120000)) return;
+    s.busy = true;
+    try {
+      const vis = await inIso(wc, "document.visibilityState", 1500, "busy");
+      if (vis !== "visible" && vis !== "hidden") return;
+      const r = await inIso(wc, "new Promise(r => requestAnimationFrame(() => r('ok')))", 2500, "stuck");
+      if (r === "ok") { s.strikes = 0; if (s.stage && Date.now() - s.last > 30000) s.stage = 0; return; }
+      if (r !== "stuck" || !frontish(w) || ++s.strikes < 2) return;
+      s.strikes = 0; s.last = Date.now();
+      await remedy(t, s, vis === "hidden");
+    } finally { s.busy = false; }
+  };
+  const sweep = w => { if (frontish(w)) for (const t of targets(w)) check(t); };
+  const soon = new Set();
+  const schedule = (w, ms = 1500) => { if (!w || soon.has(w)) return; soon.add(w); setTimeout(() => { soon.delete(w); if (!w.isDestroyed()) sweep(w); }, ms); };
+  const has = (x, v) => x === v || (x.children || []).some(c => has(c, v));
+  const ownerOf = v => BrowserWindow.getAllWindows().find(w => w.contentView && has(w.contentView, v));
+  for (const k of ["setVisible", "addChildView"]) {
+    const o = View.prototype[k];
+    View.prototype[k] = function (...a) { const r = o.apply(this, a); if (k === "addChildView" || a[0]) setTimeout(() => schedule(ownerOf(this)), 0); return r; };
+  }
+  app.on("browser-window-focus", (_e, w) => schedule(w, 1200));
+  app.whenReady().then(() => setInterval(() => { for (const w of BrowserWindow.getAllWindows()) sweep(w); }, 4000));
+})();
 try { const f = path.join(os.homedir(), ".claude-port-debug.js"); if (fs.existsSync(f)) require(f); } catch (e) { console.error("[cc-port] debug hook", e); }
 require("./launcher.js");

@@ -123,7 +123,7 @@ security delete-identity -c "Claude Port Local Signing"   # opcional
 | "enclave key unavailable" / `OSStatus -34018` en el log | El Mac no tiene Secure Enclave | Normal; no afecta al uso (sí a la lista "Dispositivos", ver [`../control-desde-movil`](../control-desde-movil)) |
 | Terminal de la pestaña Code: "No se ha podido iniciar el shell" (`posix_spawn failed: Permission denied`) | `asar extract/pack` pierde el bit `+x` de `node-pty/spawn-helper` (y `github-mcp-server`) | `build.sh` copia los permisos de ejecución del paquete original |
 | "Cambios" de la pestaña Code vacío | La sesión no está en una carpeta con Git (el home no lo es) | Abrir la sesión en una carpeta con repositorio Git |
-| A veces la ventana se queda en el esqueleto gris al abrir; cerrando y abriendo vuelve | Al activar la ventana mientras arranca, la vista de claude.ai se queda marcada como oculta (`visibilityState: hidden`) y su compositor parado (`requestAnimationFrame` no avanza). Ni recargar ni ocultar/mostrar la ventana lo arreglan | `main-shim.js` lo vigila al arrancar: alterna la visibilidad de la vista y, si sigue parada, reinicia su renderer (`forcefullyCrashRenderer`, que nace ya visible). Se recupera solo en unos 15 s |
+| Esqueleto gris al abrir, o paneles, menús y vistas previas que salen **en negro** (navegador interno, tarjetas de vista previa…) | En Electron 32 sobre 10.15 una vista web puede quedarse sin fotogramas estando en pantalla: `requestAnimationFrame` no avanza y `capturePage` sale vacío. Lo que no ha pintado nunca se ve negro. Pasa sobre todo al activar la ventana o al mostrar una vista nueva | `main-shim.js` vigila cualquier vista o ventana en primer plano (al mostrarse, al enfocarse y cada 4 s). Si no pinta, escala: alterna su visibilidad (u oculta/muestra la ventana si se cree tapada) → la vuelve a colgar → reinicia su renderer (`forcefullyCrashRenderer` y recarga). Se recupera solo en segundos |
 
 ## Qué no funciona (todavía)
 
@@ -145,4 +145,4 @@ security delete-identity -c "Claude Port Local Signing"   # opcional
 8. Icono: el nuevo (Liquid Glass) viene ya renderizado en `Assets.car`; un programa Objective-C (`icon/ext.m`) lo extrae a `.icns`.
 9. `claude-swift` se reescribió en JS (`shims/claude-swift.js`) con un helper nativo compilado para 10.15 (`compat/cuhelper.m`) para capturas, ventanas y apps.
 10. Red rota tras cada build (`ERR_FAILED`, bloqueos de 20–60 s): se descartó proxy y certificados; la causa era el llavero ligado al *cdhash* de la firma ad-hoc → identidad de firma local estable.
-11. Después: menú de uso en la barra, importación de cookies (node:sqlite, Chrome Safe Storage), permisos `+x` perdidos y el esqueleto gris.
+11. Después: menú de uso en la barra, importación de cookies (node:sqlite, Chrome Safe Storage), permisos `+x` perdidos, el esqueleto gris y las vistas en negro (vigilante general de vistas sin fotogramas).

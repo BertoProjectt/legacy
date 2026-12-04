@@ -92,7 +92,7 @@ security delete-identity -c "Claude Port Local Signing"   # optional
 | `example.com` shows `chrome-error` | ISP DNS | 1.1.1.1 / 8.8.8.8 ([`../red-y-dns`](../red-y-dns/README.en.md)) |
 | `enclave key unavailable` / `OSStatus -34018` | No Secure Enclave | Harmless (except "Devices", see [`../control-desde-movil`](../control-desde-movil/README.en.md)) |
 | Code-tab terminal: "Could not start the shell" (`posix_spawn failed: Permission denied`) | asar pack loses `+x` on `node-pty/spawn-helper` | `build.sh` copies exec bits |
-| Window sometimes stuck on a grey skeleton | claude.ai view born `visibilityState: hidden`, compositor stopped | `main-shim.js` toggles visibility and, if needed, restarts the renderer; self-heals in ~15 s |
+| Grey skeleton on launch, or panels, menus and previews rendering **black** (in-app browser, preview cards…) | On Electron 32 + 10.15 an on-screen web view can stop getting frames (`requestAnimationFrame` stalls, `capturePage` is empty); anything that never painted shows black | `main-shim.js` watches every foreground view/window (on show, on focus, every 4 s) and escalates: toggle visibility (or hide/show the window if it thinks it is covered) → re-attach the view → restart its renderer and reload. Self-heals in seconds |
 
 ## Not working (yet)
 
