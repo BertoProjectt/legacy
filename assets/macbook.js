@@ -78,7 +78,7 @@ async function start() {
     sx.fillStyle = '#f5f5f7'; sx.font = '600 46px -apple-system, "SF Pro Display", "Helvetica Neue", Arial, sans-serif';
     sx.textAlign = 'center'; sx.fillText(a.name, cx, 500);
     sx.fillStyle = '#a1a1a6'; sx.font = '400 28px -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif';
-    sx.fillText('macOS 10.15 Catalina', cx, 548);
+    sx.fillText('legacy.bertoproject.com', cx, 548);
     sx.globalAlpha = 1;
     screenTex.needsUpdate = true;
   }

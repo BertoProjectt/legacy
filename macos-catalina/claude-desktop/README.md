@@ -38,8 +38,8 @@
 ## Instalar
 
 ```bash
-git clone https://github.com/BertoProyect/modern-apps-on-old-systems.git
-cd modern-apps-on-old-systems/macos-catalina/claude-desktop
+git clone https://github.com/BertoProyect/legacy.git
+cd legacy/macos-catalina/claude-desktop
 ./setup.sh
 ```
 
@@ -79,7 +79,7 @@ cd modern-apps-on-old-systems/macos-catalina/claude-desktop
 No uses el actualizador de la app (está desactivado). Cuando salga una versión nueva:
 
 ```bash
-cd modern-apps-on-old-systems/macos-catalina/claude-desktop
+cd legacy/macos-catalina/claude-desktop
 git pull          # por si hay parches nuevos
 ./update.sh       # descarga, porta e instala si hay versión nueva (--force para rehacerla igual)
 ```

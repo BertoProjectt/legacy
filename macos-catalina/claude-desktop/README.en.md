@@ -37,8 +37,8 @@
 ## Install
 
 ```bash
-git clone https://github.com/BertoProyect/modern-apps-on-old-systems.git
-cd modern-apps-on-old-systems/macos-catalina/claude-desktop
+git clone https://github.com/BertoProyect/legacy.git
+cd legacy/macos-catalina/claude-desktop
 ./setup.sh
 ```
 
@@ -59,7 +59,7 @@ cd modern-apps-on-old-systems/macos-catalina/claude-desktop
 ## Update
 
 ```bash
-cd modern-apps-on-old-systems/macos-catalina/claude-desktop
+cd legacy/macos-catalina/claude-desktop
 git pull
 ./update.sh       # --force to rebuild the same version
 ```

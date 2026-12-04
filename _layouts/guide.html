@@ -61,14 +61,14 @@
     <div class="bar__in">
       <a class="brand" href="{% if es %}{{ '/es/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">
         <img src="{{ '/assets/icon-512.png' | relative_url }}" alt="" width="28" height="28">
-        <span>{% if es %}Apps modernas, sistemas antiguos{% else %}Modern apps, old systems{% endif %}</span>
+        <span>legacy</span>
       </a>
       <nav aria-label="{% if es %}Principal{% else %}Main{% endif %}">
         <a href="{{ '/macos-catalina/' | relative_url }}{% unless es %}README.en.html{% endunless %}">macOS Catalina</a>
         {%- if pair %}
         {% if es %}<a class="lang" href="{{ en_url }}" hreflang="en" lang="en">English</a>{% else %}<a class="lang" href="{{ es_url }}" hreflang="es" lang="es">Español</a>{% endif %}
         {%- endif %}
-        <a class="bar__gh" href="https://github.com/BertoProyect/modern-apps-on-old-systems">GitHub</a>
+        <a class="bar__gh" href="https://github.com/BertoProyect/legacy">GitHub</a>
       </nav>
     </div>
   </header>
@@ -80,7 +80,7 @@
       <a href="{{ '/macos-catalina/' | relative_url }}{% unless es %}README.en.html{% endunless %}">macOS Catalina</a>
     </nav>
     <p class="doc__src">
-      <a href="https://github.com/BertoProyect/modern-apps-on-old-systems/blob/main/{{ page.path }}">{% if es %}Ver en GitHub y descargar los scripts{% else %}View on GitHub and download the scripts{% endif %}</a>
+      <a href="https://github.com/BertoProyect/legacy/blob/main/{{ page.path }}">{% if es %}Ver en GitHub y descargar los scripts{% else %}View on GitHub and download the scripts{% endif %}</a>
     </p>
     {{ content }}
   </main>
