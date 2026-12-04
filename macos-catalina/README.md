@@ -16,7 +16,7 @@ Guías probadas en un **MacBook Pro de finales de 2013** (MacBookPro11,1: Intel 
 | **Spotify** | ✅ | 1.2.37.701 + icono nuevo | [spotify](spotify) |
 | **ffmpeg** | ✅ | 9.0.2 con MacPorts | [ffmpeg](ffmpeg) |
 | **Subtítulos automáticos** | ✅ | Vosk (sin Whisper) | [subtitulos-vosk](subtitulos-vosk) |
-| **uv + Python 3.12 + graphify** | ✅ | uv 0.13.10 · graphify 0.9.124 | [uv-python-graphify](uv-python-graphify) |
+| **graphify + uv + Python 3.12** | ✅ | uv 0.13.10 · graphify 0.9.124 | [uv-python-graphify](uv-python-graphify) |
 | **Skills de Claude Code** | ✅ | 53 skills globales | [skills-claude-code](skills-claude-code) |
 | **Control desde el móvil** | ⚠️ | Remote Control sí; «Dispositivos» no (sin Secure Enclave) | [control-desde-movil](control-desde-movil) |
 | **Monitor DisplayLink** | ⚠️ | 60 Hz, con tirones si la CPU va cargada | [displaylink](displaylink) |

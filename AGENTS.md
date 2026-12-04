@@ -1,6 +1,6 @@
 # AGENTS.md — instructions for AI agents (Claude Code, Codex, Cursor, Copilot…)
 
-This repository documents how to run **modern apps on old operating systems without upgrading them**: currently **macOS 10.15 Catalina** on an Intel Mac (2013, no T2/Secure Enclave), and soon **EducandOS** (Linux for schools). Every guide is written from a real, tested installation and includes every command and script used.
+This repository documents how to run **modern apps on old operating systems without upgrading them**: currently **macOS 10.15 Catalina** on an Intel Mac (2013, no T2/Secure Enclave), and soon **EducaandOS** (Linux for schools). Every guide is written from a real, tested installation and includes every command and script used.
 
 > **Other systems.** The method is not Catalina-specific. If the user is on another old OS (older macOS, old Linux, Windows 7/8, school machines), apply the same steps from `macos-catalina/README.en.md` ("Recurring techniques") to their system, adapting the tools (e.g. `ldd`/`objdump` and glibc versions on Linux, `dumpbin` and the Windows API level on Windows). Document the result as a new `<system>/<app>/` folder.
 
@@ -16,7 +16,7 @@ README.md / README.es.md          landing page (EN / ES), SEO-oriented, links to
 <system>/<app>/*.sh|*.py|*.js|…   the exact scripts used (generic paths, no personal data)
 macos-catalina/claude-desktop/    full port of Claude Desktop to Electron 32 (setup.sh, build.sh,
                                    update.sh, inject.js, shims/, compat/ bridge dylibs, icon/, signing/)
-educandos/                        Linux (EducandOS) section, template to be filled in
+educaandos/                        Linux (EducaandOS) section, template to be filled in
 CONTRIBUTING.md                   app template and rules
 ```
 

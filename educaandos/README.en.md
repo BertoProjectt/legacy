@@ -1,14 +1,14 @@
-# EducandOS (educational Linux) · modern apps on school computers
+# EducaandOS (educational Linux) · modern apps on school computers
 
 🇪🇸 [Versión en español](README.md)
 
-> **In progress.** This section will cover everything installed on a school's EducandOS machine (Claude Code and other apps), in the same format as [macOS Catalina](../macos-catalina/README.en.md). Done it yourself? Contributions welcome — see [CONTRIBUTING.md](../CONTRIBUTING.md).
+> **In progress.** This section will cover everything installed on a school's EducaandOS machine (Claude Code and other apps), in the same format as [macOS Catalina](../macos-catalina/README.en.md). Done it yourself? Contributions welcome — see [CONTRIBUTING.md](../CONTRIBUTING.md).
 
 ## System
 
 | | |
 |---|---|
-| Distribution | EducandOS (to fill in: version, Ubuntu/Guadalinex base, desktop) |
+| Distribution | EducaandOS (to fill in: version, Ubuntu/Guadalinex base, desktop) |
 | Hardware | (to fill in) |
 | Restrictions | (to fill in: user without `sudo`, school proxy, network filters…) |
 

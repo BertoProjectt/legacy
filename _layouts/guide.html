@@ -1,16 +1,58 @@
 <!doctype html>
 {%- assign es = false -%}
-{%- if page.path contains "README.md" and page.path != "README.md" -%}{%- assign es = true -%}{%- endif -%}
-{%- if page.path == "README.es.md" or page.path contains "/es/" -%}{%- assign es = true -%}{%- endif -%}
+{%- if page.lang == "es" -%}{%- assign es = true -%}{%- endif -%}
+{%- assign dir = page.path | split: "/" | pop | join: "/" -%}
+{%- assign file = page.path | split: "/" | last -%}
+{%- if dir != "" -%}{%- assign dirurl = "/" | append: dir | append: "/" -%}{%- else -%}{%- assign dirurl = "/" -%}{%- endif -%}
+{%- assign pair = false -%}
+{%- if file == "README.md" or file == "README.en.md" -%}{%- assign pair = true -%}{%- endif -%}
+{%- assign es_url = dirurl | absolute_url -%}
+{%- assign en_url = dirurl | append: "README.en.html" | absolute_url -%}
 <html lang="{% if es %}es{% else %}en{% endif %}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#111113" media="(prefers-color-scheme: dark)">
+  {% if page.noindex %}<meta name="robots" content="noindex, follow">{% endif %}
   {% seo %}
+  {%- if pair %}
+  <link rel="alternate" hreflang="es" href="{{ es_url }}">
+  <link rel="alternate" hreflang="en" href="{{ en_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ en_url }}">
+  {%- endif %}
   <link rel="icon" href="{{ '/assets/icon-512.png' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v=3">
+  <link rel="apple-touch-icon" href="{{ '/assets/icon-512.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v=4">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "headline": {{ page.title | jsonify }},
+        "description": {{ page.description | default: site.description | jsonify }},
+        "inLanguage": "{% if es %}es{% else %}en{% endif %}",
+        "url": "{{ page.url | absolute_url }}",
+        "image": "{{ '/assets/og.png' | absolute_url }}",
+        "dateModified": "{{ site.time | date_to_xmlschema }}",
+        "proficiencyLevel": "Expert",
+        "about": [{"@type": "SoftwareApplication", "name": "macOS 10.15 Catalina", "operatingSystem": "macOS 10.15"}],
+        "author": {"@type": "Person", "name": "BertoProject", "url": "https://bertoproject.com"},
+        "publisher": {"@type": "Organization", "name": "BertoProject", "url": "https://bertoproject.com", "logo": {"@type": "ImageObject", "url": "{{ '/assets/icon-512.png' | absolute_url }}"}},
+        "isPartOf": {"@type": "WebSite", "name": {{ site.title | jsonify }}, "url": "{{ '/' | absolute_url }}"}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "{% if es %}Inicio{% else %}Home{% endif %}", "item": "{% if es %}{{ '/es/' | absolute_url }}{% else %}{{ '/' | absolute_url }}{% endif %}"},
+          {"@type": "ListItem", "position": 2, "name": "macOS Catalina", "item": "{% if es %}{{ '/macos-catalina/' | absolute_url }}{% else %}{{ '/macos-catalina/README.en.html' | absolute_url }}{% endif %}"}{% if dir contains "/" %},
+          {"@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}, "item": "{{ page.url | absolute_url }}"}{% endif %}
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body class="guide">
   <a class="skip" href="#main">{% if es %}Saltar al contenido{% else %}Skip to content{% endif %}</a>
@@ -22,13 +64,20 @@
       </a>
       <nav aria-label="{% if es %}Principal{% else %}Main{% endif %}">
         <a href="{{ '/macos-catalina/' | relative_url }}{% unless es %}README.en.html{% endunless %}">macOS Catalina</a>
-        <a href="{{ '/educandos/' | relative_url }}{% unless es %}README.en.html{% endunless %}">EducandOS</a>
+        {%- if pair %}
+        {% if es %}<a class="lang" href="{{ en_url }}" hreflang="en" lang="en">English</a>{% else %}<a class="lang" href="{{ es_url }}" hreflang="es" lang="es">Español</a>{% endif %}
+        {%- endif %}
         <a class="bar__gh" href="https://github.com/BertoProyect/modern-apps-on-old-systems">GitHub</a>
       </nav>
     </div>
   </header>
 
   <main id="main" class="doc">
+    <nav class="crumbs" aria-label="{% if es %}Ruta{% else %}Breadcrumb{% endif %}">
+      <a href="{% if es %}{{ '/es/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">{% if es %}Inicio{% else %}Home{% endif %}</a>
+      <span aria-hidden="true">/</span>
+      <a href="{{ '/macos-catalina/' | relative_url }}{% unless es %}README.en.html{% endunless %}">macOS Catalina</a>
+    </nav>
     <p class="doc__src">
       <a href="https://github.com/BertoProyect/modern-apps-on-old-systems/blob/main/{{ page.path }}">{% if es %}Ver en GitHub y descargar los scripts{% else %}View on GitHub and download the scripts{% endif %}</a>
     </p>

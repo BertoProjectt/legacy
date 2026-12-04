@@ -1,8 +1,9 @@
 title: Modern apps on old systems
 description: Run Claude Code, Claude Desktop, Spotify, VS Code and more on macOS 10.15 Catalina and old Macs without upgrading. Tested guides with every command.
-url: https://legacy.bertoproject.com
+url: "https://legacy.bertoproject.com"
 baseurl: ""
 lang: en
+locale: en_US
 author: BertoProject
 logo: /assets/icon-512.png
 image: /assets/og.png
@@ -47,7 +48,212 @@ defaults:
     values:
       layout: guide
 
+# --- SEO por página (descripción e idioma) ---
+  - scope:
+      path: "macos-catalina/README.en.md"
+    values:
+      lang: en
+      locale: en_US
+      description: "Modern apps on macOS 10.15 Catalina without upgrading: the versions that work, the recurring techniques and every tested guide for old Intel Macs."
+  - scope:
+      path: "macos-catalina/README.md"
+    values:
+      lang: es
+      locale: es_ES
+      description: "Apps modernas en macOS 10.15 Catalina sin actualizar: qué versiones funcionan, las técnicas que se repiten y todas las guías probadas para Mac Intel antiguos."
+  - scope:
+      path: "macos-catalina/claude-code/README.en.md"
+    values:
+      lang: en
+      locale: en_US
+      description: "Run Claude Code with Claude Opus 5.5 on macOS 10.15 Catalina: fix 'dyld: Symbol not found' and 'claude_code_version_too_old' step by step."
+  - scope:
+      path: "macos-catalina/claude-code/README.md"
+    values:
+      lang: es
+      locale: es_ES
+      description: "Claude Code con Claude Opus 5.5 en macOS 10.15 Catalina: soluciona 'dyld: Symbol not found' y 'claude_code_version_too_old' paso a paso."
+  - scope:
+      path: "macos-catalina/claude-desktop/README.en.md"
+    values:
+      lang: en
+      locale: en_US
+      description: "Run the official Claude Desktop app on macOS Catalina: rebuilt on Electron 32 with internal browser, Code tab, notifications and computer use."
+  - scope:
+      path: "macos-catalina/claude-desktop/README.md"
+    values:
+      lang: es
+      locale: es_ES
+      description: "La app oficial de Claude Desktop en macOS Catalina: reconstruida sobre Electron 32 con navegador interno, pestaña Code, notificaciones y uso del ordenador."
+  - scope:
+      path: "macos-catalina/vscode/README.en.md"
+    values:
+      lang: en
+      locale: en_US
+      description: "Last VS Code version for macOS 10.15 Catalina (1.94.2 / 1.97.2 Intel), fix 'requires macOS 12.0' and keep the Claude Code extension working."
+  - scope:
+      path: "macos-catalina/vscode/README.md"
+    values:
+      lang: es
+      locale: es_ES
+      description: "Última versión de VS Code para macOS 10.15 Catalina (1.94.2 / 1.97.2 Intel): evita 'requiere macOS 12.0' y mantén la extensión de Claude Code."
+  - scope:
+      path: "macos-catalina/spotify/README.en.md"
+    values:
+      lang: en
+      locale: en_US
+      description: "Last Spotify version for macOS Catalina is 1.2.37.701. Install it signed by Spotify, with the new icon, updates blocked and Alexa support."
+  - scope:
+      path: "macos-catalina/spotify/README.md"
+    values:
+      lang: es
+      locale: es_ES
+      description: "La última versión de Spotify para macOS Catalina es la 1.2.37.701. Instálala firmada por Spotify, con el icono nuevo, sin actualizaciones y con Alexa."
+  - scope:
+      path: "macos-catalina/ffmpeg/README.en.md"
+    values:
+      lang: en
+      locale: en_US
+      description: "Install ffmpeg on macOS 10.15 Catalina without Homebrew: MacPorts ffmpeg 9.0.2, and why static builds and TLS 1.3 downloads fail."
+  - scope:
+      path: "macos-catalina/ffmpeg/README.md"
+    values:
+      lang: es
+      locale: es_ES
+      description: "Instala ffmpeg en macOS 10.15 Catalina sin Homebrew: ffmpeg 9.0.2 con MacPorts, y por qué fallan los binarios estáticos y las descargas TLS 1.3."
+  - scope:
+      path: "macos-catalina/subtitulos-vosk/README.en.md"
+    values:
+      lang: en
+      locale: en_US
+      description: "Offline automatic subtitles (.srt) on macOS Catalina with Vosk when Whisper won't install on an Intel Mac. Script and models included."
+  - scope:
+      path: "macos-catalina/subtitulos-vosk/README.md"
+    values:
+      lang: es
+      locale: es_ES
+      description: "Subtítulos automáticos (.srt) sin conexión en macOS Catalina con Vosk cuando Whisper no se instala en un Mac Intel. Script y modelos incluidos."
+  - scope:
+      path: "macos-catalina/uv-python-graphify/README.en.md"
+    values:
+      lang: en
+      locale: en_US
+      description: "Modern Python 3.12 on macOS Catalina with uv, plus graphify set up globally so Claude Code uses fewer tokens. Hooks and scripts included."
+  - scope:
+      path: "macos-catalina/uv-python-graphify/README.md"
+    values:
+      lang: es
+      locale: es_ES
+      description: "Python 3.12 moderno en macOS Catalina con uv, y graphify montado de forma global para que Claude Code gaste menos tokens. Hooks y scripts incluidos."
+  - scope:
+      path: "macos-catalina/control-desde-movil/README.en.md"
+    values:
+      lang: en
+      locale: en_US
+      description: "Control a Mac with macOS Catalina from your phone with Claude Remote Control, and why it won't show in Devices without a Secure Enclave."
+  - scope:
+      path: "macos-catalina/control-desde-movil/README.md"
+    values:
+      lang: es
+      locale: es_ES
+      description: "Controla un Mac con macOS Catalina desde el móvil con Claude Remote Control, y por qué no sale en Dispositivos sin Secure Enclave."
+  - scope:
+      path: "macos-catalina/skills-claude-code/README.en.md"
+    values:
+      lang: en
+      locale: en_US
+      description: "Install a Claude Code skills pack built on Windows on macOS: fix backslash file names and verify every SKILL.md. 53 skills tested."
+  - scope:
+      path: "macos-catalina/skills-claude-code/README.md"
+    values:
+      lang: es
+      locale: es_ES
+      description: "Instala en macOS un paquete de skills de Claude Code hecho en Windows: arregla los nombres con barras invertidas y verifica cada SKILL.md."
+  - scope:
+      path: "macos-catalina/displaylink/README.en.md"
+    values:
+      lang: en
+      locale: en_US
+      description: "DisplayLink USB monitor on macOS Catalina: check the real refresh rate and reduce cursor lag and stutter on an old Intel Mac."
+  - scope:
+      path: "macos-catalina/displaylink/README.md"
+    values:
+      lang: es
+      locale: es_ES
+      description: "Monitor DisplayLink por USB en macOS Catalina: comprueba los Hz reales y reduce los tirones del ratón en un Mac Intel antiguo."
+  - scope:
+      path: "macos-catalina/echo-dot-alexa/README.en.md"
+    values:
+      lang: en
+      locale: en_US
+      description: "Play music from a Catalina Mac on an Echo Dot: Spotify Connect with Alexa, or Bluetooth audio output when sound stays on the laptop."
+  - scope:
+      path: "macos-catalina/echo-dot-alexa/README.md"
+    values:
+      lang: es
+      locale: es_ES
+      description: "Pon música del Mac con Catalina en un Echo Dot: Spotify Connect con Alexa, o salida por Bluetooth cuando el sonido sigue en el portátil."
+  - scope:
+      path: "macos-catalina/iconos-apps/README.en.md"
+    values:
+      lang: en
+      locale: en_US
+      description: "Give third-party apps Big Sur-style icons on macOS Catalina, reversibly, and why Apple's system apps can't be changed with SIP on."
+  - scope:
+      path: "macos-catalina/iconos-apps/README.md"
+    values:
+      lang: es
+      locale: es_ES
+      description: "Pon iconos al estilo Big Sur a las apps de terceros en macOS Catalina de forma reversible, y por qué las del sistema no se pueden con SIP."
+  - scope:
+      path: "macos-catalina/gather/README.en.md"
+    values:
+      lang: en
+      locale: en_US
+      description: "Gather Town desktop on macOS Catalina: which versions open (up to 1.18.0), why Gather 2.0 spaces fail, and the web alternative."
+  - scope:
+      path: "macos-catalina/gather/README.md"
+    values:
+      lang: es
+      locale: es_ES
+      description: "Gather Town de escritorio en macOS Catalina: qué versiones abren (hasta la 1.18.0), por qué fallan las salas Gather 2.0 y la alternativa web."
+  - scope:
+      path: "macos-catalina/red-y-dns/README.en.md"
+    values:
+      lang: en
+      locale: en_US
+      description: "Network fixes for macOS Catalina: 'tlsv1 alert protocol version' in curl, ISP DNS failures, and 403 errors on official downloads."
+  - scope:
+      path: "macos-catalina/red-y-dns/README.md"
+    values:
+      lang: es
+      locale: es_ES
+      description: "Arreglos de red para macOS Catalina: 'tlsv1 alert protocol version' en curl, fallos del DNS del operador y errores 403 en descargas oficiales."
+  - scope:
+      path: "educaandos/README.en.md"
+    values:
+      lang: en
+      locale: en_US
+      description: "EducaandOS school computers: how to collect the system details before installing modern apps. Small section, in progress."
+      sitemap: false
+      noindex: true
+  - scope:
+      path: "educaandos/README.md"
+    values:
+      lang: es
+      locale: es_ES
+      description: "Ordenadores de instituto con EducaandOS: qué datos del sistema recoger antes de instalar apps modernas. Sección pequeña, en preparación."
+      sitemap: false
+      noindex: true
+  - scope:
+      path: "AGENTS.md"
+    values:
+      description: "Instructions for AI coding agents (Claude Code, Codex, Cursor) that install modern apps on old systems: layout, rules and the five-step method."
+
 exclude:
   - CLAUDE.md
+  - README.md
+  - README.es.md
+  - CONTRIBUTING.md
   - "**/node_modules"
   - "macos-catalina/claude-desktop/tools/package-lock.json"

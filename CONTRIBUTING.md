@@ -3,7 +3,7 @@
 🇪🇸 ¿Has conseguido que una app moderna funcione en un sistema antiguo? Añádela.
 🇬🇧 Got a modern app running on an old system? Add it.
 
-1. Crea la carpeta `<sistema>/<app>/` (por ejemplo `macos-catalina/obs/` o `educandos/claude-code/`).
+1. Crea la carpeta `<sistema>/<app>/` (por ejemplo `macos-catalina/obs/` o `educaandos/claude-code/`).
 2. Escribe `README.md` (español) y `README.en.md` (inglés) con la plantilla de abajo. *Write `README.md` (Spanish) and `README.en.md` (English) using the template below.*
 3. Añade los scripts exactos que usaste, con rutas genéricas (`$HOME`) y **sin datos personales**.
 4. Añade la app a la tabla de `<sistema>/README.md`, `<sistema>/README.en.md`, `README.md` y `README.es.md`.

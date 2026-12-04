@@ -16,7 +16,7 @@ Guides tested on a **late-2013 MacBook Pro** (MacBookPro11,1: dual-core Intel Co
 | **Spotify** | ✅ | 1.2.37.701 + new icon | [spotify](spotify/README.en.md) |
 | **ffmpeg** | ✅ | 9.0.2 via MacPorts | [ffmpeg](ffmpeg/README.en.md) |
 | **Automatic subtitles** | ✅ | Vosk (no Whisper) | [subtitulos-vosk](subtitulos-vosk/README.en.md) |
-| **uv + Python 3.12 + graphify** | ✅ | uv 0.13.10 · graphify 0.9.124 | [uv-python-graphify](uv-python-graphify/README.en.md) |
+| **graphify + uv + Python 3.12** | ✅ | uv 0.13.10 · graphify 0.9.124 | [uv-python-graphify](uv-python-graphify/README.en.md) |
 | **Claude Code skills** | ✅ | 53 global skills | [skills-claude-code](skills-claude-code/README.en.md) |
 | **Control from your phone** | ⚠️ | Remote Control yes; "Devices" no (no Secure Enclave) | [control-desde-movil](control-desde-movil/README.en.md) |
 | **DisplayLink monitor** | ⚠️ | 60 Hz, stutters under CPU load | [displaylink](displaylink/README.en.md) |

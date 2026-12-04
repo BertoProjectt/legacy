@@ -1,14 +1,14 @@
-# EducandOS (Linux educativo) · apps modernas en equipos de instituto
+# EducaandOS (Linux educativo) · apps modernas en equipos de instituto
 
 🇬🇧 [English version](README.en.md)
 
-> **En preparación.** Aquí irá todo lo instalado en el EducandOS de un instituto: Claude Code y demás apps, con el mismo formato que [macOS Catalina](../macos-catalina). Si tú también lo has hecho, ¡se aceptan contribuciones! (ver [CONTRIBUTING.md](../CONTRIBUTING.md)).
+> **En preparación.** Aquí irá todo lo instalado en el EducaandOS de un instituto: Claude Code y demás apps, con el mismo formato que [macOS Catalina](../macos-catalina). Si tú también lo has hecho, ¡se aceptan contribuciones! (ver [CONTRIBUTING.md](../CONTRIBUTING.md)).
 
 ## Sistema
 
 | | |
 |---|---|
-| Distribución | EducandOS (por completar: versión, base Ubuntu/Guadalinex, escritorio) |
+| Distribución | EducaandOS (por completar: versión, base Ubuntu/Guadalinex, escritorio) |
 | Hardware | (por completar) |
 | Restricciones | (por completar: usuario sin `sudo`, proxy del centro, filtros de red…) |
 
@@ -31,4 +31,4 @@ env | grep -i proxy
 
 ## Plantilla para cada app
 
-Crea `educandos/<app>/README.md` siguiendo [la plantilla](../CONTRIBUTING.md#plantilla).
+Crea `educaandos/<app>/README.md` siguiendo [la plantilla](../CONTRIBUTING.md#plantilla).

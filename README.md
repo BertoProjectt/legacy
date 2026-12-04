@@ -11,7 +11,7 @@
 
 Tested, step-by-step guides (with every command and script) to keep an **old, unsupported Mac** useful in 2026: run **Claude Code with Claude Opus 5.5**, the **official Claude Desktop app** (internal browser, Code tab, computer use), **Spotify**, **VS Code**, **ffmpeg**, offline subtitles and more on **macOS 10.15 Catalina** — **without upgrading macOS** and without OpenCore Legacy Patcher.
 
-Tested on a late-2013 **MacBook Pro (MacBookPro11,1, Intel, no T2 / no Secure Enclave)** with **macOS 10.15.7**, November–December 2026. A Linux section for school computers (**EducandOS**) is on the way.
+Tested on a late-2013 **MacBook Pro (MacBookPro11,1, Intel, no T2 / no Secure Enclave)** with **macOS 10.15.7**, November–December 2026.
 
 > **Made on that same Mac.** Every guide, script, the Claude Desktop port and the [website](https://legacy.bertoproject.com) were built on this 2013 MacBook Pro running Catalina, using the Claude Code and Claude Desktop the guides describe.
 
@@ -25,10 +25,9 @@ Tested on a late-2013 **MacBook Pro (MacBookPro11,1, Intel, no T2 / no Secure En
 | **Spotify** | **1.2.37.701** (last version for 10.15) + new icon + updates blocked; Alexa via Spotify Connect | [spotify](macos-catalina/spotify/README.en.md) |
 | **ffmpeg** | MacPorts `ffmpeg 9.0.2` (Homebrew is gone, static builds need macOS 12) | [ffmpeg](macos-catalina/ffmpeg/README.en.md) |
 | Offline **subtitles** (`.srt`) | Vosk (Whisper won't install) | [subtitulos-vosk](macos-catalina/subtitulos-vosk/README.en.md) |
-| Modern **Python** | `uv` + Python 3.12, plus graphify for Claude Code | [uv-python-graphify](macos-catalina/uv-python-graphify/README.en.md) |
+| **graphify** (fewer tokens for Claude Code) + modern **Python** | graphify 0.9.124 on `uv` + Python 3.12, automatic in every project | [uv-python-graphify](macos-catalina/uv-python-graphify/README.en.md) |
 | Control the Mac **from my phone** | Claude Remote Control (not "Devices": no Secure Enclave) | [control-desde-movil](macos-catalina/control-desde-movil/README.en.md) |
 | Everything for Catalina | Full list, versions that work, common techniques | [macos-catalina](macos-catalina/README.en.md) |
-| Linux school PCs (EducandOS) | Coming soon | [educandos](educandos/README.en.md) |
 
 ## Common errors this repo fixes
 
@@ -59,7 +58,7 @@ macos-catalina/            # one folder per app, README.md (ES) + README.en.md (
   claude-code/  claude-desktop/  vscode/  spotify/  ffmpeg/  subtitulos-vosk/
   uv-python-graphify/  control-desde-movil/  skills-claude-code/  displaylink/
   echo-dot-alexa/  iconos-apps/  gather/  red-y-dns/
-educandos/                 # Linux (EducandOS) — in progress
+educaandos/                 # Linux (EducaandOS, school computers) — small, in progress
 AGENTS.md / CLAUDE.md      # instructions for AI coding agents working on this repo
 CONTRIBUTING.md            # how to add a system or an app (with template)
 ```
@@ -72,7 +71,7 @@ Using Claude Code, Codex, Cursor or another agent to install something on an old
 
 ## Contributing
 
-Got a modern app running on an old Mac or on EducandOS? Open a pull request following [CONTRIBUTING.md](CONTRIBUTING.md). Issues with your macOS version, Mac model and the exact error are welcome too.
+Got a modern app running on an old Mac or another old system? Open a pull request following [CONTRIBUTING.md](CONTRIBUTING.md). Issues with your macOS version, Mac model and the exact error are welcome too.
 
 ## Author
 

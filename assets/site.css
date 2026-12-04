@@ -186,3 +186,8 @@ code, pre, kbd { font-family: var(--mono); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; scroll-behavior: auto !important; }
 }
+
+/* Breadcrumbs on guide pages */
+.crumbs { display: flex; gap: 8px; align-items: center; font-size: 14.5px; color: var(--muted); margin: 0 0 4px; }
+.crumbs a { color: var(--muted); text-decoration: none; }
+.crumbs a:hover { color: var(--ink); text-decoration: underline; }

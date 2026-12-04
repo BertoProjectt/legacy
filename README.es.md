@@ -10,7 +10,7 @@
 
 Guías probadas, paso a paso y con todos los comandos y scripts, para seguir usando un **Mac antiguo sin soporte** en 2026: **Claude Code con Claude Opus 5.5**, la **app oficial de Claude Desktop** (navegador interno, pestaña Code, uso del ordenador), **Spotify**, **VS Code**, **ffmpeg**, subtítulos sin conexión y más en **macOS 10.15 Catalina**, **sin actualizar macOS** y sin OpenCore Legacy Patcher.
 
-Probado en un **MacBook Pro de finales de 2013 (MacBookPro11,1, Intel, sin T2 ni Secure Enclave)** con **macOS 10.15.7**, noviembre–diciembre de 2026. Próximamente, una sección de Linux para ordenadores de instituto (**EducandOS**).
+Probado en un **MacBook Pro de finales de 2013 (MacBookPro11,1, Intel, sin T2 ni Secure Enclave)** con **macOS 10.15.7**, noviembre–diciembre de 2026.
 
 > **Hecho desde ese mismo Mac.** Todas las guías, los scripts, el port de Claude Desktop y la [web](https://legacy.bertoproject.com) se han hecho en este MacBook Pro de 2013 con Catalina, usando el Claude Code y el Claude Desktop que explican las guías.
 
@@ -24,10 +24,9 @@ Probado en un **MacBook Pro de finales de 2013 (MacBookPro11,1, Intel, sin T2 ni
 | **Spotify** | **1.2.37.701** (la última para 10.15) + icono nuevo + actualizaciones bloqueadas; Alexa con Spotify Connect | [spotify](macos-catalina/spotify) |
 | **ffmpeg** | `ffmpeg 9.0.2` de MacPorts (Homebrew ya no, los binarios estáticos piden macOS 12) | [ffmpeg](macos-catalina/ffmpeg) |
 | **Subtítulos** sin conexión (`.srt`) | Vosk (Whisper no se instala) | [subtitulos-vosk](macos-catalina/subtitulos-vosk) |
-| **Python** moderno | `uv` + Python 3.12, y graphify para Claude Code | [uv-python-graphify](macos-catalina/uv-python-graphify) |
+| **graphify** (menos tokens en Claude Code) + **Python** moderno | graphify 0.9.124 sobre `uv` + Python 3.12, automático en cada proyecto | [uv-python-graphify](macos-catalina/uv-python-graphify) |
 | Controlar el Mac **desde el móvil** | Claude Remote Control (no «Dispositivos»: sin Secure Enclave) | [control-desde-movil](macos-catalina/control-desde-movil) |
 | Todo lo de Catalina | Lista completa, versiones que funcionan y técnicas | [macos-catalina](macos-catalina) |
-| PCs de instituto con Linux (EducandOS) | Próximamente | [educandos](educandos) |
 
 ## Errores que resuelve este repo
 
@@ -56,7 +55,7 @@ macos-catalina/            # una carpeta por app: README.md (ES) + README.en.md 
   claude-code/  claude-desktop/  vscode/  spotify/  ffmpeg/  subtitulos-vosk/
   uv-python-graphify/  control-desde-movil/  skills-claude-code/  displaylink/
   echo-dot-alexa/  iconos-apps/  gather/  red-y-dns/
-educandos/                 # Linux (EducandOS) — en preparación
+educaandos/                 # Linux (EducaandOS, ordenadores de instituto) — pequeña, en preparación
 AGENTS.md / CLAUDE.md      # instrucciones para agentes de IA que trabajen con el repo
 CONTRIBUTING.md            # cómo añadir un sistema o una app (con plantilla)
 ```
@@ -69,7 +68,7 @@ CONTRIBUTING.md            # cómo añadir un sistema o una app (con plantilla)
 
 ## Contribuir
 
-¿Has hecho funcionar una app moderna en un Mac antiguo o en EducandOS? Abre un pull request siguiendo [CONTRIBUTING.md](CONTRIBUTING.md). También se agradecen issues con tu versión de macOS, modelo de Mac y el error exacto.
+¿Has hecho funcionar una app moderna en un Mac antiguo o en otro sistema antiguo? Abre un pull request siguiendo [CONTRIBUTING.md](CONTRIBUTING.md). También se agradecen issues con tu versión de macOS, modelo de Mac y el error exacto.
 
 ## Autor
 
