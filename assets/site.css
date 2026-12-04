@@ -202,4 +202,4 @@ code, pre, kbd { font-family: var(--mono); }
 .mac canvas { display: block; width: 100% !important; height: 100% !important; opacity: 0; transition: opacity .8s var(--ease); }
 .mac.ready canvas { opacity: 1; }
 .mac.nogl { background: url(/assets/icon.svg) center / 42% no-repeat; }
-.errs-wrap .shell { margin-bottom: 28px; }
+.shell + .errs { margin-top: 10px; }
