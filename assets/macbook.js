@@ -103,8 +103,8 @@ async function start() {
   scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
 
   const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 100);
-  camera.position.set(0, 2.35, 6.3);
-  camera.lookAt(0, 0.78, 0);
+  camera.position.set(0, 2.5, 7.6);
+  camera.lookAt(0, 0.5, 0);
 
   const key = new THREE.DirectionalLight(0xffffff, 1.4); key.position.set(3, 5, 4); scene.add(key);
 
