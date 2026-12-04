@@ -94,7 +94,8 @@ if (process.platform === "darwin") app.whenReady().then(() => setTimeout(() => {
   const wait = ms => new Promise(r => setTimeout(r, ms));
   const T = (p, ms, d) => Promise.race([Promise.resolve(p), wait(ms).then(() => d)]).catch(() => "busy");
   const inIso = (wc, code, ms, d) => T(wc.executeJavaScriptInIsolatedWorld(999, [{ code }]), ms, d);
-  const state = new WeakMap();
+  const state = new WeakMap(), shown = new WeakMap(), startup = new WeakSet();
+  const isVis = v => { try { return typeof v.isVisible === "function" ? v.isVisible() : shown.get(v) !== false; } catch (e) { return true; } };
   const S = wc => { let s = state.get(wc); if (!s) state.set(wc, s = { stage: 0, strikes: 0, busy: false, last: 0 }); return s; };
   const frontish = w => {
     if (!w || w.isDestroyed() || !w.isVisible() || w.isMinimized()) return false;
@@ -105,7 +106,7 @@ if (process.platform === "darwin") app.whenReady().then(() => setTimeout(() => {
     const out = [], cb = w.getContentBounds();
     if (w.webContents && !w.webContents.isDestroyed()) out.push({ w, wc: w.webContents });
     const walk = (v, ox, oy, parent) => {
-      if (!v.isVisible()) return;
+      if (!isVis(v)) return;
       const b = v.getBounds(), x = ox + b.x, y = oy + b.y;
       if (v.webContents && b.width >= 8 && b.height >= 8 && x < cb.width && y < cb.height && x + b.width > 0 && y + b.height > 0) out.push({ w, wc: v.webContents, v, parent });
       for (const c of v.children || []) walk(c, x, y, v);
@@ -135,7 +136,7 @@ if (process.platform === "darwin") app.whenReady().then(() => setTimeout(() => {
   };
   const check = async t => {
     const { w, wc } = t, s = S(wc);
-    if (s.busy || wc.isDestroyed() || wc.isCrashed() || wc.isLoading() || (s.stage >= 3 && Date.now() - s.last < 120000)) return;
+    if (startup.has(wc) || s.busy || wc.isDestroyed() || wc.isCrashed() || wc.isLoading() || (s.stage >= 3 && Date.now() - s.last < 120000)) return;
     s.busy = true;
     try {
       const vis = await inIso(wc, "document.visibilityState", 1500, "busy");
@@ -147,15 +148,47 @@ if (process.platform === "darwin") app.whenReady().then(() => setTimeout(() => {
       await remedy(t, s, vis === "hidden");
     } finally { s.busy = false; }
   };
-  const sweep = w => { if (frontish(w)) for (const t of targets(w)) check(t); };
+  const sweep = w => { try { if (frontish(w)) for (const t of targets(w)) check(t).catch(() => {}); } catch (e) {} };
   const soon = new Set();
   const schedule = (w, ms = 1500) => { if (!w || soon.has(w)) return; soon.add(w); setTimeout(() => { soon.delete(w); if (!w.isDestroyed()) sweep(w); }, ms); };
   const has = (x, v) => x === v || (x.children || []).some(c => has(c, v));
   const ownerOf = v => BrowserWindow.getAllWindows().find(w => w.contentView && has(w.contentView, v));
   for (const k of ["setVisible", "addChildView"]) {
     const o = View.prototype[k];
-    View.prototype[k] = function (...a) { const r = o.apply(this, a); if (k === "addChildView" || a[0]) setTimeout(() => schedule(ownerOf(this)), 0); return r; };
+    View.prototype[k] = function (...a) { const r = o.apply(this, a); if (k === "setVisible") shown.set(this, !!a[0]); if (k === "addChildView" || a[0]) setTimeout(() => schedule(ownerOf(this)), 0); return r; };
   }
+  // Arranque de claude.ai: vigilante probado (rAF en el mundo principal; alternar visibilidad → reiniciar renderer).
+  app.on("web-contents-created", (_e, wc) => {
+    let stage = 0;
+    const ownerWin = () => BrowserWindow.getAllWindows().find(w => w.contentView && w.contentView.children.some(v => v.webContents === wc));
+    const probe = () => Promise.race([
+      wc.executeJavaScript("new Promise(r => { requestAnimationFrame(() => r('ok')); setTimeout(() => r('stuck'), 3000); })"),
+      new Promise(r => setTimeout(() => r("busy"), 8000)),
+    ]).catch(() => "busy");
+    const toggle = w => { const v = w.contentView.children.find(c => c.webContents === wc); if (v) { v.setVisible(false); v.setVisible(true); } };
+    wc.on("did-finish-load", () => {
+      if (!/^https:\/\/claude\.ai\//.test(wc.getURL()) || stage >= 3) return;
+      startup.add(wc);
+      let n = 0, oks = 0;
+      const done = () => startup.delete(wc);
+      const tick = async () => {
+        try {
+          if (wc.isDestroyed()) return;
+          if (++n > 40) return done();
+          const w = ownerWin();
+          if (!w || !w.isVisible() || w.isMinimized() || !w.isFocused()) return setTimeout(tick, 2000);
+          const r = await probe();
+          if (r === "ok") { if (++oks < 3) setTimeout(tick, 3000); else done(); return; }
+          oks = 0;
+          if (r === "busy") return setTimeout(tick, 2000);
+          if (stage >= 3) return done();
+          if (stage === 1) { stage = 2; console.warn("[cc-port] vista de claude.ai sin pintar; reiniciando su renderer"); return wc.forcefullyCrashRenderer(); }
+          stage++; console.warn("[cc-port] vista de claude.ai sin pintar; alternando visibilidad"); toggle(w); setTimeout(tick, 1500);
+        } catch (e) { done(); }
+      };
+      setTimeout(tick, stage === 2 ? 1000 : 2000);
+    });
+  });
   app.on("browser-window-focus", (_e, w) => schedule(w, 1200));
   app.whenReady().then(() => setInterval(() => { for (const w of BrowserWindow.getAllWindows()) sweep(w); }, 4000));
 })();
