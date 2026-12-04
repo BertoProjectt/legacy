@@ -136,7 +136,7 @@ code, pre, kbd { font-family: var(--mono); }
 .band > div { border-radius: var(--radius-lg); padding: 40px; }
 .band__ai { background: var(--code-bg); color: var(--code-ink); }
 .band__ai p { color: var(--code-dim); }
-.band__ai a { color: #8ec5ff; }
+.band__ai a:not(.btn) { color: #8ec5ff; }
 .band__edu { background: var(--surface); box-shadow: 0 1px 0 var(--line); }
 .band h3 { font-size: 1.6rem; letter-spacing: -0.02em; margin: 0 0 12px; line-height: 1.15; }
 .band p { margin: 0 0 22px; max-width: 46ch; }
