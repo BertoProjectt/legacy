@@ -26,6 +26,8 @@
   var tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
   tl.from('.hero h1, .hero__sub, .hero__cta', { y: 24, autoAlpha: 0, duration: 0.9, stagger: 0.08 })
     .from('.mac', { y: 30, autoAlpha: 0, duration: 1.1 }, '-=0.6');
+  // Safety net: if the page is busy (slow machine), never leave the headline hidden
+  setTimeout(function () { if (tl.progress() < 1) tl.progress(1); }, 2500);
 
   // Before/after terminal: plays when it scrolls into view
   if (document.querySelector('.shell') && window.ScrollTrigger) {

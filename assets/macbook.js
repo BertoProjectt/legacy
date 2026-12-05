@@ -21,8 +21,24 @@ function hasWebGL() {
 async function start() {
   if (!mount || !hasWebGL()) { mount && mount.classList.add('nogl'); return; }
 
-  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance', preserveDrawingBuffer: params.has('debug') });
-  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  // Layout guard: the box keeps its own size even if an old cached stylesheet is in use,
+  // so the canvas can never push its container taller (and loop).
+  if (getComputedStyle(mount).position === 'static') mount.style.position = 'relative';
+  mount.style.aspectRatio = '1 / 0.86';
+  mount.style.overflow = 'hidden';
+
+  // Let the headline animate first; the 3D starts right after.
+  await new Promise((r) => setTimeout(r, 600));
+
+  let renderer;
+  try {
+    // Refuse software rendering (very slow on old Macs): show the still image instead.
+    renderer = new THREE.WebGLRenderer({ antialias: devicePixelRatio < 2, alpha: true, powerPreference: 'high-performance',
+      failIfMajorPerformanceCaveat: !params.has('debug'), preserveDrawingBuffer: params.has('debug') });
+  } catch (e) { mount.classList.add('nogl'); return; }
+  let dpr = Math.min(devicePixelRatio, 2);
+  renderer.setPixelRatio(dpr);
+  Object.assign(renderer.domElement.style, { position: 'absolute', inset: '0', width: '100%', height: '100%', display: 'block' });
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 1.0;
@@ -119,7 +135,7 @@ async function start() {
   scene.add(shadow);
 
   function resize() {
-    const w = mount.clientWidth, h = mount.clientHeight;
+    const w = mount.clientWidth, h = Math.min(mount.clientHeight, Math.round(w * 0.9));
     if (!w || !h) return;
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
@@ -151,11 +167,22 @@ async function start() {
   let visible = true;
   new IntersectionObserver((e) => { visible = e[0].isIntersecting; }).observe(mount);
 
-  let last = performance.now();
+  // Adaptive quality: if frames are slow, drop the resolution; if still slow, only draw while dragging.
+  let last = performance.now(), slow = 0, frames = 0, lite = false;
   function frame(now) {
     requestAnimationFrame(frame);
-    const dt = Math.min(0.05, (now - last) / 1000); last = now;
-    if (!visible) return;
+    const raw = now - last;
+    const dt = Math.min(0.05, raw / 1000); last = now;
+    if (!visible || document.hidden) return;
+    if (lite && !dragging && Math.abs(vy) < 0.0005) return;
+    if (++frames > 20 && frames < 400) {
+      slow = raw > 40 ? slow + 1 : Math.max(0, slow - 1);
+      if (slow > 25) {
+        if (dpr > 1) { dpr = 1; renderer.setPixelRatio(1); resize(); }
+        else lite = true;
+        slow = 0;
+      }
+    }
     if (!dragging) {
       // inertia, then ease back into the slow auto spin
       vy *= 0.94; vx *= 0.9;
