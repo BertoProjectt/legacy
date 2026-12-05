@@ -90,6 +90,8 @@ Si te ha salvado el Mac, **dale una ⭐ al repo** y compártelo: así lo encuent
 
 [MIT](LICENSE) © 2026 BertoProject.
 
+Modelo 3D del MacBook de la web: del ejemplo "floating-laptop" de [pmndrs/examples](https://github.com/pmndrs/examples) (MIT © Poimandres).
+
 ## Aviso
 
 Sin relación con Anthropic, Spotify, Microsoft ni ningún otro fabricante. Algunos pasos (como cambiar la versión que declara Claude Code) esquivan comprobaciones del fabricante y pueden dejar de funcionar en cualquier momento o chocar con sus condiciones: léelas antes. Todo se usa bajo tu responsabilidad.

@@ -1,0 +1,180 @@
+// Floating 3D MacBook Pro in the hero. Drag to spin it on its own axis; it keeps turning slowly when left alone.
+// Model: mac-draco.glb from the "floating-laptop" example in github.com/pmndrs/examples (MIT © Poimandres).
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const mount = document.getElementById('macbook');
+const params = new URLSearchParams(location.search);
+const fixedRy = params.has('ry') ? parseFloat(params.get('ry')) : null; // for screenshots
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches || fixedRy !== null;
+
+const OPEN = -0.62;      // lid angle (more open than the stock -0.425)
+const AUTO_SPEED = 0.35; // rad/s when idle
+
+function hasWebGL() {
+  const c = document.createElement('canvas');
+  return !!(c.getContext('webgl2') || c.getContext('webgl'));
+}
+
+async function start() {
+  if (!mount || !hasWebGL()) { mount && mount.classList.add('nogl'); return; }
+
+  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance', preserveDrawingBuffer: params.has('debug') });
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.0;
+  mount.appendChild(renderer.domElement);
+
+  const scene = new THREE.Scene();
+  const pmrem = new THREE.PMREMGenerator(renderer);
+  scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+  scene.environmentIntensity = 1.15;
+
+  const camera = new THREE.PerspectiveCamera(28, 1, 0.1, 200);
+  camera.position.set(0, 4.2, 26);
+  camera.lookAt(0, -0.6, 0);
+
+  const key = new THREE.DirectionalLight(0xffffff, 1.2);
+  key.position.set(6, 10, 8);
+  scene.add(key);
+
+  // Load model + screen texture
+  const draco = new DRACOLoader().setDecoderPath('https://www.gstatic.com/draco/versioned/decoders/1.5.7/');
+  const loader = new GLTFLoader().setDRACOLoader(draco);
+  const [gltf, screenTex] = await Promise.all([
+    loader.loadAsync('/assets/models/mac-draco.glb'),
+    new THREE.TextureLoader().loadAsync('/assets/models/screen.jpg')
+  ]);
+  screenTex.colorSpace = THREE.SRGBColorSpace;
+  screenTex.flipY = false;
+  screenTex.anisotropy = renderer.capabilities.getMaxAnisotropy();
+
+  const model = gltf.scene;
+  let screenMesh = null;
+  model.traverse((o) => {
+    if (!o.isMesh || !o.material) return;
+    if (o.material.name === 'screen.001') {
+      o.material = new THREE.MeshBasicMaterial({ map: screenTex, toneMapped: false });
+      screenMesh = o;
+    } else if (o.material.name === 'aluminium') {
+      o.material.metalness = 0.95; o.material.roughness = 0.28; o.material.envMapIntensity = 1.6;
+    }
+  });
+  const hinge = model.getObjectByName('screenflip');
+  if (hinge) hinge.rotation.x = OPEN;
+  model.updateMatrixWorld(true);
+
+  // /_ logo on the back of the lid (where the apple would be)
+  if (hinge && screenMesh) {
+    const geo = screenMesh.geometry; geo.computeBoundingBox();
+    const centreW = screenMesh.localToWorld(geo.boundingBox.getCenter(new THREE.Vector3()));
+    const sizeL = geo.boundingBox.getSize(new THREE.Vector3());
+    const n = new THREE.Vector3().fromBufferAttribute(geo.attributes.normal, 0).transformDirection(screenMesh.matrixWorld);
+    const ray = new THREE.Raycaster(centreW.clone().addScaledVector(n, -20), n.clone());
+    const hit = ray.intersectObjects(model.children, true).find((h) => h.object !== screenMesh);
+    if (hit) {
+      // the /_ mark in black, no background (like the apple on a real Mac)
+      const lc = document.createElement('canvas'); lc.width = lc.height = 320;
+      const lx = lc.getContext('2d'), k = 2;
+      lx.fillStyle = '#111113';
+      lx.beginPath(); lx.moveTo(38 * k, 112 * k); lx.lineTo(55 * k, 112 * k); lx.lineTo(77 * k, 42 * k); lx.lineTo(60 * k, 42 * k); lx.closePath(); lx.fill();
+      lx.beginPath(); lx.roundRect(90 * k, 98 * k, 36 * k, 14 * k, 3); lx.fill();
+      const tex = new THREE.CanvasTexture(lc); tex.colorSpace = THREE.SRGBColorSpace;
+      const s = Math.max(sizeL.x, sizeL.y, sizeL.z) * 0.22;
+      const decal = new THREE.Mesh(new THREE.PlaneGeometry(s, s), new THREE.MeshStandardMaterial({ map: tex, transparent: true, metalness: 0.3, roughness: 0.18, polygonOffset: true, polygonOffsetFactor: -2 }));
+      decal.position.copy(hit.point).addScaledVector(n, -0.004);
+      decal.lookAt(decal.position.clone().addScaledVector(n, -1));
+      hinge.attach(decal);
+    }
+  }
+
+  // Centre the laptop on its own axis so it spins in place
+  const pivot = new THREE.Group();
+  const box = new THREE.Box3().setFromObject(model);
+  const centre = box.getCenter(new THREE.Vector3());
+  model.position.sub(centre);
+  pivot.add(model);
+  // the model already faces +z (towards the camera)
+  const floater = new THREE.Group();
+  floater.add(pivot);
+  scene.add(floater);
+  const size = box.getSize(new THREE.Vector3());
+  const floorY = -size.y / 2 - 2.2;
+
+  // Soft contact shadow that breathes with the float
+  const sc = document.createElement('canvas'); sc.width = sc.height = 256;
+  const sx = sc.getContext('2d');
+  const g = sx.createRadialGradient(128, 128, 8, 128, 128, 128);
+  g.addColorStop(0, 'rgba(0,0,0,.42)'); g.addColorStop(.55, 'rgba(0,0,0,.16)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+  sx.fillStyle = g; sx.fillRect(0, 0, 256, 256);
+  const shadow = new THREE.Mesh(
+    new THREE.PlaneGeometry(size.x * 1.25, size.z * 1.05),
+    new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(sc), transparent: true, depthWrite: false })
+  );
+  shadow.rotation.x = -Math.PI / 2;
+  shadow.position.y = floorY;
+  scene.add(shadow);
+
+  function resize() {
+    const w = mount.clientWidth, h = mount.clientHeight;
+    if (!w || !h) return;
+    renderer.setSize(w, h, false);
+    camera.aspect = w / h;
+    // keep the whole laptop in frame on narrow screens
+    camera.position.z = w / h < 1 ? 30 : 26;
+    camera.updateProjectionMatrix();
+  }
+  resize();
+  new ResizeObserver(resize).observe(mount);
+
+  // Drag to rotate (horizontal spins 360°, vertical tilts a little). Vertical page scroll still works on touch.
+  let ry = fixedRy !== null ? fixedRy : -0.5, rx = 0.08, vy = 0, vx = 0, dragging = false, lastX = 0, lastY = 0, idleAt = 0;
+  const el = renderer.domElement;
+  el.addEventListener('pointerdown', (e) => {
+    dragging = true; lastX = e.clientX; lastY = e.clientY; vy = vx = 0;
+    el.setPointerCapture(e.pointerId); mount.classList.add('grabbing', 'touched');
+  });
+  el.addEventListener('pointermove', (e) => {
+    if (!dragging) return;
+    const dx = e.clientX - lastX, dy = e.clientY - lastY;
+    lastX = e.clientX; lastY = e.clientY;
+    vy = dx * 0.012; vx = dy * 0.006;
+    ry += vy; rx = THREE.MathUtils.clamp(rx + vx, -0.35, 0.45);
+  });
+  const end = () => { dragging = false; idleAt = performance.now(); mount.classList.remove('grabbing'); };
+  el.addEventListener('pointerup', end);
+  el.addEventListener('pointercancel', end);
+
+  let visible = true;
+  new IntersectionObserver((e) => { visible = e[0].isIntersecting; }).observe(mount);
+
+  let last = performance.now();
+  function frame(now) {
+    requestAnimationFrame(frame);
+    const dt = Math.min(0.05, (now - last) / 1000); last = now;
+    if (!visible) return;
+    if (!dragging) {
+      // inertia, then ease back into the slow auto spin
+      vy *= 0.94; vx *= 0.9;
+      ry += vy;
+      rx += (0.08 - rx) * 0.04;
+      if (!reduce && now - idleAt > 1200) ry += AUTO_SPEED * dt * Math.min(1, (now - idleAt - 1200) / 1500);
+    }
+    pivot.rotation.y = ry;
+    pivot.rotation.x = rx;
+    const bob = reduce ? 0 : Math.sin(now / 1100) * 0.35;
+    floater.position.y = bob;
+    const s = 1 - bob * 0.12;
+    shadow.scale.set(s, s, 1);
+    shadow.material.opacity = 0.9 - bob * 0.5;
+    renderer.render(scene, camera);
+  }
+  requestAnimationFrame(frame);
+  if (params.has('debug')) window.__macFrame = (t) => { last = t - 16; visible = true; frame(t); };
+  mount.classList.add('ready');
+}
+
+start().catch(() => mount && mount.classList.add('nogl'));

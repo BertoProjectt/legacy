@@ -4,15 +4,14 @@
 <clipPath id="behind"><polygon points="407,90 1180,90 1180,320 340,320"/></clipPath>
 </defs>
 <style>
-.all{animation:all 2.2s cubic-bezier(.65,0,.35,1) both}
-.sl{transform-box:fill-box;transform-origin:center;animation:sl .6s ease-out both}
-.wd{animation:wd 2.2s cubic-bezier(.65,0,.35,1) both}
-.cu{opacity:0;animation:on 0s linear 2.5s forwards,blink 1.4s steps(1) 2.5s 3}
-@keyframes all{0%,32%{transform:translateX(281px)}100%{transform:translateX(0)}}
-@keyframes sl{0%{opacity:0;transform:scale(.85)}100%{opacity:1;transform:scale(1)}}
-@keyframes wd{0%,32%{transform:translateX(-560px)}100%{transform:translateX(0)}}
-@keyframes on{to{opacity:1}}
-@keyframes blink{0%{opacity:1}50%{opacity:0}}
+.all{animation:all 7s cubic-bezier(.65,0,.35,1) infinite}
+.sl{transform-box:fill-box;transform-origin:center;animation:sl 7s ease-out infinite}
+.wd{animation:wd 7s cubic-bezier(.65,0,.35,1) infinite}
+.cu{opacity:0;animation:cu 7s steps(1,end) infinite}
+@keyframes all{0%,10%{transform:translateX(281px);opacity:1}31.4%{transform:translateX(0)}92%{transform:translateX(0);opacity:1}100%{transform:translateX(0);opacity:0}}
+@keyframes sl{0%{opacity:0;transform:scale(.85)}8.6%,100%{opacity:1;transform:scale(1)}}
+@keyframes wd{0%,10%{transform:translateX(-560px)}31.4%,100%{transform:translateX(0)}}
+@keyframes cu{0%{opacity:0}35.7%{opacity:1}45.7%{opacity:0}55.7%{opacity:1}65.7%{opacity:0}75.7%{opacity:1}100%{opacity:1}}
 @media (prefers-reduced-motion:reduce){.all,.sl,.wd{animation:none}.cu{animation:none;opacity:1}}
 </style>
 <rect width="1280" height="400" rx="28" fill="url(#bg)"/>

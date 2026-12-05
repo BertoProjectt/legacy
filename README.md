@@ -93,6 +93,8 @@ If this saved your old Mac, **⭐ star the repo** and share it — that's how ot
 
 [MIT](LICENSE) © 2026 BertoProject.
 
+3D MacBook model on the website: from the "floating-laptop" example in [pmndrs/examples](https://github.com/pmndrs/examples) (MIT © Poimandres).
+
 ## Disclaimer
 
 Not affiliated with Anthropic, Spotify, Microsoft or any other vendor. Some steps (such as changing Claude Code's reported version) work around vendor checks and may stop working at any time or conflict with their terms; read them before using. You run everything at your own risk.
