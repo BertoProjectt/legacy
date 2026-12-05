@@ -175,9 +175,10 @@ async function start() {
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
     // keep the whole laptop in frame on narrow screens
-    camera.position.z = w / h < 1 ? 30 : 26;
-    // on wide layouts nudge the laptop left so it lines up with the text column, centred on phones
-    floater.position.x = window.innerWidth > 980 ? -0.9 : 0;
+    const wide = window.innerWidth > 980;
+    camera.position.z = w / h < 1 ? 27 : (wide ? 21.5 : 23);
+    // on wide layouts the laptop sits well to the left of its box; centred on phones and tablets
+    floater.position.x = wide ? -1.6 : 0;
     shadow.position.x = floater.position.x;
     camera.updateProjectionMatrix();
   }

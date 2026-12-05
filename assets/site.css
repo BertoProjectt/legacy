@@ -198,5 +198,6 @@ code, pre, kbd { font-family: var(--mono); }
 .mac canvas { position: absolute; inset: 0; display: block; width: 100% !important; height: 100% !important; opacity: 0; transition: opacity .8s var(--ease); touch-action: pan-y; }
 .mac.ready canvas { opacity: 1; }
 .mac.nogl { background: url(/assets/models/poster.jpg) center / contain no-repeat; cursor: default; }
-.mac.ready .mac.touched @media (max-width: 980px) { .mac { max-width: 520px; margin-inline: auto; } }
+.mac.ready .mac.touched @media (min-width: 981px) { .mac { width: 116%; margin-left: -16%; } }
+@media (max-width: 980px) { .mac { max-width: 520px; margin-inline: auto; } }
 .shell + .errs { margin-top: 24px; }
