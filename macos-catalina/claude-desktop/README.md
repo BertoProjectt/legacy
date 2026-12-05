@@ -145,7 +145,7 @@ security delete-identity -c "Claude Port Local Signing"   # opcional
 3. Se extrajo `app.asar` y se ejecutó sobre Electron 32 sin cambios: fallaba por sintaxis moderna → transpilado con esbuild-wasm (el esbuild nativo tampoco arranca en Catalina). 771 archivos sin errores.
 4. Arrancó la pantalla de inicio de sesión. Faltaban APIs (`app.configureWebAuthn`, `registerPreloadScript`, `executeInMainWorld`, `URL.parse`…): se rellenaron en los shims.
 5. Se montó el bundle completo (Helpers, `chrome-native-host`, etc.) y se instaló en `/Applications`.
-6. Pestaña Code: el binario nativo de Claude Code 2.1.330 necesitaba solo **37 símbolos** que Catalina no tiene → tres dylibs puente compiladas con clang 12 + `install_name_tool`. Arrancó y respondió consultas reales.
+6. Pestaña Code: el binario nativo de Claude Code 2.1.330 necesitaba solo **37 símbolos** que Catalina no tiene (la 2.1.337, 5 más; ya están en `compat/cxx.cpp`: vuelve a ejecutar `build.sh` para recompilar las dylibs) → tres dylibs puente compiladas con clang 12 + `install_name_tool`. Arrancó y respondió consultas reales.
 7. Navegador interno: `net.WebSocket` no existe en Electron 32 → se fuerza la ruta `ws`.
 8. Icono: el nuevo (Liquid Glass) viene ya renderizado en `Assets.car`; un programa Objective-C (`icon/ext.m`) lo extrae a `.icns`.
 9. `claude-swift` se reescribió en JS (`shims/claude-swift.js`) con un helper nativo compilado para 10.15 (`compat/cuhelper.m`) para capturas, ventanas y apps.

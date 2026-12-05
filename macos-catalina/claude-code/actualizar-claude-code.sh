@@ -4,7 +4,7 @@
 #
 # What it does / Qué hace:
 #   1. Builds three small "bridge" dylibs that re-export the system libc++, libSystem and ICU
-#      and add the 37 symbols Catalina lacks (sources in ../claude-desktop/compat).
+#      and add the symbols Catalina lacks (42 as of Claude Code 2.1.337) (sources in ../claude-desktop/compat).
 #   2. Downloads the official native binary from npm (@anthropic-ai/claude-code-darwin-x64).
 #   3. Points the binary at the bridge dylibs (install_name_tool) and signs it ad-hoc.
 #   4. Installs it as ~/.local/bin/claude and turns auto-updates off.

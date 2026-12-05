@@ -32,7 +32,7 @@ permalink: /es/
     "@type": "FAQPage",
     "mainEntity": [
       {"@type": "Question", "name": "¿Se puede usar Claude Code con Claude Opus 5.5 en macOS 10.15 Catalina?",
-       "acceptedAnswer": {"@type": "Answer", "text": "Sí. Con la última CLI en JavaScript puro (2.1.112) con la versión parcheada a 2.1.280, o con el Claude Code nativo actual (2.1.330) a través de dylibs puente que añaden los 37 símbolos que le faltan a Catalina."}},
+       "acceptedAnswer": {"@type": "Answer", "text": "Sí. Instala la 2.1.112 (la última en JavaScript puro) y deja que se actualice sola al Claude Code nativo actual (2.1.337) con dylibs puente que añaden los símbolos que le faltan a Catalina. Plan B: parchear la 2.1.112 para que diga 2.1.280."}},
       {"@type": "Question", "name": "¿Cuál es la última versión de Spotify para macOS Catalina?",
        "acceptedAnswer": {"@type": "Answer", "text": "Spotify 1.2.37.701. La 1.2.38.720 y posteriores piden macOS 11, y la actual 1.3.x pide macOS 13."}},
       {"@type": "Question", "name": "¿Cuál es la última versión de VS Code para macOS 10.15?",
@@ -154,7 +154,7 @@ claude --model claude-opus-4-6</code></pre>
           </div>
           <div class="fix">
             <p class="cmd">claude --version</p>
-            <p class="okline">2.1.330 (Claude Code)</p>
+            <p class="okline">2.1.337 (Claude Code)</p>
             <div class="gap"></div>
             <p class="cmd">PlistBuddy -c 'Print LSMinimumSystemVersion' Spotify.app/…/Info.plist</p>
             <p class="okline">10.15.0</p>

@@ -39,7 +39,7 @@ then read and run macos-catalina/claude-code/actualizar-claude-code.sh.
 Check that `claude --version` works and that auto-updates stay off.
 ```
 
-[`actualizar-claude-code.sh`](macos-catalina/claude-code/actualizar-claude-code.sh) builds three small libraries that add the 37 symbols Catalina is missing, downloads Anthropic's **official** binary from npm, links it against them and installs it as `~/.local/bin/claude`. In a new terminal:
+[`actualizar-claude-code.sh`](macos-catalina/claude-code/actualizar-claude-code.sh) builds three small libraries that add the symbols Catalina is missing (42 as of 2.1.337), downloads Anthropic's **official** binary from npm, links it against them and installs it as `~/.local/bin/claude`. In a new terminal:
 
 ```bash
 claude --model claude-opus-5-5

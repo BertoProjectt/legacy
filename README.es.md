@@ -38,7 +38,7 @@ y después lee y ejecuta macos-catalina/claude-code/actualizar-claude-code.sh.
 Comprueba que `claude --version` funciona y que las actualizaciones automáticas quedan desactivadas.
 ```
 
-[`actualizar-claude-code.sh`](macos-catalina/claude-code/actualizar-claude-code.sh) compila tres librerías pequeñas que añaden los 37 símbolos que le faltan a Catalina, descarga el binario **oficial** de Anthropic desde npm, lo enlaza a ellas y lo instala en `~/.local/bin/claude`. En una terminal nueva:
+[`actualizar-claude-code.sh`](macos-catalina/claude-code/actualizar-claude-code.sh) compila tres librerías pequeñas que añaden los símbolos que le faltan a Catalina (42 con la 2.1.337), descarga el binario **oficial** de Anthropic desde npm, lo enlaza a ellas y lo instala en `~/.local/bin/claude`. En una terminal nueva:
 
 ```bash
 claude --model claude-opus-5-5

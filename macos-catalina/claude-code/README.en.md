@@ -11,14 +11,14 @@
 | Source | Official Anthropic npm package (2.1.112) and the official native binary from npm, relinked to the bridge dylibs on your Mac |
 | Security | The relinked binary loses Anthropic's signature and is signed ad-hoc locally. The version patch may stop working without notice. |
 | System | macOS 10.15.7 Catalina, Intel x86_64 |
-| Version that works | CLI `@anthropic-ai/claude-code@2.1.112` (pure JS) with its version patched to `2.1.280` · or the **current native Claude Code (2.1.330)** with bridge dylibs |
+| Version that works | **Native Claude Code 2.1.337** (latest, 5 December 2026) with bridge dylibs via [`actualizar-claude-code.sh`](actualizar-claude-code.sh) · plan B: CLI `@anthropic-ai/claude-code@2.1.112` (pure JS) with its version patched to `2.1.280` |
 | Editor | VS Code 1.94.2 / 1.97.2 + Claude Code extension **1.0.31** → see [`../vscode`](../vscode/README.en.md) |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |
 
 ## Quick route (recommended): let Claude Code update itself
 
 1. **Install 2.1.112** (`npm install -g @anthropic-ai/claude-code@2.1.112`). It runs as-is on Catalina and already works with older models such as **Opus 4.6** (`claude --model claude-opus-4-6`). Not Opus 5.5 yet: the server requires 2.1.280 or later.
-2. **Ask it to update itself** with [`actualizar-claude-code.sh`](actualizar-claude-code.sh): it builds the three bridge dylibs, downloads the **official** native binary from npm (`@anthropic-ai/claude-code-darwin-x64`), links it against them, signs it ad-hoc and installs `~/.local/bin/claude`. It's the real latest version, not a changed version number, and it doesn't need Claude Desktop. Details in [step 5](#5-current-native-claude-code-with-bridge-dylibs).
+2. **Ask it to update itself** with [`actualizar-claude-code.sh`](actualizar-claude-code.sh): it builds the three bridge dylibs, downloads the **official** native binary from npm (`@anthropic-ai/claude-code-darwin-x64`), links it against them, signs it ad-hoc and installs `~/.local/bin/claude`. It's the real latest version, not a changed version number, and it doesn't need Claude Desktop. Tested with **2.1.337** answering with Opus 5.5 on 5 December 2026. Details in [step 5](#5-current-native-claude-code-with-bridge-dylibs).
 3. **Ask it to install anything** following [AGENTS.md](../../AGENTS.md).
 
 Steps 1–4 below are **plan B**, the first route we used: 2.1.112 with its version number changed to 2.1.280.
@@ -154,7 +154,7 @@ It puts the dylibs in `~/.local/share/claude-legacy/lib/`, the binary in `~/.loc
 
 The **Code** tab of the [Claude Desktop port](../claude-desktop/README.en.md) downloads the current official Claude Code to `~/Library/Application Support/Claude/claude-code/<version>/<hash>/claude.app` — a macOS 13 binary that dies with `dyld: Symbol not found` on Catalina. How it runs anyway:
 
-1. **Bridge dylibs** ([`../claude-desktop/compat/`](../claude-desktop/compat)), built by `build.sh` into `/Applications/Claude.app/Contents/Frameworks/cc-compat/`. Each **re-exports** the system library and adds only what's missing (**37 symbols** in total):
+1. **Bridge dylibs** ([`../claude-desktop/compat/`](../claude-desktop/compat)), built by `build.sh` into `/Applications/Claude.app/Contents/Frameworks/cc-compat/`. Each **re-exports** the system library and adds only what's missing (37 symbols for 2.1.330; 2.1.337 asked for 5 more: the vtable and VTT of `basic_ostringstream<char>` and the atomic waits `__libcpp_atomic_wait`, `__libcpp_atomic_monitor` and `__cxx_atomic_notify_all`):
    - `libcxxCompat.dylib` → `/usr/lib/libc++.1.dylib` + `std::basic_stringbuf` / `basic_stringstream` instantiations.
    - `libSystemCompat.dylib` → `/usr/lib/libSystem.B.dylib` + `__ulock_wait2`, `posix_spawn_file_actions_addfchdir`, `preadv`/`pwritev` (and `2` variants).
    - `libicuCompat.dylib` → `/usr/lib/libicucore.A.dylib` + newer ICU functions (`ucal_getHostTimeZone`, `ulistfmt_openForType`, `unumrf_*`, `udtitvfmt_formatCalendarToResult`, `uplrules_selectForRange`…).
