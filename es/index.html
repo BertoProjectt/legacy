@@ -19,8 +19,7 @@ permalink: /es/
   <link rel="preconnect" href="https://unpkg.com" crossorigin>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
-  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
-  <script type="module" src="/assets/macbook.js"></script>
+  <link rel="preload" as="image" href="/assets/video/macbook.jpg" fetchpriority="high">
   <link rel="icon" type="image/png" href="/assets/icon-512.png">
   <link rel="apple-touch-icon" href="/assets/icon-512.png">
   <link rel="stylesheet" href="/assets/site.css">
@@ -70,7 +69,7 @@ permalink: /es/
           <a class="btn btn--ghost" href="https://github.com/BertoProyect/legacy">Estrella en GitHub</a>
         </div>
       </div>
-      <div id="macbook" class="mac" role="img" aria-label="Laptop 3D girando con las apps de las guías"></div>
+      <div class="mac"><video class="mac__v" autoplay muted loop playsinline preload="auto" poster="/assets/video/macbook.jpg" width="832" height="512" aria-label="MacBook Pro flotando con el logo /legacy_ y las apps de las guías"><source src="/assets/video/macbook.webm" type="video/webm"><source src="/assets/video/macbook.mp4" type="video/mp4"></video></div>
     </section>
 
     <section class="sec" id="apps">

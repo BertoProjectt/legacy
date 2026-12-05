@@ -2,6 +2,15 @@
 // plus a light reveal for the lists. Everything collapses to the final state with reduced motion.
 (function () {
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Hero video: still frame with reduced motion; pause while off screen
+  var vid = document.querySelector('.mac__v');
+  if (vid) {
+    if (reduce) { vid.removeAttribute('autoplay'); vid.pause(); }
+    else if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (e) { if (e[0].isIntersecting) { var p = vid.play(); if (p && p.catch) p.catch(function () {}); } else { vid.pause(); } }).observe(vid);
+    }
+  }
   var hasGsap = typeof window.gsap !== 'undefined';
   var fix = document.querySelector('.shell .fix');
   var strike = document.querySelector('.shell .strike');

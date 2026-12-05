@@ -192,9 +192,10 @@ code, pre, kbd { font-family: var(--mono); }
 .btn--light { background: #f5f5f7; color: #1d1d1f; }
 .btn--light:hover { background: #ffffff; }
 
-/* 3D laptop in the hero */
-.mac { position: relative; width: 100%; aspect-ratio: 1 / 0.8; }
-.mac canvas { display: block; width: 100% !important; height: 100% !important; opacity: 0; transition: opacity .8s var(--ease); }
-.mac.ready canvas { opacity: 1; }
-.mac.nogl { background: url(/assets/icon.svg) center / 42% no-repeat; }
+/* AI-generated MacBook loop in the hero */
+.mac { width: 100%; }
+.mac__v { display: block; width: 100%; height: auto; aspect-ratio: 832 / 512; background: var(--bg) url(/assets/video/macbook.jpg) center / cover no-repeat;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent), linear-gradient(to bottom, transparent, #000 7%, #000 93%, transparent);
+  -webkit-mask-composite: source-in; mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent), linear-gradient(to bottom, transparent, #000 7%, #000 93%, transparent); mask-composite: intersect; }
+@media (max-width: 980px) { .mac { max-width: 560px; margin-inline: auto; } }
 .shell + .errs { margin-top: 24px; }
