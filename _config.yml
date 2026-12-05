@@ -58,6 +58,7 @@ defaults:
   - scope:
       path: "macos-catalina/README.md"
     values:
+      title: "macOS Catalina: apps modernas sin actualizar"
       lang: es
       locale: es_ES
       description: "Apps modernas en macOS 10.15 Catalina sin actualizar: qué versiones funcionan, las técnicas que se repiten y todas las guías probadas para Mac Intel antiguos."
@@ -76,6 +77,7 @@ defaults:
   - scope:
       path: "macos-catalina/claude-desktop/README.en.md"
     values:
+      title: "Claude Desktop on macOS Catalina (Electron 32 port)"
       lang: en
       locale: en_US
       description: "Run the official Claude Desktop app on macOS Catalina: rebuilt on Electron 32 with internal browser, Code tab, notifications and computer use."
@@ -88,6 +90,7 @@ defaults:
   - scope:
       path: "macos-catalina/vscode/README.en.md"
     values:
+      title: "Last VS Code for macOS Catalina, with Claude Code"
       lang: en
       locale: en_US
       description: "Last VS Code version for macOS 10.15 Catalina (1.94.2 / 1.97.2 Intel), fix 'requires macOS 12.0' and keep the Claude Code extension working."
@@ -100,6 +103,7 @@ defaults:
   - scope:
       path: "macos-catalina/spotify/README.en.md"
     values:
+      title: "Spotify on macOS Catalina: last version 1.2.37.701"
       lang: en
       locale: en_US
       description: "Last Spotify version for macOS Catalina is 1.2.37.701. Install it signed by Spotify, with the new icon, updates blocked and Alexa support."
@@ -124,6 +128,7 @@ defaults:
   - scope:
       path: "macos-catalina/subtitulos-vosk/README.en.md"
     values:
+      title: "Offline subtitles on macOS Catalina with Vosk"
       lang: en
       locale: en_US
       description: "Offline automatic subtitles (.srt) on macOS Catalina with Vosk when Whisper won't install on an Intel Mac. Script and models included."
@@ -148,18 +153,21 @@ defaults:
   - scope:
       path: "macos-catalina/control-desde-movil/README.en.md"
     values:
+      title: "Control a Catalina Mac from your phone"
       lang: en
       locale: en_US
       description: "Control a Mac with macOS Catalina from your phone with Claude Remote Control, and why it won't show in Devices without a Secure Enclave."
   - scope:
       path: "macos-catalina/control-desde-movil/README.md"
     values:
+      title: "Controlar un Mac con Catalina desde el móvil"
       lang: es
       locale: es_ES
       description: "Controla un Mac con macOS Catalina desde el móvil con Claude Remote Control, y por qué no sale en Dispositivos sin Secure Enclave."
   - scope:
       path: "macos-catalina/skills-claude-code/README.en.md"
     values:
+      title: "Claude Code skills pack on macOS Catalina"
       lang: en
       locale: en_US
       description: "Install a Claude Code skills pack built on Windows on macOS: fix backslash file names and verify every SKILL.md. 53 skills tested."
@@ -172,6 +180,7 @@ defaults:
   - scope:
       path: "macos-catalina/displaylink/README.en.md"
     values:
+      title: "DisplayLink on macOS Catalina: refresh rate and lag"
       lang: en
       locale: en_US
       description: "DisplayLink USB monitor on macOS Catalina: check the real refresh rate and reduce cursor lag and stutter on an old Intel Mac."
@@ -248,6 +257,7 @@ defaults:
   - scope:
       path: "AGENTS.md"
     values:
+      title: "AGENTS.md: instructions for AI agents"
       description: "Instructions for AI coding agents (Claude Code, Codex, Cursor) that install modern apps on old systems: layout, rules and the five-step method."
 
 exclude:
