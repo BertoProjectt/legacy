@@ -65,7 +65,7 @@ async function start() {
 
   const camera = new THREE.PerspectiveCamera(28, 1, 0.1, 200);
   camera.position.set(0, 4.2, 26);
-  camera.lookAt(0, -0.6, 0);
+  camera.lookAt(0, -1.1, 0);
 
   const key = new THREE.DirectionalLight(0xffffff, 1.2);
   key.position.set(6, 10, 8);
@@ -175,11 +175,13 @@ async function start() {
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
     // keep the whole laptop in frame on narrow screens
-    const wide = window.innerWidth > 980;
-    camera.position.z = w / h < 1 ? 27 : (wide ? 21.5 : 23);
-    // on wide layouts the laptop sits well to the left of its box; centred on phones and tablets
-    floater.position.x = wide ? -1.6 : 0;
-    shadow.position.x = floater.position.x;
+    // Fit the camera so the laptop never gets clipped at any angle: the spinning footprint
+    // (half-diagonal R) must fit the width, the laptop plus float the height.
+    const tanH = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+    const R = 0.5 * Math.hypot(size.x, size.z) * 1.04;
+    const zW = R / (tanH * camera.aspect);
+    const zH = (Math.max(size.y, size.z * 0.75) * 0.5 + 1.6) / tanH;
+    camera.position.z = Math.max(zW, zH) + R * 0.35;
     camera.updateProjectionMatrix();
   }
   resize();
