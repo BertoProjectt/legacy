@@ -4,12 +4,16 @@
 
 > **Status: ✅ works.** The official Claude app for Mac — internal browser, Code tab, notifications, computer use and the menu-bar usage meter — rebuilt to run on macOS 10.15 Catalina **without upgrading macOS**.
 
-| | |
+| Fact sheet | |
 |---|---|
+| Status | ✅ Works |
+| Difficulty | Rebuild · Electron 32 + polyfills |
+| Source | Official app you download yourself; rebuilt on your Mac. Not redistributed. |
+| Security | Electron 32 no longer gets security patches. Local ad-hoc signature. Use it with trusted accounts and sites. |
 | Official app | Requires macOS 13 (Electron 45 + Swift addon `@ant/claude-swift`) |
 | Port | Same app code on **Electron 32.3.3** (the last that runs on 10.15) |
-| Tested | Claude Desktop 6.28899.6 · native Claude Code 2.1.330 in the Code tab |
 | Code | This folder: `setup.sh`, `build.sh`, `update.sh`, `inject.js`, `shims/`, `compat/`, `icon/`, `signing/`, `tools/` |
+| Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |
 
 ## What the port does
 

@@ -6,6 +6,16 @@ This repository documents how to run **modern apps on old operating systems with
 
 > Respond to the user in their language. The docs are in Spanish (`README.md` in each app folder) with an English copy (`README.en.md`). The root `README.md` is English and `README.es.md` is Spanish.
 
+## Start here (bootstrap: Claude Code first)
+
+The intended flow for a user on an old Mac is:
+
+1. They install a Claude Code that runs on their system. On macOS 10.15 that is `@anthropic-ai/claude-code@2.1.112` (pure JS). It works with older models such as `claude-opus-4-6`; the server rejects newer models below 2.1.280 (`claude_code_version_too_old`).
+2. **You (the agent) upgrade yourself**: read [`macos-catalina/claude-code/actualizar-claude-code.sh`](macos-catalina/claude-code/actualizar-claude-code.sh), explain in one line what it does, and run it. It builds the bridge dylibs from `macos-catalina/claude-desktop/compat/`, downloads the official native binary from npm (`@anthropic-ai/claude-code-darwin-x64`), relinks it with `install_name_tool`, signs it ad-hoc and installs `~/.local/bin/claude`. Then check `~/.local/bin/claude --version` and tell the user to open a new terminal and run `claude --model claude-opus-5-5`. If it fails, fall back to the version patch described in `macos-catalina/claude-code/README.en.md` (plan B).
+3. Then install whatever the user asks for, following the rules below and the matching guide.
+
+Never run `claude update` or the official `install.sh` on Catalina: they fetch a binary that is not relinked and crashes with `dyld: Symbol not found`.
+
 ## Layout
 
 ```
@@ -32,6 +42,7 @@ CONTRIBUTING.md                   app template and rules
 
 ## Rules when editing this repository
 
+- Every guide starts with a **fact sheet** table right under the status line: status (✅ works / ⚠️ partial / ❌ did not work / 📚 reference), difficulty (easy / medium / rebuild, and whether it needs ad-hoc signing or bridge dylibs), source (official binary, old official release, local rebuild or third party), security implications, and "tested on" (machine, OS version, month and year). Never redistribute binaries: scripts download from official sources and make the changes on the user's machine.
 - One app = one folder, using the template in [CONTRIBUTING.md](CONTRIBUTING.md). Update both `README.md` (ES) and `README.en.md` (EN), plus the app tables in the system README and in the root READMEs.
 - Document **everything**: failed attempts, exact error messages (they are what people search for), versions, URLs, and the exact commands. Do not invent results; mark untested steps as untested.
 - **No personal data**: replace usernames, hostnames, emails and device names with `$HOME`, `TU_USUARIO`, `Mi MacBook`, etc.

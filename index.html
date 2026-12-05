@@ -67,13 +67,38 @@ permalink: /
         <h1>Your old computer can still run today's apps.</h1>
         <p class="hero__sub">Claude Code with Opus 5.5, Claude Desktop, Spotify and VS Code on systems that no longer get updates. Every command included.</p>
         <div class="hero__cta">
-          <a class="btn btn--primary" href="#apps">Find your app<span class="btn__ico"><i class="ph-light ph-arrow-down" aria-hidden="true"></i></span></a>
+          <a class="btn btn--primary" href="#start">Start here<span class="btn__ico"><i class="ph-light ph-arrow-down" aria-hidden="true"></i></span></a>
           <a class="btn btn--ghost" href="https://github.com/BertoProyect/legacy">Star on GitHub</a>
         </div>
       </div>
       <div id="macbook" class="mac" role="img" aria-label="3D MacBook Pro showing the /legacy_ logo and the apps from these guides."></div>
     </section>
 
+    <section class="sec" id="start">
+      <div class="wrap">
+        <h2>Start here: Claude Code first.</h2>
+        <p class="sec__lead">Install a Claude Code version that runs on your computer, let it update itself to the latest one, then ask it for anything. It follows this repo's method for you.</p>
+        <ol class="start">
+          <li>
+            <h3>Install Claude Code</h3>
+            <p>2.1.112 is the last release that runs as-is on Catalina. Models like Opus 4.6 already work with it. You need Node.js 18 or later.</p>
+            <pre class="cmd"><code>npm install -g @anthropic-ai/claude-code@2.1.112
+claude --model claude-opus-4-6</code></pre>
+          </li>
+          <li>
+            <h3>Let it update itself</h3>
+            <p>Paste this. It builds three bridge libraries, downloads the latest official Claude Code and gets it ready for Opus 5.5.</p>
+            <pre class="cmd"><code>Clone github.com/BertoProyect/legacy, read AGENTS.md and run macos-catalina/claude-code/actualizar-claude-code.sh. Check that claude --version works.</code></pre>
+          </li>
+          <li>
+            <h3>Ask for anything</h3>
+            <p>In a new terminal, <code>claude --model claude-opus-5-5</code>. It finds the version that works, checks the signature and blocks updates.</p>
+            <pre class="cmd"><code>Install Spotify on this Mac without upgrading macOS, following legacy's AGENTS.md.</code></pre>
+          </li>
+        </ol>
+        <p class="start__more"><a href="/macos-catalina/claude-code/README.en.html">Full Claude Code guide</a> · <a href="/AGENTS.html">What the agent does (AGENTS.md)</a></p>
+      </div>
+    </section>
     <section class="sec" id="apps">
       <div class="wrap">
         <h2>Tested on a 2013 MacBook Pro.</h2>

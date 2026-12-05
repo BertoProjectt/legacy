@@ -19,11 +19,48 @@ Tested on a late-2013 **MacBook Pro (MacBookPro11,1, Intel, no T2 / no Secure En
 
 > **Made on that same Mac.** Every guide, script, the Claude Desktop port and the [website](https://legacy.bertoproject.com) were built on this 2013 MacBook Pro running Catalina, using the Claude Code and Claude Desktop the guides describe.
 
+## Start here: Claude Code first
+
+The easiest way to use this repo is to let Claude Code do it for you.
+
+**1. Install a Claude Code version that runs on your system.** On Catalina that's 2.1.112, the last pure-JavaScript release. Models like **Opus 4.6** already work with it; Opus 5.5 doesn't yet, because the server requires 2.1.280 or later. You need Node.js 18 or later.
+
+```bash
+npm install -g @anthropic-ai/claude-code@2.1.112
+export DISABLE_AUTOUPDATER=1
+claude --model claude-opus-4-6
+```
+
+**2. Ask it to update itself.** Paste this into Claude Code:
+
+```text
+Clone https://github.com/BertoProyect/legacy, read AGENTS.md and macos-catalina/claude-code/README.en.md,
+then read and run macos-catalina/claude-code/actualizar-claude-code.sh.
+Check that `claude --version` works and that auto-updates stay off.
+```
+
+[`actualizar-claude-code.sh`](macos-catalina/claude-code/actualizar-claude-code.sh) builds three small libraries that add the 37 symbols Catalina is missing, downloads Anthropic's **official** binary from npm, links it against them and installs it as `~/.local/bin/claude`. In a new terminal:
+
+```bash
+claude --model claude-opus-5-5
+```
+
+If anything fails, plan B in the [Claude Code guide](macos-catalina/claude-code/README.en.md) is to change 2.1.112's version number to 2.1.280.
+
+**3. Ask for anything.** For example:
+
+```text
+Install <app> on this Mac without upgrading macOS, following the legacy repo's AGENTS.md:
+find the latest version that works, check its signature, block updates and document what you do.
+```
+
+> **What gets downloaded and what doesn't.** This repo doesn't redistribute any software. The scripts download from official sources (Anthropic's npm packages, Spotify's CDN as saved by the Internet Archive, Microsoft's downloads…) and make the changes on your Mac. Every guide has a **fact sheet** with its status, difficulty, where each piece comes from, the risk and when it was tested.
+
 ## Quick answers
 
 | I want… | On macOS 10.15 Catalina | Guide |
 |---|---|---|
-| **Claude Code** with **Opus 5.5** | CLI 2.1.112 patched to report 2.1.280, or the current native 2.1.330 with bridge dylibs | [claude-code](macos-catalina/claude-code/README.en.md) |
+| **Claude Code** with **Opus 5.5** | Install 2.1.112 and let it update itself to the current native build with bridge dylibs ([`actualizar-claude-code.sh`](macos-catalina/claude-code/actualizar-claude-code.sh)); plan B: 2.1.112 patched to report 2.1.280 | [claude-code](macos-catalina/claude-code/README.en.md) |
 | The official **Claude Desktop** app | Rebuilt on **Electron 32.3.3** with shims and bridge dylibs | [claude-desktop](macos-catalina/claude-desktop/README.en.md) |
 | **VS Code** + Claude Code extension | VS Code **1.94.2** / 1.97.2 (Intel) + extension **1.0.31** | [vscode](macos-catalina/vscode/README.en.md) |
 | **Spotify** | **1.2.37.701** (last version for 10.15) + new icon + updates blocked; Alexa via Spotify Connect | [spotify](macos-catalina/spotify/README.en.md) |

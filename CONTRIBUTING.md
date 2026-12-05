@@ -18,12 +18,16 @@ Reglas: nada de actualizar el sistema como "solución", nada de saltarse control
 
 > **Estado: ✅ funciona / ⚠️ parcial / ❌ no se pudo.** Una frase con el resultado.
 
-| | |
+| Ficha | |
 |---|---|
+| Estado | ✅ Funciona / ⚠️ Parcial / ❌ No funcionó / 📚 Referencia |
+| Dificultad | Fácil / Media / Reconstrucción (y si hace falta firma ad-hoc o dylibs puente) |
+| Origen | Binario oficial / versión antigua oficial / reconstrucción propia / terceros |
+| Seguridad | Qué riesgo tiene usarlo (sin parches, firma ad-hoc, puede bloquearse…) |
 | Versión que funciona | |
 | No funciona | |
-| Fuente | |
 | Scripts | |
+| Probado en | Modelo · sistema y versión · mes y año |
 
 ## El problema
 Mensajes de error exactos (en bloque de código).

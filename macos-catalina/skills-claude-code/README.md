@@ -4,6 +4,14 @@
 
 > **Estado: ✅ funciona.** 53 skills de diseño web instaladas de forma global en `~/.claude/skills/`, a partir de un paquete preparado en Windows.
 
+| Ficha | |
+|---|---|
+| Estado | ✅ Funciona |
+| Dificultad | Fácil |
+| Origen | Paquete de skills de terceros (texto, sin binarios) |
+| Seguridad | Lee cada SKILL.md antes de usarlo: las skills le dan instrucciones a Claude. |
+| Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
+
 ## El problema
 
 El paquete (`Paquete-skills-diseno-web`) venía de Windows: en vez de carpetas traía **archivos planos con barras invertidas en el nombre**, por ejemplo un archivo llamado literalmente `skills\agent-browser\SKILL.md`, además de `INSTALAR.cmd` (script de Windows), `TODAS-LAS-SKILLS-diseno-web.md` y `skill.md`. En macOS eso no se ve como carpetas, así que Claude Code no encontraba las skills.

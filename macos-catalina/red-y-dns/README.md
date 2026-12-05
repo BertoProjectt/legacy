@@ -4,6 +4,14 @@
 
 Problemas de red que aparecieron al usar apps modernas en Catalina y cómo se resolvieron.
 
+| Ficha | |
+|---|---|
+| Estado | 📚 Referencia |
+| Dificultad | Fácil |
+| Origen | Ajustes del propio macOS |
+| Seguridad | Bajo: cambios de red reversibles. |
+| Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
+
 ## 1. Webs que no cargan por el DNS del operador
 
 **Síntoma:** en el navegador interno de [Claude Desktop](../claude-desktop) `example.com` abría `chrome-error`, aunque otras webs (Wikipedia, DuckDuckGo) iban bien.

@@ -4,13 +4,18 @@
 
 > **Estado: ✅ funciona sin parches.** `uv` instala un Python moderno en Catalina, y con él **graphify** (grafo de código para que Claude Code gaste menos tokens), montado a nivel global y automático.
 
-| | |
+| Ficha | |
 |---|---|
+| Estado | ✅ Funciona |
+| Dificultad | Fácil |
+| Origen | uv oficial (Astral) y paquetes de PyPI |
+| Seguridad | Bajo: nada se parchea. |
 | Python del sistema | 3.8.2 (`/Library/Developer/CommandLineTools/usr/bin/python3`), pip 19.2.3, LibreSSL 2.8.3, sin TLS 1.3 |
 | uv | 0.13.10 (`x86_64-apple-darwin`) en `~/.local/bin` |
 | Python nuevo | 3.12 de `uv python install` (OpenSSL moderno) |
 | graphify | paquete **`graphifyy`** (con dos `y`), versión 0.9.124, en `~/.local/bin/graphify` y `graphify-mcp` |
 | Archivos | [`auto.sh`](auto.sh), [`sync.sh`](sync.sh), [`settings-hooks.json`](settings-hooks.json) |
+| Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
 
 ## 1. uv y Python 3.12
 

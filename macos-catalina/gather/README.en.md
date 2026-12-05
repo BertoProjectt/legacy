@@ -4,6 +4,14 @@
 
 > **Status: ❌ not possible.** Desktop versions that open on Catalina can't join **Gather 2.0** spaces. What works: **app.gather.town in the browser** (Chrome 128 / Firefox).
 
+| Fact sheet | |
+|---|---|
+| Status | ❌ Didn't work |
+| Difficulty | — |
+| Source | — |
+| Security | Everything was left as it was; the alternative is the official web app. |
+| Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |
+
 | Version | Min macOS | Result |
 |---|---|---|
 | GatherV2 0.66.2 (universal) | 13.0 | Won't open (`-10825`) even after lowering `Info.plist` |

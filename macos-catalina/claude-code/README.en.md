@@ -4,17 +4,24 @@
 
 > **Status: ✅ works.** Claude Code in the terminal and in VS Code with current models (`claude-opus-5-5`, Fable, Sonnet…) on a Mac running macOS 10.15 Catalina, **without upgrading macOS**.
 
-| | |
+| Fact sheet | |
 |---|---|
+| Status | ✅ Works |
+| Difficulty | Medium · bridge dylibs or version patch |
+| Source | Official Anthropic npm package (2.1.112) and the official native binary from npm, relinked to the bridge dylibs on your Mac |
+| Security | The relinked binary loses Anthropic's signature and is signed ad-hoc locally. The version patch may stop working without notice. |
 | System | macOS 10.15.7 Catalina, Intel x86_64 |
 | Version that works | CLI `@anthropic-ai/claude-code@2.1.112` (pure JS) with its version patched to `2.1.280` · or the **current native Claude Code (2.1.330)** with bridge dylibs |
 | Editor | VS Code 1.94.2 / 1.97.2 + Claude Code extension **1.0.31** → see [`../vscode`](../vscode/README.en.md) |
-| Tested | November 2026 |
+| Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |
 
-Two paths (you can have both):
+## Quick route (recommended): let Claude Code update itself
 
-1. **CLI 2.1.112 reporting itself as 2.1.280** (steps 1–4). Simplest: only needs Node.js.
-2. **Current native Claude Code** (step 5). Needs the [Claude Desktop port](../claude-desktop/README.en.md), which builds the bridge libraries. It's the real latest version, not a changed version number.
+1. **Install 2.1.112** (`npm install -g @anthropic-ai/claude-code@2.1.112`). It runs as-is on Catalina and already works with older models such as **Opus 4.6** (`claude --model claude-opus-4-6`). Not Opus 5.5 yet: the server requires 2.1.280 or later.
+2. **Ask it to update itself** with [`actualizar-claude-code.sh`](actualizar-claude-code.sh): it builds the three bridge dylibs, downloads the **official** native binary from npm (`@anthropic-ai/claude-code-darwin-x64`), links it against them, signs it ad-hoc and installs `~/.local/bin/claude`. It's the real latest version, not a changed version number, and it doesn't need Claude Desktop. Details in [step 5](#5-current-native-claude-code-with-bridge-dylibs).
+3. **Ask it to install anything** following [AGENTS.md](../../AGENTS.md).
+
+Steps 1–4 below are **plan B**, the first route we used: 2.1.112 with its version number changed to 2.1.280.
 
 ## The problem
 
@@ -131,7 +138,19 @@ The interactive `/model` menu only lists models 2.1.112 knew, but the exact ID i
 | Opus 4.7 | `claude-opus-4-7` |
 | Haiku 4.5 | `claude-haiku-4-5` |
 
-### 5. Current native Claude Code (2.1.330) — optional
+### 5. Current native Claude Code with bridge dylibs
+
+**Without Claude Desktop** (recommended):
+
+```bash
+git clone https://github.com/BertoProyect/legacy.git
+bash legacy/macos-catalina/claude-code/actualizar-claude-code.sh        # latest
+bash legacy/macos-catalina/claude-code/actualizar-claude-code.sh 2.1.337 # or a specific one
+```
+
+It puts the dylibs in `~/.local/share/claude-legacy/lib/`, the binary in `~/.local/share/claude-legacy/<version>/claude` and a link at `~/.local/bin/claude`. To update later, run the script again (don't use `claude update`). To undo: `rm -rf ~/.local/share/claude-legacy ~/.local/bin/claude`.
+
+**With the Claude Desktop port** (how we first set it up):
 
 The **Code** tab of the [Claude Desktop port](../claude-desktop/README.en.md) downloads the current official Claude Code to `~/Library/Application Support/Claude/claude-code/<version>/<hash>/claude.app` — a macOS 13 binary that dies with `dyld: Symbol not found` on Catalina. How it runs anyway:
 

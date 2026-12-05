@@ -4,12 +4,17 @@
 
 > **Estado: ✅ funciona** con **Vosk** (reconocimiento de voz sin conexión). Whisper, faster-whisper y mlx-whisper **no** se instalaron en este Mac Intel con Catalina.
 
-| | |
+| Ficha | |
 |---|---|
+| Estado | ✅ Funciona |
+| Dificultad | Fácil |
+| Origen | Vosk oficial (pip) y modelos oficiales de alphacephei |
+| Seguridad | Bajo: todo funciona sin conexión. |
 | Motor | `vosk` (pip) dentro de un entorno virtual con Python 3.14 de MacPorts |
 | Modelos | `vosk-model-small-es-0.42` (58 MB), `vosk-model-small-en-us-0.15` (68 MB), `vosk-model-en-us-0.22-lgraph` (204 MB, el bueno) |
 | Audio | ffmpeg de MacPorts ([`../ffmpeg`](../ffmpeg)) |
 | Script | [`make_srt.py`](make_srt.py) |
+| Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
 
 ## Lo que no funcionó
 

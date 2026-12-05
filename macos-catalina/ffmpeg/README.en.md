@@ -4,11 +4,16 @@
 
 > **Status: ✅ works** via **MacPorts** (ffmpeg 9.0.2). Homebrew isn't available (and no longer supports Catalina), and modern static builds need macOS 12.
 
-| | |
+| Fact sheet | |
 |---|---|
+| Status | ✅ Works |
+| Difficulty | Easy |
+| Source | MacPorts: built from the official ffmpeg source |
+| Security | Low: updates with `sudo port upgrade outdated`. |
 | Works | `ffmpeg @9.0.2_2+gpl2+vmaf` from MacPorts (`/opt/local/bin/ffmpeg`, `ffprobe`) |
 | MacPorts | 2.12.7 in `/opt/local` |
 | Disk | `/opt/local` is **1.1 GB** (ffmpeg pulls ~435 dependencies) |
+| Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |
 
 ## What didn't work
 

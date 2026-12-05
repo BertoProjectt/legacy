@@ -4,13 +4,17 @@
 
 > **Estado: ✅ funciona** (instalado y arrancando; el inicio de sesión depende de que Spotify no bloquee esta versión en el futuro). Spotify **1.2.37.701**, la última versión que funciona en Catalina, con el **icono nuevo** y compatible con **Alexa / Echo** vía Spotify Connect.
 
-| | |
+| Ficha | |
 |---|---|
+| Estado | ✅ Funciona |
+| Dificultad | Media · firma ad-hoc |
+| Origen | Versión antigua oficial (firma de Spotify comprobada), copia del CDN de Spotify en el Internet Archive |
+| Seguridad | Sin actualizaciones de seguridad; Spotify puede bloquear la versión. Se vuelve a firmar ad-hoc por el icono nuevo. |
 | Versión que funciona | **1.2.37.701** (`LSMinimumSystemVersion` 10.15.0, Intel x86_64, firmada por Spotify, equipo `2FNC3A47ZF`, sellada el 3 de mayo de 2024) |
 | No funciona | 1.2.38.720 en adelante (piden macOS 11; la actual 1.3.11 pide macOS 13) |
-| Fuente | Copia del CDN oficial `upgrade.scdn.co` guardada en el Internet Archive |
 | Icono | `AppIcon.icns` de la versión actual (cuadrado negro con el logo verde) |
 | Script | [`instalar-spotify-catalina.sh`](instalar-spotify-catalina.sh) |
+| Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
 
 ## Instalación rápida
 

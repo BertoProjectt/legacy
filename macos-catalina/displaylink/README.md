@@ -4,11 +4,16 @@
 
 > **Estado: ⚠️ funciona, con tirones.** Monitor ASUS MB169B+ (portátil de 15,6") por USB 3 con DisplayLink Manager 1.4.0: va a 1920×1080 a 60 Hz, pero el ratón y el movimiento se notan "a 24 fps" cuando la CPU está ocupada.
 
-| | |
+| Ficha | |
 |---|---|
+| Estado | ⚠️ Funciona, con tirones |
+| Dificultad | Fácil |
+| Origen | Driver oficial DisplayLink Manager 1.4.0 |
+| Seguridad | Pide permiso de grabación de pantalla, como en cualquier Mac. |
 | Driver | DisplayLink Manager **1.4.0 (120)**, `LSMinimumSystemVersion` 10.15 |
 | Monitor | ASUS MB169B+ (USB, `Vendor ID 0x17e9` DisplayLink (UK) Ltd., `Product ID 0xff0b`) |
 | Mac | Intel Core i5-4278U 2,6 GHz (doble núcleo), 8 GB, Intel Iris |
+| Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
 
 ## Ver a cuántos Hz va de verdad
 

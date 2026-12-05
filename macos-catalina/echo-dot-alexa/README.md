@@ -4,6 +4,14 @@
 
 > **Estado: ✅ funciona.** Dos formas de sacar el sonido del Mac por un Echo Dot.
 
+| Ficha | |
+|---|---|
+| Estado | ✅ Funciona |
+| Dificultad | Fácil |
+| Origen | Spotify Connect y Bluetooth, oficiales |
+| Seguridad | Sin riesgos añadidos. |
+| Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
+
 ## 1. Spotify Connect (la mejor para música)
 
 Con [Spotify 1.2.37.701](../spotify) instalado:

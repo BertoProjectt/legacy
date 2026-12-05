@@ -3,6 +3,21 @@
 (function () {
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  // Copy buttons on command blocks
+  var es = (document.documentElement.lang || '').indexOf('es') === 0;
+  Array.prototype.forEach.call(document.querySelectorAll('pre.cmd'), function (pre) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'copy'; b.textContent = es ? 'Copiar' : 'Copy';
+    b.addEventListener('click', function () {
+      var t = pre.querySelector('code').textContent;
+      (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function () {
+        b.textContent = es ? 'Copiado' : 'Copied';
+        setTimeout(function () { b.textContent = es ? 'Copiar' : 'Copy'; }, 1600);
+      }, function () {});
+    });
+    pre.appendChild(b);
+  });
+
   var hasGsap = typeof window.gsap !== 'undefined';
   var fix = document.querySelector('.shell .fix');
   var strike = document.querySelector('.shell .strike');
@@ -41,8 +56,8 @@
 
   // Lists: reveal rows as they enter (one batch per screenful)
   if (window.ScrollTrigger) {
-    gsap.set('.app, .errs li, .steps li', { autoAlpha: 0, y: 18 });
-    ScrollTrigger.batch('.app, .errs li, .steps li', {
+    gsap.set('.app, .errs li, .steps li, .start li', { autoAlpha: 0, y: 18 });
+    ScrollTrigger.batch('.app, .errs li, .steps li, .start li', {
       start: 'top 90%',
       once: true,
       onEnter: function (els) { gsap.to(els, { autoAlpha: 1, y: 0, duration: 0.7, stagger: 0.05, ease: 'power3.out', overwrite: true }); }

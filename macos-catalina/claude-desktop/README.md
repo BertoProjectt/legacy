@@ -4,12 +4,17 @@
 
 > **Estado: ✅ funciona.** La app oficial de Claude para Mac, con navegador interno, pestaña Code, notificaciones, uso del ordenador y menú de uso en la barra, reconstruida para arrancar en macOS 10.15 Catalina **sin actualizar el sistema**.
 
-| | |
+| Ficha | |
 |---|---|
+| Estado | ✅ Funciona |
+| Dificultad | Reconstrucción · Electron 32 + polyfills |
+| Origen | App oficial que descargas tú; se reconstruye en tu Mac. No se redistribuye. |
+| Seguridad | Electron 32 ya no recibe parches de seguridad. Firma ad-hoc local. Úsala con cuentas y sitios de confianza. |
 | App oficial | Exige macOS 13 (Electron 45 + addon Swift `@ant/claude-swift`) |
 | Port | Mismo código de la app sobre **Electron 32.3.3** (el último que arranca en 10.15) |
 | Versión probada | Claude Desktop 6.28899.6 · Claude Code nativo 2.1.330 en la pestaña Code |
 | Todo el código | Esta carpeta: `setup.sh`, `build.sh`, `update.sh`, `inject.js`, `shims/`, `compat/`, `icon/`, `signing/`, `tools/` |
+| Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
 
 ## Qué hace el port
 

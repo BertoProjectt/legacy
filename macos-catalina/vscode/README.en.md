@@ -4,11 +4,16 @@
 
 > **Status: ✅ works.** VS Code 1.94.2 or 1.97.2 (Intel) with Claude Code extension 1.0.31, using the patched CLI from [`../claude-code`](../claude-code/README.en.md).
 
-| | |
+| Fact sheet | |
 |---|---|
+| Status | ✅ Works |
+| Difficulty | Medium · updates blocked |
+| Source | Old official Microsoft releases (signed) and official extension 1.0.31 |
+| Security | VS Code without recent security patches; be careful with untrusted extensions and projects. |
 | Works | **VS Code 1.94.2** (universal) or **1.97.2** (Intel `darwin`), both `LSMinimumSystemVersion` 10.15 |
 | Extension | `anthropic.claude-code@1.0.31` (last without native binary) |
 | Doesn't work | VS Code ≥ ~1.98 (asks for macOS 11/12), Claude Code extension ≥ 2.x (macOS 13 binary) |
+| Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |
 
 ## The problem
 

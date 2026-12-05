@@ -4,12 +4,17 @@
 
 > **Status: ✅ works** with **Vosk** (offline speech recognition). Whisper, faster-whisper and mlx-whisper did **not** install on this Intel Mac with Catalina.
 
-| | |
+| Fact sheet | |
 |---|---|
+| Status | ✅ Works |
+| Difficulty | Easy |
+| Source | Official Vosk (pip) and official alphacephei models |
+| Security | Low: everything runs offline. |
 | Engine | `vosk` (pip) in a venv with MacPorts Python 3.14 |
 | Models | `vosk-model-small-es-0.42` (58 MB), `vosk-model-small-en-us-0.15` (68 MB), `vosk-model-en-us-0.22-lgraph` (204 MB, the good one) |
 | Audio | MacPorts ffmpeg ([`../ffmpeg`](../ffmpeg/README.en.md)) |
 | Script | [`make_srt.py`](make_srt.py) |
+| Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |
 
 ## What didn't work
 

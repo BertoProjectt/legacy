@@ -4,6 +4,14 @@
 
 > **Status: ✅ works.** 53 web-design skills installed globally in `~/.claude/skills/`.
 
+| Fact sheet | |
+|---|---|
+| Status | ✅ Works |
+| Difficulty | Easy |
+| Source | Third-party skills pack (text, no binaries) |
+| Security | Read each SKILL.md before using it: skills give Claude instructions. |
+| Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |
+
 The pack came from Windows as **flat files with backslashes in their names** (a file literally named `skills\agent-browser\SKILL.md`), plus `INSTALAR.cmd`, so Claude Code couldn't find them. Convert names into a real tree:
 
 ```bash
