@@ -168,7 +168,7 @@ code, pre, kbd { font-family: var(--mono); }
   .foot__in { grid-template-columns: 1fr; }
 }
 @media (max-width: 640px) {
-  .wrap, .bar__in { padding-inline: 20px; }
+  .wrap, .bar__in, .foot__in, .doc { padding-inline: 20px; }
   .hero h1 { font-size: clamp(2.1rem, 10vw, 2.6rem); }
   .hero__cta .btn { flex: 1 1 auto; justify-content: center; }
   .sec { padding: 72px 0; }
