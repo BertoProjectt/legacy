@@ -12,7 +12,8 @@ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches || fixedRy
 
 const OPEN = -0.44;      // lid angle
 const LID_THICK = 2.3;   // lid thickness multiplier
-const TILT = 0.24;       // forward lean (rad)
+const ELEV = 0.46;       // camera looks down at the laptop (rad): the same front view as before, without tilting the model
+const SHRINK = 1.14;     // >1 = smaller laptop in its box
 const SWAP_MS = 500;     // screen logo change
 
 // Apps from the guides, shown on the screen in their own colour over a dark brand-tinted background
@@ -142,11 +143,18 @@ async function start() {
     }
   }
 
-  // Centre the laptop on its own axis so it spins in place
+  // Spin axis: a true vertical line through the centre of the base (not the bounding box,
+  // which the open lid pushes backwards), so the laptop turns in place like on a turntable.
   const pivot = new THREE.Group();
   const box = new THREE.Box3().setFromObject(model);
-  const centre = box.getCenter(new THREE.Vector3());
+  const baseBox = new THREE.Box3();
+  ['base', 'keyboard'].forEach((nm) => { const o = model.getObjectByName(nm); if (o) baseBox.expandByObject(o); });
+  const bc = (baseBox.isEmpty() ? box : baseBox).getCenter(new THREE.Vector3());
+  const centre = new THREE.Vector3(bc.x, box.getCenter(new THREE.Vector3()).y, bc.z);
   model.position.sub(centre);
+  // largest horizontal distance from the axis: what has to fit while spinning
+  let R = 0;
+  for (const x of [box.min.x, box.max.x]) for (const z of [box.min.z, box.max.z]) R = Math.max(R, Math.hypot(x - centre.x, z - centre.z));
   pivot.add(model);
   // the model already faces +z (towards the camera)
   const floater = new THREE.Group();
@@ -169,6 +177,14 @@ async function start() {
   shadow.position.y = floorY;
   scene.add(shadow);
 
+  let dist = 26;
+  const target = new THREE.Vector3(0, -0.5, 0);
+  function placeCamera(extra) {
+    const e = ELEV + extra;
+    camera.position.set(0, target.y + dist * Math.sin(e), dist * Math.cos(e));
+    camera.lookAt(target);
+  }
+
   function resize() {
     const w = mount.clientWidth, h = Math.min(mount.clientHeight, Math.round(w * 0.9));
     if (!w || !h) return;
@@ -178,17 +194,17 @@ async function start() {
     // Fit the camera so the laptop never gets clipped at any angle: the spinning footprint
     // (half-diagonal R) must fit the width, the laptop plus float the height.
     const tanH = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
-    const R = 0.5 * Math.hypot(size.x, size.z) * 1.04;
-    const zW = R / (tanH * camera.aspect);
+    const zW = (R * 1.04) / (tanH * camera.aspect);
     const zH = (Math.max(size.y, size.z * 0.75) * 0.5 + 1.6) / tanH;
-    camera.position.z = Math.max(zW, zH) + R * 0.35;
+    dist = (Math.max(zW, zH) + R * 0.35) * SHRINK;
+    placeCamera(0);
     camera.updateProjectionMatrix();
   }
   resize();
   new ResizeObserver(resize).observe(mount);
 
   // Drag to rotate (horizontal spins 360°, vertical tilts a little). Vertical page scroll still works on touch.
-  let ry = fixedRy !== null ? fixedRy : -0.5, rx = TILT, vy = 0, vx = 0, dragging = false, lastX = 0, lastY = 0, idleAt = 0;
+  let ry = fixedRy !== null ? fixedRy : -0.5, rx = 0, vy = 0, vx = 0, dragging = false, lastX = 0, lastY = 0, idleAt = 0;
   const el = renderer.domElement;
   el.addEventListener('pointerdown', (e) => {
     dragging = true; lastX = e.clientX; lastY = e.clientY; vy = vx = 0;
@@ -199,7 +215,7 @@ async function start() {
     const dx = e.clientX - lastX, dy = e.clientY - lastY;
     lastX = e.clientX; lastY = e.clientY;
     vy = dx * 0.012; vx = dy * 0.006;
-    ry += vy; rx = THREE.MathUtils.clamp(rx + vx, -0.2, 0.6);
+    ry += vy; rx = THREE.MathUtils.clamp(rx + vx, -0.35, 0.3);
   });
   const end = () => { dragging = false; idleAt = performance.now(); mount.classList.remove('grabbing'); };
   el.addEventListener('pointerup', end);
@@ -228,14 +244,14 @@ async function start() {
       // inertia, then ease back into the slow auto spin
       vy *= 0.94; vx *= 0.9;
       ry += vy;
-      rx += (TILT - rx) * 0.04;
+      rx += (0 - rx) * 0.04;
       if (!reduce && now - idleAt > 1200) ry += AUTO_SPEED * dt * Math.min(1, (now - idleAt - 1200) / 1500);
     }
     // screen logos: hard cut every SWAP_MS
     const si = reduce ? 0 : Math.floor(now / SWAP_MS) % screenTexs.length;
     if (screenMat.map !== screenTexs[si]) screenMat.map = screenTexs[si];
     pivot.rotation.y = ry;
-    pivot.rotation.x = rx;
+    placeCamera(rx); // vertical drag moves the camera up/down instead of tilting the laptop
     const bob = reduce ? 0 : Math.sin(now / 1100) * 0.35;
     floater.position.y = bob;
     const s = 1 - bob * 0.12;
