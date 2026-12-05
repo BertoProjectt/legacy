@@ -57,6 +57,8 @@
   // Lists: reveal rows as they enter (one batch per screenful)
   if (window.ScrollTrigger) {
     gsap.set('.app, .errs li, .steps li, .start li', { autoAlpha: 0, y: 18 });
+    // Safety net: if animation frames are not running (busy machine, background tab), show everything
+    setTimeout(function () { if (gsap.ticker.frame < 10) gsap.set('.app, .errs li, .steps li, .start li', { autoAlpha: 1, y: 0 }); }, 3000);
     ScrollTrigger.batch('.app, .errs li, .steps li, .start li', {
       start: 'top 90%',
       once: true,
