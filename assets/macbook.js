@@ -10,7 +10,21 @@ const params = new URLSearchParams(location.search);
 const fixedRy = params.has('ry') ? parseFloat(params.get('ry')) : null; // for screenshots
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches || fixedRy !== null;
 
-const OPEN = -0.62;      // lid angle (more open than the stock -0.425)
+const OPEN = -0.44;      // lid angle
+const LID_THICK = 2.3;   // lid thickness multiplier
+const TILT = 0.24;       // forward lean (rad)
+const SWAP_MS = 500;     // screen logo change
+
+// Apps from the guides, shown on the screen in their own colour over a dark brand-tinted background
+const SCREENS = [
+  ['claude', '#2a1d18', '#141010'],
+  ['vscode', '#0d2a44', '#0a1420'],
+  ['spotify', '#1c2a20', '#0f0f10'],
+  ['ffmpeg', '#16301b', '#0c140e'],
+  ['python', '#1c2a3d', '#0e1520'],
+  ['alexa', '#0b2c38', '#081419'],
+  ['graphify', '#1d2433', '#0e121a']
+];
 const AUTO_SPEED = 0.35; // rad/s when idle
 
 function hasWebGL() {
@@ -60,20 +74,32 @@ async function start() {
   // Load model + screen texture
   const draco = new DRACOLoader().setDecoderPath('https://www.gstatic.com/draco/versioned/decoders/1.5.7/');
   const loader = new GLTFLoader().setDRACOLoader(draco);
-  const [gltf, screenTex] = await Promise.all([
+  const loadImg = (src) => new Promise((ok) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = src; });
+  const [gltf, logos] = await Promise.all([
     loader.loadAsync('/assets/models/mac-draco.glb'),
-    new THREE.TextureLoader().loadAsync('/assets/models/screen.jpg')
+    Promise.all(SCREENS.map(([n]) => loadImg('/assets/models/logos/' + n + '.svg')))
   ]);
-  screenTex.colorSpace = THREE.SRGBColorSpace;
-  screenTex.flipY = false;
-  screenTex.anisotropy = renderer.capabilities.getMaxAnisotropy();
+  // One texture per screen: logo centred, all the same size, no text
+  const screenTexs = SCREENS.map(([, c1, c2], i) => {
+    const c = document.createElement('canvas'); c.width = 1024; c.height = 640;
+    const x = c.getContext('2d');
+    const g = x.createRadialGradient(512, 230, 40, 512, 320, 720);
+    g.addColorStop(0, c1); g.addColorStop(1, c2);
+    x.fillStyle = g; x.fillRect(0, 0, 1024, 640);
+    const S = 230;
+    if (logos[i]) x.drawImage(logos[i], 512 - S / 2, 320 - S / 2, S, S);
+    const t = new THREE.CanvasTexture(c);
+    t.colorSpace = THREE.SRGBColorSpace; t.flipY = false; t.anisotropy = renderer.capabilities.getMaxAnisotropy();
+    return t;
+  });
+  const screenMat = new THREE.MeshBasicMaterial({ map: screenTexs[0], toneMapped: false });
 
   const model = gltf.scene;
   let screenMesh = null;
   model.traverse((o) => {
     if (!o.isMesh || !o.material) return;
     if (o.material.name === 'screen.001') {
-      o.material = new THREE.MeshBasicMaterial({ map: screenTex, toneMapped: false });
+      o.material = screenMat;
       screenMesh = o;
     } else if (o.material.name === 'aluminium') {
       o.material.metalness = 0.95; o.material.roughness = 0.28; o.material.envMapIntensity = 1.6;
@@ -81,6 +107,15 @@ async function start() {
   });
   const hinge = model.getObjectByName('screenflip');
   if (hinge) hinge.rotation.x = OPEN;
+  // Thicker lid: scale the lid along its thinnest axis
+  const lid = model.getObjectByName('screen');
+  if (lid) {
+    const lb = new THREE.Box3();
+    lid.traverse((o) => { if (o.isMesh) { o.geometry.computeBoundingBox(); lb.union(o.geometry.boundingBox); } });
+    const d = lb.getSize(new THREE.Vector3());
+    const axis = d.x < d.y ? (d.x < d.z ? 'x' : 'z') : (d.y < d.z ? 'y' : 'z');
+    lid.scale[axis] *= LID_THICK;
+  }
   model.updateMatrixWorld(true);
 
   // /_ logo on the back of the lid (where the apple would be)
@@ -141,13 +176,16 @@ async function start() {
     camera.aspect = w / h;
     // keep the whole laptop in frame on narrow screens
     camera.position.z = w / h < 1 ? 30 : 26;
+    // on wide layouts nudge the laptop left so it lines up with the text column, centred on phones
+    floater.position.x = window.innerWidth > 980 ? -0.9 : 0;
+    shadow.position.x = floater.position.x;
     camera.updateProjectionMatrix();
   }
   resize();
   new ResizeObserver(resize).observe(mount);
 
   // Drag to rotate (horizontal spins 360°, vertical tilts a little). Vertical page scroll still works on touch.
-  let ry = fixedRy !== null ? fixedRy : -0.5, rx = 0.08, vy = 0, vx = 0, dragging = false, lastX = 0, lastY = 0, idleAt = 0;
+  let ry = fixedRy !== null ? fixedRy : -0.5, rx = TILT, vy = 0, vx = 0, dragging = false, lastX = 0, lastY = 0, idleAt = 0;
   const el = renderer.domElement;
   el.addEventListener('pointerdown', (e) => {
     dragging = true; lastX = e.clientX; lastY = e.clientY; vy = vx = 0;
@@ -158,7 +196,7 @@ async function start() {
     const dx = e.clientX - lastX, dy = e.clientY - lastY;
     lastX = e.clientX; lastY = e.clientY;
     vy = dx * 0.012; vx = dy * 0.006;
-    ry += vy; rx = THREE.MathUtils.clamp(rx + vx, -0.35, 0.45);
+    ry += vy; rx = THREE.MathUtils.clamp(rx + vx, -0.2, 0.6);
   });
   const end = () => { dragging = false; idleAt = performance.now(); mount.classList.remove('grabbing'); };
   el.addEventListener('pointerup', end);
@@ -168,12 +206,12 @@ async function start() {
   new IntersectionObserver((e) => { visible = e[0].isIntersecting; }).observe(mount);
 
   // Adaptive quality: if frames are slow, drop the resolution; if still slow, only draw while dragging.
-  let last = performance.now(), slow = 0, frames = 0, lite = false;
+  let last = performance.now(), slow = 0, frames = 0, lite = false, forced = false;
   function frame(now) {
     requestAnimationFrame(frame);
     const raw = now - last;
     const dt = Math.min(0.05, raw / 1000); last = now;
-    if (!visible || document.hidden) return;
+    if ((!visible || document.hidden) && !forced) return;
     if (lite && !dragging && Math.abs(vy) < 0.0005) return;
     if (++frames > 20 && frames < 400) {
       slow = raw > 40 ? slow + 1 : Math.max(0, slow - 1);
@@ -187,9 +225,12 @@ async function start() {
       // inertia, then ease back into the slow auto spin
       vy *= 0.94; vx *= 0.9;
       ry += vy;
-      rx += (0.08 - rx) * 0.04;
+      rx += (TILT - rx) * 0.04;
       if (!reduce && now - idleAt > 1200) ry += AUTO_SPEED * dt * Math.min(1, (now - idleAt - 1200) / 1500);
     }
+    // screen logos: hard cut every SWAP_MS
+    const si = reduce ? 0 : Math.floor(now / SWAP_MS) % screenTexs.length;
+    if (screenMat.map !== screenTexs[si]) screenMat.map = screenTexs[si];
     pivot.rotation.y = ry;
     pivot.rotation.x = rx;
     const bob = reduce ? 0 : Math.sin(now / 1100) * 0.35;
@@ -200,7 +241,7 @@ async function start() {
     renderer.render(scene, camera);
   }
   requestAnimationFrame(frame);
-  if (params.has('debug')) window.__macFrame = (t) => { last = t - 16; visible = true; frame(t); };
+  if (params.has('debug')) { window.__macFrame = (t) => { last = t - 16; forced = true; frame(t); forced = false; }; window.__macSet = (v) => { ry = v; vy = 0; }; }
   mount.classList.add('ready');
 }
 
