@@ -239,6 +239,20 @@ defaults:
       locale: es_ES
       description: "Arreglos de red para macOS Catalina: 'tlsv1 alert protocol version' en curl, fallos del DNS del operador y errores 403 en descargas oficiales."
   - scope:
+      path: "bugs/README.en.md"
+    values:
+      title: "Bugs: modern apps on old Macs, with fixes"
+      lang: en
+      locale: en_US
+      description: "Known bugs running modern apps on old Macs (Claude Desktop black panels on Catalina, Electron 32 crashes) with screenshots, causes and fixes."
+  - scope:
+      path: "bugs/README.md"
+    values:
+      title: "Bugs: apps modernas en Mac antiguos, con arreglo"
+      lang: es
+      locale: es_ES
+      description: "Bugs conocidos al usar apps modernas en Mac antiguos (paneles negros de Claude Desktop en Catalina, cierres en Electron 32) con foto, causa y arreglo."
+  - scope:
       path: "educaandos/README.en.md"
     values:
       lang: en

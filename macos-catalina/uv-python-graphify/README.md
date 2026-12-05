@@ -13,7 +13,7 @@
 | Python del sistema | 3.8.2 (`/Library/Developer/CommandLineTools/usr/bin/python3`), pip 19.2.3, LibreSSL 2.8.3, sin TLS 1.3 |
 | uv | 0.13.10 (`x86_64-apple-darwin`) en `~/.local/bin` |
 | Python nuevo | 3.12 de `uv python install` (OpenSSL moderno) |
-| graphify | paquete **`graphifyy`** (con dos `y`), versión 0.9.124, en `~/.local/bin/graphify` y `graphify-mcp` |
+| graphify | paquete **`graphifyy`** (con dos `y`), versión 0.9.127, en `~/.local/bin/graphify` y `graphify-mcp` |
 | Archivos | [`auto.sh`](auto.sh), [`sync.sh`](sync.sh), [`settings-hooks.json`](settings-hooks.json) |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
 
@@ -94,3 +94,12 @@ echo '{"session_id":"x","cwd":"'"$PWD"'","hook_event_name":"PreToolUse","tool_na
 ## Nota sobre el PATH
 
 `~/.local/bin` no está en el `$PATH` de bash por defecto en Catalina. Los hooks usan rutas absolutas (`$HOME/.local/bin/graphify`), así que funcionan igual. Para usarlo a mano: `export PATH="$HOME/.local/bin:$PATH"` en `~/.profile`.
+
+## Actualizar graphify
+
+```bash
+~/.local/bin/uv tool upgrade graphifyy
+~/.local/bin/graphify install --platform claude   # refresca la skill /graphify a la misma versión
+```
+
+Comprobado el 2026-12-05: de 0.9.124 a 0.9.127 sin tocar los hooks.

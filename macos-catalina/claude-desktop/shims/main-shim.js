@@ -3,7 +3,17 @@ require("./cc-node-shim.js");
 const electron = require("electron");
 const fs = require("fs"), path = require("path"), os = require("os"), crypto = require("crypto");
 const { app } = electron;
+// Intel Iris + 10.15: el canvas 2D acelerado a veces se compone en negro aunque su contenido esté bien
+// (la "foto" del navegador bajo menús, vistas previas, etc.). Por software se pinta siempre.
+app.commandLine.appendSwitch("disable-accelerated-2d-canvas");
 if (!app.configureWebAuthn) app.configureWebAuthn = () => {};
+if (!app.isActive) app.isActive = () => !!electron.BrowserWindow.getFocusedWindow();
+app.on("web-contents-created", (_e, wc) => {
+  try {
+    const P = Object.getPrototypeOf(wc.mainFrame);
+    if (P && !P.isDestroyed) P.isDestroyed = function () { try { if ("detached" in this) return !!this.detached; void this.url; return false; } catch (e) { return true; } };
+  } catch (e) {}
+});
 try {
   const au = electron.autoUpdater;
   for (const k of ["setFeedURL", "checkForUpdates", "quitAndInstall"]) au[k] = () => {};

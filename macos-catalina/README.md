@@ -11,12 +11,12 @@ Guías probadas en un **MacBook Pro de finales de 2013** (MacBookPro11,1: Intel 
 | App | Estado | Versión que funciona | Guía |
 |---|---|---|---|
 | **Claude Code** (CLI) | ✅ | 2.1.112, que se actualiza sola a la nativa actual (2.1.337) con dylibs puente · plan B: parcheada a 2.1.280 | [claude-code](claude-code) |
-| **Claude Desktop** | ✅ | App oficial 6.28899.6 portada a Electron 32 | [claude-desktop](claude-desktop) |
+| **Claude Desktop** | ✅ | App oficial 18.35363.2 portada a Electron 32 | [claude-desktop](claude-desktop) |
 | **VS Code** + extensión Claude Code | ✅ | VS Code 1.94.2 / 1.97.2 Intel + extensión 1.0.31 | [vscode](vscode) |
 | **Spotify** | ✅ | 1.2.37.701 + icono nuevo | [spotify](spotify) |
 | **ffmpeg** | ✅ | 9.0.2 con MacPorts | [ffmpeg](ffmpeg) |
 | **Subtítulos automáticos** | ✅ | Vosk (sin Whisper) | [subtitulos-vosk](subtitulos-vosk) |
-| **graphify + uv + Python 3.12** | ✅ | uv 0.13.10 · graphify 0.9.124 | [uv-python-graphify](uv-python-graphify) |
+| **graphify + uv + Python 3.12** | ✅ | uv 0.13.10 · graphify 0.9.127 | [uv-python-graphify](uv-python-graphify) |
 | **Skills de Claude Code** | ✅ | 53 skills globales | [skills-claude-code](skills-claude-code) |
 | **Control desde el móvil** | ⚠️ | Remote Control sí; «Dispositivos» no (sin Secure Enclave) | [control-desde-movil](control-desde-movil) |
 | **Monitor DisplayLink** | ⚠️ | 60 Hz, con tirones si la CPU va cargada | [displaylink](displaylink) |

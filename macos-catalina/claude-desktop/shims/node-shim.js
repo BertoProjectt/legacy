@@ -1,4 +1,29 @@
 ;(function(){if(globalThis.__ccNodeShim)return;globalThis.__ccNodeShim=1;
+// ES2024-2026 que Node 20 (Electron 32) no trae
+(function(){var d=function(o,k,v){if(!(k in o))Object.defineProperty(o,k,{value:v,writable:true,configurable:true})};
+d(RegExp,"escape",function(s){s=String(s);var o="";for(var i=0;i<s.length;i++){var c=s[i];if(i===0&&/[0-9A-Za-z]/.test(c)){o+="\\x"+c.charCodeAt(0).toString(16).padStart(2,"0");continue}
+ if(/[\^$\\.*+?()[\]{}|\/]/.test(c))o+="\\"+c;else if(/[,\-=<>#&!%:;@~'`"]/.test(c))o+="\\x"+c.charCodeAt(0).toString(16).padStart(2,"0");else if(/\s/.test(c))o+="\\u"+c.charCodeAt(0).toString(16).padStart(4,"0");else o+=c}return o});
+d(Promise,"withResolvers",function(){var a,b,p=new this(function(r,j){a=r;b=j});return{promise:p,resolve:a,reject:b}});
+d(Promise,"try",function(f){var a=[].slice.call(arguments,1);return new this(function(r){r(f.apply(void 0,a))})});
+d(Error,"isError",function(e){return e instanceof Error||Object.prototype.toString.call(e)==="[object Error]"});
+var gby=function(it,f,M){var i=0;for(var x of it){var k=f(x,i++);if(M.has(k))M.get(k).push(x);else M.set(k,[x])}return M};
+d(Map,"groupBy",function(it,f){return gby(it,f,new Map)});
+d(Object,"groupBy",function(it,f){var o=Object.create(null);gby(it,f,new Map).forEach(function(v,k){o[k]=v});return o});
+d(Array,"fromAsync",async function(it,f,t){var o=[],i=0;if(it[Symbol.asyncIterator]||it[Symbol.iterator]){for await(var x of it)o.push(f?await f.call(t,x,i++):x)}else{for(;i<it.length;i++)o.push(f?await f.call(t,await it[i],i):await it[i])}return o});
+var S=Set.prototype,ks=function(o){return o.keys()};
+d(S,"union",function(o){var r=new Set(this);for(var x of ks(o))r.add(x);return r});
+d(S,"intersection",function(o){var r=new Set;for(var x of this)if(o.has(x))r.add(x);return r});
+d(S,"difference",function(o){var r=new Set(this);for(var x of this)if(o.has(x))r.delete(x);return r});
+d(S,"symmetricDifference",function(o){var r=new Set(this);for(var x of ks(o))r.has(x)&&this.has(x)?r.delete(x):r.add(x);return r});
+d(S,"isSubsetOf",function(o){for(var x of this)if(!o.has(x))return false;return true});
+d(S,"isSupersetOf",function(o){for(var x of ks(o))if(!this.has(x))return false;return true});
+d(S,"isDisjointFrom",function(o){for(var x of this)if(o.has(x))return false;return true});
+var U=Uint8Array,B=typeof Buffer!=="undefined"?Buffer:null;
+if(B){d(U,"fromBase64",function(s,o){return new U(B.from(String(s),o&&o.alphabet==="base64url"?"base64url":"base64"))});
+d(U,"fromHex",function(s){s=String(s);if(s.length%2||/[^0-9a-f]/i.test(s))throw new SyntaxError("invalid hex");return new U(B.from(s,"hex"))});
+d(U.prototype,"toBase64",function(o){var r=B.from(this.buffer,this.byteOffset,this.byteLength).toString(o&&o.alphabet==="base64url"?"base64url":"base64");return o&&o.omitPadding?r.replace(/=+$/,""):r});
+d(U.prototype,"toHex",function(){return B.from(this.buffer,this.byteOffset,this.byteLength).toString("hex")});}
+})();
 var gb=typeof process!=="undefined"&&process.getBuiltinModule;if(!gb)return;
 var PEM=/-----BEGIN CERTIFICATE-----[\s\S]+?-----END CERTIFICATE-----/g;
 try{var tls=gb("node:tls");

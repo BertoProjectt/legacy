@@ -1,6 +1,7 @@
 #!/bin/bash
 # Construye Claude Desktop para macOS 10.15 sobre Electron 32.
 set -euo pipefail; shopt -s nullglob
+ulimit -s 65520 2>/dev/null || true
 W="$(cd "$(dirname "$0")" && pwd)"; cd "$W"
 ORIG="$W/orig/Claude.app"; E32="$W/e32/Electron.app"; OUT="$W/dist/Claude.app"
 ASAR="$W/tools/node_modules/.bin/asar"

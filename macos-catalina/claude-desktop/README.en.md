@@ -13,14 +13,14 @@
 | Official app | Requires macOS 13 (Electron 45 + Swift addon `@ant/claude-swift`) |
 | Port | Same app code on **Electron 32.3.3** (the last that runs on 10.15) |
 | Code | This folder: `setup.sh`, `build.sh`, `update.sh`, `inject.js`, `shims/`, `compat/`, `icon/`, `signing/`, `tools/` |
-| Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |
+| Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 · Claude Desktop **18.35363.2** (2026-12-05) |
 
 ## What the port does
 
 | Piece | Problem on Catalina | Fix |
 |---|---|---|
 | Electron 45 | Needs macOS 12+ | App runs on **Electron 32.3.3** |
-| Modern JS | Syntax/APIs missing in Chrome 128 / Node 20 | Whole `app.asar` (771 files) transpiled with **esbuild-wasm** (native esbuild won't run on 10.15) to `chrome128`/`node20.18` |
+| Modern JS | Syntax/APIs missing in Chrome 128 / Node 20 | Whole `app.asar` (999 files on 18.x; esbuild gets a bigger `--stack-size`) transpiled with **esbuild-wasm** (native esbuild won't run on 10.15) to `chrome128`/`node20.18` |
 | Node 22+ APIs | `tls.getCACertificates`, `URL.parse`, zstd, `fs.glob` | Polyfills in `shims/node-shim.js` (zstd via `fzstd`) |
 | Electron 33–45 APIs | `app.configureWebAuthn`, `session.registerPreloadScript`, `contextBridge.executeInMainWorld`, `net.WebSocket`, `clipboard.read()`/`ClipboardItem`, `View.setBorderRadius` | `shims/preload-shim.js`, `shims/main-shim.js`, patches in `inject.js` |
 | `@ant/claude-swift` addon | Built for macOS 13 | Replaced by `shims/claude-swift.js`: notifications via `Electron.Notification`, computer use via a custom helper (`compat/cuhelper.m`) + `claude-native` for mouse/keyboard |
@@ -96,7 +96,10 @@ security delete-identity -c "Claude Port Local Signing"   # optional
 | `example.com` shows `chrome-error` | ISP DNS | 1.1.1.1 / 8.8.8.8 ([`../red-y-dns`](../red-y-dns/README.en.md)) |
 | `enclave key unavailable` / `OSStatus -34018` | No Secure Enclave | Harmless (except "Devices", see [`../control-desde-movil`](../control-desde-movil/README.en.md)) |
 | Code-tab terminal: "Could not start the shell" (`posix_spawn failed: Permission denied`) | asar pack loses `+x` on `node-pty/spawn-helper` | `build.sh` copies exec bits |
-| Grey skeleton on launch, or panels, menus and previews rendering **black** (in-app browser, preview cards…) | On Electron 32 + 10.15 an on-screen web view can stop getting frames (`requestAnimationFrame` stalls, `capturePage` is empty); anything that never painted shows black | `main-shim.js` watches every foreground view/window (on show, on focus, every 4 s) and escalates: toggle visibility (or hide/show the window if it thinks it is covered) → re-attach the view → restart its renderer and reload. Self-heals in seconds |
+| Grey skeleton on launch | On Electron 32 + 10.15 an on-screen web view can stop getting frames (`requestAnimationFrame` stalls) | `main-shim.js` watches foreground views and, if they don't paint, toggles visibility → re-attaches → restarts the renderer |
+| Built-in browser, menus or previews turn **black** ([bug #1](../../bugs/README.en.md#1-black-panels-menus-and-previews), with screenshots) | With a menu on top, the app hides the view and shows a picture of the page in a `<canvas>`. The GPU-accelerated 2D canvas (Intel Iris + 10.15) sometimes composites black even though its content is fine | `app.commandLine.appendSwitch("disable-accelerated-2d-canvas")` in `main-shim.js`: the canvas is drawn in software |
+| 18.x: `Maximum call stack size exceeded` while transpiling ([bug #2](../../bugs/README.en.md#2-claude-desktop-18-wont-transpile-maximum-call-stack-size-exceeded)) | 8 MB deeply nested files overflow esbuild-wasm's stack | `--stack-size=56000` for the child process + `ulimit -s 65520` |
+| 18.x: `RegExp.escape`, `isDestroyed`, `app.isActive`, `setSharedTextureReceiver` ([bug #3](../../bugs/README.en.md#3-claude-desktop-18-fails-on-launch-apis-missing-in-electron-32)) | Node 22–24 and Electron 39–45 APIs | Polyfills in `node-shim.js`, `main-shim.js` and `preload-shim.js` |
 
 ## Not working (yet)
 

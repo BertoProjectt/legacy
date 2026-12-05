@@ -12,7 +12,7 @@
 | Seguridad | Electron 32 ya no recibe parches de seguridad. Firma ad-hoc local. Úsala con cuentas y sitios de confianza. |
 | App oficial | Exige macOS 13 (Electron 45 + addon Swift `@ant/claude-swift`) |
 | Port | Mismo código de la app sobre **Electron 32.3.3** (el último que arranca en 10.15) |
-| Versión probada | Claude Desktop 6.28899.6 · Claude Code nativo 2.1.330 en la pestaña Code |
+| Versión probada | Claude Desktop **18.35363.2** (2026-12-05) · Claude Code nativo 2.1.330 en la pestaña Code |
 | Todo el código | Esta carpeta: `setup.sh`, `build.sh`, `update.sh`, `inject.js`, `shims/`, `compat/`, `icon/`, `signing/`, `tools/` |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
 
@@ -21,7 +21,7 @@
 | Pieza | Problema en Catalina | Solución |
 |---|---|---|
 | Electron 45 | Exige macOS 12+ | Se monta la app sobre **Electron 32.3.3** (último compatible con 10.15) |
-| Código JS moderno | Sintaxis/APIs que Chrome 128 / Node 20 no tienen | Se transpila todo `app.asar` (771 archivos) con **esbuild-wasm** (el esbuild nativo no arranca en 10.15) a `chrome128`/`node20.18` |
+| Código JS moderno | Sintaxis/APIs que Chrome 128 / Node 20 no tienen | Se transpila todo `app.asar` (999 archivos en la 18.x; `--stack-size` ampliado para esbuild) con **esbuild-wasm** (el esbuild nativo no arranca en 10.15) a `chrome128`/`node20.18` |
 | APIs de Node 22+ | `tls.getCACertificates`, `URL.parse`, zstd, `fs.glob` | Polyfills en `shims/node-shim.js` (zstd con `fzstd`) |
 | APIs de Electron 33–45 | `app.configureWebAuthn`, `session.registerPreloadScript`, `contextBridge.executeInMainWorld`, `net.WebSocket`, `clipboard.read()`/`ClipboardItem`, `View.setBorderRadius` | `shims/preload-shim.js`, `shims/main-shim.js` y parches en `inject.js` |
 | Addon `@ant/claude-swift` | Compilado para macOS 13 (AVFAudio, etc.) | Sustituido por `shims/claude-swift.js`: notificaciones con `Electron.Notification`, uso del ordenador con un helper propio (`compat/cuhelper.m`) + `claude-native` para ratón/teclado |
@@ -128,7 +128,10 @@ security delete-identity -c "Claude Port Local Signing"   # opcional
 | "enclave key unavailable" / `OSStatus -34018` en el log | El Mac no tiene Secure Enclave | Normal; no afecta al uso (sí a la lista "Dispositivos", ver [`../control-desde-movil`](../control-desde-movil)) |
 | Terminal de la pestaña Code: "No se ha podido iniciar el shell" (`posix_spawn failed: Permission denied`) | `asar extract/pack` pierde el bit `+x` de `node-pty/spawn-helper` (y `github-mcp-server`) | `build.sh` copia los permisos de ejecución del paquete original |
 | "Cambios" de la pestaña Code vacío | La sesión no está en una carpeta con Git (el home no lo es) | Abrir la sesión en una carpeta con repositorio Git |
-| Esqueleto gris al abrir, o paneles, menús y vistas previas que salen **en negro** (navegador interno, tarjetas de vista previa…) | En Electron 32 sobre 10.15 una vista web puede quedarse sin fotogramas estando en pantalla: `requestAnimationFrame` no avanza y `capturePage` sale vacío. Lo que no ha pintado nunca se ve negro. Pasa sobre todo al activar la ventana o al mostrar una vista nueva | `main-shim.js` vigila cualquier vista o ventana en primer plano (al mostrarse, al enfocarse y cada 4 s). Si no pinta, escala: alterna su visibilidad (u oculta/muestra la ventana si se cree tapada) → la vuelve a colgar → reinicia su renderer (`forcefullyCrashRenderer` y recarga). Se recupera solo en segundos |
+| Esqueleto gris al abrir | En Electron 32 sobre 10.15 una vista web puede quedarse sin fotogramas estando en pantalla (`requestAnimationFrame` no avanza) | `main-shim.js` vigila las vistas en primer plano y, si no pintan, alterna su visibilidad → las vuelve a colgar → reinicia su renderer |
+| Navegador interno, menús o vistas previas **en negro** ([bug #1](../../bugs#1-paneles-menús-y-vistas-previas-en-negro), con fotos) | Con un menú encima, la app oculta la vista y pone una foto de la página en un `<canvas>`. El canvas 2D acelerado por GPU (Intel Iris + 10.15) a veces se compone en negro aunque su contenido esté bien | `app.commandLine.appendSwitch("disable-accelerated-2d-canvas")` en `main-shim.js`: el canvas se pinta por software |
+| 18.x: `Maximum call stack size exceeded` al transpilar ([bug #2](../../bugs#2-claude-desktop-18-no-transpila-maximum-call-stack-size-exceeded)) | Archivos de 8 MB muy anidados desbordan la pila de esbuild-wasm | `--stack-size=56000` al proceso hijo + `ulimit -s 65520` |
+| 18.x: `RegExp.escape`, `isDestroyed`, `app.isActive`, `setSharedTextureReceiver` ([bug #3](../../bugs#3-claude-desktop-18-falla-al-arrancar-apis-que-no-existen-en-electron-32)) | APIs de Node 22–24 y Electron 39–45 | Polyfills en `node-shim.js`, `main-shim.js` y `preload-shim.js` |
 
 ## Qué no funciona (todavía)
 

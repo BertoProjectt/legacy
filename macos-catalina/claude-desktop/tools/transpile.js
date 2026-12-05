@@ -1,3 +1,5 @@
+// Los chunks grandes de Claude 18+ desbordan la pila del parser de esbuild-wasm: más pila al proceso hijo (build.sh sube ulimit -s)
+const cp=require('child_process'),oSpawn=cp.spawn;cp.spawn=(c,a,o)=>oSpawn(c,c==='node'?['--stack-size=56000',...a]:a,o);
 const fs=require('fs'),path=require('path'),esbuild=require('esbuild-wasm');
 const root=process.argv[2];let ok=0,fail=0,skip=0;
 (async()=>{await esbuild.initialize({});

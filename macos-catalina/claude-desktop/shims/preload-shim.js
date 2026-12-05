@@ -11,3 +11,6 @@ cb.executeInMainWorld=function(o){var func=o&&o.func,args=(o&&o.args)||[];
  if(!("ok" in p))throw new Error("executeInMainWorld shim: main world did not run synchronously");
  if(!p.ok)throw new Error(p.v);return p.v};
 }catch(e){}})();
+
+;(function(){try{var el=require("electron");if(el.sharedTexture)return;var st={setSharedTextureReceiver:function(){},importSharedTexture:function(){throw new Error("sharedTexture no disponible en Electron 32")}};
+try{el.sharedTexture=st}catch(e){}if(!el.sharedTexture)Object.defineProperty(el,"sharedTexture",{value:st,configurable:true});}catch(e){}})();

@@ -12,7 +12,7 @@
 | Security | Low: nothing is patched. |
 | System Python | 3.8.2, pip 19.2.3, LibreSSL 2.8.3, no TLS 1.3 |
 | uv | 0.13.10 (`x86_64-apple-darwin`) in `~/.local/bin` |
-| graphify | package **`graphifyy`** (two `y`), 0.9.124 |
+| graphify | package **`graphifyy`** (two `y`), 0.9.127 |
 | Files | [`auto.sh`](auto.sh), [`sync.sh`](sync.sh), [`settings-hooks.json`](settings-hooks.json) |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |
 
@@ -52,3 +52,12 @@ Test the hook:
 ```bash
 echo '{"session_id":"x","cwd":"'"$PWD"'","hook_event_name":"PreToolUse","tool_name":"Grep","tool_input":{"pattern":"foo"}}' | graphify hook-guard search
 ```
+
+## Updating graphify
+
+```bash
+~/.local/bin/uv tool upgrade graphifyy
+~/.local/bin/graphify install --platform claude   # refreshes the /graphify skill to the same version
+```
+
+`~/.local/bin` isn't on bash's `$PATH` by default on Catalina; hooks use absolute paths so they work anyway. To run it by hand, add `export PATH="$HOME/.local/bin:$PATH"` to `~/.profile`. Tested on 2026-12-05: 0.9.124 → 0.9.127 with no hook changes.

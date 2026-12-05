@@ -61,14 +61,15 @@ find the latest version that works, check its signature, block updates and docum
 | I want… | On macOS 10.15 Catalina | Guide |
 |---|---|---|
 | **Claude Code** with **Opus 5.5** | Install 2.1.112 and let it update itself to the current native build with bridge dylibs ([`actualizar-claude-code.sh`](macos-catalina/claude-code/actualizar-claude-code.sh)); plan B: 2.1.112 patched to report 2.1.280 | [claude-code](macos-catalina/claude-code/README.en.md) |
-| The official **Claude Desktop** app | Rebuilt on **Electron 32.3.3** with shims and bridge dylibs | [claude-desktop](macos-catalina/claude-desktop/README.en.md) |
+| The official **Claude Desktop** app (18.35363.2) | Rebuilt on **Electron 32.3.3** with shims and bridge dylibs | [claude-desktop](macos-catalina/claude-desktop/README.en.md) |
 | **VS Code** + Claude Code extension | VS Code **1.94.2** / 1.97.2 (Intel) + extension **1.0.31** | [vscode](macos-catalina/vscode/README.en.md) |
 | **Spotify** | **1.2.37.701** (last version for 10.15) + new icon + updates blocked; Alexa via Spotify Connect | [spotify](macos-catalina/spotify/README.en.md) |
 | **ffmpeg** | MacPorts `ffmpeg 9.0.2` (Homebrew is gone, static builds need macOS 12) | [ffmpeg](macos-catalina/ffmpeg/README.en.md) |
 | Offline **subtitles** (`.srt`) | Vosk (Whisper won't install) | [subtitulos-vosk](macos-catalina/subtitulos-vosk/README.en.md) |
-| **graphify** (fewer tokens for Claude Code) + modern **Python** | graphify 0.9.124 on `uv` + Python 3.12, automatic in every project | [uv-python-graphify](macos-catalina/uv-python-graphify/README.en.md) |
+| **graphify** (fewer tokens for Claude Code) + modern **Python** | graphify 0.9.127 on `uv` + Python 3.12, automatic in every project | [uv-python-graphify](macos-catalina/uv-python-graphify/README.en.md) |
 | Control the Mac **from my phone** | Claude Remote Control (not "Devices": no Secure Enclave) | [control-desde-movil](macos-catalina/control-desde-movil/README.en.md) |
 | Everything for Catalina | Full list, versions that work, common techniques | [macos-catalina](macos-catalina/README.en.md) |
+| Something broke (black panels, crashes…) | Known bugs with screenshot, cause and fix | [bugs](bugs/README.en.md) |
 
 ## Common errors this repo fixes
 
@@ -81,6 +82,7 @@ If you searched for one of these, you're in the right place:
 - `dyld: Library not loaded: /System/Library/Frameworks/AVFAudio.framework` → [VS Code](macos-catalina/vscode/README.en.md)
 - Spotify *"Unsupported Platform – this version of Spotify is for macOS 11.0 or later"* → [Spotify](macos-catalina/spotify/README.en.md)
 - Claude Desktop *"requires macOS 13"* / crashes on launch → [Claude Desktop](macos-catalina/claude-desktop/README.en.md)
+- Claude Desktop built-in browser, menus or previews turn **black** → [Bugs](bugs/README.en.md#1-black-panels-menus-and-previews)
 - `curl: (35) … tlsv1 alert protocol version` → [Network, DNS & TLS](macos-catalina/red-y-dns/README.en.md)
 - `LSOpenURLsWithRole() failed with error -10825` → [Gather](macos-catalina/gather/README.en.md) · [VS Code](macos-catalina/vscode/README.en.md)
 
