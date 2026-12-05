@@ -1,7 +1,7 @@
 ---
 layout: null
 title: Run modern apps on old systems, no OS upgrade
-description: Run Claude Code with Opus 5.5, Claude Desktop, Spotify and VS Code on old computers that no longer get updates. No OS upgrade, every command included.
+description: Run Claude Code with Opus 5.5, Claude Desktop, Spotify and VS Code on old Macs without upgrading macOS. Tested on a 2013 MacBook Pro, every command included.
 lang: en
 permalink: /
 ---
@@ -17,13 +17,20 @@ permalink: /
   <link rel="alternate" hreflang="es" href="https://legacy.bertoproject.com/es/">
   <link rel="alternate" hreflang="x-default" href="https://legacy.bertoproject.com/">
   <link rel="preconnect" href="https://unpkg.com" crossorigin>
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
-  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
-  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+  <link rel="preload" as="image" href="/assets/models/poster.png" fetchpriority="high">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/GLTFLoader.js">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/DRACOLoader.js">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/environments/RoomEnvironment.js">
+  <link rel="modulepreload" href="/assets/macbook.js">
   <script type="module" src="/assets/macbook.js"></script>
-  <link rel="icon" type="image/png" href="/assets/icon-512.png">
-  <link rel="apple-touch-icon" href="/assets/icon-512.png">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/icon-96.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="stylesheet" href="/assets/site.css">
   <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/light/style.css">
   <script type="application/ld+json">
@@ -46,6 +53,9 @@ permalink: /
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
   <script defer src="/assets/site.js"></script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "legacy", "alternateName": "legacy · BertoProject", "description": "Guides, scripts and an AGENTS.md so Claude Code can install modern apps (Claude Code, Claude Desktop, Spotify, VS Code, ffmpeg) on old Macs without upgrading macOS.", "codeRepository": "https://github.com/BertoProyect/legacy", "url": "https://legacy.bertoproject.com/", "inLanguage": "en", "license": "https://opensource.org/licenses/MIT", "programmingLanguage": ["Shell", "JavaScript", "Python", "C"], "runtimePlatform": "macOS 10.15 Catalina", "image": "https://legacy.bertoproject.com/assets/og.png", "author": {"@type": "Person", "name": "BertoProject", "url": "https://bertoproject.com", "sameAs": ["https://www.tiktok.com/@berto.project", "https://www.instagram.com/berto.project", "https://www.youtube.com/@bertoprojectt", "https://github.com/BertoProyect"]}}
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -176,8 +186,8 @@ claude --model claude-opus-4-6</code></pre>
 
     <section class="sec">
       <div class="wrap">
-        <h2>The method, in five steps.</h2>
-        <p class="sec__lead">The same moves worked for every app. Never upgrade the OS, never switch off a security control.</p>
+        <h2>What Claude Code does for you.</h2>
+        <p class="sec__lead">In step 3 you don't do anything by hand: Claude Code follows this method, the same one that worked for every app. It never upgrades the OS and never switches off a security control.</p>
         <ol class="steps">
           <li><h3>Check what it needs</h3><p><code>LSMinimumSystemVersion</code>, <code>otool -l</code> for <code>minos</code>, <code>otool -L</code> for frameworks.</p></li>
           <li><h3>Find the last version</h3><p>GitHub releases, vendor update URLs, Homebrew's API or the Internet Archive.</p></li>

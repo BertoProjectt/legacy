@@ -42,8 +42,6 @@ async function start() {
   mount.style.aspectRatio = '1 / 0.86';
   mount.style.overflow = 'hidden';
 
-  // Let the headline animate first; the 3D starts right after.
-  await new Promise((r) => setTimeout(r, 600));
 
   let renderer;
   try {
@@ -204,7 +202,8 @@ async function start() {
   new ResizeObserver(resize).observe(mount);
 
   // Drag to rotate (horizontal spins 360°, vertical tilts a little). Vertical page scroll still works on touch.
-  let ry = fixedRy !== null ? fixedRy : -0.5, rx = 0, vy = 0, vx = 0, dragging = false, lastX = 0, lastY = 0, idleAt = 0;
+  let ry = fixedRy !== null ? fixedRy : -0.5, rx = 0, vy = 0, vx = 0, dragging = false, lastX = 0, lastY = 0, idleAt = performance.now();
+  const t0 = performance.now(); // first frame = the poster: no float offset, Claude on screen, spin eases in
   const el = renderer.domElement;
   el.addEventListener('pointerdown', (e) => {
     dragging = true; lastX = e.clientX; lastY = e.clientY; vy = vx = 0;
@@ -248,11 +247,11 @@ async function start() {
       if (!reduce && now - idleAt > 1200) ry += AUTO_SPEED * dt * Math.min(1, (now - idleAt - 1200) / 1500);
     }
     // screen logos: hard cut every SWAP_MS
-    const si = reduce ? 0 : Math.floor(now / SWAP_MS) % screenTexs.length;
+    const si = reduce ? 0 : Math.floor(Math.max(0, now - t0) / SWAP_MS) % screenTexs.length;
     if (screenMat.map !== screenTexs[si]) screenMat.map = screenTexs[si];
     pivot.rotation.y = ry;
     placeCamera(rx); // vertical drag moves the camera up/down instead of tilting the laptop
-    const bob = reduce ? 0 : Math.sin(now / 1100) * 0.35;
+    const bob = reduce ? 0 : Math.sin(Math.max(0, now - t0) / 1100) * 0.35;
     floater.position.y = bob;
     const s = 1 - bob * 0.12;
     shadow.scale.set(s, s, 1);
@@ -260,6 +259,8 @@ async function start() {
     renderer.render(scene, camera);
   }
   requestAnimationFrame(frame);
+  // The still poster (same first frame) shows while loading; once the live canvas has faded in, drop it
+  setTimeout(() => mount.classList.add('live'), 900);
   if (params.has('debug')) { window.__macFrame = (t) => { last = t - 16; forced = true; frame(t); forced = false; }; window.__macSet = (v) => { ry = v; vy = 0; }; }
   mount.classList.add('ready');
 }

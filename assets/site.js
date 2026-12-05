@@ -40,7 +40,7 @@
   // Hero: headline in, then the error gets struck through and the fix types in
   var tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
   tl.from('.hero h1, .hero__sub, .hero__cta', { y: 24, autoAlpha: 0, duration: 0.9, stagger: 0.08 })
-    .from('.mac', { y: 30, autoAlpha: 0, duration: 1.1 }, '-=0.6');
+    .from('.mac', { autoAlpha: 0, duration: 0.5 }, 0);
   // Safety net: if the page is busy (slow machine), never leave the headline hidden
   setTimeout(function () { if (tl.progress() < 1) tl.progress(1); }, 2500);
 
