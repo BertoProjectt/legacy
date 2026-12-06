@@ -122,15 +122,15 @@ In macOS's native full screen, Electron makes the title bar of frameless windows
 
 ### How to fix it
 
-[`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js) swaps native full screen for **simple full screen** (`setSimpleFullScreen`): the window fills the screen with no title bar, so nothing grey sits on top. Only the menu bar can show at the top, and it hides as soon as you move the pointer down, like in any app.
+[`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js) changes what "full screen" means: the normal window fills the whole screen (`setBounds` to the display size). There's no grey title bar because it never enters native full screen, and the **traffic lights stay built in** next to "hide sidebar" and the Claude / Claude Code switch. With an auto-hiding menu bar it looks just like full screen.
 
-- `setFullScreen()` and `isFullScreen()` go through the simple version, and `enter-full-screen`/`leave-full-screen` are emitted so the app knows (View → Full Screen and ⌃⌘F keep working).
-- The green button no longer opens a separate desktop: it zooms (`setFullScreenable(false)`). With an auto-hiding menu bar it fills the screen anyway.
-- If anything enters native full screen, it's left and replaced by the simple one.
+- `setFullScreen()` and `isFullScreen()` use this mode, so View → Full Screen and ⌃⌘F keep working, and leaving restores the window size.
+- Claude's web UI drops the traffic-light gap when it thinks it's full screen; `leave-full-screen` is emitted (also after every reload) so it keeps it.
+- The green button no longer opens a separate desktop: it zooms (`setFullScreenable(false)`). If anything enters native full screen, it's left and replaced by this mode.
 
-A first attempt moved the views down 46 px when the pointer reached the top; it left a white block and was dropped.
+Two earlier attempts were dropped: moving the views down 46 px when the pointer reached the top (left a white block) and macOS simple full screen (removes the traffic lights).
 
-![After: full screen with no title bar, Claude's bar fully visible](img/pantalla-completa-despues.png)
+![After: the window fills the screen, traffic lights built in, no grey bar](img/pantalla-completa-despues.png)
 
 ### Side effect it also fixes
 

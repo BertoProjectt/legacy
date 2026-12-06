@@ -122,15 +122,15 @@ En la pantalla completa nativa de macOS, Electron vuelve opaca y visible la barr
 
 ### Cómo se corrige
 
-[`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js) cambia la pantalla completa nativa por la **pantalla completa simple** (`setSimpleFullScreen`): la ventana ocupa toda la pantalla sin barra de título, así que no hay nada gris encima. Arriba solo puede salir la barra de menús, que se oculta en cuanto bajas el ratón, como en cualquier app.
+[`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js) cambia qué es «pantalla completa»: la ventana normal pasa a ocupar toda la pantalla (`setBounds` con el tamaño de la pantalla). No hay barra de título gris porque nunca entra en la pantalla completa nativa, y los **semáforos siguen integrados** junto a «ocultar barra lateral» y el selector Claude / Claude Code. Con la barra de menús en ocultación automática se ve igual que la pantalla completa.
 
-- `setFullScreen()` e `isFullScreen()` pasan por la versión simple, y se emiten `enter-full-screen`/`leave-full-screen` para que la app se entere (el menú Ver → Pantalla completa y ⌃⌘F siguen funcionando).
-- El botón verde ya no abre otro escritorio: maximiza (`setFullScreenable(false)`). Con la barra de menús oculta, ocupa toda la pantalla igual.
-- Si algo entra en la pantalla completa nativa, se sale de ella y se pasa a la simple.
+- `setFullScreen()` e `isFullScreen()` usan ese modo, así que Ver → Pantalla completa y ⌃⌘F siguen funcionando, y al salir la ventana vuelve a su tamaño.
+- La web de Claude quita el hueco de los semáforos cuando cree que hay pantalla completa; se le emite `leave-full-screen` (también tras cada recarga) para que lo mantenga.
+- El botón verde ya no abre otro escritorio: maximiza (`setFullScreenable(false)`). Si algo entra en la pantalla completa nativa, se sale y se pasa a este modo.
 
-Un primer intento bajaba 46 px las vistas al llevar el ratón arriba; dejaba un bloque blanco y se descartó.
+Se descartaron dos intentos: bajar 46 px las vistas al llevar el ratón arriba (dejaba un bloque blanco) y la pantalla completa simple de macOS (quita los semáforos).
 
-![Después: pantalla completa sin barra de título, la barra de Claude se ve entera](img/pantalla-completa-despues.png)
+![Después: la ventana ocupa toda la pantalla, con los semáforos integrados y sin barra gris](img/pantalla-completa-despues.png)
 
 ### Efecto secundario que también arregla
 

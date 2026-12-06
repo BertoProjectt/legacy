@@ -209,24 +209,37 @@ app.on("web-contents-created", (_e, wc) => {
   wc.on("dom-ready", () => { try { wc.executeJavaScriptInIsolatedWorld(998, [{ code: MASK_FIX }]).catch(() => {}); } catch (e) {} });
 });
 // Pantalla completa en 10.15: en la nativa, Electron vuelve opaca la barra de título y al llevar el ratón arriba
-// macOS la baja (gris, con "Claude") encima de la barra de la app. Se usa la pantalla completa simple (sin barra de
-// título; arriba solo sale la barra de menús) y el botón verde maximiza en vez de abrir otro escritorio.
+// macOS la baja (gris, con "Claude") encima de la barra de la app; la "simple" quita también los semáforos.
+// Aquí "pantalla completa" = la ventana normal ocupando toda la pantalla: sin barra gris y con los semáforos
+// integrados (a la web se le dice que no hay pantalla completa para que les deje su hueco). El botón verde maximiza.
 (() => {
-  const { BrowserWindow } = electron, P = BrowserWindow.prototype;
-  const oSetFS = P.setFullScreen, oIsFS = P.isFullScreen, oSetFSable = P.setFullScreenable;
+  const { BrowserWindow, screen } = electron, P = BrowserWindow.prototype;
+  const oSetFS = P.setFullScreen, oIsFS = P.isFullScreen, oSetFSable = P.setFullScreenable, filled = new WeakMap();
   P.setFullScreenable = function () { return oSetFSable.call(this, false); };
-  P.isFullScreen = function () { return this.isSimpleFullScreen() || oIsFS.call(this); };
+  P.isFullScreen = function () { return filled.has(this) || oIsFS.call(this); };
+  // La web quita el hueco de los semáforos si cree que hay pantalla completa: se le dice que no.
+  const keepLights = w => setTimeout(() => { if (!w.isDestroyed()) w.emit("leave-full-screen"); }, 300);
   P.setFullScreen = function (on) {
-    on = !!on;
     if (oIsFS.call(this)) oSetFS.call(this, false);
-    if (this.isSimpleFullScreen() === on) return;
-    this.setSimpleFullScreen(on);
-    this.emit(on ? "enter-full-screen" : "leave-full-screen");
+    if (!!on === filled.has(this)) return;
+    if (on) {
+      filled.set(this, this.getBounds());
+      this.setBounds(screen.getDisplayMatching(this.getBounds()).bounds);
+      keepLights(this);
+    } else {
+      const b = filled.get(this); filled.delete(this);
+      if (b) this.setBounds(b);
+    }
   };
   app.on("browser-window-created", (_e, w) => {
     try { oSetFSable.call(w, false); } catch (e) {}
-    w.on("enter-full-screen", () => { if (oIsFS.call(w)) { const was = w.isSimpleFullScreen(); oSetFS.call(w, false); w.once("leave-full-screen", () => setTimeout(() => w.setFullScreen(!was), 50)); } });
+    w.on("enter-full-screen", () => { if (oIsFS.call(w)) { oSetFS.call(w, false); w.once("leave-full-screen", () => setTimeout(() => w.setFullScreen(true), 50)); } });
+    w.on("will-resize", () => filled.delete(w));
   });
+  app.on("web-contents-created", (_e, wc) => wc.on("did-finish-load", () => {
+    const w = BrowserWindow.getAllWindows().find(x => filled.has(x) && x.contentView.children.some(v => v.webContents === wc));
+    if (w) keepLights(w);
+  }));
 })();
 try { const f = path.join(os.homedir(), ".claude-port-debug.js"); if (fs.existsSync(f)) require(f); } catch (e) { console.error("[cc-port] debug hook", e); }
 require("./launcher.js");
