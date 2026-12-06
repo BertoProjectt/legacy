@@ -185,7 +185,7 @@ IDs que se pueden forzar a mano:
 **Sin Claude Desktop** (lo recomendado):
 
 ```bash
-git clone https://github.com/BertoProyect/legacy.git
+git clone https://github.com/BertoProjectt/legacy.git
 bash legacy/macos-catalina/claude-code/actualizar-claude-code.sh        # la última
 bash legacy/macos-catalina/claude-code/actualizar-claude-code.sh 2.1.337 # o una concreta
 ```

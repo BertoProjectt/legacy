@@ -43,7 +43,7 @@
 ## Instalar
 
 ```bash
-git clone https://github.com/BertoProyect/legacy.git
+git clone https://github.com/BertoProjectt/legacy.git
 cd legacy/macos-catalina/claude-desktop
 ./setup.sh
 ```

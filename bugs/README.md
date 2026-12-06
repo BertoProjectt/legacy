@@ -12,7 +12,7 @@ Aquí se documentan los fallos que aparecen al usar apps modernas en sistemas an
 | 4 | [Modales y menús con el interior en negro (máscaras degradadas)](#4-modales-y-menús-con-el-interior-en-negro-máscaras-degradadas) | Claude Desktop | macOS 10.15 · Intel Iris | Corregido (2026-12-06) |
 | 5 | [En pantalla completa la barra de título tapa la barra de Claude](#5-en-pantalla-completa-la-barra-de-título-tapa-la-barra-de-claude) | Claude Desktop | macOS 10.15 | Corregido (2026-12-06) |
 
-¿Has encontrado otro? Abre un [issue](https://github.com/BertoProyect/legacy/issues/new?labels=bug) con una captura, el sistema, la versión de la app y lo que sale en el log.
+¿Has encontrado otro? Abre un [issue](https://github.com/BertoProjectt/legacy/issues/new?labels=bug) con una captura, el sistema, la versión de la app y lo que sale en el log.
 
 ---
 

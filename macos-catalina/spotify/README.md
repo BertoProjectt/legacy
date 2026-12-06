@@ -19,7 +19,7 @@
 ## Instalación rápida
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/BertoProyect/legacy/main/macos-catalina/spotify/instalar-spotify-catalina.sh
+curl -fsSLO https://raw.githubusercontent.com/BertoProjectt/legacy/main/macos-catalina/spotify/instalar-spotify-catalina.sh
 less instalar-spotify-catalina.sh     # léelo antes de ejecutarlo
 bash instalar-spotify-catalina.sh
 ```

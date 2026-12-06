@@ -34,7 +34,7 @@ claude --model claude-opus-4-6
 **2. Ask it to update itself.** Paste this into Claude Code:
 
 ```text
-Clone https://github.com/BertoProyect/legacy, read AGENTS.md and macos-catalina/claude-code/README.en.md,
+Clone https://github.com/BertoProjectt/legacy, read AGENTS.md and macos-catalina/claude-code/README.en.md,
 then read and run macos-catalina/claude-code/actualizar-claude-code.sh.
 Check that `claude --version` works and that auto-updates stay off.
 ```

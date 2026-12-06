@@ -143,7 +143,7 @@ The interactive `/model` menu only lists models 2.1.112 knew, but the exact ID i
 **Without Claude Desktop** (recommended):
 
 ```bash
-git clone https://github.com/BertoProyect/legacy.git
+git clone https://github.com/BertoProjectt/legacy.git
 bash legacy/macos-catalina/claude-code/actualizar-claude-code.sh        # latest
 bash legacy/macos-catalina/claude-code/actualizar-claude-code.sh 2.1.337 # or a specific one
 ```

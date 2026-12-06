@@ -12,7 +12,7 @@ Bugs found while running modern apps on old systems: what they look like, why th
 | 4 | [Black dialogs and menus (gradient masks)](#4-black-dialogs-and-menus-gradient-masks) | Claude Desktop | macOS 10.15 · Intel Iris | Fixed (2026-12-06) |
 | 5 | [In full screen the title bar covers Claude's top bar](#5-in-full-screen-the-title-bar-covers-claudes-top-bar) | Claude Desktop | macOS 10.15 | Fixed (2026-12-06) |
 
-Found another one? Open an [issue](https://github.com/BertoProyect/legacy/issues/new?labels=bug) with a screenshot, your system, the app version and what the log says.
+Found another one? Open an [issue](https://github.com/BertoProjectt/legacy/issues/new?labels=bug) with a screenshot, your system, the app version and what the log says.
 
 ---
 
