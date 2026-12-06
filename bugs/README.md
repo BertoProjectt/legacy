@@ -9,6 +9,8 @@ Aquí se documentan los fallos que aparecen al usar apps modernas en sistemas an
 | 1 | [Paneles, menús y vistas previas en negro](#1-paneles-menús-y-vistas-previas-en-negro) | Claude Desktop | macOS 10.15 · Intel Iris | Corregido (2026-12-05) |
 | 2 | [Claude Desktop 18 no transpila: "Maximum call stack size exceeded"](#2-claude-desktop-18-no-transpila-maximum-call-stack-size-exceeded) | Claude Desktop | macOS 10.15 | Corregido (2026-12-05) |
 | 3 | [Claude Desktop 18 falla al arrancar: APIs que no existen en Electron 32](#3-claude-desktop-18-falla-al-arrancar-apis-que-no-existen-en-electron-32) | Claude Desktop | macOS 10.15 | Corregido (2026-12-05) |
+| 4 | [Modales y menús con el interior en negro (máscaras degradadas)](#4-modales-y-menús-con-el-interior-en-negro-máscaras-degradadas) | Claude Desktop | macOS 10.15 · Intel Iris | Corregido (2026-12-06) |
+| 5 | [En pantalla completa la barra de título tapa la barra de Claude](#5-en-pantalla-completa-la-barra-de-título-tapa-la-barra-de-claude) | Claude Desktop | macOS 10.15 | Corregido (2026-12-06) |
 
 ¿Has encontrado otro? Abre un [issue](https://github.com/BertoProyect/legacy/issues/new?labels=bug) con una captura, el sistema, la versión de la app y lo que sale en el log.
 
@@ -45,6 +47,8 @@ Con esto el canvas 2D se dibuja por software y se compone como el resto de la p�
 
 Para probarlo sin reconstruir: cierra Claude y ábrelo con `open -a Claude --args --disable-accelerated-2d-canvas`.
 
+Este arreglo cubre la foto del navegador. Los modales y menús que seguían en negro tenían otra causa: ver el [bug #4](#4-modales-y-menús-con-el-interior-en-negro-máscaras-degradadas).
+
 ---
 
 ## 2. Claude Desktop 18 no transpila: "Maximum call stack size exceeded"
@@ -77,3 +81,47 @@ Para probarlo sin reconstruir: cierra Claude y ábrelo con `open -a Claude --arg
 | `sharedTexture` (solo lo usa el simulador) | Stub en [`shims/preload-shim.js`](../macos-catalina/claude-desktop/shims/preload-shim.js) |
 
 También cambió el clic en el icono de la barra de menús (ahora abre la ventana rápida, que exige macOS 14): [`inject.js`](../macos-catalina/claude-desktop/inject.js) reconoce el código nuevo y el clic sigue abriendo el menú de uso.
+
+---
+
+## 4. Modales y menús con el interior en negro (máscaras degradadas)
+
+**App:** Claude Desktop 18.35363.2 · **Sistema:** macOS 10.15.7, Intel Iris
+
+### Cómo se ve
+
+El modal «Nuevo proyecto» sale con el título y los botones, pero todo el interior en negro. Igual en menús largos con scroll (por ejemplo el de plugins o el de instrucciones), que además se ven negros con un degradado abajo.
+
+![Antes: el modal Nuevo proyecto con el interior en negro](img/modal-negro-antes.png)
+
+### Por qué pasa
+
+Esas zonas tienen scroll y un difuminado arriba y abajo hecho con `mask-image: linear-gradient(...)` (clases como `scroll-fade-y`). En la Intel Iris con Catalina, la GPU compone en negro las capas con máscara en degradado. Comprobado en vivo: al quitar la máscara, el modal aparece al instante. No depende del canvas (bug #1) ni del backend gráfico: con `--use-angle=gl` sigue negro.
+
+### Cómo se corrige
+
+[`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js) inyecta en cada página, en un mundo aislado, un script que recorre las hojas de estilo y pone `mask-image: none` solo en las reglas cuya máscara es un degradado (`linear-gradient`, `radial-gradient` o las variables `--tw-mask-*`, `--fade`…). Las máscaras con `url()` (iconos) no se tocan. Un `MutationObserver` aplica lo mismo a las hojas que se cargan después. Lo único que se pierde es el difuminado de los bordes al hacer scroll.
+
+![Después: el modal completo, con nombre, descripción y contexto](img/modal-negro-despues.png)
+
+---
+
+## 5. En pantalla completa la barra de título tapa la barra de Claude
+
+**App:** Claude Desktop (port sobre Electron 32) · **Sistema:** macOS 10.15.7 con la barra de menús en ocultación automática
+
+### Cómo se ve
+
+Con Claude en pantalla completa, al llevar el ratón arriba macOS baja la barra de menús y una barra de título gris con el texto «Claude». Las dos se ponen encima de la barra de Claude (mostrar barra lateral, atrás, adelante…), los semáforos quedan cortados y esos botones no se pueden pulsar.
+
+![Antes: barra de menús y barra de título encima de la barra de Claude](img/pantalla-completa-antes.png)
+
+### Por qué pasa
+
+En pantalla completa, Electron vuelve opaca y visible la barra de título de las ventanas sin marco. En macOS modernos esa franja es transparente y la app se ve debajo; en Catalina sale gris y tapa los primeros ~46 px de la página.
+
+### Cómo se corrige
+
+[`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js) vigila el cursor cada 120 ms cuando la ventana está en pantalla completa y enfocada. Si llega al borde de arriba (donde macOS baja esas barras), baja 46 px las vistas de la ventana, como hace Safari. Cuando el ratón se aleja, las devuelve a su sitio. También intercepta `View.setBounds` para que los cambios de tamaño que haga la app mientras tanto respeten ese hueco.
+
+![Después: las barras de macOS quedan encima de un hueco y la barra de Claude se ve completa debajo](img/pantalla-completa-despues.png)

@@ -202,5 +202,35 @@ if (process.platform === "darwin") app.whenReady().then(() => setTimeout(() => {
   app.on("browser-window-focus", (_e, w) => schedule(w, 1200));
   app.whenReady().then(() => setInterval(() => { for (const w of BrowserWindow.getAllWindows()) sweep(w); }, 4000));
 })();
+// Intel Iris + 10.15: los elementos con mask-image en degradado (difuminados de scroll en modales, menús, listas)
+// se componen en negro. Se quitan esas máscaras de las hojas de estilo; las de iconos (url()) se respetan.
+const MASK_FIX = "(()=>{if(window.__ccMaskFix)return \"ya\";window.__ccMaskFix=1;const RE=/(gradient\\(|var\\(--(tw-mask|fade|_fade|copy-mask))/;const done=new WeakSet();let n=0;\nconst fixRules=rs=>{for(const r of rs){if(r.cssRules)fixRules(r.cssRules);const st=r.style;if(!st)continue;for(const p of[\"mask-image\",\"-webkit-mask-image\",\"mask\",\"-webkit-mask\"]){const v=st.getPropertyValue(p);if(v&&RE.test(v)){st.setProperty(p,\"none\",st.getPropertyPriority(p));n++}}}};\nconst scan=()=>{for(const s of document.styleSheets){if(done.has(s))continue;try{fixRules(s.cssRules);done.add(s)}catch(e){}}};\nscan();new MutationObserver(scan).observe(document.documentElement,{childList:true,subtree:true});return \"fixed \"+n})()";
+app.on("web-contents-created", (_e, wc) => {
+  wc.on("dom-ready", () => { try { wc.executeJavaScriptInIsolatedWorld(998, [{ code: MASK_FIX }]).catch(() => {}); } catch (e) {} });
+});
+// Pantalla completa en 10.15: al llevar el ratón arriba, macOS baja la barra de menús y una barra de título
+// opaca (Electron la hace visible en pantalla completa) que tapa la barra superior de Claude. Mientras está
+// a la vista se bajan las vistas de la ventana, como hace Safari.
+(() => {
+  const { BrowserWindow, View, screen } = electron;
+  const DY = 46, logical = new WeakMap(), shifted = new WeakMap();
+  const kids = w => (w.contentView && w.contentView.children) || [];
+  const oSet = View.prototype.setBounds;
+  const place = (v, dy) => { const b = logical.get(v) || v.getBounds(); logical.set(v, b); oSet.call(v, dy ? { x: b.x, y: b.y + dy, width: b.width, height: Math.max(0, b.height - dy) } : b); };
+  View.prototype.setBounds = function (b) {
+    const w = BrowserWindow.getAllWindows().find(x => shifted.get(x) && kids(x).includes(this));
+    if (!w) { logical.delete(this); return oSet.call(this, b); }
+    logical.set(this, b); place(this, DY);
+  };
+  const apply = (w, on) => { if (!!shifted.get(w) === on) return; shifted.set(w, on); for (const v of kids(w)) place(v, on ? DY : 0); if (!on) for (const v of kids(w)) logical.delete(v); };
+  app.whenReady().then(() => setInterval(() => {
+    for (const w of BrowserWindow.getAllWindows()) {
+      if (w.isDestroyed()) continue;
+      if (!w.isFullScreen() || !w.isFocused()) { apply(w, false); continue; }
+      const d = screen.getDisplayMatching(w.getBounds()).bounds, y = screen.getCursorScreenPoint().y - d.y;
+      if (y <= 2) apply(w, true); else if (y > DY + 30) apply(w, false);
+    }
+  }, 120));
+})();
 try { const f = path.join(os.homedir(), ".claude-port-debug.js"); if (fs.existsSync(f)) require(f); } catch (e) { console.error("[cc-port] debug hook", e); }
 require("./launcher.js");

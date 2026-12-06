@@ -9,6 +9,8 @@ Bugs found while running modern apps on old systems: what they look like, why th
 | 1 | [Black panels, menus and previews](#1-black-panels-menus-and-previews) | Claude Desktop | macOS 10.15 · Intel Iris | Fixed (2026-12-05) |
 | 2 | [Claude Desktop 18 won't transpile: "Maximum call stack size exceeded"](#2-claude-desktop-18-wont-transpile-maximum-call-stack-size-exceeded) | Claude Desktop | macOS 10.15 | Fixed (2026-12-05) |
 | 3 | [Claude Desktop 18 fails on launch: APIs missing in Electron 32](#3-claude-desktop-18-fails-on-launch-apis-missing-in-electron-32) | Claude Desktop | macOS 10.15 | Fixed (2026-12-05) |
+| 4 | [Black dialogs and menus (gradient masks)](#4-black-dialogs-and-menus-gradient-masks) | Claude Desktop | macOS 10.15 · Intel Iris | Fixed (2026-12-06) |
+| 5 | [In full screen the title bar covers Claude's top bar](#5-in-full-screen-the-title-bar-covers-claudes-top-bar) | Claude Desktop | macOS 10.15 | Fixed (2026-12-06) |
 
 Found another one? Open an [issue](https://github.com/BertoProyect/legacy/issues/new?labels=bug) with a screenshot, your system, the app version and what the log says.
 
@@ -45,6 +47,8 @@ The 2D canvas is then drawn in software and composited like the rest of the page
 
 To try it without rebuilding: quit Claude and run `open -a Claude --args --disable-accelerated-2d-canvas`.
 
+This fixes the browser picture. Dialogs and menus that stayed black had a different cause: see [bug #4](#4-black-dialogs-and-menus-gradient-masks).
+
 ---
 
 ## 2. Claude Desktop 18 won't transpile: "Maximum call stack size exceeded"
@@ -77,3 +81,47 @@ To try it without rebuilding: quit Claude and run `open -a Claude --args --disab
 | `sharedTexture` (only used by the simulator) | Stub in [`shims/preload-shim.js`](../macos-catalina/claude-desktop/shims/preload-shim.js) |
 
 Clicking the menu bar icon also changed (it now opens the quick window, which needs macOS 14): [`inject.js`](../macos-catalina/claude-desktop/inject.js) recognizes the new code and the click still opens the usage menu.
+
+---
+
+## 4. Black dialogs and menus (gradient masks)
+
+**App:** Claude Desktop 18.35363.2 · **System:** macOS 10.15.7, Intel Iris
+
+### What it looks like
+
+The "New project" dialog shows its title and buttons, but the whole inside is black. Same for long scrolling menus (plugins, instructions), which show black with a gradient at the bottom.
+
+![Before: the New project dialog with a black body](img/modal-negro-antes.png)
+
+### Why it happens
+
+Those areas scroll and fade at the edges with `mask-image: linear-gradient(...)` (classes like `scroll-fade-y`). On Intel Iris under Catalina the GPU composites gradient-masked layers as black. Verified live: removing the mask makes the dialog appear instantly. It isn't the canvas (bug #1) or the graphics backend: `--use-angle=gl` is still black.
+
+### How to fix it
+
+[`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js) injects into every page, in an isolated world, a script that walks the stylesheets and sets `mask-image: none` only on rules whose mask is a gradient (`linear-gradient`, `radial-gradient` or the `--tw-mask-*`, `--fade`… variables). `url()` masks (icons) are left alone. A `MutationObserver` does the same for stylesheets loaded later. The only loss is the edge fade while scrolling.
+
+![After: the full dialog with name, description and context](img/modal-negro-despues.png)
+
+---
+
+## 5. In full screen the title bar covers Claude's top bar
+
+**App:** Claude Desktop (Electron 32 port) · **System:** macOS 10.15.7 with an auto-hiding menu bar
+
+### What it looks like
+
+With Claude in full screen, moving the pointer to the top makes macOS slide down the menu bar and a grey title bar reading "Claude". Both sit on top of Claude's own bar (sidebar toggle, back, forward…), the traffic lights are cut off and those buttons can't be clicked.
+
+![Before: menu bar and title bar covering Claude's top bar](img/pantalla-completa-antes.png)
+
+### Why it happens
+
+In full screen, Electron makes the title bar of frameless windows visible and opaque. On modern macOS that strip is transparent and the app shows through; on Catalina it's grey and covers the top ~46 px of the page.
+
+### How to fix it
+
+[`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js) checks the pointer every 120 ms while the window is full screen and focused. When it reaches the top edge (where macOS reveals those bars), it moves the window's views down 46 px, like Safari does, and moves them back when the pointer leaves. It also wraps `View.setBounds` so resizes the app makes in the meantime keep that gap.
+
+![After: the macOS bars sit over an empty strip and Claude's bar is fully visible below](img/pantalla-completa-despues.png)
