@@ -118,10 +118,20 @@ Con Claude en pantalla completa, al llevar el ratón arriba macOS baja la barra 
 
 ### Por qué pasa
 
-En pantalla completa, Electron vuelve opaca y visible la barra de título de las ventanas sin marco. En macOS modernos esa franja es transparente y la app se ve debajo; en Catalina sale gris y tapa los primeros ~46 px de la página.
+En la pantalla completa nativa de macOS, Electron vuelve opaca y visible la barra de título de las ventanas sin marco. En macOS modernos esa franja es transparente y la app se ve debajo; en Catalina sale gris y tapa los primeros ~46 px de la página.
 
 ### Cómo se corrige
 
-[`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js) vigila el cursor cada 120 ms cuando la ventana está en pantalla completa y enfocada. Si llega al borde de arriba (donde macOS baja esas barras), baja 46 px las vistas de la ventana, como hace Safari. Cuando el ratón se aleja, las devuelve a su sitio. También intercepta `View.setBounds` para que los cambios de tamaño que haga la app mientras tanto respeten ese hueco.
+[`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js) cambia la pantalla completa nativa por la **pantalla completa simple** (`setSimpleFullScreen`): la ventana ocupa toda la pantalla sin barra de título, así que no hay nada gris encima. Arriba solo puede salir la barra de menús, que se oculta en cuanto bajas el ratón, como en cualquier app.
 
-![Después: las barras de macOS quedan encima de un hueco y la barra de Claude se ve completa debajo](img/pantalla-completa-despues.png)
+- `setFullScreen()` e `isFullScreen()` pasan por la versión simple, y se emiten `enter-full-screen`/`leave-full-screen` para que la app se entere (el menú Ver → Pantalla completa y ⌃⌘F siguen funcionando).
+- El botón verde ya no abre otro escritorio: maximiza (`setFullScreenable(false)`). Con la barra de menús oculta, ocupa toda la pantalla igual.
+- Si algo entra en la pantalla completa nativa, se sale de ella y se pasa a la simple.
+
+Un primer intento bajaba 46 px las vistas al llevar el ratón arriba; dejaba un bloque blanco y se descartó.
+
+![Después: pantalla completa sin barra de título, la barra de Claude se ve entera](img/pantalla-completa-despues.png)
+
+### Efecto secundario que también arregla
+
+La pantalla completa nativa abre un escritorio aparte. Tras cada reconstrucción, macOS pide permiso del llavero al arrancar, y ese diálogo se quedaba escondido en ese escritorio en blanco: Claude parecía colgado (pantalla blanca, el log se paraba en `Starting app`). Sin escritorio aparte, el diálogo sale delante. Si te vuelve a pasar: ⌃→ o Mission Control, busca el diálogo «Claude Safe Storage» y pulsa **Permitir siempre**.

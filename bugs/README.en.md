@@ -118,10 +118,20 @@ With Claude in full screen, moving the pointer to the top makes macOS slide down
 
 ### Why it happens
 
-In full screen, Electron makes the title bar of frameless windows visible and opaque. On modern macOS that strip is transparent and the app shows through; on Catalina it's grey and covers the top ~46 px of the page.
+In macOS's native full screen, Electron makes the title bar of frameless windows visible and opaque. On modern macOS that strip is transparent and the app shows through; on Catalina it's grey and covers the top ~46 px of the page.
 
 ### How to fix it
 
-[`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js) checks the pointer every 120 ms while the window is full screen and focused. When it reaches the top edge (where macOS reveals those bars), it moves the window's views down 46 px, like Safari does, and moves them back when the pointer leaves. It also wraps `View.setBounds` so resizes the app makes in the meantime keep that gap.
+[`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js) swaps native full screen for **simple full screen** (`setSimpleFullScreen`): the window fills the screen with no title bar, so nothing grey sits on top. Only the menu bar can show at the top, and it hides as soon as you move the pointer down, like in any app.
 
-![After: the macOS bars sit over an empty strip and Claude's bar is fully visible below](img/pantalla-completa-despues.png)
+- `setFullScreen()` and `isFullScreen()` go through the simple version, and `enter-full-screen`/`leave-full-screen` are emitted so the app knows (View → Full Screen and ⌃⌘F keep working).
+- The green button no longer opens a separate desktop: it zooms (`setFullScreenable(false)`). With an auto-hiding menu bar it fills the screen anyway.
+- If anything enters native full screen, it's left and replaced by the simple one.
+
+A first attempt moved the views down 46 px when the pointer reached the top; it left a white block and was dropped.
+
+![After: full screen with no title bar, Claude's bar fully visible](img/pantalla-completa-despues.png)
+
+### Side effect it also fixes
+
+Native full screen opens a separate desktop. After every rebuild macOS asks for keychain access on launch, and that dialog got stuck on the blank desktop: Claude looked frozen (white screen, log stopped at `Starting app`). With no separate desktop, the dialog shows in front. If it happens again: ⌃→ or Mission Control, find the "Claude Safe Storage" dialog and click **Always Allow**.
