@@ -2,7 +2,7 @@
 
 > Tested guides, scripts and an AGENTS.md for running modern apps (Claude Code, Claude Desktop, Spotify, VS Code, ffmpeg…) on old Macs without upgrading macOS. Tested on a 2013 MacBook Pro with macOS 10.15 Catalina (November–December 2026), plus a cross-version reference for macOS 10.13 to 12. Spanish (default) and English.
 
-Key facts: official Claude Code and Claude Desktop need macOS 13. On Catalina, Claude Code runs as the current official native binary relinked to bridge dylibs (tested with 2.1.337 and Claude Opus 5.5), and Claude Desktop runs rebuilt on Electron 32.3.3. Big Sur and Monterey are untested. The site never recommends upgrading macOS, OpenCore Legacy Patcher or disabling SIP.
+Key facts: official Claude Code and Claude Desktop need macOS 13. On Catalina, Claude Code runs as the current official native binary relinked to bridge dylibs (tested with 2.1.337 and Claude Opus 5.5), and Claude Desktop runs rebuilt on Electron 32.3.3. Big Sur and Monterey are untested. Spotify: the last version for Catalina is 1.2.37.701 (1.2.38.720+ needs macOS 11, current needs macOS 13); there is no official "Spotify-10.15.dmg", the official Spotify.dmg is always the current version. The site never recommends upgrading macOS, OpenCore Legacy Patcher or disabling SIP.
 
 ## Old Mac reference (any macOS 10.13–12)
 

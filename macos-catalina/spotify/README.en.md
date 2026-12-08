@@ -23,6 +23,8 @@ less instalar-spotify-catalina.sh     # read it before running
 bash instalar-spotify-catalina.sh
 ```
 
+**Check:** open Spotify and go to Spotify → About Spotify: it should say **1.2.37.701**. If you had another version installed, the script moves it to the Trash first. To start from scratch (for example after trying other installers), run the [Revert](#revert) commands first.
+
 ## The problem
 
 - The current installer (`https://download.scdn.co/Spotify.dmg`, **1.3.11.2657**) requires **macOS 13.0** (`minos 13.0`, SDK 27), links `UniformTypeIdentifiers.framework` (macOS 11+) and a modern Chromium Embedded Framework — **not portable** with bridge dylibs.
@@ -86,6 +88,12 @@ mkdir -p "$U" && chflags uchg "$U"      # undo: chflags nouchg "$U"
 open -a /Applications/Spotify.app
 ```
 
+## Alternatives
+
+- **Web player** (`open.spotify.com`), nothing to install. On Catalina use the **current Firefox**, which still gets security patches on 10.15 (see [browsers](../../mac-antiguo/navegadores/README.en.md)). Chrome 128 can install it as an app in its own window, but that Chrome no longer gets security patches. We haven't tested Safari 15.6.1. The web player can't download songs for offline listening.
+- **Spotube** and other unofficial clients: not tested here. They aren't made by Spotify, and some take the audio from other sources.
+- **Beware of "10.15 installers"** going around, such as a supposed `Spotify-10.15.dmg`: we found no official one. The official installer (`download.scdn.co/Spotify.dmg`) always ships the current version, which needs macOS 13. This guide uses Spotify's original file and checks its signature.
+
 ## Alexa / Echo Dot
 
 1. **Spotify Connect** (recommended): sign in to Spotify; in the **Alexa** phone app → Settings → Music & Podcasts → **link Spotify** and set it as default. Spotify's **Devices** button on the Mac now lists your Echo. Or: "Alexa, play … on Spotify".
@@ -123,3 +131,9 @@ Yes. Spotify Connect works, so you can play on an Echo Dot from the Mac app.
 
 **Will it keep working?**
 It installs and launches today. Spotify may block old versions from signing in at some point, and this guide will note it if that happens.
+
+**Is there an official Spotify-10.15.dmg?**
+We found none. The official installer always ships the current version, which needs macOS 13, and Spotify no longer serves old versions from its site. The 1.2.37.701 build in this guide comes from a copy of Spotify's original file, with its signature checked.
+
+**Does the Spotify web player work on Catalina?**
+It should: Spotify supports Firefox, and the current Firefox still ships for macOS 10.15. We use the desktop app. It plays music without installing anything, but it can't download songs for offline listening.

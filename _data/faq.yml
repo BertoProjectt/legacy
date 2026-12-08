@@ -239,6 +239,10 @@ macos-catalina/spotify/README.md:
   a: Sí. Spotify Connect funciona, así que puedes reproducir en un Echo Dot desde la app del Mac.
 - q: ¿Seguirá funcionando?
   a: Hoy se instala y arranca. Spotify podría bloquear el inicio de sesión de versiones antiguas en algún momento, y esta guía lo dirá si pasa.
+- q: ¿Hay un Spotify-10.15.dmg oficial?
+  a: No hemos encontrado ninguno. El instalador oficial siempre trae la versión actual, que pide macOS 13, y Spotify ya no sirve las versiones antiguas desde su web. La 1.2.37.701 de esta guía sale de una copia del archivo original de Spotify, con su firma comprobada.
+- q: ¿Funciona el reproductor web de Spotify en Catalina?
+  a: 'Debería: Spotify admite Firefox, y el Firefox actual sigue teniendo versiones para macOS 10.15. Nosotros usamos la app de escritorio. Sirve para escuchar sin instalar nada, pero no descarga canciones para escuchar sin conexión.'
 macos-catalina/spotify/README.en.md:
 - q: What is the last Spotify version for macOS Catalina?
   a: 'Spotify 1.2.37.701. Version 1.2.38.720 and later need macOS 11, and the current 1.3.11 needs macOS 13. For other systems: 1.2.20.1218 on High Sierra and Mojave, 1.2.66.447 on Big Sur and 1.2.98.301 on Monterey.'
@@ -248,3 +252,7 @@ macos-catalina/spotify/README.en.md:
   a: Yes. Spotify Connect works, so you can play on an Echo Dot from the Mac app.
 - q: Will it keep working?
   a: It installs and launches today. Spotify may block old versions from signing in at some point, and this guide will note it if that happens.
+- q: Is there an official Spotify-10.15.dmg?
+  a: We found none. The official installer always ships the current version, which needs macOS 13, and Spotify no longer serves old versions from its site. The 1.2.37.701 build in this guide comes from a copy of Spotify's original file, with its signature checked.
+- q: Does the Spotify web player work on Catalina?
+  a: 'It should: Spotify supports Firefox, and the current Firefox still ships for macOS 10.15. We use the desktop app. It plays music without installing anything, but it can''t download songs for offline listening.'
