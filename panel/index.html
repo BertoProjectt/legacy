@@ -118,7 +118,7 @@ td.r,th.r{text-align:right}
 .st{display:inline-block;font-size:13px;font-weight:600;padding:2px 9px;border-radius:999px;white-space:nowrap}
 .st.un,.st.arch{color:var(--muted);background:light-dark(#f0f0f3,#1f1f21)}
 .st.no{color:light-dark(#0a3d73,#cfe4ff);background:light-dark(#e3edf8,#1f3550)}
-.st.yes{color:#fff;background:var(--cursor)}
+.st.yes,.st.yesbot{color:#fff;background:var(--cursor)}
 .st.bot{color:light-dark(#9a5b00,#ffd28a);background:light-dark(#fbf0dc,#3a2a10)}
 .new{color:var(--ok);font-weight:700;font-size:13px;margin-left:4px}
 tr.hot td{background:light-dark(#effaf3,#0f2418)}
@@ -268,6 +268,7 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
     <button type="button" data-f="all" aria-pressed="true">Todos</button>
     <button type="button" data-f="yes" aria-pressed="false">Con clics</button>
     <button type="button" data-f="no" aria-pressed="false">Sin clics</button>
+    <button type="button" data-f="bot" aria-pressed="false">Solo bots</button>
     <button type="button" data-f="un" aria-pressed="false">Sin medir</button>
     <button type="button" data-f="arch" aria-pressed="false">Archivados</button>
    </div>
@@ -406,15 +407,15 @@ function renderPress(){
  const q=$('q').value.trim().toLowerCase();
  const old=e=>Date.now()-new Date(e.sent_at).getTime()>30*864e5;
  // 30 días sin ningún clic de una persona: archivado
- const st=e=>(e.clicks&&e.clicks.web+e.clicks.gh>0)?'yes':old(e)?'arch':!e.clicks?'un':(e.clicks.bots?'bot':'no');
- const rows=em.filter(e=>{const s=st(e);if(filter==='arch')return s==='arch'&&(!q||(e.outlet+' '+e.email+' '+(e.code||'')).toLowerCase().includes(q));if(s==='arch')return false;if(filter==='yes'&&s!=='yes')return false;if(filter==='no'&&!(s==='no'||s==='bot'))return false;if(filter==='un'&&s!=='un')return false;
+ const st=e=>(e.clicks&&e.clicks.web+e.clicks.gh>0)?(e.clicks.bots?'yesbot':'yes'):old(e)?'arch':!e.clicks?'un':(e.clicks.bots?'bot':'no');
+ const rows=em.filter(e=>{const s=st(e);if(filter==='arch')return s==='arch'&&(!q||(e.outlet+' '+e.email+' '+(e.code||'')).toLowerCase().includes(q));if(s==='arch')return false;if(filter==='yes'&&!(s==='yes'||s==='yesbot'))return false;if(filter==='no'&&s!=='no')return false;if(filter==='bot'&&s!=='bot')return false;if(filter==='un'&&s!=='un')return false;
   return !q||(e.outlet+' '+e.email+' '+(e.code||'')).toLowerCase().includes(q)}).sort((a,b)=>b.n-a.n);
  const fold=!open&&!q&&rows.length>5;
  $('morewrap').hidden=rows.length<=5||!!q;
  $('more').setAttribute('aria-expanded',String(open));
  $('more').textContent=open?'Ver solo los 5 últimos':'Ver todos ('+rows.length+')';
  const shown=fold?rows.slice(0,5):rows;
- const lab={un:'Sin medir',no:'Sin clics',yes:'Clicado',bot:'Solo bots',arch:'Archivado'};
+ const lab={un:'Sin medir',no:'Sin clics',yes:'Clicado',yesbot:'Clicado + bots',bot:'Solo bots',arch:'Archivado'};
  $('tb').innerHTML=shown.length?shown.map(e=>{const s=st(e),c=e.clicks;const tot=c?c.web+c.gh:0;const prev=c?bseen[e.code]:undefined;const nw=c&&prev!=null&&tot>prev?'<span class="new">'+esc(sign(tot-prev))+'</span>':'';
   return '<tr'+(nw?' class="hot"':'')+'><td class="r num">'+e.n+'</td><td class="out">'+esc(e.outlet)+(e.code?' <span class="code">'+esc(e.code)+'</span>':'')+'</td><td class="mail">'+esc(e.email)+'</td><td class="when">'+esc(fmtDay(e.sent_at))+'</td>'+
   '<td class="r num">'+(c?nf.format(c.web):'')+'</td><td class="r num">'+(c?nf.format(c.gh):'')+nw+'</td><td class="when">'+(c&&c.last?esc(fmtDay(c.last)):'')+'</td><td><span class="st '+s+'"'+(c&&c.bots?' title="'+c.bots+' visitas de bots descartadas"':'')+'>'+lab[s]+'</span></td></tr>'}).join('')
