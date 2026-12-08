@@ -253,8 +253,8 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
   <dl class="kpis" id="wkpi"></dl>
   <div class="days"><svg id="wdays" role="img" aria-label="Visitas por día a legacy"></svg></div>
   <div class="cols">
-   <div><h3>De dónde llegan</h3><ol class="rank" id="wsrc"></ol></div>
-   <div><h3>Clics en cada enlace</h3><ol class="rank" id="wout"></ol></div>
+   <div><h3>De dónde llegan a legacy</h3><ol class="rank" id="wsrc"></ol></div>
+   <div><h3>Clics en cada enlace de legacy</h3><ol class="rank" id="wout"></ol></div>
   </div>
  </section>
 
@@ -293,13 +293,13 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
   <p class="lede">Día a día, en los últimos 30 días. Las tuyas no cuentan.</p>
   <div class="days"><svg id="bdays" role="img" aria-label="Visitas por día a bertoproject.com"></svg></div>
   <div class="cols">
-   <div><h3>De dónde llegan</h3><ol class="rank" id="bsrc"></ol></div>
-   <div><h3>Clics en cada enlace</h3><ol class="rank" id="bout"></ol></div>
+   <div><h3>De dónde llegan a bertoproject.com</h3><ol class="rank" id="bsrc"></ol></div>
+   <div><h3>Clics en cada enlace de bertoproject.com</h3><ol class="rank" id="bout"></ol></div>
   </div>
  </section>
  <section class="web" id="cruce">
   <h2>Entre bertoproject.com y legacy</h2>
-  <p class="lede">Quién pasa de una web a la otra, y cuántos acaban en el GitHub.</p>
+  <p class="lede">Cada tarjeta sigue a la gente paso a paso, de izquierda a derecha.</p>
   <div class="flows" id="flows"></div>
  </section>
  </div>
@@ -510,8 +510,8 @@ function renderFlows(){
  const step=(n,l)=>'<div class="step"><b class="num">'+nf.format(n)+'</b><span>'+l+'</span></div>';
  const flow=(t,st)=>'<div class="flow"><h3>'+t+'</h3><div class="steps">'+st.map((x,i)=>(i?arr(x[0],st[i-1][0]):'')+step(x[0],x[1])).join('')+'</div></div>';
  $('flows').innerHTML=
-  flow('De bertoproject.com a legacy',[[bioOut['/legacy']||0,'clics en /legacy_'],[legacyFromBio,'visitas a legacy desde bertoproject.com'],[ghFromBio,'siguen hasta el GitHub']])
- +flow('De legacy a bertoproject.com',[[toBio,'clics en el enlace a BertoProject'],[bioFromLegacy,'visitas a bertoproject.com desde legacy']]);
+  flow('De bertoproject.com a legacy',[[bioOut['/legacy']||0,'pulsan el botón /legacy_ en bertoproject.com'],[legacyFromBio,'llegan a la web de legacy'],[ghFromBio,'de ellos, abren el GitHub']])
+ +flow('De legacy a bertoproject.com',[[toBio,'pulsan el enlace a BertoProject en legacy'],[bioFromLegacy,'llegan a bertoproject.com']]);
 }
 // pestañas Legacy | BertoProject
 const TAB='legacy-panel-tab';
