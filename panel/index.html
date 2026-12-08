@@ -33,23 +33,9 @@ a{color:var(--accent)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px)}
 .num{font-variant-numeric:tabular-nums}
 
-/* intro */
-#intro{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:#1d1d1f;
-animation:introOut .7s var(--ease) 3.3s forwards;cursor:pointer}
-#intro svg{width:min(78vw,760px);height:auto}
-#intro.skip{animation:introOut .35s var(--ease) forwards}
-@keyframes introOut{to{opacity:0;visibility:hidden;transform:scale(1.04)}}
-.l-all{animation:lAll 3.6s cubic-bezier(.65,0,.35,1) both}
-.l-sl{transform-box:fill-box;transform-origin:center;animation:lSl 3.6s ease-out both}
-.l-wd{animation:lWd 3.6s cubic-bezier(.65,0,.35,1) both}
-.l-cu{animation:lCu 3.6s steps(1,end) both}
-@keyframes lAll{0%,17%{transform:translateX(281px)}58%,100%{transform:translateX(0)}}
-@keyframes lSl{0%{opacity:0;transform:scale(.85)}15%,100%{opacity:1;transform:scale(1)}}
-@keyframes lWd{0%,17%{transform:translateX(-560px)}58%,100%{transform:translateX(0)}}
-@keyframes lCu{0%{opacity:0}62%{opacity:1}74%{opacity:0}86%{opacity:1}}
 
 /* losa */
-.slab{background:linear-gradient(to top,#3a3a3c 0%,#1d1d1f 58%);color:#f5f5f7;padding:22px 0 clamp(32px,5vw,60px)}
+.slab{background:linear-gradient(to top,#8e8e93 0%,#3a3a3c 24%,#1d1d1f 62%,#1d1d1f 100%);color:#f5f5f7;padding:22px 0 clamp(56px,7vw,96px)}
 .top{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;justify-content:space-between}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
 .brand svg{width:150px;height:auto;display:block}
@@ -83,18 +69,18 @@ font-weight:700;font-size:clamp(18px,2.6vw,28px);line-height:1.2;animation:chipI
 .empty{font-size:14px;color:#a1a1a6;padding:20px 0;border-top:1px solid #3a3a3c}
 
 /* tira */
-.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));border-bottom:1px solid var(--line)}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));margin:clamp(24px,4vw,40px) 0 0;border-top:1px solid rgb(245 245 247/.14);border-bottom:1px solid rgb(245 245 247/.14)}
 .strip div{padding:18px 16px 18px 0}
-.strip dt{font-size:13px;color:var(--muted)}
+.strip dt{font-size:13px;color:#c7c7cc}
 .strip dd{margin:2px 0 0;font-size:24px;font-weight:600;letter-spacing:-.01em;white-space:nowrap}
-.strip small{font-size:13px;font-weight:700;color:var(--ok);margin-left:6px}
+.strip small{font-size:13px;font-weight:700;color:#7ee0a1;margin-left:6px}
 .topics{display:flex;flex-wrap:wrap;gap:6px;padding:14px 0 0;margin:0;list-style:none}
-.topics li{font:13px var(--mono);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 10px}
-.traffic{padding-top:22px;font-size:15px;color:var(--muted)}
-.traffic b{color:var(--ink);font-weight:600}
+.topics li{font:13px var(--mono);color:#e5e5ea;border:1px solid rgb(245 245 247/.28);border-radius:999px;padding:2px 10px}
+.traffic{padding-top:20px;font-size:15px;color:#e5e5ea}
+.traffic b{color:#fff;font-weight:600}
 
 /* prensa */
-section.press{padding:clamp(36px,5vw,64px) 0}
+section.press{padding:clamp(40px,6vw,72px) 0 clamp(36px,5vw,64px)}
 h2{font-size:clamp(28px,4vw,40px);line-height:1.08;letter-spacing:-.025em;margin:0 0 8px;text-wrap:balance}
 .lede{color:var(--muted);margin:0 0 24px;max-width:68ch}
 .funnel{display:flex;height:44px;border-radius:10px;overflow:hidden;background:var(--line);gap:2px}
@@ -147,27 +133,12 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
  .stack td:empty{display:none}
 }
 @media(prefers-reduced-motion:reduce){
- #intro{animation:introOut .3s linear .8s forwards}
- .l-all,.l-sl,.l-wd,.l-cu,.chip{animation:none}
+ .chip{animation:none}
  .funnel span{transition:none}
 }
 </style>
 </head>
 <body>
-<div id="intro" role="presentation" title="Saltar">
-<svg viewBox="0 0 1280 400" role="img" aria-label="/legacy_">
-<defs>
-<linearGradient id="ibg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#8e8e93"/><stop offset=".35" stop-color="#3a3a3c"/><stop offset=".7" stop-color="#1d1d1f"/><stop offset="1" stop-color="#1d1d1f"/></linearGradient>
-<clipPath id="ibh"><polygon points="407,90 1180,90 1180,320 340,320"/></clipPath>
-</defs>
-<rect width="1280" height="400" rx="28" fill="url(#ibg)"/>
-<g class="l-all">
-<g clip-path="url(#ibh)"><text class="l-wd" x="398" y="250" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="700" font-size="150" letter-spacing="-5" fill="#f5f5f7" textLength="468" lengthAdjust="spacingAndGlyphs">legacy</text></g>
-<polygon class="l-sl" points="329,250 355.5,250 390,140 363.5,140" fill="#f5f5f7"/>
-<rect class="l-cu" x="870" y="226" width="76" height="22" rx="2" fill="#2ea36a"/>
-</g>
-</svg>
-</div>
 
 <div id="lock">
 <h2>Panel privado</h2>
@@ -203,14 +174,14 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
   <div class="cap"><span><i class="key" style="background:#f5f5f7"></i>Estrellas</span><span><i class="key" style="background:#8ec5ff"></i>Watchers</span><span id="hrange"></span></div>
   <div class="fig" id="hfig"><svg id="hsvg" aria-label="Historial de estrellas y watchers"></svg><div id="tip"></div></div>
  </div>
+ <dl class="strip" id="strip"></dl>
+ <ul class="topics" id="topics"></ul>
+ <div class="traffic" id="traffic"></div>
 </div>
 </header>
 
 <main>
 <div class="wrap">
- <dl class="strip" id="strip"></dl>
- <ul class="topics" id="topics"></ul>
- <div class="traffic" id="traffic"></div>
 
  <section class="press" id="prensa">
   <h2 id="ptitle">Prensa</h2>
@@ -252,13 +223,8 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const nf=new Intl.NumberFormat('es-ES');
 const ls={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 
-// intro: un clic o una tecla la salta
-const intro=$('intro');
-const skip=()=>intro.classList.add('skip');
-intro.addEventListener('click',skip);
-addEventListener('keydown',skip,{once:true});
-const introEnd=performance.now()+3300;
-const chipDelay=()=>Math.max(0,(introEnd-performance.now())/1000+.2).toFixed(2)+'s';
+const skip=()=>{};
+const chipDelay=()=>'.3s';
 
 // clave
 let key=decodeURIComponent(location.hash.slice(1)||'')||ls.get(KEYK)||'';
