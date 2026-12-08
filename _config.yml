@@ -337,6 +337,62 @@ defaults:
       locale: es_ES
       description: "¿Guías probadas en Catalina y tu Mac con Big Sur, Monterey o Mojave? Pega este prompt y Claude Code adapta los scripts a tu sistema sin riesgos."
   - scope:
+      path: "mac-antiguo/big-sur/README.en.md"
+    values:
+      title: "Apps for macOS 11 Big Sur: what still works in 2026"
+      lang: en
+      locale: en_US
+      description: "Last version of Claude Code, Claude Desktop, Chrome (138), Firefox and VS Code (1.106) for macOS 11 Big Sur, without upgrading. Sources and tested status."
+  - scope:
+      path: "mac-antiguo/big-sur/README.md"
+    values:
+      title: "Apps para macOS 11 Big Sur: qué funciona en 2026"
+      lang: es
+      locale: es_ES
+      description: "Última versión de Claude Code, Claude Desktop, Chrome (138), Firefox y VS Code (1.106) para macOS 11 Big Sur, sin actualizar. Con fuentes y qué está probado."
+  - scope:
+      path: "mac-antiguo/monterey/README.en.md"
+    values:
+      title: "Apps for macOS 12 Monterey: what still works in 2026"
+      lang: en
+      locale: en_US
+      description: "Last version of Claude Code, Claude Desktop, Chrome (150), Firefox and VS Code (current) for macOS 12 Monterey, without upgrading. Sources and tested status."
+  - scope:
+      path: "mac-antiguo/monterey/README.md"
+    values:
+      title: "Apps para macOS 12 Monterey: qué funciona en 2026"
+      lang: es
+      locale: es_ES
+      description: "Última versión de Claude Code, Claude Desktop, Chrome (150), Firefox y VS Code (actual) para macOS 12 Monterey, sin actualizar. Con fuentes y qué está probado."
+  - scope:
+      path: "mac-antiguo/mojave/README.en.md"
+    values:
+      title: "Apps for macOS 10.14 Mojave: what still works in 2026"
+      lang: en
+      locale: en_US
+      description: "Last version of Claude Code, Claude Desktop, Chrome (116), Firefox and VS Code (1.85) for macOS 10.14 Mojave, without upgrading. Sources and tested status."
+  - scope:
+      path: "mac-antiguo/mojave/README.md"
+    values:
+      title: "Apps para macOS 10.14 Mojave: qué funciona en 2026"
+      lang: es
+      locale: es_ES
+      description: "Última versión de Claude Code, Claude Desktop, Chrome (116), Firefox y VS Code (1.85) para macOS 10.14 Mojave, sin actualizar. Con fuentes y qué está probado."
+  - scope:
+      path: "mac-antiguo/high-sierra/README.en.md"
+    values:
+      title: "Apps for macOS 10.13 High Sierra: what still works in 2026"
+      lang: en
+      locale: en_US
+      description: "Last version of Claude Code, Claude Desktop, Chrome (116), Firefox and VS Code (1.85) for macOS 10.13 High Sierra, without upgrading. Sources and tested status."
+  - scope:
+      path: "mac-antiguo/high-sierra/README.md"
+    values:
+      title: "Apps para macOS 10.13 High Sierra: qué funciona en 2026"
+      lang: es
+      locale: es_ES
+      description: "Última versión de Claude Code, Claude Desktop, Chrome (116), Firefox y VS Code (1.85) para macOS 10.13 High Sierra, sin actualizar. Con fuentes y qué está probado."
+  - scope:
       path: "bugs/README.en.md"
     values:
       title: "Bugs: modern apps on old Macs, with fixes"

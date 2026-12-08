@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Regenera _data/faq.yml a partir de la sección de preguntas frecuentes de cada README de mac-antiguo/. Ejecutar desde la raíz del repo."""
 import re, yaml
-pages=["mac-antiguo/README.md","mac-antiguo/README.en.md"]+[f"mac-antiguo/{a}/README{e}.md" for a in ["claude-code","claude-desktop","navegadores","vscode","adaptar"] for e in ["",".en"]]
+pages=["mac-antiguo/README.md","mac-antiguo/README.en.md"]+[f"mac-antiguo/{a}/README{e}.md" for a in ["claude-code","claude-desktop","navegadores","vscode","adaptar","big-sur","monterey","mojave","high-sierra"] for e in ["",".en"]]
 out={}
 for p in pages:
     s=open(p).read()
