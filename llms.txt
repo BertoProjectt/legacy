@@ -11,6 +11,7 @@ Key facts: official Claude Code and Claude Desktop need macOS 13. On Catalina, C
 - [Claude Desktop on an old Mac](https://legacy.bertoproject.com/mac-antiguo/claude-desktop/README.en.html)
 - [Last Chrome and Firefox for old macOS](https://legacy.bertoproject.com/mac-antiguo/navegadores/README.en.html)
 - [Last VS Code for old macOS](https://legacy.bertoproject.com/mac-antiguo/vscode/README.en.html)
+- [Last Spotify for each macOS (10.11 to 12)](https://legacy.bertoproject.com/mac-antiguo/spotify/README.en.html)
 - By system: [Big Sur](https://legacy.bertoproject.com/mac-antiguo/big-sur/README.en.html), [Monterey](https://legacy.bertoproject.com/mac-antiguo/monterey/README.en.html), [Mojave](https://legacy.bertoproject.com/mac-antiguo/mojave/README.en.html), [High Sierra](https://legacy.bertoproject.com/mac-antiguo/high-sierra/README.en.html)
 - [Prompt to adapt the Catalina guides to another system](https://legacy.bertoproject.com/mac-antiguo/adaptar/README.en.html): paste into Claude Code on Big Sur, Monterey, Mojave or another OS
 

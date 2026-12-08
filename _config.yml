@@ -65,25 +65,28 @@ defaults:
   - scope:
       path: "macos-catalina/claude-code/README.en.md"
     values:
+      title: "How to install Claude Code on macOS Catalina (Opus 5.5)"
       lang: en
       locale: en_US
       description: "Run Claude Code with Claude Opus 5.5 on macOS 10.15 Catalina: fix 'dyld: Symbol not found' and 'claude_code_version_too_old' step by step."
   - scope:
       path: "macos-catalina/claude-code/README.md"
     values:
+      title: "Cómo instalar Claude Code en macOS Catalina (Opus 5.5)"
       lang: es
       locale: es_ES
       description: "Claude Code con Claude Opus 5.5 en macOS 10.15 Catalina: soluciona 'dyld: Symbol not found' y 'claude_code_version_too_old' paso a paso."
   - scope:
       path: "macos-catalina/claude-desktop/README.en.md"
     values:
-      title: "Claude Desktop on macOS Catalina (Electron 32 port)"
+      title: "How to install Claude Desktop on macOS Catalina"
       lang: en
       locale: en_US
       description: "Run the official Claude Desktop app on macOS Catalina: rebuilt on Electron 32 with internal browser, Code tab, notifications and computer use."
   - scope:
       path: "macos-catalina/claude-desktop/README.md"
     values:
+      title: "Cómo instalar Claude Desktop en macOS Catalina"
       lang: es
       locale: es_ES
       description: "La app oficial de Claude Desktop en macOS Catalina: reconstruida sobre Electron 32 con navegador interno, pestaña Code, notificaciones y uso del ordenador."
@@ -97,19 +100,21 @@ defaults:
   - scope:
       path: "macos-catalina/vscode/README.md"
     values:
+      title: "Última versión de VS Code para Catalina, con Claude Code"
       lang: es
       locale: es_ES
       description: "Última versión de VS Code para macOS 10.15 Catalina (1.94.2 / 1.97.2 Intel): evita 'requiere macOS 12.0' y mantén la extensión de Claude Code."
   - scope:
       path: "macos-catalina/spotify/README.en.md"
     values:
-      title: "Spotify on macOS Catalina: last version 1.2.37.701"
+      title: "How to install Spotify on macOS Catalina (1.2.37.701)"
       lang: en
       locale: en_US
       description: "Last Spotify version for macOS Catalina is 1.2.37.701. Install it signed by Spotify, with the new icon, updates blocked and Alexa support."
   - scope:
       path: "macos-catalina/spotify/README.md"
     values:
+      title: "Cómo instalar Spotify en macOS Catalina (1.2.37.701)"
       lang: es
       locale: es_ES
       description: "La última versión de Spotify para macOS Catalina es la 1.2.37.701. Instálala firmada por Spotify, con el icono nuevo, sin actualizaciones y con Alexa."
@@ -269,14 +274,14 @@ defaults:
   - scope:
       path: "mac-antiguo/claude-code/README.en.md"
     values:
-      title: "Claude Code on old Macs: Big Sur, Monterey, Catalina"
+      title: "How to install Claude Code on an old Mac (Catalina, Big Sur)"
       lang: en
       locale: en_US
       description: "Claude Code needs macOS 13. How to run it on Catalina (tested, with Opus 5.5), Big Sur and Monterey, and why Mojave is harder. No macOS upgrade."
   - scope:
       path: "mac-antiguo/claude-code/README.md"
     values:
-      title: "Claude Code en Mac antiguo: Big Sur, Monterey, Catalina"
+      title: "Cómo instalar Claude Code en un Mac antiguo (Catalina, Big Sur)"
       lang: es
       locale: es_ES
       description: "Claude Code pide macOS 13. Cómo usarlo en Catalina (probado, con Opus 5.5), Big Sur y Monterey, y por qué Mojave es más difícil. Sin actualizar macOS."
@@ -308,6 +313,20 @@ defaults:
       lang: es
       locale: es_ES
       description: "Última Chrome para Catalina (128), Mojave y High Sierra (116), Big Sur (138) y Monterey (150), y qué Firefox sigue recibiendo parches de seguridad."
+  - scope:
+      path: "mac-antiguo/spotify/README.en.md"
+    values:
+      title: "Last Spotify for old Macs: Mojave, Catalina, Big Sur"
+      lang: en
+      locale: en_US
+      description: "Last Spotify version for each old macOS: 1.2.20.1218 for High Sierra and Mojave, 1.2.37.701 for Catalina, 1.2.66.447 for Big Sur, 1.2.98.301 for Monterey."
+  - scope:
+      path: "mac-antiguo/spotify/README.md"
+    values:
+      title: "Última Spotify para Mac antiguo: Mojave, Catalina, Big Sur"
+      lang: es
+      locale: es_ES
+      description: "Última versión de Spotify para cada macOS antiguo: 1.2.20.1218 en High Sierra y Mojave, 1.2.37.701 en Catalina, 1.2.66.447 en Big Sur, 1.2.98.301 en Monterey."
   - scope:
       path: "mac-antiguo/vscode/README.en.md"
     values:

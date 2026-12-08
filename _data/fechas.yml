@@ -1,5 +1,8 @@
 # Fechas de cada página (datePublished / dateModified y la línea 'Actualizado').
 # Se regenera con: python3 _tools/genfechas.py
+404.html:
+  cambiada: '2026-12-08'
+  creada: '2026-12-04'
 AGENTS.md:
   cambiada: '2026-12-08'
   creada: '2026-12-02'
@@ -15,6 +18,12 @@ README.es.md:
 README.md:
   cambiada: '2026-12-08'
   creada: '2026-11-14'
+_includes/footer.html:
+  cambiada: '2026-12-06'
+  creada: '2026-12-02'
+_layouts/guide.html:
+  cambiada: '2026-12-08'
+  creada: '2026-12-02'
 bugs/README.en.md:
   cambiada: '2026-12-06'
   creada: '2026-12-05'
@@ -26,6 +35,12 @@ educaandos/README.en.md:
   creada: '2026-12-02'
 educaandos/README.md:
   cambiada: '2026-12-04'
+  creada: '2026-12-02'
+es/index.html:
+  cambiada: '2026-12-08'
+  creada: '2026-12-02'
+index.html:
+  cambiada: '2026-12-08'
   creada: '2026-12-02'
 mac-antiguo/README.en.md:
   cambiada: '2026-12-08'
@@ -79,6 +94,12 @@ mac-antiguo/navegadores/README.en.md:
   cambiada: '2026-12-08'
   creada: '2026-12-08'
 mac-antiguo/navegadores/README.md:
+  cambiada: '2026-12-08'
+  creada: '2026-12-08'
+mac-antiguo/spotify/README.en.md:
+  cambiada: '2026-12-08'
+  creada: '2026-12-08'
+mac-antiguo/spotify/README.md:
   cambiada: '2026-12-08'
   creada: '2026-12-08'
 mac-antiguo/vscode/README.en.md:
@@ -183,3 +204,6 @@ macos-catalina/vscode/README.en.md:
 macos-catalina/vscode/README.md:
   cambiada: '2026-12-08'
   creada: '2026-12-02'
+panel/index.html:
+  cambiada: '2026-12-08'
+  creada: '2026-12-08'

@@ -1,0 +1,68 @@
+# Spotify en un Mac antiguo: la última versión para cada macOS
+
+🇬🇧 [English version](README.en.md)
+
+> **Estado: 📚 referencia (✅ probado en Catalina).** Qué versión de **Spotify** funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, por qué el instalador actual no sirve y cómo instalar la versión correcta sin actualizar macOS.
+
+| Ficha | |
+|---|---|
+| Estado | 📚 Referencia · ✅ Catalina probado ([guía con script](../../macos-catalina/spotify)) |
+| Origen | Versiones oficiales antiguas de Spotify (firmadas por Spotify), copiadas de su CDN por el Internet Archive |
+| Seguridad | Una versión antigua no recibe parches, y Spotify puede bloquear el inicio de sesión de versiones muy viejas |
+| Probado en | MacBook Pro 2013 · macOS 10.15.7 · Spotify 1.2.37.701 · diciembre de 2026 |
+
+## La tabla
+
+| macOS | Última Spotify | Estado |
+|---|---|---|
+| OS X 10.11 El Capitan / macOS 10.12 Sierra | **1.1.89.862** | Según SpotX-Bash |
+| macOS 10.13 High Sierra / 10.14 Mojave | **1.2.20.1218** | Según SpotX-Bash |
+| **macOS 10.15 Catalina** | **1.2.37.701** | ✅ Probado: [guía y script](../../macos-catalina/spotify) |
+| macOS 11 Big Sur | **1.2.66.447** | Según SpotX-Bash. La 1.2.38.720 ya pide 11.0 (comprobado) |
+| macOS 12 Monterey | **1.2.98.301** | Según SpotX-Bash |
+| macOS 13 o posterior | La actual (1.3.x) | La 1.3.11 pide macOS 13.0 (comprobado) |
+
+## Por qué el instalador de Spotify no funciona en un Mac antiguo
+
+- El instalador oficial (`download.scdn.co/Spotify.dmg`) **siempre trae la versión actual**, que en diciembre de 2026 pide **macOS 13**. En un Mac más antiguo dice *"Unsupported Platform"* o la app no abre.
+- Spotify **ya no sirve las versiones antiguas**: `upgrade.scdn.co` responde **403 Forbidden** a todos los `.tbz`.
+- Circulan "instaladores para 10.15" como un supuesto `Spotify-10.15.dmg`. **No hemos encontrado ninguno oficial**: desconfía de cualquier `.dmg` de Spotify que no venga de su web.
+
+## Cómo instalar la versión correcta
+
+1. **En Catalina**: usa la [guía de Catalina](../../macos-catalina/spotify). Su script descarga la 1.2.37.701 original del Internet Archive, comprueba la firma de Spotify, la instala con el icono nuevo y bloquea las actualizaciones.
+2. **En otro macOS**: el método es el mismo, cambiando la versión. Busca la URL oficial `upgrade.scdn.co/...` de tu versión en la lista de [TBZify](https://github.com/jetfir3/TBZify) y comprueba si el Internet Archive la guardó:
+   ```bash
+   curl -s 'https://archive.org/wayback/available?url=upgrade.scdn.co/upgrade/client/osx-x86_64/<archivo>.tbz'
+   ```
+   Si hay copia, descárgala con `id_` detrás de la fecha (así llega el archivo original) y sigue los pasos de la guía de Catalina. Antes de abrirla, comprueba siempre la firma: `codesign -dvv Spotify.app` debe mostrar el equipo de Spotify `2FNC3A47ZF`.
+3. **Con Claude Code**: pega el [prompt para adaptar las guías](../adaptar) y pídele que adapte la guía de Spotify a tu sistema.
+
+Sea cual sea tu versión, **bloquea las actualizaciones** al terminar (paso 5 de la guía de Catalina). Si no, Spotify se actualiza solo a una versión que ya no abre.
+
+## Alternativas sin instalar nada
+
+El **reproductor web** (`open.spotify.com`) en un navegador actualizado. En Catalina, Big Sur y Monterey usa el Firefox actual; en Mojave y High Sierra, Firefox 115 ESR (ver [navegadores](../navegadores)). No descarga canciones para escuchar sin conexión.
+
+## Preguntas frecuentes
+
+**¿Cuál es la última versión de Spotify para mi Mac?**
+Depende de tu macOS: 1.1.89.862 en El Capitan y Sierra, 1.2.20.1218 en High Sierra y Mojave, 1.2.37.701 en Catalina, 1.2.66.447 en Big Sur y 1.2.98.301 en Monterey. Desde macOS 13 vale la versión actual.
+
+**¿Por qué Spotify dice "Unsupported Platform" en mi Mac?**
+Porque el instalador de su web siempre trae la última versión, que pide macOS 13. Hay que instalar la última versión que admite tu sistema, de la tabla de arriba.
+
+**¿Hay un Spotify-10.15.dmg oficial?**
+No hemos encontrado ninguno. Para Catalina, la [guía con script](../../macos-catalina/spotify) instala la 1.2.37.701 original de Spotify y comprueba su firma.
+
+**¿Seguirá funcionando?**
+Mientras Spotify no bloquee esa versión. Ha cortado versiones muy antiguas otras veces (mayo de 2023). Esta página dirá si pasa con alguna de la tabla.
+
+## Fuentes
+
+- [SpotX-Bash FAQ: versión máxima por macOS](https://github.com/SpotX-Official/SpotX-Bash/wiki/SpotX%E2%80%90Bash-FAQ)
+- [Cronología de versiones de Spotify (SpotX-Bash)](https://github.com/SpotX-Official/SpotX-Bash/wiki/Spotify-Desktop-Client-Version-Timeline)
+- [TBZify](https://github.com/jetfir3/TBZify): URLs oficiales de cada versión
+- Comprobado aquí: `LSMinimumSystemVersion` de la 1.2.37.701 (10.15.0), la 1.2.38.720 (11.0.0) y la 1.3.11.2657 (13.0)
+
+[← Apps modernas en un Mac antiguo](../)

@@ -1,6 +1,6 @@
 # Spotify on macOS 10.15 Catalina — last Spotify version for Catalina (1.2.37.701)
 
-🇪🇸 [Versión en español](README.md)
+🇪🇸 [Versión en español](README.md) · Another macOS? See [the last Spotify for each macOS](../../mac-antiguo/spotify/README.en.md)
 
 > **Status: ✅ works** (installed and launching; sign-in depends on Spotify not blocking this version in the future). Spotify **1.2.37.701**, the last release that runs on Catalina, with the **new icon** and **Alexa / Echo** support via Spotify Connect.
 

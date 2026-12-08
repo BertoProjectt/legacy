@@ -203,3 +203,6 @@ The server rejects old CLI versions for the newest models: 2.1.112 still runs on
 
 **Does Claude Code work inside VS Code on Catalina?**
 Yes, with VS Code 1.94.2 or 1.97.2 and the Claude Code extension 1.0.31, the last one without a native binary. See the [VS Code guide](../vscode/README.en.md).
+
+**What is the last Claude Code version that works on Catalina?**
+The current one. With this guide's bridge dylibs the latest official native binary runs (tested with 2.1.337 on 5 December 2026), and you can re-run the script to update. Without that fix, the last one that starts as-is is 2.1.112.

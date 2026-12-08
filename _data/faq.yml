@@ -94,6 +94,24 @@ mac-antiguo/vscode/README.en.md:
   a: 1.106. From 1.107 on it no longer updates on Big Sur.
 - q: Does the Claude Code extension work in an old VS Code?
   a: On Catalina, 1.0.31 does. See the guide.
+mac-antiguo/spotify/README.md:
+- q: ¿Cuál es la última versión de Spotify para mi Mac?
+  a: 'Depende de tu macOS: 1.1.89.862 en El Capitan y Sierra, 1.2.20.1218 en High Sierra y Mojave, 1.2.37.701 en Catalina, 1.2.66.447 en Big Sur y 1.2.98.301 en Monterey. Desde macOS 13 vale la versión actual.'
+- q: ¿Por qué Spotify dice "Unsupported Platform" en mi Mac?
+  a: Porque el instalador de su web siempre trae la última versión, que pide macOS 13. Hay que instalar la última versión que admite tu sistema, de la tabla de arriba.
+- q: ¿Hay un Spotify-10.15.dmg oficial?
+  a: No hemos encontrado ninguno. Para Catalina, la guía con script instala la 1.2.37.701 original de Spotify y comprueba su firma.
+- q: ¿Seguirá funcionando?
+  a: Mientras Spotify no bloquee esa versión. Ha cortado versiones muy antiguas otras veces (mayo de 2023). Esta página dirá si pasa con alguna de la tabla.
+mac-antiguo/spotify/README.en.md:
+- q: What is the last Spotify version for my Mac?
+  a: 'It depends on your macOS: 1.1.89.862 on El Capitan and Sierra, 1.2.20.1218 on High Sierra and Mojave, 1.2.37.701 on Catalina, 1.2.66.447 on Big Sur and 1.2.98.301 on Monterey. From macOS 13 the current version works.'
+- q: Why does Spotify say "Unsupported Platform" on my Mac?
+  a: Because the installer on its site always ships the latest version, which needs macOS 13. You need the last version your system supports, from the table above.
+- q: Is there an official Spotify-10.15.dmg?
+  a: We found none. For Catalina, the guide with script installs Spotify's original 1.2.37.701 and checks its signature.
+- q: Will it keep working?
+  a: As long as Spotify doesn't block that version. It has cut very old versions before (May 2023). This page will say if it happens to any version in the table.
 mac-antiguo/adaptar/README.md:
 - q: ¿Por qué no ejecutar directamente los scripts de Catalina?
   a: Porque cada versión de macOS trae librerías distintas. A Catalina le faltaban unos símbolos concretos; a Big Sur o Monterey les faltarán otros (o menos), y a Mojave más. El script hay que ajustarlo a lo que falta en tu sistema.
@@ -193,6 +211,8 @@ macos-catalina/claude-code/README.md:
   a: 'El servidor rechaza versiones antiguas del CLI para los modelos más nuevos: la 2.1.112 sigue funcionando en Catalina como JavaScript puro y sirve con Opus 4.6, pero Opus 5.5 pide la 2.1.280 o posterior. La ruta rápida de arriba instala la versión actual de verdad.'
 - q: ¿Funciona Claude Code dentro de VS Code en Catalina?
   a: Sí, con VS Code 1.94.2 o 1.97.2 y la extensión de Claude Code 1.0.31, la última sin binario nativo. Mira la guía de VS Code.
+- q: ¿Cuál es la última versión de Claude Code que funciona en Catalina?
+  a: La actual. Con las dylibs puente de esta guía funciona el binario nativo oficial más reciente (probado con la 2.1.337 el 5 de diciembre de 2026), y el script se puede volver a ejecutar para actualizar. Sin ese arreglo, la última que arranca tal cual es la 2.1.112.
 macos-catalina/claude-code/README.en.md:
 - q: Can Claude Code run on macOS Catalina?
   a: Yes. The official build needs macOS 13, but on macOS 10.15.7 Catalina the official native binary (tested with 2.1.337, December 2026) runs relinked to three bridge dylibs that actualizar-claude-code.sh builds on your own Mac, and it answers with Claude Opus 5.5. No macOS upgrade, no SIP changes.
@@ -202,6 +222,8 @@ macos-catalina/claude-code/README.en.md:
   a: 'The server rejects old CLI versions for the newest models: 2.1.112 still runs on Catalina as pure JavaScript and works with Opus 4.6, but Opus 5.5 needs 2.1.280 or later. The quick route above installs the real current version.'
 - q: Does Claude Code work inside VS Code on Catalina?
   a: Yes, with VS Code 1.94.2 or 1.97.2 and the Claude Code extension 1.0.31, the last one without a native binary. See the VS Code guide.
+- q: What is the last Claude Code version that works on Catalina?
+  a: The current one. With this guide's bridge dylibs the latest official native binary runs (tested with 2.1.337 on 5 December 2026), and you can re-run the script to update. Without that fix, the last one that starts as-is is 2.1.112.
 macos-catalina/claude-desktop/README.md:
 - q: ¿Funciona la app de escritorio de Claude en macOS Catalina?
   a: 'La oficial no: pide macOS 13 (Electron 45 y un complemento en Swift). Este port reconstruye el mismo código de la app sobre Electron 32.3.3, el último Electron que funciona en 10.15, a partir de la app oficial que descargas tú. Probado con Claude Desktop 18.35363.2 en diciembre de 2026.'

@@ -29,7 +29,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple silicon
 | **Google Chrome** | 116.0.5845.187 | 128 (tested: 128.0.6613.138) | 138 | 150 |
 | **Firefox** | 115 ESR (patches until March 2027) | Current (162, needs 10.15) ✅ | Current | Current |
 | **VS Code** | 1.85 | 1.97.2 Intel / 1.94.2 universal ✅ ([guide](../macos-catalina/vscode/README.en.md)) | 1.106 | Current (needs macOS 12) |
-| **Spotify** | No data | 1.2.37.701 ✅ ([guide](../macos-catalina/spotify/README.en.md)) | 1.2.x (1.2.38+ needs 11; 1.3 needs 13) | 1.2.x (1.3 needs 13) |
+| **[Spotify](spotify/README.en.md)** | 1.2.20.1218 | 1.2.37.701 ✅ ([guide](../macos-catalina/spotify/README.en.md)) | 1.2.66.447 | 1.2.98.301 |
 | **Electron** (for your own apps) | 26 | 32 | 33 or later | 33 or later |
 | **Node.js** (official binaries) | 16 | 18 and 20 | 22 | 22 |
 

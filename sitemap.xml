@@ -1,0 +1,19 @@
+---
+layout: null
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for p in site.pages -%}
+  {%- if p.sitemap == false or p.noindex or p.url == "/404.html" -%}{%- continue -%}{%- endif -%}
+  {%- assign last = p.url | slice: -1, 1 -%}
+  {%- unless last == "/" or p.url contains ".html" -%}{%- continue -%}{%- endunless -%}
+  {%- assign f = site.data.fechas[p.path] %}
+  <url>
+    <loc>{{ p.url | absolute_url | xml_escape }}</loc>
+    {%- if f %}
+    <lastmod>{{ f.cambiada }}</lastmod>
+    {%- endif %}
+  </url>
+{%- endfor %}
+</urlset>
