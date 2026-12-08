@@ -175,7 +175,6 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
   <div class="fig" id="hfig"><svg id="hsvg" aria-label="Historial de estrellas y watchers"></svg><div id="tip"></div></div>
  </div>
  <dl class="strip" id="strip"></dl>
- <ul class="topics" id="topics"></ul>
  <div class="traffic" id="traffic"></div>
 </div>
 </header>
@@ -278,12 +277,11 @@ function render(j){
   ['Edad del repo',created==null?'–':nf.format(created)+' días'],
   ['Licencia',esc(raw.license||'–')]];
  $('strip').innerHTML=items.map(([k,v])=>'<div><dt>'+k+'</dt><dd class="num">'+v+'</dd></div>').join('');
- $('topics').innerHTML=(raw.topics||[]).map(t=>'<li>'+esc(t)+'</li>').join('');
  // tráfico
  const tr=j.traffic||{};
  if(tr.status==='ok'){
   const v=tr.views||{},c=tr.clones||{};const refs=(tr.referrers||[]).slice(0,4).map(r=>esc(r.referrer)+' ('+nf.format(r.count)+')').join(', ');
-  $('traffic').innerHTML='Últimos 14 días en GitHub: <b class="num">'+nf.format(v.count||0)+'</b> visitas de <b class="num">'+nf.format(v.uniques||0)+'</b> personas, <b class="num">'+nf.format(c.count||0)+'</b> clonados.'+(refs?' Vienen de: '+refs+'.':'');
+  $('traffic').innerHTML='Últimos 14 días en GitHub: <b class="num">'+nf.format(v.count||0)+'</b> visitas al repo de <b class="num">'+nf.format(v.uniques||0)+'</b> personas distintas.'+(refs?' Llegan desde '+refs+'.':'')+' Descargas del código: <b class="num">'+nf.format(c.count||0)+'</b> (casi todas automáticas: robots y servidores que copian repos).';
  }else if(tr.status==='no_token'){
   $('traffic').textContent='Visitas y clonados de GitHub: aparecerán aquí cuando el token de solo lectura esté guardado en Supabase.';
  }else{
