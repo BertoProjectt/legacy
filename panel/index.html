@@ -114,7 +114,7 @@ td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:baseline
 tr:last-child td{border-bottom:0}
 td.r,th.r{text-align:right}
 .out{font-weight:600}
-.mail{font:13px var(--mono);color:var(--muted);overflow-wrap:anywhere}
+.mail{font:13px var(--mono);color:var(--muted);overflow-wrap:break-word}
 .when{white-space:nowrap;color:var(--muted)}
 .code{font:12px var(--mono);color:var(--muted)}
 .st{display:inline-block;font-size:13px;font-weight:600;padding:2px 9px;border-radius:999px;white-space:nowrap}
@@ -436,7 +436,7 @@ function renderPress(){
  const shown=fold?rows.slice(0,5):rows;
  const lab={un:'Sin medir',no:'Sin clics',yes:'Clicado',yesbot:'Clicado + bots',bot:'Solo bots',arch:'Archivado'};
  $('tb').innerHTML=shown.length?shown.map(e=>{const s=st(e),c=e.clicks;const tot=c?c.web+c.gh:0;const prev=c?bseen[e.code]:undefined;const nw=c&&prev!=null&&tot>prev?'<span class="new">'+esc(sign(tot-prev))+'</span>':'';
-  return '<tr'+(nw?' class="hot"':'')+'><td class="r num">'+e.n+'</td><td class="out">'+esc(e.outlet)+(e.code?' <span class="code">'+esc(e.code)+'</span>':'')+'</td><td class="mail">'+esc(e.email)+'</td><td class="when">'+esc(fmtDay(e.sent_at))+'</td>'+
+  return '<tr'+(nw?' class="hot"':'')+'><td class="r num">'+e.n+'</td><td class="out">'+esc(e.outlet)+(e.code?' <span class="code">'+esc(e.code)+'</span>':'')+'</td><td class="mail">'+esc(e.email).replace('@','@<wbr>')+'</td><td class="when">'+esc(fmtDay(e.sent_at))+'</td>'+
   '<td class="r num">'+(c?nf.format(c.web):'')+'</td><td class="r num">'+(c?nf.format(c.gh):'')+nw+'</td><td class="when">'+(c&&c.last?esc(fmtDay(c.last)):'')+'</td><td><span class="st '+s+'"'+(c&&c.bots?' title="'+c.bots+' visitas de bots descartadas"':'')+'>'+lab[s]+'</span></td></tr>'}).join('')
   :'<tr><td colspan="8" class="none">Ningún correo coincide con el filtro.</td></tr>';
  const heads=[...$('tbl').tHead.rows[0].cells].map(c=>c.textContent);
