@@ -161,6 +161,27 @@ h3{font-size:17px;margin:0 0 10px;letter-spacing:-.01em}
 .arrow svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2}
 @media(max-width:600px){.steps{flex-direction:column}.step{flex:none;padding:4px 0}.arrow{flex-direction:row;gap:6px;justify-content:flex-start;padding:6px 0}.arrow svg{transform:rotate(90deg)}}
 
+
+/* esqueleto mientras carga */
+:root{--sk1:light-dark(#e8e8ed,#1c1c1e);--sk2:light-dark(#f5f5f7,#2c2c2e)}
+.slab{--sk1:#2c2c2e;--sk2:#3a3a3c}
+@keyframes sk{from{background-position:150% 0}to{background-position:-50% 0}}
+.sk,body.loading :is(.metric .val,.metric .sub,#ptitle,#plede,#funnel,#legend,.days,#hfig){background:linear-gradient(90deg,var(--sk1) 30%,var(--sk2) 50%,var(--sk1) 70%) 0 0/200% 100%;animation:sk 1.4s ease-in-out infinite;color:transparent!important;border-radius:8px}
+.sk{display:block;max-width:100%}
+body.loading .metric .val{display:inline-block;min-width:1.4em;border-radius:14px}
+body.loading .metric .sub{width:min(80%,300px);min-height:1.3em}
+body.loading #ptitle{width:min(60%,460px)}
+body.loading #plede{width:min(90%,620px);min-height:3.1em}
+body.loading #legend{width:min(70%,520px);min-height:22px}
+body.loading .days svg,body.loading #hfig svg,body.loading .metric .val *{visibility:hidden}
+body.loading #hfig{border-radius:10px}
+body.loading .rank .bar{background:var(--sk1)}
+body.loading .metric .lab{opacity:.6}
+[hidden]{display:none!important}
+.funnel:empty,.kpis:empty,.days:has(svg:empty){display:none}
+@media(max-width:600px){.stack td[colspan]{padding-inline-start:0}}
+@media(prefers-reduced-motion:reduce){.sk,body.loading :is(.metric .val,.metric .sub,#ptitle,#plede,#funnel,#legend,.days,#hfig){animation:none}}
+
 /* candado */
 #lock{display:none;max-width:460px;margin:12vh auto;padding:0 20px;text-align:center}
 #lock form{display:flex;gap:8px;margin-top:16px}
@@ -184,7 +205,7 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
 }
 </style>
 </head>
-<body>
+<body class="loading">
 
 <div id="lock">
 <h2>Panel privado</h2>
@@ -222,7 +243,7 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
   <div class="cap"><span><i class="key" style="background:#f5f5f7"></i>Estrellas</span><span><i class="key" style="background:#8ec5ff"></i>Watchers</span><span id="hrange"></span></div>
   <div class="fig" id="hfig"><svg id="hsvg" aria-label="Historial de estrellas y watchers"></svg><div id="tip"></div></div>
  </div>
- <dl class="strip" id="strip"></dl>
+ <dl class="strip" id="strip" data-sk><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div></dl>
  </div>
 
  <div data-tab="bio" hidden>
@@ -243,18 +264,18 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
 </div>
 </header>
 
-<main>
+<main aria-busy="true" id="main">
 <div class="wrap">
 
 <div data-tab="legacy">
  <section class="web first" id="web">
   <h2>Visitas a legacy</h2>
   <p class="lede">legacy.bertoproject.com en los últimos 30 días. Las tuyas no cuentan.</p>
-  <dl class="kpis" id="wkpi"></dl>
+  <dl class="kpis" id="wkpi" data-sk><div><dt><i class="sk" style="width:50%;height:12px"></i></dt><dd><i class="sk" style="width:40%;height:30px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:50%;height:12px"></i></dt><dd><i class="sk" style="width:40%;height:30px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:50%;height:12px"></i></dt><dd><i class="sk" style="width:40%;height:30px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:50%;height:12px"></i></dt><dd><i class="sk" style="width:40%;height:30px;margin-top:6px"></i></dd></div></dl>
   <div class="days"><svg id="wdays" role="img" aria-label="Visitas por día a legacy"></svg></div>
   <div class="cols">
-   <div><h3>De dónde llegan a legacy</h3><ol class="rank" id="wsrc"></ol></div>
-   <div><h3>Clics en cada enlace de legacy</h3><ol class="rank" id="wout"></ol></div>
+   <div><h3>De dónde llegan a legacy</h3><ol class="rank" id="wsrc" data-sk><li><span><i class="sk" style="width:46%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:34%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:52%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:28%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li></ol></div>
+   <div><h3>Clics en cada enlace de legacy</h3><ol class="rank" id="wout" data-sk><li><span><i class="sk" style="width:46%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:34%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:52%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:28%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li></ol></div>
   </div>
  </section>
 
@@ -277,7 +298,7 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
   <div class="tbl">
    <table class="stack" id="tbl">
     <thead><tr><th class="r">#</th><th>Medio</th><th>Correo</th><th>Enviado</th><th class="r">Web</th><th class="r">GitHub</th><th>Último clic</th><th>Estado</th></tr></thead>
-    <tbody id="tb"></tbody>
+    <tbody id="tb" data-sk><tr><td colspan="8"><i class="sk" style="width:92%;height:16px"></i></td></tr><tr><td colspan="8"><i class="sk" style="width:78%;height:16px"></i></td></tr><tr><td colspan="8"><i class="sk" style="width:86%;height:16px"></i></td></tr><tr><td colspan="8"><i class="sk" style="width:70%;height:16px"></i></td></tr><tr><td colspan="8"><i class="sk" style="width:82%;height:16px"></i></td></tr></tbody>
    </table>
   </div>
   <div class="more" id="morewrap" hidden>
@@ -293,8 +314,8 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
   <p class="lede">Día a día, en los últimos 30 días. Las tuyas no cuentan.</p>
   <div class="days"><svg id="bdays" role="img" aria-label="Visitas por día a bertoproject.com"></svg></div>
   <div class="cols">
-   <div><h3>De dónde llegan a bertoproject.com</h3><ol class="rank" id="bsrc"></ol></div>
-   <div><h3>Clics en cada enlace de bertoproject.com</h3><ol class="rank" id="bout"></ol></div>
+   <div><h3>De dónde llegan a bertoproject.com</h3><ol class="rank" id="bsrc" data-sk><li><span><i class="sk" style="width:46%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:34%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:52%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:28%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li></ol></div>
+   <div><h3>Clics en cada enlace de bertoproject.com</h3><ol class="rank" id="bout" data-sk><li><span><i class="sk" style="width:46%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:34%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:52%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:28%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li></ol></div>
   </div>
  </section>
  </div>
@@ -506,9 +527,14 @@ $('more').addEventListener('click',()=>{open=!open;if(data)renderPress();if(!ope
 
 function setStat(kind,text){$('stat').innerHTML='<span class="dot '+kind+'"></span>';$('stat').append(text)}
 
+// quita el esqueleto: lo que no se haya rellenado con datos se vacía
+function done(failed){document.body.classList.remove('loading');$('hist').hidden=!!failed;$('main').removeAttribute('aria-busy');
+ for(const el of document.querySelectorAll('[data-sk]')){if(el.querySelector('.sk'))el.innerHTML=el.tagName==='OL'?'<li class="none">'+(failed?'Sin datos.':'Todavía no hay datos.')+'</li>':el.tagName==='TBODY'?'<tr><td colspan="8" class="none">Sin datos.</td></tr>':'';el.removeAttribute('data-sk')}
+ if(failed)$('ptitle').textContent='Prensa'}
 let busy=false;
 async function load(manual){
  if(!key){document.body.classList.add('locked');skip();return}
+ if(!data)document.body.classList.add('loading');
  if(busy)return;busy=true;$('reload').disabled=true;if(manual)setStat('','Actualizando…');
  try{
   const r=await fetch(API+encodeURIComponent(key),{cache:'no-store'});
@@ -516,12 +542,13 @@ async function load(manual){
   if(!r.ok)throw new Error('HTTP '+r.status);
   const j=await r.json();
   document.body.classList.remove('locked');ls.set(KEYK,key);
-  render(j);
+  render(j);done();
   setStat('live','En vivo · actualizado '+fmtTime(j.now||Date.now()));
   const cur=j.current||{};const clicks={};for(const e of j.emails||[])if(e.clicks)clicks[e.code]=e.clicks.web+e.clicks.gh;
   ls.set(SEEN,JSON.stringify({at:j.now||new Date().toISOString(),stars:cur.stars,watchers:cur.watchers,forks:cur.forks,open_issues:cur.open_issues,commits:(cur.raw||{}).commits,clicks}));
  }catch(err){
   setStat('err',data?'Sin conexión. Mostrando lo de las '+fmtTime(data.now||Date.now())+'.':'No he podido cargar los datos. Prueba con Actualizar.');
+  if(!data)done(true);
  }finally{busy=false;$('reload').disabled=false}
 }
 $('reload').addEventListener('click',()=>load(true));
