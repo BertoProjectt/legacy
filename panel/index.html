@@ -1,0 +1,416 @@
+---
+layout: null
+sitemap: false
+---
+{% raw %}<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Panel · /legacy_</title>
+<link rel="icon" href="/favicon.ico">
+<style>
+/*
+VOICE   tranquilo y preciso, como el propio sitio: Apple-gris, mucho aire, números grandes
+IDEA    el logo hecho panel: la losa oscura con degradado, la barra inclinada y el cursor verde
+PICTURE las dos cifras de GitHub enormes sobre la losa; lo nuevo aparece como el cursor verde (+x)
+COLOUR  gris Apple #f5f5f7 / tinta #1d1d1f; losa #1d1d1f→#3a3a3c; verde cursor #2ea36a solo para lo nuevo
+TYPE    SF Pro (sistema) en 4 tamaños; cifras tabulares; SF Mono para códigos y correos
+LAYOUT  losa a todo el ancho con estrellas y watchers; tira de datos; prensa con embudo y tabla
+*/
+:root{color-scheme:light dark;
+--bg:light-dark(#f5f5f7,#000);--surface:light-dark(#fff,#161617);--ink:light-dark(#1d1d1f,#f5f5f7);
+--muted:light-dark(#6e6e73,#a1a1a6);--line:light-dark(#d2d2d7,#333336);--accent:light-dark(#0a66c2,#8ec5ff);
+--ok:light-dark(#1f7a3d,#7ee0a1);--bad:light-dark(#b3261e,#ff8f86);--cursor:#2ea36a;
+--sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Helvetica Neue",Helvetica,Arial,sans-serif;
+--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;--ease:cubic-bezier(.16,1,.3,1);--r:14px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px)}
+.num{font-variant-numeric:tabular-nums}
+
+/* intro */
+#intro{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:#1d1d1f;
+animation:introOut .7s var(--ease) 3.3s forwards;cursor:pointer}
+#intro svg{width:min(78vw,760px);height:auto}
+#intro.skip{animation:introOut .35s var(--ease) forwards}
+@keyframes introOut{to{opacity:0;visibility:hidden;transform:scale(1.04)}}
+.l-all{animation:lAll 3.6s cubic-bezier(.65,0,.35,1) both}
+.l-sl{transform-box:fill-box;transform-origin:center;animation:lSl 3.6s ease-out both}
+.l-wd{animation:lWd 3.6s cubic-bezier(.65,0,.35,1) both}
+.l-cu{animation:lCu 3.6s steps(1,end) both}
+@keyframes lAll{0%,17%{transform:translateX(281px)}58%,100%{transform:translateX(0)}}
+@keyframes lSl{0%{opacity:0;transform:scale(.85)}15%,100%{opacity:1;transform:scale(1)}}
+@keyframes lWd{0%,17%{transform:translateX(-560px)}58%,100%{transform:translateX(0)}}
+@keyframes lCu{0%{opacity:0}62%{opacity:1}74%{opacity:0}86%{opacity:1}}
+
+/* losa */
+.slab{background:linear-gradient(to top,#3a3a3c 0%,#1d1d1f 58%);color:#f5f5f7;padding:22px 0 clamp(32px,5vw,60px)}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.brand svg{width:150px;height:auto;display:block}
+.brand span{font-size:15px;color:#a1a1a6}
+.status{display:flex;align-items:center;gap:12px;font-size:14px;color:#c7c7cc;flex-wrap:wrap}
+.dot{width:8px;height:8px;border-radius:50%;background:#8e8e93;display:inline-block;margin-right:6px;vertical-align:1px}
+.dot.live{background:var(--cursor);box-shadow:0 0 0 4px rgb(46 163 106/.25)}
+.dot.err{background:#ff8f86}
+button{font:inherit;cursor:pointer}
+.btn{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid #48484a;background:#2c2c2e;color:#f5f5f7;font-size:14px}
+.btn:hover{background:#3a3a3c}.btn:focus-visible,.seg button:focus-visible,input:focus-visible{outline:2px solid #8ec5ff;outline-offset:2px}
+.btn[disabled]{opacity:.6;cursor:wait}
+
+.big{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,4vw,56px);margin-top:clamp(28px,5vw,56px)}
+.metric .lab{display:flex;align-items:center;gap:8px;font-size:17px;color:#c7c7cc}
+.metric .lab svg{width:18px;height:18px;fill:currentColor}
+.metric .row{display:flex;align-items:flex-start;gap:14px;flex-wrap:wrap}
+.metric .val{font-size:clamp(64px,13vw,144px);font-weight:700;letter-spacing:-.04em;line-height:1;margin-top:6px}
+.chip{display:inline-flex;align-items:center;margin-top:clamp(8px,1.6vw,20px);padding:4px 10px;border-radius:5px;background:var(--cursor);color:#fff;
+font-weight:700;font-size:clamp(18px,2.6vw,28px);line-height:1.2;animation:chipIn .9s var(--ease) both;animation-delay:var(--d,3.5s)}
+.chip.neg{background:#b3261e}
+@keyframes chipIn{0%{opacity:0;transform:translateY(8px) scale(.8)}60%{opacity:1}100%{transform:none}}
+.metric .sub{font-size:14px;color:#a1a1a6;margin-top:10px}
+
+.hist{margin-top:clamp(24px,4vw,40px);position:relative}
+.hist .fig{position:relative;height:150px}
+.hist svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.hist .cap{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:#a1a1a6;margin-bottom:6px}
+.key{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:6px;vertical-align:3px}
+#tip{position:absolute;pointer-events:none;background:#f5f5f7;color:#1d1d1f;font-size:13px;padding:6px 9px;border-radius:8px;white-space:nowrap;opacity:0;transition:opacity .15s;transform:translate(-50%,-110%)}
+.empty{font-size:14px;color:#a1a1a6;padding:20px 0;border-top:1px solid #3a3a3c}
+
+/* tira */
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));border-bottom:1px solid var(--line)}
+.strip div{padding:18px 16px 18px 0}
+.strip dt{font-size:13px;color:var(--muted)}
+.strip dd{margin:2px 0 0;font-size:24px;font-weight:600;letter-spacing:-.01em;white-space:nowrap}
+.strip small{font-size:13px;font-weight:700;color:var(--ok);margin-left:6px}
+.topics{display:flex;flex-wrap:wrap;gap:6px;padding:14px 0 0;margin:0;list-style:none}
+.topics li{font:13px var(--mono);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 10px}
+.traffic{padding-top:22px;font-size:15px;color:var(--muted)}
+.traffic b{color:var(--ink);font-weight:600}
+
+/* prensa */
+section.press{padding:clamp(36px,5vw,64px) 0}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.08;letter-spacing:-.025em;margin:0 0 8px;text-wrap:balance}
+.lede{color:var(--muted);margin:0 0 24px;max-width:68ch}
+.funnel{display:flex;height:44px;border-radius:10px;overflow:hidden;background:var(--line);gap:2px}
+.funnel span{display:flex;align-items:center;padding:0 12px;font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;transition:flex-grow .8s var(--ease)}
+.f-un{background:repeating-linear-gradient(-45deg,light-dark(#e8e8ed,#2c2c2e) 0 6px,light-dark(#dcdce1,#242426) 6px 12px);color:var(--muted)}
+.f-no{background:light-dark(#c7d9ee,#1f3550);color:light-dark(#0a3d73,#cfe4ff)}
+.f-yes{background:var(--cursor);color:#fff}
+.legend{display:flex;flex-wrap:wrap;gap:6px 22px;margin:10px 0 28px;font-size:14px;color:var(--muted)}
+.legend b{color:var(--ink)}
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:14px}
+.seg{display:inline-flex;background:light-dark(#e8e8ed,#1c1c1e);border-radius:10px;padding:3px;flex-wrap:wrap}
+.seg button{border:0;background:none;color:var(--ink);min-height:38px;padding:0 14px;border-radius:8px;font-size:14px}
+.seg button[aria-pressed=true]{background:var(--surface);box-shadow:0 1px 3px rgb(0 0 0/.12);font-weight:600}
+input[type=search]{font:16px var(--sans);min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);width:min(100%,280px)}
+.tbl{background:var(--surface);border-radius:var(--r);border:1px solid var(--line);overflow:hidden}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{font-size:13px;font-weight:600;color:var(--muted);text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:baseline}
+tr:last-child td{border-bottom:0}
+td.r,th.r{text-align:right}
+.out{font-weight:600}
+.mail{font:13px var(--mono);color:var(--muted);overflow-wrap:anywhere}
+.when{white-space:nowrap;color:var(--muted)}
+.code{font:12px var(--mono);color:var(--muted)}
+.st{display:inline-block;font-size:13px;font-weight:600;padding:2px 9px;border-radius:999px;white-space:nowrap}
+.st.un{color:var(--muted);background:light-dark(#f0f0f3,#1f1f21)}
+.st.no{color:light-dark(#0a3d73,#cfe4ff);background:light-dark(#e3edf8,#1f3550)}
+.st.yes{color:#fff;background:var(--cursor)}
+.st.bot{color:light-dark(#9a5b00,#ffd28a);background:light-dark(#fbf0dc,#3a2a10)}
+.new{color:var(--ok);font-weight:700;font-size:13px;margin-left:4px}
+tr.hot td{background:light-dark(#effaf3,#0f2418)}
+.none{padding:28px;text-align:center;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:24px 0 48px;font-size:13px;color:var(--muted)}
+footer p{margin:4px 0;max-width:80ch}
+
+/* candado */
+#lock{display:none;max-width:460px;margin:12vh auto;padding:0 20px;text-align:center}
+#lock form{display:flex;gap:8px;margin-top:16px}
+#lock input{flex:1;font:16px var(--mono);min-height:44px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+#lock button{min-height:44px;padding:0 18px;border-radius:10px;border:0;background:var(--ink);color:var(--bg);font-weight:600}
+body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
+
+@media(max-width:600px){
+ .big{grid-template-columns:1fr 1fr;gap:14px}
+ .brand svg{width:120px}
+ table{font-size:14px}
+ .stack thead{display:none}.stack tr{display:grid;padding:10px 14px;border-bottom:1px solid var(--line)}
+ .stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}
+ .stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--muted);font:400 13px/1.9 var(--sans)}
+ .stack td:empty{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+ #intro{animation:introOut .3s linear .8s forwards}
+ .l-all,.l-sl,.l-wd,.l-cu,.chip{animation:none}
+ .funnel span{transition:none}
+}
+</style>
+</head>
+<body>
+<div id="intro" role="presentation" title="Saltar">
+<svg viewBox="0 0 1280 400" role="img" aria-label="/legacy_">
+<defs>
+<linearGradient id="ibg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#8e8e93"/><stop offset=".35" stop-color="#3a3a3c"/><stop offset=".7" stop-color="#1d1d1f"/><stop offset="1" stop-color="#1d1d1f"/></linearGradient>
+<clipPath id="ibh"><polygon points="407,90 1180,90 1180,320 340,320"/></clipPath>
+</defs>
+<rect width="1280" height="400" rx="28" fill="url(#ibg)"/>
+<g class="l-all">
+<g clip-path="url(#ibh)"><text class="l-wd" x="398" y="250" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="700" font-size="150" letter-spacing="-5" fill="#f5f5f7" textLength="468" lengthAdjust="spacingAndGlyphs">legacy</text></g>
+<polygon class="l-sl" points="329,250 355.5,250 390,140 363.5,140" fill="#f5f5f7"/>
+<rect class="l-cu" x="870" y="226" width="76" height="22" rx="2" fill="#2ea36a"/>
+</g>
+</svg>
+</div>
+
+<div id="lock">
+<h2>Panel privado</h2>
+<p class="lede" style="margin:0 auto">Este panel necesita su clave. Abre el enlace completo que te pasé o pega aquí la clave.</p>
+<form id="lockf"><input id="lockk" autocomplete="off" spellcheck="false" aria-label="Clave"><button>Entrar</button></form>
+<p id="lockmsg" class="lede" style="margin-top:12px"></p>
+</div>
+
+<header class="slab">
+<div class="wrap">
+ <div class="top">
+  <a class="brand" href="https://legacy.bertoproject.com/" aria-label="/legacy_">
+   <svg viewBox="329 118 620 172" aria-hidden="true"><polygon points="329,250 355.5,250 390,140 363.5,140" fill="#f5f5f7"/><text x="398" y="250" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="700" font-size="150" letter-spacing="-5" fill="#f5f5f7" textLength="468" lengthAdjust="spacingAndGlyphs">legacy</text><rect x="870" y="226" width="76" height="22" rx="2" fill="#2ea36a"/></svg>
+   <span>panel</span>
+  </a>
+  <div class="status"><span id="stat"><span class="dot"></span>Cargando…</span><button class="btn" id="reload" type="button">Actualizar</button></div>
+ </div>
+
+ <div class="big">
+  <div class="metric" id="m-stars">
+   <div class="lab"><svg viewBox="0 0 16 16"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg>Estrellas</div>
+   <div class="row"><div class="val num" id="v-stars">–</div><span id="c-stars"></span></div>
+   <div class="sub" id="s-stars"></div>
+  </div>
+  <div class="metric" id="m-watch">
+   <div class="lab"><svg viewBox="0 0 16 16"><path d="M8 2c1.981 0 3.671.992 4.933 2.078 1.27 1.091 2.187 2.345 2.637 3.023a1.62 1.62 0 0 1 0 1.798c-.45.678-1.367 1.932-2.637 3.023C11.67 13.008 9.981 14 8 14c-1.981 0-3.671-.992-4.933-2.078C1.797 10.83.88 9.576.43 8.898a1.62 1.62 0 0 1 0-1.798c.45-.677 1.367-1.931 2.637-3.022C4.33 2.992 6.019 2 8 2ZM8 10a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/></svg>Watchers</div>
+   <div class="row"><div class="val num" id="v-watch">–</div><span id="c-watch"></span></div>
+   <div class="sub" id="s-watch"></div>
+  </div>
+ </div>
+
+ <div class="hist" id="hist">
+  <div class="cap"><span><i class="key" style="background:#f5f5f7"></i>Estrellas</span><span><i class="key" style="background:#8ec5ff"></i>Watchers</span><span id="hrange"></span></div>
+  <div class="fig" id="hfig"><svg id="hsvg" aria-label="Historial de estrellas y watchers"></svg><div id="tip"></div></div>
+ </div>
+</div>
+</header>
+
+<main>
+<div class="wrap">
+ <dl class="strip" id="strip"></dl>
+ <ul class="topics" id="topics"></ul>
+ <div class="traffic" id="traffic"></div>
+
+ <section class="press" id="prensa">
+  <h2 id="ptitle">Prensa</h2>
+  <p class="lede" id="plede"></p>
+  <div class="funnel" id="funnel" role="img"></div>
+  <div class="legend" id="legend"></div>
+  <div class="tools">
+   <div class="seg" role="group" aria-label="Filtro" id="seg">
+    <button type="button" data-f="all" aria-pressed="true">Todos</button>
+    <button type="button" data-f="yes" aria-pressed="false">Con clics</button>
+    <button type="button" data-f="no" aria-pressed="false">Sin clics</button>
+    <button type="button" data-f="un" aria-pressed="false">Sin medir</button>
+   </div>
+   <input type="search" id="q" placeholder="Buscar medio o correo" aria-label="Buscar medio o correo">
+  </div>
+  <div class="tbl">
+   <table class="stack" id="tbl">
+    <thead><tr><th class="r">#</th><th>Medio</th><th>Correo</th><th>Enviado</th><th class="r">Web</th><th class="r">GitHub</th><th>Último clic</th><th>Estado</th></tr></thead>
+    <tbody id="tb"></tbody>
+   </table>
+  </div>
+ </section>
+</div>
+<footer>
+ <div class="wrap">
+  <p>Los <b>+x</b> verdes son lo nuevo desde tu última visita en este navegador. Pasa el ratón por las cifras grandes para ver el cambio en 24 horas.</p>
+  <p>Datos de GitHub (API pública de BertoProjectt/legacy) y de los enlaces medidos de cada correo, guardados en Supabase. Los clics de previsualizadores y bots se cuentan aparte y no suman. Los 11 primeros correos se enviaron sin enlace medido.</p>
+  <p>Página privada: no está enlazada ni indexada. Quien tenga el enlace completo con la clave puede verla.</p>
+ </div>
+</footer>
+</main>
+
+<script>
+{
+const API='https://haddqshywgyoiluzymhz.supabase.co/functions/v1/stats?k=';
+const SEEN='legacy-panel-seen-v1', KEYK='legacy-panel-key';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nf=new Intl.NumberFormat('es-ES');
+const ls={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+
+// intro: un clic o una tecla la salta
+const intro=$('intro');
+const skip=()=>intro.classList.add('skip');
+intro.addEventListener('click',skip);
+addEventListener('keydown',skip,{once:true});
+const introEnd=performance.now()+3300;
+const chipDelay=()=>Math.max(0,(introEnd-performance.now())/1000+.2).toFixed(2)+'s';
+
+// clave
+let key=decodeURIComponent(location.hash.slice(1)||'')||ls.get(KEYK)||'';
+$('lockf').addEventListener('submit',e=>{e.preventDefault();const v=$('lockk').value.trim();if(v){key=v;location.hash=encodeURIComponent(v);load(true)}});
+
+// "visto" en la visita anterior: se fija al abrir y no cambia en esta sesión
+let base=null;try{base=JSON.parse(ls.get(SEEN)||'null')}catch(e){}
+const firstVisit=!base;
+
+const fmtTime=d=>new Date(d).toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'});
+const fmtDay=d=>{const x=new Date(d),t=new Date();const same=x.toDateString()===t.toDateString();const y=new Date(t);y.setDate(t.getDate()-1);
+ return same?'hoy '+fmtTime(d):(x.toDateString()===y.toDateString()?'ayer '+fmtTime(d):x.toLocaleDateString('es-ES',{day:'numeric',month:'short'})+' '+fmtTime(d))};
+const ago=d=>{const s=(Date.now()-new Date(d))/1000;if(s<60)return'hace un momento';if(s<3600)return'hace '+Math.round(s/60)+' min';if(s<86400)return'hace '+Math.round(s/3600)+' h';return'hace '+Math.round(s/86400)+' días'};
+const sign=n=>(n>0?'+':n<0?'−':'')+nf.format(Math.abs(n));
+
+function chip(el,d){el.innerHTML='';if(!d)return;const c=document.createElement('span');c.className='chip'+(d<0?' neg':'');c.textContent=sign(d);c.style.setProperty('--d',chipDelay());c.title='Desde tu última visita';el.appendChild(c)}
+
+function snapAgo(snaps,field,hours){
+ if(!snaps||!snaps.length)return null;const lim=Date.now()-hours*3600e3;
+ let pick=null;for(const s of snaps){if(new Date(s.taken_at)<=lim)pick=s}
+ return pick?pick[field]:null;
+}
+
+let data=null, filter='all';
+
+function render(j){
+ data=j;const cur=j.current||{};const raw=cur.raw||{};const snaps=j.snapshots||[];
+ // cifras grandes
+ for(const [f,id,lab] of [['stars','stars','estrellas'],['watchers','watch','watchers']]){
+  const v=cur[f];$('v-'+id).textContent=v==null?'–':nf.format(v);
+  chip($('c-'+id),base&&v!=null&&base[f]!=null?v-base[f]:0);
+  const d24=snapAgo(snaps,f,24);
+  const s=[];
+  if(firstVisit)s.push('Desde ahora verás aquí lo nuevo de cada visita.');
+  else if(base&&v!=null&&base[f]===v)s.push('Sin cambios desde tu última visita ('+ago(base.at)+').');
+  else if(base)s.push('Tu última visita fue '+ago(base.at)+'.');
+  s.push(d24==null?'Aún no hay 24 h de historial.':'En 24 h: '+sign(v-d24)+'.');
+  $('s-'+id).textContent=s.join(' ');
+  $('m-'+id).title=d24==null?'':'Hace 24 h: '+nf.format(d24)+' '+lab;
+ }
+ // tira de datos
+ const created=raw.created_at?Math.floor((Date.now()-new Date(raw.created_at))/864e5):null;
+ const delta=f=>base&&cur[f]!=null&&base[f]!=null&&cur[f]-base[f]?'<small>'+esc(sign(cur[f]-base[f]))+'</small>':'';
+ const cd=base&&raw.commits!=null&&base.commits!=null&&raw.commits-base.commits?'<small>'+esc(sign(raw.commits-base.commits))+'</small>':'';
+ const items=[
+  ['Forks',cur.forks==null?'–':nf.format(cur.forks)+delta('forks')],
+  ['Issues abiertas',cur.open_issues==null?'–':nf.format(cur.open_issues)+delta('open_issues')],
+  ['Commits',raw.commits==null?'–':nf.format(raw.commits)+cd],
+  ['Último push',cur.pushed_at?esc(ago(cur.pushed_at)):'–'],
+  ['Tamaño',cur.size_kb==null?'–':esc((cur.size_kb/1024).toLocaleString('es-ES',{maximumFractionDigits:1}))+' MB'],
+  ['Edad del repo',created==null?'–':nf.format(created)+' días'],
+  ['Licencia',esc(raw.license||'–')]];
+ $('strip').innerHTML=items.map(([k,v])=>'<div><dt>'+k+'</dt><dd class="num">'+v+'</dd></div>').join('');
+ $('topics').innerHTML=(raw.topics||[]).map(t=>'<li>'+esc(t)+'</li>').join('');
+ // tráfico
+ const tr=j.traffic||{};
+ if(tr.status==='ok'){
+  const v=tr.views||{},c=tr.clones||{};const refs=(tr.referrers||[]).slice(0,4).map(r=>esc(r.referrer)+' ('+nf.format(r.count)+')').join(', ');
+  $('traffic').innerHTML='Últimos 14 días en GitHub: <b class="num">'+nf.format(v.count||0)+'</b> visitas de <b class="num">'+nf.format(v.uniques||0)+'</b> personas, <b class="num">'+nf.format(c.count||0)+'</b> clonados.'+(refs?' Vienen de: '+refs+'.':'');
+ }else if(tr.status==='no_token'){
+  $('traffic').textContent='Visitas y clonados de GitHub: aparecerán aquí cuando el token de solo lectura esté guardado en Supabase.';
+ }else{
+  $('traffic').textContent='Visitas y clonados de GitHub: el token no tiene permiso o ha caducado ('+(tr.status||'error')+').';
+ }
+ drawHist();
+ renderPress();
+}
+
+function renderPress(){
+ const em=data.emails||[];const tracked=em.filter(e=>e.clicks);
+ const clicked=tracked.filter(e=>e.clicks.web+e.clicks.gh>0);
+ const web=tracked.reduce((a,e)=>a+e.clicks.web,0),gh=tracked.reduce((a,e)=>a+e.clicks.gh,0),bots=tracked.reduce((a,e)=>a+e.clicks.bots,0);
+ const un=em.length-tracked.length,no=tracked.length-clicked.length;
+ $('ptitle').textContent=clicked.length?clicked.length+' de '+tracked.length+' medios han abierto un enlace':nf.format(em.length)+' correos enviados, todavía sin clics';
+ const last=em.reduce((a,e)=>e.sent_at>a?e.sent_at:a,'');
+ $('plede').textContent='Enviados '+nf.format(em.length)+' correos a prensa ('+nf.format(un)+' sin enlace medido y '+nf.format(tracked.length)+' con enlace propio para la web y el repo). Último envío '+(last?fmtDay(last):'–')+'.';
+ const w=n=>Math.max(n,0);
+ $('funnel').setAttribute('aria-label',un+' sin medir, '+no+' sin clics, '+clicked.length+' con clics');
+ $('funnel').innerHTML=[['f-un',un,'Sin medir'],['f-no',no,'Sin clics'],['f-yes',clicked.length,'Con clics']].filter(x=>x[1]>0)
+  .map(([c,n,l])=>'<span class="'+c+'" style="flex-grow:'+w(n)+'" title="'+l+': '+n+'">'+n+'</span>').join('');
+ const bseen=(base&&base.clicks)||{};
+ const newClicks=tracked.reduce((a,e)=>a+Math.max(0,(e.clicks.web+e.clicks.gh)-(bseen[e.code]??(e.clicks.web+e.clicks.gh))),0);
+ $('legend').innerHTML='<span><i class="key" style="background:#c7d9ee"></i>Sin clics <b class="num">'+no+'</b></span><span><i class="key" style="background:#2ea36a"></i>Con clics <b class="num">'+clicked.length+'</b></span><span>Sin medir <b class="num">'+un+'</b></span><span>Clics a la web <b class="num">'+nf.format(web)+'</b></span><span>Clics a GitHub <b class="num">'+nf.format(gh)+'</b></span><span>Bots descartados <b class="num">'+nf.format(bots)+'</b></span>'+(newClicks?'<span><b style="color:var(--ok)">'+sign(newClicks)+' clics nuevos</b></span>':'');
+ const q=$('q').value.trim().toLowerCase();
+ const st=e=>!e.clicks?'un':(e.clicks.web+e.clicks.gh>0?'yes':(e.clicks.bots?'bot':'no'));
+ const rows=em.filter(e=>{const s=st(e);if(filter==='yes'&&s!=='yes')return false;if(filter==='no'&&!(s==='no'||s==='bot'))return false;if(filter==='un'&&s!=='un')return false;
+  return !q||(e.outlet+' '+e.email+' '+(e.code||'')).toLowerCase().includes(q)});
+ const lab={un:'Sin medir',no:'Sin clics',yes:'Clicado',bot:'Solo bots'};
+ $('tb').innerHTML=rows.length?rows.map(e=>{const s=st(e),c=e.clicks;const tot=c?c.web+c.gh:0;const prev=c?bseen[e.code]:undefined;const nw=c&&prev!=null&&tot>prev?'<span class="new">'+esc(sign(tot-prev))+'</span>':'';
+  return '<tr'+(nw?' class="hot"':'')+'><td class="r num">'+e.n+'</td><td class="out">'+esc(e.outlet)+(e.code?' <span class="code">'+esc(e.code)+'</span>':'')+'</td><td class="mail">'+esc(e.email)+'</td><td class="when">'+esc(fmtDay(e.sent_at))+'</td>'+
+  '<td class="r num">'+(c?nf.format(c.web):'')+'</td><td class="r num">'+(c?nf.format(c.gh):'')+nw+'</td><td class="when">'+(c&&c.last?esc(fmtDay(c.last)):'')+'</td><td><span class="st '+s+'"'+(c&&c.bots?' title="'+c.bots+' visitas de bots descartadas"':'')+'>'+lab[s]+'</span></td></tr>'}).join('')
+  :'<tr><td colspan="8" class="none">Ningún correo coincide con el filtro.</td></tr>';
+ const heads=[...$('tbl').tHead.rows[0].cells].map(c=>c.textContent);
+ for(const tr of $('tb').rows)[...tr.cells].forEach((c,i)=>{if(c.colSpan===1)c.dataset.l=heads[i]||''});
+}
+
+const hsvg=$('hsvg'),tip=$('tip');
+function drawHist(){
+ if(!data)return;const s=(data.snapshots||[]).map(x=>({t:+new Date(x.taken_at),a:x.stars,b:x.watchers}));
+ if(data.current){s.push({t:+new Date(data.now||Date.now()),a:data.current.stars,b:data.current.watchers})}
+ const W=hsvg.clientWidth,H=hsvg.clientHeight;
+ if(s.length<2||s[s.length-1].t-s[0].t<3600e3){
+  hsvg.innerHTML='';$('hfig').style.height='auto';$('hrange').textContent='';
+  if(!$('hempty')){const p=document.createElement('p');p.className='empty';p.id='hempty';p.textContent='El historial empieza hoy. Cada vez que abres el panel se guarda una foto (una por hora como mucho si nada cambia), y aquí irá apareciendo la curva.';$('hfig').appendChild(p)}
+  return}
+ const e=$('hempty');if(e)e.remove();$('hfig').style.height='';
+ const t0=s[0].t,t1=s[s.length-1].t,max=Math.max(1,...s.map(p=>Math.max(p.a,p.b)));
+ const pl=34,pr=8,pt=10,pb=22;const X=t=>pl+(t-t0)/(t1-t0)*(W-pl-pr),Y=v=>pt+(1-v/max)*(H-pt-pb);
+ const step=k=>s.map((p,i)=>(i?'H'+X(p.t).toFixed(1)+'V':'M'+X(p.t).toFixed(1)+','  )+Y(p[k]).toFixed(1)).join('');
+ const ticks=[0,Math.round(max/2),max].filter((v,i,a)=>a.indexOf(v)===i);
+ const fd=t=>new Date(t).toLocaleDateString('es-ES',{day:'numeric',month:'short'});
+ hsvg.innerHTML=ticks.map(v=>'<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="#48484a" stroke-width="1"/><text x="'+(pl-8)+'" y="'+(Y(v)+4)+'" fill="#a1a1a6" font-size="12" text-anchor="end">'+v+'</text>').join('')+
+  (W>520?'<text x="'+pl+'" y="'+(H-4)+'" fill="#a1a1a6" font-size="12">'+esc(fd(t0))+'</text><text x="'+(W-pr)+'" y="'+(H-4)+'" fill="#a1a1a6" font-size="12" text-anchor="end">'+esc(fd(t1))+'</text>':'')+
+  '<path d="'+step('b')+'" fill="none" stroke="#8ec5ff" stroke-width="2"/><path d="'+step('a')+'" fill="none" stroke="#f5f5f7" stroke-width="2.5"/>'+
+  '<line id="hx" y1="'+pt+'" y2="'+(H-pb)+'" stroke="#f5f5f7" stroke-opacity=".35" visibility="hidden"/>';
+ $('hrange').textContent='Últimos '+Math.max(1,Math.round((t1-t0)/864e5))+' días';
+ hsvg.onpointermove=ev=>{const r=hsvg.getBoundingClientRect(),x=ev.clientX-r.left;let best=s[0];for(const p of s)if(Math.abs(X(p.t)-x)<Math.abs(X(best.t)-x))best=p;
+  const hx=$('hx');hx.setAttribute('x1',X(best.t));hx.setAttribute('x2',X(best.t));hx.setAttribute('visibility','visible');
+  tip.textContent=fmtDay(best.t)+' · '+best.a+' estrellas · '+best.b+' watchers';tip.style.left=Math.min(Math.max(X(best.t),90),W-90)+'px';tip.style.top=Y(best.a)+'px';tip.style.opacity=1};
+ hsvg.onpointerleave=()=>{tip.style.opacity=0;const hx=$('hx');if(hx)hx.setAttribute('visibility','hidden')};
+}
+const ro=new ResizeObserver(()=>drawHist());ro.observe(hsvg);
+
+$('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;for(const x of $('seg').children)x.setAttribute('aria-pressed',x===b);if(data)renderPress()});
+$('q').addEventListener('input',()=>{if(data)renderPress()});
+
+function setStat(kind,text){$('stat').innerHTML='<span class="dot '+kind+'"></span>';$('stat').append(text)}
+
+let busy=false;
+async function load(manual){
+ if(!key){document.body.classList.add('locked');skip();return}
+ if(busy)return;busy=true;$('reload').disabled=true;if(manual)setStat('','Actualizando…');
+ try{
+  const r=await fetch(API+encodeURIComponent(key),{cache:'no-store'});
+  if(r.status===401){ls.set(KEYK,'');key='';document.body.classList.add('locked');skip();$('lockmsg').textContent='Esa clave no vale.';return}
+  if(!r.ok)throw new Error('HTTP '+r.status);
+  const j=await r.json();
+  document.body.classList.remove('locked');ls.set(KEYK,key);
+  render(j);
+  setStat('live','En vivo · actualizado '+fmtTime(j.now||Date.now()));
+  const cur=j.current||{};const clicks={};for(const e of j.emails||[])if(e.clicks)clicks[e.code]=e.clicks.web+e.clicks.gh;
+  ls.set(SEEN,JSON.stringify({at:j.now||new Date().toISOString(),stars:cur.stars,watchers:cur.watchers,forks:cur.forks,open_issues:cur.open_issues,commits:(cur.raw||{}).commits,clicks}));
+ }catch(err){
+  setStat('err',data?'Sin conexión. Mostrando lo de las '+fmtTime(data.now||Date.now())+'.':'No he podido cargar los datos. Prueba con Actualizar.');
+ }finally{busy=false;$('reload').disabled=false}
+}
+$('reload').addEventListener('click',()=>load(true));
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&data&&Date.now()-new Date(data.now)>5*60e3)load(false)});
+setInterval(()=>{if(!document.hidden)load(false)},5*60e3);
+load(false);
+}
+</script>
+</body>
+</html>
+{% endraw %}
