@@ -66,6 +66,7 @@ busca la última versión que funcione, comprueba su firma, bloquea las actualiz
 | **ffmpeg** | `ffmpeg 9.0.2` de MacPorts (Homebrew ya no, los binarios estáticos piden macOS 12) | [ffmpeg](macos-catalina/ffmpeg) |
 | **Subtítulos** sin conexión (`.srt`) | Vosk (Whisper no se instala) | [subtitulos-vosk](macos-catalina/subtitulos-vosk) |
 | **graphify** (menos tokens en Claude Code) + **Python** moderno | graphify 0.9.127 sobre `uv` + Python 3.12, automático en cada proyecto | [uv-python-graphify](macos-catalina/uv-python-graphify) |
+| Un **Android viejo como panel** del Mac (CPU, RAM, música, sesiones de Claude Code) | **PhoneBox 0.10.20** (.NET 10) con una dylib puente para `kern.memorystatus_level` | [phonebox](macos-catalina/phonebox) |
 | Controlar el Mac **desde el móvil** | Claude Remote Control (no «Dispositivos»: sin Secure Enclave) | [control-desde-movil](macos-catalina/control-desde-movil) |
 | Todo lo de Catalina | Lista completa, versiones que funcionan y técnicas | [macos-catalina](macos-catalina) |
 | Algo falla (paneles negros, cierres…) | Bugs conocidos con foto, causa y arreglo | [bugs](bugs) |
@@ -74,6 +75,7 @@ busca la última versión que funcione, comprueba su firma, bloquea las actualiz
 
 - `dyld: Symbol not found: __ZTVNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEE` … `(which was built for Mac OS X 13.0)` → [Claude Code](macos-catalina/claude-code)
 - `Claude Code 2.1.112 does not support this model; version 2.1.280 or newer is required` / `claude_code_version_too_old` → [Claude Code](macos-catalina/claude-code)
+- `GC: Failed to initialize GCToOSInterface` / `Failed to create CoreCLR, HRESULT: 0x80004005` (apps .NET 9/10 como PhoneBox) → [PhoneBox](macos-catalina/phonebox)
 - `Claude Code process terminated by signal SIGABRT` en VS Code → [VS Code](macos-catalina/vscode)
 - «Tienes instalada la versión 10.15.7 de macOS. Esta aplicación requiere macOS 12.0 o posterior» (VS Code) → [VS Code](macos-catalina/vscode)
 - `dyld: Library not loaded: /System/Library/Frameworks/AVFAudio.framework` → [VS Code](macos-catalina/vscode)
@@ -96,7 +98,7 @@ busca la última versión que funcione, comprueba su firma, bloquea las actualiz
 macos-catalina/            # una carpeta por app: README.md (ES) + README.en.md (EN) + scripts
   claude-code/  claude-desktop/  vscode/  spotify/  ffmpeg/  subtitulos-vosk/
   uv-python-graphify/  control-desde-movil/  skills-claude-code/  displaylink/
-  echo-dot-alexa/  iconos-apps/  gather/  red-y-dns/
+  echo-dot-alexa/  iconos-apps/  gather/  red-y-dns/  phonebox/
 educaandos/                 # Linux (EducaandOS, ordenadores de instituto) — pequeña, en preparación
 AGENTS.md / CLAUDE.md      # instrucciones para agentes de IA que trabajen con el repo
 CONTRIBUTING.md            # cómo añadir un sistema o una app (con plantilla)

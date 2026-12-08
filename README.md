@@ -67,6 +67,7 @@ find the latest version that works, check its signature, block updates and docum
 | **ffmpeg** | MacPorts `ffmpeg 9.0.2` (Homebrew is gone, static builds need macOS 12) | [ffmpeg](macos-catalina/ffmpeg/README.en.md) |
 | Offline **subtitles** (`.srt`) | Vosk (Whisper won't install) | [subtitulos-vosk](macos-catalina/subtitulos-vosk/README.en.md) |
 | **graphify** (fewer tokens for Claude Code) + modern **Python** | graphify 0.9.127 on `uv` + Python 3.12, automatic in every project | [uv-python-graphify](macos-catalina/uv-python-graphify/README.en.md) |
+| An old **Android phone as a desk panel** (CPU, RAM, music, Claude Code sessions) | **PhoneBox 0.10.20** (.NET 10) with a bridge dylib for `kern.memorystatus_level` | [phonebox](macos-catalina/phonebox/README.en.md) |
 | Control the Mac **from my phone** | Claude Remote Control (not "Devices": no Secure Enclave) | [control-desde-movil](macos-catalina/control-desde-movil/README.en.md) |
 | Everything for Catalina | Full list, versions that work, common techniques | [macos-catalina](macos-catalina/README.en.md) |
 | Something broke (black panels, crashes…) | Known bugs with screenshot, cause and fix | [bugs](bugs/README.en.md) |
@@ -77,6 +78,7 @@ If you searched for one of these, you're in the right place:
 
 - `dyld: Symbol not found: __ZTVNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEE` … `(which was built for Mac OS X 13.0)` … `Expected in: /usr/lib/libc++.1.dylib` → [Claude Code](macos-catalina/claude-code/README.en.md)
 - `Claude Code 2.1.112 does not support this model; version 2.1.280 or newer is required` / `claude_code_version_too_old` → [Claude Code](macos-catalina/claude-code/README.en.md)
+- `GC: Failed to initialize GCToOSInterface` / `Failed to create CoreCLR, HRESULT: 0x80004005` (.NET 9/10 apps such as PhoneBox) → [PhoneBox](macos-catalina/phonebox/README.en.md)
 - `Claude Code process terminated by signal SIGABRT` in VS Code → [VS Code](macos-catalina/vscode/README.en.md)
 - *"You have macOS 10.15.7. The application requires macOS 12.0 or later."* (VS Code) → [VS Code](macos-catalina/vscode/README.en.md)
 - `dyld: Library not loaded: /System/Library/Frameworks/AVFAudio.framework` → [VS Code](macos-catalina/vscode/README.en.md)
@@ -100,7 +102,7 @@ If you searched for one of these, you're in the right place:
 macos-catalina/            # one folder per app, README.md (ES) + README.en.md (EN) + scripts
   claude-code/  claude-desktop/  vscode/  spotify/  ffmpeg/  subtitulos-vosk/
   uv-python-graphify/  control-desde-movil/  skills-claude-code/  displaylink/
-  echo-dot-alexa/  iconos-apps/  gather/  red-y-dns/
+  echo-dot-alexa/  iconos-apps/  gather/  red-y-dns/  phonebox/
 educaandos/                 # Linux (EducaandOS, school computers) — small, in progress
 AGENTS.md / CLAUDE.md      # instructions for AI coding agents working on this repo
 CONTRIBUTING.md            # how to add a system or an app (with template)
@@ -140,4 +142,4 @@ Not affiliated with Anthropic, Spotify, Microsoft or any other vendor. Some step
 
 ---
 
-**Keywords:** old Mac, unsupported Mac, legacy macOS, macOS Catalina 10.15, MacBook Pro 2013, Intel Mac, Claude Code Catalina, Claude Desktop Catalina, Claude Opus 5.5 old Mac, Spotify Catalina, Spotify macOS 10.15, VS Code Catalina, last VS Code for macOS 10.15, ffmpeg Catalina, Whisper Catalina, Vosk subtitles, dylib shim, install_name_tool, Electron 32, no OpenCore, Mac antiguo, macOS sin actualizar.
+**Keywords:** old Mac, unsupported Mac, legacy macOS, macOS Catalina 10.15, MacBook Pro 2013, Intel Mac, Claude Code Catalina, Claude Desktop Catalina, Claude Opus 5.5 old Mac, Spotify Catalina, Spotify macOS 10.15, VS Code Catalina, last VS Code for macOS 10.15, ffmpeg Catalina, PhoneBox Catalina, .NET 10 macOS 10.15, GCToOSInterface, Whisper Catalina, Vosk subtitles, dylib shim, install_name_tool, Electron 32, no OpenCore, Mac antiguo, macOS sin actualizar.

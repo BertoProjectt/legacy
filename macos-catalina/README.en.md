@@ -18,6 +18,7 @@ Guides tested on a **late-2013 MacBook Pro** (MacBookPro11,1: dual-core Intel Co
 | **Automatic subtitles** | ✅ | Vosk (no Whisper) | [subtitulos-vosk](subtitulos-vosk/README.en.md) |
 | **graphify + uv + Python 3.12** | ✅ | uv 0.13.10 · graphify 0.9.127 | [uv-python-graphify](uv-python-graphify/README.en.md) |
 | **Claude Code skills** | ✅ | 53 global skills | [skills-claude-code](skills-claude-code/README.en.md) |
+| **PhoneBox** (Android phone as a desk panel) | ✅ | 0.10.20 with a bridge dylib (`kern.memorystatus_level`) | [phonebox](phonebox/README.en.md) |
 | **Control from your phone** | ⚠️ | Remote Control yes; "Devices" no (no Secure Enclave) | [control-desde-movil](control-desde-movil/README.en.md) |
 | **DisplayLink monitor** | ⚠️ | 60 Hz, stutters under CPU load | [displaylink](displaylink/README.en.md) |
 | **Echo Dot / Alexa** | ✅ | Spotify Connect or Bluetooth | [echo-dot-alexa](echo-dot-alexa/README.en.md) |

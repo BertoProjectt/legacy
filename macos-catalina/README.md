@@ -18,6 +18,7 @@ Guías probadas en un **MacBook Pro de finales de 2013** (MacBookPro11,1: Intel 
 | **Subtítulos automáticos** | ✅ | Vosk (sin Whisper) | [subtitulos-vosk](subtitulos-vosk) |
 | **graphify + uv + Python 3.12** | ✅ | uv 0.13.10 · graphify 0.9.127 | [uv-python-graphify](uv-python-graphify) |
 | **Skills de Claude Code** | ✅ | 53 skills globales | [skills-claude-code](skills-claude-code) |
+| **PhoneBox** (Android como panel del Mac) | ✅ | 0.10.20 con dylib puente (`kern.memorystatus_level`) | [phonebox](phonebox) |
 | **Control desde el móvil** | ⚠️ | Remote Control sí; «Dispositivos» no (sin Secure Enclave) | [control-desde-movil](control-desde-movil) |
 | **Monitor DisplayLink** | ⚠️ | 60 Hz, con tirones si la CPU va cargada | [displaylink](displaylink) |
 | **Echo Dot / Alexa** | ✅ | Spotify Connect o Bluetooth | [echo-dot-alexa](echo-dot-alexa) |
