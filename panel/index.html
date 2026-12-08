@@ -340,7 +340,7 @@ const firstVisit=!base;
 const fmtTime=d=>new Date(d).toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'});
 const fmtDay=d=>{const x=new Date(d),t=new Date();const same=x.toDateString()===t.toDateString();const y=new Date(t);y.setDate(t.getDate()-1);
  return same?'hoy '+fmtTime(d):(x.toDateString()===y.toDateString()?'ayer '+fmtTime(d):x.toLocaleDateString('es-ES',{day:'numeric',month:'short'})+' '+fmtTime(d))};
-const ago=d=>{const s=(Date.now()-new Date(d))/1000;if(s<60)return'hace un momento';if(s<3600)return'hace '+Math.round(s/60)+' min';if(s<86400)return'hace '+Math.round(s/3600)+' h';const d=Math.round(s/86400);return'hace '+d+(d===1?' día':' días')};
+const ago=d=>{const s=(Date.now()-new Date(d))/1000;if(s<60)return'hace un momento';if(s<3600)return'hace '+Math.round(s/60)+' min';if(s<86400)return'hace '+Math.round(s/3600)+' h';const n=Math.round(s/86400);return'hace '+n+(n===1?' día':' días')};
 const sign=n=>(n>0?'+':n<0?'−':'')+nf.format(Math.abs(n));
 
 function chip(el,d){el.innerHTML='';if(!d)return;const c=document.createElement('span');c.className='chip'+(d<0?' neg':'');c.textContent=sign(d);c.style.setProperty('--d',chipDelay());c.title='Desde tu última visita';el.appendChild(c)}
