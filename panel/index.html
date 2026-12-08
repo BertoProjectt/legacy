@@ -9,7 +9,7 @@ sitemap: false
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="referrer" content="no-referrer">
-<title>Panel · /legacy_</title>
+<title>Legacy · panel</title>
 <link rel="icon" href="/favicon.ico">
 <style>
 /*
@@ -37,9 +37,17 @@ a{color:var(--accent)}
 /* losa */
 .slab{background:#1d1d1f;color:#f5f5f7;padding:22px 0 clamp(36px,5vw,64px)}
 .top{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;justify-content:space-between}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
-.brand svg{width:150px;height:auto;display:block}
-.brand span{font-size:15px;color:#a1a1a6}
+.brand{display:inline-flex;align-items:baseline;text-decoration:none;color:#f5f5f7;font:700 40px/1 var(--sans);letter-spacing:-.033em;white-space:nowrap}
+.brand .sl{display:inline-block;width:.177em;height:.733em;background:currentColor;transform:skewX(-17.4deg);margin:0 .1em 0 .06em}
+.brand .pn{color:#a1a1a6;margin-left:.22em}
+.brand .cur{display:inline-block;width:.5em;height:.147em;background:var(--cursor);border-radius:.015em;margin-left:.04em}
+/* interruptor de secciones, como Chat | Code */
+.switch{display:inline-flex;background:#2c2c2e;border-radius:999px;padding:3px;gap:2px}
+.switch button{border:0;background:none;color:#c7c7cc;min-height:36px;padding:0 16px;border-radius:999px;font-size:14px;font-weight:600;transition:background .2s var(--ease),color .2s var(--ease)}
+.switch button:hover{color:#f5f5f7}
+.switch button[aria-selected=true]{background:#f5f5f7;color:#1d1d1f}
+.switch button:focus-visible{outline:2px solid #8ec5ff;outline-offset:2px}
+[data-tab][hidden]{display:none!important}
 .status{display:flex;align-items:center;gap:12px;font-size:14px;color:#c7c7cc;flex-wrap:wrap}
 .dot{width:8px;height:8px;border-radius:50%;background:#8e8e93;display:inline-block;margin-right:6px;vertical-align:1px}
 .dot.live{background:var(--cursor);box-shadow:0 0 0 4px rgb(46 163 106/.25)}
@@ -59,6 +67,7 @@ font-weight:700;font-size:clamp(18px,2.6vw,28px);line-height:1.2;animation:chipI
 .chip.neg{background:#b3261e}
 @keyframes chipIn{0%{opacity:0;transform:translateY(8px) scale(.8)}60%{opacity:1}100%{transform:none}}
 .metric .sub{font-size:14px;color:#a1a1a6;margin-top:10px}
+.slabnote{margin:clamp(24px,4vw,40px) 0 0;padding-top:16px;border-top:1px solid rgb(245 245 247/.14);font-size:14px;color:#a1a1a6}
 
 .hist{margin-top:clamp(24px,4vw,40px);position:relative}
 .hist .fig{position:relative;height:150px}
@@ -122,6 +131,8 @@ footer .social a:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
 
 /* web */
 section.web{padding:clamp(8px,2vw,24px) 0 clamp(40px,6vw,72px);border-top:1px solid var(--line)}
+section.web.first{border-top:0}
+section.press{border-top:1px solid var(--line)}
 section.web h2{margin-top:clamp(32px,5vw,56px)}
 h3{font-size:17px;margin:0 0 10px;letter-spacing:-.01em}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;margin:0 0 20px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
@@ -159,7 +170,8 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
 
 @media(max-width:600px){
  .big{grid-template-columns:1fr 1fr;gap:14px}
- .brand svg{width:120px}
+ .brand{font-size:32px}
+ .top{gap:16px}
  table{font-size:14px}
  .stack thead{display:none}.stack tr{display:grid;padding:10px 14px;border-bottom:1px solid var(--line)}
  .stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}
@@ -184,13 +196,15 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
 <header class="slab">
 <div class="wrap">
  <div class="top">
-  <a class="brand" href="https://legacy.bertoproject.com/" aria-label="/legacy_">
-   <svg viewBox="329 118 620 172" aria-hidden="true"><polygon points="329,250 355.5,250 390,140 363.5,140" fill="#f5f5f7"/><text x="398" y="250" font-family="-apple-system,'SF Pro Display','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="700" font-size="150" letter-spacing="-5" fill="#f5f5f7" textLength="468" lengthAdjust="spacingAndGlyphs">legacy</text><rect x="870" y="226" width="76" height="22" rx="2" fill="#2ea36a"/></svg>
-   <span>panel</span>
-  </a>
+  <a class="brand" href="https://legacy.bertoproject.com/" aria-label="/legacy panel_"><span class="sl" aria-hidden="true"></span>legacy<span class="pn">panel</span><span class="cur" aria-hidden="true"></span></a>
+  <div class="switch" role="tablist" aria-label="Sección" id="switch">
+   <button type="button" role="tab" data-to="legacy" aria-selected="true">Legacy</button>
+   <button type="button" role="tab" data-to="bio" aria-selected="false">BertoProject</button>
+  </div>
   <div class="status"><span id="stat"><span class="dot"></span>Cargando…</span><button class="btn" id="reload" type="button">Actualizar</button></div>
  </div>
 
+ <div data-tab="legacy">
  <div class="big">
   <div class="metric" id="m-stars">
    <div class="lab"><svg viewBox="0 0 16 16"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg>Estrellas</div>
@@ -209,11 +223,40 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
   <div class="fig" id="hfig"><svg id="hsvg" aria-label="Historial de estrellas y watchers"></svg><div id="tip"></div></div>
  </div>
  <dl class="strip" id="strip"></dl>
+ </div>
+
+ <div data-tab="bio" hidden>
+ <div class="big">
+  <div class="metric">
+   <div class="lab"><svg viewBox="0 0 16 16"><path d="M8 2c1.981 0 3.671.992 4.933 2.078 1.27 1.091 2.187 2.345 2.637 3.023a1.62 1.62 0 0 1 0 1.798c-.45.678-1.367 1.932-2.637 3.023C11.67 13.008 9.981 14 8 14c-1.981 0-3.671-.992-4.933-2.078C1.797 10.83.88 9.576.43 8.898a1.62 1.62 0 0 1 0-1.798c.45-.677 1.367-1.931 2.637-3.022C4.33 2.992 6.019 2 8 2ZM8 10a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/></svg>Visitas</div>
+   <div class="row"><div class="val num" id="v-bviews">–</div></div>
+   <div class="sub" id="s-bviews"></div>
+  </div>
+  <div class="metric">
+   <div class="lab"><svg viewBox="0 0 16 16"><path d="M7.775 3.275a.75.75 0 0 0 1.06 1.06l1.25-1.25a2 2 0 1 1 2.83 2.83l-2.5 2.5a2 2 0 0 1-2.83 0 .75.75 0 0 0-1.06 1.06 3.5 3.5 0 0 0 4.95 0l2.5-2.5a3.5 3.5 0 0 0-4.95-4.95l-1.25 1.25Zm-4.69 9.64a2 2 0 0 1 0-2.83l2.5-2.5a2 2 0 0 1 2.83 0 .75.75 0 0 0 1.06-1.06 3.5 3.5 0 0 0-4.95 0l-2.5 2.5a3.5 3.5 0 0 0 4.95 4.95l1.25-1.25a.75.75 0 0 0-1.06-1.06l-1.25 1.25a2 2 0 0 1-2.83 0Z"/></svg>Clics en enlaces</div>
+   <div class="row"><div class="val num" id="v-bclicks">–</div></div>
+   <div class="sub" id="s-bclicks"></div>
+  </div>
+ </div>
+ <p class="slabnote">bertoproject.com, el enlace de tus redes. Últimos 30 días.</p>
+ </div>
 </div>
 </header>
 
 <main>
 <div class="wrap">
+
+<div data-tab="legacy">
+ <section class="web first" id="web">
+  <h2>Visitas a legacy</h2>
+  <p class="lede">legacy.bertoproject.com en los últimos 30 días. Las tuyas no cuentan.</p>
+  <dl class="kpis" id="wkpi"></dl>
+  <div class="days"><svg id="wdays" role="img" aria-label="Visitas por día a legacy"></svg></div>
+  <div class="cols">
+   <div><h3>De dónde llegan</h3><ol class="rank" id="wsrc"></ol></div>
+   <div><h3>Clics en cada enlace</h3><ol class="rank" id="wout"></ol></div>
+  </div>
+ </section>
 
  <section class="press" id="prensa">
   <h2 id="ptitle">Prensa</h2>
@@ -241,34 +284,24 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
   </div>
  </section>
 
- <section class="web" id="ruta">
-  <h2>Recorrido</h2>
-  <p class="lede">Por dónde pasa la gente hasta llegar al repositorio, en los últimos 30 días.</p>
-  <div class="flows" id="flows"></div>
- </section>
+ </div>
 
- <section class="web" id="web">
-  <h2>Web</h2>
-  <p class="lede">Visitas a legacy.bertoproject.com en los últimos 30 días. Las tuyas no cuentan.</p>
-  <dl class="kpis" id="wkpi"></dl>
-  <div class="days"><svg id="wdays" role="img" aria-label="Visitas por día a legacy"></svg></div>
-  <div class="cols">
-   <div><h3>De dónde llegan</h3><ol class="rank" id="wsrc"></ol></div>
-   <div><h3>Clics hacia fuera</h3><ol class="rank" id="wout"></ol></div>
-  </div>
- </section>
-
- <section class="web" id="bio">
-  <h2>Bio</h2>
-  <p class="lede">Visitas a bertoproject.com, el enlace de tus redes, en los últimos 30 días.</p>
-  <dl class="kpis" id="bkpi"></dl>
-  <div class="days"><svg id="bdays" role="img" aria-label="Visitas por día a la bio"></svg></div>
+ <div data-tab="bio" hidden>
+ <section class="web first" id="bio">
+  <h2>Visitas a bertoproject.com</h2>
+  <p class="lede">Día a día, en los últimos 30 días. Las tuyas no cuentan.</p>
+  <div class="days"><svg id="bdays" role="img" aria-label="Visitas por día a bertoproject.com"></svg></div>
   <div class="cols">
    <div><h3>De dónde llegan</h3><ol class="rank" id="bsrc"></ol></div>
-   <div><h3>Botones pulsados</h3><ol class="rank" id="bout"></ol></div>
+   <div><h3>Clics en cada enlace</h3><ol class="rank" id="bout"></ol></div>
   </div>
-  <p class="note">Para que tus visitas a la bio no cuenten, abre una vez <a href="https://bertoproject.com/#no-contar">bertoproject.com/#no-contar</a> en cada navegador y móvil que uses.</p>
  </section>
+ <section class="web" id="cruce">
+  <h2>Entre bertoproject.com y legacy</h2>
+  <p class="lede">Quién pasa de una web a la otra, y cuántos acaban en el GitHub.</p>
+  <div class="flows" id="flows"></div>
+ </section>
+ </div>
 </div>
 <footer>
  <div class="wrap">
@@ -307,7 +340,7 @@ const firstVisit=!base;
 const fmtTime=d=>new Date(d).toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'});
 const fmtDay=d=>{const x=new Date(d),t=new Date();const same=x.toDateString()===t.toDateString();const y=new Date(t);y.setDate(t.getDate()-1);
  return same?'hoy '+fmtTime(d):(x.toDateString()===y.toDateString()?'ayer '+fmtTime(d):x.toLocaleDateString('es-ES',{day:'numeric',month:'short'})+' '+fmtTime(d))};
-const ago=d=>{const s=(Date.now()-new Date(d))/1000;if(s<60)return'hace un momento';if(s<3600)return'hace '+Math.round(s/60)+' min';if(s<86400)return'hace '+Math.round(s/3600)+' h';return'hace '+Math.round(s/86400)+' días'};
+const ago=d=>{const s=(Date.now()-new Date(d))/1000;if(s<60)return'hace un momento';if(s<3600)return'hace '+Math.round(s/60)+' min';if(s<86400)return'hace '+Math.round(s/3600)+' h';const d=Math.round(s/86400);return'hace '+d+(d===1?' día':' días')};
 const sign=n=>(n>0?'+':n<0?'−':'')+nf.format(Math.abs(n));
 
 function chip(el,d){el.innerHTML='';if(!d)return;const c=document.createElement('span');c.className='chip'+(d<0?' neg':'');c.textContent=sign(d);c.style.setProperty('--d',chipDelay());c.title='Desde tu última visita';el.appendChild(c)}
@@ -421,11 +454,11 @@ $('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
 $('q').addEventListener('input',()=>{if(data)renderPress()});
 const srcName=(k,codes)=>{const [t,v]=[k.split(':')[0],k.slice(k.indexOf(':')+1)];
  if(k==='directo')return 'Directo o sin origen';
- if(t==='ref'){if(v==='bio')return 'Tu bio (bertoproject.com)';const B={ig:'Instagram',tt:'TikTok',yt:'YouTube',bp:'bertoproject.com'};if(B[v])return B[v];if(codes[v])return 'Correo: '+codes[v];return v}
+ if(t==='ref'){if(v==='bio')return 'bertoproject.com';const B={ig:'Instagram',tt:'TikTok',yt:'YouTube',bp:'bertoproject.com'};if(B[v])return B[v];if(codes[v])return 'Correo: '+codes[v];return v}
  if(/(^|\.)google\./.test(v))return 'Google';if(v==='github.com')return 'GitHub';if(v==='t.co'||v==='x.com')return 'X';
  if(/instagram\.com$/.test(v))return 'Instagram';if(/tiktok\.com$/.test(v))return 'TikTok';if(/youtube\.com$|youtu\.be$/.test(v))return 'YouTube';
- if(/facebook\.com$/.test(v))return 'Facebook';if(/bing\.com$/.test(v))return 'Bing';if(/duckduckgo/.test(v))return 'DuckDuckGo';if(/bertoproject\.com$/.test(v))return 'Tu bio (bertoproject.com)';return v};
-const outName=t=>({github:'GitHub del proyecto','tiktok.com':'TikTok','instagram.com':'Instagram','youtube.com':'YouTube','bertoproject.com':'Tu bio (bertoproject.com)','orbitawebs.com':'Órbita Webs',
+ if(/facebook\.com$/.test(v))return 'Facebook';if(/bing\.com$/.test(v))return 'Bing';if(/duckduckgo/.test(v))return 'DuckDuckGo';if(v==='legacy.bertoproject.com')return 'legacy';if(/bertoproject\.com$/.test(v))return 'bertoproject.com';return v};
+const outName=t=>({github:'GitHub del proyecto','github.com':'GitHub (otros repos)','tiktok.com':'TikTok','instagram.com':'Instagram','youtube.com':'YouTube','bertoproject.com':'BertoProject','orbitawebs.com':'Órbita Webs',
  '/tiktok':'TikTok','/tk':'TikTok','/ig':'Instagram','/yt':'YouTube','/orbita':'Órbita Webs','/legacy':'/legacy_'})[t]||t;
 const placeName={menu:'menú',portada:'portada',pie:'pie',guia:'guías',otro:'otros'};
 function rank(el,rows,empty){const max=Math.max(1,...rows.map(r=>r[1]));
@@ -444,41 +477,52 @@ function renderWeb(){
   kpis($('wkpi'),[['Visitas',nf.format(w.views)],['Personas',nf.format(w.people)],['Últimos 7 días',nf.format(w.views7)+'<small>'+nf.format(w.people7)+' pers.</small>'],['Inglés / español',nf.format(L.en||0)+' / '+nf.format(L.es||0)]]);
   dayBars($('wdays'),w.days);
   rank($('wsrc'),(w.sources||[]).filter(s=>s[0]!=='ref:test').map(([k,v])=>[srcName(k,codes),v]),'Todavía no hay visitas.');
-  rank($('wout'),(w.outs||[]).map(o=>[outName(o.to),o.n,'inglés '+o.en+' · español '+o.es+' · '+Object.entries(o.place).map(([k,v])=>(placeName[k]||k)+' '+v).join(', ')]),'Todavía nadie ha salido de la web por un enlace.');
+  rank($('wout'),links(['GitHub del proyecto','BertoProject','TikTok','Instagram','YouTube','Órbita Webs'],w.outs,o=>'inglés '+o.en+' · español '+o.es+' · '+Object.entries(o.place).map(([k,v])=>(placeName[k]||k)+' '+v).join(', ')),'');
  }
  const b=data.bio;
  if(b){const clicks=(b.outs||[]).reduce((a,o)=>a+o.n,0);
-  kpis($('bkpi'),[['Visitas',nf.format(b.views)],['Personas',nf.format(b.people)],['Últimos 7 días',nf.format(b.views7)+'<small>'+nf.format(b.people7)+' pers.</small>'],['Botones pulsados',nf.format(clicks)]]);
+  $('v-bviews').textContent=nf.format(b.views);
+  $('s-bviews').textContent=nf.format(b.people)+(b.people===1?' persona':' personas')+' · '+nf.format(b.views7)+' visitas en 7 días';
+  $('v-bclicks').textContent=nf.format(clicks);
+  $('s-bclicks').textContent=b.views?Math.round(clicks/b.views*100)+' % de las visitas pulsan algo':'Todavía sin visitas';
   dayBars($('bdays'),b.days);
   rank($('bsrc'),(b.sources||[]).map(([k,v])=>[srcName(k,codes),v]),'Todavía no hay visitas.');
-  const outs={TikTok:0,Instagram:0,YouTube:0,'Órbita Webs':0,'/legacy_':0};for(const o of b.outs||[]){const k=outName(o.to);outs[k]=(outs[k]||0)+o.n}
-  rank($('bout'),Object.entries(outs).sort((x,y)=>y[1]-x[1]),'Todavía nadie ha pulsado un botón.');
+  rank($('bout'),links(['TikTok','Instagram','YouTube','Órbita Webs','/legacy_'],b.outs),'');
  }
 }
+// todos los enlaces de una web, también los que van a 0; lo que no esté en la lista se añade al final
+function links(names,outs,extra){const m=new Map(names.map(n=>[n,{n:0,last:null,parts:[]}]));
+ for(const o of outs||[]){const k=outName(o.to);const x=m.get(k)||{n:0,last:null,parts:[]};x.n+=o.n;if(o.last&&(!x.last||o.last>x.last))x.last=o.last;if(extra)x.parts.push(extra(o));m.set(k,x)}
+ return [...m].sort((a,b)=>b[1].n-a[1].n).map(([k,x])=>[k,x.n,x.n?(x.parts.length?x.parts.join(' · ')+' · ':'')+'último '+ago(x.last):'sin clics todavía'])}
 
 function renderFlows(){
  const w=data.web||{},b=data.bio||{};
  const ghOf=src=>((w.outBySrc||{})[src]||{}).github||0;
- const bioSrc=Object.fromEntries(b.sources||[]);const sumHosts=re=>Object.entries(bioSrc).filter(([k])=>re.test(k)).reduce((a,[,v])=>a+v,0);
- const fromSocial=sumHosts(/^host:.*(instagram|tiktok|youtube|youtu\.be|facebook|t\.co|x\.com)/);
  const bioOut=Object.fromEntries((b.outs||[]).map(o=>[o.to,o.n]));
- const wsrc=Object.fromEntries(w.sources||[]);
+ const wsrc=Object.fromEntries(w.sources||[]),bsrc=Object.fromEntries(b.sources||[]);
  const legacyFromBio=(wsrc['ref:bio']||0)+(wsrc['host:bertoproject.com']||0);
  const ghFromBio=ghOf('ref:bio')+ghOf('host:bertoproject.com');
- const ghWeb=((w.outs||[]).find(o=>o.to==='github')||{}).n||0;
- const em=data.emails||[];const emWeb=em.reduce((a,e)=>a+(e.clicks?e.clicks.web:0),0),emGh=em.reduce((a,e)=>a+(e.clicks?e.clicks.gh:0),0);
- const ghFromMail=Object.entries(w.outBySrc||{}).filter(([k])=>{const v=k.slice(4);return k.startsWith('ref:')&&em.some(e=>e.code===v)}).reduce((a,[,o])=>a+(o.github||0),0);
- const pct=(a,b)=>b?Math.round(a/b*100)+' %':'–';
+ const toBio=((w.outs||[]).find(o=>o.to==='bertoproject.com')||{}).n||0;
+ const bioFromLegacy=bsrc['host:legacy.bertoproject.com']||0;
+ const pct=(a,b)=>b&&a<=b?Math.round(a/b*100)+' %':'';
  const arr=(a,b)=>'<div class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'+pct(a,b)+'</div>';
  const step=(n,l)=>'<div class="step"><b class="num">'+nf.format(n)+'</b><span>'+l+'</span></div>';
  const flow=(t,st)=>'<div class="flow"><h3>'+t+'</h3><div class="steps">'+st.map((x,i)=>(i?arr(x[0],st[i-1][0]):'')+step(x[0],x[1])).join('')+'</div></div>';
  $('flows').innerHTML=
-  flow('Redes → bio → legacy → GitHub',[[b.views||0,'visitas a tu bio ('+nf.format(fromSocial)+' desde redes)'],[bioOut['/legacy']||0,'pulsan /legacy_ en la bio'],[legacyFromBio,'llegan a legacy desde la bio'],[ghFromBio,'de ellos van al GitHub']])
- +flow('Legacy → GitHub',[[w.views||0,'visitas a legacy'],[ghWeb,'clics al GitHub desde legacy']])
- +flow('Correos → legacy y GitHub',[[emWeb,'clics a la web desde correos'],[ghFromMail,'de ahí van al GitHub']])
- +'<div class="flow"><h3>Correos directos al repositorio</h3><div class="steps">'+step(emGh,'clics al GitHub desde el enlace del correo')+'</div></div>';
+  flow('De bertoproject.com a legacy',[[bioOut['/legacy']||0,'clics en /legacy_'],[legacyFromBio,'visitas a legacy desde bertoproject.com'],[ghFromBio,'siguen hasta el GitHub']])
+ +flow('De legacy a bertoproject.com',[[toBio,'clics en el enlace a BertoProject'],[bioFromLegacy,'visitas a bertoproject.com desde legacy']]);
 }
-new ResizeObserver(()=>{if(data)renderWeb()}).observe($('wdays'));
+// pestañas Legacy | BertoProject
+const TAB='legacy-panel-tab';
+function showTab(t,focus){if(t!=='bio')t='legacy';
+ for(const b of $('switch').children){const on=b.dataset.to===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;if(on&&focus)b.focus()}
+ for(const el of document.querySelectorAll('[data-tab]'))el.hidden=el.dataset.tab!==t;
+ document.title=(t==='bio'?'BertoProject':'Legacy')+' · panel';ls.set(TAB,t);
+ if(data){renderWeb();drawHist()}}
+$('switch').addEventListener('click',e=>{const b=e.target.closest('button');if(b)showTab(b.dataset.to)});
+$('switch').addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();showTab(ls.get(TAB)==='bio'?'legacy':'bio',true)}});
+showTab(ls.get(TAB));
+{const r=new ResizeObserver(()=>{if(data)renderWeb()});r.observe($('wdays'));r.observe($('bdays'))}
 $('more').addEventListener('click',()=>{open=!open;ls.set('legacy-panel-open',open?'1':'0');if(data)renderPress();if(!open)$('prensa').scrollIntoView({block:'start'})});
 
 function setStat(kind,text){$('stat').innerHTML='<span class="dot '+kind+'"></span>';$('stat').append(text)}
