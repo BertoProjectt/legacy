@@ -168,7 +168,7 @@ h3{font-size:17px;margin:0 0 10px;letter-spacing:-.01em}
 @keyframes sk{from{background-position:150% 0}to{background-position:-50% 0}}
 .sk,body.loading :is(.metric .val,.metric .sub,#ptitle,#plede,#funnel,#legend,.days,#hfig){background:linear-gradient(90deg,var(--sk1) 30%,var(--sk2) 50%,var(--sk1) 70%) 0 0/200% 100%;animation:sk 1.4s ease-in-out infinite;color:transparent!important;border-radius:8px}
 .sk{display:block;max-width:100%}
-body.loading .metric .val{display:inline-block;min-width:1.4em;border-radius:14px}
+body.loading .metric .val{display:inline-block;min-width:1em;height:.74em;margin-top:.18em;margin-bottom:.08em;border-radius:12px;overflow:hidden}
 body.loading .metric .sub{width:min(80%,300px);min-height:1.3em}
 body.loading #ptitle{width:min(60%,460px)}
 body.loading #plede{width:min(90%,620px);min-height:3.1em}
@@ -178,7 +178,7 @@ body.loading #hfig{border-radius:10px}
 body.loading .rank .bar{background:var(--sk1)}
 body.loading .metric .lab{opacity:.6}
 [hidden]{display:none!important}
-.funnel:empty,.kpis:empty,.days:has(svg:empty){display:none}
+body:not(.loading) :is(.funnel:empty,.kpis:empty,.days:has(svg:empty)){display:none}
 @media(max-width:600px){.stack td[colspan]{padding-inline-start:0}}
 @media(prefers-reduced-motion:reduce){.sk,body.loading :is(.metric .val,.metric .sub,#ptitle,#plede,#funnel,#legend,.days,#hfig){animation:none}}
 
@@ -459,7 +459,7 @@ function drawHist(){
   (W>520?'<text x="'+pl+'" y="'+(H-4)+'" fill="#a1a1a6" font-size="12">'+esc(fd(t0))+'</text><text x="'+(W-pr)+'" y="'+(H-4)+'" fill="#a1a1a6" font-size="12" text-anchor="end">'+esc(fd(t1))+'</text>':'')+
   '<path d="'+step('b')+'" fill="none" stroke="#8ec5ff" stroke-width="2"/><path d="'+step('a')+'" fill="none" stroke="#f5f5f7" stroke-width="2.5"/>'+
   '<line id="hx" y1="'+pt+'" y2="'+(H-pb)+'" stroke="#f5f5f7" stroke-opacity=".35" visibility="hidden"/>';
- $('hrange').textContent='Últimos '+Math.max(1,Math.round((t1-t0)/864e5))+' días';
+ {const nd=Math.round((t1-t0)/864e5);$('hrange').textContent=nd<1?'Hoy':nd===1?'Último día':'Últimos '+nd+' días'}
  hsvg.onpointermove=ev=>{const r=hsvg.getBoundingClientRect(),x=ev.clientX-r.left;let best=s[0];for(const p of s)if(Math.abs(X(p.t)-x)<Math.abs(X(best.t)-x))best=p;
   const hx=$('hx');hx.setAttribute('x1',X(best.t));hx.setAttribute('x2',X(best.t));hx.setAttribute('visibility','visible');
   tip.textContent=fmtDay(best.t)+' · '+best.a+' estrellas · '+best.b+' watchers';tip.style.left=Math.min(Math.max(X(best.t),90),W-90)+'px';tip.style.top=Y(best.a)+'px';tip.style.opacity=1};
