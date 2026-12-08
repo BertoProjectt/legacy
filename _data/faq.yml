@@ -112,3 +112,75 @@ mac-antiguo/adaptar/README.en.md:
   a: The prompt forbids upgrading the OS, disabling SIP or touching system files, and asks for backups. Everything installs in your user folder and can be undone.
 - q: Does it work for Linux or Windows?
   a: The method does (check what the app needs, find the last compatible version, verify the signature, block updates). The tools change, and AGENTS.md tells Claude Code which ones to use.
+mac-antiguo/big-sur/README.md:
+- q: ¿Qué navegador uso en Big Sur?
+  a: El Firefox actual, que sigue admitiendo Big Sur. Chrome se quedó en la 138.
+- q: ¿Cuál es la última VS Code para Big Sur?
+  a: La 1.106.
+- q: ¿Funciona Claude Code en Big Sur?
+  a: 'No lo hemos probado en Big Sur. El mismo método de Catalina debería servir: instala la 2.1.112 por npm y pídele a Claude Code que adapte el script a tu sistema con el prompt de esta web.'
+- q: ¿Tengo que actualizar macOS?
+  a: 'No. Esta web nunca lo recomienda: se adaptan las apps al sistema que tienes.'
+mac-antiguo/big-sur/README.en.md:
+- q: Which browser should I use on Big Sur?
+  a: Current Firefox, which still supports Big Sur. Chrome stopped at 138.
+- q: What is the last VS Code for Big Sur?
+  a: 1.106.
+- q: Does Claude Code work on Big Sur?
+  a: 'We haven''t tested it on Big Sur. The Catalina method should work: install 2.1.112 from npm and ask Claude Code to adapt the script to your system with this site''s prompt.'
+- q: Do I have to upgrade macOS?
+  a: 'No. This site never recommends it: the apps are adapted to the system you have.'
+mac-antiguo/monterey/README.md:
+- q: ¿Qué navegador uso en Monterey?
+  a: El Firefox actual, que sigue admitiendo Monterey. Chrome se quedó en la 150.
+- q: ¿Cuál es la última VS Code para Monterey?
+  a: La actual (diciembre de 2026) todavía admite macOS 12.
+- q: ¿Funciona Claude Code en Monterey?
+  a: 'No lo hemos probado en Monterey. El mismo método de Catalina debería servir: instala la 2.1.112 por npm y pídele a Claude Code que adapte el script a tu sistema con el prompt de esta web.'
+- q: ¿Tengo que actualizar macOS?
+  a: 'No. Esta web nunca lo recomienda: se adaptan las apps al sistema que tienes.'
+mac-antiguo/monterey/README.en.md:
+- q: Which browser should I use on Monterey?
+  a: Current Firefox, which still supports Monterey. Chrome stopped at 150.
+- q: What is the last VS Code for Monterey?
+  a: The current one (December 2026) still supports macOS 12.
+- q: Does Claude Code work on Monterey?
+  a: 'We haven''t tested it on Monterey. The Catalina method should work: install 2.1.112 from npm and ask Claude Code to adapt the script to your system with this site''s prompt.'
+- q: Do I have to upgrade macOS?
+  a: 'No. This site never recommends it: the apps are adapted to the system you have.'
+mac-antiguo/mojave/README.md:
+- q: ¿Qué navegador uso en Mojave?
+  a: Firefox 115 ESR, que tiene parches de seguridad hasta marzo de 2027. Chrome se quedó en la 116.0.5845.187.
+- q: ¿Cuál es la última VS Code para Mojave?
+  a: La 1.85.
+- q: ¿Funciona Claude Code en Mojave?
+  a: 'No lo hemos probado. El problema empieza en Node.js: la 2.1.112 necesita Node 18 y sus binarios oficiales piden 10.15.'
+- q: ¿Tengo que actualizar macOS?
+  a: 'No. Esta web nunca lo recomienda: se adaptan las apps al sistema que tienes.'
+mac-antiguo/mojave/README.en.md:
+- q: Which browser should I use on Mojave?
+  a: Firefox 115 ESR, which gets security patches until March 2027. Chrome stopped at 116.0.5845.187.
+- q: What is the last VS Code for Mojave?
+  a: 1.85.
+- q: Does Claude Code work on Mojave?
+  a: 'We haven''t tested it. The problem starts with Node.js: 2.1.112 needs Node 18, whose official binaries need 10.15.'
+- q: Do I have to upgrade macOS?
+  a: 'No. This site never recommends it: the apps are adapted to the system you have.'
+mac-antiguo/high-sierra/README.md:
+- q: ¿Qué navegador uso en High Sierra?
+  a: Firefox 115 ESR, que tiene parches de seguridad hasta marzo de 2027. Chrome se quedó en la 116.0.5845.187.
+- q: ¿Cuál es la última VS Code para High Sierra?
+  a: La 1.85.
+- q: ¿Funciona Claude Code en High Sierra?
+  a: 'No lo hemos probado. El problema empieza en Node.js: la 2.1.112 necesita Node 18 y sus binarios oficiales piden 10.15.'
+- q: ¿Tengo que actualizar macOS?
+  a: 'No. Esta web nunca lo recomienda: se adaptan las apps al sistema que tienes.'
+mac-antiguo/high-sierra/README.en.md:
+- q: Which browser should I use on High Sierra?
+  a: Firefox 115 ESR, which gets security patches until March 2027. Chrome stopped at 116.0.5845.187.
+- q: What is the last VS Code for High Sierra?
+  a: 1.85.
+- q: Does Claude Code work on High Sierra?
+  a: 'We haven''t tested it. The problem starts with Node.js: 2.1.112 needs Node 18, whose official binaries need 10.15.'
+- q: Do I have to upgrade macOS?
+  a: 'No. This site never recommends it: the apps are adapted to the system you have.'

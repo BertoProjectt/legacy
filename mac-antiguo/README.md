@@ -31,9 +31,11 @@ uname -m                  # x86_64 = Intel, arm64 = Apple Silicon
 | **VS Code** | 1.85 | 1.97.2 Intel / 1.94.2 universal ✅ ([guía](../macos-catalina/vscode)) | 1.106 | Actual (pide macOS 12) |
 | **Spotify** | Sin datos | 1.2.37.701 ✅ ([guía](../macos-catalina/spotify)) | 1.2.x (1.2.38+ pide 11; la 1.3 pide 13) | 1.2.x (la 1.3 pide 13) |
 | **Electron** (para apps propias) | 26 | 32 | 33 o más | 33 o más |
-| **Node.js** (binarios oficiales) | 16 | 18 y 20 | 22 o más | 22 o más |
+| **Node.js** (binarios oficiales) | 16 | 18 y 20 | 22 | 22 |
 
 **¿Tu sistema no es Catalina?** Usa [el prompt para que Claude Code adapte las guías a tu sistema](adaptar).
+
+Por sistema: [High Sierra](high-sierra) · [Mojave](mojave) · [Big Sur](big-sur) · [Monterey](monterey) · [Catalina](../macos-catalina).
 
 Detalle y fuentes: [navegadores (Chrome y Firefox)](navegadores) · [VS Code](vscode) · [Claude Code](claude-code) · [Claude Desktop](claude-desktop).
 
