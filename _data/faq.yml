@@ -18,6 +18,28 @@ mac-antiguo/README.en.md:
   a: An old version gets no more security patches. Every guide has a fact sheet with its risk. Use them with trusted accounts and sites, and always verify the signature of what you download.
 - q: What about OpenCore Legacy Patcher?
   a: 'This site doesn''t use or recommend it: the goal is to leave the OS as it is and adapt the apps.'
+mac-antiguo/ia/README.md:
+- q: ¿Funciona ChatGPT en macOS Catalina?
+  a: La web chatgpt.com, sí, en un navegador actual como el Firefox actual. La app de escritorio de ChatGPT pide macOS 14 Sonoma y no abre en Catalina.
+- q: ¿Hay app de Gemini para un Mac antiguo?
+  a: No. La app de Gemini para Mac pide macOS 15 Sequoia y un Mac con Apple Silicon, así que no funciona en ningún Mac Intel. En un Mac antiguo se usa gemini.google.com en el navegador.
+- q: ¿Qué IA tiene app de escritorio que funcione en macOS Catalina?
+  a: Claude, con el port de Claude Desktop de esta web, que reconstruye la app oficial sobre Electron 32. Probado con Claude Desktop 18.35363.2 en macOS 10.15.7.
+- q: ¿Puedo usar una IA para programar en un Mac antiguo?
+  a: Sí. Claude Code funciona en Catalina con la versión actual y Claude Opus 5.5, en la terminal y dentro de VS Code 1.97.2.
+- q: ¿Tengo que actualizar macOS para usar ChatGPT, Gemini o Claude?
+  a: No para las webs, que funcionan en un navegador actual. Para las apps oficiales sí, salvo Claude, que funciona en Catalina con esta guía.
+mac-antiguo/ia/README.en.md:
+- q: Does ChatGPT work on macOS Catalina?
+  a: The chatgpt.com website does, in a current browser such as current Firefox. The ChatGPT desktop app needs macOS 14 Sonoma and won't open on Catalina.
+- q: Is there a Gemini app for an old Mac?
+  a: No. The Gemini Mac app needs macOS 15 Sequoia and an Apple Silicon Mac, so it doesn't run on any Intel Mac. On an old Mac, use gemini.google.com in the browser.
+- q: Which AI has a desktop app that runs on macOS Catalina?
+  a: Claude, with this site's Claude Desktop port, which rebuilds the official app on Electron 32. Tested with Claude Desktop 18.35363.2 on macOS 10.15.7.
+- q: Can I use an AI for coding on an old Mac?
+  a: Yes. Claude Code runs on Catalina with the current version and Claude Opus 5.5, in the terminal and inside VS Code 1.97.2.
+- q: Do I have to upgrade macOS to use ChatGPT, Gemini or Claude?
+  a: Not for the websites, which work in a current browser. For the official apps, yes, except Claude, which runs on Catalina with this guide.
 mac-antiguo/claude/README.md:
 - q: ¿Funciona Claude en un Mac antiguo?
   a: Sí. La web claude.ai funciona en cualquier Mac con un navegador actualizado (el Firefox actual en 10.15 o superior, Firefox 115 ESR en 10.13 y 10.14). La app de escritorio y Claude Code piden macOS 13, pero en Catalina funcionan con esta guía, sin actualizar macOS.

@@ -7,6 +7,7 @@ Key facts: official Claude Code and Claude Desktop need macOS 13. On Catalina, C
 ## Old Mac reference (any macOS 10.13–12)
 
 - [Modern apps on an old Mac: what works on each macOS](https://legacy.bertoproject.com/mac-antiguo/README.en.html): last version of each app on High Sierra, Mojave, Catalina, Big Sur and Monterey, with sources
+- [ChatGPT, Gemini and Claude on an old Mac: official app requirements (macOS 14, 15, 13) and what runs on Catalina](https://legacy.bertoproject.com/mac-antiguo/ia/README.en.html)
 - [Claude on an old Mac: claude.ai, Claude Desktop or Claude Code, what works on each macOS](https://legacy.bertoproject.com/mac-antiguo/claude/README.en.html)
 - [Claude Code on an old Mac](https://legacy.bertoproject.com/mac-antiguo/claude-code/README.en.html)
 - [Claude Desktop on an old Mac](https://legacy.bertoproject.com/mac-antiguo/claude-desktop/README.en.html)

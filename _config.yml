@@ -314,6 +314,20 @@ defaults:
       locale: es_ES
       description: "Última Chrome para Catalina (128), Mojave y High Sierra (116), Big Sur (138) y Monterey (150), y qué Firefox sigue recibiendo parches de seguridad."
   - scope:
+      path: "mac-antiguo/ia/README.en.md"
+    values:
+      title: "ChatGPT, Gemini and Claude on an old Mac (Catalina, Big Sur, Mojave)"
+      lang: en
+      locale: en_US
+      description: "ChatGPT's app needs macOS 14, Gemini's macOS 15 and Apple Silicon, Claude's macOS 13. What works on Catalina, Big Sur, Mojave and High Sierra: the websites, and Claude Desktop and Claude Code on 10.15."
+  - scope:
+      path: "mac-antiguo/ia/README.md"
+    values:
+      title: "ChatGPT, Gemini y Claude en un Mac antiguo (Catalina, Big Sur, Mojave)"
+      lang: es
+      locale: es_ES
+      description: "La app de ChatGPT pide macOS 14, la de Gemini macOS 15 y Apple Silicon, la de Claude macOS 13. Qué funciona en Catalina, Big Sur, Mojave y High Sierra: las webs, y Claude Desktop y Claude Code en 10.15."
+  - scope:
       path: "mac-antiguo/claude/README.en.md"
     values:
       title: "How to use Claude on an old Mac: web, app and Claude Code"

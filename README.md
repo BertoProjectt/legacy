@@ -102,7 +102,7 @@ If you searched for one of these, you're in the right place:
 ## Repository layout
 
 ```
-mac-antiguo/               # what runs on each old macOS (10.13 to 12): claude/ claude-code/ claude-desktop/ navegadores/ vscode/ spotify/
+mac-antiguo/               # what runs on each old macOS (10.13 to 12): ia/ claude/ claude-code/ claude-desktop/ navegadores/ vscode/ spotify/
 macos-catalina/            # one folder per app, README.md (ES) + README.en.md (EN) + scripts
   claude-code/  claude-desktop/  vscode/  spotify/  ffmpeg/  subtitulos-vosk/
   uv-python-graphify/  control-desde-movil/  skills-claude-code/  displaylink/

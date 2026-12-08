@@ -25,6 +25,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple silicon
 | App | 10.13 High Sierra / 10.14 Mojave | 10.15 Catalina | 11 Big Sur | 12 Monterey |
 |---|---|---|---|---|
 | **[Claude](claude/README.en.md)** (web) | ✅ Firefox 115 ESR | ✅ Current Firefox | ✅ | ✅ |
+| **[ChatGPT and Gemini](ia/README.en.md)** (apps: macOS 14 and 15) | ❔ Web in Firefox 115 ESR | ✅ Web in current Firefox · app ❌ | Web · app ❌ | Web · app ❌ |
 | **Claude Code** (official needs macOS 13) | ❔ Untested ([see](claude-code/README.en.md)) | ✅ Current native build with bridge dylibs ([guide](../macos-catalina/claude-code/README.en.md)) | ❔ Untested, the same method should apply ([see](claude-code/README.en.md)) | ❔ Untested ([see](claude-code/README.en.md)) |
 | **Claude Desktop** (official needs macOS 13) | ❌ Electron 32 won't start: it would need Electron 26 | ✅ Ported to Electron 32.3.3 ([guide](../macos-catalina/claude-desktop/README.en.md)) | ❔ Untested ([see](claude-desktop/README.en.md)) | ❔ Untested ([see](claude-desktop/README.en.md)) |
 | **Google Chrome** | 116.0.5845.187 | 128 (tested: 128.0.6613.138) | 138 | 150 |
@@ -38,7 +39,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple silicon
 
 By system: [High Sierra](high-sierra/README.en.md) · [Mojave](mojave/README.en.md) · [Big Sur](big-sur/README.en.md) · [Monterey](monterey/README.en.md) · [Catalina](../macos-catalina/README.en.md).
 
-Details and sources: [Claude: web, app and Code, which to pick](claude/README.en.md) · [browsers (Chrome and Firefox)](navegadores/README.en.md) · [VS Code](vscode/README.en.md) · [Claude Code](claude-code/README.en.md) · [Claude Desktop](claude-desktop/README.en.md).
+Details and sources: [ChatGPT, Gemini and Claude](ia/README.en.md) · [Claude: web, app and Code, which to pick](claude/README.en.md) · [browsers (Chrome and Firefox)](navegadores/README.en.md) · [VS Code](vscode/README.en.md) · [Claude Code](claude-code/README.en.md) · [Claude Desktop](claude-desktop/README.en.md).
 
 > If your Mac **can** upgrade to a newer macOS, this site still won't tell you to: the point is to keep the system you have. It will tell you when an app has no reasonable fix on it, though.
 

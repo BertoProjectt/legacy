@@ -32,7 +32,7 @@
 
 **If you just want to chat**, use claude.ai in the current Firefox. **If you want the real app** (own window, Code, computer use), install the [Claude Desktop port](../../macos-catalina/claude-desktop/README.en.md). **If you code**, install [Claude Code](../../macos-catalina/claude-code/README.en.md): once it runs, it can install everything else by following [AGENTS.md](../../AGENTS.md).
 
-You don't need to upgrade macOS or use OpenCore Legacy Patcher, and this site doesn't recommend it.
+You don't need to upgrade macOS or use OpenCore Legacy Patcher, and this site doesn't recommend it. Comparing with ChatGPT or Gemini? See [ChatGPT, Gemini and Claude on an old Mac](../ia/README.en.md).
 
 ## FAQ
 

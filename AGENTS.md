@@ -40,7 +40,7 @@ README.md / README.es.md          landing page (EN / ES), SEO-oriented, links to
 macos-catalina/claude-desktop/    full port of Claude Desktop to Electron 32 (setup.sh, build.sh,
                                    update.sh, inject.js, shims/, compat/ bridge dylibs, icon/, signing/)
 mac-antiguo/                       cross-version reference: last working version of each app on macOS
-                                   10.13–12 (claude/, claude-code/, claude-desktop/, navegadores/, vscode/, spotify/), with
+                                   10.13–12 (ia/, claude/, claude-code/, claude-desktop/, navegadores/, vscode/, spotify/), with
                                    official sources; marks what is untested. Update it when a guide adds data
                                    for another macOS version. FAQ JSON-LD comes from _data/faq.yml
                                    (regenerate with `python3 _tools/genfaq.py`).
