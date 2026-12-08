@@ -42,7 +42,7 @@ less setup.sh build.sh update.sh     # léelos antes
 
 `setup.sh` descarga Electron 32.3.3 de GitHub y la última Claude Desktop **oficial**, la reconstruye y la deja en `/Applications/Claude.app` con las actualizaciones automáticas desactivadas. Para actualizarla más adelante, `./update.sh`. Todo el detalle, el primer arranque (llavero, permisos de accesibilidad y grabación de pantalla) y los problemas conocidos están en la [guía de Catalina](../../macos-catalina/claude-desktop) y en [bugs](../../bugs).
 
-En Big Sur y Monterey **no lo hemos probado**. Si lo pruebas, abre un [issue](https://github.com/BertoProjectt/legacy/issues) con `sw_vers` y lo que pase, funcione o no.
+En Big Sur y Monterey **no lo hemos probado**. Lo mejor es que Claude Code lo adapte a tu sistema con [este prompt](../adaptar) (cambia `<app>` por `claude-desktop`). Si lo pruebas, abre un [issue](https://github.com/BertoProjectt/legacy/issues) con `sw_vers` y lo que pase, funcione o no.
 
 ### Mojave y High Sierra
 

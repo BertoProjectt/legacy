@@ -33,6 +33,8 @@ uname -m                  # x86_64 = Intel, arm64 = Apple Silicon
 | **Electron** (para apps propias) | 26 | 32 | 33 o más | 33 o más |
 | **Node.js** (binarios oficiales) | 16 | 18 y 20 | 22 o más | 22 o más |
 
+**¿Tu sistema no es Catalina?** Usa [el prompt para que Claude Code adapte las guías a tu sistema](adaptar).
+
 Detalle y fuentes: [navegadores (Chrome y Firefox)](navegadores) · [VS Code](vscode) · [Claude Code](claude-code) · [Claude Desktop](claude-desktop).
 
 > Si tu Mac **puede** actualizar a una versión mayor de macOS, esta web no te va a decir que lo hagas: la idea es seguir con el sistema que tienes. Pero sí te dirá cuándo una app ya no tiene arreglo razonable en él.
@@ -62,7 +64,7 @@ Las apps que no son Electron suelen pedir un macOS nuevo porque enlazan framewor
 3. **Bloquea las actualizaciones automáticas**, o la app se "actualizará" a una versión que no abre.
 4. **Si faltan pocos símbolos, dylibs puente**; si es Electron, **el código de la app sobre un Electron antiguo**.
 
-Todo el detalle, con ejemplos reales: [técnicas que se repiten en Catalina](../macos-catalina). Y si usas un agente de IA, dale [AGENTS.md](../AGENTS.md): sigue este método por ti.
+Todo el detalle, con ejemplos reales: [técnicas que se repiten en Catalina](../macos-catalina). Y si usas un agente de IA, dale [AGENTS.md](../AGENTS.md) o directamente [este prompt](adaptar): sigue este método por ti.
 
 ## Preguntas frecuentes
 

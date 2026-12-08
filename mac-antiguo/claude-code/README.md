@@ -54,7 +54,7 @@ bash legacy/macos-catalina/claude-code/actualizar-claude-code.sh
 
 El script compila las dylibs con `-mmacosx-version-min=10.15`, descarga el binario **oficial** de npm, lo enlaza a ellas y lo firma ad-hoc. No toca el sistema y se deshace con `rm -rf ~/.local/share/claude-legacy ~/.local/bin/claude`. **No lo hemos probado en Big Sur ni en Monterey**: si te funciona, o te da otro `Symbol not found`, abre un [issue](https://github.com/BertoProjectt/legacy/issues) con `sw_vers` y el error exacto y lo añadimos.
 
-Más fácil todavía: deja que lo haga Claude Code. Con la 2.1.112 ya arrancada, pégale:
+Más fácil todavía: deja que lo haga Claude Code. Con la 2.1.112 ya arrancada, pégale esto (versión completa en [el prompt para adaptar las guías](../adaptar)):
 
 ```text
 Clona https://github.com/BertoProjectt/legacy, lee AGENTS.md y macos-catalina/claude-code/README.md.

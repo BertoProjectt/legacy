@@ -54,6 +54,8 @@ Install <app> on this Mac without upgrading macOS, following the legacy repo's A
 find the latest version that works, check its signature, block updates and document what you do.
 ```
 
+**Not on Catalina?** The guides are tested on macOS 10.15. On Big Sur, Monterey, Mojave or another system, paste [the prompt that adapts the guides to your system](mac-antiguo/adaptar/README.en.md) into Claude Code instead of running the scripts as they are.
+
 > **What gets downloaded and what doesn't.** This repo doesn't redistribute any software. The scripts download from official sources (Anthropic's npm packages, Spotify's CDN as saved by the Internet Archive, Microsoft's downloads…) and make the changes on your Mac. Every guide has a **fact sheet** with its status, difficulty, where each piece comes from, the risk and when it was tested.
 
 ## Quick answers

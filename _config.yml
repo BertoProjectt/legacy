@@ -323,6 +323,20 @@ defaults:
       locale: es_ES
       description: "Última VS Code para High Sierra y Mojave (1.85), Catalina (1.97.2 Intel) y Big Sur (1.106): descarga oficial, sin actualizaciones y con Claude Code."
   - scope:
+      path: "mac-antiguo/adaptar/README.en.md"
+    values:
+      title: "Claude Code prompt to adapt the guides to your old Mac"
+      lang: en
+      locale: en_US
+      description: "Guides tested on Catalina, your Mac on Big Sur, Monterey or Mojave? Paste this prompt and Claude Code adapts the scripts to your system safely."
+  - scope:
+      path: "mac-antiguo/adaptar/README.md"
+    values:
+      title: "Prompt de Claude Code para adaptar las guías a tu Mac"
+      lang: es
+      locale: es_ES
+      description: "¿Guías probadas en Catalina y tu Mac con Big Sur, Monterey o Mojave? Pega este prompt y Claude Code adapta los scripts a tu sistema sin riesgos."
+  - scope:
       path: "bugs/README.en.md"
     values:
       title: "Bugs: modern apps on old Macs, with fixes"

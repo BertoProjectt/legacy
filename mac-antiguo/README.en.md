@@ -33,6 +33,8 @@ uname -m                  # x86_64 = Intel, arm64 = Apple silicon
 | **Electron** (for your own apps) | 26 | 32 | 33 or later | 33 or later |
 | **Node.js** (official binaries) | 16 | 18 and 20 | 22 or later | 22 or later |
 
+**Not on Catalina?** Use [the prompt that makes Claude Code adapt the guides to your system](adaptar/README.en.md).
+
 Details and sources: [browsers (Chrome and Firefox)](navegadores/README.en.md) · [VS Code](vscode/README.en.md) · [Claude Code](claude-code/README.en.md) · [Claude Desktop](claude-desktop/README.en.md).
 
 > If your Mac **can** upgrade to a newer macOS, this site still won't tell you to: the point is to keep the system you have. It will tell you when an app has no reasonable fix on it, though.
@@ -62,7 +64,7 @@ Non-Electron apps usually need a newer macOS because they link frameworks the ol
 3. **Block automatic updates**, or the app will "update" itself into a version that won't open.
 4. **If a few symbols are missing, bridge dylibs**; if it's Electron, **the app's code on an older Electron**.
 
-Full detail with real examples: [recurring techniques on Catalina](../macos-catalina/README.en.md). If you use an AI agent, give it [AGENTS.md](../AGENTS.md): it follows this method for you.
+Full detail with real examples: [recurring techniques on Catalina](../macos-catalina/README.en.md). If you use an AI agent, give it [AGENTS.md](../AGENTS.md) or just [this prompt](adaptar/README.en.md): it follows this method for you.
 
 ## FAQ
 

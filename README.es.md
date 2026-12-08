@@ -53,6 +53,8 @@ Instala <app> en este Mac sin actualizar macOS, siguiendo AGENTS.md del repo leg
 busca la última versión que funcione, comprueba su firma, bloquea las actualizaciones y documenta lo que hagas.
 ```
 
+**¿No tienes Catalina?** Las guías están probadas en macOS 10.15. En Big Sur, Monterey, Mojave u otro sistema, pega en Claude Code [el prompt que adapta las guías a tu sistema](mac-antiguo/adaptar) en vez de ejecutar los scripts tal cual.
+
 > **Qué se descarga y qué no.** Este repo no redistribuye ningún programa. Los scripts descargan de fuentes oficiales (npm de Anthropic, el CDN de Spotify guardado en el Internet Archive, las descargas de Microsoft…) y hacen los cambios en tu Mac. Cada guía tiene una **ficha** con el estado, la dificultad, de dónde sale cada cosa, qué riesgo tiene y cuándo se probó.
 
 ## Respuestas rápidas

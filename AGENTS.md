@@ -16,6 +16,19 @@ The intended flow for a user on an old Mac is:
 
 Never run `claude update` or the official `install.sh` on Catalina: they fetch a binary that is not relinked and crashes with `dyld: Symbol not found`.
 
+## When the user's system is not Catalina (adapt, don't copy)
+
+Most guides here are tested only on macOS 10.15. If the user is on another system (macOS 10.13/10.14/11/12, old Linux, Windows 7/8…), do not run the Catalina scripts blindly. Adapt them:
+
+1. **Identify the system**: `sw_vers`, `uname -m` (Linux: `/etc/os-release`, `ldd --version`; Windows: `winver`). Read [`mac-antiguo/README.en.md`](mac-antiguo/README.en.md) for what is known about that version, and the matching `mac-antiguo/<app>/` page.
+2. **Read the Catalina guide for the app** and list what each step assumes about 10.15 (minimum versions, `-mmacosx-version-min=10.15`, paths, Electron/Node versions, missing symbols).
+3. **Re-check on this system** what the app really needs (`LSMinimumSystemVersion`, `minos`, `otool -L`). For bridge dylibs, work out the missing symbols *for this system*: run the binary and read the `dyld: Symbol not found` error, or compare `nm -u <binary>` with what the system exports. From Big Sur on, system libraries live in the dyld shared cache, not on disk: compare against the SDK stubs in `$(xcrun --show-sdk-path)/usr/lib/*.tbd`. Keep only the symbols that are really missing (don't shadow ones the system already has) and set `-mmacosx-version-min` to the user's version.
+4. **For Electron apps**, use the newest Electron that supports the system (10.13/10.14 → 26, 10.15 → 32, 11+ → 33 or later, checking Electron's release notes) and transpile to its Chrome/Node versions.
+5. **Copy scripts to a new folder before changing them**; never edit the Catalina ones in place for another system. Back up, verify signatures and block auto-updates as usual.
+6. **Report honestly**: what worked, the exact errors, and what is still untested. Offer to write it up as `<system>/<app>/README.md` + `README.en.md` (e.g. `macos-big-sur/claude-code/`) and to update the ❔ cells of the table in `mac-antiguo/README*.md`, then to open an issue or pull request.
+
+The user-facing prompt for this is in [`mac-antiguo/adaptar/README.en.md`](mac-antiguo/adaptar/README.en.md).
+
 ## Layout
 
 ```
@@ -31,6 +44,7 @@ mac-antiguo/                       cross-version reference: last working version
                                    official sources; marks what is untested. Update it when a guide adds data
                                    for another macOS version. FAQ JSON-LD comes from _data/faq.yml
                                    (regenerate with `python3 _tools/genfaq.py`).
+                                   adaptar/ has the prompt that adapts a Catalina guide to another system.
 educaandos/                        Linux (EducaandOS) section, template to be filled in
 CONTRIBUTING.md                   app template and rules
 ```

@@ -94,3 +94,21 @@ mac-antiguo/vscode/README.en.md:
   a: 1.106. From 1.107 on it no longer updates on Big Sur.
 - q: Does the Claude Code extension work in an old VS Code?
   a: On Catalina, 1.0.31 does. See the guide.
+mac-antiguo/adaptar/README.md:
+- q: ¿Por qué no ejecutar directamente los scripts de Catalina?
+  a: Porque cada versión de macOS trae librerías distintas. A Catalina le faltaban unos símbolos concretos; a Big Sur o Monterey les faltarán otros (o menos), y a Mojave más. El script hay que ajustarlo a lo que falta en tu sistema.
+- q: ¿Necesito saber programar?
+  a: No. Claude Code hace el trabajo y te explica cada paso. Tú solo tienes que pegar el prompt y aceptar o rechazar lo que te proponga.
+- q: ¿Puede romper mi Mac?
+  a: El prompt le prohíbe actualizar el sistema, desactivar SIP o tocar archivos del sistema, y le pide copias de seguridad. Todo se instala en tu carpeta de usuario y se puede deshacer.
+- q: ¿Sirve para Linux o Windows?
+  a: El método sí (mirar qué pide la app, buscar la última versión compatible, verificar la firma, bloquear actualizaciones). Las herramientas cambian, y AGENTS.md le indica a Claude Code cuáles usar.
+mac-antiguo/adaptar/README.en.md:
+- q: Why not just run the Catalina scripts?
+  a: Because each macOS version ships different libraries. Catalina was missing specific symbols; Big Sur or Monterey will miss others (or fewer), and Mojave more. The script has to be adjusted to what is missing on your system.
+- q: Do I need to know how to code?
+  a: No. Claude Code does the work and explains each step. You just paste the prompt and accept or reject what it proposes.
+- q: Can it break my Mac?
+  a: The prompt forbids upgrading the OS, disabling SIP or touching system files, and asks for backups. Everything installs in your user folder and can be undone.
+- q: Does it work for Linux or Windows?
+  a: The method does (check what the app needs, find the last compatible version, verify the signature, block updates). The tools change, and AGENTS.md tells Claude Code which ones to use.
