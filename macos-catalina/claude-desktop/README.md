@@ -16,6 +16,16 @@
 | Todo el código | Esta carpeta: `setup.sh`, `build.sh`, `update.sh`, `inject.js`, `shims/`, `compat/`, `icon/`, `signing/`, `tools/` |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
 
+## ¿Qué opción elegir?
+
+| Opción | Qué tienes | Coste | Cuándo usarla |
+|---|---|---|---|
+| **Este port** (recomendada si quieres la app) | La app de verdad: ventana propia, navegador interno, pestaña Code, uso del ordenador, notificaciones y menú de uso | `setup.sh`, unos minutos y ~3 GB. Electron 32 ya no recibe parches | Si quieres la app de escritorio |
+| **claude.ai en el Firefox actual** | Chat, Proyectos y archivos, con todos los modelos | Nada | Si solo quieres chatear; es lo más seguro |
+| **[Claude Code](../claude-code)** | Claude en la terminal y en VS Code, para programar | Un script | Si programas |
+
+No hace falta actualizar macOS. Comparativa completa en [Claude en un Mac antiguo](../../mac-antiguo/claude).
+
 ## Qué hace el port
 
 | Pieza | Problema en Catalina | Solución |
@@ -167,3 +177,12 @@ La máquina virtual local y Cowork (necesitan Virtualization.framework de macOS 
 
 **¿Es seguro?**
 El código de la app es el de Anthropic y no se redistribuye: se reconstruye en tu Mac. Electron 32 ya no recibe parches de seguridad y la firma es local (ad-hoc), así que úsala con cuentas y webs de confianza.
+
+**¿Cómo instalo Claude Desktop en un Mac antiguo con Catalina?**
+Instala las Command Line Tools de Xcode y Node.js 18 o superior, y ejecuta `setup.sh` de esta carpeta como explica [Instalar](#instalar): descarga la app oficial y la reconstruye en tu Mac.
+
+**¿Funciona Claude Desktop en Mojave, High Sierra, Big Sur o Monterey?**
+En Mojave y High Sierra no: Electron 32 no arranca y haría falta Electron 26. En Big Sur y Monterey no lo hemos probado. En todos ellos puedes usar claude.ai en Firefox (115 ESR en Mojave y High Sierra). Más en [Claude Desktop en un Mac antiguo](../../mac-antiguo/claude-desktop).
+
+**¿Puedo usar Claude en un Mac antiguo sin instalar la app?**
+Sí. claude.ai funciona en el navegador, con los mismos modelos y Proyectos. Lo que solo da la app es el navegador interno, el uso del ordenador y la pestaña Code.

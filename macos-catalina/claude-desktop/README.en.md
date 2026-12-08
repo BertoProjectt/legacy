@@ -15,6 +15,16 @@
 | Code | This folder: `setup.sh`, `build.sh`, `update.sh`, `inject.js`, `shims/`, `compat/`, `icon/`, `signing/`, `tools/` |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 · Claude Desktop **18.35363.2** (2026-12-05) |
 
+## Which option should I pick?
+
+| Option | What you get | Cost | When to use it |
+|---|---|---|---|
+| **This port** (recommended if you want the app) | The real app: its own window, built-in browser, Code tab, computer use, notifications and usage menu | `setup.sh`, a few minutes and ~3 GB. Electron 32 no longer gets security patches | If you want the desktop app |
+| **claude.ai in current Firefox** | Chat, Projects and files, with every model | Nothing | If you only want to chat; the safest option |
+| **[Claude Code](../claude-code/README.en.md)** | Claude in the terminal and in VS Code, for coding | One script | If you code |
+
+You don't need to upgrade macOS. Full comparison in [Claude on an old Mac](../../mac-antiguo/claude/README.en.md).
+
 ## What the port does
 
 | Piece | Problem on Catalina | Fix |
@@ -120,3 +130,12 @@ The local VM and Cowork (they need Virtualization.framework from macOS 13), the 
 
 **Is it safe?**
 The app code is Anthropic's own and is not redistributed: it is rebuilt on your Mac. Electron 32 no longer gets security patches and the signature is local and ad-hoc, so use it with trusted accounts and sites.
+
+**How do I install Claude Desktop on an old Mac with Catalina?**
+Install the Xcode Command Line Tools and Node.js 18 or later, then run `setup.sh` from this folder as explained in [Install](#install): it downloads the official app and rebuilds it on your Mac.
+
+**Does Claude Desktop run on Mojave, High Sierra, Big Sur or Monterey?**
+Not on Mojave or High Sierra: Electron 32 won't start and it would need Electron 26. We haven't tested Big Sur or Monterey. On all of them you can use claude.ai in Firefox (115 ESR on Mojave and High Sierra). More in [Claude Desktop on an old Mac](../../mac-antiguo/claude-desktop/README.en.md).
+
+**Can I use Claude on an old Mac without the app?**
+Yes. claude.ai works in the browser, with the same models and Projects. Only the app gives you the built-in browser, computer use and the Code tab.

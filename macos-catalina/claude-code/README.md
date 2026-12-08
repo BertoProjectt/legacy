@@ -23,6 +23,17 @@
 
 Los pasos 1–4 de abajo son el **plan B**, el primer camino que usamos: la 2.1.112 con el número de versión cambiado a 2.1.280.
 
+## ¿Qué opción elegir?
+
+| Opción | Versión | Claude Opus 5.5 | Actualizar | Cuándo usarla |
+|---|---|---|---|---|
+| **Nativo actual + dylibs puente** (recomendada) | La última (probada la 2.1.337) | ✅ | Vuelve a ejecutar el script | Casi siempre |
+| **2.1.112 tal cual** | 2.1.112 | ❌ (Opus 4.6 sí) | No | Para empezar, o para lanzar el script |
+| **2.1.112 con la versión parcheada** (plan B) | 2.1.112 que dice ser 2.1.280 | ✅ | No, y puede dejar de valer | Si las dylibs puente fallan |
+| **claude.ai en el navegador** | La web | ✅ | Sola | Si solo quieres chatear, sin tocar código |
+
+No hace falta actualizar macOS ni usar OpenCore Legacy Patcher. Para elegir entre la web, la app y Claude Code, mira [Claude en un Mac antiguo](../../mac-antiguo/claude).
+
 ---
 
 ## El problema
@@ -273,3 +284,12 @@ Sí, con VS Code 1.94.2 o 1.97.2 y la extensión de Claude Code 1.0.31, la últi
 
 **¿Cuál es la última versión de Claude Code que funciona en Catalina?**
 La actual. Con las dylibs puente de esta guía funciona el binario nativo oficial más reciente (probado con la 2.1.337 el 5 de diciembre de 2026), y el script se puede volver a ejecutar para actualizar. Sin ese arreglo, la última que arranca tal cual es la 2.1.112.
+
+**¿Cómo instalo Claude Code en un Mac antiguo con Catalina?**
+Instala la 2.1.112 con `npm install -g @anthropic-ai/claude-code@2.1.112` (arranca tal cual) y ejecuta [`actualizar-claude-code.sh`](actualizar-claude-code.sh), que instala la versión actual en `~/.local/bin/claude`. Necesitas Node.js 18 o superior y las Command Line Tools de Xcode.
+
+**¿Hay que actualizar macOS para usar Claude Code?**
+No. Esta guía funciona en macOS 10.15.7 sin actualizar, sin OpenCore y sin desactivar SIP.
+
+**¿Funciona Claude Code en Big Sur, Monterey o Mojave?**
+No lo hemos probado. En Big Sur y Monterey el mismo método debería servir; en Mojave y High Sierra es más difícil porque falta Node 18. Lo que sabemos de cada sistema está en [Claude Code en un Mac antiguo](../../mac-antiguo/claude-code).

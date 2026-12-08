@@ -24,6 +24,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple Silicon
 
 | App | 10.13 High Sierra / 10.14 Mojave | 10.15 Catalina | 11 Big Sur | 12 Monterey |
 |---|---|---|---|---|
+| **[Claude](claude)** (web) | ✅ Firefox 115 ESR | ✅ Firefox actual | ✅ | ✅ |
 | **Claude Code** (oficial pide macOS 13) | ❔ Sin probar ([ver](claude-code)) | ✅ Nativo actual con dylibs puente ([guía](../macos-catalina/claude-code)) | ❔ Sin probar, el mismo método debería servir ([ver](claude-code)) | ❔ Sin probar ([ver](claude-code)) |
 | **Claude Desktop** (oficial pide macOS 13) | ❌ Electron 32 no arranca: necesitaría Electron 26 | ✅ Port a Electron 32.3.3 ([guía](../macos-catalina/claude-desktop)) | ❔ Sin probar ([ver](claude-desktop)) | ❔ Sin probar ([ver](claude-desktop)) |
 | **Google Chrome** | 116.0.5845.187 | 128 (probado: 128.0.6613.138) | 138 | 150 |
@@ -37,7 +38,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple Silicon
 
 Por sistema: [High Sierra](high-sierra) · [Mojave](mojave) · [Big Sur](big-sur) · [Monterey](monterey) · [Catalina](../macos-catalina).
 
-Detalle y fuentes: [navegadores (Chrome y Firefox)](navegadores) · [VS Code](vscode) · [Claude Code](claude-code) · [Claude Desktop](claude-desktop).
+Detalle y fuentes: [Claude: web, app y Code, qué elegir](claude) · [navegadores (Chrome y Firefox)](navegadores) · [VS Code](vscode) · [Claude Code](claude-code) · [Claude Desktop](claude-desktop).
 
 > Si tu Mac **puede** actualizar a una versión mayor de macOS, esta web no te va a decir que lo hagas: la idea es seguir con el sistema que tienes. Pero sí te dirá cuándo una app ya no tiene arreglo razonable en él.
 

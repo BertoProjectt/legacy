@@ -15,6 +15,16 @@
 | No funciona | VS Code ≥ ~1.98 (pide macOS 11/12), extensión Claude Code ≥ 2.x (binario para macOS 13) |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
 
+## ¿Qué opción elegir?
+
+| Opción | Claude Code dentro | Cuándo usarla |
+|---|---|---|
+| **VS Code 1.97.2 Intel** + extensión 1.0.31 (recomendada) | ✅ Panel de Claude | Mac Intel; es la que quedó en el Mac de pruebas |
+| **VS Code 1.94.2 universal** + extensión 1.0.31 | ✅ Panel de Claude | Si prefieres la universal |
+| **VS Code actual** | ❌ No abre (pide macOS 12) | Nunca en Catalina |
+| **[Claude Code](../claude-code) en la terminal** | ✅ La versión actual, con Opus 5.5 | Si no necesitas el panel del editor |
+| **Pestaña Code de [Claude Desktop](../claude-desktop)** | ✅ Claude Code nativo | Si ya tienes el port de la app |
+
 ## El problema
 
 - La **última** VS Code (por ejemplo 1.146.0) no abre en Catalina. Desde la terminal sale:
@@ -182,3 +192,9 @@ La 1.0.31 de `anthropic.claude-code`, la última sin binario nativo. La 2.x hace
 
 **¿Cómo evito que VS Code se actualice solo?**
 Pon **Update: Mode** en `none` e instala la extensión desde su archivo `.vsix`, como explica el paso a paso. Si no, VS Code se actualiza a una versión que no abre y el CLI de Claude Code reinstala la extensión 2.x.
+
+**¿Qué hago si VS Code dice «Esta aplicación requiere macOS 12.0 o posterior»?**
+Instala VS Code 1.97.2 (Intel) o 1.94.2 (universal) como explica el paso a paso, y bloquea las actualizaciones. No hace falta actualizar macOS.
+
+**¿Qué versión de VS Code funciona en Big Sur, Mojave o High Sierra?**
+Según las notas oficiales: la 1.85 en High Sierra y Mojave, y hasta la 1.106 en Big Sur. Sin probar en esos sistemas; el detalle está en [la última VS Code para cada macOS](../../mac-antiguo/vscode).

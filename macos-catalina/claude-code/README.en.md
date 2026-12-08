@@ -23,6 +23,17 @@
 
 Steps 1–4 below are **plan B**, the first route we used: 2.1.112 with its version number changed to 2.1.280.
 
+## Which option should I pick?
+
+| Option | Version | Claude Opus 5.5 | Updating | When to use it |
+|---|---|---|---|---|
+| **Current native + bridge dylibs** (recommended) | The latest (tested 2.1.337) | ✅ | Run the script again | Almost always |
+| **2.1.112 as is** | 2.1.112 | ❌ (Opus 4.6 works) | No | To get started, or to run the script |
+| **2.1.112 with a patched version** (plan B) | 2.1.112 claiming to be 2.1.280 | ✅ | No, and it may stop working | If the bridge dylibs fail |
+| **claude.ai in the browser** | The web | ✅ | Automatic | If you only want to chat, no code |
+
+You don't need to upgrade macOS or use OpenCore Legacy Patcher. To choose between the web, the app and Claude Code, see [Claude on an old Mac](../../mac-antiguo/claude/README.en.md).
+
 ## The problem
 
 - Since `@anthropic-ai/claude-code@2.1.114` the CLI is no longer pure JavaScript: it wraps a **native binary** built for macOS 13+. On Catalina:
@@ -206,3 +217,12 @@ Yes, with VS Code 1.94.2 or 1.97.2 and the Claude Code extension 1.0.31, the las
 
 **What is the last Claude Code version that works on Catalina?**
 The current one. With this guide's bridge dylibs the latest official native binary runs (tested with 2.1.337 on 5 December 2026), and you can re-run the script to update. Without that fix, the last one that starts as-is is 2.1.112.
+
+**How do I install Claude Code on an old Mac with Catalina?**
+Install 2.1.112 with `npm install -g @anthropic-ai/claude-code@2.1.112` (it runs as is) and run [`actualizar-claude-code.sh`](actualizar-claude-code.sh), which installs the current version in `~/.local/bin/claude`. You need Node.js 18 or later and the Xcode Command Line Tools.
+
+**Do I have to upgrade macOS to use Claude Code?**
+No. This guide works on macOS 10.15.7 without upgrading, without OpenCore and without disabling SIP.
+
+**Does Claude Code run on Big Sur, Monterey or Mojave?**
+We haven't tested it. On Big Sur and Monterey the same method should work; on Mojave and High Sierra it's harder because Node 18 is missing. What we know about each system is in [Claude Code on an old Mac](../../mac-antiguo/claude-code/README.en.md).

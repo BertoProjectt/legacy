@@ -314,6 +314,20 @@ defaults:
       locale: es_ES
       description: "Última Chrome para Catalina (128), Mojave y High Sierra (116), Big Sur (138) y Monterey (150), y qué Firefox sigue recibiendo parches de seguridad."
   - scope:
+      path: "mac-antiguo/claude/README.en.md"
+    values:
+      title: "How to use Claude on an old Mac: web, app and Claude Code"
+      lang: en
+      locale: en_US
+      description: "Claude on macOS Catalina, Big Sur, Monterey or Mojave: claude.ai in the browser, Claude Desktop (needs macOS 13, ported to Catalina) and Claude Code with Opus 5.5. What works on each macOS."
+  - scope:
+      path: "mac-antiguo/claude/README.md"
+    values:
+      title: "Cómo usar Claude en un Mac antiguo: web, app y Claude Code"
+      lang: es
+      locale: es_ES
+      description: "Claude en macOS Catalina, Big Sur, Monterey o Mojave: claude.ai en el navegador, Claude Desktop (pide macOS 13, portada a Catalina) y Claude Code con Opus 5.5. Qué funciona en cada macOS."
+  - scope:
       path: "mac-antiguo/spotify/README.en.md"
     values:
       title: "Last Spotify for old Macs: Mojave, Catalina, Big Sur"

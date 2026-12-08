@@ -98,7 +98,7 @@ busca la última versión que funcione, comprueba su firma, bloquea las actualiz
 ## Estructura del repositorio
 
 ```
-mac-antiguo/               # qué funciona en cada macOS antiguo (10.13 a 12): claude-code/ claude-desktop/ navegadores/ vscode/ spotify/
+mac-antiguo/               # qué funciona en cada macOS antiguo (10.13 a 12): claude/ claude-code/ claude-desktop/ navegadores/ vscode/ spotify/
 macos-catalina/            # una carpeta por app: README.md (ES) + README.en.md (EN) + scripts
   claude-code/  claude-desktop/  vscode/  spotify/  ffmpeg/  subtitulos-vosk/
   uv-python-graphify/  control-desde-movil/  skills-claude-code/  displaylink/

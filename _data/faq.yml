@@ -18,6 +18,24 @@ mac-antiguo/README.en.md:
   a: An old version gets no more security patches. Every guide has a fact sheet with its risk. Use them with trusted accounts and sites, and always verify the signature of what you download.
 - q: What about OpenCore Legacy Patcher?
   a: 'This site doesn''t use or recommend it: the goal is to leave the OS as it is and adapt the apps.'
+mac-antiguo/claude/README.md:
+- q: ¿Funciona Claude en un Mac antiguo?
+  a: Sí. La web claude.ai funciona en cualquier Mac con un navegador actualizado (el Firefox actual en 10.15 o superior, Firefox 115 ESR en 10.13 y 10.14). La app de escritorio y Claude Code piden macOS 13, pero en Catalina funcionan con esta guía, sin actualizar macOS.
+- q: ¿Qué versión de macOS necesita Claude?
+  a: Oficialmente, macOS 13 Ventura o superior para Claude Desktop y para Claude Code. La web no tiene requisito de macOS, solo un navegador moderno.
+- q: ¿Puedo usar Claude Opus 5.5 en macOS Catalina?
+  a: 'Sí: en claude.ai, en el port de Claude Desktop y en Claude Code (versión 2.1.280 o posterior; probado con la 2.1.337).'
+- q: ¿Puedo usar Claude Code en VS Code en un Mac antiguo?
+  a: Sí, con VS Code 1.94.2 o 1.97.2 y la extensión de Claude Code 1.0.31. Está en la guía de VS Code.
+mac-antiguo/claude/README.en.md:
+- q: Does Claude work on an old Mac?
+  a: Yes. The claude.ai website works on any Mac with an up-to-date browser (the current Firefox on 10.15 or later, Firefox 115 ESR on 10.13 and 10.14). The desktop app and Claude Code need macOS 13, but on Catalina they work with this guide, without upgrading macOS.
+- q: Which macOS version does Claude need?
+  a: Officially, macOS 13 Ventura or later for Claude Desktop and Claude Code. The website has no macOS requirement, only a modern browser.
+- q: Can I use Claude Opus 5.5 on macOS Catalina?
+  a: 'Yes: on claude.ai, in the Claude Desktop port and in Claude Code (version 2.1.280 or later; tested with 2.1.337).'
+- q: Can I use Claude Code in VS Code on an old Mac?
+  a: Yes, with VS Code 1.94.2 or 1.97.2 and the Claude Code extension 1.0.31. See the VS Code guide.
 mac-antiguo/claude-code/README.md:
 - q: ¿Qué versión de macOS necesita Claude Code?
   a: Oficialmente macOS 13.0 o superior. En Catalina (10.15) funciona con el método de esta web; en Big Sur y Monterey debería, pero no está probado.
@@ -213,6 +231,12 @@ macos-catalina/claude-code/README.md:
   a: Sí, con VS Code 1.94.2 o 1.97.2 y la extensión de Claude Code 1.0.31, la última sin binario nativo. Mira la guía de VS Code.
 - q: ¿Cuál es la última versión de Claude Code que funciona en Catalina?
   a: La actual. Con las dylibs puente de esta guía funciona el binario nativo oficial más reciente (probado con la 2.1.337 el 5 de diciembre de 2026), y el script se puede volver a ejecutar para actualizar. Sin ese arreglo, la última que arranca tal cual es la 2.1.112.
+- q: ¿Cómo instalo Claude Code en un Mac antiguo con Catalina?
+  a: Instala la 2.1.112 con npm install -g @anthropic-ai/claude-code@2.1.112 (arranca tal cual) y ejecuta actualizar-claude-code.sh, que instala la versión actual en ~/.local/bin/claude. Necesitas Node.js 18 o superior y las Command Line Tools de Xcode.
+- q: ¿Hay que actualizar macOS para usar Claude Code?
+  a: No. Esta guía funciona en macOS 10.15.7 sin actualizar, sin OpenCore y sin desactivar SIP.
+- q: ¿Funciona Claude Code en Big Sur, Monterey o Mojave?
+  a: No lo hemos probado. En Big Sur y Monterey el mismo método debería servir; en Mojave y High Sierra es más difícil porque falta Node 18. Lo que sabemos de cada sistema está en Claude Code en un Mac antiguo.
 macos-catalina/claude-code/README.en.md:
 - q: Can Claude Code run on macOS Catalina?
   a: Yes. The official build needs macOS 13, but on macOS 10.15.7 Catalina the official native binary (tested with 2.1.337, December 2026) runs relinked to three bridge dylibs that actualizar-claude-code.sh builds on your own Mac, and it answers with Claude Opus 5.5. No macOS upgrade, no SIP changes.
@@ -224,6 +248,12 @@ macos-catalina/claude-code/README.en.md:
   a: Yes, with VS Code 1.94.2 or 1.97.2 and the Claude Code extension 1.0.31, the last one without a native binary. See the VS Code guide.
 - q: What is the last Claude Code version that works on Catalina?
   a: The current one. With this guide's bridge dylibs the latest official native binary runs (tested with 2.1.337 on 5 December 2026), and you can re-run the script to update. Without that fix, the last one that starts as-is is 2.1.112.
+- q: How do I install Claude Code on an old Mac with Catalina?
+  a: Install 2.1.112 with npm install -g @anthropic-ai/claude-code@2.1.112 (it runs as is) and run actualizar-claude-code.sh, which installs the current version in ~/.local/bin/claude. You need Node.js 18 or later and the Xcode Command Line Tools.
+- q: Do I have to upgrade macOS to use Claude Code?
+  a: No. This guide works on macOS 10.15.7 without upgrading, without OpenCore and without disabling SIP.
+- q: Does Claude Code run on Big Sur, Monterey or Mojave?
+  a: We haven't tested it. On Big Sur and Monterey the same method should work; on Mojave and High Sierra it's harder because Node 18 is missing. What we know about each system is in Claude Code on an old Mac.
 macos-catalina/claude-desktop/README.md:
 - q: ¿Funciona la app de escritorio de Claude en macOS Catalina?
   a: 'La oficial no: pide macOS 13 (Electron 45 y un complemento en Swift). Este port reconstruye el mismo código de la app sobre Electron 32.3.3, el último Electron que funciona en 10.15, a partir de la app oficial que descargas tú. Probado con Claude Desktop 18.35363.2 en diciembre de 2026.'
@@ -231,6 +261,12 @@ macos-catalina/claude-desktop/README.md:
   a: La máquina virtual local y Cowork (necesitan Virtualization.framework de macOS 13), la lista de Dispositivos del chat normal (Secure Enclave) y leer la página o hacer capturas con el panel del navegador oculto. Todo lo demás, incluida la pestaña Code y el uso del ordenador, funciona.
 - q: ¿Es seguro?
   a: 'El código de la app es el de Anthropic y no se redistribuye: se reconstruye en tu Mac. Electron 32 ya no recibe parches de seguridad y la firma es local (ad-hoc), así que úsala con cuentas y webs de confianza.'
+- q: ¿Cómo instalo Claude Desktop en un Mac antiguo con Catalina?
+  a: 'Instala las Command Line Tools de Xcode y Node.js 18 o superior, y ejecuta setup.sh de esta carpeta como explica Instalar: descarga la app oficial y la reconstruye en tu Mac.'
+- q: ¿Funciona Claude Desktop en Mojave, High Sierra, Big Sur o Monterey?
+  a: 'En Mojave y High Sierra no: Electron 32 no arranca y haría falta Electron 26. En Big Sur y Monterey no lo hemos probado. En todos ellos puedes usar claude.ai en Firefox (115 ESR en Mojave y High Sierra). Más en Claude Desktop en un Mac antiguo.'
+- q: ¿Puedo usar Claude en un Mac antiguo sin instalar la app?
+  a: Sí. claude.ai funciona en el navegador, con los mismos modelos y Proyectos. Lo que solo da la app es el navegador interno, el uso del ordenador y la pestaña Code.
 macos-catalina/claude-desktop/README.en.md:
 - q: Can the Claude desktop app run on macOS Catalina?
   a: Not the official build, which needs macOS 13 (Electron 45 and a Swift addon). This port rebuilds the same app code on Electron 32.3.3, the last Electron that runs on 10.15, from the official app you download yourself. Tested with Claude Desktop 18.35363.2 in December 2026.
@@ -238,6 +274,12 @@ macos-catalina/claude-desktop/README.en.md:
   a: The local VM and Cowork (they need Virtualization.framework from macOS 13), the Devices list in regular chat (Secure Enclave) and page reading or screenshots while the browser pane is hidden. Everything else, including the Code tab and computer use, works.
 - q: Is it safe?
   a: 'The app code is Anthropic''s own and is not redistributed: it is rebuilt on your Mac. Electron 32 no longer gets security patches and the signature is local and ad-hoc, so use it with trusted accounts and sites.'
+- q: How do I install Claude Desktop on an old Mac with Catalina?
+  a: 'Install the Xcode Command Line Tools and Node.js 18 or later, then run setup.sh from this folder as explained in Install: it downloads the official app and rebuilds it on your Mac.'
+- q: Does Claude Desktop run on Mojave, High Sierra, Big Sur or Monterey?
+  a: 'Not on Mojave or High Sierra: Electron 32 won''t start and it would need Electron 26. We haven''t tested Big Sur or Monterey. On all of them you can use claude.ai in Firefox (115 ESR on Mojave and High Sierra). More in Claude Desktop on an old Mac.'
+- q: Can I use Claude on an old Mac without the app?
+  a: Yes. claude.ai works in the browser, with the same models and Projects. Only the app gives you the built-in browser, computer use and the Code tab.
 macos-catalina/vscode/README.md:
 - q: ¿Cuál es la última versión de VS Code para macOS Catalina?
   a: VS Code 1.94.2 (universal) o 1.97.2 (Intel), las dos con sistema mínimo 10.15. Desde la 1.98 más o menos VS Code pide macOS 11 o 12, y las últimas no abren porque falta el framework AVFAudio.
@@ -245,6 +287,10 @@ macos-catalina/vscode/README.md:
   a: La 1.0.31 de anthropic.claude-code, la última sin binario nativo. La 2.x hace que el panel de Claude se cierre con SIGABRT y un error de dyld, porque su binario pide macOS 13.
 - q: ¿Cómo evito que VS Code se actualice solo?
   a: 'Pon Update: Mode en none e instala la extensión desde su archivo .vsix, como explica el paso a paso. Si no, VS Code se actualiza a una versión que no abre y el CLI de Claude Code reinstala la extensión 2.x.'
+- q: ¿Qué hago si VS Code dice «Esta aplicación requiere macOS 12.0 o posterior»?
+  a: Instala VS Code 1.97.2 (Intel) o 1.94.2 (universal) como explica el paso a paso, y bloquea las actualizaciones. No hace falta actualizar macOS.
+- q: ¿Qué versión de VS Code funciona en Big Sur, Mojave o High Sierra?
+  a: 'Según las notas oficiales: la 1.85 en High Sierra y Mojave, y hasta la 1.106 en Big Sur. Sin probar en esos sistemas; el detalle está en la última VS Code para cada macOS.'
 macos-catalina/vscode/README.en.md:
 - q: What is the last VS Code version for macOS Catalina?
   a: VS Code 1.94.2 (universal) or 1.97.2 (Intel), both with a minimum system of 10.15. From about 1.98 VS Code asks for macOS 11 or 12, and the latest versions fail to open with a missing AVFAudio framework.
@@ -252,6 +298,10 @@ macos-catalina/vscode/README.en.md:
   a: Version 1.0.31 of anthropic.claude-code, the last one without a native binary. Version 2.x crashes the Claude panel with SIGABRT and a dyld error because its binary needs macOS 13.
 - q: How do I stop VS Code from updating itself?
   a: 'Set Update: Mode to none and install the extension from its .vsix file, as the step-by-step section shows. Otherwise VS Code updates itself into a version that won''t open, and the Claude Code CLI reinstalls extension 2.x.'
+- q: What do I do if VS Code says "This application requires macOS 12.0 or later"?
+  a: Install VS Code 1.97.2 (Intel) or 1.94.2 (universal) as the step-by-step explains, and block updates. You don't need to upgrade macOS.
+- q: Which VS Code works on Big Sur, Mojave or High Sierra?
+  a: 'According to the official notes: 1.85 on High Sierra and Mojave, and up to 1.106 on Big Sur. Untested on those systems; details in the last VS Code for each macOS.'
 macos-catalina/spotify/README.md:
 - q: ¿Cuál es la última versión de Spotify para macOS Catalina?
   a: 'Spotify 1.2.37.701. La 1.2.38.720 y posteriores piden macOS 11, y la actual 1.3.11 pide macOS 13. Para otros sistemas: 1.2.20.1218 en High Sierra y Mojave, 1.2.66.447 en Big Sur y 1.2.98.301 en Monterey.'
