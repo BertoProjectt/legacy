@@ -47,6 +47,7 @@ code, pre, kbd { font-family: var(--mono); }
 @media (max-width: 720px) {
   .brand span { display: none; }
   .bar nav { gap: 16px; font-size: 14px; }
+  .bar nav .nav__opt, .bar nav .bar__gh { display: none; }
 }
 
 /* Buttons */
@@ -184,13 +185,20 @@ code, pre, kbd { font-family: var(--mono); }
 @media (max-width: 640px) {
   .wrap, .bar__in, .foot__in, .doc { padding-inline: 20px; }
   .hero h1 { font-size: clamp(2.1rem, 10vw, 2.6rem); }
-  .hero__cta .btn { flex: 1 1 auto; justify-content: center; }
+  .hero__cta { display: grid; grid-template-columns: 1fr 1fr; width: 100%; gap: 10px; }
+  .hero__cta .btn { min-width: 0; justify-content: center; padding: 0 6px 0 14px; font-size: 15px; gap: 8px; }
+  .hero__cta .btn--ghost { padding: 0 14px; }
   .sec { padding: 72px 0; }
   .sec h2, .sec__lead { text-wrap: pretty; }
   .shell__in { padding: 18px 16px 20px; font-size: 12.5px; }
   .apps__grid { grid-template-columns: 1fr; }
   .errs a { grid-template-columns: 1fr; gap: 6px; }
   .band > div { padding: 28px; }
+}
+@media (max-width: 380px) {
+  .hero__cta .btn { font-size: 14px; padding-left: 12px; }
+  .hero__cta .btn--ghost { padding: 0 10px; }
+  .bar nav { gap: 13px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; scroll-behavior: auto !important; }
