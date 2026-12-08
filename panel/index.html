@@ -413,7 +413,7 @@ function renderPress(){
  const clicked=tracked.filter(e=>e.clicks.web+e.clicks.gh>0);
  const web=tracked.reduce((a,e)=>a+e.clicks.web,0),gh=tracked.reduce((a,e)=>a+e.clicks.gh,0),bots=tracked.reduce((a,e)=>a+e.clicks.bots,0);
  const un=em.length-tracked.length,no=tracked.length-clicked.length;
- $('ptitle').textContent=clicked.length?clicked.length+' de '+tracked.length+' medios han abierto un enlace':nf.format(em.length)+' correos enviados, todavía sin clics';
+ $('ptitle').textContent=nf.format(em.length)+' correos enviados'+(clicked.length?': '+clicked.length+(clicked.length==1?' medio ha abierto':' medios han abierto')+' un enlace':', todavía sin clics');
  const last=em.reduce((a,e)=>e.sent_at>a?e.sent_at:a,'');
  $('plede').textContent='Enviados '+nf.format(em.length)+' correos a prensa ('+nf.format(un)+' sin enlace medido y '+nf.format(tracked.length)+' con enlace propio para la web y el repo). Último envío '+(last?fmtDay(last):'–')+'.';
  const w=n=>Math.max(n,0);
