@@ -92,3 +92,9 @@ Open a new terminal and run:        claude --model claude-opus-5-5
 No uses 'claude update' ni el instalador oficial: traerían un binario sin enlazar.
 Para otra versión, vuelve a ejecutar este script / To update again, re-run this script.
 EOF
+
+echo
+echo "Guía completa, ayuda si algo falla y avisos si deja de funcionar / Full guide, help and updates:"
+echo "  https://legacy.bertoproject.com/macos-catalina/claude-code/?utm_source=script"
+echo "¿Te ha servido? Una estrella en GitHub ayuda a que más gente lo encuentre / Did it help? Star it:"
+echo "  https://github.com/BertoProjectt/legacy"

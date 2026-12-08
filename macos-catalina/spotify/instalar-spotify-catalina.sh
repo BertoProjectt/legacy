@@ -54,3 +54,9 @@ mkdir -p "$U"
 chflags uchg "$U"
 
 echo "Listo. Abre Spotify desde Aplicaciones e inicia sesión."
+
+echo
+echo "Guía completa, ayuda si algo falla y avisos si deja de funcionar / Full guide, help and updates:"
+echo "  https://legacy.bertoproject.com/macos-catalina/spotify/?utm_source=script"
+echo "¿Te ha servido? Una estrella en GitHub ayuda a que más gente lo encuentre / Did it help? Star it:"
+echo "  https://github.com/BertoProjectt/legacy"
