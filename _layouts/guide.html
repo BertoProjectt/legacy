@@ -6,6 +6,19 @@
 {%- if dir != "" -%}{%- assign dirurl = "/" | append: dir | append: "/" -%}{%- else -%}{%- assign dirurl = "/" -%}{%- endif -%}
 {%- assign pair = false -%}
 {%- if file == "README.md" or file == "README.en.md" -%}{%- assign pair = true -%}{%- endif -%}
+{%- assign section = page.path | split: "/" | first -%}
+{%- if section == "mac-antiguo" -%}
+  {%- if es -%}{%- assign sec_name = "Mac antiguo" -%}{%- assign sec_url = "/mac-antiguo/" -%}{%- else -%}{%- assign sec_name = "Old Mac" -%}{%- assign sec_url = "/mac-antiguo/README.en.html" -%}{%- endif -%}
+{%- elsif section == "bugs" -%}
+  {%- assign sec_name = "Bugs" -%}{%- if es -%}{%- assign sec_url = "/bugs/" -%}{%- else -%}{%- assign sec_url = "/bugs/README.en.html" -%}{%- endif -%}
+{%- elsif section == "educaandos" -%}
+  {%- assign sec_name = "EducaandOS" -%}{%- if es -%}{%- assign sec_url = "/educaandos/" -%}{%- else -%}{%- assign sec_url = "/educaandos/README.en.html" -%}{%- endif -%}
+{%- elsif section == "macos-catalina" -%}
+  {%- assign sec_name = "macOS Catalina" -%}{%- if es -%}{%- assign sec_url = "/macos-catalina/" -%}{%- else -%}{%- assign sec_url = "/macos-catalina/README.en.html" -%}{%- endif -%}
+{%- else -%}
+  {%- assign sec_name = nil -%}
+{%- endif -%}
+{%- assign faq = site.data.faq[page.path] -%}
 {%- assign es_url = dirurl | absolute_url -%}
 {%- assign en_url = dirurl | append: "README.en.html" | absolute_url -%}
 <html lang="{% if es %}es{% else %}en{% endif %}">
@@ -39,7 +52,7 @@
         "image": "{{ '/assets/og.png' | absolute_url }}",
         "dateModified": "{{ site.time | date_to_xmlschema }}",
         "proficiencyLevel": "Expert",
-        "about": [{"@type": "SoftwareApplication", "name": "macOS 10.15 Catalina", "operatingSystem": "macOS 10.15"}],
+        "about": [{% if section == "mac-antiguo" %}{"@type": "SoftwareApplication", "name": "macOS 10.13 High Sierra"}, {"@type": "SoftwareApplication", "name": "macOS 10.14 Mojave"}, {"@type": "SoftwareApplication", "name": "macOS 10.15 Catalina"}, {"@type": "SoftwareApplication", "name": "macOS 11 Big Sur"}, {"@type": "SoftwareApplication", "name": "macOS 12 Monterey"}{% else %}{"@type": "SoftwareApplication", "name": "macOS 10.15 Catalina", "operatingSystem": "macOS 10.15"}{% endif %}],
         "author": {"@type": "Person", "name": "BertoProject", "url": "https://bertoproject.com"},
         "publisher": {"@type": "Organization", "name": "BertoProject", "url": "https://bertoproject.com", "logo": {"@type": "ImageObject", "url": "{{ '/assets/icon-512.png' | absolute_url }}"}},
         "isPartOf": {"@type": "WebSite", "name": {{ site.title | jsonify }}, "url": "{{ '/' | absolute_url }}"}
@@ -47,11 +60,18 @@
       {
         "@type": "BreadcrumbList",
         "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "{% if es %}Inicio{% else %}Home{% endif %}", "item": "{% if es %}{{ '/es/' | absolute_url }}{% else %}{{ '/' | absolute_url }}{% endif %}"},
-          {"@type": "ListItem", "position": 2, "name": "macOS Catalina", "item": "{% if es %}{{ '/macos-catalina/' | absolute_url }}{% else %}{{ '/macos-catalina/README.en.html' | absolute_url }}{% endif %}"}{% if dir contains "/" %},
-          {"@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}, "item": "{{ page.url | absolute_url }}"}{% endif %}
+          {"@type": "ListItem", "position": 1, "name": "{% if es %}Inicio{% else %}Home{% endif %}", "item": "{% if es %}{{ '/es/' | absolute_url }}{% else %}{{ '/' | absolute_url }}{% endif %}"}{% if sec_name %},
+          {"@type": "ListItem", "position": 2, "name": {{ sec_name | jsonify }}, "item": "{{ sec_url | absolute_url }}"}{% if dir contains "/" %},
+          {"@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}, "item": "{{ page.url | absolute_url }}"}{% endif %}{% elsif dir == "" %},
+          {"@type": "ListItem", "position": 2, "name": {{ page.title | jsonify }}, "item": "{{ page.url | absolute_url }}"}{% endif %}
         ]
-      }
+      }{% if faq %},
+      {
+        "@type": "FAQPage",
+        "mainEntity": [{% for q in faq %}
+          {"@type": "Question", "name": {{ q.q | jsonify }}, "acceptedAnswer": {"@type": "Answer", "text": {{ q.a | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}
+        ]
+      }{% endif %}
     ]
   }
   </script>
@@ -65,6 +85,7 @@
         <span>legacy</span>
       </a>
       <nav aria-label="{% if es %}Principal{% else %}Main{% endif %}">
+        <a href="{{ '/mac-antiguo/' | relative_url }}{% unless es %}README.en.html{% endunless %}">{% if es %}Mac antiguo{% else %}Old Mac{% endif %}</a>
         <a href="{{ '/macos-catalina/' | relative_url }}{% unless es %}README.en.html{% endunless %}">macOS Catalina</a>
         {%- if pair %}
         {% if es %}<a class="lang" href="{{ en_url }}" hreflang="en" lang="en">English</a>{% else %}<a class="lang" href="{{ es_url }}" hreflang="es" lang="es">Español</a>{% endif %}
@@ -77,8 +98,10 @@
   <main id="main" class="doc">
     <nav class="crumbs" aria-label="{% if es %}Ruta{% else %}Breadcrumb{% endif %}">
       <a href="{% if es %}{{ '/es/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">{% if es %}Inicio{% else %}Home{% endif %}</a>
+      {%- if sec_name %}
       <span aria-hidden="true">/</span>
-      <a href="{{ '/macos-catalina/' | relative_url }}{% unless es %}README.en.html{% endunless %}">macOS Catalina</a>
+      <a href="{{ sec_url | relative_url }}">{{ sec_name }}</a>
+      {%- endif %}
     </nav>
     <p class="doc__src">
       <a href="https://github.com/BertoProjectt/legacy/blob/main/{{ page.path }}">{% if es %}Ver en GitHub y descargar los scripts{% else %}View on GitHub and download the scripts{% endif %}</a>

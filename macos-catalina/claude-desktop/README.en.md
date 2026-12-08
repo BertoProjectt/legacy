@@ -1,6 +1,6 @@
 # Claude Desktop (official app) on macOS 10.15 Catalina — Electron 32 port
 
-🇪🇸 [Versión en español](README.md)
+🇪🇸 [Versión en español](README.md) · Another macOS version? See [Claude Desktop on Big Sur, Monterey, Mojave…](../../mac-antiguo/claude-desktop/README.en.md)
 
 > **Status: ✅ works.** The official Claude app for Mac — internal browser, Code tab, notifications, computer use and the menu-bar usage meter — rebuilt to run on macOS 10.15 Catalina **without upgrading macOS**.
 
