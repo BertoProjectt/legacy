@@ -1,0 +1,84 @@
+# Navegador para un Mac antiguo: última versión de Chrome y Firefox en cada macOS
+
+🇬🇧 [English version](README.en.md)
+
+> **Estado: 📚 referencia.** La última versión de **Google Chrome** y **Firefox** que funciona en **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, y cuál conviene usar en cada uno para seguir teniendo parches de seguridad. Datos de las notas oficiales de Google y Mozilla (enlazadas abajo); Chrome 128 y Firefox actual comprobados en Catalina.
+
+| Ficha | |
+|---|---|
+| Estado | 📚 Referencia |
+| Probado en | MacBook Pro 2013 · macOS 10.15.7 · Chrome 128.0.6613.138 y Firefox 161 · diciembre de 2026 |
+| Revisado | Diciembre de 2026 |
+
+## La tabla
+
+| macOS | Última Chrome | Firefox | Recomendación |
+|---|---|---|---|
+| **10.13 High Sierra** | 116.0.5845.187 | 115 ESR | **Firefox 115 ESR** |
+| **10.14 Mojave** | 116.0.5845.187 | 115 ESR | **Firefox 115 ESR** |
+| **10.15 Catalina** | 128 (128.0.6613.138) | Actual (162) | **Firefox actual** |
+| **11 Big Sur** | 138 | Actual | **Firefox actual** |
+| **12 Monterey** | 150 | Actual | **Firefox actual** (o Chrome 150 mientras sirva) |
+| 13 Ventura o superior | Actual | Actual | La que prefieras |
+
+**En resumen: en un Mac antiguo, Firefox.** Mozilla sigue sacando Firefox para macOS 10.15 o superior, y para 10.12–10.14 mantiene **Firefox 115 ESR** con parches de seguridad **hasta marzo de 2027**. Chrome, en cambio, se queda congelado en la última versión que admitía tu macOS y deja de recibir parches.
+
+## Google Chrome
+
+Cuando Chrome deja de admitir tu macOS, se queda en la última versión compatible y muestra un aviso de que necesitas un macOS más nuevo para recibir futuras actualizaciones. **Sigue abriendo**, pero ya no recibe arreglos de seguridad.
+
+- **10.13 y 10.14 → Chrome 116.** La última fue la 116.0.5845.187 (septiembre de 2023). La 117 ya pide macOS 10.15.
+- **10.15 → Chrome 128.** La M128 fue la última de Chromium para Catalina. Es la que usamos en el Mac de pruebas.
+- **11 Big Sur → Chrome 138.**
+- **12 Monterey → Chrome 150.** La 151 ya no lo admite (julio de 2026).
+
+Google no ofrece descargas de versiones antiguas de Chrome. **No instales Chrome de webs de descargas no oficiales**: si ya lo tienes instalado, se queda en la última versión compatible; si no, usa Firefox.
+
+Para ver tu versión: menú **Chrome → Acerca de Google Chrome**, o en la Terminal:
+
+```bash
+/usr/libexec/PlistBuddy -c 'Print CFBundleShortVersionString' "/Applications/Google Chrome.app/Contents/Info.plist"
+```
+
+## Firefox
+
+- **10.15 Catalina, 11 Big Sur, 12 Monterey:** el **Firefox actual** (162 en diciembre de 2026) pide macOS 10.15 o superior. Descárgalo de [firefox.com](https://www.firefox.com).
+- **10.12 Sierra, 10.13 High Sierra, 10.14 Mojave:** **Firefox 115 ESR**. Mozilla lo ofrece automáticamente al descargar desde esos sistemas y le da parches de seguridad hasta marzo de 2027.
+
+## Safari
+
+Safari va con el sistema y no se puede actualizar aparte. En Catalina la última es **Safari 15.6.1** (2022); cada vez más webs dejan de funcionar bien en ella. Úsala solo de reserva.
+
+## ¿Y las apps hechas con Chromium?
+
+Claude Desktop, VS Code, Spotify, Slack, Discord y WhatsApp usan Chromium/Electron por dentro, así que dejan tu macOS al mismo tiempo que Chrome. Ver la [tabla de apps por versión de macOS](..), [Claude Desktop](../claude-desktop) y [VS Code](../vscode).
+
+## Preguntas frecuentes
+
+**¿Cuál es la última versión de Chrome para Catalina?**
+Chrome 128 (128.0.6613.138). Desde la 129 pide macOS 11.
+
+**¿Cuál es la última versión de Chrome para Mojave o High Sierra?**
+Chrome 116.0.5845.187. Desde la 117 pide macOS 10.15.
+
+**¿Cuál es la última versión de Chrome para Big Sur? ¿Y para Monterey?**
+Big Sur: Chrome 138. Monterey: Chrome 150.
+
+**¿Qué navegador es más seguro en un Mac antiguo?**
+Firefox: el actual en 10.15 o superior, y Firefox 115 ESR (parches hasta marzo de 2027) en 10.12–10.14.
+
+**¿Funciona claude.ai en un Mac antiguo?**
+Sí, en cualquiera de estos navegadores. Para la app de escritorio, ver [Claude Desktop en un Mac antiguo](../claude-desktop).
+
+## Fuentes
+
+- Chrome 116.0.5845.187, la última para 10.13/10.14 — [TidBITS](https://talk.tidbits.com/t/final-google-chrome-for-macos-10-13-and-10-14/24382)
+- M128, la última para 10.15 — [Chromium embedder-dev](https://groups.google.com/a/chromium.org/g/embedder-dev/c/7krCQcXLq1Y)
+- Chrome 138, la última para Big Sur — [MacRumors](https://www.macrumors.com/2025/07/16/google-chrome-138-last-version-support-mac-big-sur/)
+- Chrome 150, la última para Monterey — [PiunikaWeb](https://piunikaweb.com/2026/07/01/chrome-151-rolling-out-end-of-support-macos-monterey/) · [9to5Google](https://9to5google.com/2026/01/23/google-chrome-ending-support-for-macos-monterey-in-july-2026/)
+- Requisitos de Chrome — [Google](https://support.google.com/chrome/a/answer/7100626)
+- Firefox 115 ESR para 10.12–10.14 — [Mozilla](https://support.mozilla.org/kb/firefox-users-macos-1012-1013-1014-moving-to-extended-support)
+- Requisitos de Firefox (macOS 10.15 o superior) — [firefox.com](https://www.firefox.com/firefox/system-requirements)
+- Safari 15.6.1 para Catalina y Big Sur — [MacRumors](https://www.macrumors.com/2022/08/18/safari-security-update-macos-big-sur-catalina/)
+
+[← Todas las apps por versión de macOS](..)

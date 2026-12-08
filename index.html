@@ -1,7 +1,7 @@
 ---
 layout: null
-title: Run modern apps on old systems, no OS upgrade
-description: Run Claude Code with Opus 5.5, Claude Desktop, Spotify and VS Code on old Macs without upgrading macOS. Tested on a 2013 MacBook Pro, every command included.
+title: Modern apps on old Macs, no macOS upgrade
+description: Run Claude Code with Opus 5.5, Claude Desktop, Spotify and VS Code on old Macs (Catalina, Big Sur, Monterey, Mojave) without upgrading macOS. Every command included.
 lang: en
 permalink: /
 ---
@@ -46,7 +46,11 @@ permalink: /
       {"@type": "Question", "name": "What is the last VS Code version for macOS 10.15?",
        "acceptedAnswer": {"@type": "Answer", "text": "VS Code 1.94.2 (universal) or 1.97.2 (Intel build). Newer versions show 'requires macOS 12.0 or later'. Set update.mode to none so it does not update itself."}},
       {"@type": "Question", "name": "Does the Claude Desktop app work on macOS Catalina?",
-       "acceptedAnswer": {"@type": "Answer", "text": "The official app requires macOS 13, but it can be rebuilt on Electron 32.3.3 with shims for the missing APIs. Internal browser, Code tab, notifications and computer use all work."}}
+       "acceptedAnswer": {"@type": "Answer", "text": "The official app requires macOS 13, but it can be rebuilt on Electron 32.3.3 with shims for the missing APIs. Internal browser, Code tab, notifications and computer use all work."}},
+      {"@type": "Question", "name": "Which macOS version do Claude Code and Claude Desktop need?",
+       "acceptedAnswer": {"@type": "Answer", "text": "Officially macOS 13 (Ventura) or later. On macOS 10.15 Catalina both run with this site's method (tested). On Big Sur and Monterey the same method should work but is untested; on Mojave and High Sierra there is no Claude Desktop port."}},
+      {"@type": "Question", "name": "What is the last Chrome version for old macOS?",
+       "acceptedAnswer": {"@type": "Answer", "text": "Chrome 116 for macOS 10.13 and 10.14, Chrome 128 for 10.15 Catalina, Chrome 138 for 11 Big Sur and Chrome 150 for 12 Monterey. Firefox still supports 10.15 and later, and Firefox 115 ESR gets security patches on 10.12 to 10.14 until March 2027."}}
     ]
   }
   </script>
@@ -65,6 +69,7 @@ permalink: /
       <a class="brand" href="/"><img src="/assets/icon.svg" alt="" width="28" height="28"><span>legacy</span></a>
       <nav aria-label="Main">
         <a href="#apps">Apps</a>
+        <a href="/mac-antiguo/README.en.html">Old Mac</a>
         <a href="#errors">Errors</a>
         <a href="/bugs/README.en.html">Bugs</a>
         <a href="https://github.com/BertoProjectt/legacy">GitHub</a>
@@ -146,6 +151,22 @@ claude --model claude-opus-4-6</code></pre>
               <p class="group__title">Reference</p>
               <a class="app" href="/macos-catalina/red-y-dns/README.en.html"><i class="ph-light ph-globe" aria-hidden="true"></i><div><strong>Network, DNS, TLS</strong><span>403s, TLS 1.3, ISP DNS</span></div></a>
             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="versions">
+      <div class="wrap">
+        <h2>Not on Catalina?</h2>
+        <p class="sec__lead">Claude Code and Claude Desktop officially need macOS 13. Here is what runs on High Sierra, Mojave, Catalina, Big Sur and Monterey, with sources, and what we have and haven't tested.</p>
+        <div class="group">
+          <div class="apps__grid">
+            <a class="app" href="/mac-antiguo/README.en.html"><i class="ph-light ph-table" aria-hidden="true"></i><div><strong>Every app by macOS version</strong><span>The last version that opens on 10.13 to 12</span></div></a>
+            <a class="app" href="/mac-antiguo/claude-code/README.en.html"><i class="ph-light ph-terminal-window" aria-hidden="true"></i><div><strong>Claude Code on an old Mac</strong><span>Big Sur, Monterey, Catalina, Mojave</span></div></a>
+            <a class="app" href="/mac-antiguo/claude-desktop/README.en.html"><i class="ph-light ph-desktop" aria-hidden="true"></i><div><strong>Claude Desktop on an old Mac</strong><span>Needs macOS 13, runs on Catalina</span></div></a>
+            <a class="app" href="/mac-antiguo/navegadores/README.en.html"><i class="ph-light ph-browser" aria-hidden="true"></i><div><strong>Last Chrome and Firefox</strong><span>116, 128, 138, 150 and Firefox ESR</span></div></a>
+            <a class="app" href="/mac-antiguo/vscode/README.en.html"><i class="ph-light ph-code" aria-hidden="true"></i><div><strong>Last VS Code</strong><span>1.85, 1.97.2 and 1.106</span></div></a>
           </div>
         </div>
       </div>

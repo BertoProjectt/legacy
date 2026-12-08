@@ -1,0 +1,96 @@
+# Preguntas frecuentes por página (FAQPage en JSON-LD). Deben coincidir con la sección visible de cada página.
+# Se regenera desde los README con: python3 _tools/genfaq.py
+mac-antiguo/README.md:
+- q: ¿Puedo usar Claude en un Mac con Big Sur o Monterey?
+  a: La web claude.ai funciona en cualquier navegador reciente (Chrome 138 en Big Sur, 150 en Monterey, o Firefox actual). La app de escritorio y Claude Code oficiales piden macOS 13; en Catalina los hemos hecho funcionar sin actualizar, y en Big Sur y Monterey el mismo método debería servir, pero no está probado. Ver Claude Code y Claude Desktop.
+- q: ¿Qué navegador uso en un Mac con High Sierra o Mojave?
+  a: Firefox 115 ESR, que sigue recibiendo parches de seguridad hasta marzo de 2027. Chrome se quedó en la 116 en 2023 y ya no recibe parches. Ver navegadores.
+- q: ¿Es seguro usar versiones antiguas?
+  a: Una versión antigua ya no recibe parches de seguridad. Cada guía tiene una ficha con su riesgo. Úsalas con cuentas y sitios de confianza y verifica siempre la firma de lo que descargas.
+- q: ¿Y OpenCore Legacy Patcher?
+  a: 'Esta web no lo usa ni lo recomienda: el objetivo es dejar el sistema como está y adaptar las apps.'
+mac-antiguo/README.en.md:
+- q: Can I use Claude on a Mac with Big Sur or Monterey?
+  a: The claude.ai website works in any recent browser (Chrome 138 on Big Sur, 150 on Monterey, or current Firefox). The official desktop app and Claude Code need macOS 13; we got both running on Catalina without upgrading, and the same method should work on Big Sur and Monterey, but it is untested there. See Claude Code and Claude Desktop.
+- q: Which browser should I use on High Sierra or Mojave?
+  a: Firefox 115 ESR, which gets security patches until March 2027. Chrome stopped at 116 in 2023 and gets no more patches. See browsers.
+- q: Is it safe to use old versions?
+  a: An old version gets no more security patches. Every guide has a fact sheet with its risk. Use them with trusted accounts and sites, and always verify the signature of what you download.
+- q: What about OpenCore Legacy Patcher?
+  a: 'This site doesn''t use or recommend it: the goal is to leave the OS as it is and adapt the apps.'
+mac-antiguo/claude-code/README.md:
+- q: ¿Qué versión de macOS necesita Claude Code?
+  a: Oficialmente macOS 13.0 o superior. En Catalina (10.15) funciona con el método de esta web; en Big Sur y Monterey debería, pero no está probado.
+- q: ¿Funciona Claude Code con Opus 5.5 en un Mac antiguo?
+  a: Sí en Catalina, con el binario nativo actual (2.1.337) enlazado a dylibs puente. La 2.1.112 sola solo sirve para modelos anteriores, porque el servidor pide la 2.1.280 o superior para los nuevos.
+- q: ¿Y la extensión de VS Code?
+  a: 'Ver VS Code en un Mac antiguo: la extensión 2.x trae el mismo binario para macOS 13.'
+- q: ¿Y la app Claude Desktop?
+  a: Ver Claude Desktop en un Mac antiguo.
+mac-antiguo/claude-code/README.en.md:
+- q: Which macOS version does Claude Code need?
+  a: Officially macOS 13.0 or later. On Catalina (10.15) it works with this site's method; on Big Sur and Monterey it should, but it's untested.
+- q: Does Claude Code work with Opus 5.5 on an old Mac?
+  a: Yes on Catalina, with the current native binary (2.1.337) linked to bridge dylibs. 2.1.112 on its own only works with older models, because the server wants 2.1.280 or later for new ones.
+- q: What about the VS Code extension?
+  a: 'See VS Code on an old Mac: extension 2.x ships the same macOS 13 binary.'
+- q: And the Claude Desktop app?
+  a: See Claude Desktop on an old Mac.
+mac-antiguo/claude-desktop/README.md:
+- q: ¿Qué macOS necesita Claude Desktop?
+  a: Oficialmente macOS 13 (Ventura) o superior. En Catalina funciona reconstruida sobre Electron 32.
+- q: ¿Puedo usar Claude en un Mac antiguo sin la app?
+  a: 'Sí: claude.ai en el navegador. En Big Sur, Chrome 138; en Monterey, Chrome 150; en cualquier macOS desde 10.15, el Firefox actual; en Mojave y High Sierra, Firefox 115 ESR.'
+- q: ¿Es la app oficial?
+  a: Es el código oficial de la app, descargado por ti desde Anthropic, pero ejecutado sobre un Electron más antiguo y firmado en tu Mac. No es una versión soportada por Anthropic.
+- q: ¿Y Claude Code?
+  a: Ver Claude Code en un Mac antiguo.
+mac-antiguo/claude-desktop/README.en.md:
+- q: Which macOS does Claude Desktop need?
+  a: Officially macOS 13 (Ventura) or later. On Catalina it works rebuilt on Electron 32.
+- q: Can I use Claude on an old Mac without the app?
+  a: 'Yes: claude.ai in the browser. On Big Sur, Chrome 138; on Monterey, Chrome 150; on any macOS from 10.15, current Firefox; on Mojave and High Sierra, Firefox 115 ESR.'
+- q: Is it the official app?
+  a: It's the official app code, downloaded by you from Anthropic, but run on an older Electron and signed on your Mac. It is not a version Anthropic supports.
+- q: What about Claude Code?
+  a: See Claude Code on an old Mac.
+mac-antiguo/navegadores/README.md:
+- q: ¿Cuál es la última versión de Chrome para Catalina?
+  a: Chrome 128 (128.0.6613.138). Desde la 129 pide macOS 11.
+- q: ¿Cuál es la última versión de Chrome para Mojave o High Sierra?
+  a: Chrome 116.0.5845.187. Desde la 117 pide macOS 10.15.
+- q: ¿Cuál es la última versión de Chrome para Big Sur? ¿Y para Monterey?
+  a: 'Big Sur: Chrome 138. Monterey: Chrome 150.'
+- q: ¿Qué navegador es más seguro en un Mac antiguo?
+  a: 'Firefox: el actual en 10.15 o superior, y Firefox 115 ESR (parches hasta marzo de 2027) en 10.12–10.14.'
+- q: ¿Funciona claude.ai en un Mac antiguo?
+  a: Sí, en cualquiera de estos navegadores. Para la app de escritorio, ver Claude Desktop en un Mac antiguo.
+mac-antiguo/navegadores/README.en.md:
+- q: What is the last Chrome version for Catalina?
+  a: Chrome 128 (128.0.6613.138). From 129 on it needs macOS 11.
+- q: What is the last Chrome version for Mojave or High Sierra?
+  a: Chrome 116.0.5845.187. From 117 on it needs macOS 10.15.
+- q: What is the last Chrome version for Big Sur? And for Monterey?
+  a: 'Big Sur: Chrome 138. Monterey: Chrome 150.'
+- q: Which browser is safest on an old Mac?
+  a: 'Firefox: the current one on 10.15 or later, and Firefox 115 ESR (patched until March 2027) on 10.12–10.14.'
+- q: Does claude.ai work on an old Mac?
+  a: Yes, in any of these browsers. For the desktop app, see Claude Desktop on an old Mac.
+mac-antiguo/vscode/README.md:
+- q: ¿Cuál es la última VS Code para macOS Catalina?
+  a: La 1.97.2 Intel (darwin) o la 1.94.2 universal. Ambas declaran LSMinimumSystemVersion 10.15.
+- q: ¿Cuál es la última VS Code para Mojave o High Sierra?
+  a: La 1.85. Desde la 1.86 pide macOS 10.15.
+- q: ¿Cuál es la última VS Code para Big Sur?
+  a: La 1.106. Desde la 1.107 ya no se actualiza en Big Sur.
+- q: ¿Funciona la extensión de Claude Code en una VS Code antigua?
+  a: En Catalina, la 1.0.31 sí. Ver la guía.
+mac-antiguo/vscode/README.en.md:
+- q: What is the last VS Code for macOS Catalina?
+  a: 1.97.2 Intel (darwin) or 1.94.2 universal. Both declare LSMinimumSystemVersion 10.15.
+- q: What is the last VS Code for Mojave or High Sierra?
+  a: 1.85. From 1.86 on it needs macOS 10.15.
+- q: What is the last VS Code for Big Sur?
+  a: 1.106. From 1.107 on it no longer updates on Big Sur.
+- q: Does the Claude Code extension work in an old VS Code?
+  a: On Catalina, 1.0.31 does. See the guide.

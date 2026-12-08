@@ -1,6 +1,6 @@
 # Claude Desktop (app oficial) en macOS 10.15 Catalina
 
-🇬🇧 [English version](README.en.md)
+🇬🇧 [English version](README.en.md) · ¿Otra versión de macOS? Ver [Claude Desktop en Big Sur, Monterey, Mojave…](../../mac-antiguo/claude-desktop)
 
 > **Estado: ✅ funciona.** La app oficial de Claude para Mac, con navegador interno, pestaña Code, notificaciones, uso del ordenador y menú de uso en la barra, reconstruida para arrancar en macOS 10.15 Catalina **sin actualizar el sistema**.
 

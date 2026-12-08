@@ -1,6 +1,6 @@
 # Claude Code con Opus 5.5 en macOS 10.15 Catalina
 
-🇬🇧 [English version](README.en.md)
+🇬🇧 [English version](README.en.md) · ¿Otra versión de macOS? Ver [Claude Code en Big Sur, Monterey, Mojave…](../../mac-antiguo/claude-code)
 
 > **Estado: ✅ funciona.** Claude Code en la terminal y en VS Code con los modelos actuales (`claude-opus-5-5`, Fable, Sonnet…) en un Mac con macOS 10.15 Catalina, **sin actualizar el sistema**.
 

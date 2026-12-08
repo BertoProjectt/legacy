@@ -1,0 +1,16 @@
+#!/usr/bin/env python3
+"""Regenera _data/faq.yml a partir de la sección de preguntas frecuentes de cada README de mac-antiguo/. Ejecutar desde la raíz del repo."""
+import re, yaml
+pages=["mac-antiguo/README.md","mac-antiguo/README.en.md"]+[f"mac-antiguo/{a}/README{e}.md" for a in ["claude-code","claude-desktop","navegadores","vscode"] for e in ["",".en"]]
+out={}
+for p in pages:
+    s=open(p).read()
+    m=re.search(r'## (Preguntas frecuentes|FAQ)\n(.*?)(\n## |\n\[←)',s,re.S)
+    qs=re.findall(r'\*\*(.+?)\*\*\n(.+?)(?:\n\n|\Z)',m.group(2).strip()+"\n\n",re.S)
+    def clean(t):
+        t=re.sub(r'\[([^\]]+)\]\([^)]+\)',r'\1',t)
+        return ' '.join(t.replace('`','').replace('**','').split())
+    out[p]=[{"q":clean(q),"a":clean(a)} for q,a in qs]
+with open("_data/faq.yml","w") as f:
+    f.write("# Preguntas frecuentes por página (FAQPage en JSON-LD). Deben coincidir con la sección visible de cada página.\n# Se regenera desde los README con: python3 _tools/genfaq.py\n")
+    yaml.safe_dump(out,f,allow_unicode=True,sort_keys=False,width=1000)

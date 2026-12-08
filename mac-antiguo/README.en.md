@@ -1,0 +1,90 @@
+# Modern apps on an old Mac: what works on each macOS version
+
+🇪🇸 [Versión en español](README.md)
+
+> **Status: 📚 reference.** Which version of each app runs on **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, without upgrading the OS. Items marked ✅ are tested on a real Mac; the rest comes from each vendor's official notes (linked), and anything untested is labelled as such.
+
+| Fact sheet | |
+|---|---|
+| Status | 📚 Reference (Catalina tested; the rest from official sources) |
+| Systems | macOS 10.13, 10.14, 10.15, 11 and 12 on Intel Macs |
+| Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |
+| Reviewed | December 2026 |
+
+## Which macOS do I have?
+
+Apple menu → **About This Mac**, or in Terminal:
+
+```bash
+sw_vers -productVersion   # e.g. 10.15.7
+uname -m                  # x86_64 = Intel, arm64 = Apple silicon
+```
+
+## Quick table: the last version that opens on each macOS
+
+| App | 10.13 High Sierra / 10.14 Mojave | 10.15 Catalina | 11 Big Sur | 12 Monterey |
+|---|---|---|---|---|
+| **Claude Code** (official needs macOS 13) | ❔ Untested ([see](claude-code/README.en.md)) | ✅ Current native build with bridge dylibs ([guide](../macos-catalina/claude-code/README.en.md)) | ❔ Untested, the same method should apply ([see](claude-code/README.en.md)) | ❔ Untested ([see](claude-code/README.en.md)) |
+| **Claude Desktop** (official needs macOS 13) | ❌ Electron 32 won't start: it would need Electron 26 | ✅ Ported to Electron 32.3.3 ([guide](../macos-catalina/claude-desktop/README.en.md)) | ❔ Untested ([see](claude-desktop/README.en.md)) | ❔ Untested ([see](claude-desktop/README.en.md)) |
+| **Google Chrome** | 116.0.5845.187 | 128 (tested: 128.0.6613.138) | 138 | 150 |
+| **Firefox** | 115 ESR (patches until March 2027) | Current (162, needs 10.15) ✅ | Current | Current |
+| **VS Code** | 1.85 | 1.97.2 Intel / 1.94.2 universal ✅ ([guide](../macos-catalina/vscode/README.en.md)) | 1.106 | Current (needs macOS 12) |
+| **Spotify** | No data | 1.2.37.701 ✅ ([guide](../macos-catalina/spotify/README.en.md)) | 1.2.x (1.2.38+ needs 11; 1.3 needs 13) | 1.2.x (1.3 needs 13) |
+| **Electron** (for your own apps) | 26 | 32 | 33 or later | 33 or later |
+| **Node.js** (official binaries) | 16 | 18 and 20 | 22 or later | 22 or later |
+
+Details and sources: [browsers (Chrome and Firefox)](navegadores/README.en.md) · [VS Code](vscode/README.en.md) · [Claude Code](claude-code/README.en.md) · [Claude Desktop](claude-desktop/README.en.md).
+
+> If your Mac **can** upgrade to a newer macOS, this site still won't tell you to: the point is to keep the system you have. It will tell you when an app has no reasonable fix on it, though.
+
+## Why apps stop opening
+
+Most modern Mac apps are **Electron** or **Chromium** inside (Claude Desktop, VS Code, Spotify, Slack, Discord, WhatsApp…). When Chromium drops a macOS version, all of them drop it at once:
+
+| Chromium / Electron | Drops support for |
+|---|---|
+| Chrome 117 / Electron 27 | macOS 10.13 and 10.14 |
+| Chrome 129 / Electron 33 | macOS 10.15 |
+| Chrome 139 | macOS 11 |
+| Chrome 151 | macOS 12 |
+
+Non-Electron apps usually need a newer macOS because they link frameworks the old one lacks (`UniformTypeIdentifiers`, `AVFAudio`: macOS 11+) or because they are built with `minos 13.0`, like the Claude Code binary.
+
+## The method (works on any version)
+
+1. **Check what the app really needs**:
+   ```bash
+   /usr/libexec/PlistBuddy -c 'Print LSMinimumSystemVersion' "/Applications/App.app/Contents/Info.plist"
+   otool -l "/Applications/App.app/Contents/MacOS/App" | grep -A3 LC_BUILD_VERSION   # minos
+   otool -L "/Applications/App.app/Contents/MacOS/App"                               # frameworks
+   ```
+2. **Find the last compatible version** (GitHub releases, vendor update URLs, Homebrew's API or the Internet Archive) and **verify the signature** with `codesign -dvv`.
+3. **Block automatic updates**, or the app will "update" itself into a version that won't open.
+4. **If a few symbols are missing, bridge dylibs**; if it's Electron, **the app's code on an older Electron**.
+
+Full detail with real examples: [recurring techniques on Catalina](../macos-catalina/README.en.md). If you use an AI agent, give it [AGENTS.md](../AGENTS.md): it follows this method for you.
+
+## FAQ
+
+**Can I use Claude on a Mac with Big Sur or Monterey?**
+The [claude.ai](https://claude.ai) website works in any recent browser (Chrome 138 on Big Sur, 150 on Monterey, or current Firefox). The official desktop app and Claude Code need macOS 13; we got both running on Catalina without upgrading, and the same method should work on Big Sur and Monterey, but it is untested there. See [Claude Code](claude-code/README.en.md) and [Claude Desktop](claude-desktop/README.en.md).
+
+**Which browser should I use on High Sierra or Mojave?**
+Firefox 115 ESR, which gets security patches until March 2027. Chrome stopped at 116 in 2023 and gets no more patches. See [browsers](navegadores/README.en.md).
+
+**Is it safe to use old versions?**
+An old version gets no more security patches. Every guide has a fact sheet with its risk. Use them with trusted accounts and sites, and always verify the signature of what you download.
+
+**What about OpenCore Legacy Patcher?**
+This site doesn't use or recommend it: the goal is to leave the OS as it is and adapt the apps.
+
+## Sources
+
+- Claude Desktop: "macOS 13 (Ventura) or higher" — [Claude Help Center](https://support.claude.com/en/articles/10065433-install-claude-desktop)
+- Claude Code: "macOS 13.0+" — [Claude Code docs](https://code.claude.com/docs/en/setup)
+- Chrome 116 final for 10.13/10.14 — [TidBITS](https://talk.tidbits.com/t/final-google-chrome-for-macos-10-13-and-10-14/24382) · M128 last for 10.15 — [Chromium embedder-dev](https://groups.google.com/a/chromium.org/g/embedder-dev/c/7krCQcXLq1Y) · 138 last for Big Sur — [MacRumors](https://www.macrumors.com/2025/07/16/google-chrome-138-last-version-support-mac-big-sur/) · 150 last for Monterey — [PiunikaWeb](https://piunikaweb.com/2026/07/01/chrome-151-rolling-out-end-of-support-macos-monterey/)
+- Firefox 115 ESR for 10.12–10.14 — [Mozilla](https://support.mozilla.org/kb/firefox-users-macos-1012-1013-1014-moving-to-extended-support) · current Firefox needs 10.15 — [Firefox system requirements](https://www.firefox.com/firefox/system-requirements)
+- VS Code 1.85 last for 10.13/10.14 — [1.85 release notes](https://code.visualstudio.com/updates/v1_85) · 1.106 last for Big Sur — [VS Code FAQ](https://code.visualstudio.com/docs/supporting/faq)
+- Electron 27 drops 10.13/10.14 — [Electron blog](https://www.electronjs.org/blog/electron-27-0) · Electron 33 drops 10.15 — [Electron blog](https://www.electronjs.org/blog/electron-33-0)
+- Node.js 18: macOS ≥ 10.15 · Node.js 22: macOS ≥ 11 — Node.js [`BUILDING.md`](https://github.com/nodejs/node)
+- Spotify: checked in the [Spotify guide](../macos-catalina/spotify/README.en.md) (`LSMinimumSystemVersion` of each version)

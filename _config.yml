@@ -239,6 +239,90 @@ defaults:
       locale: es_ES
       description: "Arreglos de red para macOS Catalina: 'tlsv1 alert protocol version' en curl, fallos del DNS del operador y errores 403 en descargas oficiales."
   - scope:
+      path: "macos-catalina/phonebox/README.en.md"
+    values:
+      title: "PhoneBox on macOS Catalina: old Android as a Mac panel"
+      lang: en
+      locale: en_US
+      description: "Run PhoneBox 0.10.20 (.NET 10) on macOS Catalina to use an old Android phone as a desk panel, fixing 'Failed to create CoreCLR' with a bridge dylib."
+  - scope:
+      path: "macos-catalina/phonebox/README.md"
+    values:
+      title: "PhoneBox en macOS Catalina: un Android viejo como panel"
+      lang: es
+      locale: es_ES
+      description: "PhoneBox 0.10.20 (.NET 10) en macOS Catalina para usar un Android viejo como panel del Mac, arreglando 'Failed to create CoreCLR' con una dylib puente."
+  - scope:
+      path: "mac-antiguo/README.en.md"
+    values:
+      title: "Modern apps on an old Mac: what works on each macOS"
+      lang: en
+      locale: en_US
+      description: "Last version of Claude Code, Claude Desktop, Chrome, Firefox, VS Code and Spotify that runs on High Sierra, Mojave, Catalina, Big Sur and Monterey."
+  - scope:
+      path: "mac-antiguo/README.md"
+    values:
+      title: "Apps modernas en Mac antiguo: qué funciona en cada macOS"
+      lang: es
+      locale: es_ES
+      description: "Última versión de Claude Code, Claude Desktop, Chrome, Firefox, VS Code y Spotify que funciona en High Sierra, Mojave, Catalina, Big Sur y Monterey."
+  - scope:
+      path: "mac-antiguo/claude-code/README.en.md"
+    values:
+      title: "Claude Code on old Macs: Big Sur, Monterey, Catalina"
+      lang: en
+      locale: en_US
+      description: "Claude Code needs macOS 13. How to run it on Catalina (tested, with Opus 5.5), Big Sur and Monterey, and why Mojave is harder. No macOS upgrade."
+  - scope:
+      path: "mac-antiguo/claude-code/README.md"
+    values:
+      title: "Claude Code en Mac antiguo: Big Sur, Monterey, Catalina"
+      lang: es
+      locale: es_ES
+      description: "Claude Code pide macOS 13. Cómo usarlo en Catalina (probado, con Opus 5.5), Big Sur y Monterey, y por qué Mojave es más difícil. Sin actualizar macOS."
+  - scope:
+      path: "mac-antiguo/claude-desktop/README.en.md"
+    values:
+      title: "Claude Desktop on old Macs: Catalina, Big Sur, Monterey"
+      lang: en
+      locale: en_US
+      description: "Claude Desktop needs macOS 13 (Ventura). Run the official app on Catalina rebuilt on Electron 32, what to expect on Big Sur and Monterey, and Mojave options."
+  - scope:
+      path: "mac-antiguo/claude-desktop/README.md"
+    values:
+      title: "Claude Desktop en Mac antiguo: Catalina, Big Sur, Monterey"
+      lang: es
+      locale: es_ES
+      description: "Claude Desktop pide macOS 13 (Ventura). La app oficial en Catalina reconstruida sobre Electron 32, qué esperar en Big Sur y Monterey y opciones en Mojave."
+  - scope:
+      path: "mac-antiguo/navegadores/README.en.md"
+    values:
+      title: "Last Chrome and Firefox for old macOS (Catalina, Mojave…)"
+      lang: en
+      locale: en_US
+      description: "Last Chrome for Catalina (128), Mojave and High Sierra (116), Big Sur (138) and Monterey (150), plus which Firefox still gets security patches."
+  - scope:
+      path: "mac-antiguo/navegadores/README.md"
+    values:
+      title: "Última versión de Chrome y Firefox para Mac antiguo"
+      lang: es
+      locale: es_ES
+      description: "Última Chrome para Catalina (128), Mojave y High Sierra (116), Big Sur (138) y Monterey (150), y qué Firefox sigue recibiendo parches de seguridad."
+  - scope:
+      path: "mac-antiguo/vscode/README.en.md"
+    values:
+      title: "Last VS Code for old macOS: Mojave, Catalina, Big Sur"
+      lang: en
+      locale: en_US
+      description: "Last VS Code for High Sierra and Mojave (1.85), Catalina (1.97.2 Intel) and Big Sur (1.106): official download, blocking updates and the Claude Code extension."
+  - scope:
+      path: "mac-antiguo/vscode/README.md"
+    values:
+      title: "Última VS Code para Mac antiguo: Mojave, Catalina, Big Sur"
+      lang: es
+      locale: es_ES
+      description: "Última VS Code para High Sierra y Mojave (1.85), Catalina (1.97.2 Intel) y Big Sur (1.106): descarga oficial, sin actualizaciones y con Claude Code."
+  - scope:
       path: "bugs/README.en.md"
     values:
       title: "Bugs: modern apps on old Macs, with fixes"

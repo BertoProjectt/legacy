@@ -1,0 +1,78 @@
+# Last VS Code version for each old macOS (with Claude Code)
+
+🇪🇸 [Versión en español](README.md)
+
+> **Status: 📚 reference (✅ tested on Catalina).** The last **Visual Studio Code** that opens on **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, how to download it from Microsoft, how to block updates and which **Claude Code** extension to use.
+
+| Fact sheet | |
+|---|---|
+| Status | 📚 Reference · ✅ Catalina tested ([guide](../../macos-catalina/vscode/README.en.md)) |
+| Source | Official old Microsoft releases (`update.code.visualstudio.com`), signed |
+| Security | An old VS Code gets no security patches: be careful with untrusted extensions and projects |
+| Tested on | MacBook Pro 2013 · macOS 10.15.7 · VS Code 1.94.2 and 1.97.2 · December 2026 |
+
+## The table
+
+| macOS | Last VS Code | Source |
+|---|---|---|
+| **10.13 High Sierra / 10.14 Mojave** | **1.85** (November 2023) | [1.85 release notes](https://code.visualstudio.com/updates/v1_85) |
+| **10.15 Catalina** | **1.97.2 Intel** (`darwin`) or **1.94.2** universal | ✅ Tested: [Catalina guide](../../macos-catalina/vscode/README.en.md) |
+| **11 Big Sur** | **1.106** | [VS Code FAQ](https://code.visualstudio.com/docs/supporting/faq) |
+| **12 Monterey** | Current (needs macOS 12.0) | Checked: 1.146 asks for "macOS 12.0 or later" |
+
+If you install a newer one, opening it shows:
+
+```
+You have macOS 10.15.7. The application requires macOS 12.0 or later.
+```
+
+or, from Terminal, `dyld: Library not loaded: /System/Library/Frameworks/AVFAudio.framework/...`.
+
+## Download a specific version (official)
+
+Microsoft keeps every release at `update.code.visualstudio.com/<version>/<platform>/stable`. `darwin` is Intel, `darwin-universal` is universal:
+
+```bash
+VERSION=1.94.2            # 1.97.2 with darwin on Catalina; a 1.85.x on Mojave/High Sierra; a 1.106.x on Big Sur
+cd "$(mktemp -d)"
+curl -fL -o vscode.zip "https://update.code.visualstudio.com/$VERSION/darwin-universal/stable"
+unzip -q vscode.zip
+/usr/libexec/PlistBuddy -c 'Print CFBundleShortVersionString' -c 'Print LSMinimumSystemVersion' "Visual Studio Code.app/Contents/Info.plist"
+codesign -dvv "Visual Studio Code.app" 2>&1 | grep -E 'Authority=Developer ID|TeamIdentifier'
+```
+
+Check that `LSMinimumSystemVersion` isn't above your macOS and that the signature is Microsoft's before moving it to Applications. For the exact last patch number of a release (for example the last 1.85.x or 1.106.x), see its [release notes](https://code.visualstudio.com/updates).
+
+> On Catalina, the **universal** 1.97.2 asked for macOS 12.0; the **Intel** build (`darwin`) opened. If in doubt, use 1.94.2.
+
+## Block updates
+
+Otherwise VS Code updates itself into a version that won't open. In `~/Library/Application Support/Code/User/settings.json`:
+
+```json
+{
+  "update.mode": "none",
+  "extensions.autoUpdate": false,
+  "extensions.autoCheckUpdates": false
+}
+```
+
+## Claude Code in an old VS Code
+
+The `anthropic.claude-code` 2.x extension ships the native Claude Code binary built for macOS 13, so on any older macOS the panel dies with `Claude Code process terminated by signal SIGABRT`. On Catalina, **1.0.31** works: the last one without a native binary, which uses the `claude` in your terminal. You also have to stop the CLI from reinstalling 2.x on its own. All the steps: [VS Code on Catalina](../../macos-catalina/vscode/README.en.md) and [Claude Code on an old Mac](../claude-code/README.en.md).
+
+## FAQ
+
+**What is the last VS Code for macOS Catalina?**
+1.97.2 Intel (`darwin`) or 1.94.2 universal. Both declare `LSMinimumSystemVersion` 10.15.
+
+**What is the last VS Code for Mojave or High Sierra?**
+1.85. From 1.86 on it needs macOS 10.15.
+
+**What is the last VS Code for Big Sur?**
+1.106. From 1.107 on it no longer updates on Big Sur.
+
+**Does the Claude Code extension work in an old VS Code?**
+On Catalina, 1.0.31 does. See [the guide](../../macos-catalina/vscode/README.en.md).
+
+[← All apps by macOS version](../README.en.md)

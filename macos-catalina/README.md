@@ -6,6 +6,8 @@ Guías probadas en un **MacBook Pro de finales de 2013** (MacBookPro11,1: Intel 
 
 > Todo lo de este repositorio, incluida la web, se ha hecho desde este mismo Mac, con el Claude Code y el Claude Desktop portados.
 
+> ¿Tienes otra versión de macOS (High Sierra, Mojave, Big Sur, Monterey)? Mira [qué funciona en cada macOS antiguo](../mac-antiguo).
+
 ## Apps
 
 | App | Estado | Versión que funciona | Guía |

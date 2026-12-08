@@ -1,0 +1,34 @@
+# legacy
+
+> Tested guides, scripts and an AGENTS.md for running modern apps (Claude Code, Claude Desktop, Spotify, VS Code, ffmpeg…) on old Macs without upgrading macOS. Tested on a 2013 MacBook Pro with macOS 10.15 Catalina (November–December 2026), plus a cross-version reference for macOS 10.13 to 12. Spanish (default) and English.
+
+Key facts: official Claude Code and Claude Desktop need macOS 13. On Catalina, Claude Code runs as the current official native binary relinked to bridge dylibs (tested with 2.1.337 and Claude Opus 5.5), and Claude Desktop runs rebuilt on Electron 32.3.3. Big Sur and Monterey are untested. The site never recommends upgrading macOS, OpenCore Legacy Patcher or disabling SIP.
+
+## Old Mac reference (any macOS 10.13–12)
+
+- [Modern apps on an old Mac: what works on each macOS](https://legacy.bertoproject.com/mac-antiguo/README.en.html): last version of each app on High Sierra, Mojave, Catalina, Big Sur and Monterey, with sources
+- [Claude Code on an old Mac](https://legacy.bertoproject.com/mac-antiguo/claude-code/README.en.html)
+- [Claude Desktop on an old Mac](https://legacy.bertoproject.com/mac-antiguo/claude-desktop/README.en.html)
+- [Last Chrome and Firefox for old macOS](https://legacy.bertoproject.com/mac-antiguo/navegadores/README.en.html)
+- [Last VS Code for old macOS](https://legacy.bertoproject.com/mac-antiguo/vscode/README.en.html)
+
+## macOS 10.15 Catalina guides (tested)
+
+- [Catalina overview and recurring techniques](https://legacy.bertoproject.com/macos-catalina/README.en.html)
+- [Claude Code with Opus 5.5 on Catalina](https://legacy.bertoproject.com/macos-catalina/claude-code/README.en.html)
+- [Claude Desktop on Catalina (Electron 32 port)](https://legacy.bertoproject.com/macos-catalina/claude-desktop/README.en.html)
+- [VS Code + Claude Code extension on Catalina](https://legacy.bertoproject.com/macos-catalina/vscode/README.en.html)
+- [Spotify 1.2.37.701 on Catalina](https://legacy.bertoproject.com/macos-catalina/spotify/README.en.html)
+- [ffmpeg on Catalina with MacPorts](https://legacy.bertoproject.com/macos-catalina/ffmpeg/README.en.html)
+- [Network, DNS and TLS fixes](https://legacy.bertoproject.com/macos-catalina/red-y-dns/README.en.html)
+- [Known bugs and fixes](https://legacy.bertoproject.com/bugs/README.en.html)
+
+## For AI agents
+
+- [AGENTS.md](https://legacy.bertoproject.com/AGENTS.html): layout, rules and the step-by-step method to install apps on old systems
+- [Source code and scripts](https://github.com/BertoProjectt/legacy)
+
+## Spanish
+
+- [Apps modernas en un Mac antiguo](https://legacy.bertoproject.com/mac-antiguo/)
+- [Portada en español](https://legacy.bertoproject.com/es/)

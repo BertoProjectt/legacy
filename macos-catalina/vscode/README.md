@@ -1,6 +1,6 @@
 # VS Code + extensión Claude Code en macOS 10.15 Catalina
 
-🇬🇧 [English version](README.en.md)
+🇬🇧 [English version](README.en.md) · ¿Otra versión de macOS? Ver [la última VS Code para cada macOS](../../mac-antiguo/vscode)
 
 > **Estado: ✅ funciona.** VS Code 1.94.2 o 1.97.2 (Intel) con la extensión Claude Code 1.0.31, usando la CLI parcheada de [`../claude-code`](../claude-code).
 
