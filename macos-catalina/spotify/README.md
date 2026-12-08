@@ -147,6 +147,19 @@ open -a /Applications/Spotify.app
 
 Al arrancar crea `~/Library/Application Support/Spotify/prefs` con `app.last-launched-version="1.2.37.701.ge66eb7bc"` y descarga `WidevineCdm` en `~/Library/Caches/com.spotify.client`.
 
+## ¿App, reproductor web u OpenCore?
+
+| | App 1.2.37.701 (esta guía) | Reproductor web | Actualizar macOS con OpenCore |
+|---|---|---|---|
+| Instalación | Un script, unos minutos | Nada | Larga; cambia el arranque del Mac |
+| Escuchar sin conexión (Premium) | ✅ Sí | ❌ No | ✅ Sí |
+| Teclas multimedia, icono en el Dock, ventana propia | ✅ Sí | Según el navegador | ✅ Sí |
+| Spotify Connect (Alexa, Echo, altavoces) | ✅ Sí | ✅ Sí | ✅ Sí |
+| Parches de seguridad | ❌ No (versión antigua) | ✅ Con el Firefox actual | Depende del modelo |
+| Riesgo | Spotify puede bloquear la versión algún día | Ninguno | El Mac puede dejar de arrancar si algo falla |
+
+**Si solo quieres escuchar algo ya**, el reproductor web basta. **Si quieres la app de verdad** (descargas, teclas, ventana propia), esta guía la instala en unos minutos sin tocar el sistema. **OpenCore Legacy Patcher** instala un macOS que Apple no admite en tu Mac y modifica su arranque; en muchos modelos además parchea el sistema. Para usar una app no hace falta, y esta web no lo recomienda.
+
 ## Alternativas
 
 - **Reproductor web** (`open.spotify.com`), sin instalar nada. En Catalina usa el **Firefox actual**, que sigue recibiendo parches en 10.15 (ver [navegadores](../../mac-antiguo/navegadores/README.md)). Chrome 128 permite instalarlo como app en su propia ventana, pero ese Chrome ya no recibe parches de seguridad. Safari 15.6.1 no lo hemos probado. El reproductor web no descarga canciones para escuchar sin conexión.
@@ -198,3 +211,6 @@ No hemos encontrado ninguno. El instalador oficial siempre trae la versión actu
 
 **¿Funciona el reproductor web de Spotify en Catalina?**
 Debería: Spotify admite Firefox, y el Firefox actual sigue teniendo versiones para macOS 10.15. Nosotros usamos la app de escritorio. Sirve para escuchar sin instalar nada, pero no descarga canciones para escuchar sin conexión.
+
+**¿Es mejor el reproductor web o la app antigua?**
+El reproductor web no necesita instalación, pero no descarga canciones para escuchar sin conexión y depende del navegador. La app 1.2.37.701 sí descarga, tiene teclas multimedia y ventana propia, a cambio de no recibir parches. La tabla de arriba lo compara.

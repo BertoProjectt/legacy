@@ -88,6 +88,19 @@ mkdir -p "$U" && chflags uchg "$U"      # undo: chflags nouchg "$U"
 open -a /Applications/Spotify.app
 ```
 
+## App, web player or OpenCore?
+
+| | App 1.2.37.701 (this guide) | Web player | Upgrade macOS with OpenCore |
+|---|---|---|---|
+| Install | One script, a few minutes | Nothing | Long; changes how the Mac boots |
+| Offline listening (Premium) | ✅ Yes | ❌ No | ✅ Yes |
+| Media keys, Dock icon, own window | ✅ Yes | Depends on the browser | ✅ Yes |
+| Spotify Connect (Alexa, Echo, speakers) | ✅ Yes | ✅ Yes | ✅ Yes |
+| Security patches | ❌ No (old version) | ✅ With the current Firefox | Depends on the model |
+| Risk | Spotify may block the version one day | None | The Mac may not boot if something fails |
+
+**If you just want to listen right now**, the web player is enough. **If you want the real app** (downloads, media keys, its own window), this guide installs it in a few minutes without touching the system. **OpenCore Legacy Patcher** installs a macOS that Apple doesn't support on your Mac and changes how it boots; on many models it also patches the system. You don't need it to run an app, and this site doesn't recommend it.
+
 ## Alternatives
 
 - **Web player** (`open.spotify.com`), nothing to install. On Catalina use the **current Firefox**, which still gets security patches on 10.15 (see [browsers](../../mac-antiguo/navegadores/README.en.md)). Chrome 128 can install it as an app in its own window, but that Chrome no longer gets security patches. We haven't tested Safari 15.6.1. The web player can't download songs for offline listening.
@@ -137,3 +150,6 @@ We found none. The official installer always ships the current version, which ne
 
 **Does the Spotify web player work on Catalina?**
 It should: Spotify supports Firefox, and the current Firefox still ships for macOS 10.15. We use the desktop app. It plays music without installing anything, but it can't download songs for offline listening.
+
+**Is the web player or the old app better?**
+The web player needs no install, but it can't download songs for offline listening and depends on the browser. The 1.2.37.701 app downloads, has media keys and its own window, but gets no patches. The table above compares them.
