@@ -76,8 +76,6 @@ font-weight:700;font-size:clamp(18px,2.6vw,28px);line-height:1.2;animation:chipI
 .strip small{font-size:13px;font-weight:700;color:#7ee0a1;margin-left:6px}
 .topics{display:flex;flex-wrap:wrap;gap:6px;padding:14px 0 0;margin:0;list-style:none}
 .topics li{font:13px var(--mono);color:#e5e5ea;border:1px solid rgb(245 245 247/.28);border-radius:999px;padding:2px 10px}
-.traffic{padding-top:20px;font-size:15px;color:#e5e5ea}
-.traffic b{color:#fff;font-weight:600}
 
 /* prensa */
 section.press{padding:clamp(40px,6vw,72px) 0 clamp(36px,5vw,64px)}
@@ -97,6 +95,9 @@ h2{font-size:clamp(28px,4vw,40px);line-height:1.08;letter-spacing:-.025em;margin
 input[type=search]{font:16px var(--sans);min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);width:min(100%,280px)}
 .tbl{background:var(--surface);border-radius:var(--r);border:1px solid var(--line);overflow:hidden}
 table{width:100%;border-collapse:collapse;font-size:15px}
+.more{display:flex;justify-content:center;margin-top:14px}
+.morebtn{min-height:44px;padding:0 20px;border-radius:999px;border:0;background:var(--surface);box-shadow:0 1px 0 var(--line);color:var(--ink);font-size:15px;font-weight:600}
+.morebtn:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}.morebtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 th{font-size:13px;font-weight:600;color:var(--muted);text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
 td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:baseline}
 tr:last-child td{border-bottom:0}
@@ -114,7 +115,33 @@ td.r,th.r{text-align:right}
 tr.hot td{background:light-dark(#effaf3,#0f2418)}
 .none{padding:28px;text-align:center;color:var(--muted)}
 footer{border-top:1px solid var(--line);padding:24px 0 48px;font-size:13px;color:var(--muted)}
-footer p{margin:4px 0;max-width:80ch}
+footer .social{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+footer .social a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:var(--surface);box-shadow:0 1px 0 var(--line);color:var(--ink);text-decoration:none;font-size:15px}
+footer .social a:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.si{width:18px;height:18px;flex:none;background:currentColor;opacity:.55;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
+
+/* web */
+section.web{padding:clamp(8px,2vw,24px) 0 clamp(40px,6vw,72px);border-top:1px solid var(--line)}
+section.web h2{margin-top:clamp(32px,5vw,56px)}
+h3{font-size:17px;margin:0 0 10px;letter-spacing:-.01em}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;margin:0 0 20px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.kpis div{padding:16px 18px;background:var(--surface)}
+.kpis dt{font-size:13px;color:var(--muted)}.kpis dd{margin:2px 0 0;font-size:30px;font-weight:700;letter-spacing:-.02em}
+.kpis dd small{font-size:14px;font-weight:500;color:var(--muted);margin-left:4px;letter-spacing:0}
+.days{height:110px;margin:0 0 32px}.days svg{width:100%;height:100%;display:block;overflow:visible}
+.days rect{fill:light-dark(#0a66c2,#8ec5ff)}.days rect.z{fill:var(--line)}.days text{font-size:11px;fill:var(--muted)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px 48px;margin-bottom:36px}
+.rank{list-style:none;margin:0;padding:0}
+.rank li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.rank .bar{grid-column:1/-1;height:4px;border-radius:2px;background:var(--line);overflow:hidden}
+.rank .bar i{display:block;height:100%;background:var(--accent);border-radius:2px}
+.rank small{grid-column:1/-1;color:var(--muted);font-size:13px}
+.rank .none{display:block;color:var(--muted);border:0}
+.links{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.links li{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 8px 8px 16px}
+.links b{min-width:9ch;font-weight:600}.links code{font:14px var(--mono);color:var(--muted);flex:1;overflow-wrap:anywhere}
+.links .n{font-size:14px;color:var(--muted)}
+.cp{min-height:40px;padding:0 16px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);font-size:14px;font-weight:600}
 
 /* candado */
 #lock{display:none;max-width:460px;margin:12vh auto;padding:0 20px;text-align:center}
@@ -175,7 +202,6 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
   <div class="fig" id="hfig"><svg id="hsvg" aria-label="Historial de estrellas y watchers"></svg><div id="tip"></div></div>
  </div>
  <dl class="strip" id="strip"></dl>
- <div class="traffic" id="traffic"></div>
 </div>
 </header>
 
@@ -202,13 +228,34 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
     <tbody id="tb"></tbody>
    </table>
   </div>
+  <div class="more" id="morewrap" hidden>
+   <button type="button" class="morebtn" id="more" aria-controls="tbl" aria-expanded="false"></button>
+  </div>
+ </section>
+
+ <section class="web" id="web">
+  <h2>Web</h2>
+  <p class="lede">Visitas a legacy.bertoproject.com en los últimos 30 días. Las tuyas no cuentan.</p>
+  <dl class="kpis" id="wkpi"></dl>
+  <div class="days"><svg id="wdays" role="img" aria-label="Visitas por día"></svg></div>
+  <div class="cols">
+   <div><h3>De dónde llegan</h3><ol class="rank" id="wsrc"></ol></div>
+   <div><h3>Clics hacia fuera</h3><ol class="rank" id="wout"></ol></div>
+  </div>
+  <h3>Enlaces medidos para tus bios</h3>
+  <ul class="links" id="wlinks"></ul>
  </section>
 </div>
 <footer>
  <div class="wrap">
-  <p>Los <b>+x</b> verdes son lo nuevo desde tu última visita en este navegador. Pasa el ratón por las cifras grandes para ver el cambio en 24 horas.</p>
-  <p>Datos de GitHub (API pública de BertoProjectt/legacy) y de los enlaces medidos de cada correo, guardados en Supabase. Los clics de previsualizadores y bots se cuentan aparte y no suman. Los 11 primeros correos se enviaron sin enlace medido.</p>
-  <p>Página privada: no está enlazada ni indexada. Quien tenga el enlace completo con la clave puede verla.</p>
+  <ul class="social" aria-label="Redes de BertoProject">
+   <li><a href="https://bertoproject.com"><span class="si" style="--i:url(/assets/brands/bertoproject.png)" aria-hidden="true"></span>BertoProject</a></li>
+   <li><a href="https://www.tiktok.com/@berto.project"><span class="si" style="--i:url(/assets/icons/tiktok.svg)" aria-hidden="true"></span>TikTok</a></li>
+   <li><a href="https://www.instagram.com/berto.project"><span class="si" style="--i:url(/assets/icons/instagram.svg)" aria-hidden="true"></span>Instagram</a></li>
+   <li><a href="https://www.youtube.com/@bertoprojectt"><span class="si" style="--i:url(/assets/icons/youtube.svg)" aria-hidden="true"></span>YouTube</a></li>
+   <li><a href="https://orbitawebs.com"><span class="si" style="--i:url(/assets/brands/orbita.png)" aria-hidden="true"></span>Órbita Webs</a></li>
+   <li><a href="https://github.com/BertoProjectt/legacy"><span class="si" style="--i:url(/assets/icons/github.svg)" aria-hidden="true"></span>GitHub</a></li>
+  </ul>
  </div>
 </footer>
 </main>
@@ -247,7 +294,7 @@ function snapAgo(snaps,field,hours){
  return pick?pick[field]:null;
 }
 
-let data=null, filter='all';
+let data=null, filter='all', open=ls.get('legacy-panel-open')==='1';
 
 function render(j){
  data=j;const cur=j.current||{};const raw=cur.raw||{};const snaps=j.snapshots||[];
@@ -278,17 +325,9 @@ function render(j){
   ['Licencia',esc(raw.license||'–')]];
  $('strip').innerHTML=items.map(([k,v])=>'<div><dt>'+k+'</dt><dd class="num">'+v+'</dd></div>').join('');
  // tráfico
- const tr=j.traffic||{};
- if(tr.status==='ok'){
-  const v=tr.views||{},c=tr.clones||{};const refs=(tr.referrers||[]).slice(0,4).map(r=>esc(r.referrer)+' ('+nf.format(r.count)+')').join(', ');
-  $('traffic').innerHTML='Últimos 14 días en GitHub: <b class="num">'+nf.format(v.count||0)+'</b> visitas al repo de <b class="num">'+nf.format(v.uniques||0)+'</b> personas distintas.'+(refs?' Llegan desde '+refs+'.':'')+' Descargas del código: <b class="num">'+nf.format(c.count||0)+'</b> (casi todas automáticas: robots y servidores que copian repos).';
- }else if(tr.status==='no_token'){
-  $('traffic').textContent='Visitas y clonados de GitHub: aparecerán aquí cuando el token de solo lectura esté guardado en Supabase.';
- }else{
-  $('traffic').textContent='Visitas y clonados de GitHub: el token no tiene permiso o ha caducado ('+(tr.status||'error')+').';
- }
  drawHist();
  renderPress();
+ renderWeb();
 }
 
 function renderPress(){
@@ -309,9 +348,14 @@ function renderPress(){
  const q=$('q').value.trim().toLowerCase();
  const st=e=>!e.clicks?'un':(e.clicks.web+e.clicks.gh>0?'yes':(e.clicks.bots?'bot':'no'));
  const rows=em.filter(e=>{const s=st(e);if(filter==='yes'&&s!=='yes')return false;if(filter==='no'&&!(s==='no'||s==='bot'))return false;if(filter==='un'&&s!=='un')return false;
-  return !q||(e.outlet+' '+e.email+' '+(e.code||'')).toLowerCase().includes(q)});
+  return !q||(e.outlet+' '+e.email+' '+(e.code||'')).toLowerCase().includes(q)}).sort((a,b)=>b.n-a.n);
+ const fold=!open&&!q&&rows.length>5;
+ $('morewrap').hidden=rows.length<=5||!!q;
+ $('more').setAttribute('aria-expanded',String(open));
+ $('more').textContent=open?'Ver solo los 5 últimos':'Ver todos ('+rows.length+')';
+ const shown=fold?rows.slice(0,5):rows;
  const lab={un:'Sin medir',no:'Sin clics',yes:'Clicado',bot:'Solo bots'};
- $('tb').innerHTML=rows.length?rows.map(e=>{const s=st(e),c=e.clicks;const tot=c?c.web+c.gh:0;const prev=c?bseen[e.code]:undefined;const nw=c&&prev!=null&&tot>prev?'<span class="new">'+esc(sign(tot-prev))+'</span>':'';
+ $('tb').innerHTML=shown.length?shown.map(e=>{const s=st(e),c=e.clicks;const tot=c?c.web+c.gh:0;const prev=c?bseen[e.code]:undefined;const nw=c&&prev!=null&&tot>prev?'<span class="new">'+esc(sign(tot-prev))+'</span>':'';
   return '<tr'+(nw?' class="hot"':'')+'><td class="r num">'+e.n+'</td><td class="out">'+esc(e.outlet)+(e.code?' <span class="code">'+esc(e.code)+'</span>':'')+'</td><td class="mail">'+esc(e.email)+'</td><td class="when">'+esc(fmtDay(e.sent_at))+'</td>'+
   '<td class="r num">'+(c?nf.format(c.web):'')+'</td><td class="r num">'+(c?nf.format(c.gh):'')+nw+'</td><td class="when">'+(c&&c.last?esc(fmtDay(c.last)):'')+'</td><td><span class="st '+s+'"'+(c&&c.bots?' title="'+c.bots+' visitas de bots descartadas"':'')+'>'+lab[s]+'</span></td></tr>'}).join('')
   :'<tr><td colspan="8" class="none">Ningún correo coincide con el filtro.</td></tr>';
@@ -348,6 +392,37 @@ const ro=new ResizeObserver(()=>drawHist());ro.observe(hsvg);
 
 $('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;for(const x of $('seg').children)x.setAttribute('aria-pressed',x===b);if(data)renderPress()});
 $('q').addEventListener('input',()=>{if(data)renderPress()});
+const BIO=[['ig','Instagram'],['tt','TikTok'],['yt','YouTube'],['bp','bertoproject.com']];
+const srcName=(k,codes)=>{const [t,v]=[k.split(':')[0],k.slice(k.indexOf(':')+1)];
+ if(k==='directo')return 'Directo o sin origen';
+ if(t==='ref'){const b=BIO.find(x=>x[0]===v);if(b)return 'Bio de '+b[1];if(codes[v])return 'Correo: '+codes[v];return v}
+ if(/(^|\.)google\./.test(v))return 'Google';if(v==='github.com')return 'GitHub';if(v==='t.co'||v==='x.com')return 'X';
+ if(/bing\.com$/.test(v))return 'Bing';if(/duckduckgo/.test(v))return 'DuckDuckGo';if(/bertoproject\.com$/.test(v))return 'bertoproject.com';return v};
+const outName=t=>({github:'GitHub del proyecto','tiktok.com':'TikTok','instagram.com':'Instagram','youtube.com':'YouTube','bertoproject.com':'bertoproject.com','orbitawebs.com':'Órbita Webs'})[t]||t;
+const placeName={menu:'menú',portada:'portada',pie:'pie',guia:'guías',otro:'otros'};
+function rank(el,rows,empty){const max=Math.max(1,...rows.map(r=>r[1]));
+ el.innerHTML=rows.length?rows.map(([l,n,sub])=>'<li><span>'+esc(l)+'</span><b class="num">'+nf.format(n)+'</b><span class="bar"><i style="width:'+(n/max*100).toFixed(1)+'%"></i></span>'+(sub?'<small>'+esc(sub)+'</small>':'')+'</li>').join(''):'<li class="none">'+esc(empty)+'</li>'}
+function renderWeb(){
+ const w=data.web;if(!w)return;
+ const codes={};for(const e of data.emails||[])if(e.code)codes[e.code]=e.outlet.replace(/\s*\(.*\)$/,'');
+ const L=w.lang||{};
+ $('wkpi').innerHTML=[['Visitas',nf.format(w.views)],['Personas',nf.format(w.people)],['Últimos 7 días',nf.format(w.views7)+'<small>'+nf.format(w.people7)+' pers.</small>'],['Inglés / español',nf.format(L.en||0)+' / '+nf.format(L.es||0)]]
+  .map(([a,b])=>'<div><dt>'+a+'</dt><dd class="num">'+b+'</dd></div>').join('');
+ // barras por día
+ const svg=$('wdays'),W=svg.clientWidth||800,H=110,n=30,gap=3,bw=(W-gap*(n-1))/n;const days=[];
+ for(let i=n-1;i>=0;i--){const d=new Date(Date.now()-i*864e5).toISOString().slice(0,10);days.push([d,(w.days||{})[d]||0])}
+ const mx=Math.max(1,...days.map(d=>d[1]));
+ svg.setAttribute('viewBox','0 0 '+W+' '+H);
+ svg.innerHTML=days.map(([d,v],i)=>{const h=v?Math.max(3,(v/mx)*(H-22)):2;return '<rect'+(v?'':' class="z"')+' x="'+(i*(bw+gap)).toFixed(1)+'" y="'+(H-16-h).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+h.toFixed(1)+'" rx="2"><title>'+new Date(d).toLocaleDateString('es-ES',{day:'numeric',month:'short'})+': '+v+' visitas</title></rect>'}).join('')
+  +'<text x="0" y="'+H+'">hace 30 días</text><text x="'+W+'" y="'+H+'" text-anchor="end">hoy</text>';
+ rank($('wsrc'),(w.sources||[]).filter(s=>s[0]!=='ref:test').map(([k,v])=>[srcName(k,codes),v]),'Todavía no hay visitas.');
+ rank($('wout'),(w.outs||[]).map(o=>[outName(o.to),o.n,'inglés '+o.en+' · español '+o.es+' · '+Object.entries(o.place).map(([k,v])=>(placeName[k]||k)+' '+v).join(', ')]),'Todavía nadie ha salido de la web por un enlace.');
+ const bySrc=Object.fromEntries(w.sources||[]);
+ $('wlinks').innerHTML=BIO.map(([c,nm])=>{const u='https://legacy.bertoproject.com/es/?ref='+c;return '<li><b>'+nm+'</b><code>'+u+'</code><span class="n num">'+nf.format(bySrc['ref:'+c]||0)+' visitas</span><button type="button" class="cp" data-u="'+u+'">Copiar</button></li>'}).join('');
+}
+$('wlinks').addEventListener('click',async e=>{const b=e.target.closest('.cp');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.u);b.textContent='Copiado';setTimeout(()=>b.textContent='Copiar',1600)}catch(_){prompt('Copia el enlace',b.dataset.u)}});
+new ResizeObserver(()=>{if(data)renderWeb()}).observe($('wdays'));
+$('more').addEventListener('click',()=>{open=!open;ls.set('legacy-panel-open',open?'1':'0');if(data)renderPress();if(!open)$('prensa').scrollIntoView({block:'start'})});
 
 function setStat(kind,text){$('stat').innerHTML='<span class="dot '+kind+'"></span>';$('stat').append(text)}
 
