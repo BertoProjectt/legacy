@@ -36,7 +36,8 @@ a{color:var(--accent)}
 
 /* losa */
 .slab{background:#1d1d1f;color:#f5f5f7;padding:22px 0 clamp(36px,5vw,64px)}
-.top{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;justify-content:space-between}
+.top{display:grid;grid-template-columns:auto 1fr auto auto;grid-template-areas:'brand switch stat reload';align-items:center;gap:12px 16px}
+.top .brand{grid-area:brand;justify-self:start}.top .switch{grid-area:switch;justify-self:center}#stat{grid-area:stat;justify-self:end;text-align:right}#reload{grid-area:reload}
 .brand{display:inline-flex;align-items:baseline;text-decoration:none;color:#f5f5f7;font:700 40px/1 var(--sans);letter-spacing:-.033em;white-space:nowrap}
 .brand .sl{display:inline-block;width:.177em;height:.733em;background:currentColor;transform:skewX(-17.4deg);margin:0 .1em 0 .06em}
 .brand .pn{color:#a1a1a6;margin-left:.22em}
@@ -48,7 +49,8 @@ a{color:var(--accent)}
 .switch button[aria-selected=true]{background:#f5f5f7;color:#1d1d1f}
 .switch button:focus-visible{outline:2px solid #8ec5ff;outline-offset:2px}
 [data-tab][hidden]{display:none!important}
-.status{display:flex;align-items:center;gap:12px;font-size:14px;color:#c7c7cc;flex-wrap:wrap}
+.status{display:contents;font-size:14px;color:#c7c7cc}
+#stat{font-size:14px;color:#c7c7cc;white-space:nowrap;min-width:125px}
 .dot{width:8px;height:8px;border-radius:50%;background:#8e8e93;display:inline-block;margin-right:6px;vertical-align:1px}
 .dot.live{background:var(--cursor);box-shadow:0 0 0 4px rgb(46 163 106/.25)}
 .dot.err{background:#ff8f86}
@@ -182,6 +184,8 @@ body:not(.loading) :is(.funnel:empty,.kpis:empty,.days:has(svg:empty)){display:n
 @media(max-width:600px){.stack td[colspan]{padding-inline-start:0}}
 @media(prefers-reduced-motion:reduce){.sk,body.loading :is(.metric .val,.metric .sub,#ptitle,#plede,#funnel,#legend,.days,#hfig){animation:none}}
 
+@media(max-width:820px){.top{grid-template-columns:1fr auto;grid-template-areas:'brand reload' 'switch stat';gap:14px 12px}.top .switch{justify-self:start}#stat{white-space:normal}}
+@media(max-width:380px){.brand{font-size:27px!important}#stat{min-width:0;font-size:13px}.switch button{padding:0 12px}.btn{padding:0 12px}}
 /* candado */
 #lock{display:none;max-width:460px;margin:12vh auto;padding:0 20px;text-align:center}
 #lock form{display:flex;gap:8px;margin-top:16px}
@@ -192,7 +196,6 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
 @media(max-width:600px){
  .big{grid-template-columns:1fr 1fr;gap:14px}
  .brand{font-size:32px}
- .top{gap:16px}
  table{font-size:14px}
  .stack thead{display:none}.stack tr{display:grid;padding:10px 14px;border-bottom:1px solid var(--line)}
  .stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}
@@ -543,11 +546,11 @@ async function load(manual){
   const j=await r.json();
   document.body.classList.remove('locked');ls.set(KEYK,key);
   render(j);done();
-  setStat('live','En vivo · actualizado '+fmtTime(j.now||Date.now()));
+  setStat('live','En vivo · '+fmtTime(j.now||Date.now()));$('stat').title='Actualizado a las '+fmtTime(j.now||Date.now());
   const cur=j.current||{};const clicks={};for(const e of j.emails||[])if(e.clicks)clicks[e.code]=e.clicks.web+e.clicks.gh;
   ls.set(SEEN,JSON.stringify({at:j.now||new Date().toISOString(),stars:cur.stars,watchers:cur.watchers,forks:cur.forks,open_issues:cur.open_issues,commits:(cur.raw||{}).commits,clicks}));
  }catch(err){
-  setStat('err',data?'Sin conexión. Mostrando lo de las '+fmtTime(data.now||Date.now())+'.':'No he podido cargar los datos. Prueba con Actualizar.');
+  setStat('err',data?'Sin conexión · '+fmtTime(data.now||Date.now()):'No ha cargado');
   if(!data)done(true);
  }finally{busy=false;$('reload').disabled=false}
 }
