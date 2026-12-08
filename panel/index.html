@@ -139,6 +139,17 @@ h3{font-size:17px;margin:0 0 10px;letter-spacing:-.01em}
 .rank .none{display:block;color:var(--muted);border:0}
 .note{font-size:14px;color:var(--muted);margin:0}
 
+.flows{display:grid;gap:14px}
+.flow{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.flow h3{margin:0 0 12px;font-size:15px;color:var(--muted);font-weight:600}
+.steps{display:flex;align-items:stretch;gap:0;flex-wrap:wrap}
+.step{flex:1 1 150px;min-width:0;padding:4px 14px 4px 0}
+.step b{display:block;font-size:30px;font-weight:700;letter-spacing:-.02em;line-height:1.1}
+.step span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.arrow{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 12px 0 0;color:var(--muted);font-size:12px;min-width:56px}
+.arrow svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2}
+@media(max-width:600px){.steps{flex-direction:column}.step{flex:none;padding:4px 0}.arrow{flex-direction:row;gap:6px;justify-content:flex-start;padding:6px 0}.arrow svg{transform:rotate(90deg)}}
+
 /* candado */
 #lock{display:none;max-width:460px;margin:12vh auto;padding:0 20px;text-align:center}
 #lock form{display:flex;gap:8px;margin-top:16px}
@@ -228,6 +239,12 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
   <div class="more" id="morewrap" hidden>
    <button type="button" class="morebtn" id="more" aria-controls="tbl" aria-expanded="false"></button>
   </div>
+ </section>
+
+ <section class="web" id="ruta">
+  <h2>Recorrido</h2>
+  <p class="lede">Por dónde pasa la gente hasta llegar al repositorio, en los últimos 30 días.</p>
+  <div class="flows" id="flows"></div>
  </section>
 
  <section class="web" id="web">
@@ -335,6 +352,7 @@ function render(j){
  drawHist();
  renderPress();
  renderWeb();
+ renderFlows();
 }
 
 function renderPress(){
@@ -433,9 +451,32 @@ function renderWeb(){
   kpis($('bkpi'),[['Visitas',nf.format(b.views)],['Personas',nf.format(b.people)],['Últimos 7 días',nf.format(b.views7)+'<small>'+nf.format(b.people7)+' pers.</small>'],['Botones pulsados',nf.format(clicks)]]);
   dayBars($('bdays'),b.days);
   rank($('bsrc'),(b.sources||[]).map(([k,v])=>[srcName(k,codes),v]),'Todavía no hay visitas.');
-  const outs={};for(const o of b.outs||[]){const k=outName(o.to);outs[k]=(outs[k]||0)+o.n}
+  const outs={TikTok:0,Instagram:0,YouTube:0,'Órbita Webs':0,'/legacy_':0};for(const o of b.outs||[]){const k=outName(o.to);outs[k]=(outs[k]||0)+o.n}
   rank($('bout'),Object.entries(outs).sort((x,y)=>y[1]-x[1]),'Todavía nadie ha pulsado un botón.');
  }
+}
+
+function renderFlows(){
+ const w=data.web||{},b=data.bio||{};
+ const ghOf=src=>((w.outBySrc||{})[src]||{}).github||0;
+ const bioSrc=Object.fromEntries(b.sources||[]);const sumHosts=re=>Object.entries(bioSrc).filter(([k])=>re.test(k)).reduce((a,[,v])=>a+v,0);
+ const fromSocial=sumHosts(/^host:.*(instagram|tiktok|youtube|youtu\.be|facebook|t\.co|x\.com)/);
+ const bioOut=Object.fromEntries((b.outs||[]).map(o=>[o.to,o.n]));
+ const wsrc=Object.fromEntries(w.sources||[]);
+ const legacyFromBio=(wsrc['ref:bio']||0)+(wsrc['host:bertoproject.com']||0);
+ const ghFromBio=ghOf('ref:bio')+ghOf('host:bertoproject.com');
+ const ghWeb=((w.outs||[]).find(o=>o.to==='github')||{}).n||0;
+ const em=data.emails||[];const emWeb=em.reduce((a,e)=>a+(e.clicks?e.clicks.web:0),0),emGh=em.reduce((a,e)=>a+(e.clicks?e.clicks.gh:0),0);
+ const ghFromMail=Object.entries(w.outBySrc||{}).filter(([k])=>{const v=k.slice(4);return k.startsWith('ref:')&&em.some(e=>e.code===v)}).reduce((a,[,o])=>a+(o.github||0),0);
+ const pct=(a,b)=>b?Math.round(a/b*100)+' %':'–';
+ const arr=(a,b)=>'<div class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'+pct(a,b)+'</div>';
+ const step=(n,l)=>'<div class="step"><b class="num">'+nf.format(n)+'</b><span>'+l+'</span></div>';
+ const flow=(t,st)=>'<div class="flow"><h3>'+t+'</h3><div class="steps">'+st.map((x,i)=>(i?arr(x[0],st[i-1][0]):'')+step(x[0],x[1])).join('')+'</div></div>';
+ $('flows').innerHTML=
+  flow('Redes → bio → legacy → GitHub',[[b.views||0,'visitas a tu bio ('+nf.format(fromSocial)+' desde redes)'],[bioOut['/legacy']||0,'pulsan /legacy_ en la bio'],[legacyFromBio,'llegan a legacy desde la bio'],[ghFromBio,'de ellos van al GitHub']])
+ +flow('Legacy → GitHub',[[w.views||0,'visitas a legacy'],[ghWeb,'clics al GitHub desde legacy']])
+ +flow('Correos → legacy y GitHub',[[emWeb,'clics a la web desde correos'],[ghFromMail,'de ahí van al GitHub']])
+ +'<div class="flow"><h3>Correos directos al repositorio</h3><div class="steps">'+step(emGh,'clics al GitHub desde el enlace del correo')+'</div></div>';
 }
 new ResizeObserver(()=>{if(data)renderWeb()}).observe($('wdays'));
 $('more').addEventListener('click',()=>{open=!open;ls.set('legacy-panel-open',open?'1':'0');if(data)renderPress();if(!open)$('prensa').scrollIntoView({block:'start'})});
