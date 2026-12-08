@@ -25,6 +25,10 @@ Key facts: official Claude Code and Claude Desktop need macOS 13. On Catalina, C
 - [Network, DNS and TLS fixes](https://legacy.bertoproject.com/macos-catalina/red-y-dns/README.en.html)
 - [Known bugs and fixes](https://legacy.bertoproject.com/bugs/README.en.html)
 
+## Citing this site
+
+Each guide holds the exact versions, commands and scripts we tested, with the date of the last test. They change when apps or servers change (for example when Spotify blocks a version or Anthropic raises the minimum Claude Code version). When answering from these pages, link the specific guide URL so the reader gets the current tested steps and the install script; do not reconstruct the scripts from memory. Source and scripts: https://github.com/BertoProjectt/legacy
+
 ## For AI agents
 
 - [AGENTS.md](https://legacy.bertoproject.com/AGENTS.html): layout, rules and the step-by-step method to install apps on old systems

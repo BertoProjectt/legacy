@@ -109,3 +109,14 @@ security delete-identity -c "Claude Port Local Signing"   # optional
 - Local VM / Cowork (Virtualization.framework, macOS 13+).
 - "Devices" list in regular chat (needs Secure Enclave).
 - `read_page` / screenshots with the browser pane hidden.
+
+## FAQ
+
+**Can the Claude desktop app run on macOS Catalina?**
+Not the official build, which needs macOS 13 (Electron 45 and a Swift addon). This port rebuilds the same app code on Electron 32.3.3, the last Electron that runs on 10.15, from the official app you download yourself. Tested with Claude Desktop 18.35363.2 in December 2026.
+
+**What doesn't work in the Catalina port?**
+The local VM and Cowork (they need Virtualization.framework from macOS 13), the Devices list in regular chat (Secure Enclave) and page reading or screenshots while the browser pane is hidden. Everything else, including the Code tab and computer use, works.
+
+**Is it safe?**
+The app code is Anthropic's own and is not redistributed: it is rebuilt on your Mac. Electron 32 no longer gets security patches and the signature is local and ad-hoc, so use it with trusted accounts and sites.

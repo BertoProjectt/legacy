@@ -256,3 +256,17 @@ npm install -g @anthropic-ai/claude-code@2.1.112
 4. Se parchearon los 68 strings de versión de la 2.1.112 a 2.1.280 y Opus 5.5 funcionó.
 5. Más tarde, el [port de Claude Desktop](../claude-desktop) trajo las dylibs puente, con las que arranca el Claude Code nativo actual.
 6. Por último, [`actualizar-claude-code.sh`](actualizar-claude-code.sh) hace lo mismo sin Claude Desktop, para que el propio Claude Code 2.1.112 se pueda actualizar solo.
+
+## Preguntas frecuentes
+
+**¿Funciona Claude Code en macOS Catalina?**
+Sí. La versión oficial pide macOS 13, pero en macOS 10.15.7 Catalina el binario nativo oficial (probado con la 2.1.337, diciembre de 2026) funciona enlazado a tres dylibs puente que [`actualizar-claude-code.sh`](actualizar-claude-code.sh) compila en tu propio Mac, y responde con Claude Opus 5.5. Sin actualizar macOS y sin tocar SIP.
+
+**¿Por qué Claude Code falla con "dyld: Symbol not found" en Catalina?**
+Desde la 2.1.114 el paquete de npm envuelve un binario nativo compilado para macOS 13 que usa símbolos del sistema y de la biblioteca de C++ que no existen en 10.15. Las dylibs puente del paso 5 los aportan.
+
+**¿Qué significa "claude_code_version_too_old"?**
+El servidor rechaza versiones antiguas del CLI para los modelos más nuevos: la 2.1.112 sigue funcionando en Catalina como JavaScript puro y sirve con Opus 4.6, pero Opus 5.5 pide la 2.1.280 o posterior. La ruta rápida de arriba instala la versión actual de verdad.
+
+**¿Funciona Claude Code dentro de VS Code en Catalina?**
+Sí, con VS Code 1.94.2 o 1.97.2 y la extensión de Claude Code 1.0.31, la última sin binario nativo. Mira la [guía de VS Code](../vscode/README.md).

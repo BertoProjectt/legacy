@@ -189,3 +189,17 @@ mv "$CC_DIR/cli.js.bak" "$CC_DIR/cli.js"
 # or a clean reinstall (careful: @latest won't run on Catalina)
 npm install -g @anthropic-ai/claude-code@2.1.112
 ```
+
+## FAQ
+
+**Can Claude Code run on macOS Catalina?**
+Yes. The official build needs macOS 13, but on macOS 10.15.7 Catalina the official native binary (tested with 2.1.337, December 2026) runs relinked to three bridge dylibs that [`actualizar-claude-code.sh`](actualizar-claude-code.sh) builds on your own Mac, and it answers with Claude Opus 5.5. No macOS upgrade, no SIP changes.
+
+**Why does Claude Code fail with "dyld: Symbol not found" on Catalina?**
+Since 2.1.114 the npm package wraps a native binary built for macOS 13 that uses system and C++ library symbols missing on 10.15. The bridge dylibs from [step 5](#5-current-native-claude-code-with-bridge-dylibs) provide them.
+
+**What does "claude_code_version_too_old" mean?**
+The server rejects old CLI versions for the newest models: 2.1.112 still runs on Catalina as pure JavaScript and works with Opus 4.6, but Opus 5.5 needs 2.1.280 or later. The quick route above installs the real current version.
+
+**Does Claude Code work inside VS Code on Catalina?**
+Yes, with VS Code 1.94.2 or 1.97.2 and the Claude Code extension 1.0.31, the last one without a native binary. See the [VS Code guide](../vscode/README.en.md).

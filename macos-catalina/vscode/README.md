@@ -171,3 +171,14 @@ La primera vez en una carpeta pregunta "Is this a project you created or one you
 ## Revertir
 
 Instala la versión que quieras con el mismo método y borra `update.mode` de los ajustes. La copia de la versión anterior queda en `~/Downloads/Visual Studio Code 1.146 (backup).app` (no abre en Catalina; se puede borrar).
+
+## Preguntas frecuentes
+
+**¿Cuál es la última versión de VS Code para macOS Catalina?**
+VS Code 1.94.2 (universal) o 1.97.2 (Intel), las dos con sistema mínimo 10.15. Desde la 1.98 más o menos VS Code pide macOS 11 o 12, y las últimas no abren porque falta el framework AVFAudio.
+
+**¿Qué extensión de Claude Code funciona en Catalina?**
+La 1.0.31 de `anthropic.claude-code`, la última sin binario nativo. La 2.x hace que el panel de Claude se cierre con SIGABRT y un error de dyld, porque su binario pide macOS 13.
+
+**¿Cómo evito que VS Code se actualice solo?**
+Pon **Update: Mode** en `none` e instala la extensión desde su archivo `.vsix`, como explica el paso a paso. Si no, VS Code se actualiza a una versión que no abre y el CLI de Claude Code reinstala la extensión 2.x.

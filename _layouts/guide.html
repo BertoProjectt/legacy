@@ -19,6 +19,8 @@
   {%- assign sec_name = nil -%}
 {%- endif -%}
 {%- assign faq = site.data.faq[page.path] -%}
+{%- assign fechas = site.data.fechas[page.path] -%}
+{%- if fechas -%}{%- assign f_mod = fechas.cambiada -%}{%- assign f_pub = fechas.creada -%}{%- else -%}{%- assign f_mod = site.time | date: "%Y-%m-%d" -%}{%- assign f_pub = f_mod -%}{%- endif -%}
 {%- assign es_url = dirurl | absolute_url -%}
 {%- assign en_url = dirurl | append: "README.en.html" | absolute_url -%}
 <html lang="{% if es %}es{% else %}en{% endif %}">
@@ -50,7 +52,9 @@
         "inLanguage": "{% if es %}es{% else %}en{% endif %}",
         "url": "{{ page.url | absolute_url }}",
         "image": "{{ '/assets/og.png' | absolute_url }}",
-        "dateModified": "{{ site.time | date_to_xmlschema }}",
+        "datePublished": "{{ f_pub }}",
+        "dateModified": "{{ f_mod }}",
+        "mainEntityOfPage": "{{ page.url | absolute_url }}",
         "proficiencyLevel": "Expert",
         "about": [{% if section == "mac-antiguo" %}{"@type": "SoftwareApplication", "name": "macOS 10.13 High Sierra"}, {"@type": "SoftwareApplication", "name": "macOS 10.14 Mojave"}, {"@type": "SoftwareApplication", "name": "macOS 10.15 Catalina"}, {"@type": "SoftwareApplication", "name": "macOS 11 Big Sur"}, {"@type": "SoftwareApplication", "name": "macOS 12 Monterey"}{% else %}{"@type": "SoftwareApplication", "name": "macOS 10.15 Catalina", "operatingSystem": "macOS 10.15"}{% endif %}],
         "author": {"@type": "Person", "name": "BertoProject", "url": "https://bertoproject.com"},
@@ -103,7 +107,11 @@
       <a href="{{ sec_url | relative_url }}">{{ sec_name }}</a>
       {%- endif %}
     </nav>
+    {%- assign f_d = f_mod | date: "%-d" -%}{%- assign f_m = f_mod | date: "%-m" | minus: 1 -%}{%- assign f_y = f_mod | date: "%Y" -%}
+    {%- if es -%}{%- assign meses = "enero,febrero,marzo,abril,mayo,junio,julio,agosto,septiembre,octubre,noviembre,diciembre" | split: "," -%}{%- else -%}{%- assign meses = "January,February,March,April,May,June,July,August,September,October,November,December" | split: "," -%}{%- endif %}
     <p class="doc__src">
+      <time datetime="{{ f_mod }}">{% if es %}Actualizado el {{ f_d }} de {{ meses[f_m] }} de {{ f_y }}{% else %}Updated {{ meses[f_m] }} {{ f_d }}, {{ f_y }}{% endif %}</time>
+      <span aria-hidden="true">·</span>
       <a href="https://github.com/BertoProjectt/legacy/blob/main/{{ page.path }}">{% if es %}Ver en GitHub y descargar los scripts{% else %}View on GitHub and download the scripts{% endif %}</a>
     </p>
     {{ content }}

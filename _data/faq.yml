@@ -184,3 +184,67 @@ mac-antiguo/high-sierra/README.en.md:
   a: 'We haven''t tested it. The problem starts with Node.js: 2.1.112 needs Node 18, whose official binaries need 10.15.'
 - q: Do I have to upgrade macOS?
   a: 'No. This site never recommends it: the apps are adapted to the system you have.'
+macos-catalina/claude-code/README.md:
+- q: ¿Funciona Claude Code en macOS Catalina?
+  a: Sí. La versión oficial pide macOS 13, pero en macOS 10.15.7 Catalina el binario nativo oficial (probado con la 2.1.337, diciembre de 2026) funciona enlazado a tres dylibs puente que actualizar-claude-code.sh compila en tu propio Mac, y responde con Claude Opus 5.5. Sin actualizar macOS y sin tocar SIP.
+- q: '¿Por qué Claude Code falla con "dyld: Symbol not found" en Catalina?'
+  a: Desde la 2.1.114 el paquete de npm envuelve un binario nativo compilado para macOS 13 que usa símbolos del sistema y de la biblioteca de C++ que no existen en 10.15. Las dylibs puente del paso 5 los aportan.
+- q: ¿Qué significa "claude_code_version_too_old"?
+  a: 'El servidor rechaza versiones antiguas del CLI para los modelos más nuevos: la 2.1.112 sigue funcionando en Catalina como JavaScript puro y sirve con Opus 4.6, pero Opus 5.5 pide la 2.1.280 o posterior. La ruta rápida de arriba instala la versión actual de verdad.'
+- q: ¿Funciona Claude Code dentro de VS Code en Catalina?
+  a: Sí, con VS Code 1.94.2 o 1.97.2 y la extensión de Claude Code 1.0.31, la última sin binario nativo. Mira la guía de VS Code.
+macos-catalina/claude-code/README.en.md:
+- q: Can Claude Code run on macOS Catalina?
+  a: Yes. The official build needs macOS 13, but on macOS 10.15.7 Catalina the official native binary (tested with 2.1.337, December 2026) runs relinked to three bridge dylibs that actualizar-claude-code.sh builds on your own Mac, and it answers with Claude Opus 5.5. No macOS upgrade, no SIP changes.
+- q: 'Why does Claude Code fail with "dyld: Symbol not found" on Catalina?'
+  a: Since 2.1.114 the npm package wraps a native binary built for macOS 13 that uses system and C++ library symbols missing on 10.15. The bridge dylibs from step 5 provide them.
+- q: What does "claude_code_version_too_old" mean?
+  a: 'The server rejects old CLI versions for the newest models: 2.1.112 still runs on Catalina as pure JavaScript and works with Opus 4.6, but Opus 5.5 needs 2.1.280 or later. The quick route above installs the real current version.'
+- q: Does Claude Code work inside VS Code on Catalina?
+  a: Yes, with VS Code 1.94.2 or 1.97.2 and the Claude Code extension 1.0.31, the last one without a native binary. See the VS Code guide.
+macos-catalina/claude-desktop/README.md:
+- q: ¿Funciona la app de escritorio de Claude en macOS Catalina?
+  a: 'La oficial no: pide macOS 13 (Electron 45 y un complemento en Swift). Este port reconstruye el mismo código de la app sobre Electron 32.3.3, el último Electron que funciona en 10.15, a partir de la app oficial que descargas tú. Probado con Claude Desktop 18.35363.2 en diciembre de 2026.'
+- q: ¿Qué no funciona en el port para Catalina?
+  a: La máquina virtual local y Cowork (necesitan Virtualization.framework de macOS 13), la lista de Dispositivos del chat normal (Secure Enclave) y leer la página o hacer capturas con el panel del navegador oculto. Todo lo demás, incluida la pestaña Code y el uso del ordenador, funciona.
+- q: ¿Es seguro?
+  a: 'El código de la app es el de Anthropic y no se redistribuye: se reconstruye en tu Mac. Electron 32 ya no recibe parches de seguridad y la firma es local (ad-hoc), así que úsala con cuentas y webs de confianza.'
+macos-catalina/claude-desktop/README.en.md:
+- q: Can the Claude desktop app run on macOS Catalina?
+  a: Not the official build, which needs macOS 13 (Electron 45 and a Swift addon). This port rebuilds the same app code on Electron 32.3.3, the last Electron that runs on 10.15, from the official app you download yourself. Tested with Claude Desktop 18.35363.2 in December 2026.
+- q: What doesn't work in the Catalina port?
+  a: The local VM and Cowork (they need Virtualization.framework from macOS 13), the Devices list in regular chat (Secure Enclave) and page reading or screenshots while the browser pane is hidden. Everything else, including the Code tab and computer use, works.
+- q: Is it safe?
+  a: 'The app code is Anthropic''s own and is not redistributed: it is rebuilt on your Mac. Electron 32 no longer gets security patches and the signature is local and ad-hoc, so use it with trusted accounts and sites.'
+macos-catalina/vscode/README.md:
+- q: ¿Cuál es la última versión de VS Code para macOS Catalina?
+  a: VS Code 1.94.2 (universal) o 1.97.2 (Intel), las dos con sistema mínimo 10.15. Desde la 1.98 más o menos VS Code pide macOS 11 o 12, y las últimas no abren porque falta el framework AVFAudio.
+- q: ¿Qué extensión de Claude Code funciona en Catalina?
+  a: La 1.0.31 de anthropic.claude-code, la última sin binario nativo. La 2.x hace que el panel de Claude se cierre con SIGABRT y un error de dyld, porque su binario pide macOS 13.
+- q: ¿Cómo evito que VS Code se actualice solo?
+  a: 'Pon Update: Mode en none e instala la extensión desde su archivo .vsix, como explica el paso a paso. Si no, VS Code se actualiza a una versión que no abre y el CLI de Claude Code reinstala la extensión 2.x.'
+macos-catalina/vscode/README.en.md:
+- q: What is the last VS Code version for macOS Catalina?
+  a: VS Code 1.94.2 (universal) or 1.97.2 (Intel), both with a minimum system of 10.15. From about 1.98 VS Code asks for macOS 11 or 12, and the latest versions fail to open with a missing AVFAudio framework.
+- q: Which Claude Code extension works on Catalina?
+  a: Version 1.0.31 of anthropic.claude-code, the last one without a native binary. Version 2.x crashes the Claude panel with SIGABRT and a dyld error because its binary needs macOS 13.
+- q: How do I stop VS Code from updating itself?
+  a: 'Set Update: Mode to none and install the extension from its .vsix file, as the step-by-step section shows. Otherwise VS Code updates itself into a version that won''t open, and the Claude Code CLI reinstalls extension 2.x.'
+macos-catalina/spotify/README.md:
+- q: ¿Cuál es la última versión de Spotify para macOS Catalina?
+  a: 'Spotify 1.2.37.701. La 1.2.38.720 y posteriores piden macOS 11, y la actual 1.3.11 pide macOS 13. Para otros sistemas: 1.2.20.1218 en High Sierra y Mojave, 1.2.66.447 en Big Sur y 1.2.98.301 en Monterey.'
+- q: ¿Dónde descargo Spotify 1.2.37.701?
+  a: El servidor de Spotify ya da error 403 con las versiones antiguas, pero el Internet Archive guardó una copia del archivo original de la CDN de Spotify. El script la descarga y comprueba la firma de código de Spotify, que demuestra que la app no se ha tocado.
+- q: ¿Funciona con Alexa y Echo?
+  a: Sí. Spotify Connect funciona, así que puedes reproducir en un Echo Dot desde la app del Mac.
+- q: ¿Seguirá funcionando?
+  a: Hoy se instala y arranca. Spotify podría bloquear el inicio de sesión de versiones antiguas en algún momento, y esta guía lo dirá si pasa.
+macos-catalina/spotify/README.en.md:
+- q: What is the last Spotify version for macOS Catalina?
+  a: 'Spotify 1.2.37.701. Version 1.2.38.720 and later need macOS 11, and the current 1.3.11 needs macOS 13. For other systems: 1.2.20.1218 on High Sierra and Mojave, 1.2.66.447 on Big Sur and 1.2.98.301 on Monterey.'
+- q: Where can I download Spotify 1.2.37.701?
+  a: Spotify's own server now returns 403 for old versions, but the Internet Archive kept a copy of the original file from Spotify's CDN. The script downloads it and checks Spotify's code signature, which proves the app is untouched.
+- q: Does it work with Alexa and Echo?
+  a: Yes. Spotify Connect works, so you can play on an Echo Dot from the Mac app.
+- q: Will it keep working?
+  a: It installs and launches today. Spotify may block old versions from signing in at some point, and this guide will note it if that happens.

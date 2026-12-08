@@ -47,6 +47,8 @@ mac-antiguo/                       cross-version reference: last working version
                                    adaptar/ has the prompt that adapts a Catalina guide to another system.
 educaandos/                        Linux (EducaandOS) section, template to be filled in
 CONTRIBUTING.md                   app template and rules
+_tools/                           genfaq.py (FAQ JSON-LD from each page's FAQ section) and genfechas.py
+                                   (page dates from git). Run both after editing guides.
 ```
 
 ## Rules when helping a user install something on an old machine

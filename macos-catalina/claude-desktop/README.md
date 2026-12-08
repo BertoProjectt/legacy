@@ -156,3 +156,14 @@ security delete-identity -c "Claude Port Local Signing"   # opcional
 9. `claude-swift` se reescribió en JS (`shims/claude-swift.js`) con un helper nativo compilado para 10.15 (`compat/cuhelper.m`) para capturas, ventanas y apps.
 10. Red rota tras cada build (`ERR_FAILED`, bloqueos de 20–60 s): se descartó proxy y certificados; la causa era el llavero ligado al *cdhash* de la firma ad-hoc → identidad de firma local estable.
 11. Después: menú de uso en la barra, importación de cookies (node:sqlite, Chrome Safe Storage), permisos `+x` perdidos, el esqueleto gris y las vistas en negro (vigilante general de vistas sin fotogramas).
+
+## Preguntas frecuentes
+
+**¿Funciona la app de escritorio de Claude en macOS Catalina?**
+La oficial no: pide macOS 13 (Electron 45 y un complemento en Swift). Este port reconstruye el mismo código de la app sobre Electron 32.3.3, el último Electron que funciona en 10.15, a partir de la app oficial que descargas tú. Probado con Claude Desktop 18.35363.2 en diciembre de 2026.
+
+**¿Qué no funciona en el port para Catalina?**
+La máquina virtual local y Cowork (necesitan Virtualization.framework de macOS 13), la lista de Dispositivos del chat normal (Secure Enclave) y leer la página o hacer capturas con el panel del navegador oculto. Todo lo demás, incluida la pestaña Code y el uso del ordenador, funciona.
+
+**¿Es seguro?**
+El código de la app es el de Anthropic y no se redistribuye: se reconstruye en tu Mac. Electron 32 ya no recibe parches de seguridad y la firma es local (ad-hoc), así que úsala con cuentas y webs de confianza.

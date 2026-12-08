@@ -170,3 +170,17 @@ rm -rf /Applications/Spotify.app "$HOME/Library/Application Support/Spotify" "$H
 - [Cronología de versiones de Spotify (SpotX-Bash)](https://github.com/SpotX-Official/SpotX-Bash/wiki/Spotify-Desktop-Client-Version-Timeline): "v1.2.37.701 — The last version of Spotify to work with macOS 10.15"
 - [TBZify `examples.txt`](https://github.com/jetfir3/TBZify): lista de URLs oficiales `upgrade.scdn.co`
 - [Comunidad de Spotify: Catalina 10.15.7](https://community.spotify.com/t5/Desktop-Mac/Cant-download-Spotify-on-Mac-OS-10-15-7/td-p/6993828)
+
+## Preguntas frecuentes
+
+**¿Cuál es la última versión de Spotify para macOS Catalina?**
+Spotify 1.2.37.701. La 1.2.38.720 y posteriores piden macOS 11, y la actual 1.3.11 pide macOS 13. Para otros sistemas: 1.2.20.1218 en High Sierra y Mojave, 1.2.66.447 en Big Sur y 1.2.98.301 en Monterey.
+
+**¿Dónde descargo Spotify 1.2.37.701?**
+El servidor de Spotify ya da error 403 con las versiones antiguas, pero el Internet Archive guardó una copia del archivo original de la CDN de Spotify. El [script](instalar-spotify-catalina.sh) la descarga y comprueba la firma de código de Spotify, que demuestra que la app no se ha tocado.
+
+**¿Funciona con Alexa y Echo?**
+Sí. Spotify Connect funciona, así que puedes reproducir en un Echo Dot desde la app del Mac.
+
+**¿Seguirá funcionando?**
+Hoy se instala y arranca. Spotify podría bloquear el inicio de sesión de versiones antiguas en algún momento, y esta guía lo dirá si pasa.

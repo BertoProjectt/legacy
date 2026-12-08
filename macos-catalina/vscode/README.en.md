@@ -118,3 +118,14 @@ ln -sf "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/code" ~/
 | `Unable to find application named 'Visual Studio Code'` / `LSOpenURLsWithRole() failed with error -10825` | LaunchServices hasn't registered the copied app | Launch the binary: `"/Applications/Visual Studio Code.app/Contents/MacOS/Electron" ~/project &` (or `…/MacOS/Code`), or `lsregister -f` |
 | Claude panel: `SIGABRT` + `dyld` | Extension 2.x | Extension 1.0.31 + step 4 |
 | Extension missing after switching VS Code version | Empty extensions profile | Reinstall the `.vsix` with VS Code closed (`osascript -e 'quit app "Code"'`) |
+
+## FAQ
+
+**What is the last VS Code version for macOS Catalina?**
+VS Code 1.94.2 (universal) or 1.97.2 (Intel), both with a minimum system of 10.15. From about 1.98 VS Code asks for macOS 11 or 12, and the latest versions fail to open with a missing AVFAudio framework.
+
+**Which Claude Code extension works on Catalina?**
+Version 1.0.31 of `anthropic.claude-code`, the last one without a native binary. Version 2.x crashes the Claude panel with SIGABRT and a dyld error because its binary needs macOS 13.
+
+**How do I stop VS Code from updating itself?**
+Set **Update: Mode** to `none` and install the extension from its `.vsix` file, as the step-by-step section shows. Otherwise VS Code updates itself into a version that won't open, and the Claude Code CLI reinstalls extension 2.x.
