@@ -297,11 +297,6 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
    <div><h3>Clics en cada enlace de bertoproject.com</h3><ol class="rank" id="bout"></ol></div>
   </div>
  </section>
- <section class="web" id="cruce">
-  <h2>Entre bertoproject.com y legacy</h2>
-  <p class="lede">Cada tarjeta sigue a la gente paso a paso, en el orden en que pasan.</p>
-  <div class="flows" id="flows"></div>
- </section>
  </div>
 </div>
 <footer>
@@ -352,7 +347,7 @@ function snapAgo(snaps,field,hours){
  return pick?pick[field]:null;
 }
 
-let data=null, filter='all', open=ls.get('legacy-panel-open')==='1';
+let data=null, filter='all', open=false;
 
 function render(j){
  data=j;const cur=j.current||{};const raw=cur.raw||{};const snaps=j.snapshots||[];
@@ -386,7 +381,7 @@ function render(j){
  drawHist();
  renderPress();
  renderWeb();
- renderFlows();
+
 }
 
 function renderPress(){
@@ -496,23 +491,6 @@ function links(names,outs,extra){const m=new Map(names.map(n=>[n,{n:0,last:null,
  for(const o of outs||[]){const k=outName(o.to);const x=m.get(k)||{n:0,last:null,parts:[]};x.n+=o.n;if(o.last&&(!x.last||o.last>x.last))x.last=o.last;if(extra)x.parts.push(extra(o));m.set(k,x)}
  return [...m].sort((a,b)=>b[1].n-a[1].n).map(([k,x])=>[k,x.n,x.n?(x.parts.length?x.parts.join(' · ')+' · ':'')+'último '+ago(x.last):'sin clics todavía'])}
 
-function renderFlows(){
- const w=data.web||{},b=data.bio||{};
- const ghOf=src=>((w.outBySrc||{})[src]||{}).github||0;
- const bioOut=Object.fromEntries((b.outs||[]).map(o=>[o.to,o.n]));
- const wsrc=Object.fromEntries(w.sources||[]),bsrc=Object.fromEntries(b.sources||[]);
- const legacyFromBio=(wsrc['ref:bio']||0)+(wsrc['host:bertoproject.com']||0);
- const ghFromBio=ghOf('ref:bio')+ghOf('host:bertoproject.com');
- const toBio=((w.outs||[]).find(o=>o.to==='bertoproject.com')||{}).n||0;
- const bioFromLegacy=bsrc['host:legacy.bertoproject.com']||0;
- const pct=(a,b)=>b&&a<=b?Math.round(a/b*100)+' %':'';
- const arr=(a,b)=>'<div class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'+pct(a,b)+'</div>';
- const step=(n,l)=>'<div class="step"><b class="num">'+nf.format(n)+'</b><span>'+l+'</span></div>';
- const flow=(t,st)=>'<div class="flow"><h3>'+t+'</h3><div class="steps">'+st.map((x,i)=>(i?arr(x[0],st[i-1][0]):'')+step(x[0],x[1])).join('')+'</div></div>';
- $('flows').innerHTML=
-  flow('De bertoproject.com a legacy',[[bioOut['/legacy']||0,'pulsan el botón /legacy_ en bertoproject.com'],[legacyFromBio,'llegan a la web de legacy'],[ghFromBio,'de ellos, abren el GitHub']])
- +flow('De legacy a bertoproject.com',[[toBio,'pulsan el enlace a BertoProject en legacy'],[bioFromLegacy,'llegan a bertoproject.com']]);
-}
 // pestañas Legacy | BertoProject
 const TAB='legacy-panel-tab';
 function showTab(t,focus){if(t!=='bio')t='legacy';
@@ -524,7 +502,7 @@ $('switch').addEventListener('click',e=>{const b=e.target.closest('button');if(b
 $('switch').addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();showTab(ls.get(TAB)==='bio'?'legacy':'bio',true)}});
 showTab(ls.get(TAB));
 {const r=new ResizeObserver(()=>{if(data)renderWeb()});r.observe($('wdays'));r.observe($('bdays'))}
-$('more').addEventListener('click',()=>{open=!open;ls.set('legacy-panel-open',open?'1':'0');if(data)renderPress();if(!open)$('prensa').scrollIntoView({block:'start'})});
+$('more').addEventListener('click',()=>{open=!open;if(data)renderPress();if(!open)$('prensa').scrollIntoView({block:'start'})});
 
 function setStat(kind,text){$('stat').innerHTML='<span class="dot '+kind+'"></span>';$('stat').append(text)}
 
