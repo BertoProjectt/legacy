@@ -67,6 +67,7 @@ find the latest version that works, check its signature, block updates and docum
 | **VS Code** + Claude Code extension | VS Code **1.94.2** / 1.97.2 (Intel) + extension **1.0.31** | [vscode](macos-catalina/vscode/README.en.md) |
 | **Spotify** | **1.2.37.701** (last version for 10.15) + new icon + updates blocked; Alexa via Spotify Connect | [spotify](macos-catalina/spotify/README.en.md) |
 | **ffmpeg** | MacPorts `ffmpeg 9.0.2` (Homebrew is gone, static builds need macOS 12) | [ffmpeg](macos-catalina/ffmpeg/README.en.md) |
+| **Codex CLI** (OpenAI) | `npm install -g @openai/codex` (0.175.0, no patch needed) | [codex](macos-catalina/codex/README.en.md) |
 | Offline **subtitles** (`.srt`) | Vosk (Whisper won't install) | [subtitulos-vosk](macos-catalina/subtitulos-vosk/README.en.md) |
 | **Python** or **Homebrew** on an old Mac | Homebrew doesn't support Catalina: Python 3.12 with `uv` and packages with MacPorts (tested) | [python-homebrew](mac-antiguo/python-homebrew/README.en.md) |
 | **graphify** (fewer tokens for Claude Code) + modern **Python** | graphify 0.9.127 on `uv` + Python 3.12, automatic in every project | [uv-python-graphify](macos-catalina/uv-python-graphify/README.en.md) |
@@ -105,7 +106,7 @@ If you searched for one of these, you're in the right place:
 ```
 mac-antiguo/               # what runs on each old macOS (10.13 to 12): ia/ claude/ claude-code/ claude-desktop/ navegadores/ vscode/ spotify/ python-homebrew/
 macos-catalina/            # one folder per app, README.md (ES) + README.en.md (EN) + scripts
-  claude-code/  claude-desktop/  vscode/  spotify/  ffmpeg/  subtitulos-vosk/
+  claude-code/  claude-desktop/  vscode/  spotify/  ffmpeg/  codex/  subtitulos-vosk/
   uv-python-graphify/  control-desde-movil/  skills-claude-code/  displaylink/
   echo-dot-alexa/  iconos-apps/  gather/  red-y-dns/  phonebox/
 educaandos/                 # Linux (EducaandOS, school computers) — small, in progress

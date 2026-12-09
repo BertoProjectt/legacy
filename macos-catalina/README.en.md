@@ -17,6 +17,7 @@ Guides tested on a **late-2013 MacBook Pro** (MacBookPro11,1: dual-core Intel Co
 | **VS Code** + Claude Code extension | ✅ | VS Code 1.94.2 / 1.97.2 Intel + extension 1.0.31 | [vscode](vscode/README.en.md) |
 | **Spotify** | ✅ | 1.2.37.701 + new icon | [spotify](spotify/README.en.md) |
 | **ffmpeg** | ✅ | 9.0.2 via MacPorts | [ffmpeg](ffmpeg/README.en.md) |
+| **Codex CLI** (OpenAI) | ✅ | codex-cli 0.175.0 with npm | [codex](codex/README.en.md) |
 | **Automatic subtitles** | ✅ | Vosk (no Whisper) | [subtitulos-vosk](subtitulos-vosk/README.en.md) |
 | **graphify + uv + Python 3.12** | ✅ | uv 0.13.10 · graphify 0.9.127 | [uv-python-graphify](uv-python-graphify/README.en.md) |
 | **Claude Code skills** | ✅ | 53 global skills | [skills-claude-code](skills-claude-code/README.en.md) |

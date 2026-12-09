@@ -1,0 +1,57 @@
+# Codex CLI (OpenAI) on macOS 10.15 Catalina
+
+🇪🇸 [Versión en español](README.md)
+
+> **Status: ✅ works** with `npm install -g @openai/codex` (codex-cli 0.175.0). The native Intel binary requires macOS 10.12, so no patch or bridge dylib is needed.
+
+| Fact sheet | |
+|---|---|
+| Status | ✅ Works (starts, `--help` and `codex exec --help`); signing in is up to the user |
+| Difficulty | Easy |
+| Source | Official OpenAI binary, downloaded by npm (`@openai/codex-darwin-x64`) |
+| Security | Low. Update with `npm install -g @openai/codex@latest`. The session is stored in `~/.codex` |
+| Working version | `codex-cli 0.175.0` |
+| Tested on | MacBook Pro 2013 · macOS 10.15.7 · Node 22 (nvm) · December 2026 |
+
+## Install
+
+```bash
+npm install -g @openai/codex
+codex --version      # codex-cli 0.175.0
+```
+
+Or use the script: [instalar-codex-catalina.sh](instalar-codex-catalina.sh).
+
+Check binary compatibility (`minos` = minimum macOS):
+
+```bash
+otool -l "$(npm root -g)"/@openai/codex/node_modules/@openai/codex-darwin-x64/vendor/x86_64-apple-darwin/bin/codex | grep -A2 LC_VERSION_MIN
+# version 10.12
+```
+
+## Sign in
+
+You do it yourself (ChatGPT account or API key); never paste keys into scripts:
+
+```bash
+codex login
+codex login status
+```
+
+## Problems
+
+| Problem | Fix |
+|---|---|
+| `codex: command not found` | Open a new terminal or load nvm; the binary lives in `$(npm bin -g)` |
+| `Not logged in` | Run `codex login` |
+
+## Revert
+
+```bash
+npm uninstall -g @openai/codex
+rm -rf ~/.codex   # also deletes the session and config
+```
+
+## History
+
+- December 2026: `codex-cli 0.175.0` installed with no errors on Catalina. Untested: real usage after signing in.
