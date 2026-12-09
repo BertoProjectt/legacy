@@ -54,4 +54,4 @@ rm -rf ~/.codex   # borra también la sesión y la configuración
 
 ## Historia
 
-- Diciembre de 2026: instalado `codex-cli 0.175.0` sin errores en Catalina. Pendiente de probar: uso real tras iniciar sesión.
+- Diciembre de 2026: instalado `codex-cli 0.175.0` sin errores en Catalina. Probado: `codex login` (ChatGPT) y `codex exec` responden bien.
