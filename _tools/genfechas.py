@@ -5,7 +5,7 @@ import subprocess, yaml
 files = subprocess.run(["git", "ls-files", "*.md", "*.html"], capture_output=True, text=True).stdout.split()
 out = {}
 for f in files:
-    log = subprocess.run(["git", "log", "--follow", "--format=%cs", "--", f], capture_output=True, text=True).stdout.split()
+    log = subprocess.run(["git", "log", "--follow", "--format=%cd", "--date=short", "--", f], capture_output=True, text=True).stdout.split()
     if log:
         out[f] = {"creada": log[-1], "cambiada": log[0]}
 with open("_data/fechas.yml", "w") as fh:
