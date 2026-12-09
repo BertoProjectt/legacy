@@ -109,13 +109,23 @@ macos-catalina/            # one folder per app, README.md (ES) + README.en.md (
   uv-python-graphify/  control-desde-movil/  skills-claude-code/  displaylink/
   echo-dot-alexa/  iconos-apps/  gather/  red-y-dns/  phonebox/
 educaandos/                 # Linux (EducaandOS, school computers) — small, in progress
-AGENTS.md / CLAUDE.md      # instructions for AI coding agents working on this repo
+AGENTS.md                  # universal instructions for any AI agent
+AGENTS.override.md         # the same, adapted to Codex (Codex reads it instead of AGENTS.md)
+CLAUDE.md / GEMINI.md      # Claude Code and Gemini CLI entry points, they send the agent to AGENTS.md
 CONTRIBUTING.md            # how to add a system or an app (with template)
 ```
 
 ## For AI agents
 
-Using Claude Code, Codex, Cursor or another agent to install something on an old machine? Point it at [AGENTS.md](AGENTS.md): it explains the layout, the rules (never upgrade the OS, never bypass security controls) and the step-by-step method.
+Using an AI agent to install something on an old machine? Clone this repo and the agent finds its instructions on its own: the layout, the rules (never upgrade the OS, never bypass security controls) and the step-by-step method.
+
+| Your agent | Reads |
+|---|---|
+| Codex (OpenAI) | [AGENTS.override.md](AGENTS.override.md): the Codex version, with how to handle its permission prompts and `sudo` |
+| Claude Code | [CLAUDE.md](CLAUDE.md) → [AGENTS.md](AGENTS.md) |
+| Gemini CLI | [GEMINI.md](GEMINI.md) → [AGENTS.md](AGENTS.md) |
+| GitHub Copilot, Cursor, Jules, Aider, Windsurf and other [agents.md](https://agents.md) agents | [AGENTS.md](AGENTS.md), the universal version |
+| ChatGPT, Gemini or Claude in the browser (no terminal) | Paste the link to [AGENTS.md](AGENTS.md): it tells the assistant to guide you one command at a time |
 
 **Not on Catalina?** The method is the same for other old systems: older macOS versions (Mojave, High Sierra…), old Linux distributions, Windows 7/8 or school computers. Give your AI agent this repo plus your system version and the exact error, and it can apply the same steps (check what the app needs, find the last compatible version, verify the signature, block updates, bridge or rebuild). If it works, add your guide.
 

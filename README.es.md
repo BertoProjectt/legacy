@@ -105,13 +105,23 @@ macos-catalina/            # una carpeta por app: README.md (ES) + README.en.md 
   uv-python-graphify/  control-desde-movil/  skills-claude-code/  displaylink/
   echo-dot-alexa/  iconos-apps/  gather/  red-y-dns/  phonebox/
 educaandos/                 # Linux (EducaandOS, ordenadores de instituto) — pequeña, en preparación
-AGENTS.md / CLAUDE.md      # instrucciones para agentes de IA que trabajen con el repo
+AGENTS.md                  # instrucciones universales para cualquier agente de IA
+AGENTS.override.md         # las mismas, adaptadas a Codex (Codex lo lee en vez de AGENTS.md)
+CLAUDE.md / GEMINI.md      # entrada para Claude Code y Gemini CLI, mandan al agente a AGENTS.md
 CONTRIBUTING.md            # cómo añadir un sistema o una app (con plantilla)
 ```
 
 ## Para agentes de IA
 
-¿Usas Claude Code, Codex, Cursor u otro agente para instalar algo en un equipo antiguo? Dale [AGENTS.md](AGENTS.md): explica la estructura, las reglas (no actualizar el sistema, no saltarse controles de seguridad) y el método paso a paso.
+¿Usas un agente de IA para instalar algo en un equipo antiguo? Clona este repo y el agente encuentra solo sus instrucciones: la estructura, las reglas (no actualizar el sistema, no saltarse controles de seguridad) y el método paso a paso.
+
+| Tu agente | Lee |
+|---|---|
+| Codex (OpenAI) | [AGENTS.override.md](AGENTS.override.md): la versión para Codex, con cómo llevar sus avisos de permisos y `sudo` |
+| Claude Code | [CLAUDE.md](CLAUDE.md) → [AGENTS.md](AGENTS.md) |
+| Gemini CLI | [GEMINI.md](GEMINI.md) → [AGENTS.md](AGENTS.md) |
+| GitHub Copilot, Cursor, Jules, Aider, Windsurf y otros agentes compatibles con [agents.md](https://agents.md) | [AGENTS.md](AGENTS.md), la versión universal |
+| ChatGPT, Gemini o Claude en el navegador (sin terminal) | Pégale el enlace de [AGENTS.md](AGENTS.md): le pide que te guíe comando a comando |
 
 **¿No usas Catalina?** El método vale para otros sistemas antiguos: versiones viejas de macOS (Mojave, High Sierra…), distribuciones Linux antiguas, Windows 7/8 u ordenadores de instituto. Dale a tu agente de IA este repo, tu versión del sistema y el error exacto, y podrá aplicar los mismos pasos (mirar qué pide la app, buscar la última versión compatible, verificar la firma, bloquear actualizaciones, puentear o reconstruir). Si te funciona, añade tu guía.
 

@@ -486,11 +486,13 @@ defaults:
   - scope:
       path: "AGENTS.md"
     values:
-      title: "AGENTS.md: instructions for AI agents"
-      description: "Instructions for AI coding agents (Claude Code, Codex, Cursor) that install modern apps on old systems: layout, rules and the five-step method."
+      title: "AGENTS.md: instructions for any AI agent"
+      description: "Universal instructions for any AI agent (Codex, Claude Code, Gemini CLI, Copilot, Cursor or a chat assistant) that installs modern apps on old systems: rules and method."
 
 exclude:
   - CLAUDE.md
+  - GEMINI.md
+  - AGENTS.override.md
   - README.md
   - README.es.md
   - CONTRIBUTING.md

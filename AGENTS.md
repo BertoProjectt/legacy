@@ -1,20 +1,46 @@
-# AGENTS.md — instructions for AI agents (Claude Code, Codex, Cursor, Copilot…)
+# AGENTS.md — instructions for any AI agent
 
 This repository documents how to run **modern apps on old operating systems without upgrading them**: currently **macOS 10.15 Catalina** on an Intel Mac (2013, no T2/Secure Enclave), and soon **EducaandOS** (Linux for schools). Every guide is written from a real, tested installation and includes every command and script used.
 
+This is the **universal** instruction file: it is written for whatever AI agent or assistant the user has. Most coding agents read `AGENTS.md` on their own; the others get it from the file listed below.
+
+| Agent | What it reads in this repo |
+|---|---|
+| Codex (OpenAI) | [`AGENTS.override.md`](https://github.com/BertoProjectt/legacy/blob/main/AGENTS.override.md), the Codex version of this file (Codex reads it in place of `AGENTS.md`) |
+| Claude Code | [`CLAUDE.md`](https://github.com/BertoProjectt/legacy/blob/main/CLAUDE.md), which sends it here |
+| Gemini CLI | [`GEMINI.md`](https://github.com/BertoProjectt/legacy/blob/main/GEMINI.md), which imports this file |
+| GitHub Copilot, Cursor, Jules, Aider, Windsurf, Zed and other agents that support [agents.md](https://agents.md) | This file |
+| Chat assistants without a terminal (ChatGPT, Gemini or Claude on the web, Copilot chat…) | This file, if the user pastes it or its link: follow "If you cannot run commands" below |
+
 > **Other systems.** The method is not Catalina-specific. If the user is on another old OS (older macOS, old Linux, Windows 7/8, school machines), apply the same steps from `macos-catalina/README.en.md` ("Recurring techniques") to their system, adapting the tools (e.g. `ldd`/`objdump` and glibc versions on Linux, `dumpbin` and the Windows API level on Windows). Document the result as a new `<system>/<app>/` folder.
 
-> Respond to the user in their language. The docs are in Spanish (`README.md` in each app folder) with an English copy (`README.en.md`). The root `README.md` is English and `README.es.md` is Spanish.
+> Respond to the user in their language. The docs are in Spanish (`README.md` in each app folder) with an English copy (`README.en.md`). The root `README.md` is English and `README.es.md` is Spanish. The same guides are published at https://legacy.bertoproject.com (link the page you used, so the user gets the current tested steps).
 
-## Start here (bootstrap: Claude Code first)
+## Start here
 
-The intended flow for a user on an old Mac is:
+1. **Check the system** before anything else: `sw_vers` and `uname -m` on macOS (Linux: `/etc/os-release`, `ldd --version`; Windows: `winver`). Tell the user in one line what you found.
+2. **Find the guide** for the app they want: `macos-catalina/<app>/README.en.md` if they are on Catalina, otherwise the matching page in `mac-antiguo/` and the section "When the user's system is not Catalina" below.
+3. **Explain each step in one line before you run it** (most users of this repo are not technical), then follow the guide and the rules below.
+
+## If the user wants Claude Code on an old Mac
+
+The tested flow on macOS 10.15:
 
 1. They install a Claude Code that runs on their system. On macOS 10.15 that is `@anthropic-ai/claude-code@2.1.112` (pure JS). It works with older models such as `claude-opus-4-6`; the server rejects newer models below 2.1.280 (`claude_code_version_too_old`).
-2. **You (the agent) upgrade yourself**: read [`macos-catalina/claude-code/actualizar-claude-code.sh`](macos-catalina/claude-code/actualizar-claude-code.sh), explain in one line what it does, and run it. It builds the bridge dylibs from `macos-catalina/claude-desktop/compat/`, downloads the official native binary from npm (`@anthropic-ai/claude-code-darwin-x64`), relinks it with `install_name_tool`, signs it ad-hoc and installs `~/.local/bin/claude`. Then check `~/.local/bin/claude --version` and tell the user to open a new terminal and run `claude --model claude-opus-5-5`. If it fails, fall back to the version patch described in `macos-catalina/claude-code/README.en.md` (plan B).
+2. **Upgrade it to the current native binary**: read [`macos-catalina/claude-code/actualizar-claude-code.sh`](macos-catalina/claude-code/actualizar-claude-code.sh), explain in one line what it does, and run it. It builds the bridge dylibs from `macos-catalina/claude-desktop/compat/`, downloads the official native binary from npm (`@anthropic-ai/claude-code-darwin-x64`), relinks it with `install_name_tool`, signs it ad-hoc and installs `~/.local/bin/claude`. Then check `~/.local/bin/claude --version` and tell the user to open a new terminal and run `claude --model claude-opus-5-5`. If it fails, fall back to the version patch described in `macos-catalina/claude-code/README.en.md` (plan B). If you are Claude Code yourself, this is you upgrading yourself.
 3. Then install whatever the user asks for, following the rules below and the matching guide.
 
 Never run `claude update` or the official `install.sh` on Catalina: they fetch a binary that is not relinked and crashes with `dyld: Symbol not found`.
+
+## If you cannot run commands (chat assistants)
+
+If you are a chat assistant without access to the user's terminal, you can still follow this method: the user runs the commands and you read the results.
+
+1. Open or ask for the matching guide on https://legacy.bertoproject.com (or in this repo) and use its exact commands and scripts. Do not rewrite the scripts from memory: link the guide and its script.
+2. Give **one command at a time**, say in one line what it does, and ask the user to paste the output before the next step. Start with `sw_vers` and `uname -m`.
+3. Tell the user where to type it (Terminal on macOS) and what success looks like.
+4. Never ask the user to paste passwords, API keys, tokens or login files. When a command needs `sudo`, tell them they will type their password in their own Terminal, and that it is not shown on screen.
+5. If the output shows an error, quote the exact error, look for it in the guide's problems table, and only then suggest the next step.
 
 ## When the user's system is not Catalina (adapt, don't copy)
 
@@ -46,6 +72,8 @@ mac-antiguo/                       cross-version reference: last working version
                                    (regenerate with `python3 _tools/genfaq.py`).
                                    adaptar/ has the prompt that adapts a Catalina guide to another system.
 educaandos/                        Linux (EducaandOS) section, template to be filled in
+AGENTS.md                         universal agent instructions (this file); AGENTS.override.md is the
+                                   Codex version, CLAUDE.md (Claude Code) and GEMINI.md (Gemini CLI) point here
 CONTRIBUTING.md                   app template and rules
 _tools/                           genfaq.py (FAQ JSON-LD from each page's FAQ section) and genfechas.py
                                    (page dates from git). Run both after editing guides.
@@ -68,4 +96,5 @@ _tools/                           genfaq.py (FAQ JSON-LD from each page's FAQ se
 - Document **everything**: failed attempts, exact error messages (they are what people search for), versions, URLs, and the exact commands. Do not invent results; mark untested steps as untested.
 - **No personal data**: replace usernames, hostnames, emails and device names with `$HOME`, `TU_USUARIO`, `Mi MacBook`, etc.
 - Scripts must use generic paths (`$HOME`, `mktemp -d`), stop on errors (`set -euo pipefail`) and verify signatures/checksums where possible. Check syntax with `bash -n` / `python3 -m py_compile`.
+- Agent instruction files: `AGENTS.md` (universal), `AGENTS.override.md` (Codex), `CLAUDE.md` (Claude Code) and `GEMINI.md` (Gemini CLI). When you change a rule here, make the same change in `AGENTS.override.md` (Codex reads only that one) and in the summary in `CLAUDE.md`. Keep `AGENTS.override.md` under 32 KiB, Codex's default limit.
 - Commit messages in Spanish, imperative, describing the change.

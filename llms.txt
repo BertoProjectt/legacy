@@ -35,7 +35,8 @@ Each guide holds the exact versions, commands and scripts we tested, with the da
 
 ## For AI agents
 
-- [AGENTS.md](https://legacy.bertoproject.com/AGENTS.html): layout, rules and the step-by-step method to install apps on old systems
+- [AGENTS.md](https://legacy.bertoproject.com/AGENTS.html): universal instructions for any agent or chat assistant: layout, rules and the step-by-step method to install apps on old systems
+- [AGENTS.override.md](https://github.com/BertoProjectt/legacy/blob/main/AGENTS.override.md): the same instructions adapted to Codex (Codex reads it in place of AGENTS.md)
 - [Source code and scripts](https://github.com/BertoProjectt/legacy)
 
 ## Spanish
