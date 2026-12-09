@@ -170,6 +170,7 @@ h3{font-size:17px;margin:0 0 10px;letter-spacing:-.01em}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;margin:0 0 20px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
 .kpis div{padding:16px 18px;background:var(--surface);min-width:0}
 .kpis dt{font-size:13px;color:var(--muted)}.kpis dd{margin:2px 0 0;font-size:30px;line-height:1.15;overflow-wrap:anywhere;font-weight:700;letter-spacing:-.02em}
+.kpis dd small.up{color:var(--ok);font-weight:700}
 .kpis dd small{font-size:14px;font-weight:500;color:var(--muted);margin-left:4px;letter-spacing:0}
 .days{height:110px;margin:0 0 32px}.days svg{width:100%;height:100%;display:block;overflow:visible}
 .days rect{fill:light-dark(#0a66c2,#8ec5ff)}.days rect.z{fill:var(--line)}.days text{font-size:11px;fill:var(--muted)}
@@ -310,6 +311,13 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
    <div><h3>De dónde llegan a legacy</h3><ol class="rank" id="wsrc" data-sk><li><span><i class="sk" style="width:46%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:34%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:52%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:28%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li></ol></div>
    <div><h3>Clics en cada enlace de legacy</h3><ol class="rank" id="wout" data-sk><li><span><i class="sk" style="width:46%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:34%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:52%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:28%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li></ol></div>
   </div>
+ </section>
+
+ <section class="web" id="repo">
+  <h2>Visitas al repo</h2>
+  <p class="lede">github.com/BertoProjectt/legacy, día a día.</p>
+  <dl class="kpis" id="gkpi" data-sk><div><dt><i class="sk" style="width:50%;height:12px"></i></dt><dd><i class="sk" style="width:40%;height:30px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:50%;height:12px"></i></dt><dd><i class="sk" style="width:40%;height:30px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:50%;height:12px"></i></dt><dd><i class="sk" style="width:40%;height:30px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:50%;height:12px"></i></dt><dd><i class="sk" style="width:40%;height:30px;margin-top:6px"></i></dd></div></dl>
+  <div class="days"><svg id="gdays" role="img" aria-label="Visitas por día al repo de GitHub"></svg></div>
  </section>
 
  <section class="links" id="enlaces">
@@ -586,11 +594,11 @@ function splitCta(outs){const r=[];for(const o of outs||[]){if(o.to!=='github'){
  r.push(base,...Object.values(cta))}return r}
 function rank(el,rows,empty){const max=Math.max(1,...rows.map(r=>r[1]));
  el.innerHTML=rows.length?rows.map(([l,n,sub])=>'<li><span>'+esc(l)+'</span><b class="num">'+nf.format(n)+'</b><span class="bar"><i style="width:'+(n/max*100).toFixed(1)+'%"></i></span>'+(sub?'<small>'+esc(sub)+'</small>':'')+'</li>').join(''):'<li class="none">'+esc(empty)+'</li>'}
-function dayBars(svg,days0){const W=svg.clientWidth||800,H=110,n=30,gap=3,bw=(W-gap*(n-1))/n;const days=[];
+function dayBars(svg,days0,unit){const W=svg.clientWidth||800,H=110,n=30,gap=3,bw=(W-gap*(n-1))/n;const days=[];
  for(let i=n-1;i>=0;i--){const d=new Date(Date.now()-i*864e5).toISOString().slice(0,10);days.push([d,(days0||{})[d]||0])}
  const mx=Math.max(1,...days.map(d=>d[1]));
  svg.setAttribute('viewBox','0 0 '+W+' '+H);
- svg.innerHTML=days.map(([d,v],i)=>{const h=v?Math.max(3,(v/mx)*(H-22)):2;return '<rect'+(v?'':' class="z"')+' x="'+(i*(bw+gap)).toFixed(1)+'" y="'+(H-16-h).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+h.toFixed(1)+'" rx="2"><title>'+new Date(d).toLocaleDateString('es-ES',{day:'numeric',month:'short'})+': '+v+' visitas</title></rect>'}).join('')
+ svg.innerHTML=days.map(([d,v],i)=>{const h=v?Math.max(3,(v/mx)*(H-22)):2;return '<rect'+(v?'':' class="z"')+' x="'+(i*(bw+gap)).toFixed(1)+'" y="'+(H-16-h).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+h.toFixed(1)+'" rx="2"><title>'+new Date(d).toLocaleDateString('es-ES',{day:'numeric',month:'short'})+': '+v+' '+(unit||'visitas')+'</title></rect>'}).join('')
   +'<text x="0" y="'+H+'">hace 30 días</text><text x="'+W+'" y="'+H+'" text-anchor="end">hoy</text>'}
 const kpis=(el,rows)=>{el.innerHTML=rows.map(([a,b])=>'<div><dt>'+a+'</dt><dd class="num">'+b+'</dd></div>').join('')};
 function renderWeb(){
@@ -603,6 +611,7 @@ function renderWeb(){
   rank($('wsrc'),(w.sources||[]).filter(s=>s[0]!=='ref:test').map(([k,v])=>[srcName(k,codes),v]),'Todavía no hay visitas.');
   rank($('wout'),links(['★ Botón Estrella','Botón Seguir novedades','GitHub del proyecto','BertoProject','TikTok','Instagram','YouTube','Órbita Webs'],splitCta(w.outs),o=>o.cta?Object.entries(o.place).map(([k,v])=>'en '+(placeName[k]||k)+' '+v).join(', '):'inglés '+o.en+' · español '+o.es+' · '+Object.entries(o.place).map(([k,v])=>(placeName[k]||k)+' '+v).join(', ')),'');
  }
+ renderRepo();
  const b=data.bio;
  if(b){const clicks=(b.outs||[]).reduce((a,o)=>a+o.n,0);
   $('v-bviews').textContent=nf.format(b.views);
@@ -613,6 +622,22 @@ function renderWeb(){
   rank($('bsrc'),(b.sources||[]).map(([k,v])=>[srcName(k,codes),v]),'Todavía no hay visitas.');
   rank($('bout'),links(['TikTok','Instagram','YouTube','Órbita Webs','/legacy_'],b.outs),'');
  }
+}
+// visitas reales del repo (GitHub › Insights › Traffic), guardadas día a día en el servidor
+function repoTotals(j){const g=j.ghDays||[];let v=0,c=0;for(const d of g){if(d.kind==='views')v+=d.count;else c+=d.count}return {v,c}}
+function renderRepo(){
+ const g=data.ghDays||[];if(!g.length)return;
+ const views=g.filter(d=>d.kind==='views'),days={};for(const d of views)days[d.day]=d.count;
+ const {v,c}=repoTotals(data);const wk=new Date(Date.now()-7*864e5).toISOString().slice(0,10);
+ const v7=views.filter(d=>d.day>wk).reduce((a,d)=>a+d.count,0);
+ const tv=(data.traffic||{}).views||{};
+ const up=(n,b)=>base&&b!=null&&n-b>0?'<small class="up" title="Desde tu última visita">'+esc(sign(n-b))+'</small>':'';
+ const from=new Date(views[0].day).toLocaleDateString('es-ES',{day:'numeric',month:'short'});
+ kpis($('gkpi'),[['<span title="Desde el '+esc(from)+'">Visitas totales</span>',nf.format(v)+up(v,base&&base.ghv)],
+  ['Visitantes únicos',tv.uniques==null?'–':nf.format(tv.uniques)+'<small>14 días</small>'],
+  ['Últimos 7 días',nf.format(v7)],
+  ['Clones',nf.format(c)+up(c,base&&base.ghc)]]);
+ dayBars($('gdays'),days);
 }
 // todos los enlaces de una web, también los que van a 0; lo que no esté en la lista se añade al final
 function links(names,outs,extra){const m=new Map(names.map(n=>[n,{n:0,last:null,parts:[]}]));
@@ -629,7 +654,7 @@ function showTab(t,focus){if(t!=='bio')t='legacy';
 $('switch').addEventListener('click',e=>{const b=e.target.closest('button');if(b)showTab(b.dataset.to)});
 $('switch').addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();showTab(ls.get(TAB)==='bio'?'legacy':'bio',true)}});
 showTab(ls.get(TAB));
-{const r=new ResizeObserver(()=>{if(data)renderWeb()});r.observe($('wdays'));r.observe($('bdays'))}
+{const r=new ResizeObserver(()=>{if(data)renderWeb()});r.observe($('wdays'));r.observe($('bdays'));r.observe($('gdays'))}
 $('more').addEventListener('click',()=>{open=!open;if(data)renderPress();if(!open)$('prensa').scrollIntoView({block:'start'})});
 
 function setStat(kind,text){$('stat').innerHTML='<span class="dot '+kind+'"></span>';$('stat').append(text)}
@@ -652,7 +677,8 @@ async function load(manual){
   render(j);done();
   setStat('live','En vivo · '+fmtTime(j.now||Date.now()));$('stat').title='Actualizado a las '+fmtTime(j.now||Date.now());
   const cur=j.current||{};const clicks={};for(const e of j.emails||[])if(e.clicks)clicks[e.code]=e.clicks.web+e.clicks.gh;
-  ls.set(SEEN,JSON.stringify({at:j.now||new Date().toISOString(),stars:cur.stars,watchers:cur.watchers,forks:cur.forks,open_issues:cur.open_issues,commits:(cur.raw||{}).commits,clicks}));
+  const rt=repoTotals(j);
+  ls.set(SEEN,JSON.stringify({at:j.now||new Date().toISOString(),ghv:rt.v,ghc:rt.c,stars:cur.stars,watchers:cur.watchers,forks:cur.forks,open_issues:cur.open_issues,commits:(cur.raw||{}).commits,clicks}));
  }catch(err){
   setStat('err',data?'Sin conexión · '+fmtTime(data.now||Date.now()):'No ha cargado');
   if(!data)done(true);
