@@ -163,6 +163,12 @@ td.acts{white-space:nowrap}td.acts .copy{margin-right:6px}
 tr.gone{opacity:0;transition:opacity .25s}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media(prefers-reduced-motion:reduce){.sw i,.sw i::after{transition:none}}
+/* Mis enlaces: todo a la misma altura */
+#ltbl td{vertical-align:middle}
+#ltbl .out .code{display:block;margin-top:2px;font-weight:400}
+#ltbl .dest{white-space:nowrap}#ltbl .dest a{display:inline-block;max-width:20ch;overflow:hidden;text-overflow:ellipsis;vertical-align:bottom}
+#ltbl td.acts{text-align:right}#ltbl .out{min-width:15ch}
+@media(max-width:600px){#ltbl .dest{white-space:normal}#ltbl .dest a{display:inline;max-width:none;white-space:normal}#ltbl .out .code{display:inline;margin-left:6px}#ltbl td.acts{text-align:start}}
 footer{border-top:1px solid var(--line);padding:24px 0 48px;font-size:13px;color:var(--muted)}
 /* mis enlaces */
 section.links{padding:clamp(24px,4vw,40px) 0 clamp(36px,5vw,64px)}
@@ -550,9 +556,9 @@ function renderMine(){const L=(data&&data.mine)||[];
  const rows=lall?L:L.slice(0,3);
  $('lmorewrap').hidden=L.length<=3;$('lmore').setAttribute('aria-expanded',String(lall));$('lmore').textContent=lall?'Ver solo los 3 últimos':'Ver todos ('+L.length+')';
  $('ltb').innerHTML=rows.length?rows.map(l=>{const c=l.clicks||{};const [k,name,href]=destLabel(l.dest);
-  return '<tr'+(l.code===lfresh?' class="fresh"':'')+'><td class="out">'+esc(l.title)+' <span class="code">'+esc(l.code)+'</span></td><td class="dest">'+(k?'<b>'+k+'</b>':'')+'<a href="'+esc(href)+'" target="_blank" rel="noopener">'+esc(name)+'</a></td><td class="when">'+esc(fmtDay(l.created_at))+'</td>'+
+  return '<tr'+(l.code===lfresh?' class="fresh"':'')+'><td class="out">'+esc(l.title)+'<span class="code">'+esc(l.code)+'</span></td><td class="dest">'+(k?'<b>'+k+'</b>':'')+'<a href="'+esc(href)+'" target="_blank" rel="noopener" title="'+esc(name)+'">'+esc(name)+'</a></td><td class="when">'+esc(fmtDay(l.created_at))+'</td>'+
   '<td class="r num big0">'+nf.format(c.people||0)+'</td><td class="r num mut">'+nf.format(c.bots||0)+'</td><td class="when">'+(c.last?esc(ago(c.last)):'')+'</td>'+
-  '<td>'+(k==='Web'?'<button type="button" class="sw" role="switch" data-code="'+esc(l.code)+'" aria-checked="'+(l.counts!==false)+'" aria-label="Contar sus visitas en las visitas generales"><i></i><span>'+(l.counts!==false?'Cuenta':'No cuenta')+'</span></button>':'')+'</td>'+
+  '<td>'+(k?'<button type="button" class="sw" role="switch" data-code="'+esc(l.code)+'" aria-checked="'+(l.counts!==false)+'" aria-label="Contar sus visitas en las visitas generales"><i></i><span>'+(l.counts!==false?'Cuenta':'No cuenta')+'</span></button>':'')+'</td>'+
   '<td class="acts"><button type="button" class="copy" data-url="'+esc(l.url)+'" aria-label="Copiar enlace '+esc(l.title)+'">'+icCopy+'Copiar</button><button type="button" class="del" data-code="'+esc(l.code)+'" aria-label="Borrar enlace '+esc(l.title)+'">'+icDel+'</button></td></tr>'}).join('')
   :'<tr><td colspan="8" class="none">Aún no has creado enlaces.</td></tr>';
  const heads=[...$('ltbl').tHead.rows[0].cells].map(c=>c.textContent);
