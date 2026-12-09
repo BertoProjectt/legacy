@@ -106,7 +106,8 @@ font-weight:700;font-size:clamp(18px,2.6vw,28px);line-height:1.2;animation:chipI
 .strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));margin:clamp(24px,4vw,40px) 0 0;border-top:1px solid rgb(245 245 247/.14);border-bottom:1px solid rgb(245 245 247/.14)}
 .strip div{padding:18px 16px 18px 0;min-width:0}
 .strip dt{font-size:13px;color:#c7c7cc}
-.strip dd{margin:2px 0 0;font-size:clamp(20px,2.4vw,24px);line-height:1.2;font-weight:600;letter-spacing:-.01em;overflow-wrap:anywhere;text-wrap:balance}
+.strip dd{margin:2px 0 0;font-size:clamp(18px,1.9vw,22px);line-height:1.2;font-weight:600;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:600px){.strip{grid-template-columns:1fr;border-top:0;margin-top:8px}.strip div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:12px 0;border-bottom:1px solid rgb(245 245 247/.1)}.strip div:last-child{border-bottom:0}.strip dt{font-size:15px}.strip dd{margin:0;font-size:17px}}
 .strip small{font-size:13px;font-weight:700;color:#7ee0a1;margin-left:6px;white-space:nowrap}
 .topics{display:flex;flex-wrap:wrap;gap:6px;padding:14px 0 0;margin:0;list-style:none}
 .topics li{font:13px var(--mono);color:#e5e5ea;border:1px solid rgb(245 245 247/.28);border-radius:999px;padding:2px 10px}
@@ -310,7 +311,7 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
 <div data-tab="legacy">
  <div class="pulse">
   <div class="lead">
-   <div class="plab">Visitas a legacy<span>30 días</span></div>
+   <div class="plab">Visitas a legacy<span id="pf-web"></span></div>
    <div class="prow"><span class="pval num" id="pv-web">–</span><span id="pc-web"></span></div>
    <div class="psub" id="ps-web"></div>
    <div class="days"><svg id="wdays" role="img" aria-label="Visitas por día a legacy"></svg></div>
@@ -327,7 +328,7 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
 <div data-tab="bio" hidden>
  <div class="pulse">
   <div class="lead">
-   <div class="plab">Visitas a bertoproject.com<span>30 días</span></div>
+   <div class="plab">Visitas a bertoproject.com<span id="pf-bio"></span></div>
    <div class="prow"><span class="pval num" id="pv-bio">–</span><span id="pc-bio"></span></div>
    <div class="psub" id="ps-bio"></div>
    <div class="days"><svg id="bdays" role="img" aria-label="Visitas por día a bertoproject.com"></svg></div>
@@ -487,7 +488,7 @@ function render(j){
   ['Forks',cur.forks==null?'–':nf.format(cur.forks)+delta('forks')],
   ['Issues abiertas',cur.open_issues==null?'–':nf.format(cur.open_issues)+delta('open_issues')],
   ['Commits',raw.commits==null?'–':nf.format(raw.commits)+cd],
-  ['Último push',cur.pushed_at?esc(ago(cur.pushed_at)):'–'],
+  ['Último push',cur.pushed_at?esc(ago(cur.pushed_at).replace('hace un momento','ahora')):'–'],
   ['Tamaño',cur.size_kb==null?'–':esc((cur.size_kb/1024).toLocaleString('es-ES',{maximumFractionDigits:1}))+' MB'],
   ['Edad del repo',created==null?'–':nf.format(created)+' días'],
   ['Licencia',esc(raw.license||'–')]];
@@ -665,6 +666,9 @@ function wireSwipe(svg){const box=svg.parentNode;let tip=box.querySelector('.dti
   if(Math.abs(acc)>50){turn(svg,acc<0?1:-1);acc=0;lock=Date.now()+550}},{passive:false});
  svg.addEventListener('keydown',ev=>{svg.classList.add('kb');if(ev.key==='ArrowLeft'){ev.preventDefault();turn(svg,1)}else if(ev.key==='ArrowRight'){ev.preventDefault();turn(svg,-1)}});
 }
+// totales de siempre (función web_days del servidor)
+const tot=k=>((data.webDays||{}).totals||{})[k]||null;
+const since=T=>T&&T.since?'desde el '+new Date(T.since).toLocaleDateString('es-ES',{day:'numeric',month:'short'}):'';
 const kpis=(el,rows)=>{el.innerHTML=rows.map(([a,b])=>'<div><dt>'+a+'</dt><dd class="num">'+b+'</dd></div>').join('')};
 function renderWeb(){
  mineT={};for(const l of data.mine||[])mineT[l.code]=l.title;
@@ -673,8 +677,9 @@ function renderWeb(){
  if(w){const L=w.lang||{};
   kpis($('wkpi'),[['Visitas',nf.format(w.views)],['Personas',nf.format(w.people)],['Últimos 7 días',nf.format(w.views7)+'<small>'+nf.format(w.people7)+' pers.</small>'],['Inglés / español',nf.format(L.en||0)+' / '+nf.format(L.es||0)]]);
   dayBars($('wdays'),(data.webDays||{}).web||w.days);
-  $('pv-web').textContent=nf.format(w.views);chip($('pc-web'),base&&base.webv!=null&&w.views>base.webv?w.views-base.webv:0);
-  $('ps-web').textContent=nf.format(w.people)+(w.people===1?' persona':' personas')+' · '+nf.format(w.views7)+' visitas en 7 días';
+  {const T=tot('web')||{views:w.views,people:w.people};
+  $('pv-web').textContent=nf.format(T.views);chip($('pc-web'),base&&base.webT!=null&&T.views>base.webT?T.views-base.webT:0);$('pf-web').textContent=since(T);
+  $('ps-web').textContent=nf.format(T.people)+(T.people===1?' persona':' personas')+' · '+nf.format(w.views7)+' visitas en 7 días'}
   rank($('wsrc'),(w.sources||[]).filter(s=>s[0]!=='ref:test').map(([k,v])=>[srcName(k,codes),v]),'Todavía no hay visitas.');
   rank($('wout'),links(['★ Botón Estrella','Botón Seguir novedades','GitHub del proyecto','BertoProject','TikTok','Instagram','YouTube','Órbita Webs'],splitCta(w.outs),o=>o.cta?Object.entries(o.place).map(([k,v])=>'en '+(placeName[k]||k)+' '+v).join(', '):'inglés '+o.en+' · español '+o.es+' · '+Object.entries(o.place).map(([k,v])=>(placeName[k]||k)+' '+v).join(', ')),'');
  }
@@ -682,13 +687,13 @@ function renderWeb(){
  {const g=(data.ghDays||[]).filter(d=>d.kind==='views'),dd={};for(const d of g)dd[d.day]=d.count;const rv=repoTotals(data).v;
   $('pv-repo').textContent=g.length?nf.format(rv):'–';pchip($('pc-repo'),rv,base&&base.ghv);spark($('sp-repo'),last30(dd),'bars')}
  const b=data.bio;
- if(b){const clicks=(b.outs||[]).reduce((a,o)=>a+o.n,0);
-  $('pv-bio').textContent=nf.format(b.views);chip($('pc-bio'),base&&base.bv!=null&&b.views>base.bv?b.views-base.bv:0);
+ if(b){const T=tot('bio')||{views:b.views,people:b.people,clicks:(b.outs||[]).reduce((a,o)=>a+o.n,0)},clicks=T.clicks;
+  $('pv-bio').textContent=nf.format(T.views);chip($('pc-bio'),base&&base.bioT!=null&&T.views>base.bioT?T.views-base.bioT:0);$('pf-bio').textContent=since(T);
   $('ps-bio').textContent=nf.format(b.views7)+' visitas en 7 días';
-  $('pv-bpeople').textContent=nf.format(b.people);$('ps-bpeople').textContent=nf.format(b.people7)+' en 7 días';
-  $('pv-bclicks').textContent=nf.format(clicks);pchip($('pc-bclicks'),clicks,base&&base.bclk);
+  $('pv-bpeople').textContent=nf.format(T.people);$('ps-bpeople').textContent=nf.format(b.people7)+' en 7 días';
+  $('pv-bclicks').textContent=nf.format(clicks);pchip($('pc-bclicks'),clicks,base&&base.bclkT);
   const topo=(b.outs||[])[0];$('ps-bclicks').textContent=topo?'Más pulsado: '+outName(topo.to):'';
-  $('pv-brate').textContent=b.views?Math.round(clicks/b.views*100)+' %':'–';$('ps-brate').textContent='de las visitas';
+  $('pv-brate').textContent=T.views?Math.round(clicks/T.views*100)+' %':'–';$('ps-brate').textContent='de las visitas';
   dayBars($('bdays'),(data.webDays||{}).bio||b.days);
   rank($('bsrc'),(b.sources||[]).map(([k,v])=>[srcName(k,codes),v]),'Todavía no hay visitas.');
   rank($('bout'),links(['TikTok','Instagram','YouTube','Órbita Webs','/legacy_'],b.outs),'');
@@ -749,7 +754,8 @@ async function load(manual){
   setStat('live','En vivo · '+fmtTime(j.now||Date.now()));$('stat').title='Actualizado a las '+fmtTime(j.now||Date.now());
   const cur=j.current||{};const clicks={};for(const e of j.emails||[])if(e.clicks)clicks[e.code]=e.clicks.web+e.clicks.gh;
   const rt=repoTotals(j);
-  ls.set(SEEN,JSON.stringify({at:j.now||new Date().toISOString(),webv:(j.web||{}).views,bv:(j.bio||{}).views,bclk:((j.bio||{}).outs||[]).reduce((a,o)=>a+o.n,0),ghv:rt.v,ghc:rt.c,stars:cur.stars,watchers:cur.watchers,forks:cur.forks,open_issues:cur.open_issues,commits:(cur.raw||{}).commits,clicks}));
+  const TT=(j.webDays||{}).totals||{};
+  ls.set(SEEN,JSON.stringify({at:j.now||new Date().toISOString(),webT:(TT.web||{}).views,bioT:(TT.bio||{}).views,bclkT:(TT.bio||{}).clicks,ghv:rt.v,ghc:rt.c,stars:cur.stars,watchers:cur.watchers,forks:cur.forks,open_issues:cur.open_issues,commits:(cur.raw||{}).commits,clicks}));
  }catch(err){
   setStat('err',data?'Sin conexión · '+fmtTime(data.now||Date.now()):'No ha cargado');
   if(!data)done(true);
