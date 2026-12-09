@@ -281,7 +281,7 @@ defaults:
   - scope:
       path: "mac-antiguo/claude-code/README.md"
     values:
-      title: "Cómo instalar Claude Code en un Mac antiguo (Catalina, Big Sur)"
+      title: "Claude Code en un Mac antiguo: Catalina, Big Sur y Monterey"
       lang: es
       locale: es_ES
       description: "Claude Code pide macOS 13. Cómo usarlo en Catalina (probado, con Opus 5.5), Big Sur y Monterey, y por qué Mojave es más difícil. Sin actualizar macOS."
@@ -316,14 +316,14 @@ defaults:
   - scope:
       path: "mac-antiguo/ia/README.en.md"
     values:
-      title: "ChatGPT, Gemini and Claude on an old Mac (Catalina, Big Sur, Mojave)"
+      title: "ChatGPT, Gemini and Claude on an old Mac: what works"
       lang: en
       locale: en_US
       description: "ChatGPT's app needs macOS 14, Gemini's macOS 15 and Apple Silicon, Claude's macOS 13. What works on Catalina, Big Sur, Mojave and High Sierra: the websites, and Claude Desktop and Claude Code on 10.15."
   - scope:
       path: "mac-antiguo/ia/README.md"
     values:
-      title: "ChatGPT, Gemini y Claude en un Mac antiguo (Catalina, Big Sur, Mojave)"
+      title: "ChatGPT, Gemini y Claude en un Mac antiguo: qué funciona"
       lang: es
       locale: es_ES
       description: "La app de ChatGPT pide macOS 14, la de Gemini macOS 15 y Apple Silicon, la de Claude macOS 13. Qué funciona en Catalina, Big Sur, Mojave y High Sierra: las webs, y Claude Desktop y Claude Code en 10.15."
