@@ -4,14 +4,20 @@
   cambiada: '2026-12-08'
   creada: '2026-12-04'
 AGENTS.md:
-  cambiada: '2026-12-08'
+  cambiada: '2026-12-09'
   creada: '2026-12-02'
+AGENTS.override.md:
+  cambiada: '2026-12-09'
+  creada: '2026-12-09'
 CLAUDE.md:
-  cambiada: '2026-12-02'
+  cambiada: '2026-12-09'
   creada: '2026-12-02'
 CONTRIBUTING.md:
   cambiada: '2026-12-05'
   creada: '2026-12-02'
+GEMINI.md:
+  cambiada: '2026-12-09'
+  creada: '2026-12-09'
 README.es.md:
   cambiada: '2026-12-09'
   creada: '2026-12-02'
