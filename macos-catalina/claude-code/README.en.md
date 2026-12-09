@@ -133,21 +133,53 @@ export CLAUDE_CODE_IDE_SKIP_AUTO_INSTALL=1
 
 > **Don't run** `claude update` or `npm install -g @anthropic-ai/claude-code` (without a version).
 
-### 4. Use Opus 5.5
+### 4. Pick a model: every current command
+
+With the current native Claude Code (step 5, tested with **2.1.337**) the `/model` menu lists today's models and the short aliases work. With 2.1.112 alone, type the exact ID: its menu only knows the models of its time, and the server rejects the new ones (`claude_code_version_too_old`).
+
+Inside Claude Code (terminal or VS Code panel):
 
 ```
-/model claude-opus-5-5
+/model opus                  # Opus 5.5
+/model fable                 # Fable 5.2, the most capable
+/model sonnet                # Sonnet 5.5
+/model haiku                 # Haiku 5.5, the fastest and cheapest
+/model opusplan              # Opus 5.5 to plan, Sonnet 5.5 to execute
+/model claude-opus-5-5       # or any exact ID from the table
 ```
 
-The interactive `/model` menu only lists models 2.1.112 knew, but the exact ID is accepted. Also: `ANTHROPIC_MODEL=claude-opus-5-5 claude` or `claude --model claude-opus-5-5`.
+Note: it's `/model opus`, with a space; `/model-opus` doesn't exist.
 
-| Model | ID |
-|---|---|
-| Opus 5.5 | `claude-opus-5-5` |
-| Fable 5.1 | `claude-fable-5-1` |
-| Sonnet 4.6 | `claude-sonnet-4-6` |
-| Opus 4.7 | `claude-opus-4-7` |
-| Haiku 4.5 | `claude-haiku-4-5` |
+When launching the CLI:
+
+```bash
+claude --model opus
+claude --model claude-fable-5-2
+ANTHROPIC_MODEL=claude-sonnet-5-5 claude
+```
+
+| Model | Exact ID | Alias | On Catalina |
+|---|---|---|---|
+| **Opus 5.5** | `claude-opus-5-5` | `opus`, `default` | ✅ Tested (2.1.337) |
+| **Fable 5.2** | `claude-fable-5-2` | `fable` | Not tested yet |
+| **Sonnet 5.5** | `claude-sonnet-5-5` | `sonnet` | Not tested yet |
+| **Haiku 5.5** | `claude-haiku-5-5` | `haiku` | Not tested yet |
+| Opus 4.6 | `claude-opus-4-6` | | ✅ Tested (also with 2.1.112) |
+
+Older models you can still request by ID: `claude-fable-5-1`, `claude-opus-5`, `claude-sonnet-5`, `claude-opus-4-8`, `claude-opus-4-7`, `claude-sonnet-4-6` and `claude-haiku-4-5`. Aliases and IDs per the [official Claude Code docs](https://code.claude.com/docs/en/model-config) (December 2026).
+
+**Effort** (how much it thinks before answering; Opus 5.5, Fable 5.2, Sonnet 5.5 and Haiku 5.5 default to `medium`):
+
+```
+/effort high                 # low, medium, high, xhigh or max
+/effort                      # opens the slider
+```
+
+```bash
+claude --model opus --effort xhigh
+```
+
+To start every new session with a model, set `"model": "opus"` (or the exact ID) in `~/.claude/settings.json`, as in step 3.
 
 ### 5. Current native Claude Code with bridge dylibs
 
@@ -211,6 +243,9 @@ Since 2.1.114 the npm package wraps a native binary built for macOS 13 that uses
 
 **What does "claude_code_version_too_old" mean?**
 The server rejects old CLI versions for the newest models: 2.1.112 still runs on Catalina as pure JavaScript and works with Opus 4.6, but Opus 5.5 needs 2.1.280 or later. The quick route above installs the real current version.
+
+**How do I switch models in Claude Code (Opus 5.5, Fable 5.2, Sonnet 5.5, Haiku 5.5)?**
+Type `/model opus`, `/model fable`, `/model sonnet` or `/model haiku`, or launch `claude --model claude-opus-5-5`. With 2.1.112 you must use the exact ID and only older models work; with the native Claude Code from step 5 they all do. The full list is in [step 4](#4-pick-a-model-every-current-command).
 
 **Does Claude Code work inside VS Code on Catalina?**
 Yes, with VS Code 1.94.2 or 1.97.2 and the Claude Code extension 1.0.31, the last one without a native binary. See the [VS Code guide](../vscode/README.en.md).

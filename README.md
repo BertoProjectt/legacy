@@ -68,6 +68,7 @@ find the latest version that works, check its signature, block updates and docum
 | **Spotify** | **1.2.37.701** (last version for 10.15) + new icon + updates blocked; Alexa via Spotify Connect | [spotify](macos-catalina/spotify/README.en.md) |
 | **ffmpeg** | MacPorts `ffmpeg 9.0.2` (Homebrew is gone, static builds need macOS 12) | [ffmpeg](macos-catalina/ffmpeg/README.en.md) |
 | Offline **subtitles** (`.srt`) | Vosk (Whisper won't install) | [subtitulos-vosk](macos-catalina/subtitulos-vosk/README.en.md) |
+| **Python** or **Homebrew** on an old Mac | Homebrew doesn't support Catalina: Python 3.12 with `uv` and packages with MacPorts (tested) | [python-homebrew](mac-antiguo/python-homebrew/README.en.md) |
 | **graphify** (fewer tokens for Claude Code) + modern **Python** | graphify 0.9.127 on `uv` + Python 3.12, automatic in every project | [uv-python-graphify](macos-catalina/uv-python-graphify/README.en.md) |
 | An old **Android phone as a desk panel** (CPU, RAM, music, Claude Code sessions) | **PhoneBox 0.10.20** (.NET 10) with a bridge dylib for `kern.memorystatus_level` | [phonebox](macos-catalina/phonebox/README.en.md) |
 | Control the Mac **from my phone** | Claude Remote Control (not "Devices": no Secure Enclave) | [control-desde-movil](macos-catalina/control-desde-movil/README.en.md) |
@@ -102,7 +103,7 @@ If you searched for one of these, you're in the right place:
 ## Repository layout
 
 ```
-mac-antiguo/               # what runs on each old macOS (10.13 to 12): ia/ claude/ claude-code/ claude-desktop/ navegadores/ vscode/ spotify/
+mac-antiguo/               # what runs on each old macOS (10.13 to 12): ia/ claude/ claude-code/ claude-desktop/ navegadores/ vscode/ spotify/ python-homebrew/
 macos-catalina/            # one folder per app, README.md (ES) + README.en.md (EN) + scripts
   claude-code/  claude-desktop/  vscode/  spotify/  ffmpeg/  subtitulos-vosk/
   uv-python-graphify/  control-desde-movil/  skills-claude-code/  displaylink/

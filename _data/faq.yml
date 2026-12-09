@@ -152,6 +152,28 @@ mac-antiguo/spotify/README.en.md:
   a: We found none. For Catalina, the guide with script installs Spotify's original 1.2.37.701 and checks its signature.
 - q: Will it keep working?
   a: As long as Spotify doesn't block that version. It has cut very old versions before (May 2023). This page will say if it happens to any version in the table.
+mac-antiguo/python-homebrew/README.md:
+- q: ¿Funciona Homebrew en macOS Catalina?
+  a: No oficialmente. Homebrew no admite macOS 10.15 Catalina ni anteriores en Mac Intel, y en Big Sur o posterior con Intel solo da soporte de nivel 3. En Catalina usa MacPorts para los paquetes y uv para Python, los dos probados.
+- q: ¿Cómo instalo Python 3 moderno en un Mac antiguo?
+  a: 'Con uv: instala uv con su script oficial y ejecuta uv python install 3.12. Lo hemos probado en macOS 10.15 Catalina: instala Python 3.12 con OpenSSL moderno en tu carpeta de usuario, sin sudo y sin tocar el Python del sistema.'
+- q: ¿Qué versión de Python trae macOS Catalina?
+  a: Python 3.8.2, con las Command Line Tools de Xcode, con LibreSSL 2.8.3 y sin TLS 1.3. Para trabajo actual conviene instalar Python 3.12 con uv.
+- q: ¿Qué alternativa a Homebrew hay para un Mac antiguo?
+  a: 'MacPorts. Publica un instalador para cada versión de macOS y en Catalina lo hemos usado para instalar ffmpeg 9.0.2, Node 20 y Python 3.14. Se usa como Homebrew: sudo port install y el nombre del paquete.'
+- q: ¿Sirve el instalador de python.org en Catalina?
+  a: 'Según la documentación de Python, los instaladores actuales piden normalmente macOS 10.15 o superior, así que deberían servir en Catalina. No lo hemos probado: nosotros usamos uv.'
+mac-antiguo/python-homebrew/README.en.md:
+- q: Does Homebrew work on macOS Catalina?
+  a: Not officially. Homebrew doesn't support macOS 10.15 Catalina or older on Intel Macs, and on Big Sur or later with Intel it only gives tier 3 support. On Catalina use MacPorts for packages and uv for Python, both tested.
+- q: How do I install a modern Python 3 on an old Mac?
+  a: 'With uv: install uv with its official script and run uv python install 3.12. We tested it on macOS 10.15 Catalina: it installs Python 3.12 with a modern OpenSSL in your user folder, without sudo and without touching the system Python.'
+- q: Which Python version comes with macOS Catalina?
+  a: Python 3.8.2, with the Xcode Command Line Tools, with LibreSSL 2.8.3 and no TLS 1.3. For current work, install Python 3.12 with uv.
+- q: What is the Homebrew alternative for an old Mac?
+  a: 'MacPorts. It publishes an installer for each macOS version, and on Catalina we used it to install ffmpeg 9.0.2, Node 20 and Python 3.14. It works like Homebrew: sudo port install and the package name.'
+- q: Does the python.org installer work on Catalina?
+  a: 'Per the Python docs, current installers usually need macOS 10.15 or later, so they should work on Catalina. We haven''t tested it: we use uv.'
 mac-antiguo/adaptar/README.md:
 - q: ¿Por qué no ejecutar directamente los scripts de Catalina?
   a: Porque cada versión de macOS trae librerías distintas. A Catalina le faltaban unos símbolos concretos; a Big Sur o Monterey les faltarán otros (o menos), y a Mojave más. El script hay que ajustarlo a lo que falta en tu sistema.
@@ -249,6 +271,8 @@ macos-catalina/claude-code/README.md:
   a: Desde la 2.1.114 el paquete de npm envuelve un binario nativo compilado para macOS 13 que usa símbolos del sistema y de la biblioteca de C++ que no existen en 10.15. Las dylibs puente del paso 5 los aportan.
 - q: ¿Qué significa "claude_code_version_too_old"?
   a: 'El servidor rechaza versiones antiguas del CLI para los modelos más nuevos: la 2.1.112 sigue funcionando en Catalina como JavaScript puro y sirve con Opus 4.6, pero Opus 5.5 pide la 2.1.280 o posterior. La ruta rápida de arriba instala la versión actual de verdad.'
+- q: ¿Cómo cambio de modelo en Claude Code (Opus 5.5, Fable 5.2, Sonnet 5.5, Haiku 5.5)?
+  a: Escribe /model opus, /model fable, /model sonnet o /model haiku, o lanza claude --model claude-opus-5-5. Con la 2.1.112 hay que usar el ID exacto y solo sirven modelos anteriores; con el Claude Code nativo del paso 5 valen todos. La lista completa está en el paso 4.
 - q: ¿Funciona Claude Code dentro de VS Code en Catalina?
   a: Sí, con VS Code 1.94.2 o 1.97.2 y la extensión de Claude Code 1.0.31, la última sin binario nativo. Mira la guía de VS Code.
 - q: ¿Cuál es la última versión de Claude Code que funciona en Catalina?
@@ -266,6 +290,8 @@ macos-catalina/claude-code/README.en.md:
   a: Since 2.1.114 the npm package wraps a native binary built for macOS 13 that uses system and C++ library symbols missing on 10.15. The bridge dylibs from step 5 provide them.
 - q: What does "claude_code_version_too_old" mean?
   a: 'The server rejects old CLI versions for the newest models: 2.1.112 still runs on Catalina as pure JavaScript and works with Opus 4.6, but Opus 5.5 needs 2.1.280 or later. The quick route above installs the real current version.'
+- q: How do I switch models in Claude Code (Opus 5.5, Fable 5.2, Sonnet 5.5, Haiku 5.5)?
+  a: Type /model opus, /model fable, /model sonnet or /model haiku, or launch claude --model claude-opus-5-5. With 2.1.112 you must use the exact ID and only older models work; with the native Claude Code from step 5 they all do. The full list is in step 4.
 - q: Does Claude Code work inside VS Code on Catalina?
   a: Yes, with VS Code 1.94.2 or 1.97.2 and the Claude Code extension 1.0.31, the last one without a native binary. See the VS Code guide.
 - q: What is the last Claude Code version that works on Catalina?

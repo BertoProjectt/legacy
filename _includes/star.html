@@ -1,0 +1,17 @@
+{%- comment -%} Llamada a dar estrella y seguir el repo. Se mide en track.js con data-cta. {%- endcomment -%}
+<aside class="star" aria-labelledby="star-t">
+  <svg class="star__mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg>
+  <div class="star__txt">
+    {%- if include.es %}
+    <h2 id="star-t">¿Te ha servido?</h2>
+    <p>Dale una estrella en GitHub. Es gratis, tarda un segundo y ayuda a que la encuentre el siguiente que tenga un Mac antiguo. Con <strong>Watch</strong> te avisa cuando salga una guía nueva.</p>
+    {%- else %}
+    <h2 id="star-t">Did this help?</h2>
+    <p>Give it a star on GitHub. It's free, takes a second and helps the next person with an old Mac find it. <strong>Watch</strong> tells you when a new guide comes out.</p>
+    {%- endif %}
+  </div>
+  <div class="star__cta">
+    <a class="btn btn--primary" data-cta="estrella" href="https://github.com/BertoProjectt/legacy">{% if include.es %}Dar estrella{% else %}Star on GitHub{% endif %}<span class="btn__ico"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg></span></a>
+    <a class="btn btn--ghost" data-cta="seguir" href="https://github.com/BertoProjectt/legacy">{% if include.es %}Seguir novedades{% else %}Watch for updates{% endif %}</a>
+  </div>
+</aside>

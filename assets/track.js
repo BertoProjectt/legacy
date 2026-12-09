@@ -28,6 +28,8 @@
   }
   send({ k: 'view', s: src, r: ref });
   function place(a) {
+    // Botones de estrella y seguir: "estrella-guia", "seguir-portada"...
+    if (a.dataset && a.dataset.cta) return a.dataset.cta + '-' + (/^\/(es\/)?(index\.html)?$/.test(location.pathname) ? 'portada' : 'guia');
     if (a.closest('header, .bar, nav')) return 'menu';
     if (a.closest('.hero')) return 'portada';
     if (a.closest('footer')) return 'pie';

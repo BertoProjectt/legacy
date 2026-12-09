@@ -40,10 +40,6 @@
 
 Whatever your version, **block updates** when you're done (step 5 of the Catalina guide). Otherwise Spotify updates itself to a version that won't open.
 
-## Alternatives without installing anything
-
-The **web player** (`open.spotify.com`) in an up-to-date browser. On Catalina, Big Sur and Monterey use the current Firefox; on Mojave and High Sierra, Firefox 115 ESR (see [browsers](../navegadores/README.en.md)). It can't download songs for offline listening.
-
 ## FAQ
 
 **What is the last Spotify version for my Mac?**

@@ -40,10 +40,6 @@
 
 Sea cual sea tu versión, **bloquea las actualizaciones** al terminar (paso 5 de la guía de Catalina). Si no, Spotify se actualiza solo a una versión que ya no abre.
 
-## Alternativas sin instalar nada
-
-El **reproductor web** (`open.spotify.com`) en un navegador actualizado. En Catalina, Big Sur y Monterey usa el Firefox actual; en Mojave y High Sierra, Firefox 115 ESR (ver [navegadores](../navegadores)). No descarga canciones para escuchar sin conexión.
-
 ## Preguntas frecuentes
 
 **¿Cuál es la última versión de Spotify para mi Mac?**

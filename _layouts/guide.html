@@ -116,10 +116,12 @@
       <a href="https://github.com/BertoProjectt/legacy/blob/main/{{ page.path }}">{% if es %}Ver en GitHub y descargar los scripts{% else %}View on GitHub and download the scripts{% endif %}</a>
     </p>
     {{ content }}
+    {% include star.html es=es %}
   </main>
 
   {% include footer.html es=es %}
   <script src="/assets/links.js"></script>
+  <script src="/assets/faq.js" defer></script>
   <script src="/assets/track.js" defer></script>
 </body>
 </html>

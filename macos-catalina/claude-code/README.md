@@ -162,32 +162,53 @@ Y en `~/.claude/settings.json`:
 
 > **No ejecutes** `claude update` ni `npm install -g @anthropic-ai/claude-code` (sin versión): instalarían una versión que no arranca en Catalina.
 
-### 4. Usar Opus 5.5 (y otros modelos nuevos)
+### 4. Elegir modelo: todos los comandos actuales
 
-Abre VS Code → panel Claude Code (o lanza `claude` en la terminal) y escribe:
+Con el Claude Code nativo actual (paso 5, probado con la **2.1.337**) el menú `/model` ya lista los modelos de hoy y valen los alias cortos. Con la 2.1.112 sola, escribe el ID exacto: el menú solo conoce los modelos de entonces, y el servidor rechaza los nuevos (`claude_code_version_too_old`).
+
+Dentro de Claude Code (terminal o panel de VS Code):
 
 ```
-/model claude-opus-5-5
+/model opus                  # Opus 5.5
+/model fable                 # Fable 5.2, el más capaz
+/model sonnet                # Sonnet 5.5
+/model haiku                 # Haiku 5.5, el más rápido y barato
+/model opusplan              # Opus 5.5 para planear y Sonnet 5.5 para ejecutar
+/model claude-opus-5-5       # o cualquier ID exacto de la tabla
 ```
 
-El menú interactivo (`/model` sin argumentos) solo lista los modelos que conocía la 2.1.112 (por ejemplo Fable 5.1), pero si escribes el ID exacto la API lo acepta. Ojo: es `/model claude-opus-5-5`, con espacio; `/model-opus-5-5` no existe.
+Ojo: es `/model opus`, con espacio; `/model-opus` no existe.
 
-También vale al lanzar la CLI:
+Al lanzar la CLI:
 
 ```bash
-ANTHROPIC_MODEL=claude-opus-5-5 claude
-claude --model claude-opus-5-5
+claude --model opus
+claude --model claude-fable-5-2
+ANTHROPIC_MODEL=claude-sonnet-5-5 claude
 ```
 
-IDs que se pueden forzar a mano:
+| Modelo | ID exacto | Alias | En Catalina |
+|---|---|---|---|
+| **Opus 5.5** | `claude-opus-5-5` | `opus`, `default` | ✅ Probado (2.1.337) |
+| **Fable 5.2** | `claude-fable-5-2` | `fable` | Sin probar aún |
+| **Sonnet 5.5** | `claude-sonnet-5-5` | `sonnet` | Sin probar aún |
+| **Haiku 5.5** | `claude-haiku-5-5` | `haiku` | Sin probar aún |
+| Opus 4.6 | `claude-opus-4-6` | | ✅ Probado (también con la 2.1.112) |
 
-| Modelo | ID |
-|---|---|
-| Opus 5.5 | `claude-opus-5-5` |
-| Fable 5.1 | `claude-fable-5-1` |
-| Sonnet 4.6 | `claude-sonnet-4-6` |
-| Opus 4.7 | `claude-opus-4-7` |
-| Haiku 4.5 | `claude-haiku-4-5` |
+Modelos anteriores que aún se pueden pedir por su ID: `claude-fable-5-1`, `claude-opus-5`, `claude-sonnet-5`, `claude-opus-4-8`, `claude-opus-4-7`, `claude-sonnet-4-6` y `claude-haiku-4-5`. Alias e IDs según la [documentación oficial de Claude Code](https://code.claude.com/docs/en/model-config) (diciembre de 2026).
+
+**Esfuerzo** (cuánto piensa antes de responder; en Opus 5.5, Fable 5.2, Sonnet 5.5 y Haiku 5.5 viene en `medium`):
+
+```
+/effort high                 # low, medium, high, xhigh o max
+/effort                      # abre el selector
+```
+
+```bash
+claude --model opus --effort xhigh
+```
+
+Para que cada sesión nueva arranque con un modelo, pon `"model": "opus"` (o el ID exacto) en `~/.claude/settings.json`, como en el paso 3.
 
 > Si el modelo te responde "No existe el modelo claude-opus-5-5" pero la orden no da error 400, ya está funcionando: es el propio modelo antiguo de la sesión opinando antes del cambio. Funcionó a la primera tras el parche.
 
@@ -278,6 +299,9 @@ Desde la 2.1.114 el paquete de npm envuelve un binario nativo compilado para mac
 
 **¿Qué significa "claude_code_version_too_old"?**
 El servidor rechaza versiones antiguas del CLI para los modelos más nuevos: la 2.1.112 sigue funcionando en Catalina como JavaScript puro y sirve con Opus 4.6, pero Opus 5.5 pide la 2.1.280 o posterior. La ruta rápida de arriba instala la versión actual de verdad.
+
+**¿Cómo cambio de modelo en Claude Code (Opus 5.5, Fable 5.2, Sonnet 5.5, Haiku 5.5)?**
+Escribe `/model opus`, `/model fable`, `/model sonnet` o `/model haiku`, o lanza `claude --model claude-opus-5-5`. Con la 2.1.112 hay que usar el ID exacto y solo sirven modelos anteriores; con el Claude Code nativo del paso 5 valen todos. La lista completa está en el [paso 4](#4-elegir-modelo-todos-los-comandos-actuales).
 
 **¿Funciona Claude Code dentro de VS Code en Catalina?**
 Sí, con VS Code 1.94.2 o 1.97.2 y la extensión de Claude Code 1.0.31, la última sin binario nativo. Mira la [guía de VS Code](../vscode/README.md).

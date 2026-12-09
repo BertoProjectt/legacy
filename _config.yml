@@ -68,14 +68,14 @@ defaults:
       title: "How to install Claude Code on macOS Catalina (Opus 5.5)"
       lang: en
       locale: en_US
-      description: "Run Claude Code with Claude Opus 5.5 on macOS 10.15 Catalina: fix 'dyld: Symbol not found' and 'claude_code_version_too_old' step by step."
+      description: "Run Claude Code with Opus 5.5, Fable 5.2 and Sonnet 5.5 on macOS 10.15 Catalina: fix 'dyld: Symbol not found' and 'claude_code_version_too_old', every command."
   - scope:
       path: "macos-catalina/claude-code/README.md"
     values:
       title: "Cómo instalar Claude Code en macOS Catalina (Opus 5.5)"
       lang: es
       locale: es_ES
-      description: "Claude Code con Claude Opus 5.5 en macOS 10.15 Catalina: soluciona 'dyld: Symbol not found' y 'claude_code_version_too_old' paso a paso."
+      description: "Claude Code con Opus 5.5, Fable 5.2 y Sonnet 5.5 en macOS 10.15 Catalina: arregla 'dyld: Symbol not found' y 'claude_code_version_too_old', con todos los comandos."
   - scope:
       path: "macos-catalina/claude-desktop/README.en.md"
     values:
@@ -341,6 +341,20 @@ defaults:
       lang: es
       locale: es_ES
       description: "Claude en macOS Catalina, Big Sur, Monterey o Mojave: claude.ai en el navegador, Claude Desktop (pide macOS 13, portada a Catalina) y Claude Code con Opus 5.5. Qué funciona en cada macOS."
+  - scope:
+      path: "mac-antiguo/python-homebrew/README.en.md"
+    values:
+      title: "Python and Homebrew on an old Mac: Catalina, Big Sur, Mojave"
+      lang: en
+      locale: en_US
+      description: "Homebrew no longer supports macOS Catalina. Install Python 3.12 with uv and packages with MacPorts on an old Mac, tested on 10.15, with every command."
+  - scope:
+      path: "mac-antiguo/python-homebrew/README.md"
+    values:
+      title: "Python y Homebrew en Mac antiguo: Catalina, Big Sur, Mojave"
+      lang: es
+      locale: es_ES
+      description: "Homebrew ya no admite macOS Catalina. Instala Python 3.12 con uv y paquetes con MacPorts en un Mac antiguo, probado en 10.15, con todos los comandos."
   - scope:
       path: "mac-antiguo/spotify/README.en.md"
     values:

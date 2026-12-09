@@ -31,6 +31,7 @@ bash instalar-spotify-catalina.sh
 - El instalador actual (`https://download.scdn.co/Spotify.dmg`, versión **1.3.11.2657**) exige **macOS 13.0** (`LSMinimumSystemVersion` 13.0, `minos 13.0`, SDK 27). Enlaza `UniformTypeIdentifiers.framework` (macOS 11+) y un Chromium Embedded Framework moderno: **no es portable** con dylibs puente como Claude Code (aquí el problema es el motor del navegador entero, no unos pocos símbolos).
 - En Catalina el instalador oficial dice "Unsupported Platform".
 - Las versiones antiguas ya no se pueden descargar del CDN de Spotify: `upgrade.scdn.co` devuelve **403 Forbidden** para todos los `.tbz` (también con el User-Agent de Spotify).
+- **Cuidado con los "instaladores para 10.15"** que circulan, como un supuesto `Spotify-10.15.dmg`: no hemos encontrado ninguno oficial. El instalador oficial (`download.scdn.co/Spotify.dmg`) siempre trae la versión actual, que pide macOS 13. Esta guía usa el archivo original de Spotify y comprueba su firma.
 
 ## La solución
 
@@ -158,13 +159,7 @@ Al arrancar crea `~/Library/Application Support/Spotify/prefs` con `app.last-lau
 | Parches de seguridad | ❌ No (versión antigua) | ✅ Con el Firefox actual | Depende del modelo |
 | Riesgo | Spotify puede bloquear la versión algún día | Ninguno | El Mac puede dejar de arrancar si algo falla |
 
-**Si solo quieres escuchar algo ya**, el reproductor web basta. **Si quieres la app de verdad** (descargas, teclas, ventana propia), esta guía la instala en unos minutos sin tocar el sistema. **OpenCore Legacy Patcher** instala un macOS que Apple no admite en tu Mac y modifica su arranque; en muchos modelos además parchea el sistema. Para usar una app no hace falta, y esta web no lo recomienda.
-
-## Alternativas
-
-- **Reproductor web** (`open.spotify.com`), sin instalar nada. En Catalina usa el **Firefox actual**, que sigue recibiendo parches en 10.15 (ver [navegadores](../../mac-antiguo/navegadores/README.md)). Chrome 128 permite instalarlo como app en su propia ventana, pero ese Chrome ya no recibe parches de seguridad. Safari 15.6.1 no lo hemos probado. El reproductor web no descarga canciones para escuchar sin conexión.
-- **Spotube** y otros clientes no oficiales: no los hemos probado. No son de Spotify, y algunos sacan el audio de otras fuentes.
-- **Cuidado con los "instaladores para 10.15"** que circulan, como un supuesto `Spotify-10.15.dmg`: no hemos encontrado ninguno oficial. El instalador oficial (`download.scdn.co/Spotify.dmg`) siempre trae la versión actual, que pide macOS 13. Esta guía usa el archivo original de Spotify y comprueba su firma.
+**Si quieres la app de verdad** (descargas, teclas, ventana propia), esta guía la instala en unos minutos sin tocar el sistema. **OpenCore Legacy Patcher** instala un macOS que Apple no admite en tu Mac y modifica su arranque; en muchos modelos además parchea el sistema. Para usar una app no hace falta, y esta web no lo recomienda.
 
 ## Alexa / Echo Dot
 

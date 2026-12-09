@@ -479,8 +479,13 @@ const srcName=(k,codes)=>{const [t,v]=[k.split(':')[0],k.slice(k.indexOf(':')+1)
  if(/instagram\.com$/.test(v))return 'Instagram';if(/tiktok\.com$/.test(v))return 'TikTok';if(/youtube\.com$|youtu\.be$/.test(v))return 'YouTube';
  if(/facebook\.com$/.test(v))return 'Facebook';if(/bing\.com$/.test(v))return 'Bing';if(/duckduckgo/.test(v))return 'DuckDuckGo';if(v==='legacy.bertoproject.com')return 'legacy';if(/bertoproject\.com$/.test(v))return 'bertoproject.com';return v};
 const outName=t=>({github:'GitHub del proyecto','github.com':'GitHub (otros repos)','tiktok.com':'TikTok','instagram.com':'Instagram','youtube.com':'YouTube','bertoproject.com':'BertoProject','orbitawebs.com':'Órbita Webs',
- '/tiktok':'TikTok','/tk':'TikTok','/ig':'Instagram','/yt':'YouTube','/orbita':'Órbita Webs','/legacy':'/legacy_'})[t]||t;
+ '/tiktok':'TikTok','/tk':'TikTok','/ig':'Instagram','/yt':'YouTube','/orbita':'Órbita Webs','/legacy':'/legacy_','cta-estrella':'★ Botón Estrella','cta-seguir':'Botón Seguir novedades'})[t]||t;
 const placeName={menu:'menú',portada:'portada',pie:'pie',guia:'guías',otro:'otros'};
+// Botones de estrella y seguir (data-cta en la web): salen como filas propias, con dónde se pulsaron
+function splitCta(outs){const r=[];for(const o of outs||[]){if(o.to!=='github'){r.push(o);continue}
+ const base={...o,place:{}},cta={};
+ for(const [k,v] of Object.entries(o.place||{})){const m=k.match(/^(estrella|seguir)-(.+)$/);if(m){const c=(cta[m[1]]??={to:'cta-'+m[1],n:0,place:{},last:o.last,cta:1});c.n+=v;c.place[m[2]]=(c.place[m[2]]||0)+v;base.n-=v}else base.place[k]=v}
+ r.push(base,...Object.values(cta))}return r}
 function rank(el,rows,empty){const max=Math.max(1,...rows.map(r=>r[1]));
  el.innerHTML=rows.length?rows.map(([l,n,sub])=>'<li><span>'+esc(l)+'</span><b class="num">'+nf.format(n)+'</b><span class="bar"><i style="width:'+(n/max*100).toFixed(1)+'%"></i></span>'+(sub?'<small>'+esc(sub)+'</small>':'')+'</li>').join(''):'<li class="none">'+esc(empty)+'</li>'}
 function dayBars(svg,days0){const W=svg.clientWidth||800,H=110,n=30,gap=3,bw=(W-gap*(n-1))/n;const days=[];
@@ -497,7 +502,7 @@ function renderWeb(){
   kpis($('wkpi'),[['Visitas',nf.format(w.views)],['Personas',nf.format(w.people)],['Últimos 7 días',nf.format(w.views7)+'<small>'+nf.format(w.people7)+' pers.</small>'],['Inglés / español',nf.format(L.en||0)+' / '+nf.format(L.es||0)]]);
   dayBars($('wdays'),w.days);
   rank($('wsrc'),(w.sources||[]).filter(s=>s[0]!=='ref:test').map(([k,v])=>[srcName(k,codes),v]),'Todavía no hay visitas.');
-  rank($('wout'),links(['GitHub del proyecto','BertoProject','TikTok','Instagram','YouTube','Órbita Webs'],w.outs,o=>'inglés '+o.en+' · español '+o.es+' · '+Object.entries(o.place).map(([k,v])=>(placeName[k]||k)+' '+v).join(', ')),'');
+  rank($('wout'),links(['★ Botón Estrella','Botón Seguir novedades','GitHub del proyecto','BertoProject','TikTok','Instagram','YouTube','Órbita Webs'],splitCta(w.outs),o=>o.cta?Object.entries(o.place).map(([k,v])=>'en '+(placeName[k]||k)+' '+v).join(', '):'inglés '+o.en+' · español '+o.es+' · '+Object.entries(o.place).map(([k,v])=>(placeName[k]||k)+' '+v).join(', ')),'');
  }
  const b=data.bio;
  if(b){const clicks=(b.outs||[]).reduce((a,o)=>a+o.n,0);
