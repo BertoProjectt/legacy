@@ -10,7 +10,9 @@ Bugs found while running modern apps on old systems: what they look like, why th
 | 2 | [Claude Desktop 18 won't transpile: "Maximum call stack size exceeded"](#2-claude-desktop-18-wont-transpile-maximum-call-stack-size-exceeded) | Claude Desktop | macOS 10.15 | Fixed (2026-12-05) |
 | 3 | [Claude Desktop 18 fails on launch: APIs missing in Electron 32](#3-claude-desktop-18-fails-on-launch-apis-missing-in-electron-32) | Claude Desktop | macOS 10.15 | Fixed (2026-12-05) |
 | 4 | [Black dialogs and menus (gradient masks)](#4-black-dialogs-and-menus-gradient-masks) | Claude Desktop | macOS 10.15 · Intel Iris | Fixed (2026-12-06) |
-| 5 | [In full screen the title bar covers Claude's top bar](#5-in-full-screen-the-title-bar-covers-claudes-top-bar) | Claude Desktop | macOS 10.15 | Fixed (2026-12-06) |
+| 5 | [In full screen the title bar covers Claude's top bar](#5-in-full-screen-the-title-bar-covers-claudes-top-bar) | Claude Desktop | macOS 10.15 | Reverted (2026-12-09): native full screen |
+| 6 | [The thread browser and Remote Control say Claude isn't set up](#6-the-thread-browser-and-remote-control-say-claude-isnt-set-up) | Claude Desktop | macOS 10.15 · no Secure Enclave | Fixed (2026-12-09) |
+| 7 | [Code tab: "This version of macOS isn't supported" (Claude Code 2.1.337)](#7-code-tab-this-version-of-macos-isnt-supported-claude-code-21337) | Claude Desktop · Claude Code | macOS 10.15 | Fixed (2026-12-09) |
 
 Found another one? Open an [issue](https://github.com/BertoProjectt/legacy/issues/new?labels=bug) with a screenshot, your system, the app version and what the log says.
 
@@ -110,6 +112,9 @@ Those areas scroll and fade at the edges with `mask-image: linear-gradient(...)`
 
 **App:** Claude Desktop (Electron 32 port) · **System:** macOS 10.15.7 with an auto-hiding menu bar
 
+> **Update 2026-12-09: reverted.** With this mode the green button still sometimes opened native full screen in another Space, the port undid it and there was no way out (Chromium re-enables `fullscreenable` whenever size limits change). It has been removed: the traffic lights work like in any app (native full screen, with Electron's grey bar when the pointer goes to the top). The text below is kept as a record.
+
+
 ### What it looks like
 
 With Claude in full screen, moving the pointer to the top makes macOS slide down the menu bar and a grey title bar reading "Claude". Both sit on top of Claude's own bar (sidebar toggle, back, forward…), the traffic lights are cut off and those buttons can't be clicked.
@@ -135,3 +140,56 @@ Two earlier attempts were dropped: moving the views down 46 px when the pointer 
 ### Side effect it also fixes
 
 Native full screen opens a separate desktop. After every rebuild macOS asks for keychain access on launch, and that dialog got stuck on the blank desktop: Claude looked frozen (white screen, log stopped at `Starting app`). With no separate desktop, the dialog shows in front. If it happens again: ⌃→ or Mission Control, find the "Claude Safe Storage" dialog and click **Always Allow**.
+
+---
+
+## 6. The thread browser and Remote Control say Claude isn't set up
+
+**App:** Claude Desktop 18.5x (Electron 32 port) · **System:** macOS 10.15.7, 2013 MacBook Pro without Secure Enclave
+
+### What it looks like
+
+In the new threads, opening the browser shows "Claude isn't fully set up yet, so the thread's browser can't open. Quit Claude and reopen it" or "Claude couldn't finish setting up on your computer, so nothing changed". Restarting doesn't help. On the phone, Remote Control sessions show as offline.
+
+### Why it happens
+
+Two causes at once:
+
+1. **Device registration.** The app registers the Mac with a key that `claude-native` creates in the keychain, inside an access group that needs Anthropic's entitlement. With the port's local signature the keychain answers `OSStatus -34018`, and this Mac has no Secure Enclave, so registration never completes (`[device-registry] enclave key unavailable` in `main.log`).
+2. **`net.WebSocket`.** Since 18.5x the computer bridge always uses `electron.net.WebSocket`, which Electron 32 lacks; the `ws` fallback that `inject.js` used to force is gone.
+
+### How it's fixed
+
+[`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js):
+
+- Wraps `@ant/claude-native`: if `hardwareKeyGetOrCreate` fails, it creates a **software P-256 key** per tag (`0600` file in `~/Library/Application Support/Claude/cc-port-device-keys/`) and signs with it. It reports `isHardwareBacked: false`, the same "software_shim" mode the app uses on PCs without a TPM: no hardware is faked and no check is skipped.
+- Adds a WHATWG-compatible `net.WebSocket` built on the app's own `ws` package, with session cookies when requested.
+
+The log then shows `[remote-tools-device] device registered` and `connect frame sent: device_id keyed`.
+
+Note: if the thread runs on **another computer** ("Running on pc6-11"), "Browser" is greyed out on this Mac. That's expected: the browser lives on the thread's computer.
+
+---
+
+## 7. Code tab: "This version of macOS isn't supported" (Claude Code 2.1.337)
+
+**App:** Claude Desktop 18.5x, Code tab (native Claude Code 2.1.337) · **System:** macOS 10.15.7
+
+### What it looks like
+
+![The Code tab shows "This version of macOS isn't supported. Update macOS to continue."](img/claude-code-macos-no-compatible.png)
+
+In `main.log`: `Claude Code process exited with code 134. dyld: Symbol not found: __ZTTNSt3__119basic_ostringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE`. Before that, downloading the new version already failed with `Cannot perform %TypedArray%.prototype.set on a detached ArrayBuffer` and it stayed on 2.1.330.
+
+### Why it happens
+
+- The new binary uses `std::basic_ostringstream<char>` and `std::atomic::wait/notify` (`__libcpp_atomic_wait`, `__libcpp_atomic_monitor`, `__cxx_atomic_notify_all`), which Catalina's libc++ doesn't export.
+- While unpacking the `.tar.zst`, the app frees each written chunk with `buffer.transfer(0)`. The zstd polyfill (`fzstd`) kept references to those chunks and later read freed memory.
+
+### How it's fixed
+
+- [`compat/cxx.cpp`](../macos-catalina/claude-desktop/compat/cxx.cpp) instantiates `basic_ostringstream`/`basic_istringstream` and defines the three wait functions with a per-address counter (waiters re-check the value, so a short wait is enough).
+- [`shims/node-shim.js`](../macos-catalina/claude-desktop/shims/node-shim.js) copies each chunk before handing it to `fzstd`.
+
+Verified: `claude --version` → `2.1.337 (Claude Code)` and a `-p` prompt answers.
+

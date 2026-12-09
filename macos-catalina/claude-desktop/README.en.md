@@ -13,7 +13,7 @@
 | Official app | Requires macOS 13 (Electron 45 + Swift addon `@ant/claude-swift`) |
 | Port | Same app code on **Electron 32.3.3** (the last that runs on 10.15) |
 | Code | This folder: `setup.sh`, `build.sh`, `update.sh`, `inject.js`, `shims/`, `compat/`, `icon/`, `signing/`, `tools/` |
-| Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 · Claude Desktop **18.35363.2** (2026-12-05) |
+| Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 · Claude Desktop **18.57950.1** (2026-12-09) · native Claude Code 2.1.337 in the Code tab |
 
 ## Which option should I pick?
 
@@ -96,7 +96,7 @@ security delete-identity -c "Claude Port Local Signing"   # optional
 | `esbuild` won't start | Native binary for newer macOS | `esbuild-wasm` |
 | Code tab: `dyld: Symbol not found: __ZTVNSt3__115basic_stringbuf…` | macOS 13 binary | Bridge dylibs + `install_name_tool` |
 | Whole main-process network fails with `net::ERR_FAILED`, 20–60 s freezes | "Claude Safe Storage" keychain prompt at launch; partition list keyed by *cdhash* | `update.sh` adds the new cdhash; otherwise **Always Allow** and restart |
-| Browser / "Connect to your computer" loops: "transport flag flipped to net — reconnecting" (`u.net.WebSocket is not a constructor`) | No `net.WebSocket` in Electron 32 | `inject.js` forces the `ws` transport |
+| Browser / "Connect to your computer" loops: "transport flag flipped to net — reconnecting" (`u.net.WebSocket is not a constructor`) | No `net.WebSocket` in Electron 32 (since 18.5x the app no longer ships the `ws` fallback) | `main-shim.js` adds a WHATWG-compatible `net.WebSocket` built on the app's own `ws` package, with session cookies when requested |
 | Cookie import: `ERR_SQLITE_UNAVAILABLE` | No `node:sqlite` in Node 20 | Polyfill over `/usr/bin/sqlite3` |
 | Chrome import: "keychain binding unavailable" | Missing `keychain.deriveBrowserSafeStorageKey` | `security find-generic-password` + PBKDF2 (`saltysalt`, 1003, 16 bytes) |
 | `TypeError: Cannot create proxy with a non-object` | claude-swift replacement had no `vm` | `vm` stub |
@@ -104,12 +104,14 @@ security delete-identity -c "Claude Port Local Signing"   # optional
 | Browser pane closes when switching mobile/desktop view | No `View.setBorderRadius` | Polyfill |
 | `[ClipboardGuard] snapshot failed — Insufficient number of arguments` | Electron 45 clipboard API | Polyfill |
 | `example.com` shows `chrome-error` | ISP DNS | 1.1.1.1 / 8.8.8.8 ([`../red-y-dns`](../red-y-dns/README.en.md)) |
-| `enclave key unavailable` / `OSStatus -34018` | No Secure Enclave | Harmless (except "Devices", see [`../control-desde-movil`](../control-desde-movil/README.en.md)) |
+| Thread browser: "Claude isn't fully set up…" / "Claude couldn't finish setting up on your computer"; phone Remote Control offline ([bug #6](../../bugs/README.en.md#6-the-thread-browser-and-remote-control-say-claude-isnt-set-up)) | Device registration signs with a key kept in the keychain under an access group that needs Anthropic's entitlement (`OSStatus -34018` with the local signature), and this Mac has no Secure Enclave | `main-shim.js`: if `claude-native` can't create the key, a software P-256 key is used (`0600` file in `~/Library/Application Support/Claude/cc-port-device-keys/`). It reports `isHardwareBacked: false`, as the app does on PCs without a TPM: no hardware is faked |
 | Code-tab terminal: "Could not start the shell" (`posix_spawn failed: Permission denied`) | asar pack loses `+x` on `node-pty/spawn-helper` | `build.sh` copies exec bits |
 | Grey skeleton on launch | On Electron 32 + 10.15 an on-screen web view can stop getting frames (`requestAnimationFrame` stalls) | `main-shim.js` watches foreground views and, if they don't paint, toggles visibility → re-attaches → restarts the renderer |
 | Built-in browser, menus or previews turn **black** ([bug #1](../../bugs/README.en.md#1-black-panels-menus-and-previews), with screenshots) | With a menu on top, the app hides the view and shows a picture of the page in a `<canvas>`. The GPU-accelerated 2D canvas (Intel Iris + 10.15) sometimes composites black even though its content is fine | `app.commandLine.appendSwitch("disable-accelerated-2d-canvas")` in `main-shim.js`: the canvas is drawn in software |
 | Long dialogs and menus with a **black** body ([bug #4](../../bugs/README.en.md#4-black-dialogs-and-menus-gradient-masks)) | The GPU composites layers with a gradient `mask-image` (scroll fade) as black | `main-shim.js` removes those masks from the stylesheets; `url()` icon masks are kept |
-| In full screen the title bar covers Claude's bar ([bug #5](../../bugs/README.en.md#5-in-full-screen-the-title-bar-covers-claudes-top-bar)) | Electron makes the title bar opaque in full screen and on 10.15 it shows grey | "Full screen" = the normal window filling the screen (built-in traffic lights, no grey bar); the green button zooms |
+| In full screen the title bar covers Claude's bar ([bug #5](../../bugs/README.en.md#5-in-full-screen-the-title-bar-covers-claudes-top-bar)) | Electron makes the title bar opaque in full screen and it shows grey on 10.15 | A custom "full screen" (window filling the screen, traffic lights kept) was tried, but the green button ended up in another Space and you couldn't leave it. **Since 2026-12-09 the normal macOS full screen is used** (traffic lights like any app) |
+| Code tab: "This version of macOS isn't supported" (Claude Code 2.1.337: `dyld: Symbol not found: __ZTTNSt3__119basic_ostringstream…`) | The new binary uses `basic_ostringstream<char>` and `std::atomic::wait/notify` from macOS 11+ libc++ | `compat/cxx.cpp` adds them (explicit instantiation and a counter-based wait) |
+| Code tab stuck on an old version: `Cannot perform %TypedArray%.prototype.set on a detached ArrayBuffer` while unpacking | The app frees (`buffer.transfer(0)`) each chunk once written and `fzstd` kept references to its input | `node-shim.js` copies each chunk before handing it to `fzstd` |
 | 18.x: `Maximum call stack size exceeded` while transpiling ([bug #2](../../bugs/README.en.md#2-claude-desktop-18-wont-transpile-maximum-call-stack-size-exceeded)) | 8 MB deeply nested files overflow esbuild-wasm's stack | `--stack-size=56000` for the child process + `ulimit -s 65520` |
 | 18.x: `RegExp.escape`, `isDestroyed`, `app.isActive`, `setSharedTextureReceiver` ([bug #3](../../bugs/README.en.md#3-claude-desktop-18-fails-on-launch-apis-missing-in-electron-32)) | Node 22–24 and Electron 39–45 APIs | Polyfills in `node-shim.js`, `main-shim.js` and `preload-shim.js` |
 
@@ -117,13 +119,14 @@ security delete-identity -c "Claude Port Local Signing"   # optional
 
 - Global quick-dictation shortcut (macOS 14+). Chat dictation works.
 - Local VM / Cowork (Virtualization.framework, macOS 13+).
-- "Devices" list in regular chat (needs Secure Enclave).
+- "Devices" list in regular chat (needs Secure Enclave); with the 2026-12-09 software key the computer now registers, but that list is untested.
+- **Thread browser turning black** with a menu or notice on top: it came back in 18.5x and is being investigated (the [bug #1](../../bugs/README.en.md#1-black-panels-menus-and-previews) fix is still in place).
 - `read_page` / screenshots with the browser pane hidden.
 
 ## FAQ
 
 **Can the Claude desktop app run on macOS Catalina?**
-Not the official build, which needs macOS 13 (Electron 45 and a Swift addon). This port rebuilds the same app code on Electron 32.3.3, the last Electron that runs on 10.15, from the official app you download yourself. Tested with Claude Desktop 18.35363.2 in December 2026.
+Not the official build, which needs macOS 13 (Electron 45 and a Swift addon). This port rebuilds the same app code on Electron 32.3.3, the last Electron that runs on 10.15, from the official app you download yourself. Tested with Claude Desktop 18.57950.1 in December 2026.
 
 **What doesn't work in the Catalina port?**
 The local VM and Cowork (they need Virtualization.framework from macOS 13), the Devices list in regular chat (Secure Enclave) and page reading or screenshots while the browser pane is hidden. Everything else, including the Code tab and computer use, works.

@@ -63,7 +63,7 @@ find the latest version that works, check its signature, block updates and docum
 | I want… | On macOS 10.15 Catalina | Guide |
 |---|---|---|
 | **Claude Code** with **Opus 5.5** | Install 2.1.112 and let it update itself to the current native build with bridge dylibs ([`actualizar-claude-code.sh`](macos-catalina/claude-code/actualizar-claude-code.sh)); plan B: 2.1.112 patched to report 2.1.280 | [claude-code](macos-catalina/claude-code/README.en.md) |
-| The official **Claude Desktop** app (18.35363.2) | Rebuilt on **Electron 32.3.3** with shims and bridge dylibs | [claude-desktop](macos-catalina/claude-desktop/README.en.md) |
+| The official **Claude Desktop** app (18.57950.1) | Rebuilt on **Electron 32.3.3** with shims and bridge dylibs | [claude-desktop](macos-catalina/claude-desktop/README.en.md) |
 | **VS Code** + Claude Code extension | VS Code **1.94.2** / 1.97.2 (Intel) + extension **1.0.31** | [vscode](macos-catalina/vscode/README.en.md) |
 | **Spotify** | **1.2.37.701** (last version for 10.15) + new icon + updates blocked; Alexa via Spotify Connect | [spotify](macos-catalina/spotify/README.en.md) |
 | **ffmpeg** | MacPorts `ffmpeg 9.0.2` (Homebrew is gone, static builds need macOS 12) | [ffmpeg](macos-catalina/ffmpeg/README.en.md) |

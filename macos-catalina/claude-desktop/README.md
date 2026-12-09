@@ -12,7 +12,7 @@
 | Seguridad | Electron 32 ya no recibe parches de seguridad. Firma ad-hoc local. Úsala con cuentas y sitios de confianza. |
 | App oficial | Exige macOS 13 (Electron 45 + addon Swift `@ant/claude-swift`) |
 | Port | Mismo código de la app sobre **Electron 32.3.3** (el último que arranca en 10.15) |
-| Versión probada | Claude Desktop **18.35363.2** (2026-12-05) · Claude Code nativo 2.1.330 en la pestaña Code |
+| Versión probada | Claude Desktop **18.57950.1** (2026-12-09) · Claude Code nativo 2.1.337 en la pestaña Code |
 | Todo el código | Esta carpeta: `setup.sh`, `build.sh`, `update.sh`, `inject.js`, `shims/`, `compat/`, `icon/`, `signing/`, `tools/` |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
 
@@ -126,7 +126,7 @@ security delete-identity -c "Claude Port Local Signing"   # opcional
 | Importar cookies: `ERR_SQLITE_UNAVAILABLE` | Electron 32 (Node 20) no trae `node:sqlite` | Polyfill sobre `/usr/bin/sqlite3` |
 | Importar desde Chrome: "keychain binding unavailable" | Faltaba `keychain.deriveBrowserSafeStorageKey` en claude-swift | `security find-generic-password` + PBKDF2 (`saltysalt`, 1003, 16 bytes) |
 | No sale el aviso de importar cookies | Los flags remotos no cargan si la red está rota | Reiniciar Claude con la red bien |
-| "Conectar con tu ordenador" / navegador: bucle "transport flag flipped to net — reconnecting" (`u.net.WebSocket is not a constructor`) | Electron 32 no tiene `net.WebSocket` | `inject.js` fuerza el transporte `ws` (la función `Jra()` de "claude-bridge-ws" devuelve `false`) |
+| "Conectar con tu ordenador" / navegador: bucle "transport flag flipped to net — reconnecting" (`u.net.WebSocket is not a constructor`) | Electron 32 no tiene `net.WebSocket` (desde la 18.5x la app ya no trae el transporte `ws` de respaldo) | `main-shim.js` añade un `net.WebSocket` compatible (WHATWG) sobre el paquete `ws` de la propia app, con las cookies de la sesión cuando se piden |
 | `TypeError: Cannot create proxy with a non-object` | El sustituto de claude-swift no tenía `vm` | Stub de `vm` (sin virtualización) |
 | Sin notificaciones | claude-swift no carga | Notificaciones con `Electron.Notification` |
 | Uso del ordenador "requiere macOS 14" | Suelo de versión en la app | Parche `isMacosBelowComputerUseFloor` → `false` |
@@ -135,13 +135,15 @@ security delete-identity -c "Claude Port Local Signing"   # opcional
 | `[ClipboardGuard] snapshot failed — Insufficient number of arguments` | `clipboard.read()` sin argumentos y `ClipboardItem` son de Electron 45 | Polyfill en `main-shim.js` |
 | `example.com` abre `chrome-error` | El DNS del operador no la resolvía | DNS 1.1.1.1 / 8.8.8.8 ([`../red-y-dns`](../red-y-dns)) |
 | `security import`: "MAC verification failed" | OpenSSL 3 exporta PKCS#12 moderno | Exportar con `-legacy` / 3DES / SHA1 |
-| "enclave key unavailable" / `OSStatus -34018` en el log | El Mac no tiene Secure Enclave | Normal; no afecta al uso (sí a la lista "Dispositivos", ver [`../control-desde-movil`](../control-desde-movil)) |
+| Navegador de los hilos: «Claude aún no está configurado del todo…» / «Claude no ha podido terminar de configurarse en tu ordenador»; Remote Control del móvil sin conexión ([bug #6](../../bugs#6-el-navegador-de-los-hilos-y-remote-control-dicen-que-claude-no-está-configurado)) | El registro del ordenador firma con una clave guardada en el llavero bajo un grupo que exige el *entitlement* de Anthropic (`OSStatus -34018` con la firma local) y este Mac no tiene Secure Enclave | `main-shim.js`: si `claude-native` no puede crear la clave, se usa una clave P-256 por software (fichero `0600` en `~/Library/Application Support/Claude/cc-port-device-keys/`). Se declara `isHardwareBacked: false`, igual que la app hace en PCs sin TPM: no se finge hardware |
 | Terminal de la pestaña Code: "No se ha podido iniciar el shell" (`posix_spawn failed: Permission denied`) | `asar extract/pack` pierde el bit `+x` de `node-pty/spawn-helper` (y `github-mcp-server`) | `build.sh` copia los permisos de ejecución del paquete original |
 | "Cambios" de la pestaña Code vacío | La sesión no está en una carpeta con Git (el home no lo es) | Abrir la sesión en una carpeta con repositorio Git |
 | Esqueleto gris al abrir | En Electron 32 sobre 10.15 una vista web puede quedarse sin fotogramas estando en pantalla (`requestAnimationFrame` no avanza) | `main-shim.js` vigila las vistas en primer plano y, si no pintan, alterna su visibilidad → las vuelve a colgar → reinicia su renderer |
 | Navegador interno, menús o vistas previas **en negro** ([bug #1](../../bugs#1-paneles-menús-y-vistas-previas-en-negro), con fotos) | Con un menú encima, la app oculta la vista y pone una foto de la página en un `<canvas>`. El canvas 2D acelerado por GPU (Intel Iris + 10.15) a veces se compone en negro aunque su contenido esté bien | `app.commandLine.appendSwitch("disable-accelerated-2d-canvas")` en `main-shim.js`: el canvas se pinta por software |
 | Modales y menús largos con el interior **en negro** ([bug #4](../../bugs#4-modales-y-menús-con-el-interior-en-negro-máscaras-degradadas)) | La GPU compone en negro las capas con `mask-image` en degradado (difuminado de scroll) | `main-shim.js` quita esas máscaras de las hojas de estilo; las de iconos (`url()`) se respetan |
-| En pantalla completa la barra de título tapa la de Claude ([bug #5](../../bugs#5-en-pantalla-completa-la-barra-de-título-tapa-la-barra-de-claude)) | Electron hace opaca la barra de título en pantalla completa y en 10.15 se ve gris | «Pantalla completa» = la ventana normal ocupando toda la pantalla (semáforos integrados, sin barra gris); el botón verde maximiza |
+| En pantalla completa la barra de título tapa la de Claude ([bug #5](../../bugs#5-en-pantalla-completa-la-barra-de-título-tapa-la-barra-de-claude)) | Electron hace opaca la barra de título en pantalla completa y en 10.15 se ve gris | Se probó una «pantalla completa» propia (ventana a toda pantalla con los semáforos), pero el botón verde acababa en otro Espacio y no se podía salir. **Desde el 2026-12-09 se usa la pantalla completa normal de macOS** (semáforo como cualquier app) |
+| Pestaña Code: «Esta versión de macOS no es compatible» (Claude Code 2.1.337: `dyld: Symbol not found: __ZTTNSt3__119basic_ostringstream…`) | El binario nuevo usa `basic_ostringstream<char>` y `std::atomic::wait/notify` de la libc++ de macOS 11+ | `compat/cxx.cpp` los añade (instanciación explícita y una espera por contador) |
+| Pestaña Code se queda en una versión vieja: `Cannot perform %TypedArray%.prototype.set on a detached ArrayBuffer` al descomprimir | La app libera (`buffer.transfer(0)`) cada trozo ya escrito y `fzstd` guardaba referencias a la entrada | `node-shim.js` copia cada trozo antes de pasarlo a `fzstd` |
 | 18.x: `Maximum call stack size exceeded` al transpilar ([bug #2](../../bugs#2-claude-desktop-18-no-transpila-maximum-call-stack-size-exceeded)) | Archivos de 8 MB muy anidados desbordan la pila de esbuild-wasm | `--stack-size=56000` al proceso hijo + `ulimit -s 65520` |
 | 18.x: `RegExp.escape`, `isDestroyed`, `app.isActive`, `setSharedTextureReceiver` ([bug #3](../../bugs#3-claude-desktop-18-falla-al-arrancar-apis-que-no-existen-en-electron-32)) | APIs de Node 22–24 y Electron 39–45 | Polyfills en `node-shim.js`, `main-shim.js` y `preload-shim.js` |
 
@@ -149,7 +151,8 @@ security delete-identity -c "Claude Port Local Signing"   # opcional
 
 - **Dictado de acceso rápido** (el atajo global, macOS 14+). El dictado del chat sí funciona (es web).
 - **Máquina virtual / Cowork local** (requiere Virtualization.framework de macOS 13+).
-- **Lista "Dispositivos"** del chat normal: necesita Secure Enclave (ver [`../control-desde-movil`](../control-desde-movil)).
+- **Lista "Dispositivos"** del chat normal: necesita Secure Enclave (ver [`../control-desde-movil`](../control-desde-movil)); con la clave por software del 2026-12-09 el ordenador ya se registra, pero esa lista no está comprobada.
+- **Navegador del hilo en negro** con un menú o aviso encima: ha vuelto a pasar en la 18.5x y se está investigando (el arreglo del [bug #1](../../bugs#1-paneles-menús-y-vistas-previas-en-negro) sigue puesto).
 - Con el panel del navegador **oculto**, `read_page` devuelve una página vacía (viewport 0×0) y las capturas fallan ("the Browser pane is not displayed"): hay que tenerlo visible.
 - Si Anthropic cambia el código interno, algún parche de `inject.js` puede dejar de aplicarse. El build se para y lo avisa.
 
@@ -170,7 +173,7 @@ security delete-identity -c "Claude Port Local Signing"   # opcional
 ## Preguntas frecuentes
 
 **¿Funciona la app de escritorio de Claude en macOS Catalina?**
-La oficial no: pide macOS 13 (Electron 45 y un complemento en Swift). Este port reconstruye el mismo código de la app sobre Electron 32.3.3, el último Electron que funciona en 10.15, a partir de la app oficial que descargas tú. Probado con Claude Desktop 18.35363.2 en diciembre de 2026.
+La oficial no: pide macOS 13 (Electron 45 y un complemento en Swift). Este port reconstruye el mismo código de la app sobre Electron 32.3.3, el último Electron que funciona en 10.15, a partir de la app oficial que descargas tú. Probado con Claude Desktop 18.57950.1 en diciembre de 2026.
 
 **¿Qué no funciona en el port para Catalina?**
 La máquina virtual local y Cowork (necesitan Virtualization.framework de macOS 13), la lista de Dispositivos del chat normal (Secure Enclave) y leer la página o hacer capturas con el panel del navegador oculto. Todo lo demás, incluida la pestaña Code y el uso del ordenador, funciona.

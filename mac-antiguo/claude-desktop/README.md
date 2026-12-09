@@ -11,7 +11,7 @@
 | Dificultad | Reconstrucción · Electron 32 + polyfills, todo automático con `setup.sh` |
 | Origen | App oficial que descarga el script; se reconstruye en tu Mac. No se redistribuye. |
 | Seguridad | Electron 32 ya no recibe parches de seguridad. Firma local. Úsala con cuentas y sitios de confianza. |
-| Probado en | MacBook Pro 2013 · macOS 10.15.7 · Claude Desktop 18.35363.2 · diciembre de 2026 |
+| Probado en | MacBook Pro 2013 · macOS 10.15.7 · Claude Desktop 18.57950.1 · diciembre de 2026 |
 
 ## Por qué no abre la app oficial
 

@@ -11,7 +11,7 @@
 | Difficulty | Rebuild · Electron 32 + polyfills, fully automated by `setup.sh` |
 | Source | The official app, downloaded by the script and rebuilt on your Mac. Nothing is redistributed. |
 | Security | Electron 32 no longer gets security patches. Local signature. Use it with trusted accounts and sites. |
-| Tested on | MacBook Pro 2013 · macOS 10.15.7 · Claude Desktop 18.35363.2 · December 2026 |
+| Tested on | MacBook Pro 2013 · macOS 10.15.7 · Claude Desktop 18.57950.1 · December 2026 |
 
 ## Why the official app won't open
 

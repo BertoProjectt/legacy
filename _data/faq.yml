@@ -24,7 +24,7 @@ mac-antiguo/ia/README.md:
 - q: ¿Hay app de Gemini para un Mac antiguo?
   a: No. La app de Gemini para Mac pide macOS 15 Sequoia y un Mac con Apple Silicon, así que no funciona en ningún Mac Intel. En un Mac antiguo se usa gemini.google.com en el navegador.
 - q: ¿Qué IA tiene app de escritorio que funcione en macOS Catalina?
-  a: Claude, con el port de Claude Desktop de esta web, que reconstruye la app oficial sobre Electron 32. Probado con Claude Desktop 18.35363.2 en macOS 10.15.7.
+  a: Claude, con el port de Claude Desktop de esta web, que reconstruye la app oficial sobre Electron 32. Probado con Claude Desktop 18.57950.1 en macOS 10.15.7.
 - q: ¿Puedo usar una IA para programar en un Mac antiguo?
   a: Sí. Claude Code funciona en Catalina con la versión actual y Claude Opus 5.5, en la terminal y dentro de VS Code 1.97.2.
 - q: ¿Tengo que actualizar macOS para usar ChatGPT, Gemini o Claude?
@@ -35,7 +35,7 @@ mac-antiguo/ia/README.en.md:
 - q: Is there a Gemini app for an old Mac?
   a: No. The Gemini Mac app needs macOS 15 Sequoia and an Apple Silicon Mac, so it doesn't run on any Intel Mac. On an old Mac, use gemini.google.com in the browser.
 - q: Which AI has a desktop app that runs on macOS Catalina?
-  a: Claude, with this site's Claude Desktop port, which rebuilds the official app on Electron 32. Tested with Claude Desktop 18.35363.2 on macOS 10.15.7.
+  a: Claude, with this site's Claude Desktop port, which rebuilds the official app on Electron 32. Tested with Claude Desktop 18.57950.1 on macOS 10.15.7.
 - q: Can I use an AI for coding on an old Mac?
   a: Yes. Claude Code runs on Catalina with the current version and Claude Opus 5.5, in the terminal and inside VS Code 1.97.2.
 - q: Do I have to upgrade macOS to use ChatGPT, Gemini or Claude?
@@ -304,7 +304,7 @@ macos-catalina/claude-code/README.en.md:
   a: We haven't tested it. On Big Sur and Monterey the same method should work; on Mojave and High Sierra it's harder because Node 18 is missing. What we know about each system is in Claude Code on an old Mac.
 macos-catalina/claude-desktop/README.md:
 - q: ¿Funciona la app de escritorio de Claude en macOS Catalina?
-  a: 'La oficial no: pide macOS 13 (Electron 45 y un complemento en Swift). Este port reconstruye el mismo código de la app sobre Electron 32.3.3, el último Electron que funciona en 10.15, a partir de la app oficial que descargas tú. Probado con Claude Desktop 18.35363.2 en diciembre de 2026.'
+  a: 'La oficial no: pide macOS 13 (Electron 45 y un complemento en Swift). Este port reconstruye el mismo código de la app sobre Electron 32.3.3, el último Electron que funciona en 10.15, a partir de la app oficial que descargas tú. Probado con Claude Desktop 18.57950.1 en diciembre de 2026.'
 - q: ¿Qué no funciona en el port para Catalina?
   a: La máquina virtual local y Cowork (necesitan Virtualization.framework de macOS 13), la lista de Dispositivos del chat normal (Secure Enclave) y leer la página o hacer capturas con el panel del navegador oculto. Todo lo demás, incluida la pestaña Code y el uso del ordenador, funciona.
 - q: ¿Es seguro?
@@ -317,7 +317,7 @@ macos-catalina/claude-desktop/README.md:
   a: Sí. claude.ai funciona en el navegador, con los mismos modelos y Proyectos. Lo que solo da la app es el navegador interno, el uso del ordenador y la pestaña Code.
 macos-catalina/claude-desktop/README.en.md:
 - q: Can the Claude desktop app run on macOS Catalina?
-  a: Not the official build, which needs macOS 13 (Electron 45 and a Swift addon). This port rebuilds the same app code on Electron 32.3.3, the last Electron that runs on 10.15, from the official app you download yourself. Tested with Claude Desktop 18.35363.2 in December 2026.
+  a: Not the official build, which needs macOS 13 (Electron 45 and a Swift addon). This port rebuilds the same app code on Electron 32.3.3, the last Electron that runs on 10.15, from the official app you download yourself. Tested with Claude Desktop 18.57950.1 in December 2026.
 - q: What doesn't work in the Catalina port?
   a: The local VM and Cowork (they need Virtualization.framework from macOS 13), the Devices list in regular chat (Secure Enclave) and page reading or screenshots while the browser pane is hidden. Everything else, including the Code tab and computer use, works.
 - q: Is it safe?

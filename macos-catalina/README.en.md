@@ -13,7 +13,7 @@ Guides tested on a **late-2013 MacBook Pro** (MacBookPro11,1: dual-core Intel Co
 | App | Status | Version that works | Guide |
 |---|---|---|---|
 | **Claude Code** (CLI) | ✅ | 2.1.112, which updates itself to the current native build (2.1.337) with bridge dylibs · plan B: patched to 2.1.280 | [claude-code](claude-code/README.en.md) |
-| **Claude Desktop** | ✅ | Official app 18.35363.2 ported to Electron 32 | [claude-desktop](claude-desktop/README.en.md) |
+| **Claude Desktop** | ✅ | Official app 18.57950.1 ported to Electron 32 | [claude-desktop](claude-desktop/README.en.md) |
 | **VS Code** + Claude Code extension | ✅ | VS Code 1.94.2 / 1.97.2 Intel + extension 1.0.31 | [vscode](vscode/README.en.md) |
 | **Spotify** | ✅ | 1.2.37.701 + new icon | [spotify](spotify/README.en.md) |
 | **ffmpeg** | ✅ | 9.0.2 via MacPorts | [ffmpeg](ffmpeg/README.en.md) |

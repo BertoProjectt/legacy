@@ -8,7 +8,7 @@
 |---|---|
 | Status | ✅ Catalina (all three) · ❔ Big Sur and Monterey · Mojave and High Sierra: web only |
 | Official requirement | macOS 13+ for [Claude Desktop](https://support.claude.com/en/articles/10065433-install-claude-desktop) and [Claude Code](https://code.claude.com/docs/en/setup) |
-| Tested on | MacBook Pro 2013 · macOS 10.15.7 · Claude Code 2.1.337 with Opus 5.5 · Claude Desktop 18.35363.2 · December 2026 |
+| Tested on | MacBook Pro 2013 · macOS 10.15.7 · Claude Code 2.1.337 with Opus 5.5 · Claude Desktop 18.57950.1 · December 2026 |
 
 ## The table: what works on each macOS
 
@@ -52,6 +52,6 @@ Yes, with VS Code 1.94.2 or 1.97.2 and the Claude Code extension 1.0.31. See the
 
 - [Install Claude Desktop (Claude Help Center)](https://support.claude.com/en/articles/10065433-install-claude-desktop): macOS requirements
 - [Set up Claude Code (official docs)](https://code.claude.com/docs/en/setup): system requirements
-- Tested here: Claude Code 2.1.337 answering with Opus 5.5 (5 December 2026) and Claude Desktop 18.35363.2 on macOS 10.15.7
+- Tested here: Claude Code 2.1.337 answering with Opus 5.5 (5 December 2026) and Claude Desktop 18.57950.1 on macOS 10.15.7
 
 [← Modern apps on an old Mac](../README.en.md)

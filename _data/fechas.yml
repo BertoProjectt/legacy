@@ -1,230 +1,230 @@
 # Fechas de cada página (datePublished / dateModified y la línea 'Actualizado').
 # Se regenera con: python3 _tools/genfechas.py
 404.html:
-  cambiada: '2026-12-08'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 AGENTS.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 CLAUDE.md:
-  cambiada: '2026-12-05'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 CONTRIBUTING.md:
-  cambiada: '2026-12-05'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 README.es.md:
-  cambiada: '2026-12-09'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 README.md:
-  cambiada: '2026-12-09'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 _includes/footer.html:
-  cambiada: '2026-12-06'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 _includes/star.html:
-  cambiada: '2026-12-09'
-  creada: '2026-12-09'
+  cambiada: '%cs'
+  creada: '%cs'
 _layouts/guide.html:
-  cambiada: '2026-12-09'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 bugs/README.en.md:
-  cambiada: '2026-12-06'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 bugs/README.md:
-  cambiada: '2026-12-06'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 educaandos/README.en.md:
-  cambiada: '2026-12-05'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 educaandos/README.md:
-  cambiada: '2026-12-05'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 es/index.html:
-  cambiada: '2026-12-09'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 index.html:
-  cambiada: '2026-12-09'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/README.en.md:
-  cambiada: '2026-12-09'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/README.md:
-  cambiada: '2026-12-09'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/adaptar/README.en.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/adaptar/README.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/big-sur/README.en.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/big-sur/README.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/claude-code/README.en.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/claude-code/README.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/claude-desktop/README.en.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/claude-desktop/README.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/claude/README.en.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/claude/README.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/high-sierra/README.en.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/high-sierra/README.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/ia/README.en.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/ia/README.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/mojave/README.en.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/mojave/README.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/monterey/README.en.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/monterey/README.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/navegadores/README.en.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/navegadores/README.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/python-homebrew/README.en.md:
-  cambiada: '2026-12-09'
-  creada: '2026-12-09'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/python-homebrew/README.md:
-  cambiada: '2026-12-09'
-  creada: '2026-12-09'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/spotify/README.en.md:
-  cambiada: '2026-12-09'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/spotify/README.md:
-  cambiada: '2026-12-09'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/vscode/README.en.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 mac-antiguo/vscode/README.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/README.en.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/README.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/claude-code/README.en.md:
-  cambiada: '2026-12-09'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/claude-code/README.md:
-  cambiada: '2026-12-09'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/claude-desktop/README.en.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/claude-desktop/README.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/control-desde-movil/README.en.md:
-  cambiada: '2026-12-05'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/control-desde-movil/README.md:
-  cambiada: '2026-12-05'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/displaylink/README.en.md:
-  cambiada: '2026-12-05'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/displaylink/README.md:
-  cambiada: '2026-12-05'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/echo-dot-alexa/README.en.md:
-  cambiada: '2026-12-05'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/echo-dot-alexa/README.md:
-  cambiada: '2026-12-05'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/ffmpeg/README.en.md:
-  cambiada: '2026-12-05'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/ffmpeg/README.md:
-  cambiada: '2026-12-05'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/gather/README.en.md:
-  cambiada: '2026-12-05'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/gather/README.md:
-  cambiada: '2026-12-05'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/iconos-apps/README.en.md:
-  cambiada: '2026-12-05'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/iconos-apps/README.md:
-  cambiada: '2026-12-05'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/phonebox/README.en.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/phonebox/README.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/red-y-dns/README.en.md:
-  cambiada: '2026-12-05'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/red-y-dns/README.md:
-  cambiada: '2026-12-05'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/skills-claude-code/README.en.md:
-  cambiada: '2026-12-05'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/skills-claude-code/README.md:
-  cambiada: '2026-12-05'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/spotify/README.en.md:
-  cambiada: '2026-12-09'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/spotify/README.md:
-  cambiada: '2026-12-09'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/subtitulos-vosk/README.en.md:
-  cambiada: '2026-12-05'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/subtitulos-vosk/README.md:
-  cambiada: '2026-12-05'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/uv-python-graphify/README.en.md:
-  cambiada: '2026-12-05'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/uv-python-graphify/README.md:
-  cambiada: '2026-12-05'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/vscode/README.en.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 macos-catalina/vscode/README.md:
-  cambiada: '2026-12-08'
-  creada: '2026-12-05'
+  cambiada: '%cs'
+  creada: '%cs'
 panel/index.html:
-  cambiada: '2026-12-09'
-  creada: '2026-12-08'
+  cambiada: '%cs'
+  creada: '%cs'

@@ -48,7 +48,7 @@ La web chatgpt.com, sí, en un navegador actual como el Firefox actual. La app d
 No. La app de Gemini para Mac pide macOS 15 Sequoia y un Mac con Apple Silicon, así que no funciona en ningún Mac Intel. En un Mac antiguo se usa gemini.google.com en el navegador.
 
 **¿Qué IA tiene app de escritorio que funcione en macOS Catalina?**
-Claude, con el [port de Claude Desktop](../../macos-catalina/claude-desktop) de esta web, que reconstruye la app oficial sobre Electron 32. Probado con Claude Desktop 18.35363.2 en macOS 10.15.7.
+Claude, con el [port de Claude Desktop](../../macos-catalina/claude-desktop) de esta web, que reconstruye la app oficial sobre Electron 32. Probado con Claude Desktop 18.57950.1 en macOS 10.15.7.
 
 **¿Puedo usar una IA para programar en un Mac antiguo?**
 Sí. [Claude Code](../../macos-catalina/claude-code) funciona en Catalina con la versión actual y Claude Opus 5.5, en la terminal y dentro de VS Code 1.97.2.
@@ -62,6 +62,6 @@ No para las webs, que funcionan en un navegador actual. Para las apps oficiales 
 - [Usar la app de Gemini en Mac (Google)](https://support.google.com/gemini/answer/17011627)
 - [Instalar Claude Desktop (Anthropic)](https://support.claude.com/en/articles/10065433-install-claude-desktop)
 - [Instalación de Gemini CLI](https://github.com/google-gemini/gemini-cli/blob/main/docs/get-started/installation.mdx) · [Codex CLI](https://github.com/openai/codex)
-- Probado aquí: Claude Code 2.1.337 con Opus 5.5 y Claude Desktop 18.35363.2 en macOS 10.15.7 (diciembre de 2026)
+- Probado aquí: Claude Code 2.1.337 con Opus 5.5 y Claude Desktop 18.57950.1 en macOS 10.15.7 (diciembre de 2026)
 
 [← Apps modernas en un Mac antiguo](../)

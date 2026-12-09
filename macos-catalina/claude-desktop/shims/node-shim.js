@@ -39,7 +39,7 @@ if(typeof URL!=="undefined"&&!URL.parse){URL.parse=function(u,b){try{return new 
 try{var zl=gb("node:zlib");if(!zl.createZstdDecompress){
  var FZ=(function(){var module={exports:{}},exports=module.exports;/*FZSTD*/;return module.exports})();
  zl.createZstdDecompress=function(){var T=gb("node:stream").Transform,t;var d=new FZ.Decompress(function(c){t.push(Buffer.from(c))});
-  t=new T({transform:function(c,e,cb){try{d.push(new Uint8Array(c.buffer,c.byteOffset,c.length));cb()}catch(x){cb(x)}},flush:function(cb){try{d.push(new Uint8Array(0),true);cb()}catch(x){cb(x)}}});return t};
+  t=new T({transform:function(c,e,cb){try{d.push(new Uint8Array(c));cb()}catch(x){cb(x)}},flush:function(cb){try{d.push(new Uint8Array(0),true);cb()}catch(x){cb(x)}}});return t};
  zl.zstdDecompressSync=function(b){return Buffer.from(FZ.decompress(new Uint8Array(b.buffer,b.byteOffset,b.length)))};
 }}catch(e){}
 try{var fs_=gb("node:fs"),fsp=gb("node:fs/promises"),pth=gb("node:path");

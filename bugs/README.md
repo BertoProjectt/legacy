@@ -10,7 +10,9 @@ Aquí se documentan los fallos que aparecen al usar apps modernas en sistemas an
 | 2 | [Claude Desktop 18 no transpila: "Maximum call stack size exceeded"](#2-claude-desktop-18-no-transpila-maximum-call-stack-size-exceeded) | Claude Desktop | macOS 10.15 | Corregido (2026-12-05) |
 | 3 | [Claude Desktop 18 falla al arrancar: APIs que no existen en Electron 32](#3-claude-desktop-18-falla-al-arrancar-apis-que-no-existen-en-electron-32) | Claude Desktop | macOS 10.15 | Corregido (2026-12-05) |
 | 4 | [Modales y menús con el interior en negro (máscaras degradadas)](#4-modales-y-menús-con-el-interior-en-negro-máscaras-degradadas) | Claude Desktop | macOS 10.15 · Intel Iris | Corregido (2026-12-06) |
-| 5 | [En pantalla completa la barra de título tapa la barra de Claude](#5-en-pantalla-completa-la-barra-de-título-tapa-la-barra-de-claude) | Claude Desktop | macOS 10.15 | Corregido (2026-12-06) |
+| 5 | [En pantalla completa la barra de título tapa la barra de Claude](#5-en-pantalla-completa-la-barra-de-título-tapa-la-barra-de-claude) | Claude Desktop | macOS 10.15 | Revertido (2026-12-09): pantalla completa nativa |
+| 6 | [El navegador de los hilos y Remote Control dicen que Claude no está configurado](#6-el-navegador-de-los-hilos-y-remote-control-dicen-que-claude-no-está-configurado) | Claude Desktop | macOS 10.15 · sin Secure Enclave | Corregido (2026-12-09) |
+| 7 | [Pestaña Code: «Esta versión de macOS no es compatible» (Claude Code 2.1.337)](#7-pestaña-code-esta-versión-de-macos-no-es-compatible-claude-code-21337) | Claude Desktop · Claude Code | macOS 10.15 | Corregido (2026-12-09) |
 
 ¿Has encontrado otro? Abre un [issue](https://github.com/BertoProjectt/legacy/issues/new?labels=bug) con una captura, el sistema, la versión de la app y lo que sale en el log.
 
@@ -110,6 +112,9 @@ Esas zonas tienen scroll y un difuminado arriba y abajo hecho con `mask-image: l
 
 **App:** Claude Desktop (port sobre Electron 32) · **Sistema:** macOS 10.15.7 con la barra de menús en ocultación automática
 
+> **Actualización 2026-12-09: revertido.** Con este modo el botón verde seguía abriendo a veces la pantalla completa nativa en otro Espacio, el port la deshacía y no había forma de salir (Chromium vuelve a activar `fullscreenable` al cambiar los límites de tamaño). Se ha quitado: el semáforo funciona como en cualquier app (pantalla completa nativa, con la barra gris de Electron al llevar el ratón arriba). Lo de abajo queda como registro.
+
+
 ### Cómo se ve
 
 Con Claude en pantalla completa, al llevar el ratón arriba macOS baja la barra de menús y una barra de título gris con el texto «Claude». Las dos se ponen encima de la barra de Claude (mostrar barra lateral, atrás, adelante…), los semáforos quedan cortados y esos botones no se pueden pulsar.
@@ -135,3 +140,56 @@ Se descartaron dos intentos: bajar 46 px las vistas al llevar el ratón arriba (
 ### Efecto secundario que también arregla
 
 La pantalla completa nativa abre un escritorio aparte. Tras cada reconstrucción, macOS pide permiso del llavero al arrancar, y ese diálogo se quedaba escondido en ese escritorio en blanco: Claude parecía colgado (pantalla blanca, el log se paraba en `Starting app`). Sin escritorio aparte, el diálogo sale delante. Si te vuelve a pasar: ⌃→ o Mission Control, busca el diálogo «Claude Safe Storage» y pulsa **Permitir siempre**.
+
+---
+
+## 6. El navegador de los hilos y Remote Control dicen que Claude no está configurado
+
+**App:** Claude Desktop 18.5x (port sobre Electron 32) · **Sistema:** macOS 10.15.7, MacBook Pro 2013 sin Secure Enclave
+
+### Cómo se ve
+
+En los hilos nuevos, al abrir el navegador sale «Claude aún no está configurado del todo, así que no se puede abrir el navegador del hilo. Cierra Claude y vuelve a abrirlo» o «Claude no ha podido terminar de configurarse en tu ordenador, así que no ha cambiado nada». Reiniciar no lo arregla. Desde el móvil, las sesiones de Remote Control salen «sin conexión».
+
+### Por qué pasa
+
+Dos causas a la vez:
+
+1. **Registro del ordenador.** La app registra el Mac con una clave que crea `claude-native` en el llavero, dentro de un grupo de acceso que exige el *entitlement* de Anthropic. Con la firma local del port el llavero responde `OSStatus -34018` y este Mac no tiene Secure Enclave, así que el registro nunca termina (`[device-registry] enclave key unavailable` en `main.log`).
+2. **`net.WebSocket`.** Desde la 18.5x el puente del ordenador usa siempre `electron.net.WebSocket`, que Electron 32 no tiene; ya no queda el transporte `ws` de respaldo que forzaba `inject.js`.
+
+### Cómo se corrige
+
+[`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js):
+
+- Envuelve `@ant/claude-native`: si `hardwareKeyGetOrCreate` falla, crea una clave **P-256 por software** por etiqueta (fichero `0600` en `~/Library/Application Support/Claude/cc-port-device-keys/`) y firma con ella. Se declara `isHardwareBacked: false`, el mismo modo «software_shim» que la app usa en PCs sin TPM: no se finge hardware ni se salta ninguna comprobación.
+- Añade un `net.WebSocket` compatible (WHATWG) sobre el paquete `ws` de la propia app, con las cookies de la sesión cuando se piden.
+
+En el log se ve `[remote-tools-device] device registered` y `connect frame sent: device_id keyed`.
+
+Nota: si el hilo se ejecuta en **otro ordenador** («Se está ejecutando en pc6-11»), «Navegador» sale gris y no se puede abrir desde este Mac. Eso es normal: el navegador vive en el ordenador del hilo.
+
+---
+
+## 7. Pestaña Code: «Esta versión de macOS no es compatible» (Claude Code 2.1.337)
+
+**App:** Claude Desktop 18.5x, pestaña Code (Claude Code nativo 2.1.337) · **Sistema:** macOS 10.15.7
+
+### Cómo se ve
+
+![La pestaña Code muestra «Esta versión de macOS no es compatible. Actualiza macOS para continuar.»](img/claude-code-macos-no-compatible.png)
+
+En `main.log`: `Claude Code process exited with code 134. dyld: Symbol not found: __ZTTNSt3__119basic_ostringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE`. Antes, la descarga de la versión nueva ya fallaba con `Cannot perform %TypedArray%.prototype.set on a detached ArrayBuffer` y se quedaba en la 2.1.330.
+
+### Por qué pasa
+
+- El binario nuevo usa `std::basic_ostringstream<char>` y `std::atomic::wait/notify` (`__libcpp_atomic_wait`, `__libcpp_atomic_monitor`, `__cxx_atomic_notify_all`), que la libc++ de Catalina no exporta.
+- Al descomprimir el `.tar.zst`, la app libera cada trozo ya escrito con `buffer.transfer(0)`. El polyfill de zstd (`fzstd`) guardaba referencias a esos trozos y al seguir leyendo encontraba memoria liberada.
+
+### Cómo se corrige
+
+- [`compat/cxx.cpp`](../macos-catalina/claude-desktop/compat/cxx.cpp) instancia `basic_ostringstream`/`basic_istringstream` y define las tres funciones de espera con un contador por dirección (quien espera vuelve a comprobar el valor, así que basta una espera corta).
+- [`shims/node-shim.js`](../macos-catalina/claude-desktop/shims/node-shim.js) copia cada trozo antes de pasarlo a `fzstd`.
+
+Comprobado: `claude --version` → `2.1.337 (Claude Code)` y una pregunta con `-p` responde.
+

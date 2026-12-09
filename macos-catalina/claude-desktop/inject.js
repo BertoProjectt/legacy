@@ -21,7 +21,7 @@ if(!fixed)throw new Error('fixBin hook not inserted');console.log({fixBinHook:fi
 
 let wsFix=0;for(const n of fs.readdirSync(B)){if(!/\.js$/.test(n))continue;const f=path.join(B,n);let s=fs.readFileSync(f,'utf8');if(!s.includes('net.WebSocket transport'))continue;
  const s2=s.replace(/(function \w+\(\) \{\s*return )(\w+\(\w+\);\s*\}\s*var \w+ = "claude-bridge-ws")/g,(m,a,b)=>`${a}!!require("electron").net.WebSocket && ${b}`);if(s2!==s){fs.writeFileSync(f,s2);wsFix++}}
-if(!wsFix)throw new Error('ws fallback patch not applied');console.log({wsFix});
+console.log({wsFix}); // 0 en 18.5x+: net.WebSocket lo aporta main-shim
 
 for(const n of fs.readdirSync(B)){if(!/\.js$/.test(n))continue;const f=path.join(B,n);let s=fs.readFileSync(f,'utf8');if(!s.includes('Git command failed: git'))continue;
  const s2=s.replace(/(Git command failed: git [^`]*`, \{ )code: (\w+)\.result\?\.code,/,(m,a,b)=>`${a}ccMsg: String(${b}&&${b}.stack||${b}).slice(0,500), code: ${b}.result?.code,`);if(s2!==s)fs.writeFileSync(f,s2);}

@@ -208,38 +208,85 @@ const MASK_FIX = "(()=>{if(window.__ccMaskFix)return \"ya\";window.__ccMaskFix=1
 app.on("web-contents-created", (_e, wc) => {
   wc.on("dom-ready", () => { try { wc.executeJavaScriptInIsolatedWorld(998, [{ code: MASK_FIX }]).catch(() => {}); } catch (e) {} });
 });
-// Pantalla completa en 10.15: en la nativa, Electron vuelve opaca la barra de título y al llevar el ratón arriba
-// macOS la baja (gris, con "Claude") encima de la barra de la app; la "simple" quita también los semáforos.
-// Aquí "pantalla completa" = la ventana normal ocupando toda la pantalla: sin barra gris y con los semáforos
-// integrados (a la web se le dice que no hay pantalla completa para que les deje su hueco). El botón verde maximiza.
-(() => {
-  const { BrowserWindow, screen } = electron, P = BrowserWindow.prototype;
-  const oSetFS = P.setFullScreen, oIsFS = P.isFullScreen, oSetFSable = P.setFullScreenable, filled = new WeakMap();
-  P.setFullScreenable = function () { return oSetFSable.call(this, false); };
-  P.isFullScreen = function () { return filled.has(this) || oIsFS.call(this); };
-  // La web quita el hueco de los semáforos si cree que hay pantalla completa: se le dice que no.
-  const keepLights = w => setTimeout(() => { if (!w.isDestroyed()) w.emit("leave-full-screen"); }, 300);
-  P.setFullScreen = function (on) {
-    if (oIsFS.call(this)) oSetFS.call(this, false);
-    if (!!on === filled.has(this)) return;
-    if (on) {
-      filled.set(this, this.getBounds());
-      this.setBounds(screen.getDisplayMatching(this.getBounds()).bounds);
-      keepLights(this);
-    } else {
-      const b = filled.get(this); filled.delete(this);
-      if (b) this.setBounds(b);
+// Electron 32 no tiene net.WebSocket (Remote Control, conectar con tu ordenador, dictado): equivalente WHATWG sobre ws,
+// con las cookies de la sesión si se piden.
+if (!electron.net.WebSocket) (() => {
+  const WS = require("ws");
+  const mk = (type, props) => Object.assign(new Event(type), props);
+  class NetWebSocket extends EventTarget {
+    constructor(url, opts = {}) {
+      super();
+      this.url = String(url); this.readyState = 0; this.protocol = ""; this.extensions = ""; this._bt = "blob"; this._s = null; this._early = null;
+      for (const k of ["onopen", "onmessage", "onerror", "onclose"]) this[k] = null;
+      this._start(opts).catch(e => { console.warn("[cc-port] net.WebSocket:", String(e && e.message || e)); this._fail(1006, String(e && e.message || e)); });
     }
+    async _start(o) {
+      const headers = { ...(o.headers || {}) };
+      if (o.useSessionCookies && o.session) {
+        const cs = await o.session.cookies.get({ url: this.url.replace(/^ws/, "http") }).catch(() => []);
+        if (cs.length) headers.Cookie = cs.map(c => c.name + "=" + c.value).join("; ");
+      }
+      if (this._early) return this._fail(this._early[0], this._early[1]);
+      const opt = { headers, perMessageDeflate: true };
+      if (o.origin) opt.origin = o.origin;
+      const s = this._s = new WS(this.url, o.protocols, opt);
+      s.binaryType = this._bt === "blob" ? "nodebuffer" : this._bt;
+      s.on("open", () => { this.readyState = 1; this.protocol = s.protocol || ""; this.extensions = s.extensions || ""; this._fire(mk("open")); });
+      s.on("message", (d, bin) => {
+        let data = bin ? d : d.toString("utf8");
+        if (bin && this._bt === "blob") data = new Blob([d]);
+        this._fire(mk("message", { data }));
+      });
+      s.on("error", e => { this._err = String(e && e.message || e); this._fire(mk("error", { message: this._err })); });
+      s.on("close", (code, reason) => { this.readyState = 3; const r = reason && reason.length ? reason.toString() : (this._err ? "net::ERR_CONNECTION_FAILED " + this._err : ""); this._fire(mk("close", { code: code || 1006, reason: r, wasClean: code === 1000 })); });
+      s.on("unexpected-response", (_q, res) => { this._err = "Unexpected server response: " + res.statusCode; try { s.terminate(); } catch (e) {} });
+    }
+    _fail(code, reason) { if (this.readyState === 3) return; this.readyState = 3; this._fire(mk("error", { message: reason })); this._fire(mk("close", { code, reason, wasClean: false })); }
+    _fire(ev) { this.dispatchEvent(ev); const h = this["on" + ev.type]; if (typeof h === "function") try { h.call(this, ev); } catch (e) { console.error(e); } }
+    get binaryType() { return this._bt; }
+    set binaryType(v) { this._bt = v; if (this._s) this._s.binaryType = v === "blob" ? "nodebuffer" : v; }
+    get bufferedAmount() { return this._s ? this._s.bufferedAmount : 0; }
+    send(d) { if (this.readyState !== 1) throw new Error("InvalidStateError: WebSocket is not open"); this._s.send(d); }
+    close(code, reason) {
+      if (this.readyState >= 2) return;
+      if (!this._s) { this._early = [code || 1005, reason || ""]; this.readyState = 2; return; }
+      this.readyState = 2;
+      try { this._s.readyState === 1 ? this._s.close(code, reason) : this._s.terminate(); } catch (e) { this._s.terminate(); }
+    }
+  }
+  Object.assign(NetWebSocket, { CONNECTING: 0, OPEN: 1, CLOSING: 2, CLOSED: 3 });
+  try { electron.net.WebSocket = NetWebSocket; } catch (e) { Object.defineProperty(electron.net, "WebSocket", { value: NetWebSocket, configurable: true }); }
+})();
+// Registro del dispositivo (navegador de hilos, Remote Control): claude-native guarda la clave en el llavero con un
+// grupo de acceso que exige el entitlement de Anthropic (OSStatus -34018 con nuestra firma local) y este Mac no tiene
+// Secure Enclave. Respaldo: clave P-256 software por etiqueta, en un fichero 0600 dentro de los datos de Claude.
+(() => {
+  let nat;
+  try { nat = require("@ant/claude-native"); } catch (e) { return; }
+  const id = require.resolve("@ant/claude-native"), out = {};
+  for (const k of Object.getOwnPropertyNames(nat)) out[k] = nat[k];
+  const dir = () => path.join(app.getPath("userData"), "cc-port-device-keys");
+  const file = tag => path.join(dir(), crypto.createHash("sha256").update(String(tag)).digest("hex").slice(0, 32) + ".pem");
+  const load = tag => { try { return crypto.createPrivateKey(fs.readFileSync(file(tag), "utf8")); } catch (e) { return null; } };
+  const soft = tag => {
+    let k = load(tag);
+    if (!k) {
+      k = crypto.generateKeyPairSync("ec", { namedCurve: "prime256v1" }).privateKey;
+      fs.mkdirSync(dir(), { recursive: true, mode: 0o700 });
+      fs.writeFileSync(file(tag), k.export({ type: "pkcs8", format: "pem" }), { mode: 0o600 });
+    }
+    return { publicKeySpki: crypto.createPublicKey(k).export({ type: "spki", format: "der" }), isHardwareBacked: false };
   };
-  app.on("browser-window-created", (_e, w) => {
-    try { oSetFSable.call(w, false); } catch (e) {}
-    w.on("enter-full-screen", () => { if (oIsFS.call(w)) { oSetFS.call(w, false); w.once("leave-full-screen", () => setTimeout(() => w.setFullScreen(true), 50)); } });
-    w.on("will-resize", () => filled.delete(w));
-  });
-  app.on("web-contents-created", (_e, wc) => wc.on("did-finish-load", () => {
-    const w = BrowserWindow.getAllWindows().find(x => filled.has(x) && x.contentView.children.some(v => v.webContents === wc));
-    if (w) keepLights(w);
-  }));
+  if (typeof nat.hardwareKeyGetOrCreate === "function") out.hardwareKeyGetOrCreate = async tag => {
+    if (load(tag)) return soft(tag);
+    try { return await nat.hardwareKeyGetOrCreate(tag); }
+    catch (e) { console.warn("[cc-port] clave de hardware no disponible; usando clave software:", String(e && e.message || e)); return soft(tag); }
+  };
+  if (typeof nat.hardwareKeySign === "function") out.hardwareKeySign = async (tag, data) => {
+    const k = load(tag);
+    return k ? crypto.sign("sha256", data, k) : nat.hardwareKeySign(tag, data);
+  };
+  require.cache[id].exports = out;
 })();
 try { const f = path.join(os.homedir(), ".claude-port-debug.js"); if (fs.existsSync(f)) require(f); } catch (e) { console.error("[cc-port] debug hook", e); }
 require("./launcher.js");
