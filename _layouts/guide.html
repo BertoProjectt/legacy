@@ -85,7 +85,7 @@
   <a class="skip" href="#main">{% if es %}Saltar al contenido{% else %}Skip to content{% endif %}</a>
   <header class="bar">
     <div class="bar__in">
-      <a class="brand" href="{% if es %}{{ '/es/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">
+      <a class="brand" aria-label="legacy" href="{% if es %}{{ '/es/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">
         <img src="{{ '/assets/icon.svg' | relative_url }}" alt="" width="28" height="28">
         <span>legacy</span>
       </a>
