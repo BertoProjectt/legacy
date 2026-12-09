@@ -79,6 +79,29 @@ font-weight:700;font-size:clamp(18px,2.6vw,28px);line-height:1.2;animation:chipI
 #tip{position:absolute;pointer-events:none;background:#f5f5f7;color:#1d1d1f;font-size:13px;padding:6px 9px;border-radius:8px;white-space:nowrap;opacity:0;transition:opacity .15s;transform:translate(-50%,-110%)}
 .empty{font-size:14px;color:#a1a1a6;padding:20px 0;border-top:1px solid #3a3a3c}
 
+/* pulso: lo importante de un vistazo */
+.pulse{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);margin-top:clamp(32px,5vw,60px);align-items:start}
+.plab{font-size:15px;color:#c7c7cc;display:flex;gap:8px;align-items:baseline}
+.plab span{font-size:13px;color:#8e8e93}
+.prow{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.pval{font-size:clamp(64px,10vw,120px);font-weight:700;letter-spacing:-.04em;line-height:1;margin-top:8px}
+.lead .chip{margin-top:10px}
+.psub{font-size:14px;color:#a1a1a6;margin-top:8px;min-height:1.4em}
+.lead .days{margin:clamp(20px,3vw,32px) 0 0;height:96px}
+.slab .days rect{fill:#8ec5ff}.slab .days rect.z{fill:#3a3a3c}.slab .days rect.now{fill:var(--cursor)}.slab .days text{fill:#8e8e93}
+.slab .dtip{background:#f5f5f7;color:#1d1d1f}
+.side{list-style:none;margin:0;padding:0;border-top:1px solid rgb(245 245 247/.14)}
+.side li{display:grid;grid-template-columns:minmax(0,1fr) 120px;align-items:end;gap:16px;padding:16px 0;border-bottom:1px solid rgb(245 245 247/.14)}
+.side li:has(> div:only-child){grid-template-columns:1fr}
+.side b{font-size:clamp(34px,4vw,44px);font-weight:700;letter-spacing:-.03em;line-height:1.05;margin-top:4px}
+.side .psub{margin-top:4px;min-height:0}
+.pchip{font-size:14px;font-weight:700;color:#0d2a1b;background:var(--cursor);border-radius:5px;padding:1px 7px;margin-top:6px;animation:chipIn .9s var(--ease) both;animation-delay:.3s}
+.spark{width:120px;height:40px;overflow:visible}
+.spark rect{fill:#8ec5ff}.spark rect.z{fill:#3a3a3c}.spark rect.now{fill:var(--cursor)}
+.spark path{fill:none;stroke:#f5f5f7;stroke-width:2;stroke-linejoin:round}.spark circle{fill:var(--cursor)}
+@media(max-width:820px){.pulse{grid-template-columns:1fr;gap:28px}}
+@media(prefers-reduced-motion:reduce){.pchip{animation:none}}
+
 /* tira */
 .strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));margin:clamp(24px,4vw,40px) 0 0;border-top:1px solid rgb(245 245 247/.14);border-bottom:1px solid rgb(245 245 247/.14)}
 .strip div{padding:18px 16px 18px 0;min-width:0}
@@ -187,7 +210,7 @@ h3{font-size:17px;margin:0 0 10px;letter-spacing:-.01em}
 .kpis dt{font-size:13px;color:var(--muted)}.kpis dd{margin:2px 0 0;font-size:30px;line-height:1.15;overflow-wrap:anywhere;font-weight:700;letter-spacing:-.02em}
 .kpis dd small.up{color:var(--ok);font-weight:700}
 .kpis dd small{font-size:14px;font-weight:500;color:var(--muted);margin-left:4px;letter-spacing:0}
-.days{height:110px;margin:0 0 32px;position:relative}.days svg{width:100%;height:100%;display:block;overflow:visible}
+.days{height:110px;margin:0 0 32px;position:relative;touch-action:pan-y;overscroll-behavior-x:contain;user-select:none;-webkit-user-select:none}.days svg{cursor:grab}.days svg:active{cursor:grabbing}.days svg:focus{outline:none}.days svg.kb:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}.days .pgh{font-size:17px!important;font-weight:600;fill:var(--ink);cursor:pointer}.slab .days .pgh{fill:#f5f5f7}.days .pgh .off{opacity:.25;cursor:default}.days svg{width:100%;height:100%;display:block;overflow:visible}
 .days rect{fill:light-dark(#0a66c2,#8ec5ff);transition:opacity .15s var(--ease)}.days rect.z{fill:var(--line)}.days svg.hov rect:not(.on){opacity:.35}
 .dtip{position:absolute;left:0;top:0;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.3;padding:6px 10px;border-radius:8px;white-space:nowrap;opacity:0;transform:translate(-50%,calc(-100% - 8px));transition:opacity .12s var(--ease);font-variant-numeric:tabular-nums;z-index:2}.dtip b{font-weight:700}.dtip.on{opacity:1}
 @media(prefers-reduced-motion:reduce){.dtip,.days rect{transition:none}}.days text{font-size:11px;fill:var(--muted)}
@@ -216,8 +239,10 @@ h3{font-size:17px;margin:0 0 10px;letter-spacing:-.01em}
 :root{--sk1:light-dark(#e8e8ed,#1c1c1e);--sk2:light-dark(#f5f5f7,#2c2c2e)}
 .slab{--sk1:#2c2c2e;--sk2:#3a3a3c}
 @keyframes sk{from{background-position:150% 0}to{background-position:-50% 0}}
-.sk,body.loading :is(.metric .val,.metric .sub,#ptitle,#plede,#funnel,#legend,.days,#hfig){background:linear-gradient(90deg,var(--sk1) 30%,var(--sk2) 50%,var(--sk1) 70%) 0 0/200% 100%;animation:sk 1.4s ease-in-out infinite;color:transparent!important;border-radius:8px}
+.sk,body.loading :is(.pval,.side b,.lead .psub,.metric .val,.metric .sub,#ptitle,#plede,#funnel,#legend,.days,#hfig){background:linear-gradient(90deg,var(--sk1) 30%,var(--sk2) 50%,var(--sk1) 70%) 0 0/200% 100%;animation:sk 1.4s ease-in-out infinite;color:transparent!important;border-radius:8px}
 .sk{display:block;max-width:100%}
+body.loading :is(.pval,.side b){display:inline-block;min-width:1.2em;border-radius:10px}
+body.loading .lead .psub{width:min(70%,320px)}
 body.loading .metric .val{display:inline-block;min-width:1em;height:.74em;margin-top:.18em;margin-bottom:.08em;border-radius:12px;overflow:hidden}
 body.loading .metric .sub{width:min(80%,300px);min-height:1.3em}
 body.loading #ptitle{width:min(60%,460px)}
@@ -230,7 +255,7 @@ body.loading .metric .lab{opacity:.6}
 [hidden]{display:none!important}
 body:not(.loading) :is(.funnel:empty,.kpis:empty,.days:has(svg:empty)){display:none}
 @media(max-width:600px){.stack td[colspan]{padding-inline-start:0}}
-@media(prefers-reduced-motion:reduce){.sk,body.loading :is(.metric .val,.metric .sub,#ptitle,#plede,#funnel,#legend,.days,#hfig){animation:none}}
+@media(prefers-reduced-motion:reduce){.sk,body.loading :is(.pval,.side b,.lead .psub,.metric .val,.metric .sub,#ptitle,#plede,#funnel,#legend,.days,#hfig){animation:none}}
 
 @media(max-width:820px){.top{grid-template-columns:1fr auto;grid-template-areas:'brand reload' 'switch stat';gap:14px 12px}.top .switch{justify-self:start}#stat{white-space:normal}}
 @media(max-width:380px){.brand{font-size:27px!important}#stat{min-width:0;font-size:13px}.switch button{padding:0 12px}.btn{padding:0 12px}}
@@ -276,41 +301,37 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
   <div class="status"><span id="stat"><span class="dot"></span>Cargando…</span><button class="btn" id="reload" type="button">Actualizar</button></div>
  </div>
 
- <div data-tab="legacy">
- <div class="big">
-  <div class="metric" id="m-stars">
-   <div class="lab"><svg viewBox="0 0 16 16"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg>Estrellas</div>
-   <div class="row"><div class="val num" id="v-stars">–</div><span id="c-stars"></span></div>
-   <div class="sub" id="s-stars"></div>
+<div data-tab="legacy">
+ <div class="pulse">
+  <div class="lead">
+   <div class="plab">Visitas a legacy<span>30 días</span></div>
+   <div class="prow"><span class="pval num" id="pv-web">–</span><span id="pc-web"></span></div>
+   <div class="psub" id="ps-web"></div>
+   <div class="days"><svg id="wdays" role="img" aria-label="Visitas por día a legacy"></svg></div>
   </div>
-  <div class="metric" id="m-watch">
-   <div class="lab"><svg viewBox="0 0 16 16"><path d="M8 2c1.981 0 3.671.992 4.933 2.078 1.27 1.091 2.187 2.345 2.637 3.023a1.62 1.62 0 0 1 0 1.798c-.45.678-1.367 1.932-2.637 3.023C11.67 13.008 9.981 14 8 14c-1.981 0-3.671-.992-4.933-2.078C1.797 10.83.88 9.576.43 8.898a1.62 1.62 0 0 1 0-1.798c.45-.677 1.367-1.931 2.637-3.022C4.33 2.992 6.019 2 8 2ZM8 10a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/></svg>Watchers</div>
-   <div class="row"><div class="val num" id="v-watch">–</div><span id="c-watch"></span></div>
-   <div class="sub" id="s-watch"></div>
-  </div>
- </div>
-
- <div class="hist" id="hist">
-  <div class="cap"><span><i class="key" style="background:#f5f5f7"></i>Estrellas</span><span><i class="key" style="background:#8ec5ff"></i>Watchers</span><span id="hrange"></span></div>
-  <div class="fig" id="hfig"><svg id="hsvg" aria-label="Historial de estrellas y watchers"></svg><div id="tip"></div></div>
+  <ul class="side">
+   <li><div><div class="plab">Visitas al repo</div><div class="prow"><b class="num" id="pv-repo">–</b><span id="pc-repo"></span></div></div><svg class="spark" id="sp-repo" aria-hidden="true"></svg></li>
+   <li><div><div class="plab">Estrellas</div><div class="prow"><b class="num" id="pv-stars">–</b><span id="pc-stars"></span></div></div><svg class="spark" id="sp-stars" aria-hidden="true"></svg></li>
+   <li><div><div class="plab">Watchers</div><div class="prow"><b class="num" id="pv-watchers">–</b><span id="pc-watchers"></span></div></div><svg class="spark" id="sp-watchers" aria-hidden="true"></svg></li>
+  </ul>
  </div>
  <dl class="strip" id="strip" data-sk><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div></dl>
  </div>
 
- <div data-tab="bio" hidden>
- <div class="big">
-  <div class="metric">
-   <div class="lab"><svg viewBox="0 0 16 16"><path d="M8 2c1.981 0 3.671.992 4.933 2.078 1.27 1.091 2.187 2.345 2.637 3.023a1.62 1.62 0 0 1 0 1.798c-.45.678-1.367 1.932-2.637 3.023C11.67 13.008 9.981 14 8 14c-1.981 0-3.671-.992-4.933-2.078C1.797 10.83.88 9.576.43 8.898a1.62 1.62 0 0 1 0-1.798c.45-.677 1.367-1.931 2.637-3.022C4.33 2.992 6.019 2 8 2ZM8 10a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/></svg>Visitas</div>
-   <div class="row"><div class="val num" id="v-bviews">–</div></div>
-   <div class="sub" id="s-bviews"></div>
+<div data-tab="bio" hidden>
+ <div class="pulse">
+  <div class="lead">
+   <div class="plab">Visitas a bertoproject.com<span>30 días</span></div>
+   <div class="prow"><span class="pval num" id="pv-bio">–</span><span id="pc-bio"></span></div>
+   <div class="psub" id="ps-bio"></div>
+   <div class="days"><svg id="bdays" role="img" aria-label="Visitas por día a bertoproject.com"></svg></div>
   </div>
-  <div class="metric">
-   <div class="lab"><svg viewBox="0 0 16 16"><path d="M7.775 3.275a.75.75 0 0 0 1.06 1.06l1.25-1.25a2 2 0 1 1 2.83 2.83l-2.5 2.5a2 2 0 0 1-2.83 0 .75.75 0 0 0-1.06 1.06 3.5 3.5 0 0 0 4.95 0l2.5-2.5a3.5 3.5 0 0 0-4.95-4.95l-1.25 1.25Zm-4.69 9.64a2 2 0 0 1 0-2.83l2.5-2.5a2 2 0 0 1 2.83 0 .75.75 0 0 0 1.06-1.06 3.5 3.5 0 0 0-4.95 0l-2.5 2.5a3.5 3.5 0 0 0 4.95 4.95l1.25-1.25a.75.75 0 0 0-1.06-1.06l-1.25 1.25a2 2 0 0 1-2.83 0Z"/></svg>Clics en enlaces</div>
-   <div class="row"><div class="val num" id="v-bclicks">–</div></div>
-   <div class="sub" id="s-bclicks"></div>
-  </div>
+  <ul class="side">
+   <li><div><div class="plab">Personas</div><div class="prow"><b class="num" id="pv-bpeople">–</b></div><div class="psub" id="ps-bpeople"></div></div></li>
+   <li><div><div class="plab">Clics en enlaces</div><div class="prow"><b class="num" id="pv-bclicks">–</b><span id="pc-bclicks"></span></div><div class="psub" id="ps-bclicks"></div></div></li>
+   <li><div><div class="plab">Pulsan algo</div><div class="prow"><b class="num" id="pv-brate">–</b></div><div class="psub" id="ps-brate"></div></div></li>
+  </ul>
  </div>
- <p class="slabnote">bertoproject.com, el enlace de tus redes. Últimos 30 días.</p>
  </div>
 </div>
 </header>
@@ -323,7 +344,6 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
   <h2>Visitas a legacy</h2>
   <p class="lede">legacy.bertoproject.com en los últimos 30 días. Las tuyas no cuentan.</p>
   <dl class="kpis" id="wkpi" data-sk><div><dt><i class="sk" style="width:50%;height:12px"></i></dt><dd><i class="sk" style="width:40%;height:30px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:50%;height:12px"></i></dt><dd><i class="sk" style="width:40%;height:30px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:50%;height:12px"></i></dt><dd><i class="sk" style="width:40%;height:30px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:50%;height:12px"></i></dt><dd><i class="sk" style="width:40%;height:30px;margin-top:6px"></i></dd></div></dl>
-  <div class="days"><svg id="wdays" role="img" aria-label="Visitas por día a legacy"></svg></div>
   <div class="cols">
    <div><h3>De dónde llegan a legacy</h3><ol class="rank" id="wsrc" data-sk><li><span><i class="sk" style="width:46%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:34%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:52%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:28%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li></ol></div>
    <div><h3>Clics en cada enlace de legacy</h3><ol class="rank" id="wout" data-sk><li><span><i class="sk" style="width:46%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:34%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:52%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:28%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li></ol></div>
@@ -391,7 +411,6 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
  <section class="web first" id="bio">
   <h2>Visitas a bertoproject.com</h2>
   <p class="lede">Día a día, en los últimos 30 días. Las tuyas no cuentan.</p>
-  <div class="days"><svg id="bdays" role="img" aria-label="Visitas por día a bertoproject.com"></svg></div>
   <div class="cols">
    <div><h3>De dónde llegan a bertoproject.com</h3><ol class="rank" id="bsrc" data-sk><li><span><i class="sk" style="width:46%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:34%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:52%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:28%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li></ol></div>
    <div><h3>Clics en cada enlace de bertoproject.com</h3><ol class="rank" id="bout" data-sk><li><span><i class="sk" style="width:46%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:34%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:52%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:28%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li></ol></div>
@@ -452,19 +471,8 @@ let data=null, filter='all', open=false;
 
 function render(j){
  data=j;const cur=j.current||{};const raw=cur.raw||{};const snaps=j.snapshots||[];
- // cifras grandes
- for(const [f,id,lab] of [['stars','stars','estrellas'],['watchers','watch','watchers']]){
-  const v=cur[f];$('v-'+id).textContent=v==null?'–':nf.format(v);
-  chip($('c-'+id),base&&v!=null&&base[f]!=null?v-base[f]:0);
-  const d24=snapAgo(snaps,f,24);
-  const s=[];
-  if(firstVisit)s.push('Desde ahora verás aquí lo nuevo de cada visita.');
-  else if(base&&v!=null&&base[f]===v)s.push('Sin cambios desde tu última visita ('+ago(base.at)+').');
-  else if(base)s.push('Tu última visita fue '+ago(base.at)+'.');
-  s.push(d24==null?'Aún no hay 24 h de historial.':'En 24 h: '+sign(v-d24)+'.');
-  $('s-'+id).textContent=s.join(' ');
-  $('m-'+id).title=d24==null?'':'Hace 24 h: '+nf.format(d24)+' '+lab;
- }
+ // pulso: estrellas y watchers con su historia
+ for(const f of ['stars','watchers']){const v=cur[f];$('pv-'+f).textContent=v==null?'–':nf.format(v);pchip($('pc-'+f),v,base&&base[f]);spark($('sp-'+f),seriesFromSnaps(snaps,f,v),'line')}
  // tira de datos
  const created=raw.created_at?Math.floor((Date.now()-new Date(raw.created_at))/864e5):null;
  const delta=f=>base&&cur[f]!=null&&base[f]!=null&&cur[f]-base[f]?'<small>'+esc(sign(cur[f]-base[f]))+'</small>':'';
@@ -479,7 +487,6 @@ function render(j){
   ['Licencia',esc(raw.license||'–')]];
  $('strip').innerHTML=items.map(([k,v])=>'<div><dt>'+k+'</dt><dd class="num">'+v+'</dd></div>').join('');
  // tráfico
- drawHist();
  renderPress();
  renderWeb();
  renderMine();
@@ -580,32 +587,21 @@ $('lform').addEventListener('submit',async e=>{e.preventDefault();const title=$(
   const b=$('ltb').querySelector('.copy');if(b){copyBtn(b);b.focus({preventScroll:true})}
  }catch(err){$('lerr').textContent=err.message==='Failed to fetch'?'Sin conexión. Prueba otra vez.':err.message}
  finally{go.disabled=false;go.textContent='Crear enlace'}});
-const hsvg=$('hsvg'),tip=$('tip');
-function drawHist(){
- if(!data)return;const s=(data.snapshots||[]).map(x=>({t:+new Date(x.taken_at),a:x.stars,b:x.watchers}));
- if(data.current){s.push({t:+new Date(data.now||Date.now()),a:data.current.stars,b:data.current.watchers})}
- const W=hsvg.clientWidth,H=hsvg.clientHeight;
- if(s.length<2||s[s.length-1].t-s[0].t<3600e3){
-  hsvg.innerHTML='';$('hfig').style.height='auto';$('hrange').textContent='';
-  if(!$('hempty')){const p=document.createElement('p');p.className='empty';p.id='hempty';p.textContent='El historial empieza hoy. Cada vez que abres el panel se guarda una foto (una por hora como mucho si nada cambia), y aquí irá apareciendo la curva.';$('hfig').appendChild(p)}
-  return}
- const e=$('hempty');if(e)e.remove();$('hfig').style.height='';
- const t0=s[0].t,t1=s[s.length-1].t,max=Math.max(1,...s.map(p=>Math.max(p.a,p.b)));
- const pl=34,pr=8,pt=10,pb=22;const X=t=>pl+(t-t0)/(t1-t0)*(W-pl-pr),Y=v=>pt+(1-v/max)*(H-pt-pb);
- const step=k=>s.map((p,i)=>(i?'H'+X(p.t).toFixed(1)+'V':'M'+X(p.t).toFixed(1)+','  )+Y(p[k]).toFixed(1)).join('');
- const ticks=[0,Math.round(max/2),max].filter((v,i,a)=>a.indexOf(v)===i);
- const fd=t=>new Date(t).toLocaleDateString('es-ES',{day:'numeric',month:'short'});
- hsvg.innerHTML=ticks.map(v=>'<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="#48484a" stroke-width="1"/><text x="'+(pl-8)+'" y="'+(Y(v)+4)+'" fill="#a1a1a6" font-size="12" text-anchor="end">'+v+'</text>').join('')+
-  (W>520?'<text x="'+pl+'" y="'+(H-4)+'" fill="#a1a1a6" font-size="12">'+esc(fd(t0))+'</text><text x="'+(W-pr)+'" y="'+(H-4)+'" fill="#a1a1a6" font-size="12" text-anchor="end">'+esc(fd(t1))+'</text>':'')+
-  '<path d="'+step('b')+'" fill="none" stroke="#8ec5ff" stroke-width="2"/><path d="'+step('a')+'" fill="none" stroke="#f5f5f7" stroke-width="2.5"/>'+
-  '<line id="hx" y1="'+pt+'" y2="'+(H-pb)+'" stroke="#f5f5f7" stroke-opacity=".35" visibility="hidden"/>';
- {const nd=Math.round((t1-t0)/864e5);$('hrange').textContent=nd<1?'Hoy':nd===1?'Último día':'Últimos '+nd+' días'}
- hsvg.onpointermove=ev=>{const r=hsvg.getBoundingClientRect(),x=ev.clientX-r.left;let best=s[0];for(const p of s)if(Math.abs(X(p.t)-x)<Math.abs(X(best.t)-x))best=p;
-  const hx=$('hx');hx.setAttribute('x1',X(best.t));hx.setAttribute('x2',X(best.t));hx.setAttribute('visibility','visible');
-  tip.textContent=fmtDay(best.t)+' · '+best.a+' estrellas · '+best.b+' watchers';tip.style.left=Math.min(Math.max(X(best.t),90),W-90)+'px';tip.style.top=Y(best.a)+'px';tip.style.opacity=1};
- hsvg.onpointerleave=()=>{tip.style.opacity=0;const hx=$('hx');if(hx)hx.setAttribute('visibility','hidden')};
-}
-const ro=new ResizeObserver(()=>drawHist());ro.observe(hsvg);
+// +x en verde desde la última visita (solo si ha subido)
+function pchip(el,v,b){el.innerHTML='';if(v==null||b==null||v-b<=0)return;const c=document.createElement('span');c.className='pchip';c.title='Desde tu última visita';c.textContent=sign(v-b);el.appendChild(c)}
+// valor al final de cada uno de los últimos 30 días, a partir de las fotos guardadas
+function seriesFromSnaps(snaps,f,now){const out=[];let i=0,last=null;const sn=(snaps||[]).filter(x=>x[f]!=null);
+ for(let k=29;k>=0;k--){const end=new Date(Date.now()-k*864e5);end.setUTCHours(23,59,59,999);
+  while(i<sn.length&&new Date(sn[i].taken_at)<=end){last=sn[i][f];i++}out.push(k===0&&now!=null?now:last)}
+ return out}
+const last30=days0=>{const r=[];for(let k=29;k>=0;k--){const d=new Date(Date.now()-k*864e5).toISOString().slice(0,10);r.push((days0||{})[d]||0)}return r};
+function spark(svg,vals,kind){if(!svg)return;const W=120,H=40,n=vals.length;svg.setAttribute('viewBox','0 0 '+W+' '+H);
+ if(kind==='bars'){const g=1.5,bw=(W-g*(n-1))/n,mx=Math.max(1,...vals);
+  svg.innerHTML=vals.map((v,i)=>{const h=v?Math.max(2,v/mx*H):1.5;return '<rect class="'+(i===n-1&&v?'now':v?'':'z')+'" x="'+(i*(bw+g)).toFixed(1)+'" y="'+(H-h).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+h.toFixed(1)+'" rx="1"/>'}).join('');return}
+ const pts=vals.map((v,i)=>[i,v]).filter(p=>p[1]!=null);if(!pts.length){svg.innerHTML='';return}
+ const lo=Math.min(...pts.map(p=>p[1])),hi=Math.max(...pts.map(p=>p[1])),X=i=>i/(n-1)*W,Y=v=>hi===lo?H-6:H-3-(v-lo)/(hi-lo)*(H-6);
+ const d=pts.map((p,k)=>(k?'H'+X(p[0]).toFixed(1)+'V':'M'+X(p[0]).toFixed(1)+',')+Y(p[1]).toFixed(1)).join('');const e=pts[pts.length-1];
+ svg.innerHTML='<path d="'+d+'"/><circle cx="'+X(e[0]).toFixed(1)+'" cy="'+Y(e[1]).toFixed(1)+'" r="3.5"/>'}
 
 $('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;for(const x of $('seg').children)x.setAttribute('aria-pressed',x===b);if(data)renderPress()});
 $('q').addEventListener('input',()=>{if(data)renderPress()});
@@ -626,23 +622,42 @@ function splitCta(outs){const r=[];for(const o of outs||[]){if(o.to!=='github'){
  r.push(base,...Object.values(cta))}return r}
 function rank(el,rows,empty){const max=Math.max(1,...rows.map(r=>r[1]));
  el.innerHTML=rows.length?rows.map(([l,n,sub])=>'<li><span>'+esc(l)+'</span><b class="num">'+nf.format(n)+'</b><span class="bar"><i style="width:'+(n/max*100).toFixed(1)+'%"></i></span>'+(sub?'<small>'+esc(sub)+'</small>':'')+'</li>').join(''):'<li class="none">'+esc(empty)+'</li>'}
-function dayBars(svg,days0,unit){const W=svg.clientWidth||800,H=110,n=30,gap=3,bw=(W-gap*(n-1))/n;const days=[];
- for(let i=n-1;i>=0;i--){const d=new Date(Date.now()-i*864e5).toISOString().slice(0,10);days.push([d,(days0||{})[d]||0])}
- const mx=Math.max(1,...days.map(d=>d[1]));
- svg.setAttribute('viewBox','0 0 '+W+' '+H);
- svg.innerHTML=days.map(([d,v],i)=>{const h=v?Math.max(3,(v/mx)*(H-22)):2;return '<rect'+(v?'':' class="z"')+' x="'+(i*(bw+gap)).toFixed(1)+'" y="'+(H-16-h).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+h.toFixed(1)+'" rx="2"/>'}).join('')
-  +'<text x="0" y="'+H+'">hace 30 días</text><text x="'+W+'" y="'+H+'" text-anchor="end">hoy</text>';
- // ayuda propia al pasar el cursor (o tocar): sale al instante, encima de la barra
- const box=svg.parentNode;let tip=box.querySelector('.dtip');if(!tip){tip=document.createElement('div');tip.className='dtip';tip.setAttribute('aria-hidden','true');box.appendChild(tip)}
- const rects=svg.querySelectorAll('rect');
- const hide=()=>{tip.classList.remove('on');svg.classList.remove('hov');for(const r of rects)r.classList.remove('on')};
- svg.onpointermove=svg.onpointerdown=ev=>{const r=svg.getBoundingClientRect();const i=Math.min(n-1,Math.max(0,Math.floor((ev.clientX-r.left)/r.width*n)));
-  const [d,v]=days[i];for(const [k,x] of rects.entries())x.classList.toggle('on',k===i);svg.classList.add('hov');
-  const fd=new Date(d+'T12:00:00Z').toLocaleDateString('es-ES',{day:'numeric',month:'short'});
-  tip.innerHTML=esc(i===n-1?'Hoy':fd)+' · <b>'+nf.format(v)+'</b> '+esc(v===1?(unit||'visitas').replace(/s$/,''):(unit||'visitas'));
+// barras de 30 días por páginas: se desliza (dedo, ratón o trackpad) para ver los 30 días anteriores
+function dayBars(svg,days0,unit){svg._d=days0||{};svg._u=unit||'visitas';if(svg._pg==null)svg._pg=0;
+ if(!svg._wired){svg._wired=1;wireSwipe(svg)}drawPage(svg,0)}
+const DAY=864e5,dkey=t=>new Date(t).toISOString().slice(0,10);
+function maxPage(svg){const ks=Object.keys(svg._d).filter(k=>svg._d[k]>0).sort();if(!ks.length)return 0;
+ const span=Math.floor((Date.now()-new Date(ks[0]+'T00:00:00Z'))/DAY);return Math.max(0,Math.ceil((span-29)/30))}
+function drawPage(svg,dir){const W=svg.clientWidth||800,H=+svg.dataset.h||svg.parentNode.clientHeight||110,n=30,gap=3,bw=(W-gap*(n-1))/n,pg=svg._pg,days=[];
+ for(let i=n-1;i>=0;i--){const d=dkey(Date.now()-(i+pg*30)*DAY);days.push([d,svg._d[d]||0])}
+ const mx=Math.max(1,...days.map(d=>d[1]));const fd=d=>new Date(d+'T12:00:00Z').toLocaleDateString('es-ES',{day:'numeric',month:'short'});
+ svg.setAttribute('viewBox','0 0 '+W+' '+H);svg._days=days;
+ svg.innerHTML='<g class="pg">'+days.map(([d,v],i)=>{const h=v?Math.max(3,(v/mx)*(H-22)):2;return '<rect'+(v?(pg===0&&i===n-1?' class="now"':''):' class="z"')+' x="'+(i*(bw+gap)).toFixed(1)+'" y="'+(H-16-h).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+h.toFixed(1)+'" rx="2"/>'}).join('')+'</g>'
+  +'<text x="0" y="'+H+'">'+esc(fd(days[0][0]))+'</text><text x="'+W+'" y="'+H+'" text-anchor="end">'+(pg===0?'hoy':esc(fd(days[n-1][0])))+'</text>'
+  +(maxPage(svg)>0?'<text class="pgh" x="'+W/2+'" y="'+H+'" text-anchor="middle"><tspan data-s="1"'+(pg<maxPage(svg)?'':' class="off"')+'>‹</tspan><tspan dx="18" data-s="-1"'+(pg>0?'':' class="off"')+'>›</tspan></text>':'');
+ if(dir&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const g=svg.querySelector('.pg');
+  g.animate([{transform:'translateX('+(dir*-48)+'px)',opacity:0},{transform:'none',opacity:1}],{duration:420,easing:'cubic-bezier(.16,1,.3,1)'})}
+ svg.setAttribute('aria-label',svg.getAttribute('aria-label').replace(/ \(.*\)$/,'')+' ('+fd(days[0][0])+' – '+fd(days[n-1][0])+')')}
+function turn(svg,step){const np=Math.min(maxPage(svg),Math.max(0,svg._pg+step));if(np===svg._pg)return false;svg._pg=np;hideTip(svg);drawPage(svg,step);return true}
+function hideTip(svg){const t=svg.parentNode.querySelector('.dtip');if(t)t.classList.remove('on');svg.classList.remove('hov');for(const r of svg.querySelectorAll('rect.on'))r.classList.remove('on')}
+function wireSwipe(svg){const box=svg.parentNode;let tip=box.querySelector('.dtip');if(!tip){tip=document.createElement('div');tip.className='dtip';tip.setAttribute('aria-hidden','true');box.appendChild(tip)}
+ svg.tabIndex=0;
+ const show=ev=>{const r=svg.getBoundingClientRect(),n=30,days=svg._days||[];if(!days.length)return;const i=Math.min(n-1,Math.max(0,Math.floor((ev.clientX-r.left)/r.width*n)));
+  const [d,v]=days[i];const rects=svg.querySelectorAll('rect');rects.forEach((x,k)=>x.classList.toggle('on',k===i));svg.classList.add('hov');
+  const u=svg._u,fd=new Date(d+'T12:00:00Z').toLocaleDateString('es-ES',{day:'numeric',month:'short'});
+  tip.innerHTML=esc(svg._pg===0&&i===n-1?'Hoy':fd)+' · <b>'+nf.format(v)+'</b> '+esc(v===1?u.replace(/s$/,''):u);
   const cx=(i+.5)/n*r.width,tw=tip.offsetWidth/2;tip.style.left=Math.min(Math.max(cx,tw),r.width-tw)+'px';
-  tip.style.top=Math.min(+rects[i].getAttribute('y'),H-18)+'px';tip.classList.add('on')};
- svg.onpointerleave=hide;
+  const H=+svg.getAttribute('viewBox').split(' ')[3];tip.style.top=Math.min(+rects[i].getAttribute('y')*r.height/H,r.height-18)+'px';tip.classList.add('on')};
+ let x0=null,moved=false;
+ svg.addEventListener('click',ev=>{const st=ev.target.closest&&ev.target.closest('tspan[data-s]');if(st)turn(svg,+st.dataset.s)});
+ svg.addEventListener('pointerdown',ev=>{svg.classList.remove('kb');x0=ev.clientX;moved=false;if(!ev.target.closest('tspan'))show(ev)});
+ svg.addEventListener('pointermove',ev=>{if(x0!=null&&Math.abs(ev.clientX-x0)>8){moved=true;hideTip(svg)}else show(ev)});
+ svg.addEventListener('pointerup',ev=>{if(x0!=null&&moved){const dx=ev.clientX-x0;if(Math.abs(dx)>40)turn(svg,dx>0?1:-1)}x0=null});
+ svg.addEventListener('pointercancel',()=>{x0=null});
+ svg.addEventListener('pointerleave',()=>{x0=null;hideTip(svg)});
+ let acc=0,lock=0;svg.addEventListener('wheel',ev=>{if(Math.abs(ev.deltaX)<=Math.abs(ev.deltaY))return;ev.preventDefault();if(Date.now()<lock)return;acc+=ev.deltaX;
+  if(Math.abs(acc)>50){turn(svg,acc<0?1:-1);acc=0;lock=Date.now()+550}},{passive:false});
+ svg.addEventListener('keydown',ev=>{svg.classList.add('kb');if(ev.key==='ArrowLeft'){ev.preventDefault();turn(svg,1)}else if(ev.key==='ArrowRight'){ev.preventDefault();turn(svg,-1)}});
 }
 const kpis=(el,rows)=>{el.innerHTML=rows.map(([a,b])=>'<div><dt>'+a+'</dt><dd class="num">'+b+'</dd></div>').join('')};
 function renderWeb(){
@@ -651,18 +666,24 @@ function renderWeb(){
  const w=data.web;
  if(w){const L=w.lang||{};
   kpis($('wkpi'),[['Visitas',nf.format(w.views)],['Personas',nf.format(w.people)],['Últimos 7 días',nf.format(w.views7)+'<small>'+nf.format(w.people7)+' pers.</small>'],['Inglés / español',nf.format(L.en||0)+' / '+nf.format(L.es||0)]]);
-  dayBars($('wdays'),w.days);
+  dayBars($('wdays'),(data.webDays||{}).web||w.days);
+  $('pv-web').textContent=nf.format(w.views);chip($('pc-web'),base&&base.webv!=null&&w.views>base.webv?w.views-base.webv:0);
+  $('ps-web').textContent=nf.format(w.people)+(w.people===1?' persona':' personas')+' · '+nf.format(w.views7)+' visitas en 7 días';
   rank($('wsrc'),(w.sources||[]).filter(s=>s[0]!=='ref:test').map(([k,v])=>[srcName(k,codes),v]),'Todavía no hay visitas.');
   rank($('wout'),links(['★ Botón Estrella','Botón Seguir novedades','GitHub del proyecto','BertoProject','TikTok','Instagram','YouTube','Órbita Webs'],splitCta(w.outs),o=>o.cta?Object.entries(o.place).map(([k,v])=>'en '+(placeName[k]||k)+' '+v).join(', '):'inglés '+o.en+' · español '+o.es+' · '+Object.entries(o.place).map(([k,v])=>(placeName[k]||k)+' '+v).join(', ')),'');
  }
  renderRepo();
+ {const g=(data.ghDays||[]).filter(d=>d.kind==='views'),dd={};for(const d of g)dd[d.day]=d.count;const rv=repoTotals(data).v;
+  $('pv-repo').textContent=g.length?nf.format(rv):'–';pchip($('pc-repo'),rv,base&&base.ghv);spark($('sp-repo'),last30(dd),'bars')}
  const b=data.bio;
  if(b){const clicks=(b.outs||[]).reduce((a,o)=>a+o.n,0);
-  $('v-bviews').textContent=nf.format(b.views);
-  $('s-bviews').textContent=nf.format(b.people)+(b.people===1?' persona':' personas')+' · '+nf.format(b.views7)+' visitas en 7 días';
-  $('v-bclicks').textContent=nf.format(clicks);
-  $('s-bclicks').textContent=b.views?Math.round(clicks/b.views*100)+' % de las visitas pulsan algo':'Todavía sin visitas';
-  dayBars($('bdays'),b.days);
+  $('pv-bio').textContent=nf.format(b.views);chip($('pc-bio'),base&&base.bv!=null&&b.views>base.bv?b.views-base.bv:0);
+  $('ps-bio').textContent=nf.format(b.views7)+' visitas en 7 días';
+  $('pv-bpeople').textContent=nf.format(b.people);$('ps-bpeople').textContent=nf.format(b.people7)+' en 7 días';
+  $('pv-bclicks').textContent=nf.format(clicks);pchip($('pc-bclicks'),clicks,base&&base.bclk);
+  const topo=(b.outs||[])[0];$('ps-bclicks').textContent=topo?'Más pulsado: '+outName(topo.to):'';
+  $('pv-brate').textContent=b.views?Math.round(clicks/b.views*100)+' %':'–';$('ps-brate').textContent='de las visitas';
+  dayBars($('bdays'),(data.webDays||{}).bio||b.days);
   rank($('bsrc'),(b.sources||[]).map(([k,v])=>[srcName(k,codes),v]),'Todavía no hay visitas.');
   rank($('bout'),links(['TikTok','Instagram','YouTube','Órbita Webs','/legacy_'],b.outs),'');
  }
@@ -694,7 +715,7 @@ function showTab(t,focus){if(t!=='bio')t='legacy';
  for(const b of $('switch').children){const on=b.dataset.to===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;if(on&&focus)b.focus()}
  for(const el of document.querySelectorAll('[data-tab]'))el.hidden=el.dataset.tab!==t;
  document.title=(t==='bio'?'BertoProject':'Legacy')+' · panel';ls.set(TAB,t);
- if(data){renderWeb();drawHist()}}
+ if(data){renderWeb()}}
 $('switch').addEventListener('click',e=>{const b=e.target.closest('button');if(b)showTab(b.dataset.to)});
 $('switch').addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();showTab(ls.get(TAB)==='bio'?'legacy':'bio',true)}});
 showTab(ls.get(TAB));
@@ -704,7 +725,7 @@ $('more').addEventListener('click',()=>{open=!open;if(data)renderPress();if(!ope
 function setStat(kind,text){$('stat').innerHTML='<span class="dot '+kind+'"></span>';$('stat').append(text)}
 
 // quita el esqueleto: lo que no se haya rellenado con datos se vacía
-function done(failed){document.body.classList.remove('loading');$('hist').hidden=!!failed;$('main').removeAttribute('aria-busy');
+function done(failed){document.body.classList.remove('loading');$('main').removeAttribute('aria-busy');
  for(const el of document.querySelectorAll('[data-sk]')){if(el.querySelector('.sk'))el.innerHTML=el.tagName==='OL'?'<li class="none">'+(failed?'Sin datos.':'Todavía no hay datos.')+'</li>':el.tagName==='TBODY'?'<tr><td colspan="8" class="none">Sin datos.</td></tr>':'';el.removeAttribute('data-sk')}
  if(failed)$('ptitle').textContent='Prensa'}
 let busy=false;
@@ -722,7 +743,7 @@ async function load(manual){
   setStat('live','En vivo · '+fmtTime(j.now||Date.now()));$('stat').title='Actualizado a las '+fmtTime(j.now||Date.now());
   const cur=j.current||{};const clicks={};for(const e of j.emails||[])if(e.clicks)clicks[e.code]=e.clicks.web+e.clicks.gh;
   const rt=repoTotals(j);
-  ls.set(SEEN,JSON.stringify({at:j.now||new Date().toISOString(),ghv:rt.v,ghc:rt.c,stars:cur.stars,watchers:cur.watchers,forks:cur.forks,open_issues:cur.open_issues,commits:(cur.raw||{}).commits,clicks}));
+  ls.set(SEEN,JSON.stringify({at:j.now||new Date().toISOString(),webv:(j.web||{}).views,bv:(j.bio||{}).views,bclk:((j.bio||{}).outs||[]).reduce((a,o)=>a+o.n,0),ghv:rt.v,ghc:rt.c,stars:cur.stars,watchers:cur.watchers,forks:cur.forks,open_issues:cur.open_issues,commits:(cur.raw||{}).commits,clicks}));
  }catch(err){
   setStat('err',data?'Sin conexión · '+fmtTime(data.now||Date.now()):'No ha cargado');
   if(!data)done(true);
