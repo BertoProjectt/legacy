@@ -30,7 +30,8 @@
   <meta name="theme-color" content="#f5f5f7">
   <meta name="color-scheme" content="only light">
   {% if page.noindex %}<meta name="robots" content="noindex, follow">{% endif %}
-  {% seo %}
+  {% seo title=false %}
+  <title>{{ page.title | default: site.title | escape }}</title>
   {%- if pair %}
   <link rel="alternate" hreflang="es" href="{{ es_url }}">
   <link rel="alternate" hreflang="en" href="{{ en_url }}">
