@@ -126,6 +126,36 @@ td.r,th.r{text-align:right}
 tr.hot td{background:light-dark(#effaf3,#0f2418)}
 .none{padding:28px;text-align:center;color:var(--muted)}
 footer{border-top:1px solid var(--line);padding:24px 0 48px;font-size:13px;color:var(--muted)}
+/* mis enlaces */
+section.links{padding:clamp(40px,6vw,72px) 0 clamp(36px,5vw,64px);border-top:1px solid var(--line)}
+.lhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;margin-bottom:20px}
+.lhead h2{margin:0}
+.addbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px 0 14px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);font-size:15px;font-weight:600;transition:transform .2s var(--ease)}
+.addbtn svg{width:16px;height:16px;stroke:currentColor;stroke-width:2.2;fill:none;transition:transform .3s var(--ease)}
+.addbtn[aria-expanded=true] svg{transform:rotate(45deg)}
+.addbtn:active{transform:scale(.97)}.addbtn:focus-visible,.lform :focus-visible,.copy:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.lform{display:grid;grid-template-columns:minmax(0,1.3fr) auto minmax(0,1.4fr) auto;align-items:end;gap:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px;margin-bottom:16px;animation:lin .35s var(--ease) both}
+@keyframes lin{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.lform label,.lform .fld{display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--muted)}
+.lform input,.lform select{font:16px var(--sans);min-height:44px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.lform select{appearance:none;padding-right:34px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4' fill='none' stroke='%238e8e93' stroke-width='1.8'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;background-size:16px;text-overflow:ellipsis}
+.lform .seg button{min-height:38px}
+.go{min-height:44px;padding:0 20px;border-radius:10px;border:0;background:var(--cursor);color:#fff;font-size:15px;font-weight:600;white-space:nowrap}
+.go[disabled]{opacity:.6;cursor:wait}
+.lerr{grid-column:1/-1;margin:0;color:var(--bad);font-size:14px}.lerr:empty{display:none}
+.copy{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:14px;font-weight:600;white-space:nowrap}
+.copy:hover{box-shadow:inset 0 0 0 1px var(--ink)}
+.copy svg{width:15px;height:15px;stroke:currentColor;stroke-width:1.8;fill:none}
+.copy.ok{background:var(--cursor);border-color:var(--cursor);color:#fff}
+.dest{color:var(--muted);font-size:14px}.dest a{color:inherit;text-decoration-color:var(--line);text-underline-offset:3px}.dest a:hover{color:var(--ink)}
+.dest b{display:inline-block;font-size:12px;font-weight:600;color:var(--ink);background:light-dark(#f0f0f3,#1f1f21);border-radius:5px;padding:1px 6px;margin-right:6px}
+td.big0{font-size:20px;font-weight:700;letter-spacing:-.01em}
+td.mut{color:var(--muted)}
+tr.fresh td{animation:fresh 2.4s var(--ease) both}
+@keyframes fresh{from{background:light-dark(#d9f3e3,#123222)}to{background:transparent}}
+@media(max-width:820px){.lform{grid-template-columns:1fr auto}.lform .fld-page{grid-column:1/-1;order:3}.lform .go{order:4;grid-column:1/-1}}
+@media(max-width:600px){.lform{grid-template-columns:1fr}.lform .seg{display:flex}.lform .seg button{flex:1}td.big0{font-size:inherit}}
+@media(prefers-reduced-motion:reduce){.lform,tr.fresh td{animation:none}}
 footer .social{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 footer .social a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:var(--surface);box-shadow:0 1px 0 var(--line);color:var(--ink);text-decoration:none;font-size:15px}
 footer .social a:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
@@ -282,6 +312,27 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
   </div>
  </section>
 
+ <section class="links" id="enlaces">
+  <div class="lhead">
+   <h2>Mis enlaces</h2>
+   <button type="button" class="addbtn" id="lnew" aria-expanded="false" aria-controls="lform"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg>Nuevo enlace</button>
+  </div>
+  <form class="lform" id="lform" hidden>
+   <label>Título<input id="ltitle" maxlength="80" autocomplete="off" required></label>
+   <div class="fld"><span id="ltolab">Destino</span><div class="seg" role="group" aria-labelledby="ltolab" id="lto"><button type="button" data-to="web" aria-pressed="true">Web</button><button type="button" data-to="gh" aria-pressed="false">GitHub</button></div></div>
+   <label class="fld-page">Página<select id="lpage"></select></label>
+   <button class="go" id="lgo">Crear enlace</button>
+   <p class="lerr" id="lerr" role="alert"></p>
+  </form>
+  <div class="tbl">
+   <table class="stack" id="ltbl">
+    <thead><tr><th>Título</th><th>Destino</th><th>Creado</th><th class="r">Personas</th><th class="r">Bots</th><th>Último clic</th><th>Enlace</th></tr></thead>
+    <tbody id="ltb" data-sk><tr><td colspan="7"><i class="sk" style="width:88%;height:16px"></i></td></tr><tr><td colspan="7"><i class="sk" style="width:72%;height:16px"></i></td></tr></tbody>
+   </table>
+  </div>
+  <div class="more" id="lmorewrap" hidden><button type="button" class="morebtn" id="lmore" aria-controls="ltbl" aria-expanded="false"></button></div>
+ </section>
+
  <section class="press" id="prensa">
   <h2 id="ptitle">Prensa</h2>
   <p class="lede" id="plede"></p>
@@ -337,6 +388,7 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
 </footer>
 </main>
 
+{% endraw %}<script type="application/json" id="pages">[{%- assign first = true -%}{%- for p in site.pages -%}{%- if p.sitemap == false or p.noindex or p.url == "/404.html" -%}{%- continue -%}{%- endif -%}{%- assign last = p.url | slice: -1, 1 -%}{%- unless last == "/" or p.url contains ".html" -%}{%- continue -%}{%- endunless -%}{%- unless first -%},{%- endunless -%}{%- assign first = false -%}{"u":{{ p.url | jsonify }},"p":{{ p.path | jsonify }},"t":{{ p.title | default: p.url | strip_html | jsonify }}}{%- endfor -%}]</script>{% raw %}
 <script>
 {
 const API='https://haddqshywgyoiluzymhz.supabase.co/functions/v1/stats?k=';
@@ -405,7 +457,7 @@ function render(j){
  drawHist();
  renderPress();
  renderWeb();
-
+ renderMine();
 }
 
 function renderPress(){
@@ -443,6 +495,51 @@ function renderPress(){
  for(const tr of $('tb').rows)[...tr.cells].forEach((c,i)=>{if(c.colSpan===1)c.dataset.l=heads[i]||''});
 }
 
+
+// Mis enlaces
+const GH='https://github.com/BertoProjectt/legacy',WEB='https://legacy.bertoproject.com';
+let PAGES=[];try{PAGES=JSON.parse($('pages').textContent)}catch(e){}
+const pageName=p=>p.u==='/'?'Portada (inglés)':p.u==='/es/'?'Portada (español)':String(p.t||p.u).replace(/\s*\|\s*legacy$/,'');
+const ghUrl=p=>{const f=String(p.p||'').replace(/^\//,'');if(!f||/(^|\/)index\.html$/.test(f))return GH;return /(^|\/)README\.md$/.test(f)?GH+'/tree/main/'+f.replace(/\/?README\.md$/,''):GH+'/blob/main/'+f};
+let lto='web',lopen=false,lall=false,lfresh='';
+function fillPages(){const seen=new Set(),g={es:[],en:[]};
+ for(const p of PAGES){if(/^\/AGENTS/.test(p.u)||p.u==='/'||p.u==='/es/')continue;const url=lto==='web'?WEB+p.u:ghUrl(p);if(seen.has(url))continue;seen.add(url);g[/\.en\.html$/.test(p.u)?'en':'es'].push([url,pageName(p)])}
+ const o=a=>a.sort((x,y)=>x[1].localeCompare(y[1],'es')).map(([u,l])=>'<option value="'+esc(u)+'">'+esc(l)+'</option>').join('');
+ const head=lto==='web'?[[WEB+'/es/','Portada (español)'],[WEB+'/','Portada (inglés)']]:[[GH,'Portada del repositorio']];
+ $('lpage').innerHTML=o(head)+'<optgroup label="Español">'+o(g.es)+'</optgroup><optgroup label="English">'+o(g.en)+'</optgroup>'}
+fillPages();
+const destLabel=d=>{try{const u=new URL(d);u.searchParams.delete('ref');const s=u.toString().replace(/\?$/,'');
+ if(u.hostname==='github.com'){const p=PAGES.find(p=>ghUrl(p)===s);return['GitHub',s===GH?'Repositorio':p?pageName(p):u.pathname.replace('/BertoProjectt/legacy','')||'Repositorio',s]}
+ const p=PAGES.find(p=>WEB+p.u===s);return['Web',p?pageName(p):u.pathname,s]}catch(e){return['',d,d]}};
+const icCopy='<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v6A1.5 1.5 0 0 0 3.5 11H5"/></svg>';
+const icOk='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>';
+function renderMine(){const L=(data&&data.mine)||[];
+ const rows=lall?L:L.slice(0,5);
+ $('lmorewrap').hidden=L.length<=5;$('lmore').setAttribute('aria-expanded',String(lall));$('lmore').textContent=lall?'Ver solo los 5 últimos':'Ver todos ('+L.length+')';
+ $('ltb').innerHTML=rows.length?rows.map(l=>{const c=l.clicks||{};const [k,name,href]=destLabel(l.dest);
+  return '<tr'+(l.code===lfresh?' class="fresh"':'')+'><td class="out">'+esc(l.title)+' <span class="code">'+esc(l.code)+'</span></td><td class="dest">'+(k?'<b>'+k+'</b>':'')+'<a href="'+esc(href)+'" target="_blank" rel="noopener">'+esc(name)+'</a></td><td class="when">'+esc(fmtDay(l.created_at))+'</td>'+
+  '<td class="r num big0">'+nf.format(c.people||0)+'</td><td class="r num mut">'+nf.format(c.bots||0)+'</td><td class="when">'+(c.last?esc(ago(c.last)):'')+'</td><td><button type="button" class="copy" data-url="'+esc(l.url)+'" aria-label="Copiar enlace '+esc(l.title)+'">'+icCopy+'Copiar</button></td></tr>'}).join('')
+  :'<tr><td colspan="7" class="none">Aún no has creado enlaces.</td></tr>';
+ const heads=[...$('ltbl').tHead.rows[0].cells].map(c=>c.textContent);
+ for(const tr of $('ltb').rows)[...tr.cells].forEach((c,i)=>{if(c.colSpan===1)c.dataset.l=heads[i]||''});
+}
+async function copyText(t){try{await navigator.clipboard.writeText(t);return true}catch(e){const a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch(_){}a.remove();return ok}}
+async function copyBtn(b){const ok=await copyText(b.dataset.url);if(!ok){prompt('Copia el enlace:',b.dataset.url);return}
+ b.classList.add('ok');b.innerHTML=icOk+'Copiado';clearTimeout(b._t);b._t=setTimeout(()=>{b.classList.remove('ok');b.innerHTML=icCopy+'Copiar'},2200)}
+$('ltb').addEventListener('click',e=>{const b=e.target.closest('.copy');if(b)copyBtn(b)});
+$('lmore').addEventListener('click',()=>{lall=!lall;renderMine()});
+function showForm(on){lopen=on;$('lform').hidden=!on;$('lnew').setAttribute('aria-expanded',String(on));if(on){$('lerr').textContent='';$('ltitle').focus()}}
+$('lnew').addEventListener('click',()=>showForm(!lopen));
+$('lto').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.dataset.to===lto)return;lto=b.dataset.to;for(const x of $('lto').children)x.setAttribute('aria-pressed',x===b);fillPages()});
+$('lform').addEventListener('keydown',e=>{if(e.key==='Escape'){showForm(false);$('lnew').focus()}});
+$('lform').addEventListener('submit',async e=>{e.preventDefault();const title=$('ltitle').value.trim();if(!title){$('ltitle').focus();return}
+ const go=$('lgo');go.disabled=true;go.textContent='Creando…';$('lerr').textContent='';
+ try{const r=await fetch(API+encodeURIComponent(key),{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify({action:'create',title,dest:$('lpage').value})});
+  const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||'No se ha podido crear');
+  if(data){(data.mine??=[]).unshift(j)}lfresh=j.code;$('ltitle').value='';showForm(false);renderMine();
+  const b=$('ltb').querySelector('.copy');if(b){copyBtn(b);b.focus({preventScroll:true})}
+ }catch(err){$('lerr').textContent=err.message==='Failed to fetch'?'Sin conexión. Prueba otra vez.':err.message}
+ finally{go.disabled=false;go.textContent='Crear enlace'}});
 const hsvg=$('hsvg'),tip=$('tip');
 function drawHist(){
  if(!data)return;const s=(data.snapshots||[]).map(x=>({t:+new Date(x.taken_at),a:x.stars,b:x.watchers}));
@@ -472,9 +569,10 @@ const ro=new ResizeObserver(()=>drawHist());ro.observe(hsvg);
 
 $('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;for(const x of $('seg').children)x.setAttribute('aria-pressed',x===b);if(data)renderPress()});
 $('q').addEventListener('input',()=>{if(data)renderPress()});
+let mineT={};
 const srcName=(k,codes)=>{const [t,v]=[k.split(':')[0],k.slice(k.indexOf(':')+1)];
  if(k==='directo')return 'Directo o sin origen';
- if(t==='ref'){if(v==='bio')return 'bertoproject.com';const B={ig:'Instagram',tt:'TikTok',yt:'YouTube',bp:'bertoproject.com'};if(B[v])return B[v];if(codes[v])return 'Correo: '+codes[v];return v}
+ if(t==='ref'){if(v==='bio')return 'bertoproject.com';const B={ig:'Instagram',tt:'TikTok',yt:'YouTube',bp:'bertoproject.com'};if(B[v])return B[v];if(mineT[v])return 'Enlace: '+mineT[v];if(codes[v])return 'Correo: '+codes[v];return v}
  if(/(^|\.)google\./.test(v))return 'Google';if(v==='github.com')return 'GitHub';if(v==='t.co'||v==='x.com')return 'X';
  if(/instagram\.com$/.test(v))return 'Instagram';if(/tiktok\.com$/.test(v))return 'TikTok';if(/youtube\.com$|youtu\.be$/.test(v))return 'YouTube';
  if(/facebook\.com$/.test(v))return 'Facebook';if(/bing\.com$/.test(v))return 'Bing';if(/duckduckgo/.test(v))return 'DuckDuckGo';if(v==='legacy.bertoproject.com')return 'legacy';if(/bertoproject\.com$/.test(v))return 'bertoproject.com';return v};
@@ -496,6 +594,7 @@ function dayBars(svg,days0){const W=svg.clientWidth||800,H=110,n=30,gap=3,bw=(W-
   +'<text x="0" y="'+H+'">hace 30 días</text><text x="'+W+'" y="'+H+'" text-anchor="end">hoy</text>'}
 const kpis=(el,rows)=>{el.innerHTML=rows.map(([a,b])=>'<div><dt>'+a+'</dt><dd class="num">'+b+'</dd></div>').join('')};
 function renderWeb(){
+ mineT={};for(const l of data.mine||[])mineT[l.code]=l.title;
  const codes={};for(const e of data.emails||[])if(e.code)codes[e.code]=e.outlet.replace(/\s*\(.*\)$/,'');
  const w=data.web;
  if(w){const L=w.lang||{};
