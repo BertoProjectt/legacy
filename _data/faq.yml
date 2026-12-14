@@ -135,6 +135,8 @@ mac-antiguo/vscode/README.en.md:
 - q: Does the Claude Code extension work in an old VS Code?
   a: On Catalina, 1.0.31 does. See the guide.
 mac-antiguo/spotify/README.md:
+- q: ¿Por qué Spotify dice «Tu sistema operativo está desactualizado»?
+  a: Spotify muestra ese aviso al abrir versiones antiguas. En Catalina, el script quitar-aviso-sistema-spotify.sh lo quita sin tocar nada más (cómo funciona). En otras versiones de Spotify el código puede ser distinto y el script no cambia nada.
 - q: ¿Cuál es la última versión de Spotify para mi Mac?
   a: 'Depende de tu macOS: 1.1.89.862 en El Capitan y Sierra, 1.2.20.1218 en High Sierra y Mojave, 1.2.37.701 en Catalina, 1.2.66.447 en Big Sur y 1.2.98.301 en Monterey. Desde macOS 13 vale la versión actual.'
 - q: ¿Por qué Spotify dice "Unsupported Platform" en mi Mac?
@@ -144,6 +146,8 @@ mac-antiguo/spotify/README.md:
 - q: ¿Seguirá funcionando?
   a: Mientras Spotify no bloquee esa versión. Ha cortado versiones muy antiguas otras veces (mayo de 2023). Esta página dirá si pasa con alguna de la tabla.
 mac-antiguo/spotify/README.en.md:
+- q: Why does Spotify say "Your operating system is out of date"?
+  a: Spotify shows that notice when you open old versions. On Catalina, the quitar-aviso-sistema-spotify.sh script removes it without touching anything else (how it works). Other Spotify versions may have different code, and then the script changes nothing.
 - q: What is the last Spotify version for my Mac?
   a: 'It depends on your macOS: 1.1.89.862 on El Capitan and Sierra, 1.2.20.1218 on High Sierra and Mojave, 1.2.37.701 on Catalina, 1.2.66.447 on Big Sur and 1.2.98.301 on Monterey. From macOS 13 the current version works.'
 - q: Why does Spotify say "Unsupported Platform" on my Mac?
@@ -351,6 +355,8 @@ macos-catalina/vscode/README.en.md:
 - q: Which VS Code works on Big Sur, Mojave or High Sierra?
   a: 'According to the official notes: 1.85 on High Sierra and Mojave, and up to 1.106 on Big Sur. Untested on those systems; details in the last VS Code for each macOS.'
 macos-catalina/spotify/README.md:
+- q: ¿Cómo quito el aviso «Tu sistema operativo está desactualizado» de Spotify?
+  a: Ejecuta quitar-aviso-sistema-spotify.sh. Desactiva solo esa ventana, guarda una copia para deshacerlo y no toca nada más. El script de instalación ya lo hace.
 - q: ¿Cuál es la última versión de Spotify para macOS Catalina?
   a: 'Spotify 1.2.37.701. La 1.2.38.720 y posteriores piden macOS 11, y la actual 1.3.11 pide macOS 13. Para otros sistemas: 1.2.20.1218 en High Sierra y Mojave, 1.2.66.447 en Big Sur y 1.2.98.301 en Monterey.'
 - q: ¿Dónde descargo Spotify 1.2.37.701?
@@ -366,6 +372,8 @@ macos-catalina/spotify/README.md:
 - q: ¿Es mejor el reproductor web o la app antigua?
   a: El reproductor web no necesita instalación, pero no descarga canciones para escuchar sin conexión y depende del navegador. La app 1.2.37.701 sí descarga, tiene teclas multimedia y ventana propia, a cambio de no recibir parches. La tabla de arriba lo compara.
 macos-catalina/spotify/README.en.md:
+- q: How do I remove Spotify's "Your operating system is out of date" notice?
+  a: Run quitar-aviso-sistema-spotify.sh. It disables only that window, keeps a backup to undo it and touches nothing else. The install script already does it.
 - q: What is the last Spotify version for macOS Catalina?
   a: 'Spotify 1.2.37.701. Version 1.2.38.720 and later need macOS 11, and the current 1.3.11 needs macOS 13. For other systems: 1.2.20.1218 on High Sierra and Mojave, 1.2.66.447 on Big Sur and 1.2.98.301 on Monterey.'
 - q: Where can I download Spotify 1.2.37.701?

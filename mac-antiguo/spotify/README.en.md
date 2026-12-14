@@ -42,6 +42,9 @@ Whatever your version, **block updates** when you're done (step 5 of the Catalin
 
 ## FAQ
 
+**Why does Spotify say "Your operating system is out of date"?**
+Spotify shows that notice when you open old versions. On Catalina, the [`quitar-aviso-sistema-spotify.sh`](../../macos-catalina/spotify/quitar-aviso-sistema-spotify.sh) script removes it without touching anything else ([how it works](../../macos-catalina/spotify/README.en.md#remove-the-your-operating-system-is-out-of-date-notice)). Other Spotify versions may have different code, and then the script changes nothing.
+
 **What is the last Spotify version for my Mac?**
 It depends on your macOS: 1.1.89.862 on El Capitan and Sierra, 1.2.20.1218 on High Sierra and Mojave, 1.2.37.701 on Catalina, 1.2.66.447 on Big Sur and 1.2.98.301 on Monterey. From macOS 13 the current version works.
 

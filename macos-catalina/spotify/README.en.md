@@ -12,7 +12,7 @@
 | Security | No security updates; Spotify may block the version. Re-signed ad-hoc because of the new icon. |
 | Works | **1.2.37.701** (`LSMinimumSystemVersion` 10.15.0, Intel x86_64, signed by Spotify, team `2FNC3A47ZF`, sealed 3 May 2024) |
 | Doesn't work | 1.2.38.720 and later (macOS 11); current 1.3.11 needs macOS 13 |
-| Script | [`instalar-spotify-catalina.sh`](instalar-spotify-catalina.sh) |
+| Scripts | [`instalar-spotify-catalina.sh`](instalar-spotify-catalina.sh) · [`quitar-aviso-sistema-spotify.sh`](quitar-aviso-sistema-spotify.sh) (only the out-of-date OS notice) |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |
 
 ## Quick install
@@ -89,6 +89,26 @@ mkdir -p "$U" && chflags uchg "$U"      # undo: chflags nouchg "$U"
 open -a /Applications/Spotify.app
 ```
 
+## Remove the "Your operating system is out of date" notice
+
+When you open this version on Catalina, Spotify may show a purple window: **"Your operating system is out of date"**, with *Learn more* and *Close* buttons. It comes back every time you open the app.
+
+**Fix:** the install script already removes it. If Spotify is already installed, just run this one:
+
+```bash
+curl -fsSLO https://raw.githubusercontent.com/BertoProjectt/legacy/main/macos-catalina/spotify/quitar-aviso-sistema-spotify.sh
+bash quitar-aviso-sistema-spotify.sh
+```
+
+**What it does:** the notice isn't built into the app; Spotify asks its server for it at startup (message `app:deprecation:start`) when your account flags the version as old (`client-deprecated`). The script quits Spotify, keeps a backup (`xpui.spa.bak`), disables **only** that request inside `Contents/Resources/Apps/xpui.spa` and re-signs the app. It doesn't touch ads, Premium or anything else. If a different Spotify version doesn't match, the script changes nothing.
+
+**Undo:**
+
+```bash
+A=/Applications/Spotify.app/Contents/Resources/Apps
+cp "$A/xpui.spa.bak" "$A/xpui.spa" && codesign --force --deep --sign - /Applications/Spotify.app
+```
+
 ## App, web player or OpenCore?
 
 | | App 1.2.37.701 (this guide) | Web player | Upgrade macOS with OpenCore |
@@ -127,6 +147,9 @@ rm -rf /Applications/Spotify.app "$HOME/Library/Application Support/Spotify" "$H
 - [Spotify Community: Catalina 10.15.7](https://community.spotify.com/t5/Desktop-Mac/Cant-download-Spotify-on-Mac-OS-10-15-7/td-p/6993828)
 
 ## FAQ
+
+**How do I remove Spotify's "Your operating system is out of date" notice?**
+Run [`quitar-aviso-sistema-spotify.sh`](quitar-aviso-sistema-spotify.sh). It disables only that window, keeps a backup to undo it and touches nothing else. The install script already does it.
 
 **What is the last Spotify version for macOS Catalina?**
 Spotify 1.2.37.701. Version 1.2.38.720 and later need macOS 11, and the current 1.3.11 needs macOS 13. For other systems: 1.2.20.1218 on High Sierra and Mojave, 1.2.66.447 on Big Sur and 1.2.98.301 on Monterey.

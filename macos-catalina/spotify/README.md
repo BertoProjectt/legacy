@@ -13,7 +13,7 @@
 | Versión que funciona | **1.2.37.701** (`LSMinimumSystemVersion` 10.15.0, Intel x86_64, firmada por Spotify, equipo `2FNC3A47ZF`, sellada el 3 de mayo de 2024) |
 | No funciona | 1.2.38.720 en adelante (piden macOS 11; la actual 1.3.11 pide macOS 13) |
 | Icono | `AppIcon.icns` de la versión actual (cuadrado negro con el logo verde) |
-| Script | [`instalar-spotify-catalina.sh`](instalar-spotify-catalina.sh) |
+| Scripts | [`instalar-spotify-catalina.sh`](instalar-spotify-catalina.sh) · [`quitar-aviso-sistema-spotify.sh`](quitar-aviso-sistema-spotify.sh) (solo el aviso de sistema desactualizado) |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
 
 ## Instalación rápida
@@ -148,6 +148,26 @@ open -a /Applications/Spotify.app
 
 Al arrancar crea `~/Library/Application Support/Spotify/prefs` con `app.last-launched-version="1.2.37.701.ge66eb7bc"` y descarga `WidevineCdm` en `~/Library/Caches/com.spotify.client`.
 
+## Quitar el aviso «Tu sistema operativo está desactualizado»
+
+Al abrir esta versión en Catalina, Spotify puede mostrar una ventana morada: **«Tu sistema operativo está desactualizado»**, con los botones *Más información* y *Cerrar*. Vuelve a salir cada vez que abres la app.
+
+**Arreglo:** el script de instalación ya lo quita. Si ya tenías Spotify instalado, ejecuta solo este:
+
+```bash
+curl -fsSLO https://raw.githubusercontent.com/BertoProjectt/legacy/main/macos-catalina/spotify/quitar-aviso-sistema-spotify.sh
+bash quitar-aviso-sistema-spotify.sh
+```
+
+**Qué hace:** ese aviso no viene escrito en la app; Spotify lo pide a su servidor al arrancar (mensaje `app:deprecation:start`) cuando tu cuenta marca la versión como antigua (`client-deprecated`). El script cierra Spotify, guarda una copia (`xpui.spa.bak`), desactiva **solo** esa petición dentro de `Contents/Resources/Apps/xpui.spa` y vuelve a firmar la app. No toca anuncios, Premium ni nada más. Si una versión distinta de Spotify no coincide, el script no cambia nada.
+
+**Deshacerlo:**
+
+```bash
+A=/Applications/Spotify.app/Contents/Resources/Apps
+cp "$A/xpui.spa.bak" "$A/xpui.spa" && codesign --force --deep --sign - /Applications/Spotify.app
+```
+
 ## ¿App, reproductor web u OpenCore?
 
 | | App 1.2.37.701 (esta guía) | Reproductor web | Actualizar macOS con OpenCore |
@@ -188,6 +208,9 @@ rm -rf /Applications/Spotify.app "$HOME/Library/Application Support/Spotify" "$H
 - [Comunidad de Spotify: Catalina 10.15.7](https://community.spotify.com/t5/Desktop-Mac/Cant-download-Spotify-on-Mac-OS-10-15-7/td-p/6993828)
 
 ## Preguntas frecuentes
+
+**¿Cómo quito el aviso «Tu sistema operativo está desactualizado» de Spotify?**
+Ejecuta [`quitar-aviso-sistema-spotify.sh`](quitar-aviso-sistema-spotify.sh). Desactiva solo esa ventana, guarda una copia para deshacerlo y no toca nada más. El script de instalación ya lo hace.
 
 **¿Cuál es la última versión de Spotify para macOS Catalina?**
 Spotify 1.2.37.701. La 1.2.38.720 y posteriores piden macOS 11, y la actual 1.3.11 pide macOS 13. Para otros sistemas: 1.2.20.1218 en High Sierra y Mojave, 1.2.66.447 en Big Sur y 1.2.98.301 en Monterey.

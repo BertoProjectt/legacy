@@ -42,6 +42,9 @@ Sea cual sea tu versión, **bloquea las actualizaciones** al terminar (paso 5 de
 
 ## Preguntas frecuentes
 
+**¿Por qué Spotify dice «Tu sistema operativo está desactualizado»?**
+Spotify muestra ese aviso al abrir versiones antiguas. En Catalina, el script [`quitar-aviso-sistema-spotify.sh`](../../macos-catalina/spotify/quitar-aviso-sistema-spotify.sh) lo quita sin tocar nada más ([cómo funciona](../../macos-catalina/spotify#quitar-el-aviso-tu-sistema-operativo-está-desactualizado)). En otras versiones de Spotify el código puede ser distinto y el script no cambia nada.
+
 **¿Cuál es la última versión de Spotify para mi Mac?**
 Depende de tu macOS: 1.1.89.862 en El Capitan y Sierra, 1.2.20.1218 en High Sierra y Mojave, 1.2.37.701 en Catalina, 1.2.66.447 en Big Sur y 1.2.98.301 en Monterey. Desde macOS 13 vale la versión actual.
 
