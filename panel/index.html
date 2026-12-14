@@ -614,12 +614,20 @@ function spark(svg,vals,kind){if(!svg)return;const W=120,H=40,n=vals.length;svg.
 $('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;for(const x of $('seg').children)x.setAttribute('aria-pressed',x===b);if(data)renderPress()});
 $('q').addEventListener('input',()=>{if(data)renderPress()});
 let mineT={};
-const srcName=(k,codes)=>{const [t,v]=[k.split(':')[0],k.slice(k.indexOf(':')+1)];
+const TLD=/\.(com|net|org|io|dev|co|ai|app|me|es|mx|ar|cl|uk|de|fr|it|pt|br|jp|nl|ca|au|in|ru|pl|ch|be|at|se|info|edu|gov|xyz|tv|so|gg|sh|cc|eu)$/;
+const srcName=(k,codes)=>{const t=k.split(':')[0],raw=k.slice(k.indexOf(':')+1);
  if(k==='directo')return 'Directo o sin origen';
- if(t==='ref'){if(v==='bio')return 'bertoproject.com';const B={ig:'Instagram',tt:'TikTok',yt:'YouTube',bp:'bertoproject.com'};if(B[v])return B[v];if(mineT[v])return 'Enlace: '+mineT[v];if(codes[v])return 'Correo: '+codes[v];return v}
- if(/(^|\.)google\./.test(v))return 'Google';if(v==='github.com')return 'GitHub';if(v==='t.co'||v==='x.com')return 'X';
- if(/instagram\.com$/.test(v))return 'Instagram';if(/tiktok\.com$/.test(v))return 'TikTok';if(/youtube\.com$|youtu\.be$/.test(v))return 'YouTube';
- if(/facebook\.com$/.test(v))return 'Facebook';if(/bing\.com$/.test(v))return 'Bing';if(/duckduckgo/.test(v))return 'DuckDuckGo';if(v==='legacy.bertoproject.com')return 'legacy';if(/bertoproject\.com$/.test(v))return 'bertoproject.com';return v};
+ if(t==='ref'){if(raw==='bio')return 'bertoproject.com';const B={ig:'Instagram',tt:'TikTok',yt:'YouTube',bp:'bertoproject.com'};if(B[raw])return B[raw];if(mineT[raw])return 'Enlace: '+mineT[raw];if(codes[raw])return 'Correo: '+codes[raw]}
+ const v=raw.trim().toLowerCase().replace(/^https?:\/\//,'').replace(/^www\./,'').replace(/\/.*$/,'');
+ if(/chatgpt|openai/.test(v))return 'ChatGPT';if(/gemini/.test(v))return 'Gemini';if(/perplexity/.test(v))return 'Perplexity';if(v==='claude.ai'||v==='claude')return 'Claude';if(/copilot/.test(v))return 'Copilot';
+ if(/(^|\.)google(\.|$)/.test(v))return 'Google';if(/(^|\.)bing(\.|$)/.test(v))return 'Bing';if(/(^|\.)yahoo(\.|$)/.test(v))return 'Yahoo';if(/duckduckgo/.test(v))return 'DuckDuckGo';if(/(^|\.)github(\.|$)/.test(v))return 'GitHub';if(v==='t.co'||v==='x.com'||v==='twitter.com')return 'X';
+ if(/instagram/.test(v))return 'Instagram';if(/tiktok/.test(v))return 'TikTok';if(/youtube|youtu\.be/.test(v))return 'YouTube';if(/reddit/.test(v))return 'Reddit';if(/macrumors/.test(v))return 'MacRumors';
+ if(/facebook/.test(v))return 'Facebook';if(v==='legacy.bertoproject.com')return 'legacy';if(/bertoproject\.com$/.test(v))return 'bertoproject.com';
+ // valores sin sentido (bots que prueban la web): cuentan como sin origen
+ if(!/^[a-z0-9][a-z0-9.-]{0,60}$/.test(v)||(v.includes('.')&&!TLD.test(v)))return 'Directo o sin origen';
+ return v};
+// une las filas que acaban con el mismo nombre (p. ej. chatgpt.com por enlace y por referencia)
+const joinSrc=(rows,codes)=>{const m={};for(const[k,n]of rows)if(k!=='ref:test'){const l=srcName(k,codes);m[l]=(m[l]||0)+n}return Object.entries(m).sort((a,b)=>b[1]-a[1])};
 const outName=t=>({github:'GitHub del proyecto','github.com':'GitHub (otros repos)','tiktok.com':'TikTok','instagram.com':'Instagram','youtube.com':'YouTube','bertoproject.com':'BertoProject','orbitawebs.com':'Órbita Webs',
  '/tiktok':'TikTok','/tk':'TikTok','/ig':'Instagram','/yt':'YouTube','/orbita':'Órbita Webs','/legacy':'/legacy_','cta-estrella':'★ Botón Estrella','cta-seguir':'Botón Seguir novedades'})[t]||t;
 const placeName={menu:'menú',portada:'portada',pie:'pie',guia:'guías',otro:'otros'};
@@ -681,7 +689,7 @@ function renderWeb(){
   {const T=tot('web')||{views:w.views,people:w.people};
   $('pv-web').textContent=nf.format(T.views);chip($('pc-web'),base&&base.webT!=null&&T.views>base.webT?T.views-base.webT:0);$('pf-web').textContent=since(T);
   $('ps-web').textContent=nf.format(T.people)+(T.people===1?' persona':' personas')+' · '+nf.format(w.views7)+' visitas en 7 días'}
-  rank($('wsrc'),(w.sources||[]).filter(s=>s[0]!=='ref:test').map(([k,v])=>[srcName(k,codes),v]),'Todavía no hay visitas.');
+  rank($('wsrc'),joinSrc(w.sources||[],codes),'Todavía no hay visitas.');
   rank($('wout'),links(['★ Botón Estrella','Botón Seguir novedades','GitHub del proyecto','BertoProject','TikTok','Instagram','YouTube','Órbita Webs'],splitCta(w.outs),o=>o.cta?Object.entries(o.place).map(([k,v])=>'en '+(placeName[k]||k)+' '+v).join(', '):'inglés '+o.en+' · español '+o.es+' · '+Object.entries(o.place).map(([k,v])=>(placeName[k]||k)+' '+v).join(', ')),'');
  }
  renderRepo();
@@ -696,7 +704,7 @@ function renderWeb(){
   const topo=(b.outs||[])[0];$('ps-bclicks').textContent=topo?'Más pulsado: '+outName(topo.to):'';
   $('pv-brate').textContent=T.views?Math.round(clicks/T.views*100)+' %':'–';$('ps-brate').textContent='de las visitas';
   dayBars($('bdays'),(data.webDays||{}).bio||b.days);
-  rank($('bsrc'),(b.sources||[]).map(([k,v])=>[srcName(k,codes),v]),'Todavía no hay visitas.');
+  rank($('bsrc'),joinSrc(b.sources||[],codes),'Todavía no hay visitas.');
   rank($('bout'),links(['TikTok','Instagram','YouTube','Órbita Webs','/legacy_'],b.outs),'');
  }
 }
