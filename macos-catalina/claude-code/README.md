@@ -234,7 +234,7 @@ Cómo lo hacemos arrancar:
 1. **Dylibs puente** ([`../claude-desktop/compat/`](../claude-desktop/compat)), compiladas por `build.sh` en `/Applications/Claude.app/Contents/Frameworks/cc-compat/`. Cada una **reexporta** la librería del sistema y añade solo lo que falta (37 símbolos con la 2.1.330; la 2.1.337 pidió 5 más: el vtable y el VTT de `basic_ostringstream<char>` y las esperas atómicas `__libcpp_atomic_wait`, `__libcpp_atomic_monitor` y `__cxx_atomic_notify_all`):
    - `libcxxCompat.dylib` → `/usr/lib/libc++.1.dylib` + instancias de `std::basic_stringbuf` / `basic_stringstream` (el símbolo `__ZTVNSt3__115basic_stringbuf…` del error).
    - `libSystemCompat.dylib` → `/usr/lib/libSystem.B.dylib` + `__ulock_wait2`, `posix_spawn_file_actions_addfchdir`, `preadv`/`pwritev` (y variantes `2`).
-   - `libicuCompat.dylib` → `/usr/lib/libicucore.A.dylib` + funciones ICU más nuevas (`ucal_getHostTimeZone`, `ulistfmt_openForType`, `unumrf_*`, `udtitvfmt_formatCalendarToResult`, `uplrules_selectForRange`…).
+   - `libicuCompat.dylib` → `/usr/lib/libicucore.A.dylib` + funciones ICU más nuevas (`ucal_getHostTimeZone`, `ulistfmt_openForType`, `unumrf_*`, `udtitvfmt_formatCalendarToResult`, `uplrules_selectForRange`…) y un arreglo para `unumf_openForSkeletonAndLocale` ([`numskel.h`](../claude-desktop/compat/numskel.h)): traduce los formatos de número de ICU 67+ al ICU 64 de Catalina, sin el que `toLocaleString` falla.
 2. **Reescritura automática del binario** (`__ccFixBin` en `shims/node-shim.js`): justo después de descargarlo y antes de ejecutarlo, la app hace `install_name_tool -change` de esas tres librerías a las dylibs puente y vuelve a firmar ad-hoc. Así cada versión nueva funciona sola.
 3. Polyfills de zstd (`fzstd`) y `fs.glob` en el proceso de Node de la app, que Electron 32 no trae y que hacen falta para descargar e instalar el paquete (`claude.app.tar.zst`).
 
@@ -261,6 +261,7 @@ Necesita que `/Applications/Claude.app` (el port) esté instalado. La CLI parche
 | "Anoche funcionaba y esta mañana no" (vuelve el `dyld` en VS Code) | La CLI reinstala la extensión 2.x al conectarse a VS Code | `autoInstallIdeExtension: false` + `CLAUDE_CODE_IDE_SKIP_AUTO_INSTALL=1` (ver [`../vscode`](../vscode)) |
 | `Permission to use Bash has been denied because Claude Code is running in don't ask mode` | `defaultPermissionMode: dontAsk` en la configuración | `/config` → **defaultPermissionMode** = `default` o `acceptEdits`, o lanzar `claude --permission-mode default` (o `Shift+Tab` en la sesión) |
 | `You're out of extra usage · resets …` / `You've hit your limit` | Límite de uso de la cuenta | Esperar a la hora que indica |
+| `ERROR Failed to initialize NumberFormat` al arrancar (por ejemplo con `claude --continue`) | El ICU 64 de Catalina no entiende los formatos de número que pide Claude Code (`integer-width/*`, de ICU 67+). No depende del idioma: cambiar `LANG`/`LC_ALL` no lo arregla | `git pull` en el repo y volver a ejecutar `actualizar-claude-code.sh` (arreglado el 14-12-2026) |
 | La interfaz de Claude Code sale en inglés | No existe opción oficial de idioma para la interfaz | Las respuestas sí: pon en `~/.claude/CLAUDE.md` que responda en español |
 
 ## Qué puede romperlo

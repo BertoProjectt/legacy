@@ -37,3 +37,5 @@ void unumrf_formatDecimalRange(const void* f, const char* a, int32_t al, const c
 const void* unumrf_resultAsValue(const void* r, UErrorCode* s){ FAIL(s); return NULL; }
 void udtitvfmt_formatCalendarToResult(const void* f, void* a, void* b, void* r, UErrorCode* s){ FAIL(s); }
 int32_t uplrules_selectForRange(const void* p, const void* r, UChar* k, int32_t c, UErrorCode* s){ FAIL(s); return 0; }
+
+#include "numskel.h"

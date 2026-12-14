@@ -5,6 +5,8 @@
 # What it does / Qué hace:
 #   1. Builds three small "bridge" dylibs that re-export the system libc++, libSystem and ICU
 #      and add the symbols Catalina lacks (42 as of Claude Code 2.1.337) (sources in ../claude-desktop/compat).
+#      libicuCompat also rewrites ICU 67+ number skeletons for Catalina's ICU 64 (numskel.h);
+#      without it toLocaleString throws "Failed to initialize NumberFormat".
 #   2. Downloads the official native binary from npm (@anthropic-ai/claude-code-darwin-x64).
 #   3. Points the binary at the bridge dylibs (install_name_tool) and signs it ad-hoc.
 #   4. Installs it as ~/.local/bin/claude and turns auto-updates off.
@@ -25,7 +27,7 @@ say() { printf '\n==> %s\n' "$*"; }
 [ "$(uname -m)" = "x86_64" ] || { echo "Solo Intel x86_64 / Intel x86_64 only"; exit 1; }
 command -v clang >/dev/null || { echo "Falta clang: xcode-select --install"; exit 1; }
 command -v npm >/dev/null || { echo "Falta npm (Node.js >= 18)"; exit 1; }
-for f in sys.c icu.c cxx.cpp; do [ -f "$SRC/$f" ] || { echo "Falta $SRC/$f (clona el repo entero)"; exit 1; }; done
+for f in sys.c icu.c numskel.h cxx.cpp; do [ -f "$SRC/$f" ] || { echo "Falta $SRC/$f (clona el repo entero)"; exit 1; }; done
 
 if [ "$VERSION" = "latest" ]; then VERSION="$(npm view @anthropic-ai/claude-code version)"; fi
 DEST="$BASE/$VERSION"

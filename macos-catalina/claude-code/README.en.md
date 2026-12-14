@@ -200,7 +200,7 @@ The **Code** tab of the [Claude Desktop port](../claude-desktop/README.en.md) do
 1. **Bridge dylibs** ([`../claude-desktop/compat/`](../claude-desktop/compat)), built by `build.sh` into `/Applications/Claude.app/Contents/Frameworks/cc-compat/`. Each **re-exports** the system library and adds only what's missing (37 symbols for 2.1.330; 2.1.337 asked for 5 more: the vtable and VTT of `basic_ostringstream<char>` and the atomic waits `__libcpp_atomic_wait`, `__libcpp_atomic_monitor` and `__cxx_atomic_notify_all`):
    - `libcxxCompat.dylib` → `/usr/lib/libc++.1.dylib` + `std::basic_stringbuf` / `basic_stringstream` instantiations.
    - `libSystemCompat.dylib` → `/usr/lib/libSystem.B.dylib` + `__ulock_wait2`, `posix_spawn_file_actions_addfchdir`, `preadv`/`pwritev` (and `2` variants).
-   - `libicuCompat.dylib` → `/usr/lib/libicucore.A.dylib` + newer ICU functions (`ucal_getHostTimeZone`, `ulistfmt_openForType`, `unumrf_*`, `udtitvfmt_formatCalendarToResult`, `uplrules_selectForRange`…).
+   - `libicuCompat.dylib` → `/usr/lib/libicucore.A.dylib` + newer ICU functions (`ucal_getHostTimeZone`, `ulistfmt_openForType`, `unumrf_*`, `udtitvfmt_formatCalendarToResult`, `uplrules_selectForRange`…) plus a fix for `unumf_openForSkeletonAndLocale` ([`numskel.h`](../claude-desktop/compat/numskel.h)): it translates ICU 67+ number skeletons to Catalina's ICU 64; without it `toLocaleString` throws.
 2. **Automatic binary rewrite** (`__ccFixBin` in `shims/node-shim.js`): right after download, `install_name_tool -change` to the bridge dylibs + ad-hoc re-signing, so every new version works by itself.
 3. zstd (`fzstd`) and `fs.glob` polyfills to unpack `claude.app.tar.zst`.
 
@@ -222,6 +222,7 @@ alias claude-new="\"$CC\""
 | VS Code: text flashes and the panel closes | `$PATH` finds nvm's broken `claude` | Remove it from nvm, put `~/.npm-global/bin` first |
 | "It worked last night, not this morning" (`dyld` again in VS Code) | The CLI reinstalls extension 2.x when it connects to VS Code | `autoInstallIdeExtension: false` + `CLAUDE_CODE_IDE_SKIP_AUTO_INSTALL=1` ([`../vscode`](../vscode/README.en.md)) |
 | `Permission to use Bash has been denied because Claude Code is running in don't ask mode` | `defaultPermissionMode: dontAsk` | `/config` → `default` or `acceptEdits`, `claude --permission-mode default`, or `Shift+Tab` |
+| `ERROR Failed to initialize NumberFormat` at startup (e.g. `claude --continue`) | Catalina's ICU 64 does not understand the number skeletons Claude Code asks for (`integer-width/*`, ICU 67+). Not locale-related: changing `LANG`/`LC_ALL` does not help | `git pull` the repo and re-run `actualizar-claude-code.sh` (fixed 2026-12-14) |
 | Claude Code UI is in English | No official UI language setting | Answers can be in your language via `~/.claude/CLAUDE.md` |
 
 ## Revert
