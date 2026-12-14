@@ -380,3 +380,21 @@ macos-catalina/spotify/README.en.md:
   a: 'It should: Spotify supports Firefox, and the current Firefox still ships for macOS 10.15. We use the desktop app. It plays music without installing anything, but it can''t download songs for offline listening.'
 - q: Is the web player or the old app better?
   a: The web player needs no install, but it can't download songs for offline listening and depends on the browser. The 1.2.37.701 app downloads, has media keys and its own window, but gets no patches. The table above compares them.
+macos-catalina/github/README.md:
+- q: ¿Cuál es la última versión de GitHub Desktop para macOS Catalina?
+  a: GitHub Desktop 3.4.16, la última con Electron 32. Desde la 3.4.17 pide macOS 11, y la 4.0.0 pide macOS 13. Se descarga de desktop.githubusercontent.com con el enlace de la guía y está firmada y notarizada por GitHub.
+- q: ¿Funciona el CLI de GitHub (gh) en Catalina?
+  a: 'Sí. Hasta la 2.82.x arranca tal cual. Desde la 2.83 falla con «Symbol not found: _SecTrustCopyCertificateChain», y el script de esta guía instala la última con un puente pequeño que añade esa función.'
+- q: ¿GitHub Desktop se actualiza sola a una versión que no abre?
+  a: No. En Catalina la app 3.4.16 detecta que la siguiente versión pide macOS 11 y no busca actualizaciones.
+- q: ¿Para qué sirve tener gh con la sesión iniciada?
+  a: Para que Claude Code (u otro agente) pueda crear repositorios, pull requests, issues y hacer merge desde tu Mac, con tu cuenta, sin que tengas que copiar tokens.
+macos-catalina/github/README.en.md:
+- q: What is the last version of GitHub Desktop for macOS Catalina?
+  a: GitHub Desktop 3.4.16, the last one on Electron 32. From 3.4.17 it needs macOS 11, and 4.0.0 needs macOS 13. It downloads from desktop.githubusercontent.com with the link in this guide and is signed and notarized by GitHub.
+- q: Does the GitHub CLI (gh) work on Catalina?
+  a: 'Yes. Up to 2.82.x it starts as is. From 2.83 it fails with "Symbol not found: _SecTrustCopyCertificateChain", and this guide''s script installs the latest with a small bridge that adds that function.'
+- q: Will GitHub Desktop update itself to a version that does not open?
+  a: No. On Catalina, 3.4.16 sees that the next version needs macOS 11 and does not look for updates.
+- q: Why have gh signed in?
+  a: So Claude Code (or another agent) can create repositories, pull requests and issues and merge from your Mac, with your account, without you copying tokens.

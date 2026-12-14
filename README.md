@@ -65,6 +65,7 @@ find the latest version that works, check its signature, block updates and docum
 | **Claude Code** with **Opus 5.5** | Install 2.1.112 and let it update itself to the current native build with bridge dylibs ([`actualizar-claude-code.sh`](macos-catalina/claude-code/actualizar-claude-code.sh)); plan B: 2.1.112 patched to report 2.1.280 | [claude-code](macos-catalina/claude-code/README.en.md) |
 | The official **Claude Desktop** app (18.57950.1) | Rebuilt on **Electron 32.3.3** with shims and bridge dylibs | [claude-desktop](macos-catalina/claude-desktop/README.en.md) |
 | **VS Code** + Claude Code extension | VS Code **1.94.2** / 1.97.2 (Intel) + extension **1.0.31** | [vscode](macos-catalina/vscode/README.en.md) |
+| **GitHub** (`gh` CLI and GitHub Desktop) | `gh` **2.107.0** with a small bridge + GitHub Desktop **3.4.16** | [github](macos-catalina/github/README.en.md) |
 | **Spotify** | **1.2.37.701** (last version for 10.15) + new icon + updates blocked; Alexa via Spotify Connect | [spotify](macos-catalina/spotify/README.en.md) |
 | **ffmpeg** | MacPorts `ffmpeg 9.0.2` (Homebrew is gone, static builds need macOS 12) | [ffmpeg](macos-catalina/ffmpeg/README.en.md) |
 | **Codex CLI** (OpenAI) | `npm install -g @openai/codex` (0.175.0, no patch needed) | [codex](macos-catalina/codex/README.en.md) |
@@ -84,6 +85,7 @@ If you searched for one of these, you're in the right place:
 - `dyld: Symbol not found: __ZTVNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEE` … `(which was built for Mac OS X 13.0)` … `Expected in: /usr/lib/libc++.1.dylib` → [Claude Code](macos-catalina/claude-code/README.en.md)
 - `Claude Code 2.1.112 does not support this model; version 2.1.280 or newer is required` / `claude_code_version_too_old` → [Claude Code](macos-catalina/claude-code/README.en.md)
 - `GC: Failed to initialize GCToOSInterface` / `Failed to create CoreCLR, HRESULT: 0x80004005` (.NET 9/10 apps such as PhoneBox) → [PhoneBox](macos-catalina/phonebox/README.en.md)
+- `dyld: Symbol not found: _SecTrustCopyCertificateChain` (gh) → [GitHub](macos-catalina/github/README.en.md)
 - `Claude Code process terminated by signal SIGABRT` in VS Code → [VS Code](macos-catalina/vscode/README.en.md)
 - *"You have macOS 10.15.7. The application requires macOS 12.0 or later."* (VS Code) → [VS Code](macos-catalina/vscode/README.en.md)
 - `dyld: Library not loaded: /System/Library/Frameworks/AVFAudio.framework` → [VS Code](macos-catalina/vscode/README.en.md)
@@ -106,7 +108,7 @@ If you searched for one of these, you're in the right place:
 ```
 mac-antiguo/               # what runs on each old macOS (10.13 to 12): ia/ claude/ claude-code/ claude-desktop/ navegadores/ vscode/ spotify/ python-homebrew/
 macos-catalina/            # one folder per app, README.md (ES) + README.en.md (EN) + scripts
-  claude-code/  claude-desktop/  vscode/  spotify/  ffmpeg/  codex/  subtitulos-vosk/
+  claude-code/  claude-desktop/  vscode/  github/  spotify/  ffmpeg/  codex/  subtitulos-vosk/
   uv-python-graphify/  control-desde-movil/  skills-claude-code/  displaylink/
   echo-dot-alexa/  iconos-apps/  gather/  red-y-dns/  phonebox/
 educaandos/                 # Linux (EducaandOS, school computers) — small, in progress
@@ -158,4 +160,4 @@ Not affiliated with Anthropic, Spotify, Microsoft or any other vendor. Some step
 
 ---
 
-**Keywords:** old Mac, unsupported Mac, legacy macOS, macOS Catalina 10.15, MacBook Pro 2013, Intel Mac, Claude Code Catalina, Claude Desktop Catalina, Claude Opus 5.5 old Mac, Spotify Catalina, Spotify macOS 10.15, VS Code Catalina, last VS Code for macOS 10.15, ffmpeg Catalina, PhoneBox Catalina, .NET 10 macOS 10.15, GCToOSInterface, Whisper Catalina, Vosk subtitles, dylib shim, install_name_tool, Electron 32, no OpenCore, Mac antiguo, macOS sin actualizar.
+**Keywords:** old Mac, unsupported Mac, legacy macOS, macOS Catalina 10.15, MacBook Pro 2013, Intel Mac, Claude Code Catalina, Claude Desktop Catalina, Claude Opus 5.5 old Mac, Spotify Catalina, Spotify macOS 10.15, VS Code Catalina, last VS Code for macOS 10.15, GitHub Desktop Catalina, gh CLI macOS 10.15, ffmpeg Catalina, PhoneBox Catalina, .NET 10 macOS 10.15, GCToOSInterface, Whisper Catalina, Vosk subtitles, dylib shim, install_name_tool, Electron 32, no OpenCore, Mac antiguo, macOS sin actualizar.

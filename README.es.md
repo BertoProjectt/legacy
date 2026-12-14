@@ -64,6 +64,7 @@ busca la última versión que funcione, comprueba su firma, bloquea las actualiz
 | **Claude Code** con **Opus 5.5** | Instala la 2.1.112 y que se actualice sola a la nativa actual con dylibs puente ([`actualizar-claude-code.sh`](macos-catalina/claude-code/actualizar-claude-code.sh)); plan B: 2.1.112 parcheada a 2.1.280 | [claude-code](macos-catalina/claude-code) |
 | La app oficial **Claude Desktop** (18.57950.1) | Reconstruida sobre **Electron 32.3.3** con shims y dylibs puente | [claude-desktop](macos-catalina/claude-desktop) |
 | **VS Code** + extensión Claude Code | VS Code **1.94.2** / 1.97.2 (Intel) + extensión **1.0.31** | [vscode](macos-catalina/vscode) |
+| **GitHub** (CLI `gh` y GitHub Desktop) | `gh` **2.107.0** con un puente pequeño + GitHub Desktop **3.4.16** | [github](macos-catalina/github) |
 | **Spotify** | **1.2.37.701** (la última para 10.15) + icono nuevo + actualizaciones bloqueadas; Alexa con Spotify Connect | [spotify](macos-catalina/spotify) |
 | **ffmpeg** | `ffmpeg 9.0.2` de MacPorts (Homebrew ya no, los binarios estáticos piden macOS 12) | [ffmpeg](macos-catalina/ffmpeg) |
 | **Codex CLI** (OpenAI) | `npm install -g @openai/codex` (0.175.0, sin parches) | [codex](macos-catalina/codex) |
@@ -81,6 +82,7 @@ busca la última versión que funcione, comprueba su firma, bloquea las actualiz
 - `dyld: Symbol not found: __ZTVNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEE` … `(which was built for Mac OS X 13.0)` → [Claude Code](macos-catalina/claude-code)
 - `Claude Code 2.1.112 does not support this model; version 2.1.280 or newer is required` / `claude_code_version_too_old` → [Claude Code](macos-catalina/claude-code)
 - `GC: Failed to initialize GCToOSInterface` / `Failed to create CoreCLR, HRESULT: 0x80004005` (apps .NET 9/10 como PhoneBox) → [PhoneBox](macos-catalina/phonebox)
+- `dyld: Symbol not found: _SecTrustCopyCertificateChain` (gh) → [GitHub](macos-catalina/github)
 - `Claude Code process terminated by signal SIGABRT` en VS Code → [VS Code](macos-catalina/vscode)
 - «Tienes instalada la versión 10.15.7 de macOS. Esta aplicación requiere macOS 12.0 o posterior» (VS Code) → [VS Code](macos-catalina/vscode)
 - `dyld: Library not loaded: /System/Library/Frameworks/AVFAudio.framework` → [VS Code](macos-catalina/vscode)
@@ -102,7 +104,7 @@ busca la última versión que funcione, comprueba su firma, bloquea las actualiz
 ```
 mac-antiguo/               # qué funciona en cada macOS antiguo (10.13 a 12): ia/ claude/ claude-code/ claude-desktop/ navegadores/ vscode/ spotify/ python-homebrew/
 macos-catalina/            # una carpeta por app: README.md (ES) + README.en.md (EN) + scripts
-  claude-code/  claude-desktop/  vscode/  spotify/  ffmpeg/  codex/  subtitulos-vosk/
+  claude-code/  claude-desktop/  vscode/  github/  spotify/  ffmpeg/  codex/  subtitulos-vosk/
   uv-python-graphify/  control-desde-movil/  skills-claude-code/  displaylink/
   echo-dot-alexa/  iconos-apps/  gather/  red-y-dns/  phonebox/
 educaandos/                 # Linux (EducaandOS, ordenadores de instituto) — pequeña, en preparación

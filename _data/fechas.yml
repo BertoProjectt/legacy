@@ -8,7 +8,7 @@ AGENTS.md:
   creada: '2026-12-02'
 AGENTS.override.md:
   cambiada: '2026-12-09'
-  creada: '2026-12-09'
+  creada: '2026-12-02'
 CLAUDE.md:
   cambiada: '2026-12-09'
   creada: '2026-12-02'
@@ -142,10 +142,10 @@ macos-catalina/README.md:
   cambiada: '2026-12-09'
   creada: '2026-12-02'
 macos-catalina/claude-code/README.en.md:
-  cambiada: '2026-12-09'
+  cambiada: '2026-12-14'
   creada: '2026-12-02'
 macos-catalina/claude-code/README.md:
-  cambiada: '2026-12-09'
+  cambiada: '2026-12-14'
   creada: '2026-12-02'
 macos-catalina/claude-desktop/README.en.md:
   cambiada: '2026-12-09'
@@ -153,6 +153,12 @@ macos-catalina/claude-desktop/README.en.md:
 macos-catalina/claude-desktop/README.md:
   cambiada: '2026-12-09'
   creada: '2026-12-02'
+macos-catalina/codex/README.en.md:
+  cambiada: '2026-12-09'
+  creada: '2026-12-09'
+macos-catalina/codex/README.md:
+  cambiada: '2026-12-09'
+  creada: '2026-12-09'
 macos-catalina/control-desde-movil/README.en.md:
   cambiada: '2026-12-05'
   creada: '2026-12-02'
