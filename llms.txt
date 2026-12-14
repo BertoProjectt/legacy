@@ -25,6 +25,8 @@ Key facts: official Claude Code and Claude Desktop need macOS 13. On Catalina, C
 - [Claude Desktop on Catalina (Electron 32 port)](https://legacy.bertoproject.com/macos-catalina/claude-desktop/README.en.html)
 - [VS Code + Claude Code extension on Catalina](https://legacy.bertoproject.com/macos-catalina/vscode/README.en.html)
 - [Spotify 1.2.37.701 on Catalina](https://legacy.bertoproject.com/macos-catalina/spotify/README.en.html)
+- [GitHub on Catalina: gh 2.107 CLI with a bridge dylib (fixes `_SecTrustCopyCertificateChain`) and GitHub Desktop 3.4.16](https://legacy.bertoproject.com/macos-catalina/github/README.en.html)
+- [Codex CLI (OpenAI) on Catalina: npm install, no patch needed](https://legacy.bertoproject.com/macos-catalina/codex/README.en.html)
 - [ffmpeg on Catalina with MacPorts](https://legacy.bertoproject.com/macos-catalina/ffmpeg/README.en.html)
 - [Network, DNS and TLS fixes](https://legacy.bertoproject.com/macos-catalina/red-y-dns/README.en.html)
 - [Known bugs and fixes](https://legacy.bertoproject.com/bugs/README.en.html)
