@@ -9,7 +9,7 @@
 | Status | ✅ Works |
 | Difficulty | `gh`: easy with the script (builds a bridge dylib and signs ad-hoc). GitHub Desktop: easy (old official release, unchanged) |
 | Source | `gh`: official binary from [cli/cli](https://github.com/cli/cli/releases) (SHA-256 checked) + a 15-line bridge built on your Mac. GitHub Desktop: official GitHub zip, signed and notarized |
-| Security | `gh` ends up ad-hoc signed (the bridge only adds one function). GitHub Desktop keeps GitHub's signature (`VEKTX9H2N7`), but 3.4.16 no longer gets fixes |
+| Security | `gh` ends up ad-hoc signed (the bridge only adds one function). GitHub Desktop 3.4.16 comes signed and notarized by GitHub (`VEKTX9H2N7`) but no longer gets fixes; changing its icon re-signs it ad-hoc |
 | Working versions | `gh` 2.107.0 with the bridge (without it: up to 2.82.x). GitHub Desktop 3.4.16 (Electron 32.1.2) |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · December 2026 |
 
@@ -101,6 +101,8 @@ open -a "GitHub Desktop"
 ```
 
 The zip is 175 MB. In the app, click **Sign in to GitHub.com**: the browser opens, click **Authorize** and go back to the app.
+
+**Current icon.** 3.4.16 ships the old icon. To give it the 4.x one (the official `.icns` from the GitHub Desktop repository) run [`icono-github-desktop.sh`](icono-github-desktop.sh). It keeps the old one in `~/GitHubDesktop-electron.icns.bak` and re-signs the app ad-hoc (like [Spotify](../spotify)), so it no longer keeps GitHub's signature. If the Dock still shows the old one, quit and reopen the app. 4.0 also has a layered icon for macOS 26 that Catalina cannot draw.
 
 **Updates:** no need to block them. The app itself turns them off on Catalina; its log (`~/Library/Application Support/GitHub Desktop/logs/`) shows:
 
