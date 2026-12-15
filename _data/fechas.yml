@@ -19,10 +19,10 @@ GEMINI.md:
   cambiada: '2026-12-09'
   creada: '2026-12-09'
 README.es.md:
-  cambiada: '2026-12-14'
+  cambiada: '2026-12-15'
   creada: '2026-12-02'
 README.md:
-  cambiada: '2026-12-14'
+  cambiada: '2026-12-15'
   creada: '2026-11-14'
 _includes/footer.html:
   cambiada: '2026-12-06'
@@ -46,10 +46,10 @@ educaandos/README.md:
   cambiada: '2026-12-04'
   creada: '2026-12-02'
 es/index.html:
-  cambiada: '2026-12-14'
+  cambiada: '2026-12-15'
   creada: '2026-12-02'
 index.html:
-  cambiada: '2026-12-14'
+  cambiada: '2026-12-15'
   creada: '2026-12-02'
 mac-antiguo/README.en.md:
   cambiada: '2026-12-09'
@@ -136,10 +136,10 @@ mac-antiguo/vscode/README.md:
   cambiada: '2026-12-08'
   creada: '2026-12-08'
 macos-catalina/README.en.md:
-  cambiada: '2026-12-14'
+  cambiada: '2026-12-15'
   creada: '2026-12-02'
 macos-catalina/README.md:
-  cambiada: '2026-12-14'
+  cambiada: '2026-12-15'
   creada: '2026-12-02'
 macos-catalina/claude-code/README.en.md:
   cambiada: '2026-12-14'
@@ -231,6 +231,12 @@ macos-catalina/subtitulos-vosk/README.en.md:
 macos-catalina/subtitulos-vosk/README.md:
   cambiada: '2026-12-05'
   creada: '2026-12-02'
+macos-catalina/tapa-cerrada/README.en.md:
+  cambiada: '2026-12-15'
+  creada: '2026-12-15'
+macos-catalina/tapa-cerrada/README.md:
+  cambiada: '2026-12-15'
+  creada: '2026-12-15'
 macos-catalina/uv-python-graphify/README.en.md:
   cambiada: '2026-12-05'
   creada: '2026-12-02'

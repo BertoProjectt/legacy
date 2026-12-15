@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](README.en.md)
 
-> **Estado: ✅ funciona.** Mientras una sesión de Claude Code está trabajando, puedes cerrar la tapa del portátil (por ejemplo, para llevarlo en la mochila compartiendo los datos del móvil) y el Mac **no se duerme**. Cuando Claude termina, todo vuelve a lo normal y la tapa vuelve a dormirlo.
+> **Estado: ✅ funciona.** Mientras una sesión de Claude Code está trabajando, puedes cerrar la tapa del portátil (por ejemplo, para llevarlo en la mochila compartiendo los datos del móvil) y el Mac **no se duerme**. Cuando Claude termina, aguanta despierto **30 minutos más** (para que puedas mandarle otra tarea desde el móvil) y después todo vuelve a lo normal: la tapa vuelve a dormirlo.
 
 | Ficha | |
 |---|---|
@@ -28,10 +28,12 @@
 |---|---|---|
 | Le escribes a Claude | `UserPromptSubmit` | `on`: apunta la sesión y activa `disablesleep 1` |
 | Claude usa una herramienta | `PreToolUse` (asíncrono) | `on`: refresca la hora de la sesión |
-| Claude termina el turno, falla o se cierra la sesión | `Stop`, `StopFailure`, `SessionEnd` | `off`: borra la sesión; si no queda ninguna, `disablesleep 0` |
-| Cada 2 minutos | LaunchAgent | `check`: limpia sesiones caducadas y revisa las protecciones |
+| Claude termina el turno, falla o se cierra la sesión | `Stop`, `StopFailure`, `SessionEnd` | `off`: borra la sesión y apunta la hora; si no queda ninguna, empieza el margen de 30 min |
+| Cada 2 minutos | LaunchAgent | `check`: limpia sesiones caducadas, revisa las protecciones y, si el margen se acabó, `disablesleep 0` |
 
-Cada sesión deja un fichero en `~/.claude/tapa/`. Con varias sesiones a la vez, solo vuelve a lo normal cuando terminan **todas**.
+Cada sesión deja un fichero en `~/.claude/tapa/`. Con varias sesiones a la vez, el margen empieza cuando terminan **todas**.
+
+**Por qué el margen:** sin él, en cuanto Claude acaba una tarea el Mac se duerme dentro de la mochila, se apaga el wifi y ya no le puedes mandar nada desde el móvil (Remote Control). En el registro se ve así: `Entering Sleep state due to 'Clamshell Sleep'`.
 
 ### Protecciones (pensadas para la mochila)
 
@@ -40,6 +42,7 @@ Cada sesión deja un fichero en `~/.claude/tapa/`. Con varias sesiones a la vez,
 | Una sesión sin actividad deja de contar (por si Claude se cuelga o lo interrumpes) | 30 min | `CADUCA_MIN` |
 | Si el Mac se calienta (`CPU_Speed_Limit` de `pmset -g therm` por debajo de…) se desactiva | 70 % | `LIMITE_CPU` |
 | Si la batería baja de… sin cargador, se desactiva | 15 % | `BATERIA_MIN` |
+| Tras terminar Claude, sigue despierto… (para mandarle otra tarea desde el móvil) | 30 min | `GRACIA_MIN` |
 | Si lleva… horas seguidas sin poder dormir, se desactiva y **no vuelve a activarse** hasta que paren todas las sesiones | 10 h | `MAX_HORAS` |
 
 En cuanto salta una protección el Mac **se duerme con la tapa cerrada**, como siempre.
@@ -79,7 +82,8 @@ tail ~/Library/Logs/claude-tapa.log
 | En el log: `ERROR: no puedo ejecutar pmset sin contraseña` | Falta `/etc/sudoers.d/claude-tapa` | Repite el paso 4 de `instalar.sh` |
 | Con un `sed` de macOS una línea `…mediasnnCADUCA_MIN=30` | El `sed` de BSD no entiende `\n` en el reemplazo: la variable acaba dentro de un comentario y el script falla por `set -u` | Edita el script con un editor o con `python3`, no con `sed 's/…/…\n…/'` |
 | Se quedó activo y Claude ya no hace nada | Claude se cerró sin pasar por `Stop` | Se quita solo en ≤ 30 min (`CADUCA_MIN`); o ahora: `~/bin/claude-tapa.sh reset` |
-| Una tarea en segundo plano sigue tras acabar el turno y el Mac se duerme | El hook `Stop` salta al acabar el turno, no la tarea | Esperado: solo cuenta el turno activo de Claude |
+| Con la tapa cerrada «se desactiva el wifi» | El Mac se durmió: Claude había terminado y pasó el margen (`pmset -g log \| grep 'Clamshell Sleep'`) | Manda otra tarea antes de que pase `GRACIA_MIN` o súbelo. Si el Mac sigue despierto y aun así se cae, es la zona wifi del móvil: en Android, desactiva «Apagar zona wifi automáticamente» |
+| Una tarea en segundo plano sigue tras acabar el turno | El hook `Stop` salta al acabar el turno, no la tarea | La cubre el margen de 30 min; si dura más, el Mac se dormirá |
 
 ## Ojo con el calor
 
@@ -98,3 +102,4 @@ sudo rm /etc/sudoers.d/claude-tapa
 ## Historial
 
 - **Diciembre de 2026:** primera versión, con caducidad de sesiones, protección de calor y batería, y límite de 10 horas.
+- **Diciembre de 2026:** margen de 30 minutos tras terminar Claude: sin él, el Mac se dormía en la mochila nada más acabar una tarea y se cortaba el wifi.

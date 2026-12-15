@@ -9,7 +9,8 @@
 #
 # Cómo funciona: cada sesión de Claude que trabaja deja un fichero en ~/.claude/tapa/.
 # Mientras haya alguno reciente, se ejecuta "pmset -a disablesleep 1" (la tapa no duerme).
-# Cuando no queda ninguno, "pmset -a disablesleep 0" (todo vuelve a lo normal).
+# Cuando no queda ninguno y han pasado GRACIA_MIN minutos desde que terminó la última,
+# "pmset -a disablesleep 0" (todo vuelve a lo normal).
 #
 # Seguridad (va en la mochila):
 #   - una sesión sin actividad en CADUCA_MIN minutos deja de contar (por si Claude se cuelga);
@@ -26,6 +27,7 @@ CADUCA_MIN=30
 LIMITE_CPU=70
 BATERIA_MIN=15
 MAX_HORAS=10
+GRACIA_MIN=30   # sigue despierto este tiempo después de que Claude termine (para mandarle otra tarea desde el móvil)
 
 DIR="$HOME/.claude/tapa"                     # un fichero por sesión trabajando
 EST="$HOME/.claude/tapa-estado"              # desde (hora de activación) y bloqueo (límite de horas)
@@ -67,14 +69,21 @@ decidir() {
   local n peligro
   n=$(find "$DIR" -type f | wc -l | tr -d ' ')
   peligro=$(motivo_peligro)
-  if [ "$n" -eq 0 ]; then
-    rm -f "$EST/bloqueo"                       # sin trabajo: se levanta el bloqueo de horas
+  # Margen: si la última sesión acabó hace menos de GRACIA_MIN, cuenta como si siguiera trabajando
+  local margen=0
+  if [ "$n" -eq 0 ] && [ -f "$EST/ultimo" ] && [ -z "$(find "$EST/ultimo" -mmin +"$GRACIA_MIN")" ]; then
+    margen=1
+  fi
+  if [ "$n" -eq 0 ] && [ "$margen" -eq 0 ]; then
+    rm -f "$EST/bloqueo" "$EST/ultimo"         # sin trabajo ni margen: se levanta el bloqueo de horas
   elif [ -f "$EST/desde" ] && [ $(( $(date +%s) - $(cat "$EST/desde") )) -ge $(( MAX_HORAS * 3600 )) ]; then
     touch "$EST/bloqueo"
   fi
   [ -z "$peligro" ] && [ -f "$EST/bloqueo" ] && peligro="lleva $MAX_HORAS h o más sin dormir"
   if [ "$n" -gt 0 ] && [ -z "$peligro" ]; then
     poner 1 "$n sesión(es) trabajando"
+  elif [ "$margen" -eq 1 ] && [ -z "$peligro" ]; then
+    poner 1 "margen de $GRACIA_MIN min tras terminar Claude"
   else
     poner 0 "${peligro:-ninguna sesión trabajando}"
   fi
@@ -82,13 +91,14 @@ decidir() {
 
 case "${1:-}" in
   on)     touch "$DIR/$(sesion)"; decidir ;;
-  off)    rm -f "$DIR/$(sesion)"; decidir ;;
+  off)    rm -f "$DIR/$(sesion)"; touch "$EST/ultimo"; decidir ;;
   check)  decidir ;;
-  reset)  rm -f "$DIR"/* "$EST/bloqueo"; poner 0 "reset manual" ;;
+  reset)  rm -f "$DIR"/* "$EST/bloqueo" "$EST/ultimo"; poner 0 "reset manual" ;;
   estado)
     echo "Tapa sin dormir ahora: $([ "$(activo_ahora)" = 1 ] && echo SÍ || echo no)"
     [ -f "$EST/desde" ] && echo "Activo desde hace: $(( ($(date +%s) - $(cat "$EST/desde")) / 60 )) min (máx. $MAX_HORAS h)"
     echo "Sesiones trabajando: $(ls "$DIR" | wc -l | tr -d ' ')"
+    [ -f "$EST/ultimo" ] && echo "Claude terminó por última vez hace: $(( ($(date +%s) - $(stat -f %m "$EST/ultimo")) / 60 )) min (margen $GRACIA_MIN min)"
     [ -f "$EST/bloqueo" ] && echo "Bloqueado: llegó a $MAX_HORAS h; se levanta cuando paren todas las sesiones"
     p=$(motivo_peligro); [ -n "$p" ] && echo "Bloqueado por seguridad: $p"
     tail -5 "$LOG" 2>/dev/null ;;

@@ -24,7 +24,7 @@ Guides tested on a **late-2013 MacBook Pro** (MacBookPro11,1: dual-core Intel Co
 | **Claude Code skills** | ✅ | 53 global skills | [skills-claude-code](skills-claude-code/README.en.md) |
 | **PhoneBox** (Android phone as a desk panel) | ✅ | 0.10.20 with a bridge dylib (`kern.memorystatus_level`) | [phonebox](phonebox/README.en.md) |
 | **Control from your phone** | ⚠️ | Remote Control yes; "Devices" no (no Secure Enclave) | [control-desde-movil](control-desde-movil/README.en.md) |
-| **Lid closed, no sleep** while Claude works | ✅ | Claude Code hooks + `pmset disablesleep`, with heat, battery and 10 h limits | [tapa-cerrada](tapa-cerrada/README.en.md) |
+| **Lid closed, no sleep** while Claude works | ✅ | Claude Code hooks + `pmset disablesleep`, 30 min margin after it finishes, heat, battery and 10 h limits | [tapa-cerrada](tapa-cerrada/README.en.md) |
 | **DisplayLink monitor** | ⚠️ | 60 Hz, stutters under CPU load | [displaylink](displaylink/README.en.md) |
 | **Echo Dot / Alexa** | ✅ | Spotify Connect or Bluetooth | [echo-dot-alexa](echo-dot-alexa/README.en.md) |
 | **Big Sur-style icons** | ✅ (reverted) | Reversible custom icon | [iconos-apps](iconos-apps/README.en.md) |

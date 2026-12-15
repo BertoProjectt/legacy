@@ -2,7 +2,7 @@
 
 🇪🇸 [Versión en español](README.md)
 
-> **Status: ✅ works.** While a Claude Code session is working, you can close the laptop lid (for example, to carry it in a backpack on your phone's hotspot) and the Mac **does not sleep**. When Claude finishes, everything goes back to normal and closing the lid sleeps the Mac again.
+> **Status: ✅ works.** While a Claude Code session is working, you can close the laptop lid (for example, to carry it in a backpack on your phone's hotspot) and the Mac **does not sleep**. When Claude finishes, it stays awake **30 more minutes** (so you can send it another task from your phone), then everything goes back to normal and the lid sleeps the Mac again.
 
 | Fact sheet | |
 |---|---|
@@ -28,10 +28,12 @@
 |---|---|---|
 | You send Claude a message | `UserPromptSubmit` | `on`: records the session and sets `disablesleep 1` |
 | Claude uses a tool | `PreToolUse` (async) | `on`: refreshes the session's timestamp |
-| Claude ends its turn, fails, or the session closes | `Stop`, `StopFailure`, `SessionEnd` | `off`: removes the session; if none is left, `disablesleep 0` |
-| Every 2 minutes | LaunchAgent | `check`: drops stale sessions and checks the safeguards |
+| Claude ends its turn, fails, or the session closes | `Stop`, `StopFailure`, `SessionEnd` | `off`: removes the session and records the time; if none is left, the 30-minute margin starts |
+| Every 2 minutes | LaunchAgent | `check`: drops stale sessions, checks the safeguards and, once the margin is over, `disablesleep 0` |
 
-Each session leaves a file in `~/.claude/tapa/`. With several sessions at once, it only goes back to normal when **all** of them are done.
+Each session leaves a file in `~/.claude/tapa/`. With several sessions at once, the margin starts when **all** of them are done.
+
+**Why the margin:** without it, as soon as Claude finishes a task the Mac sleeps inside the backpack, Wi-Fi goes off, and you can no longer send it anything from your phone (Remote Control). The log shows `Entering Sleep state due to 'Clamshell Sleep'`.
 
 ### Safeguards (made for the backpack)
 
@@ -40,6 +42,7 @@ Each session leaves a file in `~/.claude/tapa/`. With several sessions at once, 
 | A session with no activity stops counting (in case Claude hangs or you interrupt it) | 30 min | `CADUCA_MIN` |
 | If the Mac gets hot (`CPU_Speed_Limit` from `pmset -g therm` below…) it turns off | 70 % | `LIMITE_CPU` |
 | If the battery drops below… with no charger, it turns off | 15 % | `BATERIA_MIN` |
+| After Claude finishes, it stays awake for… (to send it another task from your phone) | 30 min | `GRACIA_MIN` |
 | After… hours in a row without sleep, it turns off and **does not turn back on** until every session stops | 10 h | `MAX_HORAS` |
 
 As soon as a safeguard trips, closing the lid **sleeps the Mac** as usual.
@@ -79,7 +82,8 @@ tail ~/Library/Logs/claude-tapa.log
 | Log says `ERROR: no puedo ejecutar pmset sin contraseña` | `/etc/sudoers.d/claude-tapa` is missing | Repeat step 4 of `instalar.sh` |
 | After a macOS `sed`, a line reads `…mediasnnCADUCA_MIN=30` | BSD `sed` does not understand `\n` in the replacement: the variable ends up inside a comment and the script fails under `set -u` | Edit the script in an editor or with `python3`, not with `sed 's/…/…\n…/'` |
 | It stayed on and Claude is no longer doing anything | Claude closed without going through `Stop` | It clears itself in ≤ 30 min (`CADUCA_MIN`), or now: `~/bin/claude-tapa.sh reset` |
-| A background task keeps running after the turn ends and the Mac sleeps | The `Stop` hook fires when the turn ends, not the task | Expected: only Claude's active turn counts |
+| With the lid closed "Wi-Fi turns off" | The Mac went to sleep: Claude had finished and the margin ran out (`pmset -g log \| grep 'Clamshell Sleep'`) | Send another task before `GRACIA_MIN` runs out, or raise it. If the Mac is still awake and it drops anyway, it's the phone's hotspot: on Android, turn off "Turn off hotspot automatically" |
+| A background task keeps running after the turn ends | The `Stop` hook fires when the turn ends, not the task | The 30-minute margin covers it; if it runs longer, the Mac will sleep |
 
 ## Mind the heat
 
@@ -98,3 +102,4 @@ sudo rm /etc/sudoers.d/claude-tapa
 ## History
 
 - **December 2026:** first version, with session expiry, heat and battery safeguards, and a 10-hour limit.
+- **December 2026:** 30-minute margin after Claude finishes: without it the Mac slept in the backpack right after a task and Wi-Fi dropped.
