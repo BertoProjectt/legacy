@@ -1,6 +1,28 @@
-{%- comment -%} Aviso de Claude arriba en guías que no son de Claude (Spotify, navegadores...). {%- endcomment -%}
-{%- if include.cat -%}{%- assign cc = "/macos-catalina/claude-code/" -%}{%- assign cd = "/macos-catalina/claude-desktop/" -%}{%- else -%}{%- assign cc = "/mac-antiguo/claude-code/" -%}{%- assign cd = "/mac-antiguo/claude-desktop/" -%}{%- endif -%}
-<aside class="tip" aria-label="Claude">
-  <p>{% if include.es %}<strong>¿Sabías que Claude también funciona en este Mac?</strong> Claude Code y la app de Claude Desktop piden macOS 13, pero los tenemos funcionando en Catalina sin actualizar el sistema.{% else %}<strong>Did you know Claude also runs on this Mac?</strong> Claude Code and the Claude Desktop app need macOS 13, but we have them running on Catalina without upgrading the system.{% endif %}</p>
-  <p class="tip__go"><a class="btn btn--primary" href="{{ cc }}{% unless include.es %}README.en.html{% endunless %}">{% if include.es %}Guía de Claude Code{% else %}Claude Code guide{% endif %}</a> <a class="btn btn--ghost" href="{{ cd }}{% unless include.es %}README.en.html{% endunless %}">{% if include.es %}Guía de Claude Desktop{% else %}Claude Desktop guide{% endif %}</a></p>
+{%- comment -%}
+Aviso bajo la ficha de cada guía. Prueba A/B: se escribe la variante "claude" (o la primera que no sea esta guía)
+y assets/aviso.js la cambia por una al azar de _data/aviso.yml y mide vistas y clics (función promo de Supabase).
+{%- endcomment -%}
+{%- assign here = include.dir -%}
+{%- assign first = nil -%}
+<aside class="tip" id="aviso" aria-label="{% if include.es %}Otra guía{% else %}Another guide{% endif %}">
+{%- for v in site.data.aviso -%}
+  {%- assign dirs = v.dir | split: " " -%}
+  {%- if dirs contains here -%}{%- continue -%}{%- endif -%}
+  {%- unless first -%}{%- assign first = v -%}{%- endunless -%}
+{%- endfor -%}
+{%- assign v = first -%}
+{%- if include.cat -%}{%- assign h1 = v.cat -%}{%- assign h2 = v.cat2 -%}{%- else -%}{%- assign h1 = v.old -%}{%- assign h2 = v.old2 -%}{%- endif %}
+  <p><strong>{% if include.es %}{{ v.es_t }}{% else %}{{ v.en_t }}{% endif %}</strong> {% if include.es %}{{ v.es_p }}{% else %}{{ v.en_p }}{% endif %}</p>
+  <p class="tip__go"><a class="btn btn--primary" href="{{ h1 }}{% unless include.es %}README.en.html{% endunless %}">{% if include.es %}{{ v.es_b }}{% else %}{{ v.en_b }}{% endif %}</a>{% if h2 %} <a class="btn btn--ghost" href="{{ h2 }}{% unless include.es %}README.en.html{% endunless %}">{% if include.es %}{{ v.es_b2 }}{% else %}{{ v.en_b2 }}{% endif %}</a>{% endif %}</p>
 </aside>
+<script type="application/json" id="aviso-data" data-v="{{ v.id }}">[
+{%- assign sep = "" -%}
+{%- for v in site.data.aviso -%}
+  {%- assign dirs = v.dir | split: " " -%}
+  {%- if dirs contains here -%}{%- continue -%}{%- endif -%}
+  {%- if include.cat -%}{%- assign h1 = v.cat -%}{%- assign h2 = v.cat2 -%}{%- else -%}{%- assign h1 = v.old -%}{%- assign h2 = v.old2 -%}{%- endif -%}
+  {%- unless include.es -%}{%- assign h1 = h1 | append: "README.en.html" -%}{%- if h2 -%}{%- assign h2 = h2 | append: "README.en.html" -%}{%- endif -%}{%- endunless -%}
+  {{ sep }}{"id":{{ v.id | jsonify }},"t":{% if include.es %}{{ v.es_t | jsonify }}{% else %}{{ v.en_t | jsonify }}{% endif %},"p":{% if include.es %}{{ v.es_p | jsonify }}{% else %}{{ v.en_p | jsonify }}{% endif %},"b":{% if include.es %}{{ v.es_b | jsonify }}{% else %}{{ v.en_b | jsonify }}{% endif %},"h":{{ h1 | jsonify }}{% if h2 %},"b2":{% if include.es %}{{ v.es_b2 | jsonify }}{% else %}{{ v.en_b2 | jsonify }}{% endif %},"h2":{{ h2 | jsonify }}{% endif %}}
+  {%- assign sep = "," -%}
+{%- endfor -%}
+]</script>
