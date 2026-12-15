@@ -1,0 +1,47 @@
+# Guías destacadas para enlazar entre páginas (bloque "Más guías" al final de cada guía
+# y aviso de Claude arriba en las guías que no son de Claude). Orden = prioridad.
+- dir: macos-catalina/claude-code
+  es: Claude Code en Catalina
+  en: Claude Code on Catalina
+  es_txt: El binario oficial con Opus 5.5, sin actualizar macOS.
+  en_txt: The official binary with Opus 5.5, no macOS upgrade.
+- dir: macos-catalina/claude-desktop
+  es: Claude Desktop en Catalina
+  en: Claude Desktop on Catalina
+  es_txt: La app oficial, con pestaña Code y uso del ordenador.
+  en_txt: The official app, with the Code tab and computer use.
+- dir: mac-antiguo/claude
+  es: ¿Claude web, app o Code?
+  en: Claude web, app or Code?
+  es_txt: Qué opción de Claude funciona en tu macOS.
+  en_txt: Which way to use Claude works on your macOS.
+- dir: macos-catalina/spotify
+  es: Spotify en Catalina
+  en: Spotify on Catalina
+  es_txt: La última versión (1.2.37.701), firmada por Spotify.
+  en_txt: The last version (1.2.37.701), signed by Spotify.
+- dir: mac-antiguo/navegadores
+  es: Chrome y Firefox en Mac antiguo
+  en: Chrome and Firefox on an old Mac
+  es_txt: La última versión para cada macOS.
+  en_txt: The last version for each macOS.
+- dir: macos-catalina/vscode
+  es: VS Code en Catalina
+  en: VS Code on Catalina
+  es_txt: La última versión que abre, con Claude Code dentro.
+  en_txt: The last version that opens, with Claude Code inside.
+- dir: macos-catalina/codex
+  es: Codex CLI en Catalina
+  en: Codex CLI on Catalina
+  es_txt: El agente de OpenAI con un solo comando.
+  en_txt: OpenAI's agent with a single command.
+- dir: macos-catalina/github
+  es: GitHub en Catalina
+  en: GitHub on Catalina
+  es_txt: gh 2.107 y GitHub Desktop 3.4.16.
+  en_txt: gh 2.107 and GitHub Desktop 3.4.16.
+- dir: mac-antiguo/python-homebrew
+  es: Python y Homebrew en Mac antiguo
+  en: Python and Homebrew on an old Mac
+  es_txt: Python 3.12 con uv y paquetes con MacPorts.
+  en_txt: Python 3.12 with uv and packages with MacPorts.

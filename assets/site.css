@@ -294,3 +294,24 @@ code, pre, kbd { font-family: var(--mono); }
   .star--armed .star__mark { opacity: 1; transform: none; }
   .faq__a.is-anim > * { animation: none; }
 }
+
+/* Claude tip near the top of non-Claude guides (Spotify, browsers...) */
+.tip { margin: 28px 0 8px; padding: 22px 24px; background: var(--surface); border-radius: var(--radius-lg); box-shadow: 0 1px 0 var(--line), inset 3px 0 0 var(--accent); }
+.doc .tip p { margin: 0; max-width: 64ch; }
+.tip strong { font-weight: 650; }
+.doc .tip .tip__go { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.tip .btn { padding: 0 20px; min-height: 44px; font-size: 15px; }
+
+/* "More guides" block at the end of each guide */
+.more { margin: 72px 0 0; }
+.more h2, .doc .more h2 { font-size: 1.35rem; letter-spacing: -0.02em; margin: 0 0 16px; padding: 0; }
+.more__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.doc .more__grid li { margin: 0; max-width: none; }
+.more__grid a { display: flex; flex-direction: column; gap: 4px; height: 100%; padding: 18px 20px; background: var(--surface); border-radius: var(--radius); box-shadow: 0 1px 0 var(--line); color: var(--ink); text-decoration: none; transition: transform .3s var(--ease), box-shadow .3s var(--ease); }
+.more__grid a:hover { transform: translateY(-2px); box-shadow: 0 1px 0 var(--line), 0 16px 36px -24px rgba(29, 29, 31, .45); }
+.more__grid strong { font-size: 16px; color: var(--accent); }
+.more__grid span { font-size: 14.5px; color: var(--muted); line-height: 1.45; }
+.doc .more__all { margin: 16px 0 0; font-size: 15px; }
+@media (max-width: 860px) { .more__grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .more__grid { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .more__grid a { transition: none; } .more__grid a:hover { transform: none; } }

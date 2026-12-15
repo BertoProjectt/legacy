@@ -1,0 +1,14 @@
+{%- comment -%} Enlaces a otras guías al final de cada guía (enlazado interno). Datos: _data/guias.yml {%- endcomment -%}
+{%- assign here = include.dir -%}
+{%- assign n = 0 -%}
+<nav class="more" aria-labelledby="more-t">
+  <h2 id="more-t">{% if include.es %}Más guías probadas para tu Mac antiguo{% else %}More tested guides for your old Mac{% endif %}</h2>
+  <ul class="more__grid">
+  {%- for g in site.data.guias -%}
+    {%- if g.dir == here or n >= 6 -%}{%- continue -%}{%- endif -%}
+    {%- assign n = n | plus: 1 %}
+    <li><a href="/{{ g.dir }}/{% unless include.es %}README.en.html{% endunless %}"><strong>{% if include.es %}{{ g.es }}{% else %}{{ g.en }}{% endif %}</strong><span>{% if include.es %}{{ g.es_txt }}{% else %}{{ g.en_txt }}{% endif %}</span></a></li>
+  {%- endfor %}
+  </ul>
+  <p class="more__all"><a href="{% if include.es %}/macos-catalina/{% else %}/macos-catalina/README.en.html{% endif %}">{% if include.es %}Todas las guías de Catalina{% else %}All Catalina guides{% endif %}</a> · <a href="{% if include.es %}/mac-antiguo/{% else %}/mac-antiguo/README.en.html{% endif %}">{% if include.es %}Otros macOS (Mojave, Big Sur, Monterey…){% else %}Other macOS (Mojave, Big Sur, Monterey…){% endif %}</a></p>
+</nav>

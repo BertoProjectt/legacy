@@ -1,0 +1,6 @@
+{%- comment -%} Aviso de Claude arriba en guías que no son de Claude (Spotify, navegadores...). {%- endcomment -%}
+{%- if include.cat -%}{%- assign cc = "/macos-catalina/claude-code/" -%}{%- assign cd = "/macos-catalina/claude-desktop/" -%}{%- else -%}{%- assign cc = "/mac-antiguo/claude-code/" -%}{%- assign cd = "/mac-antiguo/claude-desktop/" -%}{%- endif -%}
+<aside class="tip" aria-label="Claude">
+  <p>{% if include.es %}<strong>¿Sabías que Claude también funciona en este Mac?</strong> Claude Code y la app de Claude Desktop piden macOS 13, pero los tenemos funcionando en Catalina sin actualizar el sistema.{% else %}<strong>Did you know Claude also runs on this Mac?</strong> Claude Code and the Claude Desktop app need macOS 13, but we have them running on Catalina without upgrading the system.{% endif %}</p>
+  <p class="tip__go"><a class="btn btn--primary" href="{{ cc }}{% unless include.es %}README.en.html{% endunless %}">{% if include.es %}Guía de Claude Code{% else %}Claude Code guide{% endif %}</a> <a class="btn btn--ghost" href="{{ cd }}{% unless include.es %}README.en.html{% endunless %}">{% if include.es %}Guía de Claude Desktop{% else %}Claude Desktop guide{% endif %}</a></p>
+</aside>

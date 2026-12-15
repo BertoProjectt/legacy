@@ -115,7 +115,19 @@
       <span aria-hidden="true">·</span>
       <a href="https://github.com/BertoProjectt/legacy/blob/main/{{ page.path }}">{% if es %}Ver en GitHub y descargar los scripts{% else %}View on GitHub and download the scripts{% endif %}</a>
     </p>
+    {%- assign aviso = false -%}
+    {%- assign con_aviso = "macos-catalina/spotify,mac-antiguo/spotify,mac-antiguo/navegadores,macos-catalina/echo-dot-alexa,macos-catalina/ffmpeg,macos-catalina/displaylink,macos-catalina/phonebox,macos-catalina/iconos-apps,macos-catalina/red-y-dns,mac-antiguo/python-homebrew,macos-catalina/subtitulos-vosk" | split: "," -%}
+    {%- if pair and con_aviso contains dir -%}{%- assign aviso = true -%}{%- endif -%}
+    {%- if aviso -%}
+      {%- if section == "macos-catalina" -%}{%- assign cat = true -%}{%- else -%}{%- assign cat = false -%}{%- endif -%}
+      {%- capture tip %}{% include aviso-claude.html es=es cat=cat %}{% endcapture -%}
+      {%- assign trozos = content | split: "</table>" -%}
+      {%- assign tras_tabla = tip | prepend: "</table>" -%}
+      {%- if trozos.size > 1 -%}{{ content | replace_first: "</table>", tras_tabla }}{%- else -%}{{ tip }}{{ content }}{%- endif -%}
+    {%- else -%}
     {{ content }}
+    {%- endif %}
+    {% if pair and dir contains "/" %}{% include mas-guias.html es=es dir=dir %}{% endif %}
     {% include star.html es=es %}
   </main>
 

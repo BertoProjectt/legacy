@@ -302,14 +302,14 @@ defaults:
   - scope:
       path: "mac-antiguo/navegadores/README.en.md"
     values:
-      title: "Last Chrome and Firefox for old macOS (Catalina, Mojave…)"
+      title: "Last Chrome for Catalina, Mojave and old Macs (and Firefox)"
       lang: en
       locale: en_US
       description: "Last Chrome for Catalina (128), Mojave and High Sierra (116), Big Sur (138) and Monterey (150), plus which Firefox still gets security patches."
   - scope:
       path: "mac-antiguo/navegadores/README.md"
     values:
-      title: "Última versión de Chrome y Firefox para Mac antiguo"
+      title: "Chrome para Catalina, Mojave y Mac antiguo: última versión"
       lang: es
       locale: es_ES
       description: "Última Chrome para Catalina (128), Mojave y High Sierra (116), Big Sur (138) y Monterey (150), y qué Firefox sigue recibiendo parches de seguridad."
@@ -330,7 +330,7 @@ defaults:
   - scope:
       path: "mac-antiguo/claude/README.en.md"
     values:
-      title: "How to use Claude on an old Mac: web, app and Claude Code"
+      title: "Claude for older Macs: web, desktop app and Claude Code"
       lang: en
       locale: en_US
       description: "Claude on macOS Catalina, Big Sur, Monterey or Mojave: claude.ai in the browser, Claude Desktop (needs macOS 13, ported to Catalina) and Claude Code with Opus 5.5. What works on each macOS."
@@ -483,6 +483,48 @@ defaults:
       description: "Ordenadores de instituto con EducaandOS: qué datos del sistema recoger antes de instalar apps modernas. Sección pequeña, en preparación."
       sitemap: false
       noindex: true
+  - scope:
+      path: "macos-catalina/codex/README.en.md"
+    values:
+      title: "How to install Codex CLI (OpenAI) on macOS Catalina"
+      lang: en
+      locale: en_US
+      description: "Codex CLI from OpenAI runs on macOS 10.15 Catalina with one npm command: tested sign-in and codex exec on an old Intel Mac, no patches."
+  - scope:
+      path: "macos-catalina/codex/README.md"
+    values:
+      title: "Cómo instalar Codex CLI (OpenAI) en macOS Catalina"
+      lang: es
+      locale: es_ES
+      description: "Codex CLI de OpenAI funciona en macOS 10.15 Catalina con un solo comando npm: inicio de sesión y codex exec probados en un Mac Intel antiguo, sin parches."
+  - scope:
+      path: "macos-catalina/github/README.en.md"
+    values:
+      title: "GitHub CLI (gh) and GitHub Desktop on macOS Catalina"
+      lang: en
+      locale: en_US
+      description: "Latest gh 2.107 on macOS 10.15 Catalina with a small bridge, plus GitHub Desktop 3.4.16, the last release for Catalina. Lets Claude Code open pull requests."
+  - scope:
+      path: "macos-catalina/github/README.md"
+    values:
+      title: "GitHub CLI (gh) y GitHub Desktop en macOS Catalina"
+      lang: es
+      locale: es_ES
+      description: "El último gh 2.107 en macOS 10.15 Catalina con un puente pequeño, y GitHub Desktop 3.4.16, la última versión para Catalina. Claude Code podrá abrir pull requests."
+  - scope:
+      path: "macos-catalina/tapa-cerrada/README.en.md"
+    values:
+      title: "Keep a MacBook awake with the lid closed while Claude Code works"
+      lang: en
+      locale: en_US
+      description: "Close the MacBook lid while Claude Code works and the Mac stays awake, then sleeps again 30 minutes after Claude finishes. Tested on macOS Catalina."
+  - scope:
+      path: "macos-catalina/tapa-cerrada/README.md"
+    values:
+      title: "MacBook sin dormir con la tapa cerrada mientras Claude Code trabaja"
+      lang: es
+      locale: es_ES
+      description: "Cierra la tapa del MacBook mientras Claude Code trabaja y el Mac no se duerme; vuelve a dormirse 30 minutos después de que Claude termine. Probado en Catalina."
   - scope:
       path: "AGENTS.md"
     values:
