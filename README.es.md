@@ -73,6 +73,7 @@ busca la última versión que funcione, comprueba su firma, bloquea las actualiz
 | **graphify** (menos tokens en Claude Code) + **Python** moderno | graphify 0.9.127 sobre `uv` + Python 3.12, automático en cada proyecto | [uv-python-graphify](macos-catalina/uv-python-graphify) |
 | Un **Android viejo como panel** del Mac (CPU, RAM, música, sesiones de Claude Code) | **PhoneBox 0.10.20** (.NET 10) con una dylib puente para `kern.memorystatus_level` | [phonebox](macos-catalina/phonebox) |
 | Controlar el Mac **desde el móvil** | Claude Remote Control (no «Dispositivos»: sin Secure Enclave) | [control-desde-movil](macos-catalina/control-desde-movil) |
+| Seguir trabajando con la **tapa cerrada** (portátil en la mochila) mientras Claude trabaja | Hooks de Claude Code que activan y quitan `pmset disablesleep`, con protecciones de calor, batería y 10 horas | [tapa-cerrada](macos-catalina/tapa-cerrada) |
 | Otra versión de macOS (High Sierra, Mojave, Big Sur, Monterey) | Última versión de Claude Code, Claude Desktop, Chrome, Firefox, VS Code y Spotify para cada una, con fuentes | [mac-antiguo](mac-antiguo) |
 | Todo lo de Catalina | Lista completa, versiones que funcionan y técnicas | [macos-catalina](macos-catalina) |
 | Algo falla (paneles negros, cierres…) | Bugs conocidos con foto, causa y arreglo | [bugs](bugs) |
@@ -105,7 +106,7 @@ busca la última versión que funcione, comprueba su firma, bloquea las actualiz
 mac-antiguo/               # qué funciona en cada macOS antiguo (10.13 a 12): ia/ claude/ claude-code/ claude-desktop/ navegadores/ vscode/ spotify/ python-homebrew/
 macos-catalina/            # una carpeta por app: README.md (ES) + README.en.md (EN) + scripts
   claude-code/  claude-desktop/  vscode/  github/  spotify/  ffmpeg/  codex/  subtitulos-vosk/
-  uv-python-graphify/  control-desde-movil/  skills-claude-code/  displaylink/
+  uv-python-graphify/  control-desde-movil/  tapa-cerrada/  skills-claude-code/  displaylink/
   echo-dot-alexa/  iconos-apps/  gather/  red-y-dns/  phonebox/
 educaandos/                 # Linux (EducaandOS, ordenadores de instituto) — pequeña, en preparación
 AGENTS.md                  # instrucciones universales para cualquier agente de IA
