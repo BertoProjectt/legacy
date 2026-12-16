@@ -87,6 +87,15 @@ Firefox 115 ESR, which gets security patches until March 2027. Chrome stopped at
 **Is it safe to use old versions?**
 An old version gets no more security patches. Every guide has a fact sheet with its risk. Use them with trusted accounts and sites, and always verify the signature of what you download.
 
+**Why won't an Electron app open on my old Mac?**
+Because each Electron version stops working on some macOS: the last one is 19 on Sierra, 26 on High Sierra and Mojave, 32 on Catalina, 37 on Big Sur and 43 on Monterey. Look for a version of the app with an Electron your system supports. See [Electron](electron/README.en.md).
+
+**Which Xcode or Command Line Tools should I install on an old Mac?**
+The last one for your system according to Apple: 10.1 on High Sierra, 11.3.1 on Mojave, 12.4 on Catalina (tested), 13.2.1 on Big Sur and 14.2 on Monterey. For Homebrew, MacPorts or Node, its Command Line Tools are enough. See [Xcode](xcode/README.en.md).
+
+**Which DisplayLink driver works on my old Mac?**
+4.3.1 on El Capitan, Sierra and High Sierra, 5.2.6 on Mojave, DisplayLink Manager 1.4.0 on Catalina (tested) and 1.9.0 on Big Sur. See [DisplayLink](displaylink/README.en.md).
+
 **What about OpenCore Legacy Patcher?**
 This site doesn't use or recommend it: the goal is to leave the OS as it is and adapt the apps.
 

@@ -72,4 +72,10 @@ We haven't tested it. The problem starts with Node.js: 2.1.112 needs Node 18, wh
 **Do I have to upgrade macOS?**
 No. This site never recommends it: the apps are adapted to the system you have.
 
+**What is the last Xcode for macOS 10.14 Mojave?**
+Xcode 11.3.1, which needs macOS 10.14.4. Xcode 11.4 already needs Catalina. For building with Homebrew or MacPorts, its Command Line Tools are enough. See [Xcode](../xcode/README.en.md).
+
+**Which DisplayLink driver works on macOS 10.14 Mojave?**
+DisplayLink 5.2.6, which needs macOS 10.14 (5.2.5 also works). See [DisplayLink](../displaylink/README.en.md).
+
 [← All macOS versions](../README.en.md)

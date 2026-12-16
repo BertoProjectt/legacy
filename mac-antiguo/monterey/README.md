@@ -72,4 +72,10 @@ No lo hemos probado en Monterey. El mismo método de Catalina debería servir: i
 **¿Tengo que actualizar macOS?**
 No. Esta web nunca lo recomienda: se adaptan las apps al sistema que tienes.
 
+**¿Cuál es el último Xcode para macOS 12 Monterey?**
+Xcode 14.2, que pide macOS 12.5. Xcode 14.3 ya pide macOS 13. Ver [Xcode](../xcode).
+
+**¿Qué driver de DisplayLink va en macOS 12 Monterey?**
+DisplayLink Manager 1.11.0 desde 12.3, o 1.9.0 en 12.0–12.2. Ver [DisplayLink](../displaylink).
+
 [← Todas las versiones de macOS](..)

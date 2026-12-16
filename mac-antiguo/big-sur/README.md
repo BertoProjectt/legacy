@@ -72,4 +72,10 @@ No lo hemos probado en Big Sur. El mismo método de Catalina debería servir: in
 **¿Tengo que actualizar macOS?**
 No. Esta web nunca lo recomienda: se adaptan las apps al sistema que tienes.
 
+**¿Cuál es el último Xcode para macOS 11 Big Sur?**
+Xcode 13.2.1, que pide macOS 11.3. Xcode 13.3 ya pide Monterey. Ver [Xcode](../xcode).
+
+**¿Qué driver de DisplayLink va en macOS 11 Big Sur?**
+DisplayLink Manager 1.9.0, cuyas notas dicen que vale para macOS 11, 12 y 13. Ver [DisplayLink](../displaylink).
+
 [← Todas las versiones de macOS](..)

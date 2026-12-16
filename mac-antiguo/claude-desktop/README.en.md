@@ -19,6 +19,8 @@ The official app is built on **Electron 45**, which needs macOS 12, plus a nativ
 
 The port swaps only the engine: the **same app code** on **Electron 32.3.3**, transpiled for its Chrome 128 / Node 20, with polyfills for the missing APIs and a JavaScript stand-in for the Swift add-on.
 
+The last Electron that runs on each system is in [Electron for each macOS](../electron/README.en.md).
+
 ## What to expect on your macOS
 
 | macOS | What to do | Status |

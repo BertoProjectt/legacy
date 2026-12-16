@@ -87,6 +87,15 @@ Firefox 115 ESR, que sigue recibiendo parches de seguridad hasta marzo de 2027. 
 **¿Es seguro usar versiones antiguas?**
 Una versión antigua ya no recibe parches de seguridad. Cada guía tiene una ficha con su riesgo. Úsalas con cuentas y sitios de confianza y verifica siempre la firma de lo que descargas.
 
+**¿Por qué una app hecha con Electron no abre en mi Mac antiguo?**
+Porque cada versión de Electron deja de funcionar en algún macOS: la última es la 19 en Sierra, la 26 en High Sierra y Mojave, la 32 en Catalina, la 37 en Big Sur y la 43 en Monterey. Busca una versión de la app con un Electron de tu sistema. Ver [Electron](electron).
+
+**¿Qué Xcode o Command Line Tools instalo en un Mac antiguo?**
+El último de tu sistema según Apple: 10.1 en High Sierra, 11.3.1 en Mojave, 12.4 en Catalina (probado), 13.2.1 en Big Sur y 14.2 en Monterey. Para Homebrew, MacPorts o Node bastan sus Command Line Tools. Ver [Xcode](xcode).
+
+**¿Qué driver de DisplayLink va en mi Mac antiguo?**
+4.3.1 en El Capitan, Sierra y High Sierra, 5.2.6 en Mojave, DisplayLink Manager 1.4.0 en Catalina (probado) y 1.9.0 en Big Sur. Ver [DisplayLink](displaylink).
+
 **¿Y OpenCore Legacy Patcher?**
 Esta web no lo usa ni lo recomienda: el objetivo es dejar el sistema como está y adaptar las apps.
 

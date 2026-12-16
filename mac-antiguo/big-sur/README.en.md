@@ -72,4 +72,10 @@ We haven't tested it on Big Sur. The Catalina method should work: install 2.1.11
 **Do I have to upgrade macOS?**
 No. This site never recommends it: the apps are adapted to the system you have.
 
+**What is the last Xcode for macOS 11 Big Sur?**
+Xcode 13.2.1, which needs macOS 11.3. Xcode 13.3 already needs Monterey. See [Xcode](../xcode/README.en.md).
+
+**Which DisplayLink driver works on macOS 11 Big Sur?**
+DisplayLink Manager 1.9.0, whose notes say it works on macOS 11, 12 and 13. See [DisplayLink](../displaylink/README.en.md).
+
 [← All macOS versions](../README.en.md)

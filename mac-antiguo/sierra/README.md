@@ -61,6 +61,12 @@ VS Code 1.77, la última con Electron 19. Desde la 1.78 usa Electron 22, y desde
 **¿Tengo que actualizar macOS?**
 No. Esta web nunca lo recomienda: se adaptan las apps al sistema que tienes.
 
+**¿Qué driver de DisplayLink va en Sierra o El Capitan?**
+DisplayLink 4.3.1: su instalador acepta de 10.11 a 10.13. Ver [DisplayLink](../displaylink).
+
+**¿Cuál es el último Electron para Sierra o El Capitan?**
+Electron 19. Desde Electron 20 pide macOS 10.13, por eso VS Code 1.77 y GitHub Desktop 3.1.7 son las últimas. Ver [Electron](../electron).
+
 ## Fuentes
 
 - Chrome 103 es el último para 10.11 y 10.12 — [Ayuda de Google Chrome](https://support.google.com/chrome/a/answer/7100626)

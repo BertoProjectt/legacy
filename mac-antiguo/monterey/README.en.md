@@ -72,4 +72,10 @@ We haven't tested it on Monterey. The Catalina method should work: install 2.1.1
 **Do I have to upgrade macOS?**
 No. This site never recommends it: the apps are adapted to the system you have.
 
+**What is the last Xcode for macOS 12 Monterey?**
+Xcode 14.2, which needs macOS 12.5. Xcode 14.3 already needs macOS 13. See [Xcode](../xcode/README.en.md).
+
+**Which DisplayLink driver works on macOS 12 Monterey?**
+DisplayLink Manager 1.11.0 from 12.3, or 1.9.0 on 12.0–12.2. See [DisplayLink](../displaylink/README.en.md).
+
 [← All macOS versions](../README.en.md)

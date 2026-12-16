@@ -46,7 +46,8 @@ Versiones instaladas y su `LSMinimumSystemVersion` (por si buscas la última que
 | The Unarchiver | 4.3.9 | 10.13 |
 | CleanMyMac X | 4.6.15 | 10.10 |
 | AutoFirma | 1.7.0 | 10.8 |
-| DisplayLink Manager | 1.4.0 | 10.15 |
+| DisplayLink Manager | 1.4.0 | 10.15 ([otros macOS](../mac-antiguo/displaylink/)) |
+| Command Line Tools (Xcode) | 12.4 | 10.15.4 ([otros macOS](../mac-antiguo/xcode/)) |
 | Android File Transfer | 1.0.12 | 10.7 |
 | DURecorder | 1.0.3 | 10.13 |
 | Adobe Photoshop CC 2019 | — | — |

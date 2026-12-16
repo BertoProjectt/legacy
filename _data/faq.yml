@@ -7,6 +7,12 @@ mac-antiguo/README.md:
   a: Firefox 115 ESR, que sigue recibiendo parches de seguridad hasta marzo de 2027. Chrome se quedó en la 116 en 2023 y ya no recibe parches. Ver navegadores.
 - q: ¿Es seguro usar versiones antiguas?
   a: Una versión antigua ya no recibe parches de seguridad. Cada guía tiene una ficha con su riesgo. Úsalas con cuentas y sitios de confianza y verifica siempre la firma de lo que descargas.
+- q: ¿Por qué una app hecha con Electron no abre en mi Mac antiguo?
+  a: 'Porque cada versión de Electron deja de funcionar en algún macOS: la última es la 19 en Sierra, la 26 en High Sierra y Mojave, la 32 en Catalina, la 37 en Big Sur y la 43 en Monterey. Busca una versión de la app con un Electron de tu sistema. Ver Electron.'
+- q: ¿Qué Xcode o Command Line Tools instalo en un Mac antiguo?
+  a: 'El último de tu sistema según Apple: 10.1 en High Sierra, 11.3.1 en Mojave, 12.4 en Catalina (probado), 13.2.1 en Big Sur y 14.2 en Monterey. Para Homebrew, MacPorts o Node bastan sus Command Line Tools. Ver Xcode.'
+- q: ¿Qué driver de DisplayLink va en mi Mac antiguo?
+  a: 4.3.1 en El Capitan, Sierra y High Sierra, 5.2.6 en Mojave, DisplayLink Manager 1.4.0 en Catalina (probado) y 1.9.0 en Big Sur. Ver DisplayLink.
 - q: ¿Y OpenCore Legacy Patcher?
   a: 'Esta web no lo usa ni lo recomienda: el objetivo es dejar el sistema como está y adaptar las apps.'
 mac-antiguo/README.en.md:
@@ -16,6 +22,12 @@ mac-antiguo/README.en.md:
   a: Firefox 115 ESR, which gets security patches until March 2027. Chrome stopped at 116 in 2023 and gets no more patches. See browsers.
 - q: Is it safe to use old versions?
   a: An old version gets no more security patches. Every guide has a fact sheet with its risk. Use them with trusted accounts and sites, and always verify the signature of what you download.
+- q: Why won't an Electron app open on my old Mac?
+  a: 'Because each Electron version stops working on some macOS: the last one is 19 on Sierra, 26 on High Sierra and Mojave, 32 on Catalina, 37 on Big Sur and 43 on Monterey. Look for a version of the app with an Electron your system supports. See Electron.'
+- q: Which Xcode or Command Line Tools should I install on an old Mac?
+  a: 'The last one for your system according to Apple: 10.1 on High Sierra, 11.3.1 on Mojave, 12.4 on Catalina (tested), 13.2.1 on Big Sur and 14.2 on Monterey. For Homebrew, MacPorts or Node, its Command Line Tools are enough. See Xcode.'
+- q: Which DisplayLink driver works on my old Mac?
+  a: 4.3.1 on El Capitan, Sierra and High Sierra, 5.2.6 on Mojave, DisplayLink Manager 1.4.0 on Catalina (tested) and 1.9.0 on Big Sur. See DisplayLink.
 - q: What about OpenCore Legacy Patcher?
   a: 'This site doesn''t use or recommend it: the goal is to leave the OS as it is and adapt the apps.'
 mac-antiguo/ia/README.md:
@@ -221,6 +233,10 @@ mac-antiguo/big-sur/README.md:
   a: 'No lo hemos probado en Big Sur. El mismo método de Catalina debería servir: instala la 2.1.112 por npm y pídele a Claude Code que adapte el script a tu sistema con el prompt de esta web.'
 - q: ¿Tengo que actualizar macOS?
   a: 'No. Esta web nunca lo recomienda: se adaptan las apps al sistema que tienes.'
+- q: ¿Cuál es el último Xcode para macOS 11 Big Sur?
+  a: Xcode 13.2.1, que pide macOS 11.3. Xcode 13.3 ya pide Monterey. Ver Xcode.
+- q: ¿Qué driver de DisplayLink va en macOS 11 Big Sur?
+  a: DisplayLink Manager 1.9.0, cuyas notas dicen que vale para macOS 11, 12 y 13. Ver DisplayLink.
 mac-antiguo/big-sur/README.en.md:
 - q: Which browser should I use on Big Sur?
   a: Current Firefox, which still supports Big Sur. Chrome stopped at 138.
@@ -234,6 +250,10 @@ mac-antiguo/big-sur/README.en.md:
   a: 'We haven''t tested it on Big Sur. The Catalina method should work: install 2.1.112 from npm and ask Claude Code to adapt the script to your system with this site''s prompt.'
 - q: Do I have to upgrade macOS?
   a: 'No. This site never recommends it: the apps are adapted to the system you have.'
+- q: What is the last Xcode for macOS 11 Big Sur?
+  a: Xcode 13.2.1, which needs macOS 11.3. Xcode 13.3 already needs Monterey. See Xcode.
+- q: Which DisplayLink driver works on macOS 11 Big Sur?
+  a: DisplayLink Manager 1.9.0, whose notes say it works on macOS 11, 12 and 13. See DisplayLink.
 mac-antiguo/monterey/README.md:
 - q: ¿Qué navegador uso en Monterey?
   a: El Firefox actual, que sigue admitiendo Monterey. Chrome se quedó en la 150.
@@ -247,6 +267,10 @@ mac-antiguo/monterey/README.md:
   a: 'No lo hemos probado en Monterey. El mismo método de Catalina debería servir: instala la 2.1.112 por npm y pídele a Claude Code que adapte el script a tu sistema con el prompt de esta web.'
 - q: ¿Tengo que actualizar macOS?
   a: 'No. Esta web nunca lo recomienda: se adaptan las apps al sistema que tienes.'
+- q: ¿Cuál es el último Xcode para macOS 12 Monterey?
+  a: Xcode 14.2, que pide macOS 12.5. Xcode 14.3 ya pide macOS 13. Ver Xcode.
+- q: ¿Qué driver de DisplayLink va en macOS 12 Monterey?
+  a: DisplayLink Manager 1.11.0 desde 12.3, o 1.9.0 en 12.0–12.2. Ver DisplayLink.
 mac-antiguo/monterey/README.en.md:
 - q: Which browser should I use on Monterey?
   a: Current Firefox, which still supports Monterey. Chrome stopped at 150.
@@ -260,6 +284,10 @@ mac-antiguo/monterey/README.en.md:
   a: 'We haven''t tested it on Monterey. The Catalina method should work: install 2.1.112 from npm and ask Claude Code to adapt the script to your system with this site''s prompt.'
 - q: Do I have to upgrade macOS?
   a: 'No. This site never recommends it: the apps are adapted to the system you have.'
+- q: What is the last Xcode for macOS 12 Monterey?
+  a: Xcode 14.2, which needs macOS 12.5. Xcode 14.3 already needs macOS 13. See Xcode.
+- q: Which DisplayLink driver works on macOS 12 Monterey?
+  a: DisplayLink Manager 1.11.0 from 12.3, or 1.9.0 on 12.0–12.2. See DisplayLink.
 mac-antiguo/mojave/README.md:
 - q: ¿Qué navegador uso en Mojave?
   a: Firefox 115 ESR, que tiene parches de seguridad hasta marzo de 2027. Chrome se quedó en la 116.0.5845.187.
@@ -273,6 +301,10 @@ mac-antiguo/mojave/README.md:
   a: 'No lo hemos probado. El problema empieza en Node.js: la 2.1.112 necesita Node 18 y sus binarios oficiales piden 10.15.'
 - q: ¿Tengo que actualizar macOS?
   a: 'No. Esta web nunca lo recomienda: se adaptan las apps al sistema que tienes.'
+- q: ¿Cuál es el último Xcode para macOS 10.14 Mojave?
+  a: Xcode 11.3.1, que pide macOS 10.14.4. Xcode 11.4 ya pide Catalina. Para compilar con Homebrew o MacPorts bastan sus Command Line Tools. Ver Xcode.
+- q: ¿Qué driver de DisplayLink va en macOS 10.14 Mojave?
+  a: DisplayLink 5.2.6, que pide macOS 10.14 (la 5.2.5 también vale). Ver DisplayLink.
 mac-antiguo/mojave/README.en.md:
 - q: Which browser should I use on Mojave?
   a: Firefox 115 ESR, which gets security patches until March 2027. Chrome stopped at 116.0.5845.187.
@@ -286,6 +318,10 @@ mac-antiguo/mojave/README.en.md:
   a: 'We haven''t tested it. The problem starts with Node.js: 2.1.112 needs Node 18, whose official binaries need 10.15.'
 - q: Do I have to upgrade macOS?
   a: 'No. This site never recommends it: the apps are adapted to the system you have.'
+- q: What is the last Xcode for macOS 10.14 Mojave?
+  a: Xcode 11.3.1, which needs macOS 10.14.4. Xcode 11.4 already needs Catalina. For building with Homebrew or MacPorts, its Command Line Tools are enough. See Xcode.
+- q: Which DisplayLink driver works on macOS 10.14 Mojave?
+  a: DisplayLink 5.2.6, which needs macOS 10.14 (5.2.5 also works). See DisplayLink.
 mac-antiguo/high-sierra/README.md:
 - q: ¿Qué navegador uso en High Sierra?
   a: Firefox 115 ESR, que tiene parches de seguridad hasta marzo de 2027. Chrome se quedó en la 116.0.5845.187.
@@ -299,6 +335,10 @@ mac-antiguo/high-sierra/README.md:
   a: 'No lo hemos probado. El problema empieza en Node.js: la 2.1.112 necesita Node 18 y sus binarios oficiales piden 10.15.'
 - q: ¿Tengo que actualizar macOS?
   a: 'No. Esta web nunca lo recomienda: se adaptan las apps al sistema que tienes.'
+- q: ¿Cuál es el último Xcode para macOS 10.13 High Sierra?
+  a: Xcode 10.1, que pide macOS 10.13.6. Xcode 10.2 ya pide 10.14.3. Para compilar con Homebrew o MacPorts bastan sus Command Line Tools. Ver Xcode.
+- q: ¿Qué driver de DisplayLink va en macOS 10.13 High Sierra?
+  a: DisplayLink 4.3.1, el último cuyo instalador acepta 10.13. Ver DisplayLink.
 mac-antiguo/high-sierra/README.en.md:
 - q: Which browser should I use on High Sierra?
   a: Firefox 115 ESR, which gets security patches until March 2027. Chrome stopped at 116.0.5845.187.
@@ -312,6 +352,10 @@ mac-antiguo/high-sierra/README.en.md:
   a: 'We haven''t tested it. The problem starts with Node.js: 2.1.112 needs Node 18, whose official binaries need 10.15.'
 - q: Do I have to upgrade macOS?
   a: 'No. This site never recommends it: the apps are adapted to the system you have.'
+- q: What is the last Xcode for macOS 10.13 High Sierra?
+  a: Xcode 10.1, which needs macOS 10.13.6. Xcode 10.2 already needs 10.14.3. For building with Homebrew or MacPorts, its Command Line Tools are enough. See Xcode.
+- q: Which DisplayLink driver works on macOS 10.13 High Sierra?
+  a: DisplayLink 4.3.1, the last one whose installer accepts 10.13. See DisplayLink.
 mac-antiguo/github/README.md:
 - q: ¿Cuál es el último GitHub Desktop para mi Mac?
   a: 'Depende de tu macOS: 3.1.7 en El Capitan y Sierra, 3.3.13 en High Sierra y Mojave, 3.4.16 en Catalina, 3.5.2 en Big Sur y 3.6.7 en Monterey. Desde macOS 13 funciona la versión actual.'
@@ -345,6 +389,10 @@ mac-antiguo/sierra/README.md:
   a: VS Code 1.77, la última con Electron 19. Desde la 1.78 usa Electron 22, y desde Electron 20 pide macOS 10.13.
 - q: ¿Tengo que actualizar macOS?
   a: 'No. Esta web nunca lo recomienda: se adaptan las apps al sistema que tienes.'
+- q: ¿Qué driver de DisplayLink va en Sierra o El Capitan?
+  a: 'DisplayLink 4.3.1: su instalador acepta de 10.11 a 10.13. Ver DisplayLink.'
+- q: ¿Cuál es el último Electron para Sierra o El Capitan?
+  a: Electron 19. Desde Electron 20 pide macOS 10.13, por eso VS Code 1.77 y GitHub Desktop 3.1.7 son las últimas. Ver Electron.
 mac-antiguo/sierra/README.en.md:
 - q: Which browser should I use on macOS Sierra?
   a: Firefox 115 ESR, which gets security patches until March 2027. Chrome stopped at 103.
@@ -356,6 +404,10 @@ mac-antiguo/sierra/README.en.md:
   a: VS Code 1.77, the last one on Electron 19. From 1.78 it uses Electron 22, and Electron 20 and later need macOS 10.13.
 - q: Do I have to upgrade macOS?
   a: 'No. This site never recommends it: the apps are adapted to the system you have.'
+- q: Which DisplayLink driver works on Sierra or El Capitan?
+  a: 'DisplayLink 4.3.1: its installer accepts 10.11 to 10.13. See DisplayLink.'
+- q: What is the last Electron for Sierra or El Capitan?
+  a: Electron 19. From Electron 20 it needs macOS 10.13, which is why VS Code 1.77 and GitHub Desktop 3.1.7 are the last ones. See Electron.
 mac-antiguo/node/README.md:
 - q: ¿Cuál es el último Node.js para macOS Catalina?
   a: 'Oficialmente Node 20, que pide macOS 10.15. En la práctica Node 22 también funciona en Catalina: usamos la 22.23.4, instalada con nvm, para Claude Code y Codex CLI.'

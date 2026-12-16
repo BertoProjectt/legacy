@@ -29,6 +29,8 @@ Tienes instalada la versión 10.15.7 de macOS. Esta aplicación requiere macOS 1
 
 o, desde la terminal, `dyld: Library not loaded: /System/Library/Frameworks/AVFAudio.framework/...`.
 
+Cada VS Code lleva un Electron, y cada Electron deja de funcionar en algún macOS: la tabla completa está en [Electron para cada macOS](../electron/).
+
 ## Descargar una versión concreta (oficial)
 
 Microsoft mantiene todas las versiones en `update.code.visualstudio.com/<versión>/<plataforma>/stable`. `darwin` es Intel, `darwin-universal` es universal:

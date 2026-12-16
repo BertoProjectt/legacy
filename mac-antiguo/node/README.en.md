@@ -40,6 +40,8 @@ Or with **MacPorts** (Catalina tested): `sudo port install nodejs20 npm10`.
 
 Don't use the `.pkg` installer from nodejs.org's front page: it is always the current version, which asks for macOS 13.5.
 
+`npm` modules that compile (with `node-gyp`) need your system's Xcode Command Line Tools: see [which Xcode runs on each macOS](../xcode/README.en.md).
+
 ## Why the current Node won't install
 
 Since **Node 24**, the official macOS binaries are built for **macOS 13.5** or later. Node 22 asks for 11.0 and Node 18/20 for 10.15. If you run a newer `node` than your Mac supports you get errors like `dyld: Symbol not found` or *"built for Mac OS X 13.5"*.

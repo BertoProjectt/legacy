@@ -19,6 +19,8 @@ La app oficial está hecha con **Electron 45**, que pide macOS 12, y un compleme
 
 El port cambia solo el motor: el **mismo código de la app** sobre **Electron 32.3.3**, transpilado para su Chrome 128 / Node 20, con polyfills para las APIs que faltan y un sustituto en JavaScript para el complemento Swift.
 
+El último Electron que arranca en cada sistema está en [Electron para cada macOS](../electron/).
+
 ## Qué esperar según tu macOS
 
 | macOS | Qué hacer | Estado |

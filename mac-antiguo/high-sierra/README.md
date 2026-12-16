@@ -72,4 +72,10 @@ No lo hemos probado. El problema empieza en Node.js: la 2.1.112 necesita Node 18
 **¿Tengo que actualizar macOS?**
 No. Esta web nunca lo recomienda: se adaptan las apps al sistema que tienes.
 
+**¿Cuál es el último Xcode para macOS 10.13 High Sierra?**
+Xcode 10.1, que pide macOS 10.13.6. Xcode 10.2 ya pide 10.14.3. Para compilar con Homebrew o MacPorts bastan sus Command Line Tools. Ver [Xcode](../xcode).
+
+**¿Qué driver de DisplayLink va en macOS 10.13 High Sierra?**
+DisplayLink 4.3.1, el último cuyo instalador acepta 10.13. Ver [DisplayLink](../displaylink).
+
 [← Todas las versiones de macOS](..)
