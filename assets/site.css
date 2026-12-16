@@ -258,6 +258,14 @@ code, pre, kbd { font-family: var(--mono); }
 .btn--donar:hover { background: color-mix(in srgb, var(--accent) 86%, #000); transform: translateY(-2px); box-shadow: 0 12px 28px -14px color-mix(in srgb, var(--accent) 70%, transparent); }
 .btn--donar:hover .btn__ico svg, .btn--donar:focus-visible .btn__ico svg { animation: beat .7s var(--ease); }
 @keyframes beat { 0%, 100% { transform: scale(1); } 35% { transform: scale(1.22); } 60% { transform: scale(.94); } }
+/* ventana de donar (assets/donar.js): panel de Ko-fi encima de la página */
+.kofi { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; padding: 16px; background: rgba(29, 29, 31, .45); }
+.kofi__box { width: min(420px, 100%); display: flex; flex-direction: column; background: #fff; border-radius: var(--radius-lg); box-shadow: 0 30px 80px -30px rgba(0, 0, 0, .5); overflow: hidden; }
+.kofi__box iframe { display: block; width: 100%; height: 598px; max-height: calc(100vh - 100px); border: 0; }
+.kofi__bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 10px 10px 20px; font-size: 15px; border-bottom: 1px solid var(--line); }
+.kofi__tools { display: flex; gap: 4px; }
+.kofi__ico { display: grid; place-items: center; width: 36px; height: 36px; border: 0; border-radius: 999px; background: transparent; color: var(--ink); cursor: pointer; }
+.kofi__ico:hover { background: color-mix(in srgb, var(--ink) 8%, transparent); }
 .star .star__txt p + p, .doc .star .star__txt p + p { margin-top: 12px; }
 .star .btn { text-decoration: none; }
 .star .btn__ico svg { display: block; fill: currentColor; }

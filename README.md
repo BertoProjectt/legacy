@@ -19,6 +19,9 @@ Tested on a late-2013 **MacBook Pro (MacBookPro11,1, Intel, no T2 / no Secure En
 
 > **Made on that same Mac.** Every guide, script, the Claude Desktop port and the [website](https://legacy.bertoproject.com) were built on this 2013 MacBook Pro running Catalina, using the Claude Code and Claude Desktop the guides describe.
 
+<p align="center"><a href="https://legacy.bertoproject.com/cafe/?ref=readme-en-top"><img src="assets/readme/donate-en.svg" alt="Donate to keep these guides free" width="380" height="64"></a></p>
+<p align="center"><sub>Every guide here is free and was tested by hand on a real 2013 Mac, so you don't have to. If one saves you an afternoon, a small donation keeps the next one coming. Any amount helps.</sub></p>
+
 ## Start here: Claude Code first
 
 The easiest way to use this repo is to let Claude Code do it for you.
@@ -153,9 +156,9 @@ Made by **[BertoProject](https://bertoproject.com)** — entrepreneurship, tech 
 
 If this saved your old Mac, **⭐ star the repo** and share it — that's how other people stuck on Catalina find it.
 
-Want to help a bit more? You can buy me a coffee:
+And if it saved you hours, you can give a little back. It keeps these guides free and updated:
 
-[![Buy me a coffee on Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-0a66c2?logo=kofi&logoColor=white)](https://legacy.bertoproject.com/cafe/?ref=readme-en)
+<p align="center"><a href="https://legacy.bertoproject.com/cafe/?ref=readme-en"><img src="assets/readme/donate-en.svg" alt="Donate to keep these guides free" width="380" height="64"></a></p>
 
 ## License
 

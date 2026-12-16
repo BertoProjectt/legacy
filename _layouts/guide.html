@@ -96,7 +96,7 @@
         {% if es %}<a class="lang" href="{{ en_url }}" hreflang="en" lang="en">English</a>{% else %}<a class="lang" href="{{ es_url }}" hreflang="es" lang="es">Español</a>{% endif %}
         {%- endif %}
         <a class="bar__gh" href="https://github.com/BertoProjectt/legacy">GitHub</a>
-        <a class="bar__donar" data-cta="cafe-menu" href="https://ko-fi.com/bertoproject">{% if es %}Donar{% else %}Donate{% endif %}</a>
+        <a class="bar__donar" data-cta="cafe-menu" data-donar href="https://ko-fi.com/bertoproject">{% if es %}Donar{% else %}Donate{% endif %}</a>
       </nav>
     </div>
   </header>
@@ -135,6 +135,7 @@
   <script src="/assets/links.js"></script>
   <script src="/assets/faq.js" defer></script>
   <script src="/assets/track.js" defer></script>
+  <script src="/assets/donar.js" defer></script>
   <script src="/assets/aviso.js" defer></script>
   {%- if page.kofi_widget %}
   {%- comment -%} Solo en la página de prueba pruebas/donar-con-widget: widget flotante oficial de Ko-fi, para comparar su velocidad. {%- endcomment %}

@@ -1,0 +1,41 @@
+// Botones «Donar» (data-donar): abren el panel de Ko-fi en una ventana encima de la página,
+// para donar sin salir de la guía. Ko-fi solo se carga al pulsar (nada de scripts de terceros al abrir la web).
+// Si el JS falla, el enlace lleva a ko-fi.com como siempre. track.js mide el clic antes (escucha en captura).
+// El iframe mide 598 px: el «Powered by» de Ko-fi queda justo por debajo (empieza en ~600 px) y no se ve.
+(function () {
+  var URL_KOFI = 'https://ko-fi.com/bertoproject';
+  var es = (document.documentElement.lang || '').slice(0, 2) === 'es';
+  var ICO_OPEN = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>';
+  var ICO_X = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>';
+  var box = null, last = null;
+  function close() {
+    if (!box) return;
+    box.remove(); box = null;
+    document.documentElement.style.overflow = '';
+    if (last) last.focus();
+  }
+  function open(a) {
+    last = a;
+    box = document.createElement('div');
+    box.className = 'kofi';
+    box.setAttribute('role', 'dialog');
+    box.setAttribute('aria-modal', 'true');
+    box.setAttribute('aria-label', es ? 'Donar' : 'Donate');
+    box.innerHTML = '<div class="kofi__box"><div class="kofi__bar"><strong>' + (es ? 'Apoya /legacy_' : 'Support /legacy_') + '</strong><span class="kofi__tools">' +
+      '<a class="kofi__ico" href="' + URL_KOFI + '" target="_blank" rel="noopener" title="' + (es ? 'Abrir en otra pestaña' : 'Open in a new tab') + '" aria-label="' + (es ? 'Abrir en otra pestaña' : 'Open in a new tab') + '">' + ICO_OPEN + '</a>' +
+      '<button class="kofi__ico kofi__x" type="button" title="' + (es ? 'Cerrar' : 'Close') + '" aria-label="' + (es ? 'Cerrar' : 'Close') + '">' + ICO_X + '</button></span></div>' +
+      '<iframe title="Ko-fi" src="' + URL_KOFI + '/?hidefeed=true&widget=true&embed=true"></iframe></div>';
+    box.addEventListener('click', function (e) { if (e.target === box) close(); });
+    box.querySelector('.kofi__x').addEventListener('click', close);
+    document.body.appendChild(box);
+    document.documentElement.style.overflow = 'hidden';
+    box.querySelector('.kofi__x').focus();
+  }
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-donar]');
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+    e.preventDefault();
+    open(a);
+  });
+})();
