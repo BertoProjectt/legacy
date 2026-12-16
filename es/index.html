@@ -33,7 +33,7 @@ permalink: /es/
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/icon-96.png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/site.css?v={{ site.time | date: '%s' }}">
   <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/light/style.css">
   <script type="application/ld+json">
   {
@@ -74,7 +74,6 @@ permalink: /es/
   <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
   <script defer src="/assets/site.js"></script>
   <script defer src="/assets/track.js"></script>
-  <script defer src="/assets/donar.js"></script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "legacy", "alternateName": "legacy · BertoProject", "description": "Guías, scripts y un AGENTS.md para que Claude Code instale apps modernas (Claude Code, Claude Desktop, Spotify, VS Code, ffmpeg) en Macs antiguos sin actualizar macOS.", "codeRepository": "https://github.com/BertoProjectt/legacy", "url": "https://legacy.bertoproject.com/es/", "inLanguage": "es", "license": "https://opensource.org/licenses/MIT", "programmingLanguage": ["Shell", "JavaScript", "Python", "C"], "runtimePlatform": "macOS 10.15 Catalina", "image": "https://legacy.bertoproject.com/assets/og.png", "author": {"@type": "Person", "name": "BertoProject", "url": "https://bertoproject.com", "sameAs": ["https://www.tiktok.com/@berto.project", "https://www.instagram.com/berto.project", "https://www.youtube.com/@bertoprojectt", "https://github.com/BertoProjectt"]}}
   </script>
@@ -90,8 +89,8 @@ permalink: /es/
         <a class="nav__opt" href="#errors">Errores</a>
         <a href="/bugs/">Bugs</a>
         <a class="nav__opt" href="https://github.com/BertoProjectt/legacy">GitHub</a>
-        <a class="bar__donar" data-cta="cafe-menu" data-donar href="https://ko-fi.com/bertoproject">Donar</a>
         <a class="lang" href="/" hreflang="en" lang="en">English</a>
+        <a class="bar__donar" data-cta="cafe-menu" href="https://ko-fi.com/bertoproject">Donar</a>
       </nav>
     </div>
   </header>

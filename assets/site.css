@@ -68,7 +68,7 @@ code, pre, kbd { font-family: var(--mono); }
   41% { transform: translateY(-110%); opacity: 0; }
   100% { transform: translateY(0); opacity: 1; }
 }
-@media (hover: none) { .btn--primary:hover { transform: none; box-shadow: none; } }
+@media (hover: none) { .btn--primary:hover, .btn--donar:hover { transform: none; box-shadow: none; } }
 .btn--primary { background: var(--ink); color: var(--bg); }
 .btn--primary .btn__ico { background: color-mix(in srgb, var(--bg) 18%, transparent); }
 .btn--ghost { color: var(--ink); background: transparent; box-shadow: inset 0 0 0 1.5px var(--line); padding-right: 22px; }
@@ -253,6 +253,12 @@ code, pre, kbd { font-family: var(--mono); }
 .star__cta { display: flex; flex-direction: column; gap: 10px; }
 .star__cta .btn { justify-content: space-between; }
 .star__cta .btn--ghost { justify-content: center; }
+.btn--donar { background: var(--accent); color: var(--accent-ink); transition: transform .35s var(--ease), box-shadow .35s var(--ease), background-color .25s var(--ease); }
+.btn--donar .btn__ico { background: color-mix(in srgb, var(--accent-ink) 20%, transparent); }
+.btn--donar:hover { background: color-mix(in srgb, var(--accent) 86%, #000); transform: translateY(-2px); box-shadow: 0 12px 28px -14px color-mix(in srgb, var(--accent) 70%, transparent); }
+.btn--donar:hover .btn__ico svg, .btn--donar:focus-visible .btn__ico svg { animation: beat .7s var(--ease); }
+@keyframes beat { 0%, 100% { transform: scale(1); } 35% { transform: scale(1.22); } 60% { transform: scale(.94); } }
+.star .star__txt p + p, .doc .star .star__txt p + p { margin-top: 12px; }
 .star .btn { text-decoration: none; }
 .star .btn__ico svg { display: block; fill: currentColor; }
 .star .btn:hover .btn__ico svg, .star .btn:focus-visible .btn__ico svg { animation: star-spin .7s var(--ease); }
@@ -263,19 +269,6 @@ code, pre, kbd { font-family: var(--mono); }
 .sec--star { padding: 24px 0 72px; border-top: 0; }
 .sec--star .star { margin: 0; }
 @media (max-width: 360px) { .bar nav { gap: 10px; } .bar nav .bar__donar { padding-inline: 10px; } }
-/* donar: caja de color bajo la de la estrella; donar.js abre Ko-fi en una ventana sin salir de la página */
-.donar { display: flex; align-items: center; justify-content: space-between; gap: 18px 28px; margin: 16px 0 8px; padding: 24px 34px; border-radius: var(--radius-lg); background: color-mix(in srgb, var(--accent) 9%, var(--surface)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 22%, transparent); }
-.donar h2, .doc .donar h2 { font-size: 1.15rem; letter-spacing: -0.01em; margin: 0 0 4px; padding: 0; max-width: none; }
-.donar p, .doc .donar p { margin: 0; color: var(--muted); font-size: 15px; max-width: 60ch; }
-.btn.donar__btn { background: var(--accent); color: var(--accent-ink); text-decoration: none; padding-inline: 28px; flex: none; }
-.btn.donar__btn:hover { background: color-mix(in srgb, var(--accent) 85%, #000); }
-@media (max-width: 720px) { .donar { flex-direction: column; align-items: stretch; padding: 22px 24px; } .btn.donar__btn { justify-content: center; } }
-.kofi { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; padding: 16px; background: rgba(29, 29, 31, .45); }
-.kofi__box { position: relative; width: min(420px, 100%); max-height: calc(100vh - 32px); display: flex; flex-direction: column; background: var(--surface); border-radius: var(--radius-lg); box-shadow: 0 30px 80px -30px rgba(0, 0, 0, .5); overflow: hidden; }
-.kofi__box iframe { display: block; width: 100%; height: 640px; max-height: calc(100vh - 110px); border: 0; background: #f9f9f9; }
-.kofi__bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 14px 10px 18px; font-size: 14px; }
-.kofi__bar a { color: var(--muted); }
-.kofi__x { border: 0; background: transparent; font: inherit; font-size: 22px; line-height: 1; padding: 6px 10px; cursor: pointer; color: var(--ink); border-radius: 8px; }
 @media (max-width: 860px) {
   .star { grid-template-columns: auto 1fr; padding: 26px 24px; }
   .star__cta { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; }
