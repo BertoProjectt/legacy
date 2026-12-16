@@ -14,7 +14,7 @@ Bugs found while running modern apps on old systems: what they look like, why th
 | 6 | [The thread browser and Remote Control say Claude isn't set up](#6-the-thread-browser-and-remote-control-say-claude-isnt-set-up) | Claude Desktop | macOS 10.15 · no Secure Enclave | Fixed (2026-12-09) |
 | 7 | [Code tab: "This version of macOS isn't supported" (Claude Code 2.1.337)](#7-code-tab-this-version-of-macos-isnt-supported-claude-code-21337) | Claude Desktop · Claude Code | macOS 10.15 | Fixed (2026-12-09) |
 | 8 | [Computer use: screenshots always fail](#8-computer-use-screenshots-always-fail) | Claude Desktop | macOS 10.15 | Fixed (2026-12-16) |
-| 9 | [Computer use: clicks fail with "restMayClickAt is not a function"](#9-computer-use-clicks-fail-with-restmayclickat-is-not-a-function) | Claude Desktop 18.57 | macOS 10.15 | Fix pushed (2026-12-16), still to check on the Mac |
+| 9 | [Computer use: clicks fail with "restMayClickAt is not a function"](#9-computer-use-clicks-fail-with-restmayclickat-is-not-a-function) | Claude Desktop 18.57 | macOS 10.15 | Fixed (2026-12-16) |
 
 Found another one? Open an [issue](https://github.com/BertoProjectt/legacy/issues/new?labels=bug) with a screenshot, your system, the app version and what the log says.
 
@@ -234,4 +234,6 @@ Since 18.57, before every pointer action the app asks the native `@ant/claude-sw
 
 [`shims/claude-swift.js`](../macos-catalina/claude-desktop/shims/claude-swift.js) adds `apps.restMayClickAt(x, y)`, returning `false`: what the original addon answers when no Dwell window or on-screen keyboard is up. The app still watches for the on-screen keyboard another way (`appUnderPoint`).
 
-To apply it, run `setup.sh` again (see [Update](../macos-catalina/claude-desktop/README.en.md#update)) and restart Claude.
+Verified on a 2013 MacBook Pro with 10.15.7: after rebuilding the app and restarting Claude, Claude opens Calculator, sees the screen and presses 7 (the display goes from 0 to 7).
+
+To apply it, run `setup.sh` again (see [Update](../macos-catalina/claude-desktop/README.en.md#update)) and restart Claude. Note: wait until Claude has fully quit before replacing the app, or the old version keeps opening.

@@ -14,7 +14,7 @@ Aquí se documentan los fallos que aparecen al usar apps modernas en sistemas an
 | 6 | [El navegador de los hilos y Remote Control dicen que Claude no está configurado](#6-el-navegador-de-los-hilos-y-remote-control-dicen-que-claude-no-está-configurado) | Claude Desktop | macOS 10.15 · sin Secure Enclave | Corregido (2026-12-09) |
 | 7 | [Pestaña Code: «Esta versión de macOS no es compatible» (Claude Code 2.1.337)](#7-pestaña-code-esta-versión-de-macos-no-es-compatible-claude-code-21337) | Claude Desktop · Claude Code | macOS 10.15 | Corregido (2026-12-09) |
 | 8 | [Uso del ordenador: las capturas de pantalla fallan siempre](#8-uso-del-ordenador-las-capturas-de-pantalla-fallan-siempre) | Claude Desktop | macOS 10.15 | Corregido (2026-12-16) |
-| 9 | [Uso del ordenador: los clics fallan con «restMayClickAt is not a function»](#9-uso-del-ordenador-los-clics-fallan-con-restmayclickat-is-not-a-function) | Claude Desktop 18.57 | macOS 10.15 | Arreglo subido (2026-12-16), falta comprobarlo en el Mac |
+| 9 | [Uso del ordenador: los clics fallan con «restMayClickAt is not a function»](#9-uso-del-ordenador-los-clics-fallan-con-restmayclickat-is-not-a-function) | Claude Desktop 18.57 | macOS 10.15 | Corregido (2026-12-16) |
 
 ¿Has encontrado otro? Abre un [issue](https://github.com/BertoProjectt/legacy/issues/new?labels=bug) con una captura, el sistema, la versión de la app y lo que sale en el log.
 
@@ -234,4 +234,6 @@ Desde la 18.57, antes de cada acción con el puntero la app pregunta al addon na
 
 [`shims/claude-swift.js`](../macos-catalina/claude-desktop/shims/claude-swift.js) añade `apps.restMayClickAt(x, y)`, que devuelve `false`: es lo que contesta el addon original cuando no hay ventana de Permanencia ni teclado en pantalla. El teclado en pantalla lo sigue vigilando la app por otro camino (`appUnderPoint`).
 
-Para aplicarlo hay que volver a ejecutar `setup.sh` (ver [Actualizar](../macos-catalina/claude-desktop/#actualizar)) y reiniciar Claude.
+Comprobado en un MacBook Pro 2013 con 10.15.7: tras reconstruir la app y reiniciar Claude, Claude abre la Calculadora, ve la pantalla y pulsa el 7 (la pantalla de la Calculadora pasa de 0 a 7).
+
+Para aplicarlo hay que volver a ejecutar `setup.sh` (ver [Actualizar](../macos-catalina/claude-desktop/#actualizar)) y reiniciar Claude. Ojo: espera a que Claude se cierre del todo antes de sustituir la app; si no, sigue abriéndose la versión anterior.
