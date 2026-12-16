@@ -91,11 +91,11 @@
       </a>
       <nav aria-label="{% if es %}Principal{% else %}Main{% endif %}">
         <a href="{{ '/mac-antiguo/' | relative_url }}{% unless es %}README.en.html{% endunless %}">{% if es %}Mac antiguo{% else %}Old Mac{% endif %}</a>
-        <a href="{{ '/macos-catalina/' | relative_url }}{% unless es %}README.en.html{% endunless %}">macOS Catalina</a>
+        <a class="nav__opt" href="{{ '/macos-catalina/' | relative_url }}{% unless es %}README.en.html{% endunless %}">macOS Catalina</a>
         {%- if pair %}
         {% if es %}<a class="lang" href="{{ en_url }}" hreflang="en" lang="en">English</a>{% else %}<a class="lang" href="{{ es_url }}" hreflang="es" lang="es">Español</a>{% endif %}
         {%- endif %}
-        <a class="bar__kofi" data-cta="cafe-menu" href="https://ko-fi.com/bertoproject">☕ Ko-fi</a>
+        <a class="bar__kofi" data-cta="cafe-menu" href="https://ko-fi.com/bertoproject" aria-label="Ko-fi">☕<span class="bar__kofi-t"> Ko-fi</span></a>
         <a class="bar__gh" href="https://github.com/BertoProjectt/legacy">GitHub</a>
       </nav>
     </div>
