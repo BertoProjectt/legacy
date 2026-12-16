@@ -31,9 +31,18 @@
 ## Cómo instalar la versión correcta
 
 1. **En Catalina**: usa la [guía de Catalina](../../macos-catalina/spotify). Su script descarga la 1.2.37.701 original del Internet Archive, comprueba la firma de Spotify, la instala con el icono nuevo y bloquea las actualizaciones.
-2. **En otro macOS**: el método es el mismo, cambiando la versión. Busca la URL oficial `upgrade.scdn.co/...` de tu versión en la lista de [TBZify](https://github.com/jetfir3/TBZify) y comprueba si el Internet Archive la guardó:
+2. **En otro macOS**: el método es el mismo, cambiando la versión. Estos son los nombres oficiales de los archivos de Spotify para Mac Intel (de la lista de [TBZify](https://github.com/jetfir3/TBZify)):
+
+   | macOS | Archivo (`upgrade.scdn.co/upgrade/client/osx-x86_64/…`) |
+   |---|---|
+   | El Capitan / Sierra | `spotify-autoupdate-1.1.89.862.g94554d24-16.tbz` |
+   | High Sierra / Mojave | `spotify-autoupdate-1.2.20.1218.g02aff7a4-247.tbz` |
+   | Catalina ✅ | `spotify-autoupdate-1.2.37.701.ge66eb7bc-1227.tbz` |
+   | Big Sur | `spotify-autoupdate-1.2.66.447.g4e37e896-538.tbz` |
+
+   Spotify ya no los sirve, así que comprueba si el Internet Archive guardó el tuyo (el ejemplo es el de Mojave):
    ```bash
-   curl -s 'https://archive.org/wayback/available?url=upgrade.scdn.co/upgrade/client/osx-x86_64/<archivo>.tbz'
+   curl -s 'https://archive.org/wayback/available?url=upgrade.scdn.co/upgrade/client/osx-x86_64/spotify-autoupdate-1.2.20.1218.g02aff7a4-247.tbz'
    ```
    Si hay copia, descárgala con `id_` detrás de la fecha (así llega el archivo original) y sigue los pasos de la guía de Catalina. Antes de abrirla, comprueba siempre la firma: `codesign -dvv Spotify.app` debe mostrar el equipo de Spotify `2FNC3A47ZF`.
 3. **Con Claude Code**: pega el [prompt para adaptar las guías](../adaptar) y pídele que adapte la guía de Spotify a tu sistema.
