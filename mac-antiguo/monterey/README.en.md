@@ -23,7 +23,7 @@
 | **GitHub Desktop** | **3.6.7** ([see](../github/README.en.md)) |
 | **GitHub CLI (`gh`)** | 2.100.0 (`minos 12.0`) |
 | **Electron** (for your own apps) | 33 or later |
-| **Node.js** (official binaries) | 22 |
+| **[Node.js](../node/README.en.md)** (official binaries) | 22 |
 
 Monterey is very close to what Claude Desktop needs: its engine, Electron 45, already supports macOS 12. What ties it to macOS 13 is the native Swift add-on (`@ant/claude-swift`), the same one the Catalina port replaces with JavaScript. Chrome dropped Monterey with 151 (July 2026), so more apps will follow.
 

@@ -384,6 +384,20 @@ defaults:
       locale: es_ES
       description: "Últimas versiones para macOS 10.12 Sierra y OS X 10.11 El Capitan: Chrome 103, Firefox 115 ESR / 78 ESR, Spotify 1.1.89.862, VS Code 1.77, GitHub Desktop 3.1.7."
   - scope:
+      path: "mac-antiguo/node/README.en.md"
+    values:
+      title: "Last Node.js for old Macs: Catalina, Mojave, Big Sur"
+      lang: en
+      locale: en_US
+      description: "Which Node.js runs on each old macOS: 16 on High Sierra and Mojave, 20 on Catalina (22 tested), 22 on Big Sur and Monterey. Node 24 needs macOS 13.5."
+  - scope:
+      path: "mac-antiguo/node/README.md"
+    values:
+      title: "Último Node.js para Mac antiguo: Catalina, Mojave, Big Sur"
+      lang: es
+      locale: es_ES
+      description: "Qué Node.js funciona en cada macOS antiguo: 16 en High Sierra y Mojave, 20 en Catalina (22 probado), 22 en Big Sur y Monterey. Node 24 pide macOS 13.5."
+  - scope:
       path: "mac-antiguo/spotify/README.en.md"
     values:
       title: "Last Spotify for old Macs: Mojave, Catalina, Big Sur"

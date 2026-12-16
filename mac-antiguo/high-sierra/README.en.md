@@ -23,7 +23,7 @@
 | **GitHub Desktop** | **3.3.13** ([see](../github/README.en.md)) |
 | **GitHub CLI (`gh`)** | ❔ Untested (Go 1.21 and later officially need 10.15) |
 | **Electron** (for your own apps) | 26 |
-| **Node.js** (official binaries) | 16 |
+| **[Node.js](../node/README.en.md)** (official binaries) | 16 |
 
 For these apps High Sierra and Mojave are in the same place: Chrome, VS Code and Electron dropped both at once, and Firefox 115 ESR is the browser that still gets patches.
 

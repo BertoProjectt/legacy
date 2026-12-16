@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](README.en.md)
 
-> **En preparación.** Aquí irá todo lo instalado en el EducaandOS de un instituto: Claude Code y demás apps, con el mismo formato que [macOS Catalina](../macos-catalina). Si tú también lo has hecho, ¡se aceptan contribuciones! (ver [CONTRIBUTING.md](../CONTRIBUTING.md)).
+> **En preparación.** Aquí irá todo lo instalado en el EducaandOS de un instituto: Claude Code y demás apps, con el mismo formato que [macOS Catalina](../macos-catalina). Si tú también lo has hecho, ¡se aceptan contribuciones! (ver [CONTRIBUTING.md](https://github.com/BertoProjectt/legacy/blob/main/CONTRIBUTING.md)).
 
 ## Sistema
 
@@ -31,4 +31,4 @@ env | grep -i proxy
 
 ## Plantilla para cada app
 
-Crea `educaandos/<app>/README.md` siguiendo [la plantilla](../CONTRIBUTING.md#plantilla).
+Crea `educaandos/<app>/README.md` siguiendo [la plantilla](https://github.com/BertoProjectt/legacy/blob/main/CONTRIBUTING.md#plantilla).

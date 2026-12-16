@@ -23,7 +23,7 @@
 | **GitHub Desktop** | **3.3.13** ([ver](../github)) |
 | **GitHub CLI (`gh`)** | ❔ Sin probar (Go 1.21 y posteriores piden 10.15 oficialmente) |
 | **Electron** (para apps propias) | 26 |
-| **Node.js** (binarios oficiales) | 16 |
+| **[Node.js](../node)** (binarios oficiales) | 16 |
 
 Para estas apps, High Sierra y Mojave están en el mismo punto: Chrome, VS Code y Electron las dejaron a la vez, y Firefox 115 ESR es el navegador que sigue recibiendo parches.
 

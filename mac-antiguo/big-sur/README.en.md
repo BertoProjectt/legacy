@@ -23,7 +23,7 @@
 | **GitHub Desktop** | **3.5.2** ([see](../github/README.en.md)) |
 | **GitHub CLI (`gh`)** | 2.82.x (`minos 11.0`) |
 | **Electron** (for your own apps) | 33 or later |
-| **Node.js** (official binaries) | 22 |
+| **[Node.js](../node/README.en.md)** (official binaries) | 22 |
 
 Big Sur is the first macOS for Apple silicon Macs (M1). The Catalina script is Intel-only (`x86_64`): on an M1 Mac it has to be adapted to the `darwin-arm64` binary, and the [prompt](../adaptar/README.en.md) asks Claude Code to do that.
 

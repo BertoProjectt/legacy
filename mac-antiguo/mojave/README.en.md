@@ -23,7 +23,7 @@
 | **GitHub Desktop** | **3.3.13** ([see](../github/README.en.md)) |
 | **GitHub CLI (`gh`)** | ❔ Untested (Go 1.21 and later officially need 10.15) |
 | **Electron** (for your own apps) | 26 |
-| **Node.js** (official binaries) | 16 |
+| **[Node.js](../node/README.en.md)** (official binaries) | 16 |
 
 Mojave is the last macOS that opens 32-bit apps; Catalina no longer does. If you rely on an old 32-bit app, that is a good reason to stay on Mojave.
 

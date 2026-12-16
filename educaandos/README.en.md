@@ -2,7 +2,7 @@
 
 🇪🇸 [Versión en español](README.md)
 
-> **In progress.** This section will cover everything installed on a school's EducaandOS machine (Claude Code and other apps), in the same format as [macOS Catalina](../macos-catalina/README.en.md). Done it yourself? Contributions welcome — see [CONTRIBUTING.md](../CONTRIBUTING.md).
+> **In progress.** This section will cover everything installed on a school's EducaandOS machine (Claude Code and other apps), in the same format as [macOS Catalina](../macos-catalina/README.en.md). Done it yourself? Contributions welcome — see [CONTRIBUTING.md](https://github.com/BertoProjectt/legacy/blob/main/CONTRIBUTING.md).
 
 ## System
 

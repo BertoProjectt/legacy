@@ -23,7 +23,7 @@
 | **GitHub Desktop** | **3.5.2** ([ver](../github)) |
 | **GitHub CLI (`gh`)** | 2.82.x (`minos 11.0`) |
 | **Electron** (para apps propias) | 33 o más |
-| **Node.js** (binarios oficiales) | 22 |
+| **[Node.js](../node)** (binarios oficiales) | 22 |
 
 Big Sur es el primer macOS para Mac con chip Apple (M1). El script de Catalina es solo para Intel (`x86_64`): en un Mac M1 hay que adaptarlo al binario `darwin-arm64`, y el [prompt](../adaptar) se lo pide a Claude Code.
 

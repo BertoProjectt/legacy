@@ -68,7 +68,7 @@ Every detail, including the 42 missing symbols and plan B, is in the [Claude Cod
 
 ### Mojave and High Sierra (untested)
 
-Here the problem starts earlier: Node.js. Claude Code 2.1.112 needs Node 18 or later, and official Node 18 needs macOS 10.15. Mojave also has an older `libc++` and ICU, so the native binary would be missing more symbols than on Catalina. Meanwhile, **[claude.ai](https://claude.ai) works in Firefox 115 ESR** (see [browsers](../navegadores/README.en.md)).
+Here the problem starts earlier: Node.js. Claude Code 2.1.112 needs Node 18 or later, and official Node 18 needs macOS 10.15 ([Node.js for each macOS](../node/README.en.md)). Mojave also has an older `libc++` and ICU, so the native binary would be missing more symbols than on Catalina. Meanwhile, **[claude.ai](https://claude.ai) works in Firefox 115 ESR** (see [browsers](../navegadores/README.en.md)).
 
 ## Don't do this
 
