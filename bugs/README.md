@@ -210,7 +210,7 @@ Los permisos están bien (el registro de macOS no muestra ninguna denegación). 
 
 ### Cómo se corrige
 
-- [`compat/cuhelper.m`](../macos-catalina/claude-desktop/compat/cuhelper.m): pide primero la lista de ventanas (`CGWindowListCopyWindowInfo`, que no se cuelga) y solo después el tamaño de la pantalla, si hace falta. Además lleva un vigilante: si macOS no responde en 10 s, sale con un error claro en vez de quedarse colgado.
+- [`compat/cuhelper.m`](../macos-catalina/claude-desktop/compat/cuhelper.m): antes de nada llama a `CGMainDisplayID()`, que inicializa la conexión con la WindowServer sin bloquearse; después ya funcionan `CGDisplayBounds` y la lista de ventanas. (Pedir primero la lista de ventanas no basta: probado, se cuelga igual.) Además lleva un vigilante: si macOS no responde en 10 s, sale con un error claro (código 3) en vez de quedarse colgado. Comprobado en un MacBook Pro 2013 con 10.15.7: la misma orden que antes se colgaba devuelve la captura en menos de 1 s.
 - [`shims/claude-swift.js`](../macos-catalina/claude-desktop/shims/claude-swift.js) le pasa siempre el rectángulo de la pantalla (lo sabe Electron), así que `cuhelper` ya no necesita preguntarlo.
 
 Para aplicarlo hay que volver a ejecutar `setup.sh` (ver [Actualizar](../macos-catalina/claude-desktop/#actualizar)).

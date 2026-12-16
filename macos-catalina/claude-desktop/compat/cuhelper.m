@@ -78,15 +78,17 @@ int main(int argc, const char **argv) {
       NSData *png = [rep representationUsingType:NSBitmapImageFileTypePNG properties:@{}];
       out([@"data:image/png;base64," stringByAppendingString:[png base64EncodedStringWithOptions:0]]);
     } else if ([cmd isEqual:@"shot"] && argc >= 7) {
+      // En Catalina, si la primera llamada a la WindowServer es CGDisplayBounds (o la lista de ventanas),
+      // el proceso se queda bloqueado para siempre (SLSInitialize -> initDisplayState). Empezar con
+      // CGMainDisplayID() inicializa la conexión por otro camino y evita el bloqueo.
+      CGDirectDisplayID mainId = CGMainDisplayID();
       CGDirectDisplayID did = (CGDirectDisplayID)strtoul(argv[2], NULL, 10);
-      if (did == 0) did = CGMainDisplayID();
+      if (did == 0) did = mainId;
       int outW = atoi(argv[3]), outH = atoi(argv[4]);
       double q = atof(argv[5]);
       pid_t ex = atoi(argv[6]);
       NSString *allowCSV = argc >= 8 ? @(argv[7]) : @"*";
       NSSet *allow = [allowCSV isEqual:@"*"] ? nil : [NSSet setWithArray:[allowCSV componentsSeparatedByString:@","]];
-      // La lista de ventanas va primero: en Catalina, CGDisplayBounds como primera llamada a la
-      // WindowServer puede quedarse bloqueada para siempre (SLSInitialize -> initDisplayState).
       NSArray *all = CFBridgingRelease(CGWindowListCopyWindowInfo(kCGWindowListOptionOnScreenOnly, kCGNullWindowID));
       CGRect rect = argc >= 12 ? CGRectMake(atof(argv[8]), atof(argv[9]), atof(argv[10]), atof(argv[11])) : CGDisplayBounds(did);
       CFMutableArrayRef ids = CFArrayCreateMutable(NULL, 0, NULL);

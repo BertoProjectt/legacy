@@ -210,7 +210,7 @@ The permissions are fine (the macOS log shows no denial). The bug is in `cuhelpe
 
 ### How it's fixed
 
-- [`compat/cuhelper.m`](../macos-catalina/claude-desktop/compat/cuhelper.m) asks for the window list first (`CGWindowListCopyWindowInfo`, which doesn't hang) and only then for the screen size, if it still needs it. It also has a watchdog: if macOS doesn't answer within 10 s it exits with a clear error instead of hanging.
+- [`compat/cuhelper.m`](../macos-catalina/claude-desktop/compat/cuhelper.m) first calls `CGMainDisplayID()`, which sets up the WindowServer connection without blocking; after that `CGDisplayBounds` and the window list work. (Asking for the window list first is not enough: tested, it hangs the same way.) It also has a watchdog: if macOS doesn't answer within 10 s it exits with a clear error (code 3) instead of hanging. Tested on a 2013 MacBook Pro with 10.15.7: the same command that used to hang returns the screenshot in under 1 s.
 - [`shims/claude-swift.js`](../macos-catalina/claude-desktop/shims/claude-swift.js) always passes the screen rectangle (Electron knows it), so `cuhelper` no longer has to ask for it.
 
 To apply it, run `setup.sh` again (see [Update](../macos-catalina/claude-desktop/README.en.md#update)).
