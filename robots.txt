@@ -2,6 +2,8 @@
 User-agent: *
 Allow: /
 Disallow: /panel/
+# Copias en Markdown de cada guía: la versión buena es la HTML (evita contenido duplicado).
+Disallow: /*.md$
 
 # Buscadores y asistentes de IA: bienvenidos (respuestas con enlace a la guía).
 User-agent: OAI-SearchBot
@@ -19,6 +21,7 @@ User-agent: DuckAssistBot
 User-agent: MistralAI-User
 Allow: /
 Disallow: /panel/
+Disallow: /*.md$
 
 Sitemap: https://legacy.bertoproject.com/sitemap.xml
 # Resumen para modelos de lenguaje: https://legacy.bertoproject.com/llms.txt

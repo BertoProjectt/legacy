@@ -52,13 +52,14 @@ defaults:
   - scope:
       path: "macos-catalina/README.en.md"
     values:
+      title: "macOS Catalina in 2026: modern apps that still work (tested)"
       lang: en
       locale: en_US
       description: "Modern apps on macOS 10.15 Catalina without upgrading: the versions that work, the recurring techniques and every tested guide for old Intel Macs."
   - scope:
       path: "macos-catalina/README.md"
     values:
-      title: "macOS Catalina: apps modernas sin actualizar"
+      title: "macOS Catalina en 2026: apps modernas que siguen funcionando (probado)"
       lang: es
       locale: es_ES
       description: "Apps modernas en macOS 10.15 Catalina sin actualizar: qué versiones funcionan, las técnicas que se repiten y todas las guías probadas para Mac Intel antiguos."
@@ -79,28 +80,28 @@ defaults:
   - scope:
       path: "macos-catalina/claude-desktop/README.en.md"
     values:
-      title: "How to install Claude Desktop on macOS Catalina"
+      title: "How to install Claude Desktop on macOS Catalina (2026, tested)"
       lang: en
       locale: en_US
       description: "Run the official Claude Desktop app on macOS Catalina: rebuilt on Electron 32 with internal browser, Code tab, notifications and computer use."
   - scope:
       path: "macos-catalina/claude-desktop/README.md"
     values:
-      title: "Cómo instalar Claude Desktop en macOS Catalina"
+      title: "Cómo instalar Claude Desktop en macOS Catalina (2026, probado)"
       lang: es
       locale: es_ES
       description: "La app oficial de Claude Desktop en macOS Catalina: reconstruida sobre Electron 32 con navegador interno, pestaña Code, notificaciones y uso del ordenador."
   - scope:
       path: "macos-catalina/vscode/README.en.md"
     values:
-      title: "Last VS Code for macOS Catalina, with Claude Code"
+      title: "VS Code for macOS Catalina: last version 1.97.2, with Claude Code"
       lang: en
       locale: en_US
       description: "Last VS Code version for macOS 10.15 Catalina (1.94.2 / 1.97.2 Intel), fix 'requires macOS 12.0' and keep the Claude Code extension working."
   - scope:
       path: "macos-catalina/vscode/README.md"
     values:
-      title: "Última versión de VS Code para Catalina, con Claude Code"
+      title: "VS Code para macOS Catalina: la última es la 1.97.2, con Claude Code"
       lang: es
       locale: es_ES
       description: "Última versión de VS Code para macOS 10.15 Catalina (1.94.2 / 1.97.2 Intel): evita 'requiere macOS 12.0' y mantén la extensión de Claude Code."
@@ -121,12 +122,14 @@ defaults:
   - scope:
       path: "macos-catalina/ffmpeg/README.en.md"
     values:
+      title: "Install ffmpeg on macOS Catalina without Homebrew (MacPorts)"
       lang: en
       locale: en_US
       description: "Install ffmpeg on macOS 10.15 Catalina without Homebrew: MacPorts ffmpeg 9.0.2, and why static builds and TLS 1.3 downloads fail."
   - scope:
       path: "macos-catalina/ffmpeg/README.md"
     values:
+      title: "Instalar ffmpeg en macOS Catalina sin Homebrew (MacPorts)"
       lang: es
       locale: es_ES
       description: "Instala ffmpeg en macOS 10.15 Catalina sin Homebrew: ffmpeg 9.0.2 con MacPorts, y por qué fallan los binarios estáticos y las descargas TLS 1.3."
@@ -274,42 +277,42 @@ defaults:
   - scope:
       path: "mac-antiguo/claude-code/README.en.md"
     values:
-      title: "How to install Claude Code on an old Mac (Catalina, Big Sur)"
+      title: "Claude Code on an old Mac: runs on Catalina with Opus 5.5"
       lang: en
       locale: en_US
       description: "Claude Code needs macOS 13. How to run it on Catalina (tested, with Opus 5.5), Big Sur and Monterey, and why Mojave is harder. No macOS upgrade."
   - scope:
       path: "mac-antiguo/claude-code/README.md"
     values:
-      title: "Claude Code en un Mac antiguo: Catalina, Big Sur y Monterey"
+      title: "Claude Code en un Mac antiguo: funciona en Catalina con Opus 5.5"
       lang: es
       locale: es_ES
       description: "Claude Code pide macOS 13. Cómo usarlo en Catalina (probado, con Opus 5.5), Big Sur y Monterey, y por qué Mojave es más difícil. Sin actualizar macOS."
   - scope:
       path: "mac-antiguo/claude-desktop/README.en.md"
     values:
-      title: "Claude Desktop on old Macs: Catalina, Big Sur, Monterey"
+      title: "Claude Desktop on an old Mac: needs macOS 13, runs on Catalina"
       lang: en
       locale: en_US
       description: "Claude Desktop needs macOS 13 (Ventura). Run the official app on Catalina rebuilt on Electron 32, what to expect on Big Sur and Monterey, and Mojave options."
   - scope:
       path: "mac-antiguo/claude-desktop/README.md"
     values:
-      title: "Claude Desktop en Mac antiguo: Catalina, Big Sur, Monterey"
+      title: "Claude Desktop en un Mac antiguo: pide macOS 13, funciona en Catalina"
       lang: es
       locale: es_ES
       description: "Claude Desktop pide macOS 13 (Ventura). La app oficial en Catalina reconstruida sobre Electron 32, qué esperar en Big Sur y Monterey y opciones en Mojave."
   - scope:
       path: "mac-antiguo/navegadores/README.en.md"
     values:
-      title: "Last Chrome for Catalina, Mojave and old Macs (and Firefox)"
+      title: "Chrome for Catalina: last version is 128 (Mojave 116, Big Sur 138)"
       lang: en
       locale: en_US
       description: "Last Chrome for Catalina (128), Mojave and High Sierra (116), Big Sur (138) and Monterey (150), plus which Firefox still gets security patches."
   - scope:
       path: "mac-antiguo/navegadores/README.md"
     values:
-      title: "Chrome para Catalina, Mojave y Mac antiguo: última versión"
+      title: "Chrome para Catalina: la última es la 128 (Mojave 116, Big Sur 138)"
       lang: es
       locale: es_ES
       description: "Última Chrome para Catalina (128), Mojave y High Sierra (116), Big Sur (138) y Monterey (150), y qué Firefox sigue recibiendo parches de seguridad."
@@ -428,28 +431,28 @@ defaults:
   - scope:
       path: "mac-antiguo/spotify/README.en.md"
     values:
-      title: "Last Spotify for old Macs: Mojave, Catalina, Big Sur"
+      title: "Last Spotify for Mojave, Catalina, Big Sur and Monterey (2026)"
       lang: en
       locale: en_US
       description: "Last Spotify version for each old macOS: 1.2.20.1218 for High Sierra and Mojave, 1.2.37.701 for Catalina, 1.2.66.447 for Big Sur, 1.2.98.301 for Monterey."
   - scope:
       path: "mac-antiguo/spotify/README.md"
     values:
-      title: "Última Spotify para Mac antiguo: Mojave, Catalina, Big Sur"
+      title: "Última Spotify para Mojave, Catalina, Big Sur y Monterey (2026)"
       lang: es
       locale: es_ES
       description: "Última versión de Spotify para cada macOS antiguo: 1.2.20.1218 en High Sierra y Mojave, 1.2.37.701 en Catalina, 1.2.66.447 en Big Sur, 1.2.98.301 en Monterey."
   - scope:
       path: "mac-antiguo/vscode/README.en.md"
     values:
-      title: "Last VS Code for old macOS: Mojave, Catalina, Big Sur"
+      title: "Last VS Code for Catalina (1.97.2), Mojave (1.85), Big Sur (1.106)"
       lang: en
       locale: en_US
       description: "Last VS Code for High Sierra and Mojave (1.85), Catalina (1.97.2 Intel) and Big Sur (1.106): official download, blocking updates and the Claude Code extension."
   - scope:
       path: "mac-antiguo/vscode/README.md"
     values:
-      title: "Última VS Code para Mac antiguo: Mojave, Catalina, Big Sur"
+      title: "Última VS Code para Catalina (1.97.2), Mojave (1.85), Big Sur (1.106)"
       lang: es
       locale: es_ES
       description: "Última VS Code para High Sierra y Mojave (1.85), Catalina (1.97.2 Intel) y Big Sur (1.106): descarga oficial, sin actualizaciones y con Claude Code."

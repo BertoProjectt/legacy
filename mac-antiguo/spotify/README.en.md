@@ -63,6 +63,15 @@ Because the installer on its site always ships the latest version, which needs m
 **Is there an official Spotify-10.15.dmg?**
 We found none. For Catalina, the [guide with script](../../macos-catalina/spotify/README.en.md) installs Spotify's original 1.2.37.701 and checks its signature.
 
+**What Spotify works on macOS Big Sur?**
+Spotify 1.2.66.447. Version 1.2.38.720 is the first that needs macOS 11, and from 1.3 it needs macOS 13, so on Big Sur keep 1.2.66.447 and block updates.
+
+**What Spotify works on macOS Monterey?**
+Spotify 1.2.98.301, according to SpotX-Bash's list. The 1.3 versions need macOS 13 (checked with 1.3.11).
+
+**What Spotify works on Mojave or High Sierra?**
+Spotify 1.2.20.1218, according to SpotX-Bash's list. Catalina's 1.2.37.701 already asks for 10.15 (checked).
+
 **Will it keep working?**
 As long as Spotify doesn't block that version. It has cut very old versions before (May 2023). This page will say if it happens to any version in the table.
 

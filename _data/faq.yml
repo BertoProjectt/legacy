@@ -143,6 +143,12 @@ mac-antiguo/spotify/README.md:
   a: Porque el instalador de su web siempre trae la última versión, que pide macOS 13. Hay que instalar la última versión que admite tu sistema, de la tabla de arriba.
 - q: ¿Hay un Spotify-10.15.dmg oficial?
   a: No hemos encontrado ninguno. Para Catalina, la guía con script instala la 1.2.37.701 original de Spotify y comprueba su firma.
+- q: ¿Qué Spotify funciona en macOS Big Sur?
+  a: Spotify 1.2.66.447. La 1.2.38.720 es la primera que pide macOS 11, y desde la 1.3 pide macOS 13, así que en Big Sur quédate con la 1.2.66.447 y bloquea las actualizaciones.
+- q: ¿Qué Spotify funciona en macOS Monterey?
+  a: Spotify 1.2.98.301, según la lista de SpotX-Bash. Las 1.3 piden macOS 13 (comprobado con la 1.3.11).
+- q: ¿Qué Spotify funciona en Mojave o High Sierra?
+  a: Spotify 1.2.20.1218, según la lista de SpotX-Bash. La 1.2.37.701 de Catalina ya pide 10.15 (comprobado).
 - q: ¿Seguirá funcionando?
   a: Mientras Spotify no bloquee esa versión. Ha cortado versiones muy antiguas otras veces (mayo de 2023). Esta página dirá si pasa con alguna de la tabla.
 mac-antiguo/spotify/README.en.md:
@@ -154,6 +160,12 @@ mac-antiguo/spotify/README.en.md:
   a: Because the installer on its site always ships the latest version, which needs macOS 13. You need the last version your system supports, from the table above.
 - q: Is there an official Spotify-10.15.dmg?
   a: We found none. For Catalina, the guide with script installs Spotify's original 1.2.37.701 and checks its signature.
+- q: What Spotify works on macOS Big Sur?
+  a: Spotify 1.2.66.447. Version 1.2.38.720 is the first that needs macOS 11, and from 1.3 it needs macOS 13, so on Big Sur keep 1.2.66.447 and block updates.
+- q: What Spotify works on macOS Monterey?
+  a: Spotify 1.2.98.301, according to SpotX-Bash's list. The 1.3 versions need macOS 13 (checked with 1.3.11).
+- q: What Spotify works on Mojave or High Sierra?
+  a: Spotify 1.2.20.1218, according to SpotX-Bash's list. Catalina's 1.2.37.701 already asks for 10.15 (checked).
 - q: Will it keep working?
   a: As long as Spotify doesn't block that version. It has cut very old versions before (May 2023). This page will say if it happens to any version in the table.
 mac-antiguo/python-homebrew/README.md:
