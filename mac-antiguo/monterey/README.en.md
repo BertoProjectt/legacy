@@ -4,7 +4,7 @@
 
 > **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 12 Monterey**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on Monterey is labelled.
 
-**All 16 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-12-monterey).
+**All 17 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-12-monterey).
 
 | Fact sheet | |
 |---|---|
@@ -25,6 +25,7 @@
 | **GitHub Desktop** | **3.6.7** ([see](../github/README.en.md)) |
 | **GitHub CLI (`gh`)** | 2.100.0 (`minos 12.0`) |
 | **[Codex CLI](../codex/README.en.md)** (OpenAI) | ❔ Untested, should work (binary asks for 10.12) |
+| **[LibreOffice](../libreoffice/README.en.md)** | Current (26.8) |
 | **[Electron](../electron/README.en.md)** (for your own apps) | 43 (Electron 44 and later need macOS 13) |
 | **[Node.js](../node/README.en.md)** (official binaries) | 22 |
 | **[DisplayLink](../displaylink/README.en.md)** (USB monitors) | **Manager 1.9.0 (12.0–12.2) · 1.11.0 (12.3+)** |

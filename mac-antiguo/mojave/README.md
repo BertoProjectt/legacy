@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop** que funciona en **macOS 10.14 Mojave**, sin actualizar el sistema. Sale de las notas oficiales de cada fabricante ([fuentes](..#fuentes)); lo que no está probado en Mojave se dice.
 
-**Las 16 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1014-mojave).
+**Las 17 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1014-mojave).
 
 | Ficha | |
 |---|---|
@@ -25,6 +25,7 @@
 | **GitHub Desktop** | **3.3.13** ([ver](../github)) |
 | **GitHub CLI (`gh`)** | ❔ Sin probar (Go 1.21 y posteriores piden 10.15 oficialmente) |
 | **[Codex CLI](../codex)** (OpenAI) | ❔ Sin probar, debería funcionar con Node 16 |
+| **[LibreOffice](../libreoffice)** | **7.5.9** (la 7.6 pide 10.15) |
 | **[Electron](../electron)** (para apps propias) | 26 (desde Electron 27 pide 10.15) |
 | **[Node.js](../node)** (binarios oficiales) | 16 |
 | **[DisplayLink](../displaylink)** (monitores USB) | **5.2.6 (o 5.2.5)** |

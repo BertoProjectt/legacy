@@ -107,7 +107,7 @@ busca la última versión que funcione, comprueba su firma, bloquea las actualiz
 ## Estructura del repositorio
 
 ```
-mac-antiguo/               # qué funciona en cada macOS antiguo (10.11 a 12): ia/ claude/ claude-code/ claude-desktop/ navegadores/ vscode/ spotify/ github/ python-homebrew/ sierra/ node/ codex/ ffmpeg/ displaylink/ electron/ xcode/ que-funciona/
+mac-antiguo/               # qué funciona en cada macOS antiguo (10.11 a 12): ia/ claude/ claude-code/ claude-desktop/ navegadores/ vscode/ spotify/ github/ python-homebrew/ sierra/ node/ codex/ ffmpeg/ displaylink/ electron/ xcode/ libreoffice/ que-funciona/
 macos-catalina/            # una carpeta por app: README.md (ES) + README.en.md (EN) + scripts
   claude-code/  claude-desktop/  vscode/  github/  spotify/  ffmpeg/  codex/  subtitulos-vosk/
   uv-python-graphify/  control-desde-movil/  tapa-cerrada/  skills-claude-code/  displaylink/

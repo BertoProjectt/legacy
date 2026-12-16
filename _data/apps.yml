@@ -217,6 +217,18 @@ apps:
       catalina: {s: ok, t: "Manager 1.4.0"}
       big-sur: {s: doc, t: "Manager 1.9.0"}
       monterey: {s: doc, es: "1.9.0 (12.0–12.2) · 1.11.0 (desde 12.3)", en: "1.9.0 (12.0–12.2) · 1.11.0 (12.3 and later)"}
+  - id: libreoffice
+    es: LibreOffice
+    en: LibreOffice
+    ref: libreoffice
+    v:
+      el-capitan: {s: doc, t: "7.2.7"}
+      sierra: {s: doc, t: "7.3.7"}
+      high-sierra: {s: doc, t: "7.4.7"}
+      mojave: {s: doc, t: "7.5.9"}
+      catalina: {s: ok, t: "25.8.7"}
+      big-sur: {s: doc, es: "Actual (26.8)", en: "Current (26.8)"}
+      monterey: {s: doc, es: "Actual (26.8)", en: "Current (26.8)"}
   - id: xcode
     es: Xcode y Command Line Tools
     en: Xcode and Command Line Tools

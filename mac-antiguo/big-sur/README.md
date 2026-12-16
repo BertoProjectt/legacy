@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop** que funciona en **macOS 11 Big Sur**, sin actualizar el sistema. Sale de las notas oficiales de cada fabricante ([fuentes](..#fuentes)); lo que no está probado en Big Sur se dice.
 
-**Las 16 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-11-big-sur).
+**Las 17 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-11-big-sur).
 
 | Ficha | |
 |---|---|
@@ -25,6 +25,7 @@
 | **GitHub Desktop** | **3.5.2** ([ver](../github)) |
 | **GitHub CLI (`gh`)** | 2.82.x (`minos 11.0`) |
 | **[Codex CLI](../codex)** (OpenAI) | ❔ Sin probar, debería funcionar (el binario pide 10.12) |
+| **[LibreOffice](../libreoffice)** | La actual (26.8; desde la 26.2 pide macOS 11) |
 | **[Electron](../electron)** (para apps propias) | 37 (desde Electron 38 pide macOS 12) |
 | **[Node.js](../node)** (binarios oficiales) | 22 |
 | **[DisplayLink](../displaylink)** (monitores USB) | **Manager 1.9.0** |

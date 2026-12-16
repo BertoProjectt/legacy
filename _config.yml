@@ -456,6 +456,20 @@ defaults:
       locale: es_ES
       description: "Elige tu macOS (de El Capitan a Monterey) y mira la última Chrome, Firefox, Spotify, VS Code, Node, Xcode, Claude y más que funciona. Catalina probado."
   - scope:
+      path: "mac-antiguo/libreoffice/README.en.md"
+    values:
+      title: "Last LibreOffice for old Macs: Catalina, Mojave, High Sierra"
+      lang: en
+      locale: en_US
+      description: "The last LibreOffice for each macOS: 7.2.7 El Capitan, 7.3.7 Sierra, 7.4.7 High Sierra, 7.5.9 Mojave, 25.8.7 Catalina (tested). 26.2+ needs macOS 11."
+  - scope:
+      path: "mac-antiguo/libreoffice/README.md"
+    values:
+      title: "Última LibreOffice para Mac antiguo: Catalina, Mojave, High Sierra"
+      lang: es
+      locale: es_ES
+      description: "La última LibreOffice para cada macOS: 7.2.7 El Capitan, 7.3.7 Sierra, 7.4.7 High Sierra, 7.5.9 Mojave, 25.8.7 Catalina (probada). La 26.2 pide macOS 11."
+  - scope:
       path: "mac-antiguo/node/README.en.md"
     values:
       title: "Last Node.js for old Macs: Catalina, Mojave, Big Sur"

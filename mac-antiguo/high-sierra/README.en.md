@@ -4,7 +4,7 @@
 
 > **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 10.13 High Sierra**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on High Sierra is labelled.
 
-**All 16 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1013-high-sierra).
+**All 17 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1013-high-sierra).
 
 | Fact sheet | |
 |---|---|
@@ -25,6 +25,7 @@
 | **GitHub Desktop** | **3.3.13** ([see](../github/README.en.md)) |
 | **GitHub CLI (`gh`)** | ❔ Untested (Go 1.21 and later officially need 10.15) |
 | **[Codex CLI](../codex/README.en.md)** (OpenAI) | ❔ Untested, should work with Node 16 |
+| **[LibreOffice](../libreoffice/README.en.md)** | **7.4.7** (7.5 needs 10.14) |
 | **[Electron](../electron/README.en.md)** (for your own apps) | 26 (Electron 27 and later need 10.15) |
 | **[Node.js](../node/README.en.md)** (official binaries) | 16 |
 | **[DisplayLink](../displaylink/README.en.md)** (USB monitors) | **4.3.1** |

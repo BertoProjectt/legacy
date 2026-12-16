@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](README.en.md)
 
-> **Estado: 📚 referencia (✅ probado en Catalina).** Elige tu sistema y verás, en una sola lista, la **última versión de Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex y más** que funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, sin actualizar macOS. Cada app enlaza a su página con descargas y fuentes oficiales.
+> **Estado: 📚 referencia (✅ probado en Catalina).** Elige tu sistema y verás, en una sola lista, la **última versión de Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice y más** que funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, sin actualizar macOS. Cada app enlaza a su página con descargas y fuentes oficiales.
 
 | Ficha | |
 |---|---|
@@ -41,6 +41,7 @@
 | [Python y Homebrew](../python-homebrew/) | Python 3.12 de python.org · sin Homebrew | ❔ Sin probar |
 | [ffmpeg](../ffmpeg/) | **Con MacPorts** | 📚 Según el fabricante |
 | [DisplayLink (monitores USB)](../displaylink/) | **4.3.1** | 📚 Según el fabricante |
+| [LibreOffice](../libreoffice/) | **7.2.7** | 📚 Según el fabricante |
 | [Xcode y Command Line Tools](../xcode/) | Sin datos | — Sin datos |
 | [Electron (para tus apps)](../electron/) | **19** | 📚 Según el fabricante |
 
@@ -64,6 +65,7 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [Python y Homebrew](../python-homebrew/) | Python con uv · sin Homebrew | ❔ Sin probar |
 | [ffmpeg](../ffmpeg/) | **Con MacPorts** | 📚 Según el fabricante |
 | [DisplayLink (monitores USB)](../displaylink/) | **4.3.1** | 📚 Según el fabricante |
+| [LibreOffice](../libreoffice/) | **7.3.7** | 📚 Según el fabricante |
 | [Xcode y Command Line Tools](../xcode/) | Sin datos | — Sin datos |
 | [Electron (para tus apps)](../electron/) | **19** | 📚 Según el fabricante |
 
@@ -87,6 +89,7 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [Python y Homebrew](../python-homebrew/) | Python con uv · sin Homebrew | ❔ Sin probar |
 | [ffmpeg](../ffmpeg/) | **Con MacPorts** | 📚 Según el fabricante |
 | [DisplayLink (monitores USB)](../displaylink/) | **4.3.1** | 📚 Según el fabricante |
+| [LibreOffice](../libreoffice/) | **7.4.7** | 📚 Según el fabricante |
 | [Xcode y Command Line Tools](../xcode/) | **10.1** | 📚 Según el fabricante |
 | [Electron (para tus apps)](../electron/) | **26** | 📚 Según el fabricante |
 
@@ -110,6 +113,7 @@ Más detalle de este sistema: [macOS 10.13 High Sierra](../high-sierra/).
 | [Python y Homebrew](../python-homebrew/) | Python con uv · sin Homebrew | ❔ Sin probar |
 | [ffmpeg](../ffmpeg/) | **Con MacPorts** | 📚 Según el fabricante |
 | [DisplayLink (monitores USB)](../displaylink/) | **5.2.6** | 📚 Según el fabricante |
+| [LibreOffice](../libreoffice/) | **7.5.9** | 📚 Según el fabricante |
 | [Xcode y Command Line Tools](../xcode/) | **11.3.1** | 📚 Según el fabricante |
 | [Electron (para tus apps)](../electron/) | **26** | 📚 Según el fabricante |
 
@@ -133,6 +137,7 @@ Más detalle de este sistema: [macOS 10.14 Mojave](../mojave/).
 | [Python y Homebrew](../python-homebrew/) | **uv + Python 3.12 · MacPorts** | ✅ Probado |
 | [ffmpeg](../../macos-catalina/ffmpeg/) | **Con MacPorts** | ✅ Probado |
 | [DisplayLink (monitores USB)](../../macos-catalina/displaylink/) | **Manager 1.4.0** | ✅ Probado |
+| [LibreOffice](../libreoffice/) | **25.8.7** | ✅ Probado |
 | [Xcode y Command Line Tools](../xcode/) | **12.4 (Command Line Tools probadas)** | ✅ Probado |
 | [Electron (para tus apps)](../electron/) | **32 (32.3.3 probado)** | ✅ Probado |
 
@@ -156,6 +161,7 @@ Todas las guías paso a paso de Catalina: [macOS Catalina](../../macos-catalina/
 | [Python y Homebrew](../python-homebrew/) | **uv · Homebrew nivel 3** | 📚 Según el fabricante |
 | [ffmpeg](../ffmpeg/) | **Con MacPorts** | 📚 Según el fabricante |
 | [DisplayLink (monitores USB)](../displaylink/) | **Manager 1.9.0** | 📚 Según el fabricante |
+| [LibreOffice](../libreoffice/) | **Actual (26.8)** | 📚 Según el fabricante |
 | [Xcode y Command Line Tools](../xcode/) | **13.2.1** | 📚 Según el fabricante |
 | [Electron (para tus apps)](../electron/) | **37** | 📚 Según el fabricante |
 
@@ -179,6 +185,7 @@ Más detalle de este sistema: [macOS 11 Big Sur](../big-sur/).
 | [Python y Homebrew](../python-homebrew/) | **uv · Homebrew nivel 3** | 📚 Según el fabricante |
 | [ffmpeg](../ffmpeg/) | **Con MacPorts** | 📚 Según el fabricante |
 | [DisplayLink (monitores USB)](../displaylink/) | **1.9.0 (12.0–12.2) · 1.11.0 (desde 12.3)** | 📚 Según el fabricante |
+| [LibreOffice](../libreoffice/) | **Actual (26.8)** | 📚 Según el fabricante |
 | [Xcode y Command Line Tools](../xcode/) | **14.2** | 📚 Según el fabricante |
 | [Electron (para tus apps)](../electron/) | **43** | 📚 Según el fabricante |
 

@@ -2,7 +2,7 @@
 
 🇪🇸 [Versión en español](README.md)
 
-> **Status: 📚 reference (✅ tested on Catalina).** Pick your system and see, in one list, the **last version of Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex and more** that runs on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, without upgrading macOS. Each app links to its page with downloads and official sources.
+> **Status: 📚 reference (✅ tested on Catalina).** Pick your system and see, in one list, the **last version of Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice and more** that runs on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, without upgrading macOS. Each app links to its page with downloads and official sources.
 
 | Fact sheet | |
 |---|---|
@@ -41,6 +41,7 @@ Not sure which one you have? Apple menu → **About This Mac**, or in Terminal: 
 | [Python and Homebrew](../python-homebrew/README.en.md) | Python 3.12 from python.org · no Homebrew | ❔ Untested |
 | [ffmpeg](../ffmpeg/README.en.md) | **With MacPorts** | 📚 Per the vendor |
 | [DisplayLink (USB monitors)](../displaylink/README.en.md) | **4.3.1** | 📚 Per the vendor |
+| [LibreOffice](../libreoffice/README.en.md) | **7.2.7** | 📚 Per the vendor |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | No data | — No data |
 | [Electron (for your apps)](../electron/README.en.md) | **19** | 📚 Per the vendor |
 
@@ -64,6 +65,7 @@ More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 | [Python and Homebrew](../python-homebrew/README.en.md) | Python with uv · no Homebrew | ❔ Untested |
 | [ffmpeg](../ffmpeg/README.en.md) | **With MacPorts** | 📚 Per the vendor |
 | [DisplayLink (USB monitors)](../displaylink/README.en.md) | **4.3.1** | 📚 Per the vendor |
+| [LibreOffice](../libreoffice/README.en.md) | **7.3.7** | 📚 Per the vendor |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | No data | — No data |
 | [Electron (for your apps)](../electron/README.en.md) | **19** | 📚 Per the vendor |
 
@@ -87,6 +89,7 @@ More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 | [Python and Homebrew](../python-homebrew/README.en.md) | Python with uv · no Homebrew | ❔ Untested |
 | [ffmpeg](../ffmpeg/README.en.md) | **With MacPorts** | 📚 Per the vendor |
 | [DisplayLink (USB monitors)](../displaylink/README.en.md) | **4.3.1** | 📚 Per the vendor |
+| [LibreOffice](../libreoffice/README.en.md) | **7.4.7** | 📚 Per the vendor |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | **10.1** | 📚 Per the vendor |
 | [Electron (for your apps)](../electron/README.en.md) | **26** | 📚 Per the vendor |
 
@@ -110,6 +113,7 @@ More on this system: [macOS 10.13 High Sierra](../high-sierra/README.en.md).
 | [Python and Homebrew](../python-homebrew/README.en.md) | Python with uv · no Homebrew | ❔ Untested |
 | [ffmpeg](../ffmpeg/README.en.md) | **With MacPorts** | 📚 Per the vendor |
 | [DisplayLink (USB monitors)](../displaylink/README.en.md) | **5.2.6** | 📚 Per the vendor |
+| [LibreOffice](../libreoffice/README.en.md) | **7.5.9** | 📚 Per the vendor |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | **11.3.1** | 📚 Per the vendor |
 | [Electron (for your apps)](../electron/README.en.md) | **26** | 📚 Per the vendor |
 
@@ -133,6 +137,7 @@ More on this system: [macOS 10.14 Mojave](../mojave/README.en.md).
 | [Python and Homebrew](../python-homebrew/README.en.md) | **uv + Python 3.12 · MacPorts** | ✅ Tested |
 | [ffmpeg](../../macos-catalina/ffmpeg/README.en.md) | **With MacPorts** | ✅ Tested |
 | [DisplayLink (USB monitors)](../../macos-catalina/displaylink/README.en.md) | **Manager 1.4.0** | ✅ Tested |
+| [LibreOffice](../libreoffice/README.en.md) | **25.8.7** | ✅ Tested |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | **12.4 (Command Line Tools tested)** | ✅ Tested |
 | [Electron (for your apps)](../electron/README.en.md) | **32 (32.3.3 tested)** | ✅ Tested |
 
@@ -156,6 +161,7 @@ Every step-by-step Catalina guide: [macOS Catalina](../../macos-catalina/README.
 | [Python and Homebrew](../python-homebrew/README.en.md) | **uv · Homebrew tier 3** | 📚 Per the vendor |
 | [ffmpeg](../ffmpeg/README.en.md) | **With MacPorts** | 📚 Per the vendor |
 | [DisplayLink (USB monitors)](../displaylink/README.en.md) | **Manager 1.9.0** | 📚 Per the vendor |
+| [LibreOffice](../libreoffice/README.en.md) | **Current (26.8)** | 📚 Per the vendor |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | **13.2.1** | 📚 Per the vendor |
 | [Electron (for your apps)](../electron/README.en.md) | **37** | 📚 Per the vendor |
 
@@ -179,6 +185,7 @@ More on this system: [macOS 11 Big Sur](../big-sur/README.en.md).
 | [Python and Homebrew](../python-homebrew/README.en.md) | **uv · Homebrew tier 3** | 📚 Per the vendor |
 | [ffmpeg](../ffmpeg/README.en.md) | **With MacPorts** | 📚 Per the vendor |
 | [DisplayLink (USB monitors)](../displaylink/README.en.md) | **1.9.0 (12.0–12.2) · 1.11.0 (12.3 and later)** | 📚 Per the vendor |
+| [LibreOffice](../libreoffice/README.en.md) | **Current (26.8)** | 📚 Per the vendor |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | **14.2** | 📚 Per the vendor |
 | [Electron (for your apps)](../electron/README.en.md) | **43** | 📚 Per the vendor |
 

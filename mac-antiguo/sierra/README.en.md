@@ -4,7 +4,7 @@
 
 > **Status: 📚 reference.** The last version of **Chrome, Firefox, Spotify, VS Code, GitHub Desktop and Claude** that runs on **macOS 10.12 Sierra** and **OS X 10.11 El Capitan**, the systems of many 2008–2010 Macs, without upgrading. It comes from each vendor's official notes and source code ([sources](#sources)); nothing here is tested on Sierra or El Capitan, and it says so.
 
-**All 16 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1012-sierra).
+**All 17 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1012-sierra).
 
 | Fact sheet | |
 |---|---|
@@ -24,6 +24,7 @@
 | **[DisplayLink](../displaylink/README.en.md)** (USB monitors) | **4.3.1** | **4.3.1** |
 | **[Claude](../claude/README.en.md)** | ❔ claude.ai in Firefox 115 ESR: untested on Sierra | ❔ Firefox 78 is from 2020; untested |
 | **Claude Code / Claude Desktop** | ❌ Too far: they need Node 18 / Electron 32, which need 10.15 | ❌ |
+| **[LibreOffice](../libreoffice/README.en.md)** | **7.3.7** (7.4 needs 10.13) | **7.2.7** (7.3 needs 10.12) |
 | **[Electron](../electron/README.en.md)** (for your own apps) | 19 (Electron 20 and later need 10.13) | 19 |
 
 **In short:** on Sierra, use **Firefox 115 ESR**, which still gets security patches. On El Capitan the newest browser is Firefox 78.15 ESR, with no patches since October 2021: use it for everyday browsing and avoid banking or entering passwords on it.

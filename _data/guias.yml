@@ -70,3 +70,8 @@
   en: Last Xcode for each macOS
   es_txt: Y las Command Line Tools que piden Homebrew y MacPorts.
   en_txt: And the Command Line Tools Homebrew and MacPorts need.
+- dir: mac-antiguo/libreoffice
+  es: Última LibreOffice
+  en: Last LibreOffice
+  es_txt: La de cada macOS; 25.8.7 probada en Catalina.
+  en_txt: The one for each macOS; 25.8.7 tested on Catalina.

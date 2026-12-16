@@ -582,6 +582,28 @@ mac-antiguo/que-funciona/README.en.md:
   a: 'Because almost every modern app runs on Chromium or Electron, and each new version drops the oldest macOS releases. The previous version still works: this page tells you the last one for your system.'
 - q: Do I have to upgrade macOS to use these apps?
   a: No. Everything on this page is about staying on the macOS you have. When an app has no reasonable fix on your system, we mark it ❌.
+mac-antiguo/libreoffice/README.md:
+- q: ¿Cuál es la última versión de LibreOffice para Catalina?
+  a: La 25.8.7 (25.8.7.3). Desde la 26.2, LibreOffice pide macOS 11 Big Sur. La probamos en un MacBook Pro de 2013 con macOS 10.15.7.
+- q: ¿Cuál es la última LibreOffice para Mojave o High Sierra?
+  a: La 7.5.9 en Mojave y la 7.4.7 en High Sierra, según el código fuente de LibreOffice. No las hemos probado en esos sistemas.
+- q: ¿Y para El Capitan o Sierra?
+  a: La 7.2.7 en El Capitan y la 7.3.7 en Sierra. Las dos están en el archivo oficial de The Document Foundation.
+- q: ¿Dónde descargo una versión antigua de LibreOffice de forma segura?
+  a: 'Del archivo oficial, downloadarchive.documentfoundation.org/libreoffice/old/. Comprueba la firma con codesign: debe ser de The Document Foundation (7P5S3ZLCN7).'
+- q: ¿Es seguro usar una LibreOffice antigua?
+  a: Para tus propios documentos, sí. Las versiones antiguas no reciben parches de seguridad, así que ten cuidado con documentos que te mande gente desconocida.
+mac-antiguo/libreoffice/README.en.md:
+- q: What is the last LibreOffice version for Catalina?
+  a: 25.8.7 (25.8.7.3). From 26.2 on, LibreOffice needs macOS 11 Big Sur. We tested it on a 2013 MacBook Pro with macOS 10.15.7.
+- q: What is the last LibreOffice for Mojave or High Sierra?
+  a: 7.5.9 on Mojave and 7.4.7 on High Sierra, according to LibreOffice's source code. We haven't tested them on those systems.
+- q: And for El Capitan or Sierra?
+  a: 7.2.7 on El Capitan and 7.3.7 on Sierra. Both are on The Document Foundation's official archive.
+- q: Where can I safely download an old LibreOffice version?
+  a: 'From the official archive, downloadarchive.documentfoundation.org/libreoffice/old/. Check the signature with codesign: it must be The Document Foundation''s (7P5S3ZLCN7).'
+- q: Is it safe to use an old LibreOffice?
+  a: For your own documents, yes. Old versions get no security patches, so be careful with documents from people you don't know.
 macos-catalina/claude-code/README.md:
 - q: ¿Funciona Claude Code en macOS Catalina?
   a: Sí. La versión oficial pide macOS 13, pero en macOS 10.15.7 Catalina el binario nativo oficial (probado con la 2.1.337, diciembre de 2026) funciona enlazado a tres dylibs puente que actualizar-claude-code.sh compila en tu propio Mac, y responde con Claude Opus 5.5. Sin actualizar macOS y sin tocar SIP.
