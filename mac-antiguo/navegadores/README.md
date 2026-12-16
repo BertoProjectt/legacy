@@ -23,6 +23,8 @@
 | **12 Monterey** | 150 | Actual | **Firefox actual** (o Chrome 150 mientras sirva) |
 | 13 Ventura o superior | Actual | Actual | La que prefieras |
 
+**¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
+
 **En resumen: en un Mac antiguo, Firefox.** Mozilla sigue sacando Firefox para macOS 10.15 o superior, y para 10.12–10.14 mantiene **Firefox 115 ESR** con parches de seguridad **hasta marzo de 2027**. Chrome, en cambio, se queda congelado en la última versión que admitía tu macOS y deja de recibir parches.
 
 ## Google Chrome

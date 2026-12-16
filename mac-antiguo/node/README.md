@@ -22,6 +22,8 @@
 | macOS 12 Monterey | **Node 22 / 23** (piden 11.0) | Según las notas oficiales |
 | macOS 13.5 o posterior | La actual (24 en adelante piden 13.5) | — |
 
+**¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
+
 **En resumen:** en Catalina, instala **Node 22** (LTS): es el que usamos para [Claude Code](../../macos-catalina/claude-code) y [Codex CLI](../../macos-catalina/codex). En Big Sur y Monterey, Node 22 también es la rama correcta. Node 24 y posteriores piden macOS 13.5.
 
 ## Cómo instalar una rama concreta de Node

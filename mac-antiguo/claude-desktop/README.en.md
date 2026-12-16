@@ -31,6 +31,8 @@ The last Electron that runs on each system is in [Electron for each macOS](../el
 | **10.15 Catalina** | The [Catalina guide](../../macos-catalina/claude-desktop/README.en.md) | ✅ Tested |
 | **10.14 Mojave / 10.13 High Sierra** | Electron 32 won't start (Electron 27 and later need 10.15). It would have to be ported to Electron 26 (Chrome 116, Node 18), a much bigger code gap. Use [claude.ai](https://claude.ai) in Firefox 115 ESR | ❌ No port |
 
+**What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
+
 ### Install the port (tested on Catalina; untested on Big Sur and Monterey)
 
 You need Xcode Command Line Tools (`xcode-select --install`), Node.js 18 or later and about 3 GB free.

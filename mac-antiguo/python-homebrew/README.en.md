@@ -21,6 +21,8 @@
 | 11 Big Sur / 12 Monterey (Intel) | ⚠️ Tier 3: may work, almost no prebuilt packages | `uv`, or the python.org installer | MacPorts, or Homebrew building from source |
 | macOS 13 or later (Intel) | ⚠️ Tier 3, and Homebrew will drop Intel from September 2027 | Anything | Anything |
 
+**What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
+
 "Tier 3" is what Homebrew calls the systems it doesn't test: in its own words it *"may work, but with a poor and unstable experience"*, and it hardly publishes prebuilt packages (bottles) for them, so many build on your Mac (slow, and sometimes fails). Catalina and older don't even get that: issues from them aren't accepted.
 
 ## Modern Python: uv (recommended)

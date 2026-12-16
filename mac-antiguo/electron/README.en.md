@@ -22,6 +22,8 @@
 | macOS 12 Monterey | **Electron 43** | Electron 44 needs macOS 13 |
 | macOS 13 Ventura or later | Current | — |
 
+**What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
+
 Each time Chromium drops a system, Electron drops it in its next major version. Older versions keep running on that system.
 
 ## What it means for your apps

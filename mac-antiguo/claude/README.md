@@ -20,6 +20,8 @@
 | **10.15 Catalina** | ✅ Firefox actual | ✅ [Port a Electron 32](../../macos-catalina/claude-desktop) | ✅ [Binario oficial actual + dylibs puente](../../macos-catalina/claude-code), con Opus 5.5 |
 | 10.14 Mojave / 10.13 High Sierra | ✅ Firefox 115 ESR | ❌ No hay port | ❔ Difícil (falta Node 18) |
 
+**¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
+
 ## ¿Qué forma elegir?
 
 | | claude.ai en el navegador | Claude Desktop (port) | Claude Code |

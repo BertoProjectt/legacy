@@ -22,6 +22,8 @@
 | macOS 12 Monterey | **Electron 43** | Electron 44 pide macOS 13 |
 | macOS 13 Ventura o posterior | La actual | — |
 
+**¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
+
 Cada vez que Chromium deja un sistema, Electron lo deja en su siguiente versión grande. Las versiones anteriores siguen funcionando en ese sistema.
 
 ## Qué significa para tus apps

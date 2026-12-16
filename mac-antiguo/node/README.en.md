@@ -22,6 +22,8 @@
 | macOS 12 Monterey | **Node 22 / 23** (need 11.0) | From the official notes |
 | macOS 13.5 or later | Current (24 and later need 13.5) | — |
 
+**What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
+
 **In short:** on Catalina, install **Node 22** (LTS): it's what we use for [Claude Code](../../macos-catalina/claude-code/README.en.md) and [Codex CLI](../../macos-catalina/codex/README.en.md). On Big Sur and Monterey, Node 22 is also the right line. Node 24 and later ask for macOS 13.5.
 
 ## How to install a specific Node line

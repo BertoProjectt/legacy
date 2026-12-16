@@ -22,6 +22,8 @@
 | macOS 12 Monterey | **1.2.98.301** | Per SpotX-Bash |
 | macOS 13 or later | Current (1.3.x) | 1.3.11 needs macOS 13.0 (checked) |
 
+**What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
+
 ## Why the Spotify installer fails on an old Mac
 
 - The official installer (`download.scdn.co/Spotify.dmg`) **always ships the current version**, which in December 2026 needs **macOS 13**. On an older Mac it says *"Unsupported Platform"* or the app won't open.

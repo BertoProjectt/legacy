@@ -31,6 +31,8 @@ El último Electron que arranca en cada sistema está en [Electron para cada mac
 | **10.15 Catalina** | La [guía de Catalina](../../macos-catalina/claude-desktop) | ✅ Probado |
 | **10.14 Mojave / 10.13 High Sierra** | Electron 32 no arranca (Electron 27 en adelante pide 10.15). Habría que portarla a Electron 26 (Chrome 116, Node 18), con un salto de código mucho mayor. Usa [claude.ai](https://claude.ai) en Firefox 115 ESR | ❌ No hay port |
 
+**¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
+
 ### Instalar el port (Catalina probado; Big Sur y Monterey sin probar)
 
 Necesitas las Command Line Tools de Xcode (`xcode-select --install`), Node.js 18 o superior y unos 3 GB libres.

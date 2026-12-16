@@ -22,6 +22,8 @@
 | macOS 11 Big Sur / 12 Monterey | ❔ Sin probar, debería funcionar | Nada del paquete pide más de 10.12, salvo la voz |
 | Cualquier macOS anterior a 14 | ❌ Modo voz | Los archivos de voz (`codex-voice-host`, GStreamer) piden macOS 14.0 |
 
+**¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
+
 **En resumen:** en Catalina, Big Sur y Monterey, instálalo con npm como siempre. En High Sierra y Mojave, instala antes Node 16 ([Node para cada macOS](../node)).
 
 ## Instalar

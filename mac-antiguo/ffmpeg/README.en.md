@@ -23,6 +23,8 @@
 | macOS 11 Big Sur | ⚠️ Tier 3 (few ready-made packages) | ✅ Builds | `MacPorts-2.12.7-11-BigSur.pkg` |
 | macOS 12 Monterey | ⚠️ Tier 3 | ✅ Builds | `MacPorts-2.12.7-12-Monterey.pkg` |
 
+**What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
+
 **In short:** on any old Mac, install MacPorts for your macOS and run `sudo port install ffmpeg`. Don't fight Homebrew on these systems ([why](../python-homebrew/README.en.md)).
 
 ## Install ffmpeg without Homebrew

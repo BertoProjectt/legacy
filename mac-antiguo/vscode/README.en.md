@@ -21,6 +21,8 @@
 | **11 Big Sur** | **1.106** | [VS Code FAQ](https://code.visualstudio.com/docs/supporting/faq) |
 | **12 Monterey** | Current (needs macOS 12.0) | Checked: 1.146 asks for "macOS 12.0 or later" |
 
+**What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
+
 If you install a newer one, opening it shows:
 
 ```

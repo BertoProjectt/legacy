@@ -22,6 +22,8 @@
 | **Terminal tool** | Codex CLI: no data for 10.15 | Gemini CLI: needs macOS 15 and Node 20; untested | ✅ [Claude Code on Catalina](../../macos-catalina/claude-code/README.en.md), with Opus 5.5 |
 | **Inside VS Code on Catalina** | Untested | Untested | ✅ [VS Code 1.97.2 + extension 1.0.31](../../macos-catalina/vscode/README.en.md) |
 
+**What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
+
 ✅ tested or confirmed · ❔ untested · ❌ doesn't work
 
 ## Which one on an old Mac?

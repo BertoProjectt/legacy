@@ -35,6 +35,8 @@ On Big Sur and Monterey expect a similar `dyld: Symbol not found`, possibly with
 | **10.15 Catalina** | The [Catalina guide](../../macos-catalina/claude-code/README.en.md): 2.1.112, then let it update itself to the current native build with bridge dylibs | ✅ Tested with 2.1.337 and Opus 5.5 |
 | **10.14 Mojave / 10.13 High Sierra** | 2.1.112 needs Node.js 18, and official Node 18 binaries need macOS 10.15. You'd have to build Node 18 for your system (e.g. with MacPorts), and the native build would be missing more symbols | ❔ Untested, hard |
 
+**What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
+
 ### Big Sur and Monterey (untested)
 
 They already have **more** of what Catalina lacks, so the same path should work with less effort:

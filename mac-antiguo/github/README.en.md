@@ -23,6 +23,8 @@
 | macOS 12 Monterey | **3.6.7** | 42 | **2.100.0** (`minos 12.0`) | From the source code: from 3.6.7 the app stops updating below macOS 13 |
 | macOS 13 or later | Current (4.x) | 44 | Current | GitHub Desktop 4.0.0 needs macOS 13 |
 
+**What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
+
 **In short:** on a Mac older than macOS 13 you can still use GitHub Desktop, as long as you download the last version for your system instead of the one the website offers.
 
 ## Why the GitHub Desktop download fails on an old Mac

@@ -21,6 +21,8 @@
 | macOS 11 Big Sur | **Xcode 13.2.1** | macOS 11.3 | Xcode 13.3 needs macOS 12 |
 | macOS 12 Monterey | **Xcode 14.2** | macOS 12.5 | Xcode 14.3 needs macOS 13 |
 
+**What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
+
 Mind your exact system version: Xcode 12.4 needs **10.15.4**, so on 10.15.0–10.15.3 you need an older one.
 
 ## What Catalina gets with Command Line Tools 12.4

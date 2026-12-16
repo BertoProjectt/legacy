@@ -20,6 +20,8 @@
 | **10.15 Catalina** | ✅ Current Firefox | ✅ [Electron 32 port](../../macos-catalina/claude-desktop/README.en.md) | ✅ [Current official binary + bridge dylibs](../../macos-catalina/claude-code/README.en.md), with Opus 5.5 |
 | 10.14 Mojave / 10.13 High Sierra | ✅ Firefox 115 ESR | ❌ No port | ❔ Hard (no Node 18) |
 
+**What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
+
 ## Which one should I use?
 
 | | claude.ai in a browser | Claude Desktop (port) | Claude Code |

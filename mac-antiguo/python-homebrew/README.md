@@ -21,6 +21,8 @@
 | 11 Big Sur / 12 Monterey (Intel) | ⚠️ Nivel 3: puede funcionar, casi sin paquetes ya compilados | `uv`, o el instalador de python.org | MacPorts, o Homebrew compilando desde el código |
 | macOS 13 o posterior (Intel) | ⚠️ Nivel 3, y Homebrew dejará los Intel a partir de septiembre de 2027 | Cualquiera | Cualquiera |
 
+**¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
+
 "Nivel 3" es como Homebrew llama a los sistemas que no prueba: según su documentación, *"puede funcionar, pero con una experiencia pobre e inestable"*, y casi no publica paquetes ya compilados para ellos, así que muchos se compilan en tu Mac (lento y a veces falla). En Catalina y anteriores ni eso: no admite incidencias.
 
 ## Python moderno: uv (recomendado)

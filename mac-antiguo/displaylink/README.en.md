@@ -26,6 +26,8 @@
 | 12.3–13.4 | **DisplayLink Manager 1.11.0** | 12.3 and later | ❔ Not tested |
 | 13.5 Ventura, 14 Sonoma, 15 Sequoia and 26 Tahoe | **DisplayLink Manager 14.2.0** | 12.3 and later | ❔ Not tested. Its notes say 13, 14, 15 and 26 |
 
+**What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
+
 **In short:** on Catalina, install **DisplayLink Manager 1.4.0**. It's the one we use. On 10.11 to 10.13 the right one is **4.3.1**, and on Mojave **5.2.6**. The current installer on DisplayLink's site needs macOS 12.3, so an old Mac needs the one for its system.
 
 ## The official files and their checksums
