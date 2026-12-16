@@ -99,6 +99,12 @@ mac-antiguo/codex/README.en.md:
 mac-antiguo/codex/README.md:
   cambiada: '2026-12-16'
   creada: '2026-12-16'
+mac-antiguo/ffmpeg/README.en.md:
+  cambiada: '2026-12-16'
+  creada: '2026-12-16'
+mac-antiguo/ffmpeg/README.md:
+  cambiada: '2026-12-16'
+  creada: '2026-12-16'
 mac-antiguo/github/README.en.md:
   cambiada: '2026-12-16'
   creada: '2026-12-16'
@@ -208,10 +214,10 @@ macos-catalina/echo-dot-alexa/README.md:
   cambiada: '2026-12-08'
   creada: '2026-12-08'
 macos-catalina/ffmpeg/README.en.md:
-  cambiada: '2026-12-08'
+  cambiada: '2026-12-16'
   creada: '2026-12-08'
 macos-catalina/ffmpeg/README.md:
-  cambiada: '2026-12-08'
+  cambiada: '2026-12-16'
   creada: '2026-12-08'
 macos-catalina/gather/README.en.md:
   cambiada: '2026-12-08'
