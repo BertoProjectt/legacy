@@ -145,6 +145,10 @@ const computerUse = {
     },
     findWindowDisplays: (ids) => (ids && ids.length ? run(["displays", ...ids]).catch(() => []) : Promise.resolve([])),
     iconDataUrlWithinTimeLimit: (id) => run(["icon", id]).then((r) => r || undefined).catch(() => undefined),
+    // 18.57+: antes de cada clic la app pregunta si «Permanencia» (Dwell) o el teclado en pantalla
+    // podrían hacer clic solos donde descansa el puntero. true bloquea el clic; en el addon original
+    // solo es true con esas ventanas abiertas. El teclado en pantalla se vigila aparte (appUnderPoint).
+    restMayClickAt: async (x, y) => false,
   },
 };
 

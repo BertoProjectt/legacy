@@ -13,7 +13,8 @@ Bugs found while running modern apps on old systems: what they look like, why th
 | 5 | [In full screen the title bar covers Claude's top bar](#5-in-full-screen-the-title-bar-covers-claudes-top-bar) | Claude Desktop | macOS 10.15 | Reverted (2026-12-09): native full screen |
 | 6 | [The thread browser and Remote Control say Claude isn't set up](#6-the-thread-browser-and-remote-control-say-claude-isnt-set-up) | Claude Desktop | macOS 10.15 · no Secure Enclave | Fixed (2026-12-09) |
 | 7 | [Code tab: "This version of macOS isn't supported" (Claude Code 2.1.337)](#7-code-tab-this-version-of-macos-isnt-supported-claude-code-21337) | Claude Desktop · Claude Code | macOS 10.15 | Fixed (2026-12-09) |
-| 8 | [Computer use: screenshots always fail](#8-computer-use-screenshots-always-fail) | Claude Desktop | macOS 10.15 | Fix pushed (2026-12-16), being checked on the Mac |
+| 8 | [Computer use: screenshots always fail](#8-computer-use-screenshots-always-fail) | Claude Desktop | macOS 10.15 | Fixed (2026-12-16) |
+| 9 | [Computer use: clicks fail with "restMayClickAt is not a function"](#9-computer-use-clicks-fail-with-restmayclickat-is-not-a-function) | Claude Desktop 18.57 | macOS 10.15 | Fix pushed (2026-12-16), still to check on the Mac |
 
 Found another one? Open an [issue](https://github.com/BertoProjectt/legacy/issues/new?labels=bug) with a screenshot, your system, the app version and what the log says.
 
@@ -214,3 +215,23 @@ The permissions are fine (the macOS log shows no denial). The bug is in `cuhelpe
 - [`shims/claude-swift.js`](../macos-catalina/claude-desktop/shims/claude-swift.js) always passes the screen rectangle (Electron knows it), so `cuhelper` no longer has to ask for it.
 
 To apply it, run `setup.sh` again (see [Update](../macos-catalina/claude-desktop/README.en.md#update)).
+
+---
+
+## 9. Computer use: clicks fail with "restMayClickAt is not a function"
+
+**App:** Claude Desktop 18.57950 (port on Electron 32), computer use · **System:** macOS 10.15.7
+
+### What it looks like
+
+With screenshots fixed ([bug #8](#8-computer-use-screenshots-always-fail)), Claude can see the screen, but every click fails with `Tool "left_click" failed: (intermediate value).apps.restMayClickAt is not a function`.
+
+### Why it happens
+
+Since 18.57, before every pointer action the app asks the native `@ant/claude-swift` addon whether the Dwell accessibility feature (which clicks wherever the pointer rests) or an on-screen keyboard might be on. The port replaces that addon (it needs macOS 13) with `shims/claude-swift.js`, which didn't have that function yet.
+
+### How it's fixed
+
+[`shims/claude-swift.js`](../macos-catalina/claude-desktop/shims/claude-swift.js) adds `apps.restMayClickAt(x, y)`, returning `false`: what the original addon answers when no Dwell window or on-screen keyboard is up. The app still watches for the on-screen keyboard another way (`appUnderPoint`).
+
+To apply it, run `setup.sh` again (see [Update](../macos-catalina/claude-desktop/README.en.md#update)) and restart Claude.
