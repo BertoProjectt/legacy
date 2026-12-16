@@ -149,6 +149,10 @@ Hecho por **[BertoProject](https://bertoproject.com)**: emprendimiento, tecnolog
 
 Si te ha salvado el Mac, **dale una ⭐ al repo** y compártelo: así lo encuentra más gente atascada en Catalina.
 
+¿Quieres ayudar un poco más? Puedes invitarme a un café:
+
+[![Invítame a un café en Ko-fi](https://img.shields.io/badge/Ko--fi-Inv%C3%ADtame%20a%20un%20caf%C3%A9-0a66c2?logo=kofi&logoColor=white)](https://ko-fi.com/bertoproject)
+
 ## Licencia
 
 [MIT](LICENSE) © 2026 BertoProject.

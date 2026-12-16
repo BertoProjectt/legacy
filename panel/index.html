@@ -629,10 +629,11 @@ const srcName=(k,codes)=>{const t=k.split(':')[0],raw=k.slice(k.indexOf(':')+1);
 // une las filas que acaban con el mismo nombre (p. ej. chatgpt.com por enlace y por referencia)
 const joinSrc=(rows,codes)=>{const m={};for(const[k,n]of rows)if(k!=='ref:test'){const l=srcName(k,codes);m[l]=(m[l]||0)+n}return Object.entries(m).sort((a,b)=>b[1]-a[1])};
 const outName=t=>({github:'GitHub del proyecto','github.com':'GitHub (otros repos)','tiktok.com':'TikTok','instagram.com':'Instagram','youtube.com':'YouTube','bertoproject.com':'BertoProject','orbitawebs.com':'Órbita Webs',
- '/tiktok':'TikTok','/tk':'TikTok','/ig':'Instagram','/yt':'YouTube','/orbita':'Órbita Webs','/legacy':'/legacy_','cta-estrella':'★ Botón Estrella','cta-seguir':'Botón Seguir novedades'})[t]||t;
+ '/tiktok':'TikTok','/tk':'TikTok','/ig':'Instagram','/yt':'YouTube','/orbita':'Órbita Webs','/legacy':'/legacy_','cta-estrella':'★ Botón Estrella','cta-seguir':'Botón Seguir novedades','ko-fi.com':'☕ Ko-fi (donaciones)','ko-fi.com/bertoproject':'☕ Ko-fi (donaciones)'})[t]||t;
 const placeName={menu:'menú',portada:'portada',pie:'pie',guia:'guías',otro:'otros'};
 // Botones de estrella y seguir (data-cta en la web): salen como filas propias, con dónde se pulsaron
-function splitCta(outs){const r=[];for(const o of outs||[]){if(o.to!=='github'){r.push(o);continue}
+function splitCta(outs){const r=[];for(const o of outs||[]){if(/^ko-fi\.com/.test(o.to)){const place={};for(const [k,v] of Object.entries(o.place||{}))place[k.replace(/^cafe-/,'')]=(place[k.replace(/^cafe-/,'')]||0)+v;r.push({...o,place,cta:1});continue}
+ if(o.to!=='github'){r.push(o);continue}
  const base={...o,place:{}},cta={};
  for(const [k,v] of Object.entries(o.place||{})){const m=k.match(/^(estrella|seguir)-(.+)$/);if(m){const c=(cta[m[1]]??={to:'cta-'+m[1],n:0,place:{},last:o.last,cta:1});c.n+=v;c.place[m[2]]=(c.place[m[2]]||0)+v;base.n-=v}else base.place[k]=v}
  r.push(base,...Object.values(cta))}return r}
@@ -690,7 +691,7 @@ function renderWeb(){
   $('pv-web').textContent=nf.format(T.views);chip($('pc-web'),base&&base.webT!=null&&T.views>base.webT?T.views-base.webT:0);$('pf-web').textContent=since(T);
   $('ps-web').textContent=nf.format(T.people)+(T.people===1?' persona':' personas')+' · '+nf.format(w.views7)+' visitas en 7 días'}
   rank($('wsrc'),joinSrc(w.sources||[],codes),'Todavía no hay visitas.');
-  rank($('wout'),links(['★ Botón Estrella','Botón Seguir novedades','GitHub del proyecto','BertoProject','TikTok','Instagram','YouTube','Órbita Webs'],splitCta(w.outs),o=>o.cta?Object.entries(o.place).map(([k,v])=>'en '+(placeName[k]||k)+' '+v).join(', '):'inglés '+o.en+' · español '+o.es+' · '+Object.entries(o.place).map(([k,v])=>(placeName[k]||k)+' '+v).join(', ')),'');
+  rank($('wout'),links(['★ Botón Estrella','Botón Seguir novedades','☕ Ko-fi (donaciones)','GitHub del proyecto','BertoProject','TikTok','Instagram','YouTube','Órbita Webs'],splitCta(w.outs),o=>o.cta?Object.entries(o.place).map(([k,v])=>'en '+(placeName[k]||k)+' '+v).join(', '):'inglés '+o.en+' · español '+o.es+' · '+Object.entries(o.place).map(([k,v])=>(placeName[k]||k)+' '+v).join(', ')),'');
  }
  renderRepo();
  {const g=(data.ghDays||[]).filter(d=>d.kind==='views'),dd={};for(const d of g)dd[d.day]=d.count;const rv=repoTotals(data).v;

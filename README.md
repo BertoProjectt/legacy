@@ -153,6 +153,10 @@ Made by **[BertoProject](https://bertoproject.com)** — entrepreneurship, tech 
 
 If this saved your old Mac, **⭐ star the repo** and share it — that's how other people stuck on Catalina find it.
 
+Want to help a bit more? You can buy me a coffee:
+
+[![Buy me a coffee on Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-0a66c2?logo=kofi&logoColor=white)](https://ko-fi.com/bertoproject)
+
 ## License
 
 [MIT](LICENSE) © 2026 BertoProject.
