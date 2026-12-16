@@ -117,6 +117,10 @@ mac-antiguo/navegadores/README.md:
   a: 'Firefox: el actual en 10.15 o superior, y Firefox 115 ESR (parches hasta marzo de 2027) en 10.12–10.14.'
 - q: ¿Funciona claude.ai en un Mac antiguo?
   a: Sí, en cualquiera de estos navegadores. Para la app de escritorio, ver Claude Desktop en un Mac antiguo.
+- q: ¿Puedo descargar todavía Chrome 128 para Catalina (o Chrome 138 para Big Sur)?
+  a: 'De Google no: solo ofrece el Chrome actual, que no se instala en un macOS antiguo. Si ya tienes Chrome, se queda en la última versión de tu sistema. Si no, instala el Firefox actual (Catalina, Big Sur, Monterey) o Firefox 115 ESR (de Sierra a Mojave) desde firefox.com. Evita las webs de descargas no oficiales de Chrome.'
+- q: Chrome dice que necesito un macOS más nuevo para recibir actualizaciones. ¿Sigue funcionando?
+  a: Sí. Chrome sigue abriendo en la última versión de tu sistema (128 en Catalina, 138 en Big Sur, 150 en Monterey, 116 en High Sierra y Mojave), pero ya no recibe parches de seguridad. Para navegar a diario en un Mac antiguo, Firefox es la opción más segura.
 mac-antiguo/navegadores/README.en.md:
 - q: What is the last Chrome version for Catalina?
   a: Chrome 128 (128.0.6613.138). From 129 on it needs macOS 11.
@@ -128,6 +132,10 @@ mac-antiguo/navegadores/README.en.md:
   a: 'Firefox: the current one on 10.15 or later, and Firefox 115 ESR (patched until March 2027) on 10.12–10.14.'
 - q: Does claude.ai work on an old Mac?
   a: Yes, in any of these browsers. For the desktop app, see Claude Desktop on an old Mac.
+- q: Can I still download Chrome 128 for Catalina (or Chrome 138 for Big Sur)?
+  a: 'Not from Google: it only offers the current Chrome, which won''t install on an old macOS. If Chrome is already installed it stays on the last version for your system. If it isn''t, install current Firefox (Catalina, Big Sur, Monterey) or Firefox 115 ESR (Sierra to Mojave) from firefox.com. Avoid unofficial Chrome download sites.'
+- q: Chrome says I need a newer macOS to get updates. Does it still work?
+  a: Yes. Chrome keeps opening on the last version for your system (128 on Catalina, 138 on Big Sur, 150 on Monterey, 116 on High Sierra and Mojave), but it no longer gets security fixes. For daily browsing on an old Mac, Firefox is the safer choice.
 mac-antiguo/vscode/README.md:
 - q: ¿Cuál es la última VS Code para macOS Catalina?
   a: La 1.97.2 Intel (darwin) o la 1.94.2 universal. Ambas declaran LSMinimumSystemVersion 10.15.

@@ -72,6 +72,12 @@ Firefox: the current one on 10.15 or later, and Firefox 115 ESR (patched until M
 **Does claude.ai work on an old Mac?**
 Yes, in any of these browsers. For the desktop app, see [Claude Desktop on an old Mac](../claude-desktop/README.en.md).
 
+**Can I still download Chrome 128 for Catalina (or Chrome 138 for Big Sur)?**
+Not from Google: it only offers the current Chrome, which won't install on an old macOS. If Chrome is already installed it stays on the last version for your system. If it isn't, install current Firefox (Catalina, Big Sur, Monterey) or Firefox 115 ESR (Sierra to Mojave) from firefox.com. Avoid unofficial Chrome download sites.
+
+**Chrome says I need a newer macOS to get updates. Does it still work?**
+Yes. Chrome keeps opening on the last version for your system (128 on Catalina, 138 on Big Sur, 150 on Monterey, 116 on High Sierra and Mojave), but it no longer gets security fixes. For daily browsing on an old Mac, Firefox is the safer choice.
+
 ## Sources
 
 - Chrome 116.0.5845.187, the last for 10.13/10.14 — [TidBITS](https://talk.tidbits.com/t/final-google-chrome-for-macos-10-13-and-10-14/24382)
