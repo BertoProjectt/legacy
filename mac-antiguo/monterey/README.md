@@ -26,6 +26,9 @@
 | **GitHub CLI (`gh`)** | 2.100.0 (`minos 12.0`) |
 | **[Codex CLI](../codex)** (OpenAI) | ❔ Sin probar, debería funcionar (el binario pide 10.12) |
 | **[LibreOffice](../libreoffice)** | La actual (26.8) |
+| **[Discord](../discord)** | **0.0.419** (la 0.0.420 pide macOS 13) |
+| **[Zoom](../zoom)** | La actual |
+| **[Telegram](../telegram)** | La actual |
 | **[Electron](../electron)** (para apps propias) | 43 (desde Electron 44 pide macOS 13) |
 | **[Node.js](../node)** (binarios oficiales) | 22 |
 | **[DisplayLink](../displaylink)** (monitores USB) | **Manager 1.9.0 (12.0–12.2) · 1.11.0 (desde 12.3)** |

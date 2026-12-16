@@ -47,6 +47,9 @@ Guides tested on a **late-2013 MacBook Pro** (MacBookPro11,1: dual-core Intel Co
 | DisplayLink Manager | 1.4.0 | 10.15 ([other macOS](../mac-antiguo/displaylink/README.en.md)) |
 | Command Line Tools (Xcode) | 12.4 | 10.15.4 ([other macOS](../mac-antiguo/xcode/README.en.md)) |
 | LibreOffice | 25.8.7 | 10.15 ([other macOS](../mac-antiguo/libreoffice/README.en.md)) |
+| Zoom Workplace | 7.2.5 | 10.15 ([other macOS](../mac-antiguo/zoom/README.en.md)) |
+| Telegram Desktop | 7.5.3 | 10.13 ([other macOS](../mac-antiguo/telegram/README.en.md)) |
+| Discord | 0.0.336 | 10.15 ([other macOS](../mac-antiguo/discord/README.en.md)) |
 | Android File Transfer | 1.0.12 | 10.7 |
 | DURecorder | 1.0.3 | 10.13 |
 | Adobe Photoshop CC 2019 | — | — |

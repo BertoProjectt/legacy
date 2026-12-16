@@ -456,6 +456,48 @@ defaults:
       locale: es_ES
       description: "Elige tu macOS (de El Capitan a Monterey) y mira la última Chrome, Firefox, Spotify, VS Code, Node, Xcode, Claude y más que funciona. Catalina probado."
   - scope:
+      path: "mac-antiguo/discord/README.en.md"
+    values:
+      title: "Discord on Catalina, Mojave or Big Sur: the version that still opens"
+      lang: en
+      locale: en_US
+      description: "Discord now needs macOS 13. The last official Discord for each old Mac: 0.0.297 Mojave and High Sierra, 0.0.336 Catalina (tested), 0.0.402 Big Sur, 0.0.419 Monterey."
+  - scope:
+      path: "mac-antiguo/discord/README.md"
+    values:
+      title: "Discord en Catalina, Mojave o Big Sur: la versión que todavía abre"
+      lang: es
+      locale: es_ES
+      description: "Discord ya pide macOS 13. El último Discord oficial para cada Mac antiguo: 0.0.297 Mojave y High Sierra, 0.0.336 Catalina (probado), 0.0.402 Big Sur, 0.0.419 Monterey."
+  - scope:
+      path: "mac-antiguo/zoom/README.en.md"
+    values:
+      title: "Zoom on macOS Catalina and older Macs: what still works (tested)"
+      lang: en
+      locale: en_US
+      description: "Current Zoom 7.2.5 still installs and runs on Catalina (tested). Mojave and High Sierra stop at 6.7.6, which can no longer join meetings. How to install it safely."
+  - scope:
+      path: "mac-antiguo/zoom/README.md"
+    values:
+      title: "Zoom en macOS Catalina y Mac antiguos: qué funciona (probado)"
+      lang: es
+      locale: es_ES
+      description: "El Zoom actual 7.2.5 sigue instalándose y funcionando en Catalina (probado). Mojave y High Sierra se quedan en la 6.7.6, que ya no entra en reuniones. Cómo instalarlo."
+  - scope:
+      path: "mac-antiguo/telegram/README.en.md"
+    values:
+      title: "Telegram for old Macs: Catalina, Mojave, Sierra, El Capitan"
+      lang: en
+      locale: en_US
+      description: "Current Telegram Desktop runs on macOS 10.13 and later (tested on Catalina). Official builds for older Macs: 4.9.9 Sierra, 2.4.4 El Capitan, 1.8.15 Mavericks. Plus the App Translocation fix."
+  - scope:
+      path: "mac-antiguo/telegram/README.md"
+    values:
+      title: "Telegram para Mac antiguo: Catalina, Mojave, Sierra, El Capitan"
+      lang: es
+      locale: es_ES
+      description: "El Telegram Desktop actual funciona desde macOS 10.13 (probado en Catalina). Versiones oficiales para Mac más antiguos: 4.9.9 Sierra, 2.4.4 El Capitan, 1.8.15 Mavericks."
+  - scope:
       path: "mac-antiguo/libreoffice/README.en.md"
     values:
       title: "Last LibreOffice for old Macs: Catalina, Mojave, High Sierra"

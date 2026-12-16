@@ -604,6 +604,72 @@ mac-antiguo/libreoffice/README.en.md:
   a: 'From the official archive, downloadarchive.documentfoundation.org/libreoffice/old/. Check the signature with codesign: it must be The Document Foundation''s (7P5S3ZLCN7).'
 - q: Is it safe to use an old LibreOffice?
   a: For your own documents, yes. Old versions get no security patches, so be careful with documents from people you don't know.
+mac-antiguo/discord/README.md:
+- q: ¿Discord funciona en macOS Catalina?
+  a: Sí, con Discord 0.0.336, la última versión hecha para macOS 10.15. La actual (0.0.427) pide macOS 13 y no abre. Probamos la 0.0.336 en un MacBook Pro de 2013 con Catalina.
+- q: ¿Cuál es el último Discord para Mojave o High Sierra?
+  a: Discord 0.0.297 (marzo de 2024), en dl.discordapp.net/apps/osx/0.0.297/Discord.dmg. Desde la 0.0.298 pide macOS 10.15.
+- q: ¿Y para Big Sur o Monterey?
+  a: 'Big Sur: 0.0.402. Monterey: 0.0.419. Las dos en el servidor de descargas del propio Discord.'
+- q: ¿Es seguro usar un Discord antiguo?
+  a: Es la compilación original de Discord, firmada y notarizada (compruébalo con spctl como arriba). Discord ya no da soporte a estos macOS, así que algún día podría dejar de funcionar; de momento abre y carga.
+- q: ¿Por qué Discord dice que necesito un macOS más nuevo?
+  a: Porque discord.com solo ofrece la versión actual, que pide macOS 13. Descarga la versión de tu macOS de la tabla.
+mac-antiguo/discord/README.en.md:
+- q: Does Discord work on macOS Catalina?
+  a: Yes, with Discord 0.0.336, the last version built for macOS 10.15. The current one (0.0.427) needs macOS 13 and won't open. We tested 0.0.336 on a 2013 MacBook Pro with Catalina.
+- q: What is the last Discord for Mojave or High Sierra?
+  a: Discord 0.0.297 (March 2024), from dl.discordapp.net/apps/osx/0.0.297/Discord.dmg. From 0.0.298 on, it needs macOS 10.15.
+- q: And for Big Sur or Monterey?
+  a: 'Big Sur: 0.0.402. Monterey: 0.0.419. Both on Discord''s own download server.'
+- q: Is it safe to use an old Discord?
+  a: It's Discord's original build, signed and notarized (check it with spctl as shown above). Discord no longer gives support for these macOS versions, so it may stop working some day; for now it opens and loads.
+- q: Why does Discord say it needs a newer macOS?
+  a: Because discord.com only offers the current version, which needs macOS 13. Download the version for your macOS from the table.
+mac-antiguo/zoom/README.md:
+- q: ¿Zoom sigue funcionando en macOS Catalina?
+  a: Sí. El Zoom Workplace actual (7.2.5 en diciembre de 2026) sigue admitiendo macOS 10.15. Lo instalamos y abrimos en un MacBook Pro de 2013 con Catalina.
+- q: ¿Cuál es la última versión de Zoom para Mojave o High Sierra?
+  a: Zoom Workplace 6.7.6 (febrero de 2026). Desde la 7.0, Zoom pide macOS 10.15. Pero desde agosto de 2026 Zoom exige la app 7.1.5 o posterior para entrar en reuniones, así que en Mojave y High Sierra usa el cliente web desde el enlace de la invitación.
+- q: ¿Por qué Zoom dice que tengo que actualizar para entrar en una reunión?
+  a: Porque Zoom sube la versión mínima de la app cada pocos meses. Si tu macOS no puede instalar esa versión, entra con *Join from your browser*.
+- q: ¿Zoom pide la contraseña al instalarlo?
+  a: Sí, el instalador .pkg de Zoom pide la contraseña del Mac porque instala un ayudante del sistema. Es el instalador del propio Zoom, firmado y notarizado.
+- q: ¿Tengo que actualizar macOS para usar Zoom en Catalina?
+  a: No. Zoom sigue admitiendo Catalina, así que la descarga normal de zoom.us se instala y funciona.
+mac-antiguo/zoom/README.en.md:
+- q: Does Zoom still work on macOS Catalina?
+  a: Yes. The current Zoom Workplace (7.2.5 in December 2026) still supports macOS 10.15. We installed and opened it on a 2013 MacBook Pro with Catalina.
+- q: What is the last Zoom version for Mojave or High Sierra?
+  a: Zoom Workplace 6.7.6 (February 2026). From 7.0 on, Zoom needs macOS 10.15. But since August 2026 Zoom requires app 7.1.5 or later to join meetings, so on Mojave and High Sierra use the web client from the invitation link.
+- q: Why does Zoom say I have to update to join a meeting?
+  a: Because Zoom raises the minimum app version every few months. If your macOS can't install that version, join with *Join from your browser*.
+- q: Does Zoom ask for my password when installing?
+  a: Yes, Zoom's .pkg installer asks for your Mac's password because it installs a system helper. It's Zoom's own installer, signed and notarized.
+- q: Do I need to upgrade macOS to use Zoom on Catalina?
+  a: No. Zoom still supports Catalina, so the normal download from zoom.us installs and works.
+mac-antiguo/telegram/README.md:
+- q: ¿Telegram funciona en macOS Catalina?
+  a: Sí. El Telegram Desktop actual (7.5.3 en diciembre de 2026) admite macOS 10.13 y posteriores. Lo instalamos y abrimos en un MacBook Pro de 2013 con Catalina.
+- q: ¿Cuál es el último Telegram para macOS Sierra?
+  a: 'Telegram Desktop 4.9.9. Telegram lo enlaza en su propio historial de versiones: td.telegram.org/tmac/tsetup.4.9.9.dmg.'
+- q: ¿Y para El Capitan o Yosemite?
+  a: Telegram Desktop 2.4.4 (updates.tdesktop.com/tosx/tsetup-osx.2.4.4.dmg). Para 10.8 y 10.9, la 1.8.15.
+- q: ¿Por qué Telegram dice «can't start from here»?
+  a: Porque macOS la está abriendo desde una copia temporal de solo lectura (App Translocation). Arrastra Telegram a Aplicaciones con el Finder y ábrela desde allí.
+- q: ¿Tengo que actualizar macOS para usar Telegram?
+  a: No. Desde High Sierra funciona la versión actual, y para sistemas más antiguos Telegram guarda la última versión compatible.
+mac-antiguo/telegram/README.en.md:
+- q: Does Telegram work on macOS Catalina?
+  a: Yes. The current Telegram Desktop (7.5.3 in December 2026) supports macOS 10.13 and later. We installed and opened it on a 2013 MacBook Pro with Catalina.
+- q: What is the last Telegram for macOS Sierra?
+  a: 'Telegram Desktop 4.9.9. Telegram links it on its own version history: td.telegram.org/tmac/tsetup.4.9.9.dmg.'
+- q: And for El Capitan or Yosemite?
+  a: Telegram Desktop 2.4.4 (updates.tdesktop.com/tosx/tsetup-osx.2.4.4.dmg). For 10.8 and 10.9, version 1.8.15.
+- q: Why does Telegram say "can't start from here"?
+  a: Because macOS is running it from a temporary read-only copy (App Translocation). Drag Telegram to Applications with Finder and open it from there.
+- q: Do I need to upgrade macOS to use Telegram?
+  a: No. From High Sierra on the current version works, and for older systems Telegram keeps the last compatible version.
 macos-catalina/claude-code/README.md:
 - q: ¿Funciona Claude Code en macOS Catalina?
   a: Sí. La versión oficial pide macOS 13, pero en macOS 10.15.7 Catalina el binario nativo oficial (probado con la 2.1.337, diciembre de 2026) funciona enlazado a tres dylibs puente que actualizar-claude-code.sh compila en tu propio Mac, y responde con Claude Opus 5.5. Sin actualizar macOS y sin tocar SIP.

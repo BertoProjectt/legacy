@@ -49,6 +49,9 @@ Versiones instaladas y su `LSMinimumSystemVersion` (por si buscas la última que
 | DisplayLink Manager | 1.4.0 | 10.15 ([otros macOS](../mac-antiguo/displaylink/)) |
 | Command Line Tools (Xcode) | 12.4 | 10.15.4 ([otros macOS](../mac-antiguo/xcode/)) |
 | LibreOffice | 25.8.7 | 10.15 ([otros macOS](../mac-antiguo/libreoffice/)) |
+| Zoom Workplace | 7.2.5 | 10.15 ([otros macOS](../mac-antiguo/zoom/)) |
+| Telegram Desktop | 7.5.3 | 10.13 ([otros macOS](../mac-antiguo/telegram/)) |
+| Discord | 0.0.336 | 10.15 ([otros macOS](../mac-antiguo/discord/)) |
 | Android File Transfer | 1.0.12 | 10.7 |
 | DURecorder | 1.0.3 | 10.13 |
 | Adobe Photoshop CC 2019 | — | — |

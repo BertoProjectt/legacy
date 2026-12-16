@@ -75,3 +75,18 @@
   en: Last LibreOffice
   es_txt: La de cada macOS; 25.8.7 probada en Catalina.
   en_txt: The one for each macOS; 25.8.7 tested on Catalina.
+- dir: mac-antiguo/discord
+  es: Último Discord para tu Mac
+  en: Last Discord for your Mac
+  es_txt: La de cada macOS; 0.0.336 probada en Catalina.
+  en_txt: The one for each macOS; 0.0.336 tested on Catalina.
+- dir: mac-antiguo/zoom
+  es: Zoom en Mac antiguo
+  en: Zoom on an old Mac
+  es_txt: El Zoom actual funciona en Catalina; probado.
+  en_txt: Current Zoom works on Catalina; tested.
+- dir: mac-antiguo/telegram
+  es: Telegram en Mac antiguo
+  en: Telegram on an old Mac
+  es_txt: El actual desde High Sierra; versiones oficiales para Sierra y anteriores.
+  en_txt: Current from High Sierra on; official builds for Sierra and older.

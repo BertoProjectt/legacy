@@ -25,6 +25,8 @@
 | **[Claude](../claude/README.en.md)** | ❔ claude.ai in Firefox 115 ESR: untested on Sierra | ❔ Firefox 78 is from 2020; untested |
 | **Claude Code / Claude Desktop** | ❌ Too far: they need Node 18 / Electron 32, which need 10.15 | ❌ |
 | **[LibreOffice](../libreoffice/README.en.md)** | **7.3.7** (7.4 needs 10.13) | **7.2.7** (7.3 needs 10.12) |
+| **[Telegram](../telegram/README.en.md)** | **4.9.9** (official, from Telegram) | **2.4.4** (official, from Telegram) |
+| **[Zoom](../zoom/README.en.md)** | ❌ Zoom dropped it in 2024 | ❌ |
 | **[Electron](../electron/README.en.md)** (for your own apps) | 19 (Electron 20 and later need 10.13) | 19 |
 
 **In short:** on Sierra, use **Firefox 115 ESR**, which still gets security patches. On El Capitan the newest browser is Firefox 78.15 ESR, with no patches since October 2021: use it for everyday browsing and avoid banking or entering passwords on it.

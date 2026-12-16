@@ -229,6 +229,42 @@ apps:
       catalina: {s: ok, t: "25.8.7"}
       big-sur: {s: doc, es: "Actual (26.8)", en: "Current (26.8)"}
       monterey: {s: doc, es: "Actual (26.8)", en: "Current (26.8)"}
+  - id: zoom
+    es: Zoom
+    en: Zoom
+    ref: zoom
+    v:
+      el-capitan: {s: "no", es: "Ya no (Zoom lo dejó en 2024)", en: "No longer (Zoom dropped it in 2024)"}
+      sierra: {s: "no", es: "Ya no (Zoom lo dejó en 2024)", en: "No longer (Zoom dropped it in 2024)"}
+      high-sierra: {s: "no", es: "6.7.6, ya no entra en reuniones", en: "6.7.6, can no longer join meetings"}
+      mojave: {s: "no", es: "6.7.6, ya no entra en reuniones", en: "6.7.6, can no longer join meetings"}
+      catalina: {s: ok, es: "Actual (7.2.5)", en: "Current (7.2.5)"}
+      big-sur: {s: doc, es: "Actual", en: "Current"}
+      monterey: {s: doc, es: "Actual", en: "Current"}
+  - id: telegram
+    es: Telegram
+    en: Telegram
+    ref: telegram
+    v:
+      el-capitan: {s: doc, t: "2.4.4"}
+      sierra: {s: doc, t: "4.9.9"}
+      high-sierra: {s: doc, es: "Actual (7.5.3)", en: "Current (7.5.3)"}
+      mojave: {s: doc, es: "Actual (7.5.3)", en: "Current (7.5.3)"}
+      catalina: {s: ok, es: "Actual (7.5.3)", en: "Current (7.5.3)"}
+      big-sur: {s: doc, es: "Actual", en: "Current"}
+      monterey: {s: doc, es: "Actual", en: "Current"}
+  - id: discord
+    es: Discord
+    en: Discord
+    ref: discord
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: doc, t: "0.0.297"}
+      mojave: {s: doc, t: "0.0.297"}
+      catalina: {s: ok, t: "0.0.336"}
+      big-sur: {s: doc, t: "0.0.402"}
+      monterey: {s: doc, t: "0.0.419"}
   - id: xcode
     es: Xcode y Command Line Tools
     en: Xcode and Command Line Tools
