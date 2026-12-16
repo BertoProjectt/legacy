@@ -4,6 +4,8 @@
 
 > **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 10.14 Mojave**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on Mojave is labelled.
 
+**All 16 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1014-mojave).
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference · tested only on Catalina, not on Mojave |

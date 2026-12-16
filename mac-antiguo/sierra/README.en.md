@@ -4,6 +4,8 @@
 
 > **Status: 📚 reference.** The last version of **Chrome, Firefox, Spotify, VS Code, GitHub Desktop and Claude** that runs on **macOS 10.12 Sierra** and **OS X 10.11 El Capitan**, the systems of many 2008–2010 Macs, without upgrading. It comes from each vendor's official notes and source code ([sources](#sources)); nothing here is tested on Sierra or El Capitan, and it says so.
 
+**All 16 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1012-sierra).
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference · untested on Sierra and El Capitan (our tests are on Catalina) |

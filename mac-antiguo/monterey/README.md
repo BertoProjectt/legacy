@@ -4,6 +4,8 @@
 
 > **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop** que funciona en **macOS 12 Monterey**, sin actualizar el sistema. Sale de las notas oficiales de cada fabricante ([fuentes](..#fuentes)); lo que no está probado en Monterey se dice.
 
+**Las 16 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-12-monterey).
+
 | Ficha | |
 |---|---|
 | Estado | 📚 Referencia · probado solo en Catalina, no en Monterey |
