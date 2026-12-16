@@ -34,7 +34,8 @@ async function shot(allowed, quality, tw, th, displayId, region) {
   const d = findDisplay(displayId);
   const info = displayInfo(d);
   const allow = Array.isArray(allowed) && allowed.length ? allowed.join(",") : "*";
-  const rect = region ? [info.originX + region.x, info.originY + region.y, region.w, region.h] : [];
+  // Se pasa siempre el rectángulo para que cuhelper no tenga que pedirlo a macOS (CGDisplayBounds).
+  const rect = region ? [info.originX + region.x, info.originY + region.y, region.w, region.h] : [info.originX, info.originY, info.width, info.height];
   const [w, h] = fit((region ? region.w : info.width) * info.scaleFactor, (region ? region.h : info.height) * info.scaleFactor, tw, th);
   const r = await run(["shot", String(d.id), String(w), String(h), String(quality ?? 0.75), String(process.pid), allow, ...rect.map(String)]);
   return { base64: r.base64, width: r.width, height: r.height, displayWidth: info.width, displayHeight: info.height,

@@ -131,6 +131,7 @@ security delete-identity -c "Claude Port Local Signing"   # opcional
 | Sin notificaciones | claude-swift no carga | Notificaciones con `Electron.Notification` |
 | Uso del ordenador "requiere macOS 14" | Suelo de versión en la app | Parche `isMacosBelowComputerUseFloor` → `false` |
 | Claude no aparece en Grabación de pantalla | En 10.15 solo aparece tras un intento de captura | Captura de prueba al arrancar (`desktopCapturer`) / añadir con «+» |
+| Uso del ordenador: Claude abre apps y escribe, pero **las capturas fallan** (`Command failed: …/cuhelper shot …`) ([bug #8](../../bugs#8-uso-del-ordenador-las-capturas-de-pantalla-fallan-siempre)) | `cuhelper` se colgaba al pedir primero el tamaño de la pantalla (`CGDisplayBounds`) | Pide antes la lista de ventanas, vigilante de 10 s y el shim le pasa el rectángulo (2026-12-16) |
 | El panel del navegador se cierra o no se recoloca al cambiar a vista móvil o escritorio | `View.setBorderRadius` no existe en Electron 32 | Polyfill en `main-shim.js` |
 | `[ClipboardGuard] snapshot failed — Insufficient number of arguments` | `clipboard.read()` sin argumentos y `ClipboardItem` son de Electron 45 | Polyfill en `main-shim.js` |
 | `example.com` abre `chrome-error` | El DNS del operador no la resolvía | DNS 1.1.1.1 / 8.8.8.8 ([`../red-y-dns`](../red-y-dns)) |

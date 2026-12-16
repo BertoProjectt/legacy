@@ -13,6 +13,7 @@ Bugs found while running modern apps on old systems: what they look like, why th
 | 5 | [In full screen the title bar covers Claude's top bar](#5-in-full-screen-the-title-bar-covers-claudes-top-bar) | Claude Desktop | macOS 10.15 | Reverted (2026-12-09): native full screen |
 | 6 | [The thread browser and Remote Control say Claude isn't set up](#6-the-thread-browser-and-remote-control-say-claude-isnt-set-up) | Claude Desktop | macOS 10.15 · no Secure Enclave | Fixed (2026-12-09) |
 | 7 | [Code tab: "This version of macOS isn't supported" (Claude Code 2.1.337)](#7-code-tab-this-version-of-macos-isnt-supported-claude-code-21337) | Claude Desktop · Claude Code | macOS 10.15 | Fixed (2026-12-09) |
+| 8 | [Computer use: screenshots always fail](#8-computer-use-screenshots-always-fail) | Claude Desktop | macOS 10.15 | Fix pushed (2026-12-16), being checked on the Mac |
 
 Found another one? Open an [issue](https://github.com/BertoProjectt/legacy/issues/new?labels=bug) with a screenshot, your system, the app version and what the log says.
 
@@ -193,3 +194,23 @@ In `main.log`: `Claude Code process exited with code 134. dyld: Symbol not found
 
 Verified: `claude --version` → `2.1.337 (Claude Code)` and a `-p` prompt answers.
 
+---
+
+## 8. Computer use: screenshots always fail
+
+**App:** Claude Desktop 18.5x (port on Electron 32), computer use · **System:** macOS 10.15.7
+
+### What it looks like
+
+Claude can open apps and type into them, but every screenshot fails with `Command failed: …/cc-compat/cuhelper shot <display> <width> <height> 0.75 <pid> <app>`. Turning the Accessibility and Screen Recording permissions off and on and restarting Claude changes nothing.
+
+### Why it happens
+
+The permissions are fine (the macOS log shows no denial). The bug is in `cuhelper`, the port's small screenshot program: its first call to the window server was `CGDisplayBounds` (asking for the screen size), and on Catalina that call, made first, waits forever inside SkyLight (`SLSInitialize → initDisplayState → _os_nospin_lock_lock_slow`). The app kills it after 15 s and reports the error. It happens the same way whether the app or the terminal launches it.
+
+### How it's fixed
+
+- [`compat/cuhelper.m`](../macos-catalina/claude-desktop/compat/cuhelper.m) asks for the window list first (`CGWindowListCopyWindowInfo`, which doesn't hang) and only then for the screen size, if it still needs it. It also has a watchdog: if macOS doesn't answer within 10 s it exits with a clear error instead of hanging.
+- [`shims/claude-swift.js`](../macos-catalina/claude-desktop/shims/claude-swift.js) always passes the screen rectangle (Electron knows it), so `cuhelper` no longer has to ask for it.
+
+To apply it, run `setup.sh` again (see [Update](../macos-catalina/claude-desktop/README.en.md#update)).

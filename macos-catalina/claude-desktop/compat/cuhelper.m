@@ -22,6 +22,11 @@ static NSDictionary *appInfo(pid_t pid) {
 int main(int argc, const char **argv) {
   @autoreleasepool {
     if (argc < 2) return 2;
+    // Vigilante: si macOS deja colgada una llamada, salir con un error claro en vez de esperar.
+    dispatch_after(dispatch_time(DISPATCH_TIME_NOW, 10 * NSEC_PER_SEC), dispatch_get_global_queue(QOS_CLASS_DEFAULT, 0), ^{
+      fprintf(stderr, "cuhelper: sin respuesta de macOS en 10 s (%s)\n", argv[1]);
+      _exit(3);
+    });
     NSString *cmd = @(argv[1]);
     if ([cmd isEqual:@"running"]) {
       NSMutableArray *r = [NSMutableArray array];
@@ -80,9 +85,10 @@ int main(int argc, const char **argv) {
       pid_t ex = atoi(argv[6]);
       NSString *allowCSV = argc >= 8 ? @(argv[7]) : @"*";
       NSSet *allow = [allowCSV isEqual:@"*"] ? nil : [NSSet setWithArray:[allowCSV componentsSeparatedByString:@","]];
-      CGRect rect = CGDisplayBounds(did);
-      if (argc >= 12) rect = CGRectMake(atof(argv[8]), atof(argv[9]), atof(argv[10]), atof(argv[11]));
+      // La lista de ventanas va primero: en Catalina, CGDisplayBounds como primera llamada a la
+      // WindowServer puede quedarse bloqueada para siempre (SLSInitialize -> initDisplayState).
       NSArray *all = CFBridgingRelease(CGWindowListCopyWindowInfo(kCGWindowListOptionOnScreenOnly, kCGNullWindowID));
+      CGRect rect = argc >= 12 ? CGRectMake(atof(argv[8]), atof(argv[9]), atof(argv[10]), atof(argv[11])) : CGDisplayBounds(did);
       CFMutableArrayRef ids = CFArrayCreateMutable(NULL, 0, NULL);
       NSMutableDictionary *cache = [NSMutableDictionary dictionary];
       for (NSDictionary *w in all) {

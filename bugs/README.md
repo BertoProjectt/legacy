@@ -13,6 +13,7 @@ Aquí se documentan los fallos que aparecen al usar apps modernas en sistemas an
 | 5 | [En pantalla completa la barra de título tapa la barra de Claude](#5-en-pantalla-completa-la-barra-de-título-tapa-la-barra-de-claude) | Claude Desktop | macOS 10.15 | Revertido (2026-12-09): pantalla completa nativa |
 | 6 | [El navegador de los hilos y Remote Control dicen que Claude no está configurado](#6-el-navegador-de-los-hilos-y-remote-control-dicen-que-claude-no-está-configurado) | Claude Desktop | macOS 10.15 · sin Secure Enclave | Corregido (2026-12-09) |
 | 7 | [Pestaña Code: «Esta versión de macOS no es compatible» (Claude Code 2.1.337)](#7-pestaña-code-esta-versión-de-macos-no-es-compatible-claude-code-21337) | Claude Desktop · Claude Code | macOS 10.15 | Corregido (2026-12-09) |
+| 8 | [Uso del ordenador: las capturas de pantalla fallan siempre](#8-uso-del-ordenador-las-capturas-de-pantalla-fallan-siempre) | Claude Desktop | macOS 10.15 | Arreglo subido (2026-12-16), comprobándolo en el Mac |
 
 ¿Has encontrado otro? Abre un [issue](https://github.com/BertoProjectt/legacy/issues/new?labels=bug) con una captura, el sistema, la versión de la app y lo que sale en el log.
 
@@ -193,3 +194,23 @@ En `main.log`: `Claude Code process exited with code 134. dyld: Symbol not found
 
 Comprobado: `claude --version` → `2.1.337 (Claude Code)` y una pregunta con `-p` responde.
 
+---
+
+## 8. Uso del ordenador: las capturas de pantalla fallan siempre
+
+**App:** Claude Desktop 18.5x (port sobre Electron 32), uso del ordenador · **Sistema:** macOS 10.15.7
+
+### Cómo se ve
+
+Claude puede abrir apps y escribir en ellas, pero cada captura falla con `Command failed: …/cc-compat/cuhelper shot <pantalla> <ancho> <alto> 0.75 <pid> <app>`. Dar o quitar los permisos de Accesibilidad y Grabación de pantalla y reiniciar Claude no cambia nada.
+
+### Por qué pasa
+
+Los permisos están bien (el registro de macOS no muestra ninguna denegación). El fallo está en `cuhelper`, el pequeño programa del port que hace las capturas: su primera llamada al sistema de ventanas era `CGDisplayBounds` (pedir el tamaño de la pantalla) y en Catalina esa llamada, hecha la primera, se queda esperando para siempre dentro de SkyLight (`SLSInitialize → initDisplayState → _os_nospin_lock_lock_slow`). La app corta el programa a los 15 s y da el error. Pasa igual si se lanza desde la app o desde la terminal.
+
+### Cómo se corrige
+
+- [`compat/cuhelper.m`](../macos-catalina/claude-desktop/compat/cuhelper.m): pide primero la lista de ventanas (`CGWindowListCopyWindowInfo`, que no se cuelga) y solo después el tamaño de la pantalla, si hace falta. Además lleva un vigilante: si macOS no responde en 10 s, sale con un error claro en vez de quedarse colgado.
+- [`shims/claude-swift.js`](../macos-catalina/claude-desktop/shims/claude-swift.js) le pasa siempre el rectángulo de la pantalla (lo sabe Electron), así que `cuhelper` ya no necesita preguntarlo.
+
+Para aplicarlo hay que volver a ejecutar `setup.sh` (ver [Actualizar](../macos-catalina/claude-desktop/#actualizar)).

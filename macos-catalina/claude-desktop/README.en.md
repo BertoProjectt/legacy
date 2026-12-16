@@ -101,6 +101,7 @@ security delete-identity -c "Claude Port Local Signing"   # optional
 | Chrome import: "keychain binding unavailable" | Missing `keychain.deriveBrowserSafeStorageKey` | `security find-generic-password` + PBKDF2 (`saltysalt`, 1003, 16 bytes) |
 | `TypeError: Cannot create proxy with a non-object` | claude-swift replacement had no `vm` | `vm` stub |
 | Computer use "requires macOS 14" | Version floor | `isMacosBelowComputerUseFloor` → `false` |
+| Computer use: Claude opens apps and types, but **screenshots fail** (`Command failed: …/cuhelper shot …`) ([bug #8](../../bugs/README.en.md#8-computer-use-screenshots-always-fail)) | `cuhelper` hung when it asked for the screen size first (`CGDisplayBounds`) | Window list first, 10 s watchdog, and the shim passes the rectangle (2026-12-16) |
 | Browser pane closes when switching mobile/desktop view | No `View.setBorderRadius` | Polyfill |
 | `[ClipboardGuard] snapshot failed — Insufficient number of arguments` | Electron 45 clipboard API | Polyfill |
 | `example.com` shows `chrome-error` | ISP DNS | 1.1.1.1 / 8.8.8.8 ([`../red-y-dns`](../red-y-dns/README.en.md)) |
