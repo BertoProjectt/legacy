@@ -94,6 +94,9 @@ MacPorts. It publishes an installer for each macOS version, and on Catalina we u
 **Does the python.org installer work on Catalina?**
 Per the Python docs, current installers usually need macOS 10.15 or later, so they should work on Catalina. We haven't tested it: we use uv.
 
+**Which Command Line Tools do I need for MacPorts or uv on an old Mac?**
+Those of the last Xcode for your system: 12.4 on Catalina (the ones we use), 11.3.1 on Mojave, 10.1 on High Sierra. See [Xcode for each macOS](../xcode/README.en.md).
+
 ## Sources
 
 - [Homebrew: Support Tiers](https://docs.brew.sh/Support-Tiers): Intel on Big Sur to Tahoe is tier 3, Catalina and older unsupported, Intel removed from September 2027

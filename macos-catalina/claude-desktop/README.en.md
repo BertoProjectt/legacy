@@ -11,7 +11,7 @@
 | Source | Official app you download yourself; rebuilt on your Mac. Not redistributed. |
 | Security | Electron 32 no longer gets security patches. Local ad-hoc signature. Use it with trusted accounts and sites. |
 | Official app | Requires macOS 13 (Electron 45 + Swift addon `@ant/claude-swift`) |
-| Port | Same app code on **Electron 32.3.3** (the last that runs on 10.15) |
+| Port | Same app code on **Electron 32.3.3** (the last that runs on 10.15; [Electron for each macOS](../../mac-antiguo/electron/README.en.md)) |
 | Code | This folder: `setup.sh`, `build.sh`, `update.sh`, `inject.js`, `shims/`, `compat/`, `icon/`, `signing/`, `tools/` |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 · Claude Desktop **18.57950.1** (2026-12-09) · native Claude Code 2.1.337 in the Code tab |
 

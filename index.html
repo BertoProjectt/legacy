@@ -59,7 +59,11 @@ permalink: /
       {"@type": "Question", "name": "How do I install ffmpeg on an old Mac without Homebrew?",
        "acceptedAnswer": {"@type": "Answer", "text": "With MacPorts: install the MacPorts package for your macOS and run sudo port install ffmpeg. It works from OS X 10.11 El Capitan to Monterey (tested on Catalina)."}},
       {"@type": "Question", "name": "Which DisplayLink driver works on an old Mac?",
-       "acceptedAnswer": {"@type": "Answer", "text": "DisplayLink 4.3.1 for El Capitan, Sierra and High Sierra, 5.2.6 for Mojave, DisplayLink Manager 1.4.0 for Catalina (tested) and 1.9.0 for Big Sur. The current installer needs macOS 12.3."}}
+       "acceptedAnswer": {"@type": "Answer", "text": "DisplayLink 4.3.1 for El Capitan, Sierra and High Sierra, 5.2.6 for Mojave, DisplayLink Manager 1.4.0 for Catalina (tested) and 1.9.0 for Big Sur. The current installer needs macOS 12.3."}},
+      {"@type": "Question", "name": "What is the last Xcode for an old Mac?",
+       "acceptedAnswer": {"@type": "Answer", "text": "Xcode 10.1 for High Sierra, 11.3.1 for Mojave, 12.4 for Catalina, 13.2.1 for Big Sur and 14.2 for Monterey, according to Apple. For Homebrew, MacPorts or Node, their Command Line Tools are enough (12.4 tested on Catalina)."}},
+      {"@type": "Question", "name": "Which Electron version runs on an old Mac?",
+       "acceptedAnswer": {"@type": "Answer", "text": "Electron 19 on Sierra and El Capitan, 26 on High Sierra and Mojave, 32 on Catalina (tested), 37 on Big Sur and 43 on Monterey. An Electron app runs if its version uses one of those or older."}}
     ]
   }
   </script>
@@ -190,6 +194,12 @@ claude --model claude-opus-4-6</code></pre>
             <a class="app" href="/mac-antiguo/displaylink/README.en.html"><i class="ph-light ph-monitor" aria-hidden="true"></i><div><strong>DisplayLink driver</strong><span>The one for each macOS, 10.6 to 26</span></div></a>
             <a class="app" href="/mac-antiguo/ffmpeg/README.en.html"><i class="ph-light ph-film-strip" aria-hidden="true"></i><div><strong>ffmpeg without Homebrew</strong><span>MacPorts on 10.11 to 12</span></div></a>
             <a class="app" href="/mac-antiguo/codex/README.en.html"><i class="ph-light ph-terminal" aria-hidden="true"></i><div><strong>Codex CLI</strong><span>OpenAI's agent on an old Mac</span></div></a>
+            <a class="app" href="/mac-antiguo/electron/README.en.html"><i class="ph-light ph-atom" aria-hidden="true"></i><div><strong>Last Electron</strong><span>19, 26, 32, 37, 43: the one for your macOS</span></div></a>
+            <a class="app" href="/mac-antiguo/xcode/README.en.html"><i class="ph-light ph-hammer" aria-hidden="true"></i><div><strong>Last Xcode</strong><span>And the Command Line Tools for each macOS</span></div></a>
+            <a class="app" href="/mac-antiguo/python-homebrew/README.en.html"><i class="ph-light ph-file-py" aria-hidden="true"></i><div><strong>Python and Homebrew</strong><span>Python 3.12 with uv where Homebrew quit</span></div></a>
+            <a class="app" href="/mac-antiguo/mojave/README.en.html"><i class="ph-light ph-laptop" aria-hidden="true"></i><div><strong>Mojave</strong><span>The last version of each app</span></div></a>
+            <a class="app" href="/mac-antiguo/big-sur/README.en.html"><i class="ph-light ph-laptop" aria-hidden="true"></i><div><strong>Big Sur</strong><span>The last version of each app</span></div></a>
+            <a class="app" href="/mac-antiguo/monterey/README.en.html"><i class="ph-light ph-laptop" aria-hidden="true"></i><div><strong>Monterey</strong><span>The last version of each app</span></div></a>
           </div>
         </div>
       </div>
@@ -278,6 +288,8 @@ claude --model claude-opus-4-6</code></pre>
           <details class="faq__item"><summary>What is the last GitHub Desktop for an old Mac?</summary><div class="faq__a"><p>GitHub Desktop 3.1.7 for El Capitan and Sierra, 3.3.13 for High Sierra and Mojave, 3.4.16 for Catalina, 3.5.2 for Big Sur and 3.6.7 for Monterey. They are GitHub's original builds, signed and notarized. <a href="/mac-antiguo/github/README.en.html">Read the guide</a></p></div></details>
           <details class="faq__item"><summary>How do I install ffmpeg on an old Mac without Homebrew?</summary><div class="faq__a"><p>With MacPorts: install the MacPorts package for your macOS and run sudo port install ffmpeg. It works from OS X 10.11 El Capitan to Monterey (tested on Catalina). <a href="/mac-antiguo/ffmpeg/README.en.html">Read the guide</a></p></div></details>
           <details class="faq__item"><summary>Which DisplayLink driver works on an old Mac?</summary><div class="faq__a"><p>DisplayLink 4.3.1 for El Capitan, Sierra and High Sierra, 5.2.6 for Mojave, DisplayLink Manager 1.4.0 for Catalina (tested) and 1.9.0 for Big Sur. The current installer needs macOS 12.3. <a href="/mac-antiguo/displaylink/README.en.html">Read the guide</a></p></div></details>
+          <details class="faq__item"><summary>What is the last Xcode for an old Mac?</summary><div class="faq__a"><p>Xcode 10.1 for High Sierra, 11.3.1 for Mojave, 12.4 for Catalina, 13.2.1 for Big Sur and 14.2 for Monterey, according to Apple. For Homebrew, MacPorts or Node, their Command Line Tools are enough (12.4 tested on Catalina). <a href="/mac-antiguo/xcode/README.en.html">Read the guide</a></p></div></details>
+          <details class="faq__item"><summary>Which Electron version runs on an old Mac?</summary><div class="faq__a"><p>Electron 19 on Sierra and El Capitan, 26 on High Sierra and Mojave, 32 on Catalina (tested), 37 on Big Sur and 43 on Monterey. An Electron app runs if its version uses one of those or older. <a href="/mac-antiguo/electron/README.en.html">Read the guide</a></p></div></details>
         </div>
       </div>
     </section>

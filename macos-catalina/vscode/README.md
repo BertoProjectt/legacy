@@ -40,6 +40,8 @@
 - La extensión Claude Code 2.x trae un binario para macOS 13 y el panel muere con `Claude Code process terminated by signal SIGABRT` y el error `dyld: Symbol not found: __ZTVNSt3__115basic_stringbuf…`.
 - VS Code se **autoactualiza** a una versión que ya no abre, y la CLI de Claude Code **reinstala la extensión 2.x** por su cuenta.
 
+Por qué: VS Code es una app de Electron, y desde Electron 33 pide macOS 11. Mira [Electron para cada macOS](../../mac-antiguo/electron/).
+
 ## Paso a paso
 
 ### 1. VS Code 1.94.2 (universal)

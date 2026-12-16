@@ -37,6 +37,8 @@
 - The Claude Code 2.x extension: `Claude Code process terminated by signal SIGABRT` + `dyld: Symbol not found: __ZTVNSt3__115basic_stringbuf…`.
 - VS Code **auto-updates** into a version that won't open, and the Claude Code CLI **reinstalls extension 2.x** by itself.
 
+Why: VS Code is an Electron app, and Electron 33 and later need macOS 11. See [Electron for each macOS](../../mac-antiguo/electron/README.en.md).
+
 ## Step by step
 
 ### 1. VS Code 1.94.2 (universal)

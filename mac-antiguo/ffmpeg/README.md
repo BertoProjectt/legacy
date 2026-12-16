@@ -66,6 +66,9 @@ Homebrew no admite macOS 10.15 ni anteriores, y en Mac Intel con Big Sur o Monte
 **¿Por qué un ffmpeg descargado dice "dyld: Symbol not found"?**
 Porque las compilaciones estáticas actuales están hechas para macOS 12 o posterior. Usa MacPorts, que compila ffmpeg para tu sistema.
 
+**¿Necesito Xcode para instalar ffmpeg con MacPorts?**
+No hace falta Xcode entero: bastan las Command Line Tools de tu sistema (12.4 en Catalina). Ver [Xcode para cada macOS](../xcode/).
+
 ## Fuentes
 
 - [Instaladores de MacPorts por macOS](https://www.macports.org/install.php) · [MacPorts 2.12.7 en GitHub](https://github.com/macports/macports-base/releases/tag/v2.12.7)

@@ -191,6 +191,8 @@ mac-antiguo/python-homebrew/README.md:
   a: 'MacPorts. Publica un instalador para cada versión de macOS y en Catalina lo hemos usado para instalar ffmpeg 9.0.2, Node 20 y Python 3.14. Se usa como Homebrew: sudo port install y el nombre del paquete.'
 - q: ¿Sirve el instalador de python.org en Catalina?
   a: 'Según la documentación de Python, los instaladores actuales piden normalmente macOS 10.15 o superior, así que deberían servir en Catalina. No lo hemos probado: nosotros usamos uv.'
+- q: ¿Qué Command Line Tools necesito para MacPorts o uv en un Mac antiguo?
+  a: 'Las de la última versión de Xcode de tu sistema: 12.4 en Catalina (las que usamos), 11.3.1 en Mojave, 10.1 en High Sierra. Ver Xcode para cada macOS.'
 mac-antiguo/python-homebrew/README.en.md:
 - q: Does Homebrew work on macOS Catalina?
   a: Not officially. Homebrew doesn't support macOS 10.15 Catalina or older on Intel Macs, and on Big Sur or later with Intel it only gives tier 3 support. On Catalina use MacPorts for packages and uv for Python, both tested.
@@ -202,6 +204,8 @@ mac-antiguo/python-homebrew/README.en.md:
   a: 'MacPorts. It publishes an installer for each macOS version, and on Catalina we used it to install ffmpeg 9.0.2, Node 20 and Python 3.14. It works like Homebrew: sudo port install and the package name.'
 - q: Does the python.org installer work on Catalina?
   a: 'Per the Python docs, current installers usually need macOS 10.15 or later, so they should work on Catalina. We haven''t tested it: we use uv.'
+- q: Which Command Line Tools do I need for MacPorts or uv on an old Mac?
+  a: 'Those of the last Xcode for your system: 12.4 on Catalina (the ones we use), 11.3.1 on Mojave, 10.1 on High Sierra. See Xcode for each macOS.'
 mac-antiguo/adaptar/README.md:
 - q: ¿Por qué no ejecutar directamente los scripts de Catalina?
   a: Porque cada versión de macOS trae librerías distintas. A Catalina le faltaban unos símbolos concretos; a Big Sur o Monterey les faltarán otros (o menos), y a Mojave más. El script hay que ajustarlo a lo que falta en tu sistema.
@@ -453,6 +457,8 @@ mac-antiguo/ffmpeg/README.md:
   a: Homebrew no admite macOS 10.15 ni anteriores, y en Mac Intel con Big Sur o Monterey solo da soporte de nivel 3, casi sin paquetes ya hechos.
 - q: '¿Por qué un ffmpeg descargado dice "dyld: Symbol not found"?'
   a: Porque las compilaciones estáticas actuales están hechas para macOS 12 o posterior. Usa MacPorts, que compila ffmpeg para tu sistema.
+- q: ¿Necesito Xcode para instalar ffmpeg con MacPorts?
+  a: 'No hace falta Xcode entero: bastan las Command Line Tools de tu sistema (12.4 en Catalina). Ver Xcode para cada macOS.'
 mac-antiguo/ffmpeg/README.en.md:
 - q: How do I install ffmpeg on a Mac without Homebrew?
   a: 'With MacPorts: install the MacPorts package for your macOS from macports.org and run sudo port install ffmpeg. It works from OS X 10.11 El Capitan to the current macOS.'
@@ -462,6 +468,8 @@ mac-antiguo/ffmpeg/README.en.md:
   a: Homebrew doesn't support macOS 10.15 or older, and on Intel Macs with Big Sur or Monterey it only offers tier 3 support, with almost no ready-made packages.
 - q: 'Why does a downloaded ffmpeg say "dyld: Symbol not found"?'
   a: Because current static builds are made for macOS 12 or later. Use MacPorts, which builds ffmpeg for your system.
+- q: Do I need Xcode to install ffmpeg with MacPorts?
+  a: 'Not the full Xcode: your system''s Command Line Tools are enough (12.4 on Catalina). See Xcode for each macOS.'
 mac-antiguo/displaylink/README.md:
 - q: ¿Qué driver de DisplayLink funciona en macOS Catalina?
   a: 'DisplayLink Manager 1.4.0, que pide macOS 10.15. Lo probamos en un MacBook Pro de 2013 con 10.15.7 y un monitor USB: va a 1920×1080 a 60 Hz, con tirones del ratón cuando la CPU está ocupada.'

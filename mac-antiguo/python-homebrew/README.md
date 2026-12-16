@@ -94,6 +94,9 @@ MacPorts. Publica un instalador para cada versión de macOS y en Catalina lo hem
 **¿Sirve el instalador de python.org en Catalina?**
 Según la documentación de Python, los instaladores actuales piden normalmente macOS 10.15 o superior, así que deberían servir en Catalina. No lo hemos probado: nosotros usamos uv.
 
+**¿Qué Command Line Tools necesito para MacPorts o uv en un Mac antiguo?**
+Las de la última versión de Xcode de tu sistema: 12.4 en Catalina (las que usamos), 11.3.1 en Mojave, 10.1 en High Sierra. Ver [Xcode para cada macOS](../xcode/).
+
 ## Fuentes
 
 - [Homebrew: niveles de soporte (Support Tiers)](https://docs.brew.sh/Support-Tiers): Intel con Big Sur a Tahoe en nivel 3, Catalina y anteriores sin soporte, fin de Intel a partir de septiembre de 2027
