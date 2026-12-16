@@ -362,6 +362,24 @@ mac-antiguo/node/README.en.md:
   a: Node 22, an LTS line, whose official binaries ask for macOS 11.0. From Node 24 they ask for macOS 13.5.
 - q: Why does the nodejs.org installer fail on my old Mac?
   a: Because the front page always offers the current version, which needs macOS 13.5. Install an older line with nvm or MacPorts as shown above.
+mac-antiguo/codex/README.md:
+- q: ¿Funciona Codex CLI en macOS Catalina?
+  a: 'Sí, sin parches: npm install -g @openai/codex instala el binario oficial, que pide macOS 10.12. Probamos el inicio de sesión y codex exec en 10.15.7.'
+- q: ¿Funciona Codex CLI en Mojave o High Sierra?
+  a: 'No lo hemos probado, pero nada debería impedirlo: el binario pide 10.12 y el paquete necesita Node 16, cuyos binarios oficiales piden 10.13.'
+- q: ¿Por qué no funciona el modo voz de Codex en mi Mac?
+  a: Los archivos de voz del paquete piden macOS 14.0. El resto de Codex no los usa.
+- q: ¿Codex o Claude Code en un Mac antiguo?
+  a: Codex se instala tal cual en Catalina. El binario oficial de Claude Code pide macOS 13, así que en Catalina necesita librerías puente; los dos funcionan ahí.
+mac-antiguo/codex/README.en.md:
+- q: Does Codex CLI work on macOS Catalina?
+  a: 'Yes, with no patch: npm install -g @openai/codex installs the official binary, which asks for macOS 10.12. We tested signing in and codex exec on 10.15.7.'
+- q: Does Codex CLI work on Mojave or High Sierra?
+  a: 'We haven''t tested it, but nothing should stop it: the binary asks for 10.12 and the package needs Node 16, whose official binaries ask for 10.13.'
+- q: Why doesn't Codex voice mode work on my Mac?
+  a: The voice files in the package ask for macOS 14.0. The rest of Codex does not use them.
+- q: Codex or Claude Code on an old Mac?
+  a: Codex installs as is on Catalina. Claude Code's official binary asks for macOS 13, so on Catalina it needs bridge libraries; both work there.
 macos-catalina/claude-code/README.md:
 - q: ¿Funciona Claude Code en macOS Catalina?
   a: Sí. La versión oficial pide macOS 13, pero en macOS 10.15.7 Catalina el binario nativo oficial (probado con la 2.1.337, diciembre de 2026) funciona enlazado a tres dylibs puente que actualizar-claude-code.sh compila en tu propio Mac, y responde con Claude Opus 5.5. Sin actualizar macOS y sin tocar SIP.

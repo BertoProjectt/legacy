@@ -45,6 +45,8 @@ codex login status
 | `codex: command not found` | Abre una terminal nueva o carga nvm; el binario queda en `$(npm bin -g)` |
 | `Not logged in` | Ejecuta `codex login` |
 
+¿Otro macOS? Mira [Codex CLI en un Mac antiguo](../../mac-antiguo/codex).
+
 ## Cómo deshacerlo
 
 ```bash

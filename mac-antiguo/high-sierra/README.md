@@ -22,6 +22,7 @@
 | **Spotify** | **1.2.20.1218** ([ver](../spotify)) |
 | **GitHub Desktop** | **3.3.13** ([ver](../github)) |
 | **GitHub CLI (`gh`)** | ❔ Sin probar (Go 1.21 y posteriores piden 10.15 oficialmente) |
+| **[Codex CLI](../codex)** (OpenAI) | ❔ Sin probar, debería funcionar con Node 16 |
 | **Electron** (para apps propias) | 26 |
 | **[Node.js](../node)** (binarios oficiales) | 16 |
 

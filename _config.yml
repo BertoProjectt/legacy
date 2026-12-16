@@ -398,6 +398,20 @@ defaults:
       locale: es_ES
       description: "Qué Node.js funciona en cada macOS antiguo: 16 en High Sierra y Mojave, 20 en Catalina (22 probado), 22 en Big Sur y Monterey. Node 24 pide macOS 13.5."
   - scope:
+      path: "mac-antiguo/codex/README.en.md"
+    values:
+      title: "Codex CLI on an old Mac: Catalina, Mojave, Big Sur"
+      lang: en
+      locale: en_US
+      description: "Does OpenAI's Codex CLI run on old macOS? Its binary asks for 10.12: works on Catalina as is (tested), needs Node 16 on Mojave and High Sierra. Voice needs 14."
+  - scope:
+      path: "mac-antiguo/codex/README.md"
+    values:
+      title: "Codex CLI en un Mac antiguo: Catalina, Mojave, Big Sur"
+      lang: es
+      locale: es_ES
+      description: "¿Funciona la Codex CLI de OpenAI en un macOS antiguo? Su binario pide 10.12: va tal cual en Catalina (probado) y con Node 16 en Mojave y High Sierra. La voz pide 14."
+  - scope:
       path: "mac-antiguo/spotify/README.en.md"
     values:
       title: "Last Spotify for old Macs: Mojave, Catalina, Big Sur"

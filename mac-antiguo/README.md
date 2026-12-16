@@ -32,6 +32,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple Silicon
 | **Firefox** | 115 ESR (parches hasta marzo de 2027) | Actual (162, pide 10.15) ✅ | Actual | Actual |
 | **VS Code** | 1.85 | 1.97.2 Intel / 1.94.2 universal ✅ ([guía](../macos-catalina/vscode)) | 1.106 | Actual (pide macOS 12) |
 | **[Spotify](spotify)** | 1.2.20.1218 | 1.2.37.701 ✅ ([guía](../macos-catalina/spotify)) | 1.2.66.447 | 1.2.98.301 |
+| **[Codex CLI](codex)** (OpenAI) | ❔ Con Node 16, sin probar | ✅ Tal cual ([guía](../macos-catalina/codex)) | ❔ Debería funcionar | ❔ Debería funcionar |
 | **[GitHub Desktop](github)** | 3.3.13 | 3.4.16 ✅ ([guía](../macos-catalina/github)) | 3.5.2 | 3.6.7 |
 | **Electron** (para apps propias) | 26 | 32 | 33 o más | 33 o más |
 | **[Node.js](node)** (binarios oficiales) | 16 | 20 (22 ✅ en la práctica) | 22 | 22 |
@@ -41,7 +42,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple Silicon
 
 Por sistema: [Sierra y El Capitan](sierra) · [High Sierra](high-sierra) · [Mojave](mojave) · [Big Sur](big-sur) · [Monterey](monterey) · [Catalina](../macos-catalina).
 
-Detalle y fuentes: [ChatGPT, Gemini y Claude](ia) · [Claude: web, app y Code, qué elegir](claude) · [navegadores (Chrome y Firefox)](navegadores) · [VS Code](vscode) · [Claude Code](claude-code) · [Claude Desktop](claude-desktop) · [Python y Homebrew](python-homebrew) · [Spotify](spotify) · [GitHub Desktop y gh](github) · [Node.js](node).
+Detalle y fuentes: [ChatGPT, Gemini y Claude](ia) · [Claude: web, app y Code, qué elegir](claude) · [navegadores (Chrome y Firefox)](navegadores) · [VS Code](vscode) · [Claude Code](claude-code) · [Claude Desktop](claude-desktop) · [Python y Homebrew](python-homebrew) · [Spotify](spotify) · [GitHub Desktop y gh](github) · [Node.js](node) · [Codex CLI](codex).
 
 > Si tu Mac **puede** actualizar a una versión mayor de macOS, esta web no te va a decir que lo hagas: la idea es seguir con el sistema que tienes. Pero sí te dirá cuándo una app ya no tiene arreglo razonable en él.
 

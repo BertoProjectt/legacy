@@ -22,6 +22,7 @@
 | **Spotify** | **1.2.66.447** ([see](../spotify/README.en.md)) |
 | **GitHub Desktop** | **3.5.2** ([see](../github/README.en.md)) |
 | **GitHub CLI (`gh`)** | 2.82.x (`minos 11.0`) |
+| **[Codex CLI](../codex/README.en.md)** (OpenAI) | ❔ Untested, should work (binary asks for 10.12) |
 | **Electron** (for your own apps) | 33 or later |
 | **[Node.js](../node/README.en.md)** (official binaries) | 22 |
 
