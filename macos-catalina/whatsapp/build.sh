@@ -56,7 +56,8 @@ fi
 # 4. Firma local (la misma identidad que el port de Claude si existe; si no, ad hoc)
 SIGN_ID=$(security find-identity -p codesigning 2>/dev/null | awk '/"Claude Port Local Signing"/{print $2; exit}')
 codesign --force --deep --sign "${SIGN_ID:--}" "$OUT"
-codesign --verify --deep --strict "$OUT" && echo "Firma correcta (${SIGN_ID:+Claude Port Local Signing}${SIGN_ID:-ad hoc})"
+if [ -n "$SIGN_ID" ]; then QUIEN="Claude Port Local Signing"; else QUIEN="ad hoc"; fi
+codesign --verify --deep --strict "$OUT" && echo "Firma correcta ($QUIEN)"
 
 if [ "${1:-}" = "--test" ]; then
   rm -rf /tmp/wa-test

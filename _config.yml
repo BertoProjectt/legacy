@@ -498,6 +498,20 @@ defaults:
       locale: es_ES
       description: "El Telegram Desktop actual funciona desde macOS 10.13 (probado en Catalina). Versiones oficiales para Mac más antiguos: 4.9.9 Sierra, 2.4.4 El Capitan, 1.8.15 Mavericks."
   - scope:
+      path: "macos-catalina/whatsapp/README.en.md"
+    values:
+      title: "WhatsApp on macOS Catalina: how to use it without upgrading (tested)"
+      lang: en
+      locale: en_US
+      description: "The WhatsApp Mac app needs macOS 11. On Catalina 10.15, run official WhatsApp Web as its own app with Electron 32.3.3: one script, notifications, tested."
+  - scope:
+      path: "macos-catalina/whatsapp/README.md"
+    values:
+      title: "WhatsApp en macOS Catalina: cómo usarlo sin actualizar (probado)"
+      lang: es
+      locale: es_ES
+      description: "La app de WhatsApp para Mac pide macOS 11. En Catalina 10.15, WhatsApp Web oficial como app propia con Electron 32.3.3: un script, notificaciones, probado."
+  - scope:
       path: "mac-antiguo/office/README.en.md"
     values:
       title: "Microsoft Office for old Macs: last Word & Excel for Catalina, Mojave"

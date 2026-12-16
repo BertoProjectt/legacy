@@ -16,6 +16,7 @@ Guías probadas en un **MacBook Pro de finales de 2013** (MacBookPro11,1: Intel 
 | **Claude Desktop** | ✅ | App oficial 18.57950.1 portada a Electron 32 | [claude-desktop](claude-desktop) |
 | **VS Code** + extensión Claude Code | ✅ | VS Code 1.94.2 / 1.97.2 Intel + extensión 1.0.31 | [vscode](vscode) |
 | **GitHub** (CLI `gh` y GitHub Desktop) | ✅ | `gh` 2.107.0 con puente + GitHub Desktop 3.4.16 | [github](github) |
+| **WhatsApp** | ✅ | WhatsApp Web oficial en una app con Electron 32.3.3 (la oficial pide macOS 11) | [whatsapp](whatsapp) |
 | **Spotify** | ✅ | 1.2.37.701 + icono nuevo | [spotify](spotify) |
 | **ffmpeg** | ✅ | 9.0.2 con MacPorts | [ffmpeg](ffmpeg) |
 | **Codex CLI** (OpenAI) | ✅ | codex-cli 0.175.0 con npm | [codex](codex) |

@@ -95,3 +95,8 @@
   en: Last Office for your Mac
   es_txt: Word, Excel y PowerPoint de cada macOS; 16.66 en Catalina.
   en_txt: Word, Excel and PowerPoint for each macOS; 16.66 on Catalina.
+- dir: macos-catalina/whatsapp
+  es: WhatsApp en Catalina
+  en: WhatsApp on Catalina
+  es_txt: La app oficial pide macOS 11; WhatsApp Web en una app propia, probado.
+  en_txt: The official app needs macOS 11; WhatsApp Web in its own app, tested.

@@ -69,6 +69,7 @@ find the latest version that works, check its signature, block updates and docum
 | The official **Claude Desktop** app (18.57950.1) | Rebuilt on **Electron 32.3.3** with shims and bridge dylibs | [claude-desktop](macos-catalina/claude-desktop/README.en.md) |
 | **VS Code** + Claude Code extension | VS Code **1.94.2** / 1.97.2 (Intel) + extension **1.0.31** | [vscode](macos-catalina/vscode/README.en.md) |
 | **GitHub** (`gh` CLI and GitHub Desktop) | `gh` **2.107.0** with a small bridge + GitHub Desktop **3.4.16** | [github](macos-catalina/github/README.en.md) |
+| **WhatsApp** | Official WhatsApp Web in its own app on **Electron 32.3.3** (the official app needs macOS 11) | [whatsapp](macos-catalina/whatsapp/README.en.md) |
 | **Spotify** | **1.2.37.701** (last version for 10.15) + new icon + updates blocked; Alexa via Spotify Connect | [spotify](macos-catalina/spotify/README.en.md) |
 | **ffmpeg** | MacPorts `ffmpeg 9.0.2` (Homebrew is gone, static builds need macOS 12) | [ffmpeg](macos-catalina/ffmpeg/README.en.md) |
 | **Codex CLI** (OpenAI) | `npm install -g @openai/codex` (0.175.0, no patch needed) | [codex](macos-catalina/codex/README.en.md) |
@@ -118,7 +119,7 @@ mac-antiguo/               # what runs on each old macOS (10.11 to 12): ia/ clau
 macos-catalina/            # one folder per app, README.md (ES) + README.en.md (EN) + scripts
   claude-code/  claude-desktop/  vscode/  github/  spotify/  ffmpeg/  codex/  subtitulos-vosk/
   uv-python-graphify/  control-desde-movil/  tapa-cerrada/  skills-claude-code/  displaylink/
-  echo-dot-alexa/  iconos-apps/  gather/  red-y-dns/  phonebox/
+  echo-dot-alexa/  iconos-apps/  gather/  red-y-dns/  phonebox/  whatsapp/
 educaandos/                 # Linux (EducaandOS, school computers) — small, in progress
 AGENTS.md                  # universal instructions for any AI agent
 AGENTS.override.md         # the same, adapted to Codex (Codex reads it instead of AGENTS.md)

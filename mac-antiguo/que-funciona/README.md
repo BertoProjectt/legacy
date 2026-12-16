@@ -44,6 +44,7 @@
 | [LibreOffice](../libreoffice/) | **7.2.7** | 📚 Según el fabricante |
 | [Microsoft Office](../office/) | Sin datos | — Sin datos |
 | [Zoom](../zoom/) | Ya no (Zoom lo dejó en 2024) | ❌ No funciona |
+| [WhatsApp](../../macos-catalina/whatsapp/) | Sin datos | — Sin datos |
 | [Telegram](../telegram/) | **2.4.4** | 📚 Según el fabricante |
 | [Discord](../discord/) | Sin datos | — Sin datos |
 | [Xcode y Command Line Tools](../xcode/) | Sin datos | — Sin datos |
@@ -72,6 +73,7 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [LibreOffice](../libreoffice/) | **7.3.7** | 📚 Según el fabricante |
 | [Microsoft Office](../office/) | **16.30** | 📚 Según el fabricante |
 | [Zoom](../zoom/) | Ya no (Zoom lo dejó en 2024) | ❌ No funciona |
+| [WhatsApp](../../macos-catalina/whatsapp/) | Sin datos | — Sin datos |
 | [Telegram](../telegram/) | **4.9.9** | 📚 Según el fabricante |
 | [Discord](../discord/) | Sin datos | — Sin datos |
 | [Xcode y Command Line Tools](../xcode/) | Sin datos | — Sin datos |
@@ -100,6 +102,7 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [LibreOffice](../libreoffice/) | **7.4.7** | 📚 Según el fabricante |
 | [Microsoft Office](../office/) | **16.43** | 📚 Según el fabricante |
 | [Zoom](../zoom/) | 6.7.6, ya no entra en reuniones | ❌ No funciona |
+| [WhatsApp](../../macos-catalina/whatsapp/) | Sin datos | — Sin datos |
 | [Telegram](../telegram/) | **Actual (7.5.3)** | 📚 Según el fabricante |
 | [Discord](../discord/) | **0.0.297** | 📚 Según el fabricante |
 | [Xcode y Command Line Tools](../xcode/) | **10.1** | 📚 Según el fabricante |
@@ -128,6 +131,7 @@ Más detalle de este sistema: [macOS 10.13 High Sierra](../high-sierra/).
 | [LibreOffice](../libreoffice/) | **7.5.9** | 📚 Según el fabricante |
 | [Microsoft Office](../office/) | **16.54** | 📚 Según el fabricante |
 | [Zoom](../zoom/) | 6.7.6, ya no entra en reuniones | ❌ No funciona |
+| [WhatsApp](../../macos-catalina/whatsapp/) | Sin datos | — Sin datos |
 | [Telegram](../telegram/) | **Actual (7.5.3)** | 📚 Según el fabricante |
 | [Discord](../discord/) | **0.0.297** | 📚 Según el fabricante |
 | [Xcode y Command Line Tools](../xcode/) | **11.3.1** | 📚 Según el fabricante |
@@ -156,6 +160,7 @@ Más detalle de este sistema: [macOS 10.14 Mojave](../mojave/).
 | [LibreOffice](../libreoffice/) | **25.8.7** | ✅ Probado |
 | [Microsoft Office](../office/) | **16.66 (instalador comprobado)** | 📚 Según el fabricante |
 | [Zoom](../zoom/) | **Actual (7.2.5)** | ✅ Probado |
+| [WhatsApp](../../macos-catalina/whatsapp/) | **WhatsApp Web en app propia (Electron 32)** | ✅ Probado |
 | [Telegram](../telegram/) | **Actual (7.5.3)** | ✅ Probado |
 | [Discord](../discord/) | **0.0.336** | ✅ Probado |
 | [Xcode y Command Line Tools](../xcode/) | **12.4 (Command Line Tools probadas)** | ✅ Probado |
@@ -184,6 +189,7 @@ Todas las guías paso a paso de Catalina: [macOS Catalina](../../macos-catalina/
 | [LibreOffice](../libreoffice/) | **Actual (26.8)** | 📚 Según el fabricante |
 | [Microsoft Office](../office/) | **16.77** | 📚 Según el fabricante |
 | [Zoom](../zoom/) | **Actual** | 📚 Según el fabricante |
+| [WhatsApp](../../macos-catalina/whatsapp/) | **App oficial (pide macOS 11)** | 📚 Según el fabricante |
 | [Telegram](../telegram/) | **Actual** | 📚 Según el fabricante |
 | [Discord](../discord/) | **0.0.402** | 📚 Según el fabricante |
 | [Xcode y Command Line Tools](../xcode/) | **13.2.1** | 📚 Según el fabricante |
@@ -212,6 +218,7 @@ Más detalle de este sistema: [macOS 11 Big Sur](../big-sur/).
 | [LibreOffice](../libreoffice/) | **Actual (26.8)** | 📚 Según el fabricante |
 | [Microsoft Office](../office/) | **16.88** | 📚 Según el fabricante |
 | [Zoom](../zoom/) | **Actual** | 📚 Según el fabricante |
+| [WhatsApp](../../macos-catalina/whatsapp/) | **App oficial** | 📚 Según el fabricante |
 | [Telegram](../telegram/) | **Actual** | 📚 Según el fabricante |
 | [Discord](../discord/) | **0.0.419** | 📚 Según el fabricante |
 | [Xcode y Command Line Tools](../xcode/) | **14.2** | 📚 Según el fabricante |

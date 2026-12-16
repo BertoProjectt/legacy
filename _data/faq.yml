@@ -1032,3 +1032,25 @@ macos-catalina/control-desde-movil/README.en.md:
   a: That list stores a key in the Secure Enclave, and Intel Macs without a T2 chip don't have one. The Mac connects without a device, so it isn't listed.
 - q: How do I start new sessions on the Mac from my phone?
   a: Run claude remote-control --name "My MacBook" on the Mac. When it says Connected, open Code on your phone, start a new session and pick that environment.
+macos-catalina/whatsapp/README.md:
+- q: ¿Hay WhatsApp para macOS Catalina?
+  a: 'No hay versión oficial: la app de WhatsApp para Mac pide macOS 11 Big Sur. Lo que sí funciona en Catalina es WhatsApp Web oficial dentro de una app propia hecha con Electron 32.3.3, que probamos en un MacBook Pro de 2013 con macOS 10.15.7.'
+- q: ¿Es seguro? ¿Es un WhatsApp modificado?
+  a: 'No es un cliente modificado: la ventana carga web.whatsapp.com, el WhatsApp Web oficial, con su cifrado de extremo a extremo. El código propio son unas 100 líneas (app/main.js) que puedes leer, y Electron se descarga de su GitHub oficial con el SHA-256 comprobado.'
+- q: ¿Por qué no funciona la app de whatsapp.com en Catalina?
+  a: Porque es una app nativa nueva que exige macOS 11 o posterior. La antigua WhatsApp Desktop de Electron ya no existe y las copias viejas se actualizan solas y dejan de abrir.
+- q: ¿Tengo notificaciones y contador de mensajes?
+  a: Sí. La app pide permiso de notificaciones la primera vez y pone el número de mensajes sin leer en el icono del Dock.
+- q: ¿Puedo mandar notas de voz?
+  a: Sí, la app deja usar el micrófono; macOS te pedirá permiso la primera vez.
+macos-catalina/whatsapp/README.en.md:
+- q: Is there WhatsApp for macOS Catalina?
+  a: 'There''s no official version: the WhatsApp app for Mac needs macOS 11 Big Sur. What does work on Catalina is the official WhatsApp Web inside an app built with Electron 32.3.3, which we tested on a 2013 MacBook Pro running macOS 10.15.7.'
+- q: Is it safe? Is it a modified WhatsApp?
+  a: 'It isn''t a modified client: the window loads web.whatsapp.com, the official WhatsApp Web, with its end-to-end encryption. Our own code is about 100 lines (app/main.js) you can read, and Electron is downloaded from its official GitHub with the SHA-256 checked.'
+- q: Why doesn't the whatsapp.com app work on Catalina?
+  a: Because it's a new native app that requires macOS 11 or later. The old Electron WhatsApp Desktop no longer exists, and old copies update themselves and stop opening.
+- q: Do I get notifications and an unread count?
+  a: Yes. The app asks for notification permission the first time and shows the unread count on its Dock icon.
+- q: Can I send voice notes?
+  a: Yes, the app can use the microphone; macOS asks for permission the first time.

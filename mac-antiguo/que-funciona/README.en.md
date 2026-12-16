@@ -44,6 +44,7 @@ Not sure which one you have? Apple menu → **About This Mac**, or in Terminal: 
 | [LibreOffice](../libreoffice/README.en.md) | **7.2.7** | 📚 Per the vendor |
 | [Microsoft Office](../office/README.en.md) | No data | — No data |
 | [Zoom](../zoom/README.en.md) | No longer (Zoom dropped it in 2024) | ❌ Doesn't work |
+| [WhatsApp](../../macos-catalina/whatsapp/README.en.md) | No data | — No data |
 | [Telegram](../telegram/README.en.md) | **2.4.4** | 📚 Per the vendor |
 | [Discord](../discord/README.en.md) | No data | — No data |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | No data | — No data |
@@ -72,6 +73,7 @@ More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 | [LibreOffice](../libreoffice/README.en.md) | **7.3.7** | 📚 Per the vendor |
 | [Microsoft Office](../office/README.en.md) | **16.30** | 📚 Per the vendor |
 | [Zoom](../zoom/README.en.md) | No longer (Zoom dropped it in 2024) | ❌ Doesn't work |
+| [WhatsApp](../../macos-catalina/whatsapp/README.en.md) | No data | — No data |
 | [Telegram](../telegram/README.en.md) | **4.9.9** | 📚 Per the vendor |
 | [Discord](../discord/README.en.md) | No data | — No data |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | No data | — No data |
@@ -100,6 +102,7 @@ More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 | [LibreOffice](../libreoffice/README.en.md) | **7.4.7** | 📚 Per the vendor |
 | [Microsoft Office](../office/README.en.md) | **16.43** | 📚 Per the vendor |
 | [Zoom](../zoom/README.en.md) | 6.7.6, can no longer join meetings | ❌ Doesn't work |
+| [WhatsApp](../../macos-catalina/whatsapp/README.en.md) | No data | — No data |
 | [Telegram](../telegram/README.en.md) | **Current (7.5.3)** | 📚 Per the vendor |
 | [Discord](../discord/README.en.md) | **0.0.297** | 📚 Per the vendor |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | **10.1** | 📚 Per the vendor |
@@ -128,6 +131,7 @@ More on this system: [macOS 10.13 High Sierra](../high-sierra/README.en.md).
 | [LibreOffice](../libreoffice/README.en.md) | **7.5.9** | 📚 Per the vendor |
 | [Microsoft Office](../office/README.en.md) | **16.54** | 📚 Per the vendor |
 | [Zoom](../zoom/README.en.md) | 6.7.6, can no longer join meetings | ❌ Doesn't work |
+| [WhatsApp](../../macos-catalina/whatsapp/README.en.md) | No data | — No data |
 | [Telegram](../telegram/README.en.md) | **Current (7.5.3)** | 📚 Per the vendor |
 | [Discord](../discord/README.en.md) | **0.0.297** | 📚 Per the vendor |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | **11.3.1** | 📚 Per the vendor |
@@ -156,6 +160,7 @@ More on this system: [macOS 10.14 Mojave](../mojave/README.en.md).
 | [LibreOffice](../libreoffice/README.en.md) | **25.8.7** | ✅ Tested |
 | [Microsoft Office](../office/README.en.md) | **16.66 (installer checked)** | 📚 Per the vendor |
 | [Zoom](../zoom/README.en.md) | **Current (7.2.5)** | ✅ Tested |
+| [WhatsApp](../../macos-catalina/whatsapp/README.en.md) | **WhatsApp Web in its own app (Electron 32)** | ✅ Tested |
 | [Telegram](../telegram/README.en.md) | **Current (7.5.3)** | ✅ Tested |
 | [Discord](../discord/README.en.md) | **0.0.336** | ✅ Tested |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | **12.4 (Command Line Tools tested)** | ✅ Tested |
@@ -184,6 +189,7 @@ Every step-by-step Catalina guide: [macOS Catalina](../../macos-catalina/README.
 | [LibreOffice](../libreoffice/README.en.md) | **Current (26.8)** | 📚 Per the vendor |
 | [Microsoft Office](../office/README.en.md) | **16.77** | 📚 Per the vendor |
 | [Zoom](../zoom/README.en.md) | **Current** | 📚 Per the vendor |
+| [WhatsApp](../../macos-catalina/whatsapp/README.en.md) | **Official app (needs macOS 11)** | 📚 Per the vendor |
 | [Telegram](../telegram/README.en.md) | **Current** | 📚 Per the vendor |
 | [Discord](../discord/README.en.md) | **0.0.402** | 📚 Per the vendor |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | **13.2.1** | 📚 Per the vendor |
@@ -212,6 +218,7 @@ More on this system: [macOS 11 Big Sur](../big-sur/README.en.md).
 | [LibreOffice](../libreoffice/README.en.md) | **Current (26.8)** | 📚 Per the vendor |
 | [Microsoft Office](../office/README.en.md) | **16.88** | 📚 Per the vendor |
 | [Zoom](../zoom/README.en.md) | **Current** | 📚 Per the vendor |
+| [WhatsApp](../../macos-catalina/whatsapp/README.en.md) | **Official app** | 📚 Per the vendor |
 | [Telegram](../telegram/README.en.md) | **Current** | 📚 Per the vendor |
 | [Discord](../discord/README.en.md) | **0.0.419** | 📚 Per the vendor |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | **14.2** | 📚 Per the vendor |

@@ -253,6 +253,18 @@ apps:
       catalina: {s: ok, es: "Actual (7.2.5)", en: "Current (7.2.5)"}
       big-sur: {s: doc, es: "Actual", en: "Current"}
       monterey: {s: doc, es: "Actual", en: "Current"}
+  - id: whatsapp
+    es: WhatsApp
+    en: WhatsApp
+    ref: ../macos-catalina/whatsapp
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: none}
+      mojave: {s: none}
+      catalina: {s: ok, es: "WhatsApp Web en app propia (Electron 32)", en: "WhatsApp Web in its own app (Electron 32)"}
+      big-sur: {s: doc, es: "App oficial (pide macOS 11)", en: "Official app (needs macOS 11)"}
+      monterey: {s: doc, es: "App oficial", en: "Official app"}
   - id: telegram
     es: Telegram
     en: Telegram
