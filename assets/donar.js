@@ -22,7 +22,7 @@
     box.setAttribute('aria-modal', 'true');
     box.setAttribute('aria-label', es ? 'Donar' : 'Donate');
     box.innerHTML = '<div class="kofi__box"><div class="kofi__bar"><strong>' + (es ? 'Apoya /legacy_' : 'Support /legacy_') + '</strong><span class="kofi__tools">' +
-      '<a class="kofi__ico" href="' + URL_KOFI + '" target="_blank" rel="noopener" title="' + (es ? 'Abrir en otra pestaña' : 'Open in a new tab') + '" aria-label="' + (es ? 'Abrir en otra pestaña' : 'Open in a new tab') + '">' + ICO_OPEN + '</a>' +
+      '<a class="kofi__ico" data-cta="cafe-ventana" href="' + URL_KOFI + '" target="_blank" rel="noopener" title="' + (es ? 'Abrir en otra pestaña' : 'Open in a new tab') + '" aria-label="' + (es ? 'Abrir en otra pestaña' : 'Open in a new tab') + '">' + ICO_OPEN + '</a>' +
       '<button class="kofi__ico kofi__x" type="button" title="' + (es ? 'Cerrar' : 'Close') + '" aria-label="' + (es ? 'Cerrar' : 'Close') + '">' + ICO_X + '</button></span></div>' +
       '<iframe title="Ko-fi" src="' + URL_KOFI + '/?hidefeed=true&widget=true&embed=true"></iframe></div>';
     box.addEventListener('click', function (e) { if (e.target === box) close(); });

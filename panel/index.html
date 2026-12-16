@@ -287,6 +287,31 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
  .chip{animation:none}
  .funnel span{transition:none}
 }
+
+/* esquema de la web: cada botón con sus clics (30 días) */
+.mocks{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;margin:0 0 8px}
+.mock figcaption{font-size:13px;color:var(--muted);margin:10px 2px 0}
+.mk{position:relative;aspect-ratio:4/5;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:0 0 14px;display:flex;flex-direction:column;gap:9px;overflow:hidden}
+.mk .hd{display:flex;align-items:center;gap:6px;height:30px;padding:0 10px;border-bottom:1px solid var(--line)}
+.mk .hd .lg{width:16px;height:16px;border-radius:5px;background:var(--line)}
+.mk .hd .sp{flex:1}
+.mk i.l{display:block;height:7px;border-radius:4px;background:var(--line);margin:0 12px;max-width:calc(100% - 24px)}
+.mk i.l.s{height:5px;opacity:.7}
+.mk i.n{display:inline-block;width:18px;height:5px;border-radius:3px;background:var(--line)}
+.mk .bx{margin:auto 10px 0;border:1px solid var(--line);border-radius:10px;padding:10px;display:flex;gap:8px;align-items:center}
+.mk .bx .t{flex:1;display:grid;gap:6px}.mk .bx .t i.l{margin:0}
+.mk .bs{display:grid;gap:6px}
+.mk .hero{display:grid;gap:7px;padding:8px 0 2px}.mk .hero .bs{display:flex;gap:6px;margin:4px 12px 0}
+.mk .gh{height:30px;background:light-dark(#f6f8fa,#0d1117);border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 10px;gap:6px}
+.mk .big{align-self:center;margin:4px 0}
+.mk .ctr{display:flex;justify-content:center}
+.k{--c:var(--line);display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:22px;padding:0 9px;border-radius:999px;background:var(--c);color:#fff;font:700 13px/1 var(--sans);font-variant-numeric:tabular-nums;box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 22%,transparent)}
+.k.ink{--c:light-dark(#1d1d1f,#f5f5f7);color:var(--bg)}.k.blue{--c:var(--accent);color:light-dark(#fff,#000)}.k.gray{--c:#8e8e93}
+.k.z{opacity:.45;box-shadow:none}
+.k.lg2{height:30px;min-width:120px;font-size:15px}
+.mk .modal{position:absolute;inset:40px 18px 38%;border:1px solid var(--line);border-radius:10px;background:var(--surface);box-shadow:0 12px 30px -14px rgb(0 0 0/.4);display:flex;flex-direction:column;gap:8px}
+.mk .modal .mb{display:flex;align-items:center;gap:6px;height:28px;padding:0 8px 0 12px;border-bottom:1px solid var(--line)}
+.mk .dim{position:absolute;inset:30px 0 0;background:rgb(0 0 0/.12)}
 </style>
 </head>
 <body class="loading">
@@ -356,6 +381,12 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
    <div><h3>De dónde llegan a legacy</h3><ol class="rank" id="wsrc" data-sk><li><span><i class="sk" style="width:46%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:34%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:52%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:28%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li></ol></div>
    <div><h3>Clics en cada enlace de legacy</h3><ol class="rank" id="wout" data-sk><li><span><i class="sk" style="width:46%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:34%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:52%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:28%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li></ol></div>
   </div>
+ </section>
+
+ <section class="web" id="botones">
+  <h2>Botones</h2>
+  <p class="lede">Clics de cada botón en los últimos 30 días, en su sitio de la web.</p>
+  <div class="mocks" id="mocks"></div>
  </section>
 
  <section class="web" id="repo">
@@ -629,9 +660,9 @@ const srcName=(k,codes)=>{const t=k.split(':')[0],raw=k.slice(k.indexOf(':')+1);
 // une las filas que acaban con el mismo nombre (p. ej. chatgpt.com por enlace y por referencia)
 const joinSrc=(rows,codes)=>{const m={};for(const[k,n]of rows)if(k!=='ref:test'){const l=srcName(k,codes);m[l]=(m[l]||0)+n}return Object.entries(m).sort((a,b)=>b[1]-a[1])};
 const outName=t=>({github:'GitHub del proyecto','github.com':'GitHub (otros repos)','tiktok.com':'TikTok','instagram.com':'Instagram','youtube.com':'YouTube','bertoproject.com':'BertoProject','orbitawebs.com':'Órbita Webs',
- '/tiktok':'TikTok','/tk':'TikTok','/ig':'Instagram','/yt':'YouTube','/orbita':'Órbita Webs','/legacy':'/legacy_','cta-estrella':'★ Botón Estrella','cta-seguir':'Botón Seguir novedades','ko-fi.com':'☕ Ko-fi (donaciones)','ko-fi.com/bertoproject':'☕ Ko-fi (donaciones)'})[t]||t;
+ '/tiktok':'TikTok','/tk':'TikTok','/ig':'Instagram','/yt':'YouTube','/orbita':'Órbita Webs','/legacy':'/legacy_','cta-estrella':'★ Botón Estrella','cta-seguir':'Botón Seguir novedades','ko-fi.com':'Botón Donar (Ko-fi)','ko-fi.com/bertoproject':'Botón Donar (Ko-fi)'})[t]||t;
 const placeName={menu:'menú',portada:'portada',pie:'pie',guia:'guías',otro:'otros',
- 'caja-guia':'caja de las guías','caja-portada':'caja de la portada','menu-guia':'menú de las guías','menu-portada':'menú de la portada','readme-es':'README español (abajo)','readme-en':'README inglés (abajo)','readme-es-top':'README español (arriba)','readme-en-top':'README inglés (arriba)',sponsor:'botón Sponsor de GitHub'};
+ 'caja-guia':'caja de las guías','caja-portada':'caja de la portada','menu-guia':'menú de las guías','menu-portada':'menú de la portada','readme-es':'README español (abajo)','readme-en':'README inglés (abajo)','readme-es-top':'README español (arriba)','hero-portada':'botón de arriba de la portada','ventana-guia':'ventana (abrir aparte) en guías','ventana-portada':'ventana (abrir aparte) en portada','readme-en-top':'README inglés (arriba)',sponsor:'botón Sponsor de GitHub'};
 // Botones de estrella y seguir (data-cta en la web): salen como filas propias, con dónde se pulsaron
 function splitCta(outs){const r=[];for(const o of outs||[]){if(/^ko-fi\.com/.test(o.to)){const place={};for(const [k,v] of Object.entries(o.place||{}))place[k.replace(/^cafe-/,'')]=(place[k.replace(/^cafe-/,'')]||0)+v;r.push({...o,place,cta:1});continue}
  if(o.to!=='github'){r.push(o);continue}
@@ -681,6 +712,21 @@ function wireSwipe(svg){const box=svg.parentNode;let tip=box.querySelector('.dti
 const tot=k=>((data.webDays||{}).totals||{})[k]||null;
 const since=T=>T&&T.since?'desde el '+new Date(T.since).toLocaleDateString('es-ES',{day:'numeric',month:'short'}):'';
 const kpis=(el,rows)=>{el.innerHTML=rows.map(([a,b])=>'<div><dt>'+a+'</dt><dd class="num">'+b+'</dd></div>').join('')};
+// esquema de la web con los clics de cada botón (data-cta en la web; README y Sponsor por /cafe/?ref=)
+function renderMocks(w){const el=$('mocks');if(!el)return;
+ const outs=(w&&w.outs)||[],c=(to,...ks)=>{let n=0;for(const o of outs)if(to==='kofi'?/^ko-fi\.com/.test(o.to):o.to===to)for(const k of ks)n+=(o.place||{})[k]||0;return n};
+ const K=(n,cl,x='')=>'<b class="k '+cl+(n?'':' z')+' '+x+'" aria-label="'+n+' clics">'+nf.format(n)+'</b>';
+ const L=(w,s)=>'<i class="l'+(s?' s':'')+'" style="width:'+w+'%"></i>';
+ const nav=(d)=>'<div class="hd"><span class="lg"></span><span class="sp"></span><i class="n"></i><i class="n"></i><i class="n"></i>'+K(d,'blue')+'</div>';
+ const box=(st,dn)=>'<div class="bx"><div class="t">'+L(55)+L(95,1)+L(80,1)+'</div><div class="bs">'+K(st,'ink')+K(dn,'blue')+'</div></div>';
+ const fig=(inner,cap)=>'<figure class="mock" style="margin:0"><div class="mk">'+inner+'</div><figcaption>'+cap+'</figcaption></figure>';
+ const port=nav(c('kofi','cafe-menu-portada'))+'<div class="hero">'+L(80)+L(60)+L(70,1)+'<div class="bs"><b class="k gray z" style="min-width:56px"></b>'+K(c('github','estrella-hero-portada'),'ink')+'</div></div>'+L(90,1)+L(75,1)+L(85,1)+box(c('github','estrella-portada'),c('kofi','cafe-caja-portada'));
+ const guia=nav(c('kofi','cafe-menu-guia'))+'<div style="height:4px"></div>'+L(70)+L(92,1)+L(88,1)+L(95,1)+L(60,1)+'<div style="height:2px"></div>'+L(45)+L(90,1)+L(84,1)+box(c('github','estrella-guia'),c('kofi','cafe-caja-guia'));
+ const vent='<div class="hd"><span class="lg"></span><span class="sp"></span><i class="n"></i><i class="n"></i><i class="n"></i><b class="k blue z"></b></div>'+L(70)+L(92,1)+L(88,1)+'<div class="dim"></div><div class="modal"><div class="mb"><i class="n" style="width:40px"></i><span style="flex:1"></span>'+K(c('kofi','cafe-ventana-guia','cafe-ventana-portada'),'gray')+'</div>'+L(60)+L(80,1)+L(40,1)+'</div>';
+ const readme='<div class="gh"><span class="lg" style="width:16px;height:16px;border-radius:50%;background:var(--line)"></span><i class="n" style="width:50px"></i></div>'+L(85)+L(50)+L(95,1)+L(90,1)+'<div class="ctr big">'+K(c('kofi','cafe-readme-en-top','cafe-readme-es-top'),'blue','lg2')+'</div>'+L(92,1)+L(88,1)+L(70,1)+L(90,1)+'<div class="ctr big" style="margin-top:auto">'+K(c('kofi','cafe-readme-en','cafe-readme-es'),'blue','lg2')+'</div>';
+ const repo='<div class="gh"><span class="lg" style="width:16px;height:16px;border-radius:50%;background:var(--line)"></span><i class="n" style="width:70px"></i><span class="sp" style="flex:1"></span>'+K(c('kofi','cafe-sponsor'),'gray')+'<i class="n" style="width:24px"></i></div>'+L(40)+'<div style="display:grid;grid-template-columns:1.6fr 1fr;gap:10px;margin:0 12px"><div style="display:grid;gap:6px;--m:0">'+L(100,1)+L(100,1)+L(100,1)+L(100,1)+L(100,1)+'</div><div style="display:grid;gap:6px">'+L(100,1)+L(80,1)+'</div></div>'+L(90,1)+L(70,1);
+ el.innerHTML=fig(port,'Portada')+fig(guia,'Guías')+fig(vent,'Ventana de donar')+fig(readme,'README de GitHub')+fig(repo,'Repo de GitHub (Sponsor)');
+}
 function renderWeb(){
  mineT={};for(const l of data.mine||[])mineT[l.code]=l.title;
  const codes={};for(const e of data.emails||[])if(e.code)codes[e.code]=e.outlet.replace(/\s*\(.*\)$/,'');
@@ -692,7 +738,8 @@ function renderWeb(){
   $('pv-web').textContent=nf.format(T.views);chip($('pc-web'),base&&base.webT!=null&&T.views>base.webT?T.views-base.webT:0);$('pf-web').textContent=since(T);
   $('ps-web').textContent=nf.format(T.people)+(T.people===1?' persona':' personas')+' · '+nf.format(w.views7)+' visitas en 7 días'}
   rank($('wsrc'),joinSrc(w.sources||[],codes),'Todavía no hay visitas.');
-  rank($('wout'),links(['★ Botón Estrella','Botón Seguir novedades','☕ Ko-fi (donaciones)','GitHub del proyecto','BertoProject','TikTok','Instagram','YouTube','Órbita Webs'],splitCta(w.outs),o=>o.cta?Object.entries(o.place).map(([k,v])=>'en '+(placeName[k]||k)+' '+v).join(', '):'inglés '+o.en+' · español '+o.es+' · '+Object.entries(o.place).map(([k,v])=>(placeName[k]||k)+' '+v).join(', ')),'');
+  renderMocks(w);
+  rank($('wout'),links(['★ Botón Estrella','Botón Donar (Ko-fi)','GitHub del proyecto','BertoProject','TikTok','Instagram','YouTube','Órbita Webs'],splitCta(w.outs),o=>o.cta?Object.entries(o.place).map(([k,v])=>'en '+(placeName[k]||k)+' '+v).join(', '):'inglés '+o.en+' · español '+o.es+' · '+Object.entries(o.place).map(([k,v])=>(placeName[k]||k)+' '+v).join(', ')),'');
  }
  renderRepo();
  {const g=(data.ghDays||[]).filter(d=>d.kind==='views'),dd={};for(const d of g)dd[d.day]=d.count;const rv=repoTotals(data).v;
