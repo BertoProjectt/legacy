@@ -548,3 +548,105 @@ macos-catalina/github/README.en.md:
   a: No. On Catalina, 3.4.16 sees that the next version needs macOS 11 and does not look for updates.
 - q: Why have gh signed in?
   a: So Claude Code (or another agent) can create repositories, pull requests and issues and merge from your Mac, with your account, without you copying tokens.
+macos-catalina/ffmpeg/README.md:
+- q: ¿Cómo instalo ffmpeg en macOS Catalina sin Homebrew?
+  a: Instala MacPorts para 10.15 desde macports.org y ejecuta sudo port install ffmpeg. En nuestro MacBook Pro de 2013 con 10.15.7 dejó ffmpeg 9.0.2 en /opt/local/bin, compilado desde el código oficial.
+- q: ¿Por qué no funcionan los ffmpeg estáticos en Catalina?
+  a: 'Los ffmpeg estáticos modernos están compilados para macOS 12 (minos 12.0) y se paran con "dyld: Symbol not found". El espejo de evermeet.cx también falla, porque pide TLS 1.3 y el curl de Catalina no lo tiene.'
+- q: ¿Cuánto ocupa ffmpeg con MacPorts?
+  a: Unos 1,1 GB en /opt/local, porque ffmpeg arrastra unas 435 dependencias. Se actualiza con sudo port upgrade outdated.
+- q: ¿Y en Mojave, High Sierra o El Capitan?
+  a: MacPorts también tiene instalador para esos sistemas. La guía para cada macOS antiguo está en mac-antiguo/ffmpeg; nosotros solo hemos probado Catalina.
+macos-catalina/ffmpeg/README.en.md:
+- q: How do I install ffmpeg on macOS Catalina without Homebrew?
+  a: Install MacPorts for 10.15 from macports.org and run sudo port install ffmpeg. On our MacBook Pro 2013 with 10.15.7 it installed ffmpeg 9.0.2 in /opt/local/bin, built from the official source.
+- q: Why don't static ffmpeg builds work on Catalina?
+  a: 'The modern static builds are compiled for macOS 12 (minos 12.0) and stop with "dyld: Symbol not found". The evermeet.cx mirror also fails, because it needs TLS 1.3 and Catalina''s curl doesn''t have it.'
+- q: How much disk space does ffmpeg take with MacPorts?
+  a: About 1.1 GB in /opt/local, because ffmpeg pulls around 435 dependencies. Updates are done with sudo port upgrade outdated.
+- q: And on Mojave, High Sierra or El Capitan?
+  a: MacPorts also has an installer for those systems. The guide for each old macOS is at mac-antiguo/ffmpeg; only Catalina is tested by us.
+macos-catalina/red-y-dns/README.md:
+- q: ¿Qué significa "tlsv1 alert protocol version" en macOS Catalina?
+  a: El servidor solo acepta TLS 1.3, y el curl 7.64.1 (LibreSSL 2.8.3) y el Python 3.8.2 que trae Catalina no lo tienen. Usa el Python 3.12 que instala uv, el curl de MacPorts u otra fuente de descarga.
+- q: Algunas webs no cargan en mi Mac con Catalina pero sí en el móvil. ¿Qué pruebo?
+  a: 'Mira si es el DNS de tu compañía: pon 1.1.1.1 y 8.8.8.8 con networksetup -setdnsservers Wi-Fi 1.1.1.1 8.8.8.8. Para volver al DNS del router, networksetup -setdnsservers Wi-Fi Empty.'
+- q: Una descarga oficial da error 403. ¿Hay una forma segura?
+  a: Para Claude Desktop, saca la URL de la lista pública de casks de Homebrew (formulae.brew.sh). Para Spotify antiguo, usa el archivo original que guarda el Internet Archive. Comprueba siempre la firma con codesign -dvv antes de abrirlo.
+macos-catalina/red-y-dns/README.en.md:
+- q: What does "tlsv1 alert protocol version" mean on macOS Catalina?
+  a: The server only accepts TLS 1.3, and Catalina's built-in curl 7.64.1 (LibreSSL 2.8.3) and Python 3.8.2 can't speak it. Use the Python 3.12 that uv installs, curl from MacPorts, or another download source.
+- q: Some websites don't load on my Catalina Mac but do on my phone. What can I try?
+  a: 'Check whether it''s your provider''s DNS: set 1.1.1.1 and 8.8.8.8 with networksetup -setdnsservers Wi-Fi 1.1.1.1 8.8.8.8. To go back to the router''s DNS, use networksetup -setdnsservers Wi-Fi Empty.'
+- q: An official download gives a 403 error. Is there a safe way?
+  a: For Claude Desktop, take the URL from Homebrew's public cask list (formulae.brew.sh). For old Spotify, use the original file kept by the Internet Archive. Always check the signature with codesign -dvv before opening it.
+macos-catalina/codex/README.md:
+- q: ¿Funciona Codex CLI de OpenAI en macOS Catalina?
+  a: Sí, sin parches. npm install -g @openai/codex instaló codex-cli 0.175.0 en nuestro MacBook Pro de 2013 con 10.15.7, y codex login y codex exec respondieron bien.
+- q: ¿Qué necesito antes de instalar Codex en Catalina?
+  a: Node.js y npm. Nosotros usamos Node 22 instalado con nvm. El binario nativo para Intel pide macOS 10.12, así que con Catalina basta.
+- q: ¿Cómo inicio sesión?
+  a: Ejecuta tú codex login, con tu cuenta de ChatGPT o una clave de API, y compruébalo con codex login status. No pegues nunca claves en scripts.
+macos-catalina/codex/README.en.md:
+- q: Does OpenAI's Codex CLI work on macOS Catalina?
+  a: Yes, with no patches. npm install -g @openai/codex installed codex-cli 0.175.0 on our MacBook Pro 2013 with 10.15.7, and codex login and codex exec answered correctly.
+- q: What do I need before installing Codex on Catalina?
+  a: Node.js and npm. We used Node 22 installed with nvm. The native Intel binary asks for macOS 10.12, so Catalina is enough.
+- q: How do I sign in?
+  a: Run codex login yourself, with your ChatGPT account or an API key, and check it with codex login status. Never paste keys into scripts.
+macos-catalina/gather/README.md:
+- q: ¿Cuál es la última app de Gather que abre en macOS Catalina?
+  a: 'Gather 1.18.0, la versión Intel más nueva para 10.15. Abre, pero no entra en las salas Gather 2.0: pide una versión más nueva.'
+- q: ¿Puedo bajar el requisito de la app nueva de Gather?
+  a: 'No. Cambiar LSMinimumSystemVersion en GatherV2 0.66.2 no basta: falla con el error -10825 porque la propia app usa funciones que Catalina no tiene.'
+- q: ¿Cómo uso Gather en Catalina, entonces?
+  a: En app.gather.town desde un navegador al día, como Chrome 128 o Firefox.
+macos-catalina/gather/README.en.md:
+- q: What is the last Gather app that opens on macOS Catalina?
+  a: 'Gather 1.18.0, the newest Intel build for 10.15. It opens, but it can''t join Gather 2.0 spaces: it asks for a newer version.'
+- q: Can I lower the requirement of the new Gather app?
+  a: 'No. Changing LSMinimumSystemVersion in GatherV2 0.66.2 isn''t enough: it fails with error -10825 because the app itself uses functions Catalina doesn''t have.'
+- q: How can I use Gather on Catalina, then?
+  a: At app.gather.town in an up-to-date browser, such as Chrome 128 or Firefox.
+macos-catalina/tapa-cerrada/README.md:
+- q: ¿Se puede tener un MacBook despierto con la tapa cerrada sin pantalla externa?
+  a: Sí, con pmset -a disablesleep 1. Esta guía lo activa solo mientras Claude Code trabaja y lo quita sola 30 minutos después de que termine.
+- q: ¿Por qué no basta con caffeinate?
+  a: caffeinate y la opción "mantener despierto" de Claude Desktop solo evitan el reposo por inactividad. Al cerrar la tapa el Mac se duerme igual y Claude se para.
+- q: ¿Es seguro llevar así el Mac en la mochila?
+  a: 'El script tiene protecciones: se apaga si el Mac se calienta (CPU limitada por debajo del 70 %), si la batería baja del 15 % sin cargador o tras 10 horas seguidas. Entonces, al cerrar la tapa, el Mac se duerme como siempre.'
+macos-catalina/tapa-cerrada/README.en.md:
+- q: Can a MacBook stay awake with the lid closed without an external display?
+  a: Yes, with pmset -a disablesleep 1. This guide turns it on only while Claude Code is working and turns it off on its own 30 minutes after it finishes.
+- q: Why isn't caffeinate enough?
+  a: caffeinate and Claude Desktop's "keep awake" only prevent idle sleep. When you close the lid the Mac sleeps anyway and Claude stops.
+- q: Is it safe to carry the Mac in a backpack like this?
+  a: 'The script has safeguards: it turns itself off if the Mac gets hot (CPU limited below 70 %), if the battery drops under 15 % with no charger, or after 10 hours in a row. Then closing the lid sleeps the Mac as usual.'
+macos-catalina/phonebox/README.md:
+- q: '¿Por qué PhoneBox falla en macOS Catalina con "GC: Failed to initialize GCToOSInterface"?'
+  a: El agente de PhoneBox es una app de .NET 10 hecha para macOS 12. Al arrancar pide el sysctl kern.memorystatus_level, que solo existe desde macOS 11, y .NET se para.
+- q: ¿Cómo funciona en Catalina, entonces?
+  a: Una dylib puente de 60 líneas responde a ese sysctl con el porcentaje de memoria libre y pasa todo lo demás al sistema. Se carga con DYLD_INSERT_LIBRARIES; el binario oficial no se modifica ni se vuelve a firmar.
+- q: ¿Qué versión funciona?
+  a: PhoneBox 0.10.20 (agente osx-x64 y app de Android), emparejado por Wi-Fi con un código QR o conectado por USB.
+macos-catalina/phonebox/README.en.md:
+- q: 'Why does PhoneBox fail on macOS Catalina with "GC: Failed to initialize GCToOSInterface"?'
+  a: The PhoneBox agent is a .NET 10 app built for macOS 12. At startup it asks for the kern.memorystatus_level sysctl, which only exists from macOS 11, and .NET stops.
+- q: How does it work on Catalina, then?
+  a: A 60-line bridge dylib answers that sysctl with the free memory percentage and passes every other call to the system. It is loaded with DYLD_INSERT_LIBRARIES; the official binary isn't modified or re-signed.
+- q: Which version works?
+  a: PhoneBox 0.10.20 (osx-x64 agent and Android app), paired over Wi-Fi with a QR code or connected by USB.
+macos-catalina/uv-python-graphify/README.md:
+- q: ¿Cómo tengo Python 3.12 en macOS Catalina?
+  a: Instala uv con el script oficial de Astral y ejecuta uv python install 3.12. Funcionó en nuestro MacBook Pro de 2013 con 10.15.7 sin parches.
+- q: ¿Por qué no usar el Python que trae Catalina?
+  a: Es Python 3.8.2 con LibreSSL 2.8.3, sin TLS 1.3, así que algunas descargas fallan con "tlsv1 alert protocol version". El Python 3.12 de uv trae su propio OpenSSL moderno.
+- q: ¿Dónde se instala uv en Catalina?
+  a: 'En ~/.local/bin. Esa carpeta no está en el PATH de bash en Catalina: añade export PATH="$HOME/.local/bin:$PATH" a tu perfil.'
+macos-catalina/uv-python-graphify/README.en.md:
+- q: How do I get Python 3.12 on macOS Catalina?
+  a: Install uv from Astral's official script and run uv python install 3.12. It worked on our MacBook Pro 2013 with 10.15.7 without patches.
+- q: Why not use the Python that comes with Catalina?
+  a: It's Python 3.8.2 with LibreSSL 2.8.3, with no TLS 1.3, so some downloads fail with "tlsv1 alert protocol version". uv's Python 3.12 brings its own modern OpenSSL.
+- q: Where does uv install on Catalina?
+  a: 'In ~/.local/bin. That folder isn''t in bash''s PATH on Catalina by default: add export PATH="$HOME/.local/bin:$PATH" to your profile.'

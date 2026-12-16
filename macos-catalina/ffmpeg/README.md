@@ -66,3 +66,17 @@ ls f_*.jpg | wc -l; du -ch f_*.jpg | tail -1
 ```
 
 Con un vídeo de 93 minutos salieron 1116 fotogramas (32 MB), de `f_0001.jpg,0` a `f_1116.jpg,5575`.
+
+## Preguntas frecuentes
+
+**¿Cómo instalo ffmpeg en macOS Catalina sin Homebrew?**
+Instala MacPorts para 10.15 desde macports.org y ejecuta sudo port install ffmpeg. En nuestro MacBook Pro de 2013 con 10.15.7 dejó ffmpeg 9.0.2 en /opt/local/bin, compilado desde el código oficial.
+
+**¿Por qué no funcionan los ffmpeg estáticos en Catalina?**
+Los ffmpeg estáticos modernos están compilados para macOS 12 (minos 12.0) y se paran con "dyld: Symbol not found". El espejo de evermeet.cx también falla, porque pide TLS 1.3 y el curl de Catalina no lo tiene.
+
+**¿Cuánto ocupa ffmpeg con MacPorts?**
+Unos 1,1 GB en /opt/local, porque ffmpeg arrastra unas 435 dependencias. Se actualiza con sudo port upgrade outdated.
+
+**¿Y en Mojave, High Sierra o El Capitan?**
+MacPorts también tiene instalador para esos sistemas. La guía para cada macOS antiguo está en mac-antiguo/ffmpeg; nosotros solo hemos probado Catalina.

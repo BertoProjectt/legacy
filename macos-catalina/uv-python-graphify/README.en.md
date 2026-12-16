@@ -61,3 +61,14 @@ echo '{"session_id":"x","cwd":"'"$PWD"'","hook_event_name":"PreToolUse","tool_na
 ```
 
 `~/.local/bin` isn't on bash's `$PATH` by default on Catalina; hooks use absolute paths so they work anyway. To run it by hand, add `export PATH="$HOME/.local/bin:$PATH"` to `~/.profile`. Tested on 2026-12-05: 0.9.124 → 0.9.127 with no hook changes.
+
+## FAQ
+
+**How do I get Python 3.12 on macOS Catalina?**
+Install uv from Astral's official script and run uv python install 3.12. It worked on our MacBook Pro 2013 with 10.15.7 without patches.
+
+**Why not use the Python that comes with Catalina?**
+It's Python 3.8.2 with LibreSSL 2.8.3, with no TLS 1.3, so some downloads fail with "tlsv1 alert protocol version". uv's Python 3.12 brings its own modern OpenSSL.
+
+**Where does uv install on Catalina?**
+In ~/.local/bin. That folder isn't in bash's PATH on Catalina by default: add export PATH="$HOME/.local/bin:$PATH" to your profile.

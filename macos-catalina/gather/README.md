@@ -97,3 +97,14 @@ pkill -f "/Applications/Gather.app" 2>/dev/null
 rm -rf /Applications/Gather.app /Applications/GatherV2.app
 rm -rf /tmp/Gather-0.2.2.dmg /tmp/Gather-1.6.2-mac.zip /tmp/gather162 /tmp/G118.zip /tmp/g118 /tmp/g.zip /tmp/gtmp
 ```
+
+## Preguntas frecuentes
+
+**¿Cuál es la última app de Gather que abre en macOS Catalina?**
+Gather 1.18.0, la versión Intel más nueva para 10.15. Abre, pero no entra en las salas Gather 2.0: pide una versión más nueva.
+
+**¿Puedo bajar el requisito de la app nueva de Gather?**
+No. Cambiar LSMinimumSystemVersion en GatherV2 0.66.2 no basta: falla con el error -10825 porque la propia app usa funciones que Catalina no tiene.
+
+**¿Cómo uso Gather en Catalina, entonces?**
+En app.gather.town desde un navegador al día, como Chrome 128 o Firefox.

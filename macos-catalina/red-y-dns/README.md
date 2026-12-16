@@ -70,3 +70,14 @@ Algunos servidores bloquean clientes que no son navegador o ya no sirven version
 - **Claude Desktop:** la URL se saca de `https://formulae.brew.sh/api/cask/claude.json`.
 - **Spotify antiguo:** `upgrade.scdn.co` da 403; copia original en el Internet Archive con `…/web/<timestamp>id_/<url>` (ver [`../spotify`](../spotify)).
 - Siempre que sea posible, **verifica la firma de código** (`codesign -dvv`) del archivo descargado.
+
+## Preguntas frecuentes
+
+**¿Qué significa "tlsv1 alert protocol version" en macOS Catalina?**
+El servidor solo acepta TLS 1.3, y el curl 7.64.1 (LibreSSL 2.8.3) y el Python 3.8.2 que trae Catalina no lo tienen. Usa el Python 3.12 que instala uv, el curl de MacPorts u otra fuente de descarga.
+
+**Algunas webs no cargan en mi Mac con Catalina pero sí en el móvil. ¿Qué pruebo?**
+Mira si es el DNS de tu compañía: pon 1.1.1.1 y 8.8.8.8 con networksetup -setdnsservers Wi-Fi 1.1.1.1 8.8.8.8. Para volver al DNS del router, networksetup -setdnsservers Wi-Fi Empty.
+
+**Una descarga oficial da error 403. ¿Hay una forma segura?**
+Para Claude Desktop, saca la URL de la lista pública de casks de Homebrew (formulae.brew.sh). Para Spotify antiguo, usa el archivo original que guarda el Internet Archive. Comprueba siempre la firma con codesign -dvv antes de abrirlo.

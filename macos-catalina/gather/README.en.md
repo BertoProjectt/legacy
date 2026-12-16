@@ -74,3 +74,14 @@ open /Applications/Gather.app
 pkill -f "/Applications/Gather.app" 2>/dev/null
 rm -rf /Applications/Gather.app /Applications/GatherV2.app /tmp/Gather-* /tmp/gather162 /tmp/G118.zip /tmp/g118 /tmp/g.zip /tmp/gtmp
 ```
+
+## FAQ
+
+**What is the last Gather app that opens on macOS Catalina?**
+Gather 1.18.0, the newest Intel build for 10.15. It opens, but it can't join Gather 2.0 spaces: it asks for a newer version.
+
+**Can I lower the requirement of the new Gather app?**
+No. Changing LSMinimumSystemVersion in GatherV2 0.66.2 isn't enough: it fails with error -10825 because the app itself uses functions Catalina doesn't have.
+
+**How can I use Gather on Catalina, then?**
+At app.gather.town in an up-to-date browser, such as Chrome 128 or Firefox.

@@ -118,3 +118,14 @@ PhoneBox has an experimental iOS client that must be built with Xcode; no Xcode 
 ## History
 
 - **December 2026:** PhoneBox 0.10.20 installed with the bridge dylib; paired over Wi-Fi with an Android phone; low priority and `GCConserveMemory` after checking the footprint.
+
+## FAQ
+
+**Why does PhoneBox fail on macOS Catalina with "GC: Failed to initialize GCToOSInterface"?**
+The PhoneBox agent is a .NET 10 app built for macOS 12. At startup it asks for the kern.memorystatus_level sysctl, which only exists from macOS 11, and .NET stops.
+
+**How does it work on Catalina, then?**
+A 60-line bridge dylib answers that sysctl with the free memory percentage and passes every other call to the system. It is loaded with DYLD_INSERT_LIBRARIES; the official binary isn't modified or re-signed.
+
+**Which version works?**
+PhoneBox 0.10.20 (osx-x64 agent and Android app), paired over Wi-Fi with a QR code or connected by USB.

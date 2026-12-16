@@ -103,3 +103,14 @@ sudo rm /etc/sudoers.d/claude-tapa
 
 - **Diciembre de 2026:** primera versión, con caducidad de sesiones, protección de calor y batería, y límite de 10 horas.
 - **Diciembre de 2026:** margen de 30 minutos tras terminar Claude: sin él, el Mac se dormía en la mochila nada más acabar una tarea y se cortaba el wifi.
+
+## Preguntas frecuentes
+
+**¿Se puede tener un MacBook despierto con la tapa cerrada sin pantalla externa?**
+Sí, con pmset -a disablesleep 1. Esta guía lo activa solo mientras Claude Code trabaja y lo quita sola 30 minutos después de que termine.
+
+**¿Por qué no basta con caffeinate?**
+caffeinate y la opción "mantener despierto" de Claude Desktop solo evitan el reposo por inactividad. Al cerrar la tapa el Mac se duerme igual y Claude se para.
+
+**¿Es seguro llevar así el Mac en la mochila?**
+El script tiene protecciones: se apaga si el Mac se calienta (CPU limitada por debajo del 70 %), si la batería baja del 15 % sin cargador o tras 10 horas seguidas. Entonces, al cerrar la tapa, el Mac se duerme como siempre.

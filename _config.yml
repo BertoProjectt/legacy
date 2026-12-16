@@ -143,18 +143,21 @@ defaults:
   - scope:
       path: "macos-catalina/subtitulos-vosk/README.md"
     values:
+      title: "Subtítulos .srt automáticos sin conexión en macOS Catalina (Vosk, sin Whisper)"
       lang: es
       locale: es_ES
       description: "Subtítulos automáticos (.srt) sin conexión en macOS Catalina con Vosk cuando Whisper no se instala en un Mac Intel. Script y modelos incluidos."
   - scope:
       path: "macos-catalina/uv-python-graphify/README.en.md"
     values:
+      title: "Python 3.12 on macOS Catalina with uv (tested), plus graphify"
       lang: en
       locale: en_US
       description: "Modern Python 3.12 on macOS Catalina with uv, plus graphify set up globally so Claude Code uses fewer tokens. Hooks and scripts included."
   - scope:
       path: "macos-catalina/uv-python-graphify/README.md"
     values:
+      title: "Python 3.12 en macOS Catalina con uv (probado), y graphify"
       lang: es
       locale: es_ES
       description: "Python 3.12 moderno en macOS Catalina con uv, y graphify montado de forma global para que Claude Code gaste menos tokens. Hooks y scripts incluidos."
@@ -182,81 +185,91 @@ defaults:
   - scope:
       path: "macos-catalina/skills-claude-code/README.md"
     values:
+      title: "Instalar skills de Claude Code hechas en Windows en un Mac con Catalina"
       lang: es
       locale: es_ES
       description: "Instala en macOS un paquete de skills de Claude Code hecho en Windows: arregla los nombres con barras invertidas y verifica cada SKILL.md."
   - scope:
       path: "macos-catalina/displaylink/README.en.md"
     values:
-      title: "DisplayLink on macOS Catalina: refresh rate and lag"
+      title: "DisplayLink on macOS Catalina: driver 1.4.0, real Hz and cursor lag (tested)"
       lang: en
       locale: en_US
       description: "DisplayLink USB monitor on macOS Catalina: check the real refresh rate and reduce cursor lag and stutter on an old Intel Mac."
   - scope:
       path: "macos-catalina/displaylink/README.md"
     values:
+      title: "Monitor DisplayLink en macOS Catalina: driver 1.4.0, Hz reales y tirones (probado)"
       lang: es
       locale: es_ES
       description: "Monitor DisplayLink por USB en macOS Catalina: comprueba los Hz reales y reduce los tirones del ratón en un Mac Intel antiguo."
   - scope:
       path: "macos-catalina/echo-dot-alexa/README.en.md"
     values:
+      title: "Play music from a Catalina Mac on an Echo Dot (Spotify Connect or Bluetooth)"
       lang: en
       locale: en_US
       description: "Play music from a Catalina Mac on an Echo Dot: Spotify Connect with Alexa, or Bluetooth audio output when sound stays on the laptop."
   - scope:
       path: "macos-catalina/echo-dot-alexa/README.md"
     values:
+      title: "Música del Mac con Catalina en un Echo Dot (Spotify Connect o Bluetooth)"
       lang: es
       locale: es_ES
       description: "Pon música del Mac con Catalina en un Echo Dot: Spotify Connect con Alexa, o salida por Bluetooth cuando el sonido sigue en el portátil."
   - scope:
       path: "macos-catalina/iconos-apps/README.en.md"
     values:
+      title: "Big Sur-style app icons on macOS Catalina, reversible"
       lang: en
       locale: en_US
       description: "Give third-party apps Big Sur-style icons on macOS Catalina, reversibly, and why Apple's system apps can't be changed with SIP on."
   - scope:
       path: "macos-catalina/iconos-apps/README.md"
     values:
+      title: "Iconos al estilo Big Sur en macOS Catalina, reversibles"
       lang: es
       locale: es_ES
       description: "Pon iconos al estilo Big Sur a las apps de terceros en macOS Catalina de forma reversible, y por qué las del sistema no se pueden con SIP."
   - scope:
       path: "macos-catalina/gather/README.en.md"
     values:
+      title: "Gather Town app on macOS Catalina: last version that opens is 1.18.0"
       lang: en
       locale: en_US
       description: "Gather Town desktop on macOS Catalina: which versions open (up to 1.18.0), why Gather 2.0 spaces fail, and the web alternative."
   - scope:
       path: "macos-catalina/gather/README.md"
     values:
+      title: "Gather Town en macOS Catalina: la última app que abre es la 1.18.0"
       lang: es
       locale: es_ES
       description: "Gather Town de escritorio en macOS Catalina: qué versiones abren (hasta la 1.18.0), por qué fallan las salas Gather 2.0 y la alternativa web."
   - scope:
       path: "macos-catalina/red-y-dns/README.en.md"
     values:
+      title: "Fix 'tlsv1 alert protocol version' and DNS errors on macOS Catalina"
       lang: en
       locale: en_US
       description: "Network fixes for macOS Catalina: 'tlsv1 alert protocol version' in curl, ISP DNS failures, and 403 errors on official downloads."
   - scope:
       path: "macos-catalina/red-y-dns/README.md"
     values:
+      title: "Arreglar 'tlsv1 alert protocol version' y fallos de DNS en macOS Catalina"
       lang: es
       locale: es_ES
       description: "Arreglos de red para macOS Catalina: 'tlsv1 alert protocol version' en curl, fallos del DNS del operador y errores 403 en descargas oficiales."
   - scope:
       path: "macos-catalina/phonebox/README.en.md"
     values:
-      title: "PhoneBox on macOS Catalina: old Android as a Mac panel"
+      title: "PhoneBox on macOS Catalina (it asks for macOS 12): working fix, tested"
       lang: en
       locale: en_US
       description: "Run PhoneBox 0.10.20 (.NET 10) on macOS Catalina to use an old Android phone as a desk panel, fixing 'Failed to create CoreCLR' with a bridge dylib."
   - scope:
       path: "macos-catalina/phonebox/README.md"
     values:
-      title: "PhoneBox en macOS Catalina: un Android viejo como panel"
+      title: "PhoneBox en macOS Catalina (pide macOS 12): cómo hacerlo funcionar, probado"
       lang: es
       locale: es_ES
       description: "PhoneBox 0.10.20 (.NET 10) en macOS Catalina para usar un Android viejo como panel del Mac, arreglando 'Failed to create CoreCLR' con una dylib puente."

@@ -57,3 +57,14 @@ rm -rf ~/.codex   # also deletes the session and config
 ## History
 
 - December 2026: `codex-cli 0.175.0` installed with no errors on Catalina. Tested: `codex login` (ChatGPT) and `codex exec` answer correctly.
+
+## FAQ
+
+**Does OpenAI's Codex CLI work on macOS Catalina?**
+Yes, with no patches. npm install -g @openai/codex installed codex-cli 0.175.0 on our MacBook Pro 2013 with 10.15.7, and codex login and codex exec answered correctly.
+
+**What do I need before installing Codex on Catalina?**
+Node.js and npm. We used Node 22 installed with nvm. The native Intel binary asks for macOS 10.12, so Catalina is enough.
+
+**How do I sign in?**
+Run codex login yourself, with your ChatGPT account or an API key, and check it with codex login status. Never paste keys into scripts.

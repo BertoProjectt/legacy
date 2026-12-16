@@ -59,3 +59,17 @@ cd frames
 ```
 
 A 93-minute video gave 1116 frames (32 MB).
+
+## FAQ
+
+**How do I install ffmpeg on macOS Catalina without Homebrew?**
+Install MacPorts for 10.15 from macports.org and run sudo port install ffmpeg. On our MacBook Pro 2013 with 10.15.7 it installed ffmpeg 9.0.2 in /opt/local/bin, built from the official source.
+
+**Why don't static ffmpeg builds work on Catalina?**
+The modern static builds are compiled for macOS 12 (minos 12.0) and stop with "dyld: Symbol not found". The evermeet.cx mirror also fails, because it needs TLS 1.3 and Catalina's curl doesn't have it.
+
+**How much disk space does ffmpeg take with MacPorts?**
+About 1.1 GB in /opt/local, because ffmpeg pulls around 435 dependencies. Updates are done with sudo port upgrade outdated.
+
+**And on Mojave, High Sierra or El Capitan?**
+MacPorts also has an installer for those systems. The guide for each old macOS is at mac-antiguo/ffmpeg; only Catalina is tested by us.

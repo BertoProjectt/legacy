@@ -41,3 +41,14 @@ System `curl` 7.64.1 (LibreSSL 2.8.3) and Python 3.8.2 lack TLS 1.3: `curl: (35)
 - Claude Desktop: URL from `https://formulae.brew.sh/api/cask/claude.json`.
 - Old Spotify: Internet Archive `…/web/<timestamp>id_/<url>` ([`../spotify`](../spotify/README.en.md)).
 - Always verify code signatures (`codesign -dvv`).
+
+## FAQ
+
+**What does "tlsv1 alert protocol version" mean on macOS Catalina?**
+The server only accepts TLS 1.3, and Catalina's built-in curl 7.64.1 (LibreSSL 2.8.3) and Python 3.8.2 can't speak it. Use the Python 3.12 that uv installs, curl from MacPorts, or another download source.
+
+**Some websites don't load on my Catalina Mac but do on my phone. What can I try?**
+Check whether it's your provider's DNS: set 1.1.1.1 and 8.8.8.8 with networksetup -setdnsservers Wi-Fi 1.1.1.1 8.8.8.8. To go back to the router's DNS, use networksetup -setdnsservers Wi-Fi Empty.
+
+**An official download gives a 403 error. Is there a safe way?**
+For Claude Desktop, take the URL from Homebrew's public cask list (formulae.brew.sh). For old Spotify, use the original file kept by the Internet Archive. Always check the signature with codesign -dvv before opening it.

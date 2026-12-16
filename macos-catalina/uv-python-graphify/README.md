@@ -103,3 +103,14 @@ echo '{"session_id":"x","cwd":"'"$PWD"'","hook_event_name":"PreToolUse","tool_na
 ```
 
 Comprobado el 2026-12-05: de 0.9.124 a 0.9.127 sin tocar los hooks.
+
+## Preguntas frecuentes
+
+**¿Cómo tengo Python 3.12 en macOS Catalina?**
+Instala uv con el script oficial de Astral y ejecuta uv python install 3.12. Funcionó en nuestro MacBook Pro de 2013 con 10.15.7 sin parches.
+
+**¿Por qué no usar el Python que trae Catalina?**
+Es Python 3.8.2 con LibreSSL 2.8.3, sin TLS 1.3, así que algunas descargas fallan con "tlsv1 alert protocol version". El Python 3.12 de uv trae su propio OpenSSL moderno.
+
+**¿Dónde se instala uv en Catalina?**
+En ~/.local/bin. Esa carpeta no está en el PATH de bash en Catalina: añade export PATH="$HOME/.local/bin:$PATH" a tu perfil.

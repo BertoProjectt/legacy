@@ -103,3 +103,14 @@ sudo rm /etc/sudoers.d/claude-tapa
 
 - **December 2026:** first version, with session expiry, heat and battery safeguards, and a 10-hour limit.
 - **December 2026:** 30-minute margin after Claude finishes: without it the Mac slept in the backpack right after a task and Wi-Fi dropped.
+
+## FAQ
+
+**Can a MacBook stay awake with the lid closed without an external display?**
+Yes, with pmset -a disablesleep 1. This guide turns it on only while Claude Code is working and turns it off on its own 30 minutes after it finishes.
+
+**Why isn't caffeinate enough?**
+caffeinate and Claude Desktop's "keep awake" only prevent idle sleep. When you close the lid the Mac sleeps anyway and Claude stops.
+
+**Is it safe to carry the Mac in a backpack like this?**
+The script has safeguards: it turns itself off if the Mac gets hot (CPU limited below 70 %), if the battery drops under 15 % with no charger, or after 10 hours in a row. Then closing the lid sleeps the Mac as usual.
