@@ -2,7 +2,7 @@
 
 🇪🇸 [Versión en español](README.md)
 
-> **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code and Spotify** that runs on **macOS 10.13 High Sierra**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on High Sierra is labelled.
+> **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 10.13 High Sierra**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on High Sierra is labelled.
 
 | Fact sheet | |
 |---|---|
@@ -19,7 +19,9 @@
 | **Google Chrome** | 116.0.5845.187 ([see](../navegadores/README.en.md)) |
 | **Firefox** | 115 ESR (patches until March 2027) |
 | **VS Code** | 1.85 ([see](../vscode/README.en.md)) |
-| **Spotify** | No data (1.2.37.701 needs 10.15) |
+| **Spotify** | **1.2.20.1218** ([see](../spotify/README.en.md)) |
+| **GitHub Desktop** | **3.3.13** ([see](../github/README.en.md)) |
+| **GitHub CLI (`gh`)** | ❔ Untested (Go 1.21 and later officially need 10.15) |
 | **Electron** (for your own apps) | 26 |
 | **Node.js** (official binaries) | 16 |
 
@@ -29,6 +31,14 @@ For these apps High Sierra and Mojave are in the same place: Chrome, VS Code and
 
 - **In the browser:** [claude.ai](https://claude.ai) works in Firefox 115 ESR.
 - **Claude Code and Claude Desktop:** the official ones need macOS 13. What's tested is Catalina; for High Sierra, install the first Claude Code that starts and paste [the prompt that adapts the guides to your system](../adaptar/README.en.md).
+
+## Spotify on High Sierra
+
+The installer on Spotify's site always ships the current version, which needs macOS 13, so on High Sierra it says *"Unsupported Platform"* or won't open. The last version for macOS 10.13 High Sierra is **Spotify 1.2.20.1218**: the [Spotify table for every macOS](../spotify/README.en.md) explains how to get Spotify's original file and check its signature. When it's installed, block updates or Spotify will update itself to a version that won't open.
+
+## GitHub Desktop on High Sierra
+
+The download on GitHub's site (4.x) needs macOS 13. The last one for High Sierra is **GitHub Desktop 3.3.13**, GitHub's original build, signed and notarized: the link (`.../releases/3.3.13-1b0804db/GitHubDesktop-x64.zip`) and the signature check are in [GitHub Desktop and gh for every macOS](../github/README.en.md).
 
 ## Check what any app needs
 
@@ -46,6 +56,12 @@ Firefox 115 ESR, which gets security patches until March 2027. Chrome stopped at
 
 **What is the last VS Code for High Sierra?**
 1.85.
+
+**What is the last Spotify for High Sierra?**
+Spotify 1.2.20.1218. The current version needs macOS 13; the [Spotify table](../spotify/README.en.md) explains how to install the right one.
+
+**What is the last GitHub Desktop for High Sierra?**
+GitHub Desktop 3.3.13. It is still on GitHub's download server, signed and notarized ([link and steps](../github/README.en.md)).
 
 **Does Claude Code work on High Sierra?**
 We haven't tested it. The problem starts with Node.js: 2.1.112 needs Node 18, whose official binaries need 10.15.

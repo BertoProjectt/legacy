@@ -2,7 +2,7 @@
 
 🇪🇸 [Versión en español](README.md)
 
-> **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code and Spotify** that runs on **macOS 12 Monterey**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on Monterey is labelled.
+> **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 12 Monterey**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on Monterey is labelled.
 
 | Fact sheet | |
 |---|---|
@@ -19,7 +19,9 @@
 | **Google Chrome** | 150 ([see](../navegadores/README.en.md)) |
 | **Firefox** | Current |
 | **VS Code** | Current (needs macOS 12.0) ([see](../vscode/README.en.md)) |
-| **Spotify** | 1.2.x (1.2.38 and later need 11; 1.3 needs 13). Exact version unverified |
+| **Spotify** | **1.2.98.301** ([see](../spotify/README.en.md)) |
+| **GitHub Desktop** | **3.6.7** ([see](../github/README.en.md)) |
+| **GitHub CLI (`gh`)** | 2.100.0 (`minos 12.0`) |
 | **Electron** (for your own apps) | 33 or later |
 | **Node.js** (official binaries) | 22 |
 
@@ -29,6 +31,14 @@ Monterey is very close to what Claude Desktop needs: its engine, Electron 45, al
 
 - **In the browser:** [claude.ai](https://claude.ai) works in current Firefox or Chrome 150.
 - **Claude Code and Claude Desktop:** the official ones need macOS 13. What's tested is Catalina; for Monterey, install the first Claude Code that starts and paste [the prompt that adapts the guides to your system](../adaptar/README.en.md).
+
+## Spotify on Monterey
+
+The installer on Spotify's site always ships the current version, which needs macOS 13, so on Monterey it says *"Unsupported Platform"* or won't open. The last version for macOS 12 Monterey is **Spotify 1.2.98.301**: the [Spotify table for every macOS](../spotify/README.en.md) explains how to get Spotify's original file and check its signature. When it's installed, block updates or Spotify will update itself to a version that won't open.
+
+## GitHub Desktop on Monterey
+
+The download on GitHub's site (4.x) needs macOS 13. The last one for Monterey is **GitHub Desktop 3.6.7**, GitHub's original build, signed and notarized: the link (`.../releases/3.6.7-dbc92f97/GitHubDesktop-x64.zip`) and the signature check are in [GitHub Desktop and gh for every macOS](../github/README.en.md).
 
 ## Check what any app needs
 
@@ -46,6 +56,12 @@ Current Firefox, which still supports Monterey. Chrome stopped at 150.
 
 **What is the last VS Code for Monterey?**
 The current one (December 2026) still supports macOS 12.
+
+**What is the last Spotify for Monterey?**
+Spotify 1.2.98.301. The current version needs macOS 13; the [Spotify table](../spotify/README.en.md) explains how to install the right one.
+
+**What is the last GitHub Desktop for Monterey?**
+GitHub Desktop 3.6.7. It is still on GitHub's download server, signed and notarized ([link and steps](../github/README.en.md)).
 
 **Does Claude Code work on Monterey?**
 We haven't tested it on Monterey. The Catalina method should work: install 2.1.112 from npm and ask Claude Code to adapt the script to your system with this site's prompt.

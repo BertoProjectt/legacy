@@ -45,3 +45,8 @@
   en: Python and Homebrew on an old Mac
   es_txt: Python 3.12 con uv y paquetes con MacPorts.
   en_txt: Python 3.12 with uv and packages with MacPorts.
+- dir: mac-antiguo/github
+  es: GitHub Desktop en cualquier macOS
+  en: GitHub Desktop on any macOS
+  es_txt: La última versión para tu Mac, de El Capitan a Monterey.
+  en_txt: The last version for your Mac, El Capitan to Monterey.

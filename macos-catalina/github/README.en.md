@@ -38,8 +38,8 @@ That is the only missing function: Go uses it to check the HTTPS certificate, an
 | GitHub Desktop | Electron | On Catalina |
 |---|---|---|
 | 3.4.9 – 3.4.16 | 32.1.2 | ✅ (needs 10.15) |
-| 3.4.17 – 3.4.19 | 34.0.1 | ❌ needs macOS 11 |
-| 3.5.x | 36 | ❌ |
+| 3.4.17 – 3.4.20 | 34.0.1 | ❌ needs macOS 11 |
+| 3.4.21 – 3.5.2 | 36.1.0 | ❌ (macOS 11, [other systems](../../mac-antiguo/github/README.en.md)) |
 | 4.0.0 | 44.11.2 | ❌ needs macOS 13 |
 
 ## Step by step

@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](README.en.md)
 
-> **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Chrome, Firefox, VS Code y Spotify** que funciona en **macOS 10.13 High Sierra**, sin actualizar el sistema. Sale de las notas oficiales de cada fabricante ([fuentes](..#fuentes)); lo que no está probado en High Sierra se dice.
+> **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop** que funciona en **macOS 10.13 High Sierra**, sin actualizar el sistema. Sale de las notas oficiales de cada fabricante ([fuentes](..#fuentes)); lo que no está probado en High Sierra se dice.
 
 | Ficha | |
 |---|---|
@@ -19,7 +19,9 @@
 | **Google Chrome** | 116.0.5845.187 ([ver](../navegadores)) |
 | **Firefox** | 115 ESR (parches hasta marzo de 2027) |
 | **VS Code** | 1.85 ([ver](../vscode)) |
-| **Spotify** | Sin datos (la 1.2.37.701 pide 10.15) |
+| **Spotify** | **1.2.20.1218** ([ver](../spotify)) |
+| **GitHub Desktop** | **3.3.13** ([ver](../github)) |
+| **GitHub CLI (`gh`)** | ❔ Sin probar (Go 1.21 y posteriores piden 10.15 oficialmente) |
 | **Electron** (para apps propias) | 26 |
 | **Node.js** (binarios oficiales) | 16 |
 
@@ -29,6 +31,14 @@ Para estas apps, High Sierra y Mojave están en el mismo punto: Chrome, VS Code 
 
 - **En el navegador:** [claude.ai](https://claude.ai) funciona en Firefox 115 ESR.
 - **Claude Code y Claude Desktop:** los oficiales piden macOS 13. Lo probado es Catalina; para High Sierra, instala el primer Claude Code que arranque y pégale [el prompt que adapta las guías a tu sistema](../adaptar).
+
+## Spotify en High Sierra
+
+El instalador de la web de Spotify siempre trae la versión actual, que pide macOS 13, así que en High Sierra dice *"Unsupported Platform"* o no abre. La última versión para macOS 10.13 High Sierra es **Spotify 1.2.20.1218**: la [tabla de Spotify para cada macOS](../spotify) explica cómo conseguir el archivo original de Spotify y comprobar su firma. Cuando esté instalada, bloquea las actualizaciones o Spotify se actualizará sola a una versión que no abre.
+
+## GitHub Desktop en High Sierra
+
+La descarga de la web de GitHub (4.x) pide macOS 13. La última para High Sierra es **GitHub Desktop 3.3.13**, la versión original de GitHub, firmada y notarizada: el enlace (`.../releases/3.3.13-1b0804db/GitHubDesktop-x64.zip`) y cómo comprobar la firma están en [GitHub Desktop y gh para cada macOS](../github).
 
 ## Comprobar qué pide cualquier app
 
@@ -46,6 +56,12 @@ Firefox 115 ESR, que tiene parches de seguridad hasta marzo de 2027. Chrome se q
 
 **¿Cuál es la última VS Code para High Sierra?**
 La 1.85.
+
+**¿Cuál es la última Spotify para High Sierra?**
+Spotify 1.2.20.1218. La versión actual pide macOS 13; la [tabla de Spotify](../spotify) explica cómo instalar la correcta.
+
+**¿Cuál es el último GitHub Desktop para High Sierra?**
+GitHub Desktop 3.3.13. Sigue en el servidor de descargas de GitHub, firmado y notarizado ([enlace y pasos](../github)).
 
 **¿Funciona Claude Code en High Sierra?**
 No lo hemos probado. El problema empieza en Node.js: la 2.1.112 necesita Node 18 y sus binarios oficiales piden 10.15.

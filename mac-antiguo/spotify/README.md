@@ -64,4 +64,6 @@ Mientras Spotify no bloquee esa versión. Ha cortado versiones muy antiguas otra
 - [TBZify](https://github.com/jetfir3/TBZify): URLs oficiales de cada versión
 - Comprobado aquí: `LSMinimumSystemVersion` de la 1.2.37.701 (10.15.0), la 1.2.38.720 (11.0.0) y la 1.3.11.2657 (13.0)
 
+Todo lo demás que funciona en tu sistema: [Sierra y El Capitan](../sierra) · [High Sierra](../high-sierra) · [Mojave](../mojave) · [Big Sur](../big-sur) · [Monterey](../monterey).
+
 [← Apps modernas en un Mac antiguo](../)

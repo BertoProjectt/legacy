@@ -1,0 +1,70 @@
+# Apps for macOS 10.12 Sierra and OS X 10.11 El Capitan: which version works in 2026
+
+🇪🇸 [Versión en español](README.md)
+
+> **Status: 📚 reference.** The last version of **Chrome, Firefox, Spotify, VS Code, GitHub Desktop and Claude** that runs on **macOS 10.12 Sierra** and **OS X 10.11 El Capitan**, the systems of many 2008–2010 Macs, without upgrading. It comes from each vendor's official notes and source code ([sources](#sources)); nothing here is tested on Sierra or El Capitan, and it says so.
+
+| Fact sheet | |
+|---|---|
+| Status | 📚 Reference · untested on Sierra and El Capitan (our tests are on Catalina) |
+| Systems | macOS 10.12 Sierra · OS X 10.11 El Capitan |
+| Reviewed | December 2026 |
+
+## The table
+
+| App | macOS 10.12 Sierra | OS X 10.11 El Capitan |
+|---|---|---|
+| **Firefox** | **115 ESR** (patches until March 2027) | **78.15 ESR** (no patches since October 2021) |
+| **Google Chrome** | **103** (Chrome 104 needs 10.13) | **103** |
+| **[Spotify](../spotify/README.en.md)** | **1.1.89.862** | **1.1.89.862** |
+| **[VS Code](../vscode/README.en.md)** | **1.77** (last one on Electron 19) | **1.77** |
+| **[GitHub Desktop](../github/README.en.md)** | **3.1.7** (last one on Electron 19) | **3.1.7** |
+| **[Claude](../claude/README.en.md)** | ❔ claude.ai in Firefox 115 ESR: untested on Sierra | ❔ Firefox 78 is from 2020; untested |
+| **Claude Code / Claude Desktop** | ❌ Too far: they need Node 18 / Electron 32, which need 10.15 | ❌ |
+| **Electron** (for your own apps) | 21 (Electron 22 dropped 10.11 and 10.12) | 21 |
+
+**In short:** on Sierra, use **Firefox 115 ESR**, which still gets security patches. On El Capitan the newest browser is Firefox 78.15 ESR, with no patches since October 2021: use it for everyday browsing and avoid banking or entering passwords on it.
+
+## Spotify on Sierra and El Capitan
+
+The installer on Spotify's site always ships the current version, which needs macOS 13. The last version for 10.11 and 10.12 is **Spotify 1.1.89.862**: the [Spotify table for every macOS](../spotify/README.en.md) explains how to get Spotify's original file and check its signature. It is an old version (2022): Spotify has blocked very old versions from signing in before, so if it stops signing in, use Spotify in the browser.
+
+## VS Code and GitHub Desktop
+
+- **VS Code 1.77** is the last one built on Electron 19; 1.78 moved to Electron 22, which dropped 10.11 and 10.12. Download it from Microsoft as explained in the [VS Code table](../vscode/README.en.md) (change the version to 1.77.3) and block updates.
+- **GitHub Desktop 3.1.7** is the last one on Electron 19. The official link and the signature check are in [GitHub Desktop and gh for every macOS](../github/README.en.md).
+
+## Check what any app needs
+
+```bash
+sw_vers -productVersion
+/usr/libexec/PlistBuddy -c 'Print LSMinimumSystemVersion' "/Applications/App.app/Contents/Info.plist"
+```
+
+If `LSMinimumSystemVersion` is higher than your system, look for an older version of the app (and block its updates). The full method is in [the all-versions table](../README.en.md).
+
+## FAQ
+
+**Which browser should I use on macOS Sierra?**
+Firefox 115 ESR, which gets security patches until March 2027. Chrome stopped at 103.
+
+**What is the last Chrome for El Capitan and Sierra?**
+Chrome 103. From Chrome 104 Google requires macOS 10.13 High Sierra.
+
+**What is the last Spotify for El Capitan and Sierra?**
+Spotify 1.1.89.862. The current version needs macOS 13; the [Spotify table](../spotify/README.en.md) explains how to install the right one.
+
+**What is the last VS Code for El Capitan and Sierra?**
+VS Code 1.77, the last one on Electron 19. From 1.78 it uses Electron 22, which needs macOS 10.13.
+
+**Do I have to upgrade macOS?**
+No. This site never recommends it: the apps are adapted to the system you have.
+
+## Sources
+
+- Chrome 103 is the last for 10.11 and 10.12 — [Google Chrome Help](https://support.google.com/chrome/a/answer/7100626)
+- Firefox 115 ESR for 10.12–10.14 — [Mozilla](https://support.mozilla.org/kb/firefox-users-macos-1012-1013-1014-moving-to-extended-support) · Firefox 78 ESR for 10.9–10.11 — [Mozilla](https://support.mozilla.org/kb/firefox-mac-osx-users-esr)
+- Electron 22 drops 10.11 and 10.12 — [Electron blog](https://www.electronjs.org/blog/electron-22-0) · VS Code's Electron version is in the `.yarnrc` of each tag of [microsoft/vscode](https://github.com/microsoft/vscode) (1.77.3: Electron 19.1.9; 1.78.2: Electron 22.3.5)
+- Spotify per macOS — [SpotX-Bash FAQ](https://github.com/SpotX-Official/SpotX-Bash/wiki/SpotX%E2%80%90Bash-FAQ)
+
+[← All macOS versions](../README.en.md)

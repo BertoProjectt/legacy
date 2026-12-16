@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](README.en.md)
 
-> **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Chrome, Firefox, VS Code y Spotify** que funciona en **macOS 11 Big Sur**, sin actualizar el sistema. Sale de las notas oficiales de cada fabricante ([fuentes](..#fuentes)); lo que no está probado en Big Sur se dice.
+> **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop** que funciona en **macOS 11 Big Sur**, sin actualizar el sistema. Sale de las notas oficiales de cada fabricante ([fuentes](..#fuentes)); lo que no está probado en Big Sur se dice.
 
 | Ficha | |
 |---|---|
@@ -19,7 +19,9 @@
 | **Google Chrome** | 138 ([ver](../navegadores)) |
 | **Firefox** | Actual |
 | **VS Code** | 1.106 ([ver](../vscode)) |
-| **Spotify** | 1.2.x (1.2.38 en adelante pide 11; la 1.3 pide 13). Versión exacta sin comprobar |
+| **Spotify** | **1.2.66.447** ([ver](../spotify)) |
+| **GitHub Desktop** | **3.5.2** ([ver](../github)) |
+| **GitHub CLI (`gh`)** | 2.82.x (`minos 11.0`) |
 | **Electron** (para apps propias) | 33 o más |
 | **Node.js** (binarios oficiales) | 22 |
 
@@ -29,6 +31,14 @@ Big Sur es el primer macOS para Mac con chip Apple (M1). El script de Catalina e
 
 - **En el navegador:** [claude.ai](https://claude.ai) funciona en el Firefox actual o en Chrome 138.
 - **Claude Code y Claude Desktop:** los oficiales piden macOS 13. Lo probado es Catalina; para Big Sur, instala el primer Claude Code que arranque y pégale [el prompt que adapta las guías a tu sistema](../adaptar).
+
+## Spotify en Big Sur
+
+El instalador de la web de Spotify siempre trae la versión actual, que pide macOS 13, así que en Big Sur dice *"Unsupported Platform"* o no abre. La última versión para macOS 11 Big Sur es **Spotify 1.2.66.447**: la [tabla de Spotify para cada macOS](../spotify) explica cómo conseguir el archivo original de Spotify y comprobar su firma. Cuando esté instalada, bloquea las actualizaciones o Spotify se actualizará sola a una versión que no abre.
+
+## GitHub Desktop en Big Sur
+
+La descarga de la web de GitHub (4.x) pide macOS 13. La última para Big Sur es **GitHub Desktop 3.5.2**, la versión original de GitHub, firmada y notarizada: el enlace (`.../releases/3.5.2-14087268/GitHubDesktop-x64.zip`) y cómo comprobar la firma están en [GitHub Desktop y gh para cada macOS](../github).
 
 ## Comprobar qué pide cualquier app
 
@@ -46,6 +56,12 @@ El Firefox actual, que sigue admitiendo Big Sur. Chrome se quedó en la 138.
 
 **¿Cuál es la última VS Code para Big Sur?**
 La 1.106.
+
+**¿Cuál es la última Spotify para Big Sur?**
+Spotify 1.2.66.447. La versión actual pide macOS 13; la [tabla de Spotify](../spotify) explica cómo instalar la correcta.
+
+**¿Cuál es el último GitHub Desktop para Big Sur?**
+GitHub Desktop 3.5.2. Sigue en el servidor de descargas de GitHub, firmado y notarizado ([enlace y pasos](../github)).
 
 **¿Funciona Claude Code en Big Sur?**
 No lo hemos probado en Big Sur. El mismo método de Catalina debería servir: instala la 2.1.112 por npm y pídele a Claude Code que adapte el script a tu sistema con el prompt de esta web.

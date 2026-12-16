@@ -15,6 +15,7 @@
 
 | macOS | Última VS Code | Fuente |
 |---|---|---|
+| **10.11 El Capitan / 10.12 Sierra** | **1.77** (marzo de 2023) | La última con Electron 19 ([ver](../sierra)) |
 | **10.13 High Sierra / 10.14 Mojave** | **1.85** (noviembre de 2023) | [Notas de la 1.85](https://code.visualstudio.com/updates/v1_85) |
 | **10.15 Catalina** | **1.97.2 Intel** (`darwin`) o **1.94.2** universal | ✅ Probado: [guía de Catalina](../../macos-catalina/vscode) |
 | **11 Big Sur** | **1.106** | [FAQ de VS Code](https://code.visualstudio.com/docs/supporting/faq) |

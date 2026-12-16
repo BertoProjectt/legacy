@@ -356,6 +356,34 @@ defaults:
       locale: es_ES
       description: "Homebrew ya no admite macOS Catalina. Instala Python 3.12 con uv y paquetes con MacPorts en un Mac antiguo, probado en 10.15, con todos los comandos."
   - scope:
+      path: "mac-antiguo/github/README.en.md"
+    values:
+      title: "Last GitHub Desktop for old Macs: Mojave, Catalina, Big Sur"
+      lang: en
+      locale: en_US
+      description: "Last GitHub Desktop for each old macOS: 3.3.13 for High Sierra and Mojave, 3.4.16 for Catalina, 3.5.2 for Big Sur, 3.6.7 for Monterey. Plus the gh CLI."
+  - scope:
+      path: "mac-antiguo/github/README.md"
+    values:
+      title: "Último GitHub Desktop para Mac antiguo: Mojave, Catalina, Big Sur"
+      lang: es
+      locale: es_ES
+      description: "Último GitHub Desktop para cada macOS antiguo: 3.3.13 en High Sierra y Mojave, 3.4.16 en Catalina, 3.5.2 en Big Sur, 3.6.7 en Monterey. Y la CLI gh."
+  - scope:
+      path: "mac-antiguo/sierra/README.en.md"
+    values:
+      title: "Apps for macOS Sierra and El Capitan in 2026: what still works"
+      lang: en
+      locale: en_US
+      description: "Last versions for macOS 10.12 Sierra and OS X 10.11 El Capitan: Chrome 103, Firefox 115 ESR / 78 ESR, Spotify 1.1.89.862, VS Code 1.77, GitHub Desktop 3.1.7."
+  - scope:
+      path: "mac-antiguo/sierra/README.md"
+    values:
+      title: "Apps para macOS Sierra y El Capitan en 2026: qué funciona"
+      lang: es
+      locale: es_ES
+      description: "Últimas versiones para macOS 10.12 Sierra y OS X 10.11 El Capitan: Chrome 103, Firefox 115 ESR / 78 ESR, Spotify 1.1.89.862, VS Code 1.77, GitHub Desktop 3.1.7."
+  - scope:
       path: "mac-antiguo/spotify/README.en.md"
     values:
       title: "Last Spotify for old Macs: Mojave, Catalina, Big Sur"
@@ -400,59 +428,59 @@ defaults:
   - scope:
       path: "mac-antiguo/big-sur/README.en.md"
     values:
-      title: "Apps for macOS 11 Big Sur: what still works in 2026"
+      title: "Apps for macOS 11 Big Sur in 2026: Spotify, Chrome, VS Code"
       lang: en
       locale: en_US
-      description: "Last version of Claude Code, Claude Desktop, Chrome (138), Firefox and VS Code (1.106) for macOS 11 Big Sur, without upgrading. Sources and tested status."
+      description: "Last versions for macOS 11 Big Sur: Spotify 1.2.66.447, Chrome 138, VS Code 1.106, GitHub Desktop 3.5.2, Firefox and Claude. No macOS upgrade, with sources."
   - scope:
       path: "mac-antiguo/big-sur/README.md"
     values:
-      title: "Apps para macOS 11 Big Sur: qué funciona en 2026"
+      title: "Apps para macOS 11 Big Sur en 2026: Spotify, Chrome, VS Code"
       lang: es
       locale: es_ES
-      description: "Última versión de Claude Code, Claude Desktop, Chrome (138), Firefox y VS Code (1.106) para macOS 11 Big Sur, sin actualizar. Con fuentes y qué está probado."
+      description: "Últimas versiones para macOS 11 Big Sur: Spotify 1.2.66.447, Chrome 138, VS Code 1.106, GitHub Desktop 3.5.2, Firefox y Claude. Sin actualizar macOS, con fuentes."
   - scope:
       path: "mac-antiguo/monterey/README.en.md"
     values:
-      title: "Apps for macOS 12 Monterey: what still works in 2026"
+      title: "Apps for macOS 12 Monterey in 2026: Spotify, Chrome, VS Code"
       lang: en
       locale: en_US
-      description: "Last version of Claude Code, Claude Desktop, Chrome (150), Firefox and VS Code (current) for macOS 12 Monterey, without upgrading. Sources and tested status."
+      description: "Last versions for macOS 12 Monterey: Spotify 1.2.98.301, Chrome 150, VS Code current, GitHub Desktop 3.6.7, Firefox and Claude. No macOS upgrade, with sources."
   - scope:
       path: "mac-antiguo/monterey/README.md"
     values:
-      title: "Apps para macOS 12 Monterey: qué funciona en 2026"
+      title: "Apps para macOS 12 Monterey en 2026: Spotify, Chrome, VS Code"
       lang: es
       locale: es_ES
-      description: "Última versión de Claude Code, Claude Desktop, Chrome (150), Firefox y VS Code (actual) para macOS 12 Monterey, sin actualizar. Con fuentes y qué está probado."
+      description: "Últimas versiones para macOS 12 Monterey: Spotify 1.2.98.301, Chrome 150, VS Code actual, GitHub Desktop 3.6.7, Firefox y Claude. Sin actualizar macOS, con fuentes."
   - scope:
       path: "mac-antiguo/mojave/README.en.md"
     values:
-      title: "Apps for macOS 10.14 Mojave: what still works in 2026"
+      title: "Apps for macOS 10.14 Mojave in 2026: Spotify, Chrome, VS Code"
       lang: en
       locale: en_US
-      description: "Last version of Claude Code, Claude Desktop, Chrome (116), Firefox and VS Code (1.85) for macOS 10.14 Mojave, without upgrading. Sources and tested status."
+      description: "Last versions for macOS 10.14 Mojave: Spotify 1.2.20.1218, Chrome 116, VS Code 1.85, GitHub Desktop 3.3.13, Firefox and Claude. No macOS upgrade, with sources."
   - scope:
       path: "mac-antiguo/mojave/README.md"
     values:
-      title: "Apps para macOS 10.14 Mojave: qué funciona en 2026"
+      title: "Apps para macOS 10.14 Mojave en 2026: Spotify, Chrome, VS Code"
       lang: es
       locale: es_ES
-      description: "Última versión de Claude Code, Claude Desktop, Chrome (116), Firefox y VS Code (1.85) para macOS 10.14 Mojave, sin actualizar. Con fuentes y qué está probado."
+      description: "Últimas versiones para macOS 10.14 Mojave: Spotify 1.2.20.1218, Chrome 116, VS Code 1.85, GitHub Desktop 3.3.13, Firefox y Claude. Sin actualizar macOS, con fuentes."
   - scope:
       path: "mac-antiguo/high-sierra/README.en.md"
     values:
-      title: "Apps for macOS 10.13 High Sierra: what still works in 2026"
+      title: "Apps for macOS 10.13 High Sierra in 2026: Spotify, Chrome, VS Code"
       lang: en
       locale: en_US
-      description: "Last version of Claude Code, Claude Desktop, Chrome (116), Firefox and VS Code (1.85) for macOS 10.13 High Sierra, without upgrading. Sources and tested status."
+      description: "Last versions for macOS 10.13 High Sierra: Spotify 1.2.20.1218, Chrome 116, VS Code 1.85, GitHub Desktop 3.3.13, Firefox and Claude. No macOS upgrade, with sources."
   - scope:
       path: "mac-antiguo/high-sierra/README.md"
     values:
-      title: "Apps para macOS 10.13 High Sierra: qué funciona en 2026"
+      title: "Apps para macOS 10.13 High Sierra en 2026: Spotify, Chrome, VS Code"
       lang: es
       locale: es_ES
-      description: "Última versión de Claude Code, Claude Desktop, Chrome (116), Firefox y VS Code (1.85) para macOS 10.13 High Sierra, sin actualizar. Con fuentes y qué está probado."
+      description: "Últimas versiones para macOS 10.13 High Sierra: Spotify 1.2.20.1218, Chrome 116, VS Code 1.85, GitHub Desktop 3.3.13, Firefox y Claude. Sin actualizar macOS, con fuentes."
   - scope:
       path: "bugs/README.en.md"
     values:

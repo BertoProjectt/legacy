@@ -14,6 +14,8 @@
 
 | macOS | Última Chrome | Firefox | Recomendación |
 |---|---|---|---|
+| **10.11 El Capitan** | 103 | 78.15 ESR (sin parches desde 2021) | **Firefox 78.15 ESR**, con cuidado ([ver](../sierra)) |
+| **10.12 Sierra** | 103 | 115 ESR | **Firefox 115 ESR** |
 | **10.13 High Sierra** | 116.0.5845.187 | 115 ESR | **Firefox 115 ESR** |
 | **10.14 Mojave** | 116.0.5845.187 | 115 ESR | **Firefox 115 ESR** |
 | **10.15 Catalina** | 128 (128.0.6613.138) | Actual (162) | **Firefox actual** |
