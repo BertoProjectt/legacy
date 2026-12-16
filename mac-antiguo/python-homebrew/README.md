@@ -46,7 +46,7 @@ Debe mostrar Python 3.12 y un OpenSSL moderno (con TLS 1.3). Para herramientas d
 
 **MacPorts** es la alternativa a Homebrew que sigue dando soporte a los macOS antiguos, con un instalador para cada versión. Probado en Catalina (MacPorts 2.12.7):
 
-1. Instala las Command Line Tools si no las tienes: `xcode-select --install`.
+1. Instala las Command Line Tools si no las tienes: `xcode-select --install` ([qué versión para tu macOS](../xcode/)).
 2. Descarga el instalador de **tu** versión de macOS desde [macports.org/install.php](https://www.macports.org/install.php) y ábrelo.
 3. Abre una Terminal nueva (el instalador añade `/opt/local/bin` al `PATH` en `~/.profile`) y usa `port` como usarías `brew`:
 

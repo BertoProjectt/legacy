@@ -16,7 +16,7 @@
 
 | macOS | Last GitHub Desktop | Its Electron | Last `gh` that starts as is | Status |
 |---|---|---|---|---|
-| OS X 10.11 El Capitan / macOS 10.12 Sierra | **3.1.7** | 19 | ❔ Untested | From the source code: Electron 22 (Desktop 3.1.8) dropped 10.11 and 10.12 |
+| OS X 10.11 El Capitan / macOS 10.12 Sierra | **3.1.7** | 19 | ❔ Untested | Desktop 3.1.8 moved to Electron 22, and [Electron 20 and later need 10.13](../electron/README.en.md) |
 | macOS 10.13 High Sierra / 10.14 Mojave | **3.3.13** | 26 | ❔ Untested | From the source code: Electron 28 (Desktop 3.3.14) no longer runs there |
 | **macOS 10.15 Catalina** | **3.4.16** | 32 | **2.82.x** (the latest, 2.107, with a bridge) | ✅ Tested: [guide and scripts](../../macos-catalina/github/README.en.md) |
 | macOS 11 Big Sur | **3.5.2** | 36 | **2.82.x** (`minos 11.0`) | From the source code: Electron 38 (Desktop 3.5.3) dropped macOS 11 |

@@ -16,7 +16,7 @@
 
 | macOS | Último GitHub Desktop | Su Electron | Último `gh` que arranca tal cual | Estado |
 |---|---|---|---|---|
-| OS X 10.11 El Capitan / macOS 10.12 Sierra | **3.1.7** | 19 | ❔ Sin probar | Según el código fuente: Electron 22 (Desktop 3.1.8) dejó 10.11 y 10.12 |
+| OS X 10.11 El Capitan / macOS 10.12 Sierra | **3.1.7** | 19 | ❔ Sin probar | Desktop 3.1.8 pasó a Electron 22, y [desde Electron 20 pide 10.13](../electron/) |
 | macOS 10.13 High Sierra / 10.14 Mojave | **3.3.13** | 26 | ❔ Sin probar | Según el código fuente: Electron 28 (Desktop 3.3.14) ya no funciona ahí |
 | **macOS 10.15 Catalina** | **3.4.16** | 32 | **2.82.x** (la última, 2.107, con puente) | ✅ Probado: [guía y scripts](../../macos-catalina/github) |
 | macOS 11 Big Sur | **3.5.2** | 36 | **2.82.x** (`minos 11.0`) | Según el código fuente: Electron 38 (Desktop 3.5.3) dejó macOS 11 |

@@ -26,6 +26,7 @@
 | **[Electron](../electron/README.en.md)** (for your own apps) | 37 (Electron 38 and later need macOS 12) |
 | **[Node.js](../node/README.en.md)** (official binaries) | 22 |
 | **[DisplayLink](../displaylink/README.en.md)** (USB monitors) | **Manager 1.9.0** |
+| **[Xcode](../xcode/README.en.md)** (and Command Line Tools) | **13.2.1 (needs 11.3)** |
 
 Big Sur is the first macOS for Apple silicon Macs (M1). The Catalina script is Intel-only (`x86_64`): on an M1 Mac it has to be adapted to the `darwin-arm64` binary, and the [prompt](../adaptar/README.en.md) asks Claude Code to do that.
 

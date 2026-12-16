@@ -26,6 +26,7 @@
 | **[Electron](../electron)** (para apps propias) | 37 (desde Electron 38 pide macOS 12) |
 | **[Node.js](../node)** (binarios oficiales) | 22 |
 | **[DisplayLink](../displaylink)** (monitores USB) | **Manager 1.9.0** |
+| **[Xcode](../xcode)** (y Command Line Tools) | **13.2.1 (pide 11.3)** |
 
 Big Sur es el primer macOS para Mac con chip Apple (M1). El script de Catalina es solo para Intel (`x86_64`): en un Mac M1 hay que adaptarlo al binario `darwin-arm64`, y el [prompt](../adaptar) se lo pide a Claude Code.
 

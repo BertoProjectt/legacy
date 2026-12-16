@@ -27,7 +27,7 @@
 
 ## Instalar ffmpeg sin Homebrew
 
-1. **Command Line Tools** (si no las tienes): `xcode-select --install`.
+1. **Command Line Tools** (si no las tienes): `xcode-select --install` ([qué versión para tu macOS](../xcode/)).
 2. **MacPorts** para tu sistema. Los instaladores están en [macports.org/install.php](https://www.macports.org/install.php) y en [GitHub](https://github.com/macports/macports-base/releases/tag/v2.12.7). Desde la Terminal, por ejemplo en Mojave:
    ```bash
    cd ~/Downloads

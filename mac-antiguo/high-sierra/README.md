@@ -26,6 +26,7 @@
 | **[Electron](../electron)** (para apps propias) | 26 (desde Electron 27 pide 10.15) |
 | **[Node.js](../node)** (binarios oficiales) | 16 |
 | **[DisplayLink](../displaylink)** (monitores USB) | **4.3.1** |
+| **[Xcode](../xcode)** (y Command Line Tools) | **10.1 (pide 10.13.6)** |
 
 Para estas apps, High Sierra y Mojave están en el mismo punto: Chrome, VS Code y Electron las dejaron a la vez, y Firefox 115 ESR es el navegador que sigue recibiendo parches.
 

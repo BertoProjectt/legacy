@@ -428,6 +428,20 @@ defaults:
       locale: es_ES
       description: "El último Electron que arranca en cada macOS antiguo: 19 en Sierra, 26 en High Sierra y Mojave, 32 en Catalina (probado), 37 en Big Sur y 43 en Monterey."
   - scope:
+      path: "mac-antiguo/xcode/README.en.md"
+    values:
+      title: "Last Xcode for each macOS: Catalina 12.4, Mojave 11.3.1, Big Sur 13.2.1"
+      lang: en
+      locale: en_US
+      description: "The last Xcode and Command Line Tools for each old macOS, from Apple's release notes: 10.1 High Sierra, 11.3.1 Mojave, 12.4 Catalina (tested), 13.2.1, 14.2."
+  - scope:
+      path: "mac-antiguo/xcode/README.md"
+    values:
+      title: "Último Xcode para cada macOS: Catalina 12.4, Mojave 11.3.1, Big Sur 13.2.1"
+      lang: es
+      locale: es_ES
+      description: "El último Xcode y Command Line Tools de cada macOS antiguo, según Apple: 10.1 High Sierra, 11.3.1 Mojave, 12.4 Catalina (probado), 13.2.1 Big Sur y 14.2."
+  - scope:
       path: "mac-antiguo/node/README.en.md"
     values:
       title: "Last Node.js for old Macs: Catalina, Mojave, Big Sur"

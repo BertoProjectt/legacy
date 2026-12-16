@@ -26,6 +26,7 @@
 | **[Electron](../electron/README.en.md)** (for your own apps) | 26 (Electron 27 and later need 10.15) |
 | **[Node.js](../node/README.en.md)** (official binaries) | 16 |
 | **[DisplayLink](../displaylink/README.en.md)** (USB monitors) | **4.3.1** |
+| **[Xcode](../xcode/README.en.md)** (and Command Line Tools) | **10.1 (needs 10.13.6)** |
 
 For these apps High Sierra and Mojave are in the same place: Chrome, VS Code and Electron dropped both at once, and Firefox 115 ESR is the browser that still gets patches.
 

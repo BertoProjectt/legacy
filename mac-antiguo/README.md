@@ -38,13 +38,14 @@ uname -m                  # x86_64 = Intel, arm64 = Apple Silicon
 | **[Node.js](node)** (binarios oficiales) | 16 | 20 (22 ✅ en la práctica) | 22 | 22 |
 | **[ffmpeg](ffmpeg)** (MacPorts) | ✅ Se compila | ✅ Probado ([guía](../macos-catalina/ffmpeg)) | ✅ Se compila | ✅ Se compila |
 | **[DisplayLink](displaylink)** (monitores USB) | 4.3.1 en High Sierra · 5.2.6 en Mojave | Manager 1.4.0 ✅ ([guía](../macos-catalina/displaylink)) | Manager 1.9.0 | 1.9.0 (12.0–12.2) · 1.11.0 (desde 12.3) |
+| **[Xcode](xcode)** (y Command Line Tools) | 10.1 en High Sierra · 11.3.1 en Mojave | 12.4 ✅ (Command Line Tools probadas) | 13.2.1 | 14.2 |
 | **[Python y Homebrew](python-homebrew)** | Homebrew ❌ · Python con `uv` | Homebrew ❌ · ✅ `uv` + Python 3.12 y MacPorts | Homebrew nivel 3 · `uv` | Homebrew nivel 3 · `uv` |
 
 **¿Tu sistema no es Catalina?** Usa [el prompt para que Claude Code adapte las guías a tu sistema](adaptar).
 
 Por sistema: [Sierra y El Capitan](sierra) · [High Sierra](high-sierra) · [Mojave](mojave) · [Big Sur](big-sur) · [Monterey](monterey) · [Catalina](../macos-catalina).
 
-Detalle y fuentes: [ChatGPT, Gemini y Claude](ia) · [Claude: web, app y Code, qué elegir](claude) · [navegadores (Chrome y Firefox)](navegadores) · [VS Code](vscode) · [Claude Code](claude-code) · [Claude Desktop](claude-desktop) · [Python y Homebrew](python-homebrew) · [Spotify](spotify) · [GitHub Desktop y gh](github) · [Node.js](node) · [Codex CLI](codex) · [ffmpeg sin Homebrew](ffmpeg) · [DisplayLink](displaylink) · [Electron](electron).
+Detalle y fuentes: [ChatGPT, Gemini y Claude](ia) · [Claude: web, app y Code, qué elegir](claude) · [navegadores (Chrome y Firefox)](navegadores) · [VS Code](vscode) · [Claude Code](claude-code) · [Claude Desktop](claude-desktop) · [Python y Homebrew](python-homebrew) · [Spotify](spotify) · [GitHub Desktop y gh](github) · [Node.js](node) · [Codex CLI](codex) · [ffmpeg sin Homebrew](ffmpeg) · [DisplayLink](displaylink) · [Electron](electron) · [Xcode](xcode).
 
 > Si tu Mac **puede** actualizar a una versión mayor de macOS, esta web no te va a decir que lo hagas: la idea es seguir con el sistema que tienes. Pero sí te dirá cuándo una app ya no tiene arreglo razonable en él.
 

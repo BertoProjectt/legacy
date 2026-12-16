@@ -454,6 +454,28 @@ mac-antiguo/electron/README.en.md:
   a: Electron 19. From Electron 20 it needs macOS 10.13 High Sierra.
 - q: How do I know if an Electron app will run on my Mac?
   a: Check which Electron that version ships, with this page's command or in its package.json, and compare it with the table. If it's newer than your system's last one, look for an older version of the app.
+mac-antiguo/xcode/README.md:
+- q: ¿Cuál es el último Xcode para macOS Catalina?
+  a: 'Xcode 12.4, que pide macOS 10.15.4. Xcode 12.5 ya pide macOS 11 Big Sur. En nuestro Mac con 10.15.7 usamos sus Command Line Tools 12.4: clang 12.0.0 y Swift 5.3.2.'
+- q: ¿Cuál es el último Xcode para Mojave?
+  a: Xcode 11.3.1, que pide macOS 10.14.4. Xcode 11.4 ya pide Catalina 10.15.2.
+- q: ¿Cuál es el último Xcode para High Sierra?
+  a: Xcode 10.1, que pide macOS 10.13.6. Xcode 10.2 ya pide 10.14.3.
+- q: ¿Cuál es el último Xcode para Big Sur y para Monterey?
+  a: Xcode 13.2.1 en Big Sur (pide 11.3) y Xcode 14.2 en Monterey (pide 12.5).
+- q: ¿Necesito Xcode entero para Homebrew, MacPorts o Node?
+  a: No. Basta con las Command Line Tools de la misma versión, que traen clang, git, make y Swift y ocupan mucho menos.
+mac-antiguo/xcode/README.en.md:
+- q: What is the last Xcode for macOS Catalina?
+  a: 'Xcode 12.4, which needs macOS 10.15.4. Xcode 12.5 already needs macOS 11 Big Sur. On our Mac with 10.15.7 we use its Command Line Tools 12.4: clang 12.0.0 and Swift 5.3.2.'
+- q: What is the last Xcode for Mojave?
+  a: Xcode 11.3.1, which needs macOS 10.14.4. Xcode 11.4 already needs Catalina 10.15.2.
+- q: What is the last Xcode for High Sierra?
+  a: Xcode 10.1, which needs macOS 10.13.6. Xcode 10.2 already needs 10.14.3.
+- q: What is the last Xcode for Big Sur and for Monterey?
+  a: Xcode 13.2.1 on Big Sur (needs 11.3) and Xcode 14.2 on Monterey (needs 12.5).
+- q: Do I need the full Xcode for Homebrew, MacPorts or Node?
+  a: 'No. The Command Line Tools of the same version are enough: they bring clang, git, make and Swift and take far less space.'
 macos-catalina/claude-code/README.md:
 - q: ¿Funciona Claude Code en macOS Catalina?
   a: Sí. La versión oficial pide macOS 13, pero en macOS 10.15.7 Catalina el binario nativo oficial (probado con la 2.1.337, diciembre de 2026) funciona enlazado a tres dylibs puente que actualizar-claude-code.sh compila en tu propio Mac, y responde con Claude Opus 5.5. Sin actualizar macOS y sin tocar SIP.

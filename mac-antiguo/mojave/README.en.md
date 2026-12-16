@@ -26,6 +26,7 @@
 | **[Electron](../electron/README.en.md)** (for your own apps) | 26 (Electron 27 and later need 10.15) |
 | **[Node.js](../node/README.en.md)** (official binaries) | 16 |
 | **[DisplayLink](../displaylink/README.en.md)** (USB monitors) | **5.2.6 (or 5.2.5)** |
+| **[Xcode](../xcode/README.en.md)** (and Command Line Tools) | **11.3.1 (needs 10.14.4)** |
 
 Mojave is the last macOS that opens 32-bit apps; Catalina no longer does. If you rely on an old 32-bit app, that is a good reason to stay on Mojave.
 

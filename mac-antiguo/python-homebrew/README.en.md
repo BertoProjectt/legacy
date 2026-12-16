@@ -46,7 +46,7 @@ It should print Python 3.12 and a modern OpenSSL (with TLS 1.3). For command-lin
 
 **MacPorts** is the Homebrew alternative that still supports old macOS versions, with an installer for each one. Tested on Catalina (MacPorts 2.12.7):
 
-1. Install the Command Line Tools if you don't have them: `xcode-select --install`.
+1. Install the Command Line Tools if you don't have them: `xcode-select --install` ([which version for your macOS](../xcode/README.en.md)).
 2. Download the installer for **your** macOS version from [macports.org/install.php](https://www.macports.org/install.php) and open it.
 3. Open a new Terminal (the installer adds `/opt/local/bin` to `PATH` in `~/.profile`) and use `port` the way you'd use `brew`:
 
