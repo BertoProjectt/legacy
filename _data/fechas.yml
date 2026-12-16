@@ -93,6 +93,12 @@ mac-antiguo/claude/README.en.md:
 mac-antiguo/claude/README.md:
   cambiada: '2026-12-09'
   creada: '2026-12-08'
+mac-antiguo/codex/README.en.md:
+  cambiada: '2026-12-16'
+  creada: '2026-12-16'
+mac-antiguo/codex/README.md:
+  cambiada: '2026-12-16'
+  creada: '2026-12-16'
 mac-antiguo/github/README.en.md:
   cambiada: '2026-12-16'
   creada: '2026-12-16'
@@ -178,10 +184,10 @@ macos-catalina/claude-desktop/README.md:
   cambiada: '2026-12-09'
   creada: '2026-12-08'
 macos-catalina/codex/README.en.md:
-  cambiada: '2026-12-09'
+  cambiada: '2026-12-16'
   creada: '2026-12-09'
 macos-catalina/codex/README.md:
-  cambiada: '2026-12-09'
+  cambiada: '2026-12-16'
   creada: '2026-12-09'
 macos-catalina/control-desde-movil/README.en.md:
   cambiada: '2026-12-08'
