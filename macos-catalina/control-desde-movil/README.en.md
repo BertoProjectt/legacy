@@ -48,3 +48,16 @@ launchctl load -w ~/Library/LaunchAgents/com.usuario.claude-despierto.plist
 tail ~/Library/Logs/claude-despierto.log
 # remove: launchctl unload -w ~/Library/LaunchAgents/com.usuario.claude-despierto.plist
 ```
+
+On another macOS? See [Claude Code on every old macOS](../../mac-antiguo/claude-code/README.en.md).
+
+## FAQ
+
+**Can I control a Mac with Catalina from the Claude phone app?**
+Partly. From the Code section of the app or claude.ai/code you can open new sessions on the Mac and follow open ones with Remote Control. We tested it on a 2013 MacBook Pro with 10.15.7.
+
+**Why doesn't my old Mac appear in the chat's "Devices" list?**
+That list stores a key in the Secure Enclave, and Intel Macs without a T2 chip don't have one. The Mac connects without a device, so it isn't listed.
+
+**How do I start new sessions on the Mac from my phone?**
+Run claude remote-control --name "My MacBook" on the Mac. When it says Connected, open Code on your phone, start a new session and pick that environment.

@@ -23,7 +23,7 @@
 | **GitHub Desktop** | **3.6.7** ([ver](../github)) |
 | **GitHub CLI (`gh`)** | 2.100.0 (`minos 12.0`) |
 | **[Codex CLI](../codex)** (OpenAI) | ❔ Sin probar, debería funcionar (el binario pide 10.12) |
-| **Electron** (para apps propias) | 33 o más |
+| **[Electron](../electron)** (para apps propias) | 43 (desde Electron 44 pide macOS 13) |
 | **[Node.js](../node)** (binarios oficiales) | 22 |
 | **[DisplayLink](../displaylink)** (monitores USB) | **Manager 1.9.0 (12.0–12.2) · 1.11.0 (desde 12.3)** |
 

@@ -34,7 +34,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple silicon
 | **[Spotify](spotify/README.en.md)** | 1.2.20.1218 | 1.2.37.701 ✅ ([guide](../macos-catalina/spotify/README.en.md)) | 1.2.66.447 | 1.2.98.301 |
 | **[Codex CLI](codex/README.en.md)** (OpenAI) | ❔ With Node 16, untested | ✅ As is ([guide](../macos-catalina/codex/README.en.md)) | ❔ Should work | ❔ Should work |
 | **[GitHub Desktop](github/README.en.md)** | 3.3.13 | 3.4.16 ✅ ([guide](../macos-catalina/github/README.en.md)) | 3.5.2 | 3.6.7 |
-| **Electron** (for your own apps) | 26 | 32 | 33 or later | 33 or later |
+| **[Electron](electron/README.en.md)** (for your own apps) | 26 | 32 | 37 | 43 |
 | **[Node.js](node/README.en.md)** (official binaries) | 16 | 20 (22 ✅ in practice) | 22 | 22 |
 | **[ffmpeg](ffmpeg/README.en.md)** (MacPorts) | ✅ Builds | ✅ Tested ([guide](../macos-catalina/ffmpeg/README.en.md)) | ✅ Builds | ✅ Builds |
 | **[DisplayLink](displaylink/README.en.md)** (USB monitors) | 4.3.1 on High Sierra · 5.2.6 on Mojave | Manager 1.4.0 ✅ ([guide](../macos-catalina/displaylink/README.en.md)) | Manager 1.9.0 | 1.9.0 (12.0–12.2) · 1.11.0 (12.3+) |
@@ -44,7 +44,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple silicon
 
 By system: [Sierra and El Capitan](sierra/README.en.md) · [High Sierra](high-sierra/README.en.md) · [Mojave](mojave/README.en.md) · [Big Sur](big-sur/README.en.md) · [Monterey](monterey/README.en.md) · [Catalina](../macos-catalina/README.en.md).
 
-Details and sources: [ChatGPT, Gemini and Claude](ia/README.en.md) · [Claude: web, app and Code, which to pick](claude/README.en.md) · [browsers (Chrome and Firefox)](navegadores/README.en.md) · [VS Code](vscode/README.en.md) · [Claude Code](claude-code/README.en.md) · [Claude Desktop](claude-desktop/README.en.md) · [Python and Homebrew](python-homebrew/README.en.md) · [Spotify](spotify/README.en.md) · [GitHub Desktop and gh](github/README.en.md) · [Node.js](node/README.en.md) · [Codex CLI](codex/README.en.md) · [ffmpeg without Homebrew](ffmpeg/README.en.md) · [DisplayLink](displaylink/README.en.md).
+Details and sources: [ChatGPT, Gemini and Claude](ia/README.en.md) · [Claude: web, app and Code, which to pick](claude/README.en.md) · [browsers (Chrome and Firefox)](navegadores/README.en.md) · [VS Code](vscode/README.en.md) · [Claude Code](claude-code/README.en.md) · [Claude Desktop](claude-desktop/README.en.md) · [Python and Homebrew](python-homebrew/README.en.md) · [Spotify](spotify/README.en.md) · [GitHub Desktop and gh](github/README.en.md) · [Node.js](node/README.en.md) · [Codex CLI](codex/README.en.md) · [ffmpeg without Homebrew](ffmpeg/README.en.md) · [DisplayLink](displaylink/README.en.md) · [Electron](electron/README.en.md).
 
 > If your Mac **can** upgrade to a newer macOS, this site still won't tell you to: the point is to keep the system you have. It will tell you when an app has no reasonable fix on it, though.
 

@@ -95,3 +95,16 @@ rm ~/Library/LaunchAgents/com.usuario.claude-despierto.plist ~/bin/claude-despie
 ## Otras ideas que se descartaron
 
 - **Widget de uso de Claude en una Mi Band 8:** el cargador magnético solo da corriente (dos pines, sin datos), así que no se puede programar por USB. La única vía sin tocar el firmware sería Android + Gadgetbridge (con la clave de autenticación sacada de Mi Fitness) enviando el % de uso como un falso "tiempo". No se llegó a hacer.
+
+¿Otro macOS? Mira [Claude Code en cada macOS antiguo](../../mac-antiguo/claude-code/).
+
+## Preguntas frecuentes
+
+**¿Puedo controlar un Mac con Catalina desde la app de Claude en el móvil?**
+En parte. Desde la sección Code de la app o desde claude.ai/code puedes abrir sesiones nuevas en el Mac y seguir las abiertas con Remote Control. Lo probamos en un MacBook Pro de 2013 con 10.15.7.
+
+**¿Por qué mi Mac antiguo no sale en «Dispositivos» del chat?**
+Esa lista guarda una clave en el Secure Enclave, y los Mac Intel sin chip T2 no lo tienen. El Mac se conecta sin dispositivo, así que no aparece.
+
+**¿Cómo abro sesiones nuevas en el Mac desde el móvil?**
+Ejecuta claude remote-control --name "Mi MacBook" en el Mac. Cuando diga Connected, abre Code en el móvil, crea una sesión nueva y elige ese entorno.

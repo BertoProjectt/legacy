@@ -75,6 +75,8 @@ pkill -f "/Applications/Gather.app" 2>/dev/null
 rm -rf /Applications/Gather.app /Applications/GatherV2.app /tmp/Gather-* /tmp/gather162 /tmp/G118.zip /tmp/g118 /tmp/g.zip /tmp/gtmp
 ```
 
+On another macOS? See [which apps work on each old macOS](../../mac-antiguo/README.en.md).
+
 ## FAQ
 
 **What is the last Gather app that opens on macOS Catalina?**

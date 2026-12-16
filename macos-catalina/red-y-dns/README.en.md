@@ -42,6 +42,8 @@ System `curl` 7.64.1 (LibreSSL 2.8.3) and Python 3.8.2 lack TLS 1.3: `curl: (35)
 - Old Spotify: Internet Archive `…/web/<timestamp>id_/<url>` ([`../spotify`](../spotify/README.en.md)).
 - Always verify code signatures (`codesign -dvv`).
 
+On another macOS? See [Python and Homebrew on every old macOS](../../mac-antiguo/python-homebrew/README.en.md).
+
 ## FAQ
 
 **What does "tlsv1 alert protocol version" mean on macOS Catalina?**

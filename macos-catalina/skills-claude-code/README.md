@@ -90,3 +90,16 @@ lenis, copywriting. Al terminar, revisa con web-design-guidelines y dogfood.
 |---|---|---|
 | `Permission to use Bash has been denied because Claude Code is running in don't ask mode` | Modo de permisos «no preguntar» | Cambiar el modo (Shift+Tab o `/config` → `defaultPermissionMode`) |
 | La sesión pide confirmación en cada comando | Modo por defecto | Autorizar la carpeta `~/.claude/skills/` o usar `acceptEdits` |
+
+¿Otro macOS? Mira [Claude Code en cada macOS antiguo](../../mac-antiguo/claude-code/).
+
+## Preguntas frecuentes
+
+**¿Por qué Claude Code no encuentra las skills copiadas desde Windows?**
+Porque llegan como archivos sueltos con barras invertidas en el nombre, como un archivo que se llama literalmente skills\agent-browser\SKILL.md. El bucle de la guía convierte esos nombres en carpetas de verdad dentro de ~/.claude/skills.
+
+**¿Dónde van las skills de Claude Code en un Mac?**
+En ~/.claude/skills, una carpeta por skill, cada una con un SKILL.md que lleva name y description en la cabecera. Reinicia Claude Code y escribe / para verlas.
+
+**¿Son seguras las skills de un paquete?**
+Son texto, no programas, pero le dan instrucciones a Claude. Lee cada SKILL.md antes de usarla.

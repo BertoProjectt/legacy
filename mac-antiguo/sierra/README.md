@@ -22,7 +22,7 @@
 | **[DisplayLink](../displaylink)** (monitores USB) | **4.3.1** | **4.3.1** |
 | **[Claude](../claude)** | ❔ claude.ai en Firefox 115 ESR: sin probar en Sierra | ❔ Firefox 78 es de 2020; sin probar |
 | **Claude Code / Claude Desktop** | ❌ Demasiado lejos: necesitan Node 18 / Electron 32, que piden 10.15 | ❌ |
-| **Electron** (para tus apps) | 21 (Electron 22 dejó 10.11 y 10.12) | 21 |
+| **[Electron](../electron)** (para tus apps) | 19 (desde Electron 20 pide 10.13) | 19 |
 
 **En resumen:** en Sierra, usa **Firefox 115 ESR**, que sigue recibiendo parches de seguridad. En El Capitan el navegador más nuevo es Firefox 78.15 ESR, sin parches desde octubre de 2021: úsalo para navegar a diario y evita el banco o meter contraseñas en él.
 
@@ -32,7 +32,7 @@ El instalador de la web de Spotify siempre trae la versión actual, que pide mac
 
 ## VS Code y GitHub Desktop
 
-- **VS Code 1.77** es la última hecha con Electron 19; la 1.78 pasó a Electron 22, que dejó 10.11 y 10.12. Descárgala de Microsoft como explica la [tabla de VS Code](../vscode) (cambia la versión a 1.77.3) y bloquea las actualizaciones.
+- **VS Code 1.77** es la última hecha con Electron 19; la 1.78 pasó a Electron 22, y desde Electron 20 pide 10.13. Descárgala de Microsoft como explica la [tabla de VS Code](../vscode) (cambia la versión a 1.77.3) y bloquea las actualizaciones.
 - **GitHub Desktop 3.1.7** es el último con Electron 19. El enlace oficial y cómo comprobar la firma están en [GitHub Desktop y gh para cada macOS](../github).
 
 ## Comprobar qué pide cualquier app
@@ -56,7 +56,7 @@ Chrome 103. Desde Chrome 104 Google pide macOS 10.13 High Sierra.
 Spotify 1.1.89.862. La versión actual pide macOS 13; la [tabla de Spotify](../spotify) explica cómo instalar la correcta.
 
 **¿Cuál es la última VS Code para El Capitan y Sierra?**
-VS Code 1.77, la última con Electron 19. Desde la 1.78 usa Electron 22, que pide macOS 10.13.
+VS Code 1.77, la última con Electron 19. Desde la 1.78 usa Electron 22, y desde Electron 20 pide macOS 10.13.
 
 **¿Tengo que actualizar macOS?**
 No. Esta web nunca lo recomienda: se adaptan las apps al sistema que tienes.

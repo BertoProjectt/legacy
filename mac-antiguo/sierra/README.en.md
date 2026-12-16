@@ -22,7 +22,7 @@
 | **[DisplayLink](../displaylink/README.en.md)** (USB monitors) | **4.3.1** | **4.3.1** |
 | **[Claude](../claude/README.en.md)** | ❔ claude.ai in Firefox 115 ESR: untested on Sierra | ❔ Firefox 78 is from 2020; untested |
 | **Claude Code / Claude Desktop** | ❌ Too far: they need Node 18 / Electron 32, which need 10.15 | ❌ |
-| **Electron** (for your own apps) | 21 (Electron 22 dropped 10.11 and 10.12) | 21 |
+| **[Electron](../electron/README.en.md)** (for your own apps) | 19 (Electron 20 and later need 10.13) | 19 |
 
 **In short:** on Sierra, use **Firefox 115 ESR**, which still gets security patches. On El Capitan the newest browser is Firefox 78.15 ESR, with no patches since October 2021: use it for everyday browsing and avoid banking or entering passwords on it.
 
@@ -32,7 +32,7 @@ The installer on Spotify's site always ships the current version, which needs ma
 
 ## VS Code and GitHub Desktop
 
-- **VS Code 1.77** is the last one built on Electron 19; 1.78 moved to Electron 22, which dropped 10.11 and 10.12. Download it from Microsoft as explained in the [VS Code table](../vscode/README.en.md) (change the version to 1.77.3) and block updates.
+- **VS Code 1.77** is the last one built on Electron 19; 1.78 moved to Electron 22, and since Electron 20 it needs 10.13. Download it from Microsoft as explained in the [VS Code table](../vscode/README.en.md) (change the version to 1.77.3) and block updates.
 - **GitHub Desktop 3.1.7** is the last one on Electron 19. The official link and the signature check are in [GitHub Desktop and gh for every macOS](../github/README.en.md).
 
 ## Check what any app needs
@@ -56,7 +56,7 @@ Chrome 103. From Chrome 104 Google requires macOS 10.13 High Sierra.
 Spotify 1.1.89.862. The current version needs macOS 13; the [Spotify table](../spotify/README.en.md) explains how to install the right one.
 
 **What is the last VS Code for El Capitan and Sierra?**
-VS Code 1.77, the last one on Electron 19. From 1.78 it uses Electron 22, which needs macOS 10.13.
+VS Code 1.77, the last one on Electron 19. From 1.78 it uses Electron 22, and Electron 20 and later need macOS 10.13.
 
 **Do I have to upgrade macOS?**
 No. This site never recommends it: the apps are adapted to the system you have.

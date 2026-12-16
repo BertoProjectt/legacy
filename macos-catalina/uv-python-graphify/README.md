@@ -104,6 +104,8 @@ echo '{"session_id":"x","cwd":"'"$PWD"'","hook_event_name":"PreToolUse","tool_na
 
 Comprobado el 2026-12-05: de 0.9.124 a 0.9.127 sin tocar los hooks.
 
+¿Otro macOS? Mira [Python y Homebrew en cada macOS antiguo](../../mac-antiguo/python-homebrew/).
+
 ## Preguntas frecuentes
 
 **¿Cómo tengo Python 3.12 en macOS Catalina?**

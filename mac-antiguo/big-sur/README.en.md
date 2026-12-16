@@ -23,7 +23,7 @@
 | **GitHub Desktop** | **3.5.2** ([see](../github/README.en.md)) |
 | **GitHub CLI (`gh`)** | 2.82.x (`minos 11.0`) |
 | **[Codex CLI](../codex/README.en.md)** (OpenAI) | ❔ Untested, should work (binary asks for 10.12) |
-| **Electron** (for your own apps) | 33 or later |
+| **[Electron](../electron/README.en.md)** (for your own apps) | 37 (Electron 38 and later need macOS 12) |
 | **[Node.js](../node/README.en.md)** (official binaries) | 22 |
 | **[DisplayLink](../displaylink/README.en.md)** (USB monitors) | **Manager 1.9.0** |
 

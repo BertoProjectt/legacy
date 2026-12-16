@@ -33,3 +33,16 @@ done; echo "missing:$bad"
 ```
 
 Result: 53 skills, 838 files (some with CRLF line endings — fine). Restart Claude Code and type `/`. To auto-load them for web work, add a `## Webs` block to `~/.claude/CLAUDE.md` listing the skills (see the Spanish guide).
+
+On another macOS? See [Claude Code on every old macOS](../../mac-antiguo/claude-code/README.en.md).
+
+## FAQ
+
+**Why doesn't Claude Code find skills copied from Windows?**
+Because they arrive as flat files with backslashes in their names, such as a file literally called skills\agent-browser\SKILL.md. The guide's loop turns those names into real folders inside ~/.claude/skills.
+
+**Where do Claude Code skills go on a Mac?**
+In ~/.claude/skills, one folder per skill, each with a SKILL.md that has name and description in its header. Restart Claude Code and type / to see them.
+
+**Are skills from a pack safe?**
+They're text, not programs, but they give Claude instructions. Read each SKILL.md before using it.

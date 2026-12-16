@@ -31,3 +31,16 @@ $P unseticon.py "/Applications/VLC.app"
 ```
 
 Notes: JXA ([`mkicon.js`](mkicon.js)) fails building `NSMakeRect`/`NSZeroRect`, hence Python; on Catalina use `NSCompositeSourceOver` instead of `NSCompositingOperationSourceOver`. Manual undo: select app → `⌘I` → click the small icon → Delete.
+
+On another macOS? See [which apps work on each old macOS](../../mac-antiguo/README.en.md).
+
+## FAQ
+
+**Can I give apps Big Sur-style icons on macOS Catalina?**
+Yes, for third-party apps, as a custom icon that doesn't modify the app and can be undone. On our 2013 MacBook Pro with 10.15.7 it worked with Catalina's own Python 2 and PyObjC.
+
+**Can I change the icons of Apple's own apps on Catalina?**
+No, not without disabling SIP. They live on the read-only system volume, and we don't recommend turning that protection off.
+
+**How do I go back to the original icon?**
+Select the app, press ⌘I, click the small icon at the top and press Delete. The guide's unseticon.py does the same from Terminal.

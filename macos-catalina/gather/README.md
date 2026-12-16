@@ -98,6 +98,8 @@ rm -rf /Applications/Gather.app /Applications/GatherV2.app
 rm -rf /tmp/Gather-0.2.2.dmg /tmp/Gather-1.6.2-mac.zip /tmp/gather162 /tmp/G118.zip /tmp/g118 /tmp/g.zip /tmp/gtmp
 ```
 
+¿Otro macOS? Mira [qué apps funcionan en cada macOS antiguo](../../mac-antiguo/).
+
 ## Preguntas frecuentes
 
 **¿Cuál es la última app de Gather que abre en macOS Catalina?**

@@ -50,3 +50,13 @@
   en: GitHub Desktop on any macOS
   es_txt: La última versión para tu Mac, de El Capitan a Monterey.
   en_txt: The last version for your Mac, El Capitan to Monterey.
+- dir: mac-antiguo/displaylink
+  es: Driver DisplayLink para cada macOS
+  en: DisplayLink driver for each macOS
+  es_txt: Del 10.6 al 26, con la huella de cada instalador oficial.
+  en_txt: From 10.6 to 26, with each official installer's checksum.
+- dir: mac-antiguo/electron
+  es: Último Electron para cada macOS
+  en: Last Electron for each macOS
+  es_txt: Qué versión de una app de Electron va en tu Mac.
+  en_txt: Which version of an Electron app runs on your Mac.

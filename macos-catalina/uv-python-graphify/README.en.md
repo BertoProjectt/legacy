@@ -62,6 +62,8 @@ echo '{"session_id":"x","cwd":"'"$PWD"'","hook_event_name":"PreToolUse","tool_na
 
 `~/.local/bin` isn't on bash's `$PATH` by default on Catalina; hooks use absolute paths so they work anyway. To run it by hand, add `export PATH="$HOME/.local/bin:$PATH"` to `~/.profile`. Tested on 2026-12-05: 0.9.124 → 0.9.127 with no hook changes.
 
+On another macOS? See [Python and Homebrew on every old macOS](../../mac-antiguo/python-homebrew/README.en.md).
+
 ## FAQ
 
 **How do I get Python 3.12 on macOS Catalina?**

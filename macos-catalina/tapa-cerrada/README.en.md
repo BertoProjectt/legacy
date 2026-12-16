@@ -104,6 +104,8 @@ sudo rm /etc/sudoers.d/claude-tapa
 - **December 2026:** first version, with session expiry, heat and battery safeguards, and a 10-hour limit.
 - **December 2026:** 30-minute margin after Claude finishes: without it the Mac slept in the backpack right after a task and Wi-Fi dropped.
 
+On another macOS? See [Claude Code on every old macOS](../../mac-antiguo/claude-code/README.en.md).
+
 ## FAQ
 
 **Can a MacBook stay awake with the lid closed without an external display?**

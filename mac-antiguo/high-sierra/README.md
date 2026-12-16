@@ -23,7 +23,7 @@
 | **GitHub Desktop** | **3.3.13** ([ver](../github)) |
 | **GitHub CLI (`gh`)** | ❔ Sin probar (Go 1.21 y posteriores piden 10.15 oficialmente) |
 | **[Codex CLI](../codex)** (OpenAI) | ❔ Sin probar, debería funcionar con Node 16 |
-| **Electron** (para apps propias) | 26 |
+| **[Electron](../electron)** (para apps propias) | 26 (desde Electron 27 pide 10.15) |
 | **[Node.js](../node)** (binarios oficiales) | 16 |
 | **[DisplayLink](../displaylink)** (monitores USB) | **4.3.1** |
 

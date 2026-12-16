@@ -77,6 +77,8 @@ find the latest version that works, check its signature, block updates and docum
 | Keep working with the **lid closed** (laptop in a backpack) while Claude works | Claude Code hooks turn `pmset disablesleep` on and off, with heat, battery and 10-hour safeguards | [tapa-cerrada](macos-catalina/tapa-cerrada/README.en.md) |
 | Another macOS version (El Capitan, Sierra, High Sierra, Mojave, Big Sur, Monterey) | Last version of Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop for each one, with sources | [mac-antiguo](mac-antiguo/README.en.md) |
 | **GitHub Desktop** on any old macOS | Last official build for each system (3.1.7 to 3.6.7), signed by GitHub | [mac-antiguo/github](mac-antiguo/github/README.en.md) |
+| **DisplayLink** (USB monitors and docks) on any old macOS | The official driver for each system, from 10.6 to 26, with the SHA-256 of each installer (Manager 1.4.0 tested on Catalina) | [mac-antiguo/displaylink](mac-antiguo/displaylink/README.en.md) |
+| **Node.js**, **Codex CLI** or **ffmpeg** on an old Mac | The right Node line for each macOS, Codex CLI with Node 16+, and ffmpeg through MacPorts | [node](mac-antiguo/node/README.en.md) · [codex](mac-antiguo/codex/README.en.md) · [ffmpeg](mac-antiguo/ffmpeg/README.en.md) |
 | Everything for Catalina | Full list, versions that work, common techniques | [macos-catalina](macos-catalina/README.en.md) |
 | Something broke (black panels, crashes…) | Known bugs with screenshot, cause and fix | [bugs](bugs/README.en.md) |
 
@@ -108,7 +110,7 @@ If you searched for one of these, you're in the right place:
 ## Repository layout
 
 ```
-mac-antiguo/               # what runs on each old macOS (10.11 to 12): ia/ claude/ claude-code/ claude-desktop/ navegadores/ vscode/ spotify/ github/ python-homebrew/ sierra/
+mac-antiguo/               # what runs on each old macOS (10.11 to 12): ia/ claude/ claude-code/ claude-desktop/ navegadores/ vscode/ spotify/ github/ python-homebrew/ sierra/ node/ codex/ ffmpeg/ displaylink/ electron/
 macos-catalina/            # one folder per app, README.md (ES) + README.en.md (EN) + scripts
   claude-code/  claude-desktop/  vscode/  github/  spotify/  ffmpeg/  codex/  subtitulos-vosk/
   uv-python-graphify/  control-desde-movil/  tapa-cerrada/  skills-claude-code/  displaylink/
@@ -162,4 +164,4 @@ Not affiliated with Anthropic, Spotify, Microsoft or any other vendor. Some step
 
 ---
 
-**Keywords:** old Mac, unsupported Mac, legacy macOS, macOS Catalina 10.15, MacBook Pro 2013, Intel Mac, Claude Code Catalina, Claude Desktop Catalina, Claude Opus 5.5 old Mac, Spotify Catalina, Spotify macOS 10.15, VS Code Catalina, last VS Code for macOS 10.15, GitHub Desktop Catalina, gh CLI macOS 10.15, ffmpeg Catalina, PhoneBox Catalina, .NET 10 macOS 10.15, GCToOSInterface, Whisper Catalina, Vosk subtitles, dylib shim, install_name_tool, Electron 32, no OpenCore, Mac antiguo, macOS sin actualizar.
+**Keywords:** old Mac, unsupported Mac, legacy macOS, macOS Catalina 10.15, MacBook Pro 2013, Intel Mac, Claude Code Catalina, Claude Desktop Catalina, Claude Opus 5.5 old Mac, Spotify Catalina, Spotify macOS 10.15, VS Code Catalina, last VS Code for macOS 10.15, GitHub Desktop Catalina, gh CLI macOS 10.15, ffmpeg Catalina, DisplayLink Catalina, DisplayLink driver old Mac, PhoneBox Catalina, .NET 10 macOS 10.15, GCToOSInterface, Whisper Catalina, Vosk subtitles, dylib shim, install_name_tool, Electron 32, no OpenCore, Mac antiguo, macOS sin actualizar.

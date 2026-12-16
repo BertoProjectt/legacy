@@ -71,6 +71,8 @@ Algunos servidores bloquean clientes que no son navegador o ya no sirven version
 - **Spotify antiguo:** `upgrade.scdn.co` da 403; copia original en el Internet Archive con `…/web/<timestamp>id_/<url>` (ver [`../spotify`](../spotify)).
 - Siempre que sea posible, **verifica la firma de código** (`codesign -dvv`) del archivo descargado.
 
+¿Otro macOS? Mira [Python y Homebrew en cada macOS antiguo](../../mac-antiguo/python-homebrew/).
+
 ## Preguntas frecuentes
 
 **¿Qué significa "tlsv1 alert protocol version" en macOS Catalina?**

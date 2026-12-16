@@ -30,3 +30,16 @@ Que el Echo Dot esté **emparejado por Bluetooth** no basta: el Mac sigue usando
 2. Atajo: mantén **Option** y haz clic en el icono de volumen de la barra de menús → elige el Echo Dot.
 3. Si no aparece: desconecta el Bluetooth del Echo en la app Alexa o en el Mac y vuelve a conectarlo. El Echo Dot **solo mantiene una conexión Bluetooth a la vez**: si el móvil está conectado, el Mac no podrá.
 4. Si conecta pero no suena: sube el volumen del Echo y comprueba que no está en una llamada.
+
+¿Otro macOS? Mira [la última versión de Spotify para cada macOS](../../mac-antiguo/spotify/).
+
+## Preguntas frecuentes
+
+**¿Puedo poner música del Mac con Catalina en un Echo Dot?**
+Sí, de dos formas. Con Spotify Connect, usando Spotify 1.2.37.701 en el Mac y el Echo como dispositivo. O por Bluetooth, eligiendo Echo Dot como salida de sonido en Preferencias del Sistema › Sonido.
+
+**Mi Echo Dot se conecta por Bluetooth pero no suena. ¿Qué hago?**
+Emparejarlo no basta: elige Echo Dot en Preferencias del Sistema › Sonido › Salida, o mantén Option y haz clic en el icono del volumen. Si sigue sin sonar, sube el volumen del propio Echo.
+
+**¿Por qué el Echo Dot no se conecta al Mac?**
+Un Echo Dot solo mantiene una conexión Bluetooth a la vez. Desconecta antes el móvil y luego conecta el Mac.

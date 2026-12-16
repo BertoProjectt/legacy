@@ -119,6 +119,8 @@ PhoneBox has an experimental iOS client that must be built with Xcode; no Xcode 
 
 - **December 2026:** PhoneBox 0.10.20 installed with the bridge dylib; paired over Wi-Fi with an Android phone; low priority and `GCConserveMemory` after checking the footprint.
 
+On another macOS? See [which apps work on each old macOS](../../mac-antiguo/README.en.md).
+
 ## FAQ
 
 **Why does PhoneBox fail on macOS Catalina with "GC: Failed to initialize GCToOSInterface"?**

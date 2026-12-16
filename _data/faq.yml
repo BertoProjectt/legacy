@@ -342,7 +342,7 @@ mac-antiguo/sierra/README.md:
 - q: ¿Cuál es la última Spotify para El Capitan y Sierra?
   a: Spotify 1.1.89.862. La versión actual pide macOS 13; la tabla de Spotify explica cómo instalar la correcta.
 - q: ¿Cuál es la última VS Code para El Capitan y Sierra?
-  a: VS Code 1.77, la última con Electron 19. Desde la 1.78 usa Electron 22, que pide macOS 10.13.
+  a: VS Code 1.77, la última con Electron 19. Desde la 1.78 usa Electron 22, y desde Electron 20 pide macOS 10.13.
 - q: ¿Tengo que actualizar macOS?
   a: 'No. Esta web nunca lo recomienda: se adaptan las apps al sistema que tienes.'
 mac-antiguo/sierra/README.en.md:
@@ -353,7 +353,7 @@ mac-antiguo/sierra/README.en.md:
 - q: What is the last Spotify for El Capitan and Sierra?
   a: Spotify 1.1.89.862. The current version needs macOS 13; the Spotify table explains how to install the right one.
 - q: What is the last VS Code for El Capitan and Sierra?
-  a: VS Code 1.77, the last one on Electron 19. From 1.78 it uses Electron 22, which needs macOS 10.13.
+  a: VS Code 1.77, the last one on Electron 19. From 1.78 it uses Electron 22, and Electron 20 and later need macOS 10.13.
 - q: Do I have to upgrade macOS?
   a: 'No. This site never recommends it: the apps are adapted to the system you have.'
 mac-antiguo/node/README.md:
@@ -432,6 +432,28 @@ mac-antiguo/displaylink/README.en.md:
   a: Because the current installer, DisplayLink Manager 14.2.0, needs macOS 12.3 or later. An old Mac needs the driver for its system, from the table above.
 - q: How do I know my old DisplayLink installer is genuine?
   a: 'Check that its SHA-256 matches this page and that pkgutil --check-signature says Developer ID Installer: DisplayLink Corp (73YQY62QM3).'
+mac-antiguo/electron/README.md:
+- q: ¿Cuál es la última versión de Electron para macOS Catalina?
+  a: Electron 32. Desde Electron 33 pide macOS 11 Big Sur. Lo hemos probado con Electron 32.3.3 en un MacBook Pro de 2013 con 10.15.7.
+- q: ¿Cuál es el último Electron para Mojave o High Sierra?
+  a: Electron 26. Desde Electron 27 pide macOS 10.15.
+- q: ¿Cuál es el último Electron para Big Sur y para Monterey?
+  a: Electron 37 en Big Sur, porque Electron 38 pide macOS 12. Electron 43 en Monterey, porque Electron 44 pide macOS 13.
+- q: ¿Cuál es el último Electron para Sierra o El Capitan?
+  a: Electron 19. Desde Electron 20 pide macOS 10.13 High Sierra.
+- q: ¿Cómo sé si una app de Electron va a funcionar en mi Mac?
+  a: Mira qué Electron lleva esa versión, con el comando de esta página o en su package.json, y compáralo con la tabla. Si es más nuevo que el último de tu sistema, busca una versión anterior de la app.
+mac-antiguo/electron/README.en.md:
+- q: What is the last Electron version for macOS Catalina?
+  a: Electron 32. From Electron 33 it needs macOS 11 Big Sur. We tested Electron 32.3.3 on a 2013 MacBook Pro with 10.15.7.
+- q: What is the last Electron for Mojave or High Sierra?
+  a: Electron 26. From Electron 27 it needs macOS 10.15.
+- q: What is the last Electron for Big Sur and for Monterey?
+  a: Electron 37 on Big Sur, because Electron 38 needs macOS 12. Electron 43 on Monterey, because Electron 44 needs macOS 13.
+- q: What is the last Electron for Sierra or El Capitan?
+  a: Electron 19. From Electron 20 it needs macOS 10.13 High Sierra.
+- q: How do I know if an Electron app will run on my Mac?
+  a: Check which Electron that version ships, with this page's command or in its package.json, and compare it with the table. If it's newer than your system's last one, look for an older version of the app.
 macos-catalina/claude-code/README.md:
 - q: ¿Funciona Claude Code en macOS Catalina?
   a: Sí. La versión oficial pide macOS 13, pero en macOS 10.15.7 Catalina el binario nativo oficial (probado con la 2.1.337, diciembre de 2026) funciona enlazado a tres dylibs puente que actualizar-claude-code.sh compila en tu propio Mac, y responde con Claude Opus 5.5. Sin actualizar macOS y sin tocar SIP.
@@ -690,3 +712,73 @@ macos-catalina/displaylink/README.en.md:
   a: system_profiler doesn't list it. Use the small Swift script in this guide, which asks CoreGraphics for each display's resolution and Hz.
 - q: Does it work with the laptop lid closed?
   a: 'Not with DisplayLink Manager 1.4: its notes say Intel Macs get no lid-closed mode. The classic 5.2.5 driver had it.'
+macos-catalina/echo-dot-alexa/README.md:
+- q: ¿Puedo poner música del Mac con Catalina en un Echo Dot?
+  a: Sí, de dos formas. Con Spotify Connect, usando Spotify 1.2.37.701 en el Mac y el Echo como dispositivo. O por Bluetooth, eligiendo Echo Dot como salida de sonido en Preferencias del Sistema › Sonido.
+- q: Mi Echo Dot se conecta por Bluetooth pero no suena. ¿Qué hago?
+  a: 'Emparejarlo no basta: elige Echo Dot en Preferencias del Sistema › Sonido › Salida, o mantén Option y haz clic en el icono del volumen. Si sigue sin sonar, sube el volumen del propio Echo.'
+- q: ¿Por qué el Echo Dot no se conecta al Mac?
+  a: Un Echo Dot solo mantiene una conexión Bluetooth a la vez. Desconecta antes el móvil y luego conecta el Mac.
+macos-catalina/echo-dot-alexa/README.en.md:
+- q: Can I play music from a Mac with Catalina on an Echo Dot?
+  a: Yes, two ways. With Spotify Connect, using Spotify 1.2.37.701 on the Mac and the Echo as the device. Or over Bluetooth, choosing Echo Dot as the sound output in System Preferences › Sound.
+- q: My Echo Dot connects by Bluetooth but there's no sound. What do I do?
+  a: 'Pairing isn''t enough: pick Echo Dot in System Preferences › Sound › Output, or Option-click the volume icon. If it''s still silent, raise the Echo''s own volume.'
+- q: Why won't the Echo Dot connect to the Mac?
+  a: An Echo Dot keeps one Bluetooth connection at a time. Disconnect your phone first, then connect the Mac.
+macos-catalina/iconos-apps/README.md:
+- q: ¿Puedo poner iconos al estilo Big Sur a las apps en macOS Catalina?
+  a: Sí, en las apps de terceros, como icono personalizado que no modifica la app y se puede deshacer. En nuestro MacBook Pro de 2013 con 10.15.7 funcionó con el Python 2 y PyObjC que trae Catalina.
+- q: ¿Puedo cambiar los iconos de las apps de Apple en Catalina?
+  a: No, sin desactivar SIP no. Están en el volumen del sistema de solo lectura, y no recomendamos quitar esa protección.
+- q: ¿Cómo vuelvo al icono original?
+  a: Selecciona la app, pulsa ⌘I, haz clic en el icono pequeño de arriba y pulsa Suprimir. El unseticon.py de la guía hace lo mismo desde la Terminal.
+macos-catalina/iconos-apps/README.en.md:
+- q: Can I give apps Big Sur-style icons on macOS Catalina?
+  a: Yes, for third-party apps, as a custom icon that doesn't modify the app and can be undone. On our 2013 MacBook Pro with 10.15.7 it worked with Catalina's own Python 2 and PyObjC.
+- q: Can I change the icons of Apple's own apps on Catalina?
+  a: No, not without disabling SIP. They live on the read-only system volume, and we don't recommend turning that protection off.
+- q: How do I go back to the original icon?
+  a: Select the app, press ⌘I, click the small icon at the top and press Delete. The guide's unseticon.py does the same from Terminal.
+macos-catalina/subtitulos-vosk/README.md:
+- q: ¿Puedo hacer subtítulos automáticos en macOS Catalina sin internet?
+  a: Sí, con Vosk, que reconoce la voz sin conexión. En nuestro MacBook Pro de 2013 con 10.15.7 sacamos archivos .srt con Vosk, el ffmpeg de MacPorts y el script make_srt.py de la guía.
+- q: ¿Funciona Whisper en un Mac Intel con Catalina?
+  a: A nosotros no. faster-whisper no pudo compilar sus dependencias con Python 3.8 ni 3.14, mlx-whisper solo va en Apple Silicon y no hay Homebrew para whisper-cpp.
+- q: ¿Qué modelo de Vosk uso?
+  a: 'En inglés, vosk-model-en-us-0.22-lgraph (204 MB), mucho mejor que el pequeño. En español, vosk-model-small-es-0.42. Mira antes el idioma del vídeo: con el modelo equivocado sale un texto sin sentido.'
+macos-catalina/subtitulos-vosk/README.en.md:
+- q: Can I make automatic subtitles on macOS Catalina without internet?
+  a: Yes, with Vosk, which recognizes speech offline. On our 2013 MacBook Pro with 10.15.7 we made .srt files with Vosk, ffmpeg from MacPorts and the guide's make_srt.py script.
+- q: Does Whisper work on an Intel Mac with Catalina?
+  a: It didn't for us. faster-whisper failed to build its dependencies with Python 3.8 and 3.14, mlx-whisper only works on Apple Silicon, and there's no Homebrew for whisper-cpp.
+- q: Which Vosk model should I use?
+  a: 'For English, vosk-model-en-us-0.22-lgraph (204 MB): it''s far better than the small one. For Spanish, vosk-model-small-es-0.42. Check the video''s language first: the wrong model gives gibberish.'
+macos-catalina/skills-claude-code/README.md:
+- q: ¿Por qué Claude Code no encuentra las skills copiadas desde Windows?
+  a: Porque llegan como archivos sueltos con barras invertidas en el nombre, como un archivo que se llama literalmente skills\agent-browser\SKILL.md. El bucle de la guía convierte esos nombres en carpetas de verdad dentro de ~/.claude/skills.
+- q: ¿Dónde van las skills de Claude Code en un Mac?
+  a: En ~/.claude/skills, una carpeta por skill, cada una con un SKILL.md que lleva name y description en la cabecera. Reinicia Claude Code y escribe / para verlas.
+- q: ¿Son seguras las skills de un paquete?
+  a: Son texto, no programas, pero le dan instrucciones a Claude. Lee cada SKILL.md antes de usarla.
+macos-catalina/skills-claude-code/README.en.md:
+- q: Why doesn't Claude Code find skills copied from Windows?
+  a: Because they arrive as flat files with backslashes in their names, such as a file literally called skills\agent-browser\SKILL.md. The guide's loop turns those names into real folders inside ~/.claude/skills.
+- q: Where do Claude Code skills go on a Mac?
+  a: In ~/.claude/skills, one folder per skill, each with a SKILL.md that has name and description in its header. Restart Claude Code and type / to see them.
+- q: Are skills from a pack safe?
+  a: They're text, not programs, but they give Claude instructions. Read each SKILL.md before using it.
+macos-catalina/control-desde-movil/README.md:
+- q: ¿Puedo controlar un Mac con Catalina desde la app de Claude en el móvil?
+  a: En parte. Desde la sección Code de la app o desde claude.ai/code puedes abrir sesiones nuevas en el Mac y seguir las abiertas con Remote Control. Lo probamos en un MacBook Pro de 2013 con 10.15.7.
+- q: ¿Por qué mi Mac antiguo no sale en «Dispositivos» del chat?
+  a: Esa lista guarda una clave en el Secure Enclave, y los Mac Intel sin chip T2 no lo tienen. El Mac se conecta sin dispositivo, así que no aparece.
+- q: ¿Cómo abro sesiones nuevas en el Mac desde el móvil?
+  a: Ejecuta claude remote-control --name "Mi MacBook" en el Mac. Cuando diga Connected, abre Code en el móvil, crea una sesión nueva y elige ese entorno.
+macos-catalina/control-desde-movil/README.en.md:
+- q: Can I control a Mac with Catalina from the Claude phone app?
+  a: Partly. From the Code section of the app or claude.ai/code you can open new sessions on the Mac and follow open ones with Remote Control. We tested it on a 2013 MacBook Pro with 10.15.7.
+- q: Why doesn't my old Mac appear in the chat's "Devices" list?
+  a: That list stores a key in the Secure Enclave, and Intel Macs without a T2 chip don't have one. The Mac connects without a device, so it isn't listed.
+- q: How do I start new sessions on the Mac from my phone?
+  a: Run claude remote-control --name "My MacBook" on the Mac. When it says Connected, open Code on your phone, start a new session and pick that environment.

@@ -66,3 +66,16 @@ killall Dock; killall Finder
 ```
 
 O a mano: selecciona la app → `⌘I` → clic en el icono pequeño de arriba a la izquierda → Suprimir.
+
+¿Otro macOS? Mira [qué apps funcionan en cada macOS antiguo](../../mac-antiguo/).
+
+## Preguntas frecuentes
+
+**¿Puedo poner iconos al estilo Big Sur a las apps en macOS Catalina?**
+Sí, en las apps de terceros, como icono personalizado que no modifica la app y se puede deshacer. En nuestro MacBook Pro de 2013 con 10.15.7 funcionó con el Python 2 y PyObjC que trae Catalina.
+
+**¿Puedo cambiar los iconos de las apps de Apple en Catalina?**
+No, sin desactivar SIP no. Están en el volumen del sistema de solo lectura, y no recomendamos quitar esa protección.
+
+**¿Cómo vuelvo al icono original?**
+Selecciona la app, pulsa ⌘I, haz clic en el icono pequeño de arriba y pulsa Suprimir. El unseticon.py de la guía hace lo mismo desde la Terminal.

@@ -34,7 +34,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple Silicon
 | **[Spotify](spotify)** | 1.2.20.1218 | 1.2.37.701 ✅ ([guía](../macos-catalina/spotify)) | 1.2.66.447 | 1.2.98.301 |
 | **[Codex CLI](codex)** (OpenAI) | ❔ Con Node 16, sin probar | ✅ Tal cual ([guía](../macos-catalina/codex)) | ❔ Debería funcionar | ❔ Debería funcionar |
 | **[GitHub Desktop](github)** | 3.3.13 | 3.4.16 ✅ ([guía](../macos-catalina/github)) | 3.5.2 | 3.6.7 |
-| **Electron** (para apps propias) | 26 | 32 | 33 o más | 33 o más |
+| **[Electron](electron)** (para apps propias) | 26 | 32 | 37 | 43 |
 | **[Node.js](node)** (binarios oficiales) | 16 | 20 (22 ✅ en la práctica) | 22 | 22 |
 | **[ffmpeg](ffmpeg)** (MacPorts) | ✅ Se compila | ✅ Probado ([guía](../macos-catalina/ffmpeg)) | ✅ Se compila | ✅ Se compila |
 | **[DisplayLink](displaylink)** (monitores USB) | 4.3.1 en High Sierra · 5.2.6 en Mojave | Manager 1.4.0 ✅ ([guía](../macos-catalina/displaylink)) | Manager 1.9.0 | 1.9.0 (12.0–12.2) · 1.11.0 (desde 12.3) |
@@ -44,7 +44,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple Silicon
 
 Por sistema: [Sierra y El Capitan](sierra) · [High Sierra](high-sierra) · [Mojave](mojave) · [Big Sur](big-sur) · [Monterey](monterey) · [Catalina](../macos-catalina).
 
-Detalle y fuentes: [ChatGPT, Gemini y Claude](ia) · [Claude: web, app y Code, qué elegir](claude) · [navegadores (Chrome y Firefox)](navegadores) · [VS Code](vscode) · [Claude Code](claude-code) · [Claude Desktop](claude-desktop) · [Python y Homebrew](python-homebrew) · [Spotify](spotify) · [GitHub Desktop y gh](github) · [Node.js](node) · [Codex CLI](codex) · [ffmpeg sin Homebrew](ffmpeg) · [DisplayLink](displaylink).
+Detalle y fuentes: [ChatGPT, Gemini y Claude](ia) · [Claude: web, app y Code, qué elegir](claude) · [navegadores (Chrome y Firefox)](navegadores) · [VS Code](vscode) · [Claude Code](claude-code) · [Claude Desktop](claude-desktop) · [Python y Homebrew](python-homebrew) · [Spotify](spotify) · [GitHub Desktop y gh](github) · [Node.js](node) · [Codex CLI](codex) · [ffmpeg sin Homebrew](ffmpeg) · [DisplayLink](displaylink) · [Electron](electron).
 
 > Si tu Mac **puede** actualizar a una versión mayor de macOS, esta web no te va a decir que lo hagas: la idea es seguir con el sistema que tienes. Pero sí te dirá cuándo una app ya no tiene arreglo razonable en él.
 

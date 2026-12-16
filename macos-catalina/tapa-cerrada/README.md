@@ -104,6 +104,8 @@ sudo rm /etc/sudoers.d/claude-tapa
 - **Diciembre de 2026:** primera versión, con caducidad de sesiones, protección de calor y batería, y límite de 10 horas.
 - **Diciembre de 2026:** margen de 30 minutos tras terminar Claude: sin él, el Mac se dormía en la mochila nada más acabar una tarea y se cortaba el wifi.
 
+¿Otro macOS? Mira [Claude Code en cada macOS antiguo](../../mac-antiguo/claude-code/).
+
 ## Preguntas frecuentes
 
 **¿Se puede tener un MacBook despierto con la tapa cerrada sin pantalla externa?**

@@ -119,6 +119,8 @@ PhoneBox tiene un cliente iOS experimental que hay que compilar con Xcode; en Ca
 
 - **Diciembre de 2026:** PhoneBox 0.10.20 instalado con la dylib puente; emparejado por Wi-Fi con un móvil Android; prioridad baja y `GCConserveMemory` tras ver el consumo.
 
+¿Otro macOS? Mira [qué apps funcionan en cada macOS antiguo](../../mac-antiguo/).
+
 ## Preguntas frecuentes
 
 **¿Por qué PhoneBox falla en macOS Catalina con "GC: Failed to initialize GCToOSInterface"?**

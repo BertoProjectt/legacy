@@ -76,7 +76,7 @@ defaults:
       title: "Cómo instalar Claude Code en macOS Catalina (Opus 5.5)"
       lang: es
       locale: es_ES
-      description: "Claude Code con Opus 5.5, Fable 5.2 y Sonnet 5.5 en macOS 10.15 Catalina: arregla 'dyld: Symbol not found' y 'claude_code_version_too_old', con todos los comandos."
+      description: "Claude Code con Opus 5.5 en macOS 10.15 Catalina: arregla 'dyld: Symbol not found' y 'claude_code_version_too_old', con todos los comandos."
   - scope:
       path: "macos-catalina/claude-desktop/README.en.md"
     values:
@@ -143,7 +143,7 @@ defaults:
   - scope:
       path: "macos-catalina/subtitulos-vosk/README.md"
     values:
-      title: "Subtítulos .srt automáticos sin conexión en macOS Catalina (Vosk, sin Whisper)"
+      title: "Subtítulos .srt sin conexión en macOS Catalina con Vosk (sin Whisper)"
       lang: es
       locale: es_ES
       description: "Subtítulos automáticos (.srt) sin conexión en macOS Catalina con Vosk cuando Whisper no se instala en un Mac Intel. Script y modelos incluidos."
@@ -185,35 +185,35 @@ defaults:
   - scope:
       path: "macos-catalina/skills-claude-code/README.md"
     values:
-      title: "Instalar skills de Claude Code hechas en Windows en un Mac con Catalina"
+      title: "Instalar en Catalina skills de Claude Code hechas en Windows"
       lang: es
       locale: es_ES
       description: "Instala en macOS un paquete de skills de Claude Code hecho en Windows: arregla los nombres con barras invertidas y verifica cada SKILL.md."
   - scope:
       path: "macos-catalina/displaylink/README.en.md"
     values:
-      title: "DisplayLink on macOS Catalina: driver 1.4.0, real Hz and cursor lag (tested)"
+      title: "DisplayLink on macOS Catalina: driver 1.4.0, real Hz and lag (tested)"
       lang: en
       locale: en_US
       description: "DisplayLink USB monitor on macOS Catalina: check the real refresh rate and reduce cursor lag and stutter on an old Intel Mac."
   - scope:
       path: "macos-catalina/displaylink/README.md"
     values:
-      title: "Monitor DisplayLink en macOS Catalina: driver 1.4.0, Hz reales y tirones (probado)"
+      title: "DisplayLink en macOS Catalina: driver 1.4.0, Hz reales y tirones"
       lang: es
       locale: es_ES
       description: "Monitor DisplayLink por USB en macOS Catalina: comprueba los Hz reales y reduce los tirones del ratón en un Mac Intel antiguo."
   - scope:
       path: "macos-catalina/echo-dot-alexa/README.en.md"
     values:
-      title: "Play music from a Catalina Mac on an Echo Dot (Spotify Connect or Bluetooth)"
+      title: "Play a Catalina Mac's music on an Echo Dot (Spotify or Bluetooth)"
       lang: en
       locale: en_US
       description: "Play music from a Catalina Mac on an Echo Dot: Spotify Connect with Alexa, or Bluetooth audio output when sound stays on the laptop."
   - scope:
       path: "macos-catalina/echo-dot-alexa/README.md"
     values:
-      title: "Música del Mac con Catalina en un Echo Dot (Spotify Connect o Bluetooth)"
+      title: "Música del Mac con Catalina en un Echo Dot (Spotify o Bluetooth)"
       lang: es
       locale: es_ES
       description: "Pon música del Mac con Catalina en un Echo Dot: Spotify Connect con Alexa, o salida por Bluetooth cuando el sonido sigue en el portátil."
@@ -255,7 +255,7 @@ defaults:
   - scope:
       path: "macos-catalina/red-y-dns/README.md"
     values:
-      title: "Arreglar 'tlsv1 alert protocol version' y fallos de DNS en macOS Catalina"
+      title: "Arreglar 'tlsv1 alert protocol version' y el DNS en macOS Catalina"
       lang: es
       locale: es_ES
       description: "Arreglos de red para macOS Catalina: 'tlsv1 alert protocol version' en curl, fallos del DNS del operador y errores 403 en descargas oficiales."
@@ -269,7 +269,7 @@ defaults:
   - scope:
       path: "macos-catalina/phonebox/README.md"
     values:
-      title: "PhoneBox en macOS Catalina (pide macOS 12): cómo hacerlo funcionar, probado"
+      title: "PhoneBox en macOS Catalina (pide macOS 12): cómo hacerlo funcionar"
       lang: es
       locale: es_ES
       description: "PhoneBox 0.10.20 (.NET 10) en macOS Catalina para usar un Android viejo como panel del Mac, arreglando 'Failed to create CoreCLR' con una dylib puente."
@@ -335,28 +335,28 @@ defaults:
       title: "ChatGPT, Gemini and Claude on an old Mac: what works"
       lang: en
       locale: en_US
-      description: "ChatGPT's app needs macOS 14, Gemini's macOS 15 and Apple Silicon, Claude's macOS 13. What works on Catalina, Big Sur, Mojave and High Sierra: the websites, and Claude Desktop and Claude Code on 10.15."
+      description: "ChatGPT's Mac app needs macOS 14, Gemini's macOS 15, Claude's macOS 13. What works on Catalina, Big Sur and Mojave, and the Claude apps that run on 10.15."
   - scope:
       path: "mac-antiguo/ia/README.md"
     values:
       title: "ChatGPT, Gemini y Claude en un Mac antiguo: qué funciona"
       lang: es
       locale: es_ES
-      description: "La app de ChatGPT pide macOS 14, la de Gemini macOS 15 y Apple Silicon, la de Claude macOS 13. Qué funciona en Catalina, Big Sur, Mojave y High Sierra: las webs, y Claude Desktop y Claude Code en 10.15."
+      description: "La app de ChatGPT pide macOS 14, la de Gemini macOS 15 y la de Claude macOS 13. Qué funciona en Catalina, Big Sur y Mojave, y las apps de Claude que van en 10.15."
   - scope:
       path: "mac-antiguo/claude/README.en.md"
     values:
       title: "Claude for older Macs: web, desktop app and Claude Code"
       lang: en
       locale: en_US
-      description: "Claude on macOS Catalina, Big Sur, Monterey or Mojave: claude.ai in the browser, Claude Desktop (needs macOS 13, ported to Catalina) and Claude Code with Opus 5.5. What works on each macOS."
+      description: "Claude on Catalina, Big Sur, Monterey or Mojave: claude.ai in the browser, Claude Desktop (needs macOS 13, ported to Catalina) and Claude Code. What works where."
   - scope:
       path: "mac-antiguo/claude/README.md"
     values:
       title: "Cómo usar Claude en un Mac antiguo: web, app y Claude Code"
       lang: es
       locale: es_ES
-      description: "Claude en macOS Catalina, Big Sur, Monterey o Mojave: claude.ai en el navegador, Claude Desktop (pide macOS 13, portada a Catalina) y Claude Code con Opus 5.5. Qué funciona en cada macOS."
+      description: "Claude en Catalina, Big Sur, Monterey o Mojave: claude.ai en el navegador, Claude Desktop (pide macOS 13, portada a Catalina) y Claude Code. Qué va en cada uno."
   - scope:
       path: "mac-antiguo/python-homebrew/README.en.md"
     values:
@@ -405,14 +405,28 @@ defaults:
       title: "DisplayLink driver for old Macs: the one for each macOS (10.6 to 26)"
       lang: en
       locale: en_US
-      description: "Which official DisplayLink driver installs on each macOS: 4.3.1 for 10.11–10.13, 5.2.6 for Mojave, Manager 1.4.0 for Catalina (tested), 1.9 for Big Sur. With SHA-256."
+      description: "The official DisplayLink driver for each macOS: 4.3.1 for 10.11–10.13, 5.2.6 for Mojave, Manager 1.4.0 for Catalina (tested), 1.9 for Big Sur. With SHA-256."
   - scope:
       path: "mac-antiguo/displaylink/README.md"
     values:
       title: "Driver DisplayLink para Mac antiguo: el de cada macOS (10.6 a 26)"
       lang: es
       locale: es_ES
-      description: "Qué driver oficial de DisplayLink se instala en cada macOS: 4.3.1 en 10.11–10.13, 5.2.6 en Mojave, Manager 1.4.0 en Catalina (probado), 1.9 en Big Sur. Con SHA-256."
+      description: "El driver oficial de DisplayLink de cada macOS: 4.3.1 en 10.11–10.13, 5.2.6 en Mojave, Manager 1.4.0 en Catalina (probado), 1.9 en Big Sur. Con SHA-256."
+  - scope:
+      path: "mac-antiguo/electron/README.en.md"
+    values:
+      title: "Last Electron for each macOS: Catalina 32, Mojave 26, Big Sur 37"
+      lang: en
+      locale: en_US
+      description: "The last Electron that runs on each old macOS: 19 on Sierra, 26 on High Sierra and Mojave, 32 on Catalina (tested), 37 on Big Sur, 43 on Monterey."
+  - scope:
+      path: "mac-antiguo/electron/README.md"
+    values:
+      title: "Último Electron para cada macOS: Catalina 32, Mojave 26, Big Sur 37"
+      lang: es
+      locale: es_ES
+      description: "El último Electron que arranca en cada macOS antiguo: 19 en Sierra, 26 en High Sierra y Mojave, 32 en Catalina (probado), 37 en Big Sur y 43 en Monterey."
   - scope:
       path: "mac-antiguo/node/README.en.md"
     values:
@@ -440,7 +454,7 @@ defaults:
       title: "Codex CLI en un Mac antiguo: Catalina, Mojave, Big Sur"
       lang: es
       locale: es_ES
-      description: "¿Funciona la Codex CLI de OpenAI en un macOS antiguo? Su binario pide 10.12: va tal cual en Catalina (probado) y con Node 16 en Mojave y High Sierra. La voz pide 14."
+      description: "¿Va Codex CLI de OpenAI en un macOS antiguo? Su binario pide 10.12: va tal cual en Catalina (probado) y con Node 16 en Mojave y High Sierra. La voz pide 14."
   - scope:
       path: "mac-antiguo/ffmpeg/README.en.md"
     values:
@@ -510,7 +524,7 @@ defaults:
       title: "Apps para macOS 11 Big Sur en 2026: Spotify, Chrome, VS Code"
       lang: es
       locale: es_ES
-      description: "Últimas versiones para macOS 11 Big Sur: Spotify 1.2.66.447, Chrome 138, VS Code 1.106, GitHub Desktop 3.5.2, Firefox y Claude. Sin actualizar macOS, con fuentes."
+      description: "Últimas versiones para macOS 11 Big Sur: Spotify 1.2.66.447, Chrome 138, VS Code 1.106, GitHub Desktop 3.5.2, Firefox y Claude. Sin actualizar macOS."
   - scope:
       path: "mac-antiguo/monterey/README.en.md"
     values:
@@ -524,7 +538,7 @@ defaults:
       title: "Apps para macOS 12 Monterey en 2026: Spotify, Chrome, VS Code"
       lang: es
       locale: es_ES
-      description: "Últimas versiones para macOS 12 Monterey: Spotify 1.2.98.301, Chrome 150, VS Code actual, GitHub Desktop 3.6.7, Firefox y Claude. Sin actualizar macOS, con fuentes."
+      description: "Últimas versiones para macOS 12 Monterey: Spotify 1.2.98.301, Chrome 150, VS Code actual, GitHub Desktop 3.6.7, Firefox y Claude. Sin actualizar macOS."
   - scope:
       path: "mac-antiguo/mojave/README.en.md"
     values:
@@ -538,21 +552,21 @@ defaults:
       title: "Apps para macOS 10.14 Mojave en 2026: Spotify, Chrome, VS Code"
       lang: es
       locale: es_ES
-      description: "Últimas versiones para macOS 10.14 Mojave: Spotify 1.2.20.1218, Chrome 116, VS Code 1.85, GitHub Desktop 3.3.13, Firefox y Claude. Sin actualizar macOS, con fuentes."
+      description: "Últimas versiones para macOS 10.14 Mojave: Spotify 1.2.20.1218, Chrome 116, VS Code 1.85, GitHub Desktop 3.3.13, Firefox y Claude. Sin actualizar macOS."
   - scope:
       path: "mac-antiguo/high-sierra/README.en.md"
     values:
       title: "Apps for macOS 10.13 High Sierra in 2026: Spotify, Chrome, VS Code"
       lang: en
       locale: en_US
-      description: "Last versions for macOS 10.13 High Sierra: Spotify 1.2.20.1218, Chrome 116, VS Code 1.85, GitHub Desktop 3.3.13, Firefox and Claude. No macOS upgrade, with sources."
+      description: "Last versions for macOS 10.13 High Sierra: Spotify 1.2.20.1218, Chrome 116, VS Code 1.85, GitHub Desktop 3.3.13, Firefox and Claude. No macOS upgrade."
   - scope:
       path: "mac-antiguo/high-sierra/README.md"
     values:
       title: "Apps para macOS 10.13 High Sierra en 2026: Spotify, Chrome, VS Code"
       lang: es
       locale: es_ES
-      description: "Últimas versiones para macOS 10.13 High Sierra: Spotify 1.2.20.1218, Chrome 116, VS Code 1.85, GitHub Desktop 3.3.13, Firefox y Claude. Sin actualizar macOS, con fuentes."
+      description: "Últimas versiones para macOS 10.13 High Sierra: Spotify 1.2.20.1218, Chrome 116, VS Code 1.85, GitHub Desktop 3.3.13, Firefox y Claude. Sin actualizar."
   - scope:
       path: "bugs/README.en.md"
     values:
@@ -610,7 +624,7 @@ defaults:
       title: "GitHub CLI (gh) y GitHub Desktop en macOS Catalina"
       lang: es
       locale: es_ES
-      description: "El último gh 2.107 en macOS 10.15 Catalina con un puente pequeño, y GitHub Desktop 3.4.16, la última versión para Catalina. Claude Code podrá abrir pull requests."
+      description: "El último gh 2.107 en macOS 10.15 Catalina con un puente pequeño, y GitHub Desktop 3.4.16, la última para Catalina. Claude Code podrá abrir pull requests."
   - scope:
       path: "macos-catalina/tapa-cerrada/README.en.md"
     values:

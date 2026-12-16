@@ -64,3 +64,16 @@ Todo queda en `/tmp` (unos 600 MB):
 ```bash
 rm -rf /tmp/whisper-env /tmp/vosk-model-* /tmp/vosk-*.zip /tmp/audio.wav /tmp/en.srt /tmp/en_lg.srt
 ```
+
+¿Otro macOS? Mira [ffmpeg sin Homebrew en cada macOS antiguo](../../mac-antiguo/ffmpeg/).
+
+## Preguntas frecuentes
+
+**¿Puedo hacer subtítulos automáticos en macOS Catalina sin internet?**
+Sí, con Vosk, que reconoce la voz sin conexión. En nuestro MacBook Pro de 2013 con 10.15.7 sacamos archivos .srt con Vosk, el ffmpeg de MacPorts y el script make_srt.py de la guía.
+
+**¿Funciona Whisper en un Mac Intel con Catalina?**
+A nosotros no. faster-whisper no pudo compilar sus dependencias con Python 3.8 ni 3.14, mlx-whisper solo va en Apple Silicon y no hay Homebrew para whisper-cpp.
+
+**¿Qué modelo de Vosk uso?**
+En inglés, vosk-model-en-us-0.22-lgraph (204 MB), mucho mejor que el pequeño. En español, vosk-model-small-es-0.42. Mira antes el idioma del vídeo: con el modelo equivocado sale un texto sin sentido.
