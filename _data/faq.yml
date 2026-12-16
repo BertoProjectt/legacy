@@ -205,6 +205,8 @@ mac-antiguo/python-homebrew/README.md:
   a: No oficialmente. Homebrew no admite macOS 10.15 Catalina ni anteriores en Mac Intel, y en Big Sur o posterior con Intel solo da soporte de nivel 3. En Catalina usa MacPorts para los paquetes y uv para Python, los dos probados.
 - q: ¿Cómo instalo Python 3 moderno en un Mac antiguo?
   a: 'Con uv: instala uv con su script oficial y ejecuta uv python install 3.12. Lo hemos probado en macOS 10.15 Catalina: instala Python 3.12 con OpenSSL moderno en tu carpeta de usuario, sin sudo y sin tocar el Python del sistema.'
+- q: ¿Cómo instalo una versión concreta de Python (3.11, 3.12…) sin Homebrew?
+  a: 'Con uv: uv python install 3.11 (o la versión que necesites) y después uv python find 3.11 para ver su ruta. Lo probamos en macOS 10.15 Catalina con uv 0.13.10: instaló Python 3.11.18 con OpenSSL 3.5.9 en 4 segundos, sin sudo. Se quita con uv python uninstall 3.11.'
 - q: ¿Qué versión de Python trae macOS Catalina?
   a: Python 3.8.2, con las Command Line Tools de Xcode, con LibreSSL 2.8.3 y sin TLS 1.3. Para trabajo actual conviene instalar Python 3.12 con uv.
 - q: ¿Qué alternativa a Homebrew hay para un Mac antiguo?
@@ -218,6 +220,8 @@ mac-antiguo/python-homebrew/README.en.md:
   a: Not officially. Homebrew doesn't support macOS 10.15 Catalina or older on Intel Macs, and on Big Sur or later with Intel it only gives tier 3 support. On Catalina use MacPorts for packages and uv for Python, both tested.
 - q: How do I install a modern Python 3 on an old Mac?
   a: 'With uv: install uv with its official script and run uv python install 3.12. We tested it on macOS 10.15 Catalina: it installs Python 3.12 with a modern OpenSSL in your user folder, without sudo and without touching the system Python.'
+- q: How do I install a specific Python version (3.11, 3.12…) without Homebrew?
+  a: 'With uv: uv python install 3.11 (or whichever version you need), then uv python find 3.11 to get its path. We tested it on macOS 10.15 Catalina with uv 0.13.10: it installed Python 3.11.18 with OpenSSL 3.5.9 in 4 seconds, without sudo. Remove it with uv python uninstall 3.11.'
 - q: Which Python version comes with macOS Catalina?
   a: Python 3.8.2, with the Xcode Command Line Tools, with LibreSSL 2.8.3 and no TLS 1.3. For current work, install Python 3.12 with uv.
 - q: What is the Homebrew alternative for an old Mac?
@@ -604,6 +608,36 @@ mac-antiguo/libreoffice/README.en.md:
   a: 'From the official archive, downloadarchive.documentfoundation.org/libreoffice/old/. Check the signature with codesign: it must be The Document Foundation''s (7P5S3ZLCN7).'
 - q: Is it safe to use an old LibreOffice?
   a: For your own documents, yes. Old versions get no security patches, so be careful with documents from people you don't know.
+mac-antiguo/office/README.md:
+- q: ¿Cuál es la última versión de Office para macOS Catalina?
+  a: 'La 16.66 (build 22100900), de octubre de 2022. Desde la 16.67, Word, Excel y PowerPoint piden macOS 11 Big Sur. Comprobamos su instalador oficial en un Mac con macOS 10.15.7: firma de Microsoft, notarizado y pide 10.15.'
+- q: ¿Cuál es la última versión de Office para Mojave o High Sierra?
+  a: La 16.54 en Mojave (octubre de 2021) y la 16.43 en High Sierra (noviembre de 2020). En Sierra, la 16.30. No las hemos probado en esos sistemas.
+- q: ¿Y para Big Sur, Monterey o Ventura?
+  a: La 16.77 en Big Sur, la 16.88 en Monterey y la 16.101 en Ventura, según la página de soporte de Microsoft.
+- q: ¿Funciona Microsoft 365 en un Mac antiguo?
+  a: Sí, con la versión que corresponde a tu macOS. Según Microsoft, las apps de Office siguen funcionando aunque tu sistema ya no reciba actualizaciones de Office; lo único que pierdes son las actualizaciones nuevas, también las de seguridad.
+- q: ¿Dónde descargo una versión antigua de Office de forma segura?
+  a: 'Del servidor oficial de Microsoft, officecdn.microsoft.com, con los nombres de archivo de esta página. Comprueba la firma con pkgutil: debe ser de Microsoft Corporation (UBF8T346G9).'
+- q: ¿El instalador antiguo trae licencia?
+  a: 'No. Es el mismo instalador para Microsoft 365, Office 2021 y Office 2019: al abrir Word inicias sesión con tu cuenta de Microsoft y usa tu licencia.'
+- q: ¿Y si no tengo licencia de Office?
+  a: 'LibreOffice abre y guarda documentos de Word, Excel y PowerPoint, y también tiene versión para cada macOS: mira la última LibreOffice para tu Mac (la 25.8.7, probada en Catalina).'
+mac-antiguo/office/README.en.md:
+- q: What is the last version of Office for macOS Catalina?
+  a: '16.66 (build 22100900), from October 2022. From 16.67 on, Word, Excel and PowerPoint need macOS 11 Big Sur. We checked its official installer on a Mac running macOS 10.15.7: Microsoft signature, notarized, requires 10.15.'
+- q: What is the last Office version for Mojave or High Sierra?
+  a: 16.54 on Mojave (October 2021) and 16.43 on High Sierra (November 2020). On Sierra, 16.30. We haven't tested them on those systems.
+- q: And for Big Sur, Monterey or Ventura?
+  a: 16.77 on Big Sur, 16.88 on Monterey and 16.101 on Ventura, according to Microsoft's support page.
+- q: Does Microsoft 365 work on an old Mac?
+  a: Yes, with the version that matches your macOS. According to Microsoft, Office apps keep working even when your system no longer gets Office updates; what you lose is new updates, security ones included.
+- q: Where can I safely download an old version of Office for Mac?
+  a: 'From Microsoft''s official server, officecdn.microsoft.com, with the file names on this page. Check the signature with pkgutil: it must be Microsoft Corporation (UBF8T346G9).'
+- q: Does the old installer include a license?
+  a: 'No. It''s the same installer for Microsoft 365, Office 2021 and Office 2019: when you open Word you sign in with your Microsoft account and it uses your license.'
+- q: What if I don't have an Office license?
+  a: 'LibreOffice opens and saves Word, Excel and PowerPoint documents, and also has a version for each macOS: see the last LibreOffice for your Mac (25.8.7, tested on Catalina).'
 mac-antiguo/discord/README.md:
 - q: ¿Discord funciona en macOS Catalina?
   a: Sí, con Discord 0.0.336, la última versión hecha para macOS 10.15. La actual (0.0.427) pide macOS 13 y no abre. Probamos la 0.0.336 en un MacBook Pro de 2013 con Catalina.

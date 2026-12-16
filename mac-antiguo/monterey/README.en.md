@@ -26,6 +26,7 @@
 | **GitHub CLI (`gh`)** | 2.100.0 (`minos 12.0`) |
 | **[Codex CLI](../codex/README.en.md)** (OpenAI) | ❔ Untested, should work (binary asks for 10.12) |
 | **[LibreOffice](../libreoffice/README.en.md)** | Current (26.8) |
+| **[Microsoft Office](../office/README.en.md)** (Word, Excel, PowerPoint) | **16.88** (16.89 needs macOS 13) |
 | **[Discord](../discord/README.en.md)** | **0.0.419** (0.0.420 needs macOS 13) |
 | **[Zoom](../zoom/README.en.md)** | Current |
 | **[Telegram](../telegram/README.en.md)** | Current |

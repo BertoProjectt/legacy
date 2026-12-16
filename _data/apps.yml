@@ -229,6 +229,18 @@ apps:
       catalina: {s: ok, t: "25.8.7"}
       big-sur: {s: doc, es: "Actual (26.8)", en: "Current (26.8)"}
       monterey: {s: doc, es: "Actual (26.8)", en: "Current (26.8)"}
+  - id: office
+    es: Microsoft Office
+    en: Microsoft Office
+    ref: office
+    v:
+      el-capitan: {s: none}
+      sierra: {s: doc, t: "16.30"}
+      high-sierra: {s: doc, t: "16.43"}
+      mojave: {s: doc, t: "16.54"}
+      catalina: {s: doc, es: "16.66 (instalador comprobado)", en: "16.66 (installer checked)"}
+      big-sur: {s: doc, t: "16.77"}
+      monterey: {s: doc, t: "16.88"}
   - id: zoom
     es: Zoom
     en: Zoom

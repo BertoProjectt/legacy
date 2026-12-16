@@ -26,6 +26,7 @@
 | **GitHub CLI (`gh`)** | ❔ Sin probar (Go 1.21 y posteriores piden 10.15 oficialmente) |
 | **[Codex CLI](../codex)** (OpenAI) | ❔ Sin probar, debería funcionar con Node 16 |
 | **[LibreOffice](../libreoffice)** | **7.4.7** (la 7.5 pide 10.14) |
+| **[Microsoft Office](../office)** (Word, Excel, PowerPoint) | **16.43** (la 16.44 pide 10.14) |
 | **[Discord](../discord)** | **0.0.297** (la 0.0.298 pide 10.15) |
 | **[Zoom](../zoom)** | 6.7.6, ya no entra en reuniones (usa el cliente web) |
 | **[Telegram](../telegram)** | La actual (pide 10.13) |

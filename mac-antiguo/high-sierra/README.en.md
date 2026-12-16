@@ -26,6 +26,7 @@
 | **GitHub CLI (`gh`)** | ❔ Untested (Go 1.21 and later officially need 10.15) |
 | **[Codex CLI](../codex/README.en.md)** (OpenAI) | ❔ Untested, should work with Node 16 |
 | **[LibreOffice](../libreoffice/README.en.md)** | **7.4.7** (7.5 needs 10.14) |
+| **[Microsoft Office](../office/README.en.md)** (Word, Excel, PowerPoint) | **16.43** (16.44 needs 10.14) |
 | **[Discord](../discord/README.en.md)** | **0.0.297** (0.0.298 needs 10.15) |
 | **[Zoom](../zoom/README.en.md)** | 6.7.6, can no longer join meetings (use the web client) |
 | **[Telegram](../telegram/README.en.md)** | Current (needs 10.13) |

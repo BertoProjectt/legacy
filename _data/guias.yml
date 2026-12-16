@@ -90,3 +90,8 @@
   en: Telegram on an old Mac
   es_txt: El actual desde High Sierra; versiones oficiales para Sierra y anteriores.
   en_txt: Current from High Sierra on; official builds for Sierra and older.
+- dir: mac-antiguo/office
+  es: Último Office para tu Mac
+  en: Last Office for your Mac
+  es_txt: Word, Excel y PowerPoint de cada macOS; 16.66 en Catalina.
+  en_txt: Word, Excel and PowerPoint for each macOS; 16.66 on Catalina.

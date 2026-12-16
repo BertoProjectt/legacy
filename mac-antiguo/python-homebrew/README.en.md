@@ -40,7 +40,7 @@ P=$(uv python find 3.12)
 "$P" -c "import sys,ssl; print(sys.version); print(ssl.OPENSSL_VERSION)"
 ```
 
-It should print Python 3.12 and a modern OpenSSL (with TLS 1.3). For command-line tools: `uv tool install <package>`; for a project: `uv venv` and `uv pip install <package>`. Full example, with graphify for Claude Code, in the [Catalina guide](../../macos-catalina/uv-python-graphify/README.en.md).
+It should print Python 3.12 and a modern OpenSSL (with TLS 1.3). **Need a specific version?** Change the number: `uv python install 3.11` installed Python 3.11.18 on Catalina in 4 seconds (tested), and `uv venv --python 3.11` creates a project with it. For command-line tools: `uv tool install <package>`; for a project: `uv venv` and `uv pip install <package>`. Full example, with graphify for Claude Code, in the [Catalina guide](../../macos-catalina/uv-python-graphify/README.en.md).
 
 **The python.org installer** is another official option: per the [Python docs](https://docs.python.org/3/using/mac.html), current installers run on Intel and Apple Silicon and usually need **macOS 10.15 Catalina or later**. We haven't tested it; we use `uv`.
 
@@ -86,6 +86,9 @@ Not officially. Homebrew doesn't support macOS 10.15 Catalina or older on Intel 
 
 **How do I install a modern Python 3 on an old Mac?**
 With uv: install uv with its official script and run uv python install 3.12. We tested it on macOS 10.15 Catalina: it installs Python 3.12 with a modern OpenSSL in your user folder, without sudo and without touching the system Python.
+
+**How do I install a specific Python version (3.11, 3.12…) without Homebrew?**
+With uv: uv python install 3.11 (or whichever version you need), then uv python find 3.11 to get its path. We tested it on macOS 10.15 Catalina with uv 0.13.10: it installed Python 3.11.18 with OpenSSL 3.5.9 in 4 seconds, without sudo. Remove it with uv python uninstall 3.11.
 
 **Which Python version comes with macOS Catalina?**
 Python 3.8.2, with the Xcode Command Line Tools, with LibreSSL 2.8.3 and no TLS 1.3. For current work, install Python 3.12 with uv.

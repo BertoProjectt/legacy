@@ -114,7 +114,7 @@ If you searched for one of these, you're in the right place:
 ## Repository layout
 
 ```
-mac-antiguo/               # what runs on each old macOS (10.11 to 12): ia/ claude/ claude-code/ claude-desktop/ navegadores/ vscode/ spotify/ github/ python-homebrew/ sierra/ node/ codex/ ffmpeg/ displaylink/ electron/ xcode/ libreoffice/ discord/ zoom/ telegram/ que-funciona/
+mac-antiguo/               # what runs on each old macOS (10.11 to 12): ia/ claude/ claude-code/ claude-desktop/ navegadores/ vscode/ spotify/ github/ python-homebrew/ sierra/ node/ codex/ ffmpeg/ displaylink/ electron/ xcode/ libreoffice/ office/ discord/ zoom/ telegram/ que-funciona/
 macos-catalina/            # one folder per app, README.md (ES) + README.en.md (EN) + scripts
   claude-code/  claude-desktop/  vscode/  github/  spotify/  ffmpeg/  codex/  subtitulos-vosk/
   uv-python-graphify/  control-desde-movil/  tapa-cerrada/  skills-claude-code/  displaylink/

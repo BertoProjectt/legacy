@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](README.en.md)
 
-> **Estado: 📚 referencia (✅ probado en Catalina).** Elige tu sistema y verás, en una sola lista, la **última versión de Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Zoom, Telegram, Discord y más** que funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, sin actualizar macOS. Cada app enlaza a su página con descargas y fuentes oficiales.
+> **Estado: 📚 referencia (✅ probado en Catalina).** Elige tu sistema y verás, en una sola lista, la **última versión de Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord y más** que funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, sin actualizar macOS. Cada app enlaza a su página con descargas y fuentes oficiales.
 
 | Ficha | |
 |---|---|
@@ -42,6 +42,7 @@
 | [ffmpeg](../ffmpeg/) | **Con MacPorts** | 📚 Según el fabricante |
 | [DisplayLink (monitores USB)](../displaylink/) | **4.3.1** | 📚 Según el fabricante |
 | [LibreOffice](../libreoffice/) | **7.2.7** | 📚 Según el fabricante |
+| [Microsoft Office](../office/) | Sin datos | — Sin datos |
 | [Zoom](../zoom/) | Ya no (Zoom lo dejó en 2024) | ❌ No funciona |
 | [Telegram](../telegram/) | **2.4.4** | 📚 Según el fabricante |
 | [Discord](../discord/) | Sin datos | — Sin datos |
@@ -69,6 +70,7 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [ffmpeg](../ffmpeg/) | **Con MacPorts** | 📚 Según el fabricante |
 | [DisplayLink (monitores USB)](../displaylink/) | **4.3.1** | 📚 Según el fabricante |
 | [LibreOffice](../libreoffice/) | **7.3.7** | 📚 Según el fabricante |
+| [Microsoft Office](../office/) | **16.30** | 📚 Según el fabricante |
 | [Zoom](../zoom/) | Ya no (Zoom lo dejó en 2024) | ❌ No funciona |
 | [Telegram](../telegram/) | **4.9.9** | 📚 Según el fabricante |
 | [Discord](../discord/) | Sin datos | — Sin datos |
@@ -96,6 +98,7 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [ffmpeg](../ffmpeg/) | **Con MacPorts** | 📚 Según el fabricante |
 | [DisplayLink (monitores USB)](../displaylink/) | **4.3.1** | 📚 Según el fabricante |
 | [LibreOffice](../libreoffice/) | **7.4.7** | 📚 Según el fabricante |
+| [Microsoft Office](../office/) | **16.43** | 📚 Según el fabricante |
 | [Zoom](../zoom/) | 6.7.6, ya no entra en reuniones | ❌ No funciona |
 | [Telegram](../telegram/) | **Actual (7.5.3)** | 📚 Según el fabricante |
 | [Discord](../discord/) | **0.0.297** | 📚 Según el fabricante |
@@ -123,6 +126,7 @@ Más detalle de este sistema: [macOS 10.13 High Sierra](../high-sierra/).
 | [ffmpeg](../ffmpeg/) | **Con MacPorts** | 📚 Según el fabricante |
 | [DisplayLink (monitores USB)](../displaylink/) | **5.2.6** | 📚 Según el fabricante |
 | [LibreOffice](../libreoffice/) | **7.5.9** | 📚 Según el fabricante |
+| [Microsoft Office](../office/) | **16.54** | 📚 Según el fabricante |
 | [Zoom](../zoom/) | 6.7.6, ya no entra en reuniones | ❌ No funciona |
 | [Telegram](../telegram/) | **Actual (7.5.3)** | 📚 Según el fabricante |
 | [Discord](../discord/) | **0.0.297** | 📚 Según el fabricante |
@@ -150,6 +154,7 @@ Más detalle de este sistema: [macOS 10.14 Mojave](../mojave/).
 | [ffmpeg](../../macos-catalina/ffmpeg/) | **Con MacPorts** | ✅ Probado |
 | [DisplayLink (monitores USB)](../../macos-catalina/displaylink/) | **Manager 1.4.0** | ✅ Probado |
 | [LibreOffice](../libreoffice/) | **25.8.7** | ✅ Probado |
+| [Microsoft Office](../office/) | **16.66 (instalador comprobado)** | 📚 Según el fabricante |
 | [Zoom](../zoom/) | **Actual (7.2.5)** | ✅ Probado |
 | [Telegram](../telegram/) | **Actual (7.5.3)** | ✅ Probado |
 | [Discord](../discord/) | **0.0.336** | ✅ Probado |
@@ -177,6 +182,7 @@ Todas las guías paso a paso de Catalina: [macOS Catalina](../../macos-catalina/
 | [ffmpeg](../ffmpeg/) | **Con MacPorts** | 📚 Según el fabricante |
 | [DisplayLink (monitores USB)](../displaylink/) | **Manager 1.9.0** | 📚 Según el fabricante |
 | [LibreOffice](../libreoffice/) | **Actual (26.8)** | 📚 Según el fabricante |
+| [Microsoft Office](../office/) | **16.77** | 📚 Según el fabricante |
 | [Zoom](../zoom/) | **Actual** | 📚 Según el fabricante |
 | [Telegram](../telegram/) | **Actual** | 📚 Según el fabricante |
 | [Discord](../discord/) | **0.0.402** | 📚 Según el fabricante |
@@ -204,6 +210,7 @@ Más detalle de este sistema: [macOS 11 Big Sur](../big-sur/).
 | [ffmpeg](../ffmpeg/) | **Con MacPorts** | 📚 Según el fabricante |
 | [DisplayLink (monitores USB)](../displaylink/) | **1.9.0 (12.0–12.2) · 1.11.0 (desde 12.3)** | 📚 Según el fabricante |
 | [LibreOffice](../libreoffice/) | **Actual (26.8)** | 📚 Según el fabricante |
+| [Microsoft Office](../office/) | **16.88** | 📚 Según el fabricante |
 | [Zoom](../zoom/) | **Actual** | 📚 Según el fabricante |
 | [Telegram](../telegram/) | **Actual** | 📚 Según el fabricante |
 | [Discord](../discord/) | **0.0.419** | 📚 Según el fabricante |

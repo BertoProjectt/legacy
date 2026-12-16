@@ -40,7 +40,7 @@ P=$(uv python find 3.12)
 "$P" -c "import sys,ssl; print(sys.version); print(ssl.OPENSSL_VERSION)"
 ```
 
-Debe mostrar Python 3.12 y un OpenSSL moderno (con TLS 1.3). Para herramientas de línea de comandos: `uv tool install <paquete>`; para un proyecto: `uv venv` y `uv pip install <paquete>`. Ejemplo completo, con graphify para Claude Code, en la [guía de Catalina](../../macos-catalina/uv-python-graphify).
+Debe mostrar Python 3.12 y un OpenSSL moderno (con TLS 1.3). **¿Necesitas una versión concreta?** Cambia el número: `uv python install 3.11` instaló Python 3.11.18 en Catalina en 4 segundos (probado), y `uv venv --python 3.11` crea un proyecto con ella. Para herramientas de línea de comandos: `uv tool install <paquete>`; para un proyecto: `uv venv` y `uv pip install <paquete>`. Ejemplo completo, con graphify para Claude Code, en la [guía de Catalina](../../macos-catalina/uv-python-graphify).
 
 **El instalador de python.org** también es una opción oficial: según la [documentación de Python](https://docs.python.org/3/using/mac.html), los instaladores actuales funcionan en Intel y Apple Silicon y piden normalmente **macOS 10.15 Catalina o superior**. No lo hemos probado; nosotros usamos `uv`.
 
@@ -86,6 +86,9 @@ No oficialmente. Homebrew no admite macOS 10.15 Catalina ni anteriores en Mac In
 
 **¿Cómo instalo Python 3 moderno en un Mac antiguo?**
 Con uv: instala uv con su script oficial y ejecuta uv python install 3.12. Lo hemos probado en macOS 10.15 Catalina: instala Python 3.12 con OpenSSL moderno en tu carpeta de usuario, sin sudo y sin tocar el Python del sistema.
+
+**¿Cómo instalo una versión concreta de Python (3.11, 3.12…) sin Homebrew?**
+Con uv: uv python install 3.11 (o la versión que necesites) y después uv python find 3.11 para ver su ruta. Lo probamos en macOS 10.15 Catalina con uv 0.13.10: instaló Python 3.11.18 con OpenSSL 3.5.9 en 4 segundos, sin sudo. Se quita con uv python uninstall 3.11.
 
 **¿Qué versión de Python trae macOS Catalina?**
 Python 3.8.2, con las Command Line Tools de Xcode, con LibreSSL 2.8.3 y sin TLS 1.3. Para trabajo actual conviene instalar Python 3.12 con uv.

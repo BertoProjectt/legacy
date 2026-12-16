@@ -26,6 +26,7 @@
 | **GitHub CLI (`gh`)** | 2.82.x (`minos 11.0`) |
 | **[Codex CLI](../codex)** (OpenAI) | ❔ Sin probar, debería funcionar (el binario pide 10.12) |
 | **[LibreOffice](../libreoffice)** | La actual (26.8; desde la 26.2 pide macOS 11) |
+| **[Microsoft Office](../office)** (Word, Excel, PowerPoint) | **16.77** (la 16.78 pide macOS 12) |
 | **[Discord](../discord)** | **0.0.402** (la 0.0.403 pide macOS 12) |
 | **[Zoom](../zoom)** | La actual |
 | **[Telegram](../telegram)** | La actual |

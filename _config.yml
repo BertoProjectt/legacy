@@ -498,6 +498,20 @@ defaults:
       locale: es_ES
       description: "El Telegram Desktop actual funciona desde macOS 10.13 (probado en Catalina). Versiones oficiales para Mac más antiguos: 4.9.9 Sierra, 2.4.4 El Capitan, 1.8.15 Mavericks."
   - scope:
+      path: "mac-antiguo/office/README.en.md"
+    values:
+      title: "Microsoft Office for old Macs: last Word & Excel for Catalina, Mojave"
+      lang: en
+      locale: en_US
+      description: "The last Office (Word, Excel, PowerPoint) for each macOS: 16.66 Catalina, 16.54 Mojave, 16.43 High Sierra, 16.77 Big Sur, 16.88 Monterey. Official Microsoft installers."
+  - scope:
+      path: "mac-antiguo/office/README.md"
+    values:
+      title: "Office para Mac antiguo: último Word y Excel para Catalina y Mojave"
+      lang: es
+      locale: es_ES
+      description: "El último Office (Word, Excel, PowerPoint) para cada macOS: 16.66 Catalina, 16.54 Mojave, 16.43 High Sierra, 16.77 Big Sur, 16.88 Monterey. Instaladores oficiales."
+  - scope:
       path: "mac-antiguo/libreoffice/README.en.md"
     values:
       title: "Last LibreOffice for old Macs: Catalina, Mojave, High Sierra"

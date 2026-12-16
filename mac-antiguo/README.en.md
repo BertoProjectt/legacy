@@ -40,6 +40,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple silicon
 | **[DisplayLink](displaylink/README.en.md)** (USB monitors) | 4.3.1 on High Sierra · 5.2.6 on Mojave | Manager 1.4.0 ✅ ([guide](../macos-catalina/displaylink/README.en.md)) | Manager 1.9.0 | 1.9.0 (12.0–12.2) · 1.11.0 (12.3+) |
 | **[Xcode](xcode/README.en.md)** (and Command Line Tools) | 10.1 on High Sierra · 11.3.1 on Mojave | 12.4 ✅ (Command Line Tools tested) | 13.2.1 | 14.2 |
 | **[LibreOffice](libreoffice/README.en.md)** | 7.4.7 on High Sierra · 7.5.9 on Mojave | 25.8.7 ✅ | Current (26.8) | Current (26.8) |
+| **[Microsoft Office](office/README.en.md)** (Word, Excel, PowerPoint) | 16.43 on High Sierra · 16.54 on Mojave | 16.66 (installer checked) | 16.77 | 16.88 |
 | **[Discord](discord/README.en.md)** (current needs macOS 13) | 0.0.297 | 0.0.336 ✅ | 0.0.402 | 0.0.419 |
 | **[Zoom](zoom/README.en.md)** | 6.7.6 (can no longer join meetings) | Current (7.2.5) ✅ | Current | Current |
 | **[Telegram](telegram/README.en.md)** | Current | Current (7.5.3) ✅ | Current | Current |
@@ -51,7 +52,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple silicon
 
 By system: [Sierra and El Capitan](sierra/README.en.md) · [High Sierra](high-sierra/README.en.md) · [Mojave](mojave/README.en.md) · [Big Sur](big-sur/README.en.md) · [Monterey](monterey/README.en.md) · [Catalina](../macos-catalina/README.en.md).
 
-Details and sources: [ChatGPT, Gemini and Claude](ia/README.en.md) · [Claude: web, app and Code, which to pick](claude/README.en.md) · [browsers (Chrome and Firefox)](navegadores/README.en.md) · [VS Code](vscode/README.en.md) · [Claude Code](claude-code/README.en.md) · [Claude Desktop](claude-desktop/README.en.md) · [Python and Homebrew](python-homebrew/README.en.md) · [Spotify](spotify/README.en.md) · [GitHub Desktop and gh](github/README.en.md) · [Node.js](node/README.en.md) · [Codex CLI](codex/README.en.md) · [ffmpeg without Homebrew](ffmpeg/README.en.md) · [DisplayLink](displaylink/README.en.md) · [Electron](electron/README.en.md) · [Xcode](xcode/README.en.md) · [LibreOffice](libreoffice/README.en.md) · [Discord](discord/README.en.md) · [Zoom](zoom/README.en.md) · [Telegram](telegram/README.en.md).
+Details and sources: [ChatGPT, Gemini and Claude](ia/README.en.md) · [Claude: web, app and Code, which to pick](claude/README.en.md) · [browsers (Chrome and Firefox)](navegadores/README.en.md) · [VS Code](vscode/README.en.md) · [Claude Code](claude-code/README.en.md) · [Claude Desktop](claude-desktop/README.en.md) · [Python and Homebrew](python-homebrew/README.en.md) · [Spotify](spotify/README.en.md) · [GitHub Desktop and gh](github/README.en.md) · [Node.js](node/README.en.md) · [Codex CLI](codex/README.en.md) · [ffmpeg without Homebrew](ffmpeg/README.en.md) · [DisplayLink](displaylink/README.en.md) · [Electron](electron/README.en.md) · [Xcode](xcode/README.en.md) · [LibreOffice](libreoffice/README.en.md) · [Microsoft Office](office/README.en.md) · [Discord](discord/README.en.md) · [Zoom](zoom/README.en.md) · [Telegram](telegram/README.en.md).
 
 > If your Mac **can** upgrade to a newer macOS, this site still won't tell you to: the point is to keep the system you have. It will tell you when an app has no reasonable fix on it, though.
 

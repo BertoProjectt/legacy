@@ -26,6 +26,8 @@
 
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
 
+**¿Tienes licencia de Microsoft Office?** Mira [el último Office (Word, Excel, PowerPoint) para tu macOS](../office/).
+
 ## Por qué la descarga de la web no abre
 
 La web de LibreOffice ofrece siempre la versión actual. Desde la **26.2** (febrero de 2026), LibreOffice para Mac pide **macOS 11 Big Sur**; antes, cada versión fue subiendo el mínimo: 7.3 dejó El Capitan, 7.4 Sierra, 7.5 High Sierra y 7.6 Mojave. En un Mac más antiguo, la app nueva no abre o el sistema dice que necesita una versión más reciente de macOS.
