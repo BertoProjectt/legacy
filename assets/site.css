@@ -44,6 +44,7 @@ code, pre, kbd { font-family: var(--mono); }
 .bar nav a { color: var(--ink); text-decoration: none; opacity: .82; white-space: nowrap; }
 .bar nav a:hover { opacity: 1; }
 .bar nav .lang { font-weight: 600; }
+.bar nav .bar__kofi { color: var(--accent); font-weight: 600; opacity: 1; }
 @media (max-width: 720px) {
   .brand span { display: none; }
   .bar nav { gap: 16px; font-size: 14px; }
