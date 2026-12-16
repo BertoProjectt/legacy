@@ -25,6 +25,7 @@
 | **[Codex CLI](../codex/README.en.md)** (OpenAI) | ❔ Untested, should work with Node 16 |
 | **Electron** (for your own apps) | 26 |
 | **[Node.js](../node/README.en.md)** (official binaries) | 16 |
+| **[DisplayLink](../displaylink/README.en.md)** (USB monitors) | **4.3.1** |
 
 For these apps High Sierra and Mojave are in the same place: Chrome, VS Code and Electron dropped both at once, and Firefox 115 ESR is the browser that still gets patches.
 

@@ -25,6 +25,7 @@
 | **[Codex CLI](../codex)** (OpenAI) | ❔ Sin probar, debería funcionar con Node 16 |
 | **Electron** (para apps propias) | 26 |
 | **[Node.js](../node)** (binarios oficiales) | 16 |
+| **[DisplayLink](../displaylink)** (monitores USB) | **4.3.1** |
 
 Para estas apps, High Sierra y Mojave están en el mismo punto: Chrome, VS Code y Electron las dejaron a la vez, y Firefox 115 ESR es el navegador que sigue recibiendo parches.
 

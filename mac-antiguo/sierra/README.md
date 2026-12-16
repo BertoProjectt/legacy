@@ -19,6 +19,7 @@
 | **[Spotify](../spotify)** | **1.1.89.862** | **1.1.89.862** |
 | **[VS Code](../vscode)** | **1.77** (la última con Electron 19) | **1.77** |
 | **[GitHub Desktop](../github)** | **3.1.7** (el último con Electron 19) | **3.1.7** |
+| **[DisplayLink](../displaylink)** (monitores USB) | **4.3.1** | **4.3.1** |
 | **[Claude](../claude)** | ❔ claude.ai en Firefox 115 ESR: sin probar en Sierra | ❔ Firefox 78 es de 2020; sin probar |
 | **Claude Code / Claude Desktop** | ❌ Demasiado lejos: necesitan Node 18 / Electron 32, que piden 10.15 | ❌ |
 | **Electron** (para tus apps) | 21 (Electron 22 dejó 10.11 y 10.12) | 21 |

@@ -400,6 +400,20 @@ defaults:
       locale: es_ES
       description: "Últimas versiones para macOS 10.12 Sierra y OS X 10.11 El Capitan: Chrome 103, Firefox 115 ESR / 78 ESR, Spotify 1.1.89.862, VS Code 1.77, GitHub Desktop 3.1.7."
   - scope:
+      path: "mac-antiguo/displaylink/README.en.md"
+    values:
+      title: "DisplayLink driver for old Macs: the one for each macOS (10.6 to 26)"
+      lang: en
+      locale: en_US
+      description: "Which official DisplayLink driver installs on each macOS: 4.3.1 for 10.11–10.13, 5.2.6 for Mojave, Manager 1.4.0 for Catalina (tested), 1.9 for Big Sur. With SHA-256."
+  - scope:
+      path: "mac-antiguo/displaylink/README.md"
+    values:
+      title: "Driver DisplayLink para Mac antiguo: el de cada macOS (10.6 a 26)"
+      lang: es
+      locale: es_ES
+      description: "Qué driver oficial de DisplayLink se instala en cada macOS: 4.3.1 en 10.11–10.13, 5.2.6 en Mojave, Manager 1.4.0 en Catalina (probado), 1.9 en Big Sur. Con SHA-256."
+  - scope:
       path: "mac-antiguo/node/README.en.md"
     values:
       title: "Last Node.js for old Macs: Catalina, Mojave, Big Sur"

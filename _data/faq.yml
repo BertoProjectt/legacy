@@ -410,6 +410,28 @@ mac-antiguo/ffmpeg/README.en.md:
   a: Homebrew doesn't support macOS 10.15 or older, and on Intel Macs with Big Sur or Monterey it only offers tier 3 support, with almost no ready-made packages.
 - q: 'Why does a downloaded ffmpeg say "dyld: Symbol not found"?'
   a: Because current static builds are made for macOS 12 or later. Use MacPorts, which builds ffmpeg for your system.
+mac-antiguo/displaylink/README.md:
+- q: ¿Qué driver de DisplayLink funciona en macOS Catalina?
+  a: 'DisplayLink Manager 1.4.0, que pide macOS 10.15. Lo probamos en un MacBook Pro de 2013 con 10.15.7 y un monitor USB: va a 1920×1080 a 60 Hz, con tirones del ratón cuando la CPU está ocupada.'
+- q: ¿Cuál es el último driver de DisplayLink para High Sierra, Sierra o El Capitan?
+  a: DisplayLink 4.3.1. Su instalador acepta de 10.11 a 10.13 y DisplayLink dice que la 4.3 fue la última para 10.13.
+- q: ¿Cuál es el último driver de DisplayLink para Mojave?
+  a: DisplayLink 5.2.6, que pide macOS 10.14. La versión anterior, 5.2.5, también sirve.
+- q: ¿Por qué no se instala el DisplayLink de la web en mi Mac antiguo?
+  a: Porque el instalador actual, DisplayLink Manager 14.2.0, pide macOS 12.3 o posterior. En un Mac antiguo hay que usar el driver de su sistema, de la tabla de arriba.
+- q: ¿Cómo sé que mi instalador antiguo de DisplayLink es auténtico?
+  a: 'Comprueba que su SHA-256 coincide con el de esta página y que pkgutil --check-signature dice Developer ID Installer: DisplayLink Corp (73YQY62QM3).'
+mac-antiguo/displaylink/README.en.md:
+- q: Which DisplayLink driver works on macOS Catalina?
+  a: 'DisplayLink Manager 1.4.0, which needs macOS 10.15. We tested it on a 2013 MacBook Pro with 10.15.7 and a USB monitor: 1920×1080 at 60 Hz, with cursor stutter when the CPU is busy.'
+- q: What is the last DisplayLink driver for High Sierra, Sierra or El Capitan?
+  a: DisplayLink 4.3.1. Its installer accepts 10.11 to 10.13, and DisplayLink says 4.3 was the last for 10.13.
+- q: What is the last DisplayLink driver for Mojave?
+  a: DisplayLink 5.2.6, which needs macOS 10.14. The previous version, 5.2.5, also works.
+- q: Why won't the DisplayLink installer from the website install on my old Mac?
+  a: Because the current installer, DisplayLink Manager 14.2.0, needs macOS 12.3 or later. An old Mac needs the driver for its system, from the table above.
+- q: How do I know my old DisplayLink installer is genuine?
+  a: 'Check that its SHA-256 matches this page and that pkgutil --check-signature says Developer ID Installer: DisplayLink Corp (73YQY62QM3).'
 macos-catalina/claude-code/README.md:
 - q: ¿Funciona Claude Code en macOS Catalina?
   a: Sí. La versión oficial pide macOS 13, pero en macOS 10.15.7 Catalina el binario nativo oficial (probado con la 2.1.337, diciembre de 2026) funciona enlazado a tres dylibs puente que actualizar-claude-code.sh compila en tu propio Mac, y responde con Claude Opus 5.5. Sin actualizar macOS y sin tocar SIP.
@@ -650,3 +672,21 @@ macos-catalina/uv-python-graphify/README.en.md:
   a: It's Python 3.8.2 with LibreSSL 2.8.3, with no TLS 1.3, so some downloads fail with "tlsv1 alert protocol version". uv's Python 3.12 brings its own modern OpenSSL.
 - q: Where does uv install on Catalina?
   a: 'In ~/.local/bin. That folder isn''t in bash''s PATH on Catalina by default: add export PATH="$HOME/.local/bin:$PATH" to your profile.'
+macos-catalina/displaylink/README.md:
+- q: ¿Qué driver de DisplayLink va en macOS Catalina?
+  a: DisplayLink Manager 1.4.0 (120), que pide macOS 10.15. Es el que probamos en un MacBook Pro de 2013 con 10.15.7 y un monitor USB ASUS MB169B+.
+- q: ¿Por qué el monitor DisplayLink va a tirones en un Mac antiguo?
+  a: DisplayLink comprime la imagen con la CPU y la manda por USB. Con un procesador de doble núcleo de 2013, cuando la CPU está ocupada el ratón y el movimiento se notan a saltos, aunque el monitor vaya a 60 Hz.
+- q: ¿Cómo veo a cuántos Hz va el monitor DisplayLink?
+  a: system_profiler no lo lista. Usa el pequeño script de Swift de esta guía, que pregunta a CoreGraphics la resolución y los Hz de cada pantalla.
+- q: ¿Funciona con la tapa del portátil cerrada?
+  a: 'Con DisplayLink Manager 1.4 no: sus notas dicen que en los Mac Intel no hay modo con la tapa cerrada. El driver clásico 5.2.5 sí lo tenía.'
+macos-catalina/displaylink/README.en.md:
+- q: Which DisplayLink driver works on macOS Catalina?
+  a: DisplayLink Manager 1.4.0 (120), which needs macOS 10.15. It's the one we tested on a 2013 MacBook Pro with 10.15.7 and an ASUS MB169B+ USB monitor.
+- q: Why does a DisplayLink monitor stutter on an old Mac?
+  a: DisplayLink compresses the picture with the CPU and sends it over USB. With a 2013 dual-core processor, when the CPU is busy the cursor and motion feel jumpy, even though the monitor runs at 60 Hz.
+- q: How do I see the real refresh rate of a DisplayLink monitor?
+  a: system_profiler doesn't list it. Use the small Swift script in this guide, which asks CoreGraphics for each display's resolution and Hz.
+- q: Does it work with the laptop lid closed?
+  a: 'Not with DisplayLink Manager 1.4: its notes say Intel Macs get no lid-closed mode. The classic 5.2.5 driver had it.'

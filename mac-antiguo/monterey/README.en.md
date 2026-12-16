@@ -25,6 +25,7 @@
 | **[Codex CLI](../codex/README.en.md)** (OpenAI) | ❔ Untested, should work (binary asks for 10.12) |
 | **Electron** (for your own apps) | 33 or later |
 | **[Node.js](../node/README.en.md)** (official binaries) | 22 |
+| **[DisplayLink](../displaylink/README.en.md)** (USB monitors) | **Manager 1.9.0 (12.0–12.2) · 1.11.0 (12.3+)** |
 
 Monterey is very close to what Claude Desktop needs: its engine, Electron 45, already supports macOS 12. What ties it to macOS 13 is the native Swift add-on (`@ant/claude-swift`), the same one the Catalina port replaces with JavaScript. Chrome dropped Monterey with 151 (July 2026), so more apps will follow.
 

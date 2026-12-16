@@ -25,6 +25,7 @@
 | **[Codex CLI](../codex)** (OpenAI) | ❔ Sin probar, debería funcionar (el binario pide 10.12) |
 | **Electron** (para apps propias) | 33 o más |
 | **[Node.js](../node)** (binarios oficiales) | 22 |
+| **[DisplayLink](../displaylink)** (monitores USB) | **Manager 1.9.0** |
 
 Big Sur es el primer macOS para Mac con chip Apple (M1). El script de Catalina es solo para Intel (`x86_64`): en un Mac M1 hay que adaptarlo al binario `darwin-arm64`, y el [prompt](../adaptar) se lo pide a Claude Code.
 

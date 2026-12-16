@@ -15,6 +15,10 @@
 | Mac | Intel Core i5-4278U 2,6 GHz (doble núcleo), 8 GB, Intel Iris |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
 
+¿Otro macOS? Mira [el driver de DisplayLink para cada macOS](../../mac-antiguo/displaylink/), con la huella SHA-256 de cada instalador oficial.
+
+> **Si necesitas la tapa cerrada:** las notas oficiales de la 1.4 dicen que en los Mac Intel no hay modo con la tapa cerrada («clamshell»). Para eso, la nota de soporte que acompaña a estos drivers recomienda en Catalina el driver clásico **DisplayLink 5.2.5** (sin probar por nosotros).
+
 ## Ver a cuántos Hz va de verdad
 
 `system_profiler SPDisplaysDataType` **no lista** los monitores DisplayLink. Para verlos, CoreGraphics con Swift (viene con las Command Line Tools):
@@ -53,3 +57,17 @@ Con DisplayLink, el **procesador** comprime cada fotograma y lo manda por USB. C
 4. **Conectarlo directo** al puerto USB 3 del Mac, sin hub ni alargador.
 5. Usar ese monitor para cosas estáticas (documentos, chat) y dejar vídeo y animaciones en la pantalla del portátil.
 6. Para 60 fps reales: un monitor por **Thunderbolt / Mini DisplayPort**, que este Mac sí tiene.
+
+## Preguntas frecuentes
+
+**¿Qué driver de DisplayLink va en macOS Catalina?**
+DisplayLink Manager 1.4.0 (120), que pide macOS 10.15. Es el que probamos en un MacBook Pro de 2013 con 10.15.7 y un monitor USB ASUS MB169B+.
+
+**¿Por qué el monitor DisplayLink va a tirones en un Mac antiguo?**
+DisplayLink comprime la imagen con la CPU y la manda por USB. Con un procesador de doble núcleo de 2013, cuando la CPU está ocupada el ratón y el movimiento se notan a saltos, aunque el monitor vaya a 60 Hz.
+
+**¿Cómo veo a cuántos Hz va el monitor DisplayLink?**
+system_profiler no lo lista. Usa el pequeño script de Swift de esta guía, que pregunta a CoreGraphics la resolución y los Hz de cada pantalla.
+
+**¿Funciona con la tapa del portátil cerrada?**
+Con DisplayLink Manager 1.4 no: sus notas dicen que en los Mac Intel no hay modo con la tapa cerrada. El driver clásico 5.2.5 sí lo tenía.

@@ -25,6 +25,7 @@
 | **[Codex CLI](../codex)** (OpenAI) | ❔ Sin probar, debería funcionar con Node 16 |
 | **Electron** (para apps propias) | 26 |
 | **[Node.js](../node)** (binarios oficiales) | 16 |
+| **[DisplayLink](../displaylink)** (monitores USB) | **5.2.6 (o 5.2.5)** |
 
 Mojave es el último macOS que abre apps de 32 bits; Catalina ya no. Si dependes de una app antigua de 32 bits, es una buena razón para quedarte en Mojave.
 
