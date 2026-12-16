@@ -33,14 +33,14 @@
 1. **En Catalina**: usa la [guía de Catalina](../../macos-catalina/spotify). Su script descarga la 1.2.37.701 original del Internet Archive, comprueba la firma de Spotify, la instala con el icono nuevo y bloquea las actualizaciones.
 2. **En otro macOS**: el método es el mismo, cambiando la versión. Estos son los nombres oficiales de los archivos de Spotify para Mac Intel (de la lista de [TBZify](https://github.com/jetfir3/TBZify)):
 
-   | macOS | Archivo (`upgrade.scdn.co/upgrade/client/osx-x86_64/…`) |
-   |---|---|
-   | El Capitan / Sierra | `spotify-autoupdate-1.1.89.862.g94554d24-16.tbz` |
-   | High Sierra / Mojave | `spotify-autoupdate-1.2.20.1218.g02aff7a4-247.tbz` |
-   | Catalina ✅ | `spotify-autoupdate-1.2.37.701.ge66eb7bc-1227.tbz` |
-   | Big Sur | `spotify-autoupdate-1.2.66.447.g4e37e896-538.tbz` |
+   | macOS | Archivo (`upgrade.scdn.co/upgrade/client/osx-x86_64/…`) | Copia en el Internet Archive (comprobado el 16-12-2026) |
+   |---|---|---|
+   | El Capitan / Sierra | `spotify-autoupdate-1.1.89.862.g94554d24-16.tbz` | ❌ No está guardado (tampoco otras de la 1.1.84 a la 1.1.89 que miramos) |
+   | High Sierra / Mojave | `spotify-autoupdate-1.2.20.1218.g02aff7a4-247.tbz` | ✅ [Descargar el original](https://web.archive.org/web/20260131133647id_/https://upgrade.scdn.co/upgrade/client/osx-x86_64/spotify-autoupdate-1.2.20.1218.g02aff7a4-247.tbz) |
+   | Catalina ✅ | `spotify-autoupdate-1.2.37.701.ge66eb7bc-1227.tbz` | ✅ [Descargar el original](https://web.archive.org/web/20260131143352id_/https://upgrade.scdn.co/upgrade/client/osx-x86_64/spotify-autoupdate-1.2.37.701.ge66eb7bc-1227.tbz) |
+   | Big Sur | `spotify-autoupdate-1.2.66.447.g4e37e896-538.tbz` | ✅ [Descargar el original](https://web.archive.org/web/20260131145810id_/https://upgrade.scdn.co/upgrade/client/osx-x86_64/spotify-autoupdate-1.2.66.447.g4e37e896-538.tbz) |
 
-   Spotify ya no los sirve, así que comprueba si el Internet Archive guardó el tuyo (el ejemplo es el de Mojave):
+   Spotify ya no los sirve, pero el Internet Archive guardó tres (enlaces de arriba: `id_` devuelve el archivo original, sin tocar). Para comprobar uno tú mismo (el ejemplo es el de Mojave):
    ```bash
    curl -s 'https://archive.org/wayback/available?url=upgrade.scdn.co/upgrade/client/osx-x86_64/spotify-autoupdate-1.2.20.1218.g02aff7a4-247.tbz'
    ```
@@ -74,6 +74,15 @@ Spotify 1.2.20.1218, según la lista de SpotX-Bash. La 1.2.37.701 de Catalina ya
 
 **¿Seguirá funcionando?**
 Mientras Spotify no bloquee esa versión. Ha cortado versiones muy antiguas otras veces (mayo de 2023). Esta página dirá si pasa con alguna de la tabla.
+
+**¿Cómo evito que Spotify se actualice solo en un Mac antiguo?**
+Bloquea su carpeta de actualizaciones para que Spotify no pueda escribir la versión nueva: ejecuta U="$HOME/Library/Application Support/Spotify/PersistentCache/Update"; mkdir -p "$U" && chflags uchg "$U". Para deshacerlo, chflags nouchg "$U". Es el paso 5 de la [guía de Catalina](../../macos-catalina/spotify/).
+
+**¿Dónde descargo Spotify 1.2.20.1218 para Mojave o High Sierra?**
+Spotify ya no lo sirve, pero el Internet Archive guardó el archivo original, spotify-autoupdate-1.2.20.1218.g02aff7a4-247.tbz (enlace en la tabla de arriba, comprobado el 16 de diciembre de 2026). Comprueba la firma de Spotify antes de abrirlo: codesign -dvv tiene que mostrar el equipo 2FNC3A47ZF.
+
+**¿Hay descarga de Spotify 1.1.89.862 para El Capitan o Sierra?**
+No la hemos encontrado: el Internet Archive no tiene copia de la 1.1.89.862 ni de otras de la 1.1.84 a la 1.1.89 que miramos. No te fíes de copias de webs desconocidas.
 
 ## Fuentes
 

@@ -29,7 +29,7 @@ You don't need to upgrade macOS. Full comparison in [Claude on an old Mac](../..
 
 | Piece | Problem on Catalina | Fix |
 |---|---|---|
-| Electron 45 | Needs macOS 12+ | App runs on **Electron 32.3.3** |
+| Electron 45 | Needs macOS 13+ | App runs on **Electron 32.3.3** |
 | Modern JS | Syntax/APIs missing in Chrome 128 / Node 20 | Whole `app.asar` (999 files on 18.x; esbuild gets a bigger `--stack-size`) transpiled with **esbuild-wasm** (native esbuild won't run on 10.15) to `chrome128`/`node20.18` |
 | Node 22+ APIs | `tls.getCACertificates`, `URL.parse`, zstd, `fs.glob` | Polyfills in `shims/node-shim.js` (zstd via `fzstd`) |
 | Electron 33–45 APIs | `app.configureWebAuthn`, `session.registerPreloadScript`, `contextBridge.executeInMainWorld`, `net.WebSocket`, `clipboard.read()`/`ClipboardItem`, `View.setBorderRadius` | `shims/preload-shim.js`, `shims/main-shim.js`, patches in `inject.js` |

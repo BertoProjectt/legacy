@@ -163,6 +163,12 @@ mac-antiguo/spotify/README.md:
   a: Spotify 1.2.20.1218, según la lista de SpotX-Bash. La 1.2.37.701 de Catalina ya pide 10.15 (comprobado).
 - q: ¿Seguirá funcionando?
   a: Mientras Spotify no bloquee esa versión. Ha cortado versiones muy antiguas otras veces (mayo de 2023). Esta página dirá si pasa con alguna de la tabla.
+- q: ¿Cómo evito que Spotify se actualice solo en un Mac antiguo?
+  a: 'Bloquea su carpeta de actualizaciones para que Spotify no pueda escribir la versión nueva: ejecuta U="$HOME/Library/Application Support/Spotify/PersistentCache/Update"; mkdir -p "$U" && chflags uchg "$U". Para deshacerlo, chflags nouchg "$U". Es el paso 5 de la guía de Catalina.'
+- q: ¿Dónde descargo Spotify 1.2.20.1218 para Mojave o High Sierra?
+  a: 'Spotify ya no lo sirve, pero el Internet Archive guardó el archivo original, spotify-autoupdate-1.2.20.1218.g02aff7a4-247.tbz (enlace en la tabla de arriba, comprobado el 16 de diciembre de 2026). Comprueba la firma de Spotify antes de abrirlo: codesign -dvv tiene que mostrar el equipo 2FNC3A47ZF.'
+- q: ¿Hay descarga de Spotify 1.1.89.862 para El Capitan o Sierra?
+  a: 'No la hemos encontrado: el Internet Archive no tiene copia de la 1.1.89.862 ni de otras de la 1.1.84 a la 1.1.89 que miramos. No te fíes de copias de webs desconocidas.'
 mac-antiguo/spotify/README.en.md:
 - q: Why does Spotify say "Your operating system is out of date"?
   a: Spotify shows that notice when you open old versions. On Catalina, the quitar-aviso-sistema-spotify.sh script removes it without touching anything else (how it works). Other Spotify versions may have different code, and then the script changes nothing.
@@ -180,6 +186,12 @@ mac-antiguo/spotify/README.en.md:
   a: Spotify 1.2.20.1218, according to SpotX-Bash's list. Catalina's 1.2.37.701 already asks for 10.15 (checked).
 - q: Will it keep working?
   a: As long as Spotify doesn't block that version. It has cut very old versions before (May 2023). This page will say if it happens to any version in the table.
+- q: How do I stop Spotify from updating itself on an old Mac?
+  a: 'Lock its update folder so Spotify can''t write the new version: run U="$HOME/Library/Application Support/Spotify/PersistentCache/Update"; mkdir -p "$U" && chflags uchg "$U". To undo it, chflags nouchg "$U". It''s step 5 of the Catalina guide.'
+- q: Where do I download Spotify 1.2.20.1218 for Mojave or High Sierra?
+  a: 'Spotify no longer serves it, but the Internet Archive kept the original file, spotify-autoupdate-1.2.20.1218.g02aff7a4-247.tbz (link in the table above, checked December 16, 2026). Check Spotify''s signature before opening it: codesign -dvv must show team 2FNC3A47ZF.'
+- q: Is there a download of Spotify 1.1.89.862 for El Capitan or Sierra?
+  a: 'We didn''t find one: the Internet Archive has no copy of 1.1.89.862 or of the other 1.1.84–1.1.89 builds we checked. Don''t trust copies from unknown sites.'
 mac-antiguo/python-homebrew/README.md:
 - q: ¿Funciona Homebrew en macOS Catalina?
   a: No oficialmente. Homebrew no admite macOS 10.15 Catalina ni anteriores en Mac Intel, y en Big Sur o posterior con Intel solo da soporte de nivel 3. En Catalina usa MacPorts para los paquetes y uv para Python, los dos probados.

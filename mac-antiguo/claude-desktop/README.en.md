@@ -15,7 +15,7 @@
 
 ## Why the official app won't open
 
-The official app is built on **Electron 45**, which needs macOS 12, plus a native Swift add-on (`@ant/claude-swift`) built for macOS 13. So on any macOS older than Ventura, macOS warns that the app needs a newer system, or the app quits right after launch.
+The official app is built on **Electron 45**, which needs macOS 13, plus a native Swift add-on (`@ant/claude-swift`) built for macOS 13. So on any macOS older than Ventura, macOS warns that the app needs a newer system, or the app quits right after launch.
 
 The port swaps only the engine: the **same app code** on **Electron 32.3.3**, transpiled for its Chrome 128 / Node 20, with polyfills for the missing APIs and a JavaScript stand-in for the Swift add-on.
 

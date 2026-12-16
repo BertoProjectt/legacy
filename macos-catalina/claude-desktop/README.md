@@ -30,7 +30,7 @@ No hace falta actualizar macOS. Comparativa completa en [Claude en un Mac antigu
 
 | Pieza | Problema en Catalina | Solución |
 |---|---|---|
-| Electron 45 | Exige macOS 12+ | Se monta la app sobre **Electron 32.3.3** (último compatible con 10.15) |
+| Electron 45 | Exige macOS 13+ | Se monta la app sobre **Electron 32.3.3** (último compatible con 10.15) |
 | Código JS moderno | Sintaxis/APIs que Chrome 128 / Node 20 no tienen | Se transpila todo `app.asar` (999 archivos en la 18.x; `--stack-size` ampliado para esbuild) con **esbuild-wasm** (el esbuild nativo no arranca en 10.15) a `chrome128`/`node20.18` |
 | APIs de Node 22+ | `tls.getCACertificates`, `URL.parse`, zstd, `fs.glob` | Polyfills en `shims/node-shim.js` (zstd con `fzstd`) |
 | APIs de Electron 33–45 | `app.configureWebAuthn`, `session.registerPreloadScript`, `contextBridge.executeInMainWorld`, `net.WebSocket`, `clipboard.read()`/`ClipboardItem`, `View.setBorderRadius` | `shims/preload-shim.js`, `shims/main-shim.js` y parches en `inject.js` |
