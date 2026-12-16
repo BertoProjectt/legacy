@@ -412,6 +412,20 @@ defaults:
       locale: es_ES
       description: "¿Funciona la Codex CLI de OpenAI en un macOS antiguo? Su binario pide 10.12: va tal cual en Catalina (probado) y con Node 16 en Mojave y High Sierra. La voz pide 14."
   - scope:
+      path: "mac-antiguo/ffmpeg/README.en.md"
+    values:
+      title: "Install ffmpeg without Homebrew on an old Mac (10.11 to 12)"
+      lang: en
+      locale: en_US
+      description: "brew install ffmpeg fails on old macOS. Install ffmpeg with MacPorts on El Capitan, Sierra, High Sierra, Mojave, Catalina (tested), Big Sur and Monterey."
+  - scope:
+      path: "mac-antiguo/ffmpeg/README.md"
+    values:
+      title: "Instalar ffmpeg sin Homebrew en un Mac antiguo (10.11 a 12)"
+      lang: es
+      locale: es_ES
+      description: "brew install ffmpeg falla en macOS antiguos. Instala ffmpeg con MacPorts en El Capitan, Sierra, High Sierra, Mojave, Catalina (probado), Big Sur y Monterey."
+  - scope:
       path: "mac-antiguo/spotify/README.en.md"
     values:
       title: "Last Spotify for old Macs: Mojave, Catalina, Big Sur"

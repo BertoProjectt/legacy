@@ -24,6 +24,8 @@
 | `https://evermeet.cx/ffmpeg/ffmpeg-9.0.2.zip` | `curl: (35) error:1400442E:SSL routines:CONNECT_CR_SRVR_HELLO:tlsv1 alert protocol version` — el espejo (`e.deolaha.ca:4242`) exige **TLS 1.3**, y el `curl` 7.64.1 (LibreSSL 2.8.3) y el Python de Catalina no lo soportan |
 | `https://ffmpeg.martin-riedl.de/` (snapshot y release 9.0.2) | Descarga bien y el SHA-256 coincide, pero `dyld: Symbol not found: __ZTTNSt3__114basic_ifstreamIcNS_11char_traitsIcEEEE` (`minos 12.0`) |
 
+¿Otro macOS? Mira [ffmpeg sin Homebrew en cualquier macOS antiguo](../../mac-antiguo/ffmpeg).
+
 ## La solución: MacPorts
 
 MacPorts sigue compilando para Catalina. Instálalo desde [macports.org](https://www.macports.org/install.php) (paquete para 10.15) y luego:

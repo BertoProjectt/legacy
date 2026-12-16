@@ -380,6 +380,24 @@ mac-antiguo/codex/README.en.md:
   a: The voice files in the package ask for macOS 14.0. The rest of Codex does not use them.
 - q: Codex or Claude Code on an old Mac?
   a: Codex installs as is on Catalina. Claude Code's official binary asks for macOS 13, so on Catalina it needs bridge libraries; both work there.
+mac-antiguo/ffmpeg/README.md:
+- q: ¿Cómo instalo ffmpeg en un Mac sin Homebrew?
+  a: 'Con MacPorts: instala el paquete de MacPorts para tu macOS desde macports.org y ejecuta sudo port install ffmpeg. Funciona desde OS X 10.11 El Capitan hasta el macOS actual.'
+- q: ¿Funciona ffmpeg en macOS Catalina, Mojave o High Sierra?
+  a: Sí, con MacPorts. Probamos ffmpeg 9.0.2 en Catalina, y los servidores de MacPorts compilaron ffmpeg 9.1 para 10.11 a 12 en diciembre de 2026.
+- q: ¿Por qué falla brew install ffmpeg en mi Mac antiguo?
+  a: Homebrew no admite macOS 10.15 ni anteriores, y en Mac Intel con Big Sur o Monterey solo da soporte de nivel 3, casi sin paquetes ya hechos.
+- q: '¿Por qué un ffmpeg descargado dice "dyld: Symbol not found"?'
+  a: Porque las compilaciones estáticas actuales están hechas para macOS 12 o posterior. Usa MacPorts, que compila ffmpeg para tu sistema.
+mac-antiguo/ffmpeg/README.en.md:
+- q: How do I install ffmpeg on a Mac without Homebrew?
+  a: 'With MacPorts: install the MacPorts package for your macOS from macports.org and run sudo port install ffmpeg. It works from OS X 10.11 El Capitan to the current macOS.'
+- q: Does ffmpeg work on macOS Catalina, Mojave or High Sierra?
+  a: Yes, through MacPorts. We tested ffmpeg 9.0.2 on Catalina, and MacPorts' build servers built ffmpeg 9.1 for 10.11 to 12 in December 2026.
+- q: Why does brew install ffmpeg fail on my old Mac?
+  a: Homebrew doesn't support macOS 10.15 or older, and on Intel Macs with Big Sur or Monterey it only offers tier 3 support, with almost no ready-made packages.
+- q: 'Why does a downloaded ffmpeg say "dyld: Symbol not found"?'
+  a: Because current static builds are made for macOS 12 or later. Use MacPorts, which builds ffmpeg for your system.
 macos-catalina/claude-code/README.md:
 - q: ¿Funciona Claude Code en macOS Catalina?
   a: Sí. La versión oficial pide macOS 13, pero en macOS 10.15.7 Catalina el binario nativo oficial (probado con la 2.1.337, diciembre de 2026) funciona enlazado a tres dylibs puente que actualizar-claude-code.sh compila en tu propio Mac, y responde con Claude Opus 5.5. Sin actualizar macOS y sin tocar SIP.
