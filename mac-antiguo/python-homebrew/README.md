@@ -15,7 +15,8 @@
 
 | macOS | Homebrew | Python moderno | Paquetes (ffmpeg, Node…) |
 |---|---|---|---|
-| 10.13 High Sierra / 10.14 Mojave | ❌ No admitido | `uv` (sin probar en estos sistemas) | MacPorts (sin probar) |
+| 10.11 El Capitan / 10.12 Sierra | ❌ No admitido | `uv` pide 10.12 (el `minos` de su binario); en 10.11, el instalador de Python 3.12 de python.org (10.9+). Sin probar | MacPorts tiene instalador para los dos ([ffmpeg](../ffmpeg)). Sin probar |
+| 10.13 High Sierra / 10.14 Mojave | ❌ No admitido | `uv` (sin probar en estos sistemas) | MacPorts ([ffmpeg](../ffmpeg); sin probar) |
 | **10.15 Catalina** | ❌ No admitido | ✅ `uv` + Python 3.12 ([guía](../../macos-catalina/uv-python-graphify)) | ✅ MacPorts ([ffmpeg](../../macos-catalina/ffmpeg)) |
 | 11 Big Sur / 12 Monterey (Intel) | ⚠️ Nivel 3: puede funcionar, casi sin paquetes ya compilados | `uv`, o el instalador de python.org | MacPorts, o Homebrew compilando desde el código |
 | macOS 13 o posterior (Intel) | ⚠️ Nivel 3, y Homebrew dejará los Intel a partir de septiembre de 2027 | Cualquiera | Cualquiera |

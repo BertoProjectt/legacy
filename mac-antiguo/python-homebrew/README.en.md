@@ -15,7 +15,8 @@
 
 | macOS | Homebrew | Modern Python | Packages (ffmpeg, Node…) |
 |---|---|---|---|
-| 10.13 High Sierra / 10.14 Mojave | ❌ Unsupported | `uv` (untested on these systems) | MacPorts (untested) |
+| 10.11 El Capitan / 10.12 Sierra | ❌ Unsupported | `uv` needs 10.12 (its binary's `minos`); on 10.11, the python.org 3.12 installer (10.9+). Untested | MacPorts has installers for both ([ffmpeg](../ffmpeg/README.en.md)). Untested |
+| 10.13 High Sierra / 10.14 Mojave | ❌ Unsupported | `uv` (untested on these systems) | MacPorts ([ffmpeg](../ffmpeg/README.en.md); untested) |
 | **10.15 Catalina** | ❌ Unsupported | ✅ `uv` + Python 3.12 ([guide](../../macos-catalina/uv-python-graphify/README.en.md)) | ✅ MacPorts ([ffmpeg](../../macos-catalina/ffmpeg/README.en.md)) |
 | 11 Big Sur / 12 Monterey (Intel) | ⚠️ Tier 3: may work, almost no prebuilt packages | `uv`, or the python.org installer | MacPorts, or Homebrew building from source |
 | macOS 13 or later (Intel) | ⚠️ Tier 3, and Homebrew will drop Intel from September 2027 | Anything | Anything |
