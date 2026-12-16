@@ -1,5 +1,10 @@
 # Guías destacadas para enlazar entre páginas (bloque "Más guías" al final de cada guía
 # y aviso de Claude arriba en las guías que no son de Claude). Orden = prioridad.
+- dir: mac-antiguo/que-funciona
+  es: Qué funciona en tu Mac
+  en: What runs on your Mac
+  es_txt: Elige tu macOS y mira la última versión de cada app.
+  en_txt: Pick your macOS and see the last version of every app.
 - dir: macos-catalina/claude-code
   es: Claude Code en Catalina
   en: Claude Code on Catalina

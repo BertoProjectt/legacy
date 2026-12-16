@@ -1,0 +1,243 @@
+# Qué funciona en cada macOS antiguo: datos del buscador (mac-antiguo/que-funciona/).
+# _tools/genbuscador.py escribe con esto las tablas de las dos páginas (ES y EN).
+# s: ok = probado en un Mac real (solo Catalina) · doc = según el fabricante, sin probar aquí
+#    maybe = sin probar, debería funcionar · no = no funciona · none = sin datos
+# t = texto igual en los dos idiomas; es / en = texto distinto.
+systems:
+  - id: el-capitan
+    es: OS X 10.11 El Capitan
+    en: OS X 10.11 El Capitan
+    short: "10.11"
+    page: sierra
+  - id: sierra
+    es: macOS 10.12 Sierra
+    en: macOS 10.12 Sierra
+    short: "10.12"
+    page: sierra
+  - id: high-sierra
+    es: macOS 10.13 High Sierra
+    en: macOS 10.13 High Sierra
+    short: "10.13"
+    page: high-sierra
+  - id: mojave
+    es: macOS 10.14 Mojave
+    en: macOS 10.14 Mojave
+    short: "10.14"
+    page: mojave
+  - id: catalina
+    es: macOS 10.15 Catalina
+    en: macOS 10.15 Catalina
+    short: "10.15"
+    page: ../macos-catalina
+  - id: big-sur
+    es: macOS 11 Big Sur
+    en: macOS 11 Big Sur
+    short: "11"
+    page: big-sur
+  - id: monterey
+    es: macOS 12 Monterey
+    en: macOS 12 Monterey
+    short: "12"
+    page: monterey
+
+apps:
+  - id: claude
+    es: Claude (web)
+    en: Claude (web)
+    ref: claude
+    v:
+      el-capitan: {s: maybe, es: "En Firefox 78.15 ESR, sin probar", en: "In Firefox 78.15 ESR, untested"}
+      sierra: {s: maybe, es: "En Firefox 115 ESR, sin probar", en: "In Firefox 115 ESR, untested"}
+      high-sierra: {s: doc, es: "En Firefox 115 ESR", en: "In Firefox 115 ESR"}
+      mojave: {s: doc, es: "En Firefox 115 ESR", en: "In Firefox 115 ESR"}
+      catalina: {s: ok, es: "En Firefox actual", en: "In current Firefox"}
+      big-sur: {s: doc, es: "En Chrome o Firefox", en: "In Chrome or Firefox"}
+      monterey: {s: doc, es: "En Chrome o Firefox", en: "In Chrome or Firefox"}
+  - id: claude-code
+    es: Claude Code
+    en: Claude Code
+    ref: claude-code
+    guia: claude-code
+    v:
+      el-capitan: {s: "no", es: "No: pide Node 18", en: "No: needs Node 18"}
+      sierra: {s: "no", es: "No: pide Node 18", en: "No: needs Node 18"}
+      high-sierra: {s: maybe, es: "Sin probar", en: "Untested"}
+      mojave: {s: maybe, es: "Sin probar", en: "Untested"}
+      catalina: {s: ok, es: "Versión actual, con dylibs puente", en: "Current version, with bridge dylibs"}
+      big-sur: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
+      monterey: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
+  - id: claude-desktop
+    es: Claude Desktop (app)
+    en: Claude Desktop (app)
+    ref: claude-desktop
+    guia: claude-desktop
+    v:
+      el-capitan: {s: "no", es: "No: necesitaría Electron 19", en: "No: would need Electron 19"}
+      sierra: {s: "no", es: "No: necesitaría Electron 19", en: "No: would need Electron 19"}
+      high-sierra: {s: "no", es: "No: Electron 32 no arranca", en: "No: Electron 32 won't start"}
+      mojave: {s: "no", es: "No: Electron 32 no arranca", en: "No: Electron 32 won't start"}
+      catalina: {s: ok, es: "Port a Electron 32.3.3", en: "Port to Electron 32.3.3"}
+      big-sur: {s: maybe, es: "Sin probar", en: "Untested"}
+      monterey: {s: maybe, es: "Sin probar", en: "Untested"}
+  - id: chatgpt-gemini
+    es: ChatGPT y Gemini
+    en: ChatGPT and Gemini
+    ref: ia
+    v:
+      el-capitan: {s: maybe, es: "Solo web, sin probar", en: "Web only, untested"}
+      sierra: {s: maybe, es: "Solo web, sin probar", en: "Web only, untested"}
+      high-sierra: {s: doc, es: "Solo web (Firefox 115 ESR)", en: "Web only (Firefox 115 ESR)"}
+      mojave: {s: doc, es: "Solo web (Firefox 115 ESR)", en: "Web only (Firefox 115 ESR)"}
+      catalina: {s: ok, es: "Solo web: las apps piden macOS 14 y 15", en: "Web only: the apps need macOS 14 and 15"}
+      big-sur: {s: doc, es: "Solo web", en: "Web only"}
+      monterey: {s: doc, es: "Solo web", en: "Web only"}
+  - id: chrome
+    es: Google Chrome
+    en: Google Chrome
+    ref: navegadores
+    v:
+      el-capitan: {s: doc, t: "103"}
+      sierra: {s: doc, t: "103"}
+      high-sierra: {s: doc, t: "116.0.5845.187"}
+      mojave: {s: doc, t: "116.0.5845.187"}
+      catalina: {s: ok, t: "128.0.6613.138"}
+      big-sur: {s: doc, t: "138"}
+      monterey: {s: doc, t: "150"}
+  - id: firefox
+    es: Firefox
+    en: Firefox
+    ref: navegadores
+    v:
+      el-capitan: {s: doc, es: "78.15 ESR (sin parches)", en: "78.15 ESR (no updates)"}
+      sierra: {s: doc, es: "115 ESR (parches hasta 2027)", en: "115 ESR (patched until 2027)"}
+      high-sierra: {s: doc, es: "115 ESR (parches hasta 2027)", en: "115 ESR (patched until 2027)"}
+      mojave: {s: doc, es: "115 ESR (parches hasta 2027)", en: "115 ESR (patched until 2027)"}
+      catalina: {s: ok, es: "Actual", en: "Current"}
+      big-sur: {s: doc, es: "Actual", en: "Current"}
+      monterey: {s: doc, es: "Actual", en: "Current"}
+  - id: vscode
+    es: VS Code
+    en: VS Code
+    ref: vscode
+    guia: vscode
+    v:
+      el-capitan: {s: doc, t: "1.77"}
+      sierra: {s: doc, t: "1.77"}
+      high-sierra: {s: doc, t: "1.85"}
+      mojave: {s: doc, t: "1.85"}
+      catalina: {s: ok, es: "1.97.2 (Intel) · 1.94.2 (universal)", en: "1.97.2 (Intel) · 1.94.2 (universal)"}
+      big-sur: {s: doc, t: "1.106"}
+      monterey: {s: doc, es: "Actual", en: "Current"}
+  - id: spotify
+    es: Spotify
+    en: Spotify
+    ref: spotify
+    guia: spotify
+    v:
+      el-capitan: {s: doc, t: "1.1.89.862"}
+      sierra: {s: doc, t: "1.1.89.862"}
+      high-sierra: {s: doc, t: "1.2.20.1218"}
+      mojave: {s: doc, t: "1.2.20.1218"}
+      catalina: {s: ok, t: "1.2.37.701"}
+      big-sur: {s: doc, t: "1.2.66.447"}
+      monterey: {s: doc, t: "1.2.98.301"}
+  - id: github
+    es: GitHub Desktop
+    en: GitHub Desktop
+    ref: github
+    guia: github
+    v:
+      el-capitan: {s: doc, t: "3.1.7"}
+      sierra: {s: doc, t: "3.1.7"}
+      high-sierra: {s: doc, t: "3.3.13"}
+      mojave: {s: doc, t: "3.3.13"}
+      catalina: {s: ok, t: "3.4.16"}
+      big-sur: {s: doc, t: "3.5.2"}
+      monterey: {s: doc, t: "3.6.7"}
+  - id: codex
+    es: Codex CLI (OpenAI)
+    en: Codex CLI (OpenAI)
+    ref: codex
+    guia: codex
+    v:
+      el-capitan: {s: "no", es: "No: el binario pide 10.12", en: "No: the binary needs 10.12"}
+      sierra: {s: maybe, es: "Solo el binario, sin npm", en: "Binary only, no npm"}
+      high-sierra: {s: maybe, es: "Con Node 16, sin probar", en: "With Node 16, untested"}
+      mojave: {s: maybe, es: "Con Node 16, sin probar", en: "With Node 16, untested"}
+      catalina: {s: ok, es: "Versión actual, tal cual", en: "Current version, as is"}
+      big-sur: {s: maybe, es: "Debería funcionar", en: "Should work"}
+      monterey: {s: maybe, es: "Debería funcionar", en: "Should work"}
+  - id: node
+    es: Node.js
+    en: Node.js
+    ref: node
+    v:
+      el-capitan: {s: doc, t: "14"}
+      sierra: {s: doc, t: "14"}
+      high-sierra: {s: doc, t: "16"}
+      mojave: {s: doc, t: "16"}
+      catalina: {s: ok, es: "20 oficial · 22 probado", en: "20 official · 22 tested"}
+      big-sur: {s: doc, t: "22"}
+      monterey: {s: doc, t: "22"}
+  - id: python
+    es: Python y Homebrew
+    en: Python and Homebrew
+    ref: python-homebrew
+    v:
+      el-capitan: {s: maybe, es: "Python 3.12 de python.org · sin Homebrew", en: "Python 3.12 from python.org · no Homebrew"}
+      sierra: {s: maybe, es: "Python con uv · sin Homebrew", en: "Python with uv · no Homebrew"}
+      high-sierra: {s: maybe, es: "Python con uv · sin Homebrew", en: "Python with uv · no Homebrew"}
+      mojave: {s: maybe, es: "Python con uv · sin Homebrew", en: "Python with uv · no Homebrew"}
+      catalina: {s: ok, es: "uv + Python 3.12 · MacPorts", en: "uv + Python 3.12 · MacPorts"}
+      big-sur: {s: doc, es: "uv · Homebrew nivel 3", en: "uv · Homebrew tier 3"}
+      monterey: {s: doc, es: "uv · Homebrew nivel 3", en: "uv · Homebrew tier 3"}
+  - id: ffmpeg
+    es: ffmpeg
+    en: ffmpeg
+    ref: ffmpeg
+    guia: ffmpeg
+    v:
+      el-capitan: {s: doc, es: "Con MacPorts", en: "With MacPorts"}
+      sierra: {s: doc, es: "Con MacPorts", en: "With MacPorts"}
+      high-sierra: {s: doc, es: "Con MacPorts", en: "With MacPorts"}
+      mojave: {s: doc, es: "Con MacPorts", en: "With MacPorts"}
+      catalina: {s: ok, es: "Con MacPorts", en: "With MacPorts"}
+      big-sur: {s: doc, es: "Con MacPorts", en: "With MacPorts"}
+      monterey: {s: doc, es: "Con MacPorts", en: "With MacPorts"}
+  - id: displaylink
+    es: DisplayLink (monitores USB)
+    en: DisplayLink (USB monitors)
+    ref: displaylink
+    guia: displaylink
+    v:
+      el-capitan: {s: doc, t: "4.3.1"}
+      sierra: {s: doc, t: "4.3.1"}
+      high-sierra: {s: doc, t: "4.3.1"}
+      mojave: {s: doc, t: "5.2.6"}
+      catalina: {s: ok, t: "Manager 1.4.0"}
+      big-sur: {s: doc, t: "Manager 1.9.0"}
+      monterey: {s: doc, es: "1.9.0 (12.0–12.2) · 1.11.0 (desde 12.3)", en: "1.9.0 (12.0–12.2) · 1.11.0 (12.3 and later)"}
+  - id: xcode
+    es: Xcode y Command Line Tools
+    en: Xcode and Command Line Tools
+    ref: xcode
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: doc, t: "10.1"}
+      mojave: {s: doc, t: "11.3.1"}
+      catalina: {s: ok, es: "12.4 (Command Line Tools probadas)", en: "12.4 (Command Line Tools tested)"}
+      big-sur: {s: doc, t: "13.2.1"}
+      monterey: {s: doc, t: "14.2"}
+  - id: electron
+    es: Electron (para tus apps)
+    en: Electron (for your apps)
+    ref: electron
+    v:
+      el-capitan: {s: doc, t: "19"}
+      sierra: {s: doc, t: "19"}
+      high-sierra: {s: doc, t: "26"}
+      mojave: {s: doc, t: "26"}
+      catalina: {s: ok, es: "32 (32.3.3 probado)", en: "32 (32.3.3 tested)"}
+      big-sur: {s: doc, t: "37"}
+      monterey: {s: doc, t: "43"}

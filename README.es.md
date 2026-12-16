@@ -74,6 +74,7 @@ busca la última versión que funcione, comprueba su firma, bloquea las actualiz
 | Un **Android viejo como panel** del Mac (CPU, RAM, música, sesiones de Claude Code) | **PhoneBox 0.10.20** (.NET 10) con una dylib puente para `kern.memorystatus_level` | [phonebox](macos-catalina/phonebox) |
 | Controlar el Mac **desde el móvil** | Claude Remote Control (no «Dispositivos»: sin Secure Enclave) | [control-desde-movil](macos-catalina/control-desde-movil) |
 | Seguir trabajando con la **tapa cerrada** (portátil en la mochila) mientras Claude trabaja | Hooks de Claude Code que activan y quitan `pmset disablesleep`, con protecciones de calor, batería y 10 horas | [tapa-cerrada](macos-catalina/tapa-cerrada) |
+| **¿Qué funciona en mi Mac?** Elige tu macOS | Una lista por sistema (10.11 a 12) con la última versión de cada app, marcada como probada, según el fabricante o sin probar | [que-funciona](mac-antiguo/que-funciona/) |
 | Otra versión de macOS (El Capitan, Sierra, High Sierra, Mojave, Big Sur, Monterey) | Última versión de Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop para cada una, con fuentes | [mac-antiguo](mac-antiguo) |
 | **GitHub Desktop** en cualquier macOS antiguo | La última versión oficial para cada sistema (de la 3.1.7 a la 3.6.7), firmada por GitHub | [mac-antiguo/github](mac-antiguo/github) |
 | **DisplayLink** (monitores y docks USB) en cualquier macOS antiguo | El driver oficial de cada sistema, del 10.6 al 26, con el SHA-256 de cada instalador (Manager 1.4.0 probado en Catalina) | [mac-antiguo/displaylink](mac-antiguo/displaylink) |
@@ -106,7 +107,7 @@ busca la última versión que funcione, comprueba su firma, bloquea las actualiz
 ## Estructura del repositorio
 
 ```
-mac-antiguo/               # qué funciona en cada macOS antiguo (10.11 a 12): ia/ claude/ claude-code/ claude-desktop/ navegadores/ vscode/ spotify/ github/ python-homebrew/ sierra/ node/ codex/ ffmpeg/ displaylink/ electron/ xcode/
+mac-antiguo/               # qué funciona en cada macOS antiguo (10.11 a 12): ia/ claude/ claude-code/ claude-desktop/ navegadores/ vscode/ spotify/ github/ python-homebrew/ sierra/ node/ codex/ ffmpeg/ displaylink/ electron/ xcode/ que-funciona/
 macos-catalina/            # una carpeta por app: README.md (ES) + README.en.md (EN) + scripts
   claude-code/  claude-desktop/  vscode/  github/  spotify/  ffmpeg/  codex/  subtitulos-vosk/
   uv-python-graphify/  control-desde-movil/  tapa-cerrada/  skills-claude-code/  displaylink/

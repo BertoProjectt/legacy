@@ -6,7 +6,7 @@ Guides tested on a **late-2013 MacBook Pro** (MacBookPro11,1: dual-core Intel Co
 
 > Everything in this repository, website included, was made from this very Mac, with the ported Claude Code and Claude Desktop.
 
-> On another macOS version (High Sierra, Mojave, Big Sur, Monterey)? See [what works on each old macOS](../mac-antiguo/README.en.md).
+> On another macOS version (High Sierra, Mojave, Big Sur, Monterey)? See [what runs on your Mac: pick your macOS](../mac-antiguo/que-funciona/README.en.md).
 
 ## Apps
 

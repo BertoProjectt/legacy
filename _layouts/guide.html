@@ -135,5 +135,8 @@
   <script src="/assets/faq.js" defer></script>
   <script src="/assets/track.js" defer></script>
   <script src="/assets/aviso.js" defer></script>
+  {%- if page.dir contains "que-funciona" %}
+  <script src="/assets/buscador.js" defer></script>
+  {%- endif %}
 </body>
 </html>

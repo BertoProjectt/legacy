@@ -43,6 +43,8 @@ uname -m                  # x86_64 = Intel, arm64 = Apple silicon
 
 **Not on Catalina?** Use [the prompt that makes Claude Code adapt the guides to your system](adaptar/README.en.md).
 
+**Shortcut:** [What runs on your Mac: pick your macOS and see only yours](que-funciona/README.en.md).
+
 By system: [Sierra and El Capitan](sierra/README.en.md) · [High Sierra](high-sierra/README.en.md) · [Mojave](mojave/README.en.md) · [Big Sur](big-sur/README.en.md) · [Monterey](monterey/README.en.md) · [Catalina](../macos-catalina/README.en.md).
 
 Details and sources: [ChatGPT, Gemini and Claude](ia/README.en.md) · [Claude: web, app and Code, which to pick](claude/README.en.md) · [browsers (Chrome and Firefox)](navegadores/README.en.md) · [VS Code](vscode/README.en.md) · [Claude Code](claude-code/README.en.md) · [Claude Desktop](claude-desktop/README.en.md) · [Python and Homebrew](python-homebrew/README.en.md) · [Spotify](spotify/README.en.md) · [GitHub Desktop and gh](github/README.en.md) · [Node.js](node/README.en.md) · [Codex CLI](codex/README.en.md) · [ffmpeg without Homebrew](ffmpeg/README.en.md) · [DisplayLink](displaylink/README.en.md) · [Electron](electron/README.en.md) · [Xcode](xcode/README.en.md).

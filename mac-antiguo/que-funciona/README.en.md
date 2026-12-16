@@ -1,0 +1,211 @@
+# What runs on my old Mac: the last version of every app for your macOS
+
+🇪🇸 [Versión en español](README.md)
+
+> **Status: 📚 reference (✅ tested on Catalina).** Pick your system and see, in one list, the **last version of Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex and more** that runs on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, without upgrading macOS. Each app links to its page with downloads and official sources.
+
+| Fact sheet | |
+|---|---|
+| Status | 📚 Reference: Catalina tested on a real Mac; the rest, per each vendor |
+| Systems | OS X 10.11 to macOS 12, on Intel Macs |
+| Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |
+| Reviewed | December 2026 |
+
+## Pick your macOS
+
+<nav class="finder" markdown="1" aria-label="macOS">
+
+[10.11 El Capitan](#os-x-1011-el-capitan) · [10.12 Sierra](#macos-1012-sierra) · [10.13 High Sierra](#macos-1013-high-sierra) · [10.14 Mojave](#macos-1014-mojave) · [10.15 Catalina](#macos-1015-catalina) · [11 Big Sur](#macos-11-big-sur) · [12 Monterey](#macos-12-monterey)
+
+</nav>
+
+Not sure which one you have? Apple menu → **About This Mac**, or in Terminal: `sw_vers -productVersion`.
+
+**How to read it:** ✅ tested on a real Mac · 📚 per the vendor, not tested here · ❔ untested · ❌ doesn't work · — no data.
+
+## OS X 10.11 El Capitan
+
+| App | Last version | Status |
+|---|---|---|
+| [Claude (web)](../claude/README.en.md) | In Firefox 78.15 ESR, untested | ❔ Untested |
+| [Claude Code](../claude-code/README.en.md) | No: needs Node 18 | ❌ Doesn't work |
+| [Claude Desktop (app)](../claude-desktop/README.en.md) | No: would need Electron 19 | ❌ Doesn't work |
+| [ChatGPT and Gemini](../ia/README.en.md) | Web only, untested | ❔ Untested |
+| [Google Chrome](../navegadores/README.en.md) | **103** | 📚 Per the vendor |
+| [Firefox](../navegadores/README.en.md) | **78.15 ESR (no updates)** | 📚 Per the vendor |
+| [VS Code](../vscode/README.en.md) | **1.77** | 📚 Per the vendor |
+| [Spotify](../spotify/README.en.md) | **1.1.89.862** | 📚 Per the vendor |
+| [GitHub Desktop](../github/README.en.md) | **3.1.7** | 📚 Per the vendor |
+| [Codex CLI (OpenAI)](../codex/README.en.md) | No: the binary needs 10.12 | ❌ Doesn't work |
+| [Node.js](../node/README.en.md) | **14** | 📚 Per the vendor |
+| [Python and Homebrew](../python-homebrew/README.en.md) | Python 3.12 from python.org · no Homebrew | ❔ Untested |
+| [ffmpeg](../ffmpeg/README.en.md) | **With MacPorts** | 📚 Per the vendor |
+| [DisplayLink (USB monitors)](../displaylink/README.en.md) | **4.3.1** | 📚 Per the vendor |
+| [Xcode and Command Line Tools](../xcode/README.en.md) | No data | — No data |
+| [Electron (for your apps)](../electron/README.en.md) | **19** | 📚 Per the vendor |
+
+More on this system: [Sierra and El Capitan](../sierra/README.en.md).
+
+## macOS 10.12 Sierra
+
+| App | Last version | Status |
+|---|---|---|
+| [Claude (web)](../claude/README.en.md) | In Firefox 115 ESR, untested | ❔ Untested |
+| [Claude Code](../claude-code/README.en.md) | No: needs Node 18 | ❌ Doesn't work |
+| [Claude Desktop (app)](../claude-desktop/README.en.md) | No: would need Electron 19 | ❌ Doesn't work |
+| [ChatGPT and Gemini](../ia/README.en.md) | Web only, untested | ❔ Untested |
+| [Google Chrome](../navegadores/README.en.md) | **103** | 📚 Per the vendor |
+| [Firefox](../navegadores/README.en.md) | **115 ESR (patched until 2027)** | 📚 Per the vendor |
+| [VS Code](../vscode/README.en.md) | **1.77** | 📚 Per the vendor |
+| [Spotify](../spotify/README.en.md) | **1.1.89.862** | 📚 Per the vendor |
+| [GitHub Desktop](../github/README.en.md) | **3.1.7** | 📚 Per the vendor |
+| [Codex CLI (OpenAI)](../codex/README.en.md) | Binary only, no npm | ❔ Untested |
+| [Node.js](../node/README.en.md) | **14** | 📚 Per the vendor |
+| [Python and Homebrew](../python-homebrew/README.en.md) | Python with uv · no Homebrew | ❔ Untested |
+| [ffmpeg](../ffmpeg/README.en.md) | **With MacPorts** | 📚 Per the vendor |
+| [DisplayLink (USB monitors)](../displaylink/README.en.md) | **4.3.1** | 📚 Per the vendor |
+| [Xcode and Command Line Tools](../xcode/README.en.md) | No data | — No data |
+| [Electron (for your apps)](../electron/README.en.md) | **19** | 📚 Per the vendor |
+
+More on this system: [Sierra and El Capitan](../sierra/README.en.md).
+
+## macOS 10.13 High Sierra
+
+| App | Last version | Status |
+|---|---|---|
+| [Claude (web)](../claude/README.en.md) | **In Firefox 115 ESR** | 📚 Per the vendor |
+| [Claude Code](../claude-code/README.en.md) | Untested | ❔ Untested |
+| [Claude Desktop (app)](../claude-desktop/README.en.md) | No: Electron 32 won't start | ❌ Doesn't work |
+| [ChatGPT and Gemini](../ia/README.en.md) | **Web only (Firefox 115 ESR)** | 📚 Per the vendor |
+| [Google Chrome](../navegadores/README.en.md) | **116.0.5845.187** | 📚 Per the vendor |
+| [Firefox](../navegadores/README.en.md) | **115 ESR (patched until 2027)** | 📚 Per the vendor |
+| [VS Code](../vscode/README.en.md) | **1.85** | 📚 Per the vendor |
+| [Spotify](../spotify/README.en.md) | **1.2.20.1218** | 📚 Per the vendor |
+| [GitHub Desktop](../github/README.en.md) | **3.3.13** | 📚 Per the vendor |
+| [Codex CLI (OpenAI)](../codex/README.en.md) | With Node 16, untested | ❔ Untested |
+| [Node.js](../node/README.en.md) | **16** | 📚 Per the vendor |
+| [Python and Homebrew](../python-homebrew/README.en.md) | Python with uv · no Homebrew | ❔ Untested |
+| [ffmpeg](../ffmpeg/README.en.md) | **With MacPorts** | 📚 Per the vendor |
+| [DisplayLink (USB monitors)](../displaylink/README.en.md) | **4.3.1** | 📚 Per the vendor |
+| [Xcode and Command Line Tools](../xcode/README.en.md) | **10.1** | 📚 Per the vendor |
+| [Electron (for your apps)](../electron/README.en.md) | **26** | 📚 Per the vendor |
+
+More on this system: [macOS 10.13 High Sierra](../high-sierra/README.en.md).
+
+## macOS 10.14 Mojave
+
+| App | Last version | Status |
+|---|---|---|
+| [Claude (web)](../claude/README.en.md) | **In Firefox 115 ESR** | 📚 Per the vendor |
+| [Claude Code](../claude-code/README.en.md) | Untested | ❔ Untested |
+| [Claude Desktop (app)](../claude-desktop/README.en.md) | No: Electron 32 won't start | ❌ Doesn't work |
+| [ChatGPT and Gemini](../ia/README.en.md) | **Web only (Firefox 115 ESR)** | 📚 Per the vendor |
+| [Google Chrome](../navegadores/README.en.md) | **116.0.5845.187** | 📚 Per the vendor |
+| [Firefox](../navegadores/README.en.md) | **115 ESR (patched until 2027)** | 📚 Per the vendor |
+| [VS Code](../vscode/README.en.md) | **1.85** | 📚 Per the vendor |
+| [Spotify](../spotify/README.en.md) | **1.2.20.1218** | 📚 Per the vendor |
+| [GitHub Desktop](../github/README.en.md) | **3.3.13** | 📚 Per the vendor |
+| [Codex CLI (OpenAI)](../codex/README.en.md) | With Node 16, untested | ❔ Untested |
+| [Node.js](../node/README.en.md) | **16** | 📚 Per the vendor |
+| [Python and Homebrew](../python-homebrew/README.en.md) | Python with uv · no Homebrew | ❔ Untested |
+| [ffmpeg](../ffmpeg/README.en.md) | **With MacPorts** | 📚 Per the vendor |
+| [DisplayLink (USB monitors)](../displaylink/README.en.md) | **5.2.6** | 📚 Per the vendor |
+| [Xcode and Command Line Tools](../xcode/README.en.md) | **11.3.1** | 📚 Per the vendor |
+| [Electron (for your apps)](../electron/README.en.md) | **26** | 📚 Per the vendor |
+
+More on this system: [macOS 10.14 Mojave](../mojave/README.en.md).
+
+## macOS 10.15 Catalina
+
+| App | Last version | Status |
+|---|---|---|
+| [Claude (web)](../claude/README.en.md) | **In current Firefox** | ✅ Tested |
+| [Claude Code](../../macos-catalina/claude-code/README.en.md) | **Current version, with bridge dylibs** | ✅ Tested |
+| [Claude Desktop (app)](../../macos-catalina/claude-desktop/README.en.md) | **Port to Electron 32.3.3** | ✅ Tested |
+| [ChatGPT and Gemini](../ia/README.en.md) | **Web only: the apps need macOS 14 and 15** | ✅ Tested |
+| [Google Chrome](../navegadores/README.en.md) | **128.0.6613.138** | ✅ Tested |
+| [Firefox](../navegadores/README.en.md) | **Current** | ✅ Tested |
+| [VS Code](../../macos-catalina/vscode/README.en.md) | **1.97.2 (Intel) · 1.94.2 (universal)** | ✅ Tested |
+| [Spotify](../../macos-catalina/spotify/README.en.md) | **1.2.37.701** | ✅ Tested |
+| [GitHub Desktop](../../macos-catalina/github/README.en.md) | **3.4.16** | ✅ Tested |
+| [Codex CLI (OpenAI)](../../macos-catalina/codex/README.en.md) | **Current version, as is** | ✅ Tested |
+| [Node.js](../node/README.en.md) | **20 official · 22 tested** | ✅ Tested |
+| [Python and Homebrew](../python-homebrew/README.en.md) | **uv + Python 3.12 · MacPorts** | ✅ Tested |
+| [ffmpeg](../../macos-catalina/ffmpeg/README.en.md) | **With MacPorts** | ✅ Tested |
+| [DisplayLink (USB monitors)](../../macos-catalina/displaylink/README.en.md) | **Manager 1.4.0** | ✅ Tested |
+| [Xcode and Command Line Tools](../xcode/README.en.md) | **12.4 (Command Line Tools tested)** | ✅ Tested |
+| [Electron (for your apps)](../electron/README.en.md) | **32 (32.3.3 tested)** | ✅ Tested |
+
+Every step-by-step Catalina guide: [macOS Catalina](../../macos-catalina/README.en.md).
+
+## macOS 11 Big Sur
+
+| App | Last version | Status |
+|---|---|---|
+| [Claude (web)](../claude/README.en.md) | **In Chrome or Firefox** | 📚 Per the vendor |
+| [Claude Code](../claude-code/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
+| [Claude Desktop (app)](../claude-desktop/README.en.md) | Untested | ❔ Untested |
+| [ChatGPT and Gemini](../ia/README.en.md) | **Web only** | 📚 Per the vendor |
+| [Google Chrome](../navegadores/README.en.md) | **138** | 📚 Per the vendor |
+| [Firefox](../navegadores/README.en.md) | **Current** | 📚 Per the vendor |
+| [VS Code](../vscode/README.en.md) | **1.106** | 📚 Per the vendor |
+| [Spotify](../spotify/README.en.md) | **1.2.66.447** | 📚 Per the vendor |
+| [GitHub Desktop](../github/README.en.md) | **3.5.2** | 📚 Per the vendor |
+| [Codex CLI (OpenAI)](../codex/README.en.md) | Should work | ❔ Untested |
+| [Node.js](../node/README.en.md) | **22** | 📚 Per the vendor |
+| [Python and Homebrew](../python-homebrew/README.en.md) | **uv · Homebrew tier 3** | 📚 Per the vendor |
+| [ffmpeg](../ffmpeg/README.en.md) | **With MacPorts** | 📚 Per the vendor |
+| [DisplayLink (USB monitors)](../displaylink/README.en.md) | **Manager 1.9.0** | 📚 Per the vendor |
+| [Xcode and Command Line Tools](../xcode/README.en.md) | **13.2.1** | 📚 Per the vendor |
+| [Electron (for your apps)](../electron/README.en.md) | **37** | 📚 Per the vendor |
+
+More on this system: [macOS 11 Big Sur](../big-sur/README.en.md).
+
+## macOS 12 Monterey
+
+| App | Last version | Status |
+|---|---|---|
+| [Claude (web)](../claude/README.en.md) | **In Chrome or Firefox** | 📚 Per the vendor |
+| [Claude Code](../claude-code/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
+| [Claude Desktop (app)](../claude-desktop/README.en.md) | Untested | ❔ Untested |
+| [ChatGPT and Gemini](../ia/README.en.md) | **Web only** | 📚 Per the vendor |
+| [Google Chrome](../navegadores/README.en.md) | **150** | 📚 Per the vendor |
+| [Firefox](../navegadores/README.en.md) | **Current** | 📚 Per the vendor |
+| [VS Code](../vscode/README.en.md) | **Current** | 📚 Per the vendor |
+| [Spotify](../spotify/README.en.md) | **1.2.98.301** | 📚 Per the vendor |
+| [GitHub Desktop](../github/README.en.md) | **3.6.7** | 📚 Per the vendor |
+| [Codex CLI (OpenAI)](../codex/README.en.md) | Should work | ❔ Untested |
+| [Node.js](../node/README.en.md) | **22** | 📚 Per the vendor |
+| [Python and Homebrew](../python-homebrew/README.en.md) | **uv · Homebrew tier 3** | 📚 Per the vendor |
+| [ffmpeg](../ffmpeg/README.en.md) | **With MacPorts** | 📚 Per the vendor |
+| [DisplayLink (USB monitors)](../displaylink/README.en.md) | **1.9.0 (12.0–12.2) · 1.11.0 (12.3 and later)** | 📚 Per the vendor |
+| [Xcode and Command Line Tools](../xcode/README.en.md) | **14.2** | 📚 Per the vendor |
+| [Electron (for your apps)](../electron/README.en.md) | **43** | 📚 Per the vendor |
+
+More on this system: [macOS 12 Monterey](../monterey/README.en.md).
+
+Want your AI assistant to install something from this list on your system? Use [the prompt to adapt the guides](../adaptar/README.en.md).
+
+## FAQ
+
+**What apps work on macOS Catalina?**
+Many more than the official sites say: on Catalina we tested Claude Code, Claude Desktop (ported to Electron 32), Codex CLI, Chrome 128, current Firefox, VS Code 1.97.2, Spotify 1.2.37.701, GitHub Desktop 3.4.16, Node 22, ffmpeg, Python 3.12 and DisplayLink Manager 1.4.0.
+
+**Which browser should I use on a Mac with High Sierra or Mojave?**
+Firefox 115 ESR, which still gets security patches until March 2027. Chrome stopped at version 116 on those systems.
+
+**What is the last Spotify version for my old Mac?**
+1.1.89.862 on El Capitan and Sierra, 1.2.20.1218 on High Sierra and Mojave, 1.2.37.701 on Catalina, 1.2.66.447 on Big Sur and 1.2.98.301 on Monterey.
+
+**Can I use Claude on an old Mac?**
+Yes. Claude on the web works in the browser of almost every macOS on this list, and on Catalina so do Claude Code and the desktop app, with this site's guides. On El Capitan and Sierra, Claude Code and the app don't work.
+
+**Why does an app say it needs macOS 13 when it used to work on my Mac?**
+Because almost every modern app runs on Chromium or Electron, and each new version drops the oldest macOS releases. The previous version still works: this page tells you the last one for your system.
+
+**Do I have to upgrade macOS to use these apps?**
+No. Everything on this page is about staying on the macOS you have. When an app has no reasonable fix on your system, we mark it ❌.
+
+## Where the data comes from
+
+Each row comes from that app's page on this site, which links the vendor's official notes (Apple, Google, Mozilla, Spotify, GitHub, Electron, Node.js, MacPorts, DisplayLink). Only what is marked ✅ is tested on a real Mac, on macOS 10.15.7 Catalina. If something doesn't match on your Mac, [open an issue on GitHub](https://github.com/BertoProjectt/legacy/issues).

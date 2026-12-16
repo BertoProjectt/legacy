@@ -556,6 +556,32 @@ mac-antiguo/xcode/README.en.md:
   a: Xcode 13.2.1 on Big Sur (needs 11.3) and Xcode 14.2 on Monterey (needs 12.5).
 - q: Do I need the full Xcode for Homebrew, MacPorts or Node?
   a: 'No. The Command Line Tools of the same version are enough: they bring clang, git, make and Swift and take far less space.'
+mac-antiguo/que-funciona/README.md:
+- q: ¿Qué apps funcionan en macOS Catalina?
+  a: 'Muchas más de las que dicen las webs oficiales: probamos en Catalina Claude Code, Claude Desktop (port a Electron 32), Codex CLI, Chrome 128, Firefox actual, VS Code 1.97.2, Spotify 1.2.37.701, GitHub Desktop 3.4.16, Node 22, ffmpeg, Python 3.12 y DisplayLink Manager 1.4.0.'
+- q: ¿Qué navegador uso en un Mac con High Sierra o Mojave?
+  a: Firefox 115 ESR, que sigue recibiendo parches de seguridad hasta marzo de 2027. Chrome se quedó en la versión 116 en esos sistemas.
+- q: ¿Cuál es la última versión de Spotify para mi Mac antiguo?
+  a: 1.1.89.862 en El Capitan y Sierra, 1.2.20.1218 en High Sierra y Mojave, 1.2.37.701 en Catalina, 1.2.66.447 en Big Sur y 1.2.98.301 en Monterey.
+- q: ¿Puedo usar Claude en un Mac antiguo?
+  a: Sí. La web de Claude funciona en el navegador de casi cualquier macOS de esta lista, y en Catalina también Claude Code y la app de escritorio, con las guías de esta web. En El Capitan y Sierra, Claude Code y la app no funcionan.
+- q: ¿Por qué una app dice que necesita macOS 13 si en mi Mac funcionaba?
+  a: 'Porque casi todas las apps modernas van sobre Chromium o Electron, y cada versión nueva deja de dar soporte a los macOS más antiguos. La versión anterior sigue funcionando: esta página te dice cuál es la última para tu sistema.'
+- q: ¿Tengo que actualizar macOS para usar estas apps?
+  a: No. Todo lo de esta página es para seguir con el macOS que tienes. Si una app no tiene arreglo razonable en tu sistema, lo marcamos con ❌.
+mac-antiguo/que-funciona/README.en.md:
+- q: What apps work on macOS Catalina?
+  a: 'Many more than the official sites say: on Catalina we tested Claude Code, Claude Desktop (ported to Electron 32), Codex CLI, Chrome 128, current Firefox, VS Code 1.97.2, Spotify 1.2.37.701, GitHub Desktop 3.4.16, Node 22, ffmpeg, Python 3.12 and DisplayLink Manager 1.4.0.'
+- q: Which browser should I use on a Mac with High Sierra or Mojave?
+  a: Firefox 115 ESR, which still gets security patches until March 2027. Chrome stopped at version 116 on those systems.
+- q: What is the last Spotify version for my old Mac?
+  a: 1.1.89.862 on El Capitan and Sierra, 1.2.20.1218 on High Sierra and Mojave, 1.2.37.701 on Catalina, 1.2.66.447 on Big Sur and 1.2.98.301 on Monterey.
+- q: Can I use Claude on an old Mac?
+  a: Yes. Claude on the web works in the browser of almost every macOS on this list, and on Catalina so do Claude Code and the desktop app, with this site's guides. On El Capitan and Sierra, Claude Code and the app don't work.
+- q: Why does an app say it needs macOS 13 when it used to work on my Mac?
+  a: 'Because almost every modern app runs on Chromium or Electron, and each new version drops the oldest macOS releases. The previous version still works: this page tells you the last one for your system.'
+- q: Do I have to upgrade macOS to use these apps?
+  a: No. Everything on this page is about staying on the macOS you have. When an app has no reasonable fix on your system, we mark it ❌.
 macos-catalina/claude-code/README.md:
 - q: ¿Funciona Claude Code en macOS Catalina?
   a: Sí. La versión oficial pide macOS 13, pero en macOS 10.15.7 Catalina el binario nativo oficial (probado con la 2.1.337, diciembre de 2026) funciona enlazado a tres dylibs puente que actualizar-claude-code.sh compila en tu propio Mac, y responde con Claude Opus 5.5. Sin actualizar macOS y sin tocar SIP.

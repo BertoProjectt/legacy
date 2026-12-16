@@ -43,6 +43,8 @@ uname -m                  # x86_64 = Intel, arm64 = Apple Silicon
 
 **¿Tu sistema no es Catalina?** Usa [el prompt para que Claude Code adapte las guías a tu sistema](adaptar).
 
+**Atajo:** [Qué funciona en tu Mac: elige tu macOS y mira solo lo tuyo](que-funciona/).
+
 Por sistema: [Sierra y El Capitan](sierra) · [High Sierra](high-sierra) · [Mojave](mojave) · [Big Sur](big-sur) · [Monterey](monterey) · [Catalina](../macos-catalina).
 
 Detalle y fuentes: [ChatGPT, Gemini y Claude](ia) · [Claude: web, app y Code, qué elegir](claude) · [navegadores (Chrome y Firefox)](navegadores) · [VS Code](vscode) · [Claude Code](claude-code) · [Claude Desktop](claude-desktop) · [Python y Homebrew](python-homebrew) · [Spotify](spotify) · [GitHub Desktop y gh](github) · [Node.js](node) · [Codex CLI](codex) · [ffmpeg sin Homebrew](ffmpeg) · [DisplayLink](displaylink) · [Electron](electron) · [Xcode](xcode).

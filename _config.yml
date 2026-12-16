@@ -442,6 +442,20 @@ defaults:
       locale: es_ES
       description: "El último Xcode y Command Line Tools de cada macOS antiguo, según Apple: 10.1 High Sierra, 11.3.1 Mojave, 12.4 Catalina (probado), 13.2.1 Big Sur y 14.2."
   - scope:
+      path: "mac-antiguo/que-funciona/README.en.md"
+    values:
+      title: "What runs on my old Mac? Last app versions for each macOS"
+      lang: en
+      locale: en_US
+      description: "Pick your macOS (El Capitan to Monterey) and see the last Chrome, Firefox, Spotify, VS Code, Node, Xcode, Claude and more that still run. Catalina tested."
+  - scope:
+      path: "mac-antiguo/que-funciona/README.md"
+    values:
+      title: "Qué funciona en mi Mac antiguo: última versión de cada app"
+      lang: es
+      locale: es_ES
+      description: "Elige tu macOS (de El Capitan a Monterey) y mira la última Chrome, Firefox, Spotify, VS Code, Node, Xcode, Claude y más que funciona. Catalina probado."
+  - scope:
       path: "mac-antiguo/node/README.en.md"
     values:
       title: "Last Node.js for old Macs: Catalina, Mojave, Big Sur"

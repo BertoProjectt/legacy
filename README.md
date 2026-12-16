@@ -75,6 +75,7 @@ find the latest version that works, check its signature, block updates and docum
 | An old **Android phone as a desk panel** (CPU, RAM, music, Claude Code sessions) | **PhoneBox 0.10.20** (.NET 10) with a bridge dylib for `kern.memorystatus_level` | [phonebox](macos-catalina/phonebox/README.en.md) |
 | Control the Mac **from my phone** | Claude Remote Control (not "Devices": no Secure Enclave) | [control-desde-movil](macos-catalina/control-desde-movil/README.en.md) |
 | Keep working with the **lid closed** (laptop in a backpack) while Claude works | Claude Code hooks turn `pmset disablesleep` on and off, with heat, battery and 10-hour safeguards | [tapa-cerrada](macos-catalina/tapa-cerrada/README.en.md) |
+| **What runs on my Mac?** Pick your macOS | One list per system (10.11 to 12) with the last version of every app, marked tested, per vendor or untested | [que-funciona](mac-antiguo/que-funciona/README.en.md) |
 | Another macOS version (El Capitan, Sierra, High Sierra, Mojave, Big Sur, Monterey) | Last version of Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop for each one, with sources | [mac-antiguo](mac-antiguo/README.en.md) |
 | **GitHub Desktop** on any old macOS | Last official build for each system (3.1.7 to 3.6.7), signed by GitHub | [mac-antiguo/github](mac-antiguo/github/README.en.md) |
 | **DisplayLink** (USB monitors and docks) on any old macOS | The official driver for each system, from 10.6 to 26, with the SHA-256 of each installer (Manager 1.4.0 tested on Catalina) | [mac-antiguo/displaylink](mac-antiguo/displaylink/README.en.md) |
@@ -110,7 +111,7 @@ If you searched for one of these, you're in the right place:
 ## Repository layout
 
 ```
-mac-antiguo/               # what runs on each old macOS (10.11 to 12): ia/ claude/ claude-code/ claude-desktop/ navegadores/ vscode/ spotify/ github/ python-homebrew/ sierra/ node/ codex/ ffmpeg/ displaylink/ electron/ xcode/
+mac-antiguo/               # what runs on each old macOS (10.11 to 12): ia/ claude/ claude-code/ claude-desktop/ navegadores/ vscode/ spotify/ github/ python-homebrew/ sierra/ node/ codex/ ffmpeg/ displaylink/ electron/ xcode/ que-funciona/
 macos-catalina/            # one folder per app, README.md (ES) + README.en.md (EN) + scripts
   claude-code/  claude-desktop/  vscode/  github/  spotify/  ffmpeg/  codex/  subtitulos-vosk/
   uv-python-graphify/  control-desde-movil/  tapa-cerrada/  skills-claude-code/  displaylink/
