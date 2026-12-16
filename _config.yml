@@ -290,7 +290,7 @@ defaults:
   - scope:
       path: "mac-antiguo/claude-code/README.en.md"
     values:
-      title: "Claude Code on an old Mac: runs on Catalina with Opus 5.5"
+      title: "Claude Code on an old Mac: how to run it on Catalina, Big Sur, Monterey"
       lang: en
       locale: en_US
       description: "Claude Code needs macOS 13. How to run it on Catalina (tested, with Opus 5.5), Big Sur and Monterey, and why Mojave is harder. No macOS upgrade."
@@ -304,7 +304,7 @@ defaults:
   - scope:
       path: "mac-antiguo/claude-desktop/README.en.md"
     values:
-      title: "Claude Desktop on an old Mac: needs macOS 13, runs on Catalina"
+      title: "Claude Desktop on an old Mac: how to run it on Catalina (tested)"
       lang: en
       locale: en_US
       description: "Claude Desktop needs macOS 13 (Ventura). Run the official app on Catalina rebuilt on Electron 32, what to expect on Big Sur and Monterey, and Mojave options."
@@ -318,17 +318,17 @@ defaults:
   - scope:
       path: "mac-antiguo/navegadores/README.en.md"
     values:
-      title: "Chrome for Catalina: last version is 128 (Mojave 116, Big Sur 138)"
+      title: "Chrome for Catalina and Mojave in 2026: what still works and what to do"
       lang: en
       locale: en_US
-      description: "Last Chrome for Catalina (128), Mojave and High Sierra (116), Big Sur (138) and Monterey (150), plus which Firefox still gets security patches."
+      description: "Chrome stops at 128 on Catalina, 116 on Mojave and High Sierra, 138 on Big Sur and 150 on Monterey. How to check yours, why to skip unofficial downloads and which browser still gets patches."
   - scope:
       path: "mac-antiguo/navegadores/README.md"
     values:
-      title: "Chrome para Catalina: la última es la 128 (Mojave 116, Big Sur 138)"
+      title: "Chrome para Catalina y Mojave en 2026: qué funciona y qué hacer"
       lang: es
       locale: es_ES
-      description: "Última Chrome para Catalina (128), Mojave y High Sierra (116), Big Sur (138) y Monterey (150), y qué Firefox sigue recibiendo parches de seguridad."
+      description: "Chrome se queda en la 128 en Catalina, la 116 en Mojave y High Sierra, la 138 en Big Sur y la 150 en Monterey. Cómo ver la tuya, por qué no bajarlo de webs no oficiales y qué navegador sigue con parches."
   - scope:
       path: "mac-antiguo/ia/README.en.md"
     values:

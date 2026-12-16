@@ -1,4 +1,4 @@
-# Browser for an old Mac: last Chrome and Firefox version for each macOS
+# Chrome for Catalina, Mojave and other old Macs: last version for each macOS
 
 🇪🇸 [Versión en español](README.md)
 
