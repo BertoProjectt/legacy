@@ -1134,3 +1134,21 @@ macos-catalina/obsidian-actual/README.en.md:
   a: No. Notes are Markdown files in your vault folder, and the adapted app reads and writes them just like the official one. As always, back up your vault before switching versions.
 - q: Is it safe?
   a: It uses the official Obsidian, with its signature checked before it is changed. It loses Obsidian's signature because it is re-signed on your Mac, but SIP, Gatekeeper and the system are not touched.
+macos-catalina/signal-actual/README.md:
+- q: ¿Se puede usar Signal en macOS Catalina?
+  a: 'Sí. El Signal Desktop oficial pide macOS 13, pero los scripts de esta carpeta lo adaptan en tu Mac con dylibs puente y un parche de una línea. Lo probamos en un MacBook Pro de 2013 con macOS 10.15.7: abre su base de datos cifrada, conecta con Signal y muestra el QR para vincular el móvil.'
+- q: ¿Sigue siendo seguro el cifrado de Signal?
+  a: 'El cifrado es el mismo: el script no toca el código de Signal que cifra los mensajes (libsignal), solo el enlazado de los binarios y una línea que muestra la ventana. Lo que pierde es la firma de Signal, porque la app se vuelve a firmar en tu Mac.'
+- q: ¿Por qué no usar una versión antigua de Signal que sí funcionaba en Catalina?
+  a: 'Porque Signal Desktop caduca: cada versión deja de funcionar unos 90 días después de publicarse y obliga a actualizar. Con estos scripts siempre tienes la última versión.'
+- q: ¿Cómo se actualiza?
+  a: Vuelve a ejecutar build.sh e install.sh. Tus mensajes se quedan en ~/Library/Application Support/Signal y no se pierden.
+macos-catalina/signal-actual/README.en.md:
+- q: Can I use Signal on macOS Catalina?
+  a: 'Yes. The official Signal Desktop needs macOS 13, but the scripts in this folder adapt it on your Mac with bridge dylibs and a one-line patch. We tested it on a 2013 MacBook Pro with macOS 10.15.7: it opens its encrypted database, connects to Signal and shows the QR code to link your phone.'
+- q: Is Signal's encryption still safe?
+  a: 'The encryption is the same: the script doesn''t touch the Signal code that encrypts messages (libsignal), only how the binaries are linked and one line that shows the window. What it loses is Signal''s signature, because the app is re-signed on your Mac.'
+- q: Why not use an old Signal that worked on Catalina?
+  a: 'Because Signal Desktop expires: each version stops working about 90 days after release and forces an update. With these scripts you always get the latest version.'
+- q: How do I update?
+  a: Run build.sh and install.sh again. Your messages stay in ~/Library/Application Support/Signal and aren't lost.

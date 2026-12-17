@@ -120,3 +120,8 @@
   en: Obsidian on Catalina
   es_txt: Obsidian 1.15 (pide macOS 12) adaptado con dylibs puente, probado.
   en_txt: Obsidian 1.15 (needs macOS 12) adapted with bridge dylibs, tested.
+- dir: macos-catalina/signal-actual
+  es: Signal en Catalina
+  en: Signal on Catalina
+  es_txt: Signal Desktop 8.38 (pide macOS 13) adaptado con dylibs puente, probado.
+  en_txt: Signal Desktop 8.38 (needs macOS 13) adapted with bridge dylibs, tested.

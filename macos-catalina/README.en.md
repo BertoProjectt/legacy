@@ -19,6 +19,7 @@ Guides tested on a **late-2013 MacBook Pro** (MacBookPro11,1: dual-core Intel Co
 | **Current Google Chrome** (159, needs macOS 13) | ✅ | Official Chrome 159 adapted on your Mac with bridge dylibs and a fixed sandbox; YouTube works, no GPU | [chrome-actual](chrome-actual/README.en.md) |
 | **Current Discord** (0.0.421, needs macOS 13) | ✅ | Official Discord adapted on your Mac with bridge dylibs; a launcher adapts the voice modules it downloads | [discord-actual](discord-actual/README.en.md) |
 | **Current Obsidian** (1.15, needs macOS 12) | ✅ | Official Obsidian adapted on your Mac with bridge dylibs; opens vaults and saves notes | [obsidian-actual](obsidian-actual/README.en.md) |
+| **Current Signal** (8.38, needs macOS 13) | ✅ | Official Signal adapted on your Mac with bridge dylibs and a one-line patch; shows the QR code to link | [signal-actual](signal-actual/README.en.md) |
 | **GitHub** (`gh` CLI and GitHub Desktop) | ✅ | `gh` 2.107.0 with a bridge + GitHub Desktop 3.4.16 | [github](github/README.en.md) |
 | **WhatsApp** | ✅ | Official WhatsApp Web in an app built on Electron 32.3.3 (the official app needs macOS 11) | [whatsapp](whatsapp/README.en.md) |
 | **Spotify** | ✅ | 1.2.37.701 + new icon | [spotify](spotify/README.en.md) |

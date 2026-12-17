@@ -512,6 +512,20 @@ defaults:
       locale: es_ES
       description: "La app de WhatsApp para Mac pide macOS 11. En Catalina 10.15, WhatsApp Web oficial como app propia con Electron 32.3.3: un script, notificaciones, probado."
   - scope:
+      path: "macos-catalina/signal-actual/README.en.md"
+    values:
+      title: "Signal Desktop on macOS Catalina 10.15: current version 8.38 (tested)"
+      lang: en
+      locale: en_US
+      description: "Signal Desktop needs macOS 13 and old versions expire. Two scripts adapt the official current Signal on your Catalina Mac with bridge dylibs. Tested on 10.15.7."
+  - scope:
+      path: "macos-catalina/signal-actual/README.md"
+    values:
+      title: "Signal Desktop en macOS Catalina 10.15: la versión actual 8.38 (probado)"
+      lang: es
+      locale: es_ES
+      description: "Signal Desktop pide macOS 13 y las versiones viejas caducan. Dos scripts adaptan el Signal oficial actual en tu Mac con Catalina con dylibs puente. Probado en 10.15.7."
+  - scope:
       path: "macos-catalina/obsidian-actual/README.en.md"
     values:
       title: "Obsidian on macOS Catalina 10.15: current version 1.15 (tested)"

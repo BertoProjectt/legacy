@@ -19,6 +19,7 @@ Guías probadas en un **MacBook Pro de finales de 2013** (MacBookPro11,1: Intel 
 | **Google Chrome actual** (159, pide macOS 13) | ✅ | Chrome 159 oficial adaptado en tu Mac con dylibs puente y sandbox corregido; YouTube va, sin GPU | [chrome-actual](chrome-actual) |
 | **Discord actual** (0.0.421, pide macOS 13) | ✅ | Discord oficial adaptado en tu Mac con dylibs puente; un lanzador adapta los módulos de voz que descarga | [discord-actual](discord-actual) |
 | **Obsidian actual** (1.15, pide macOS 12) | ✅ | Obsidian oficial adaptado en tu Mac con dylibs puente; abre bóvedas y guarda notas | [obsidian-actual](obsidian-actual) |
+| **Signal actual** (8.38, pide macOS 13) | ✅ | Signal oficial adaptado en tu Mac con dylibs puente y un parche de una línea; muestra el QR para vincular | [signal-actual](signal-actual) |
 | **GitHub** (CLI `gh` y GitHub Desktop) | ✅ | `gh` 2.107.0 con puente + GitHub Desktop 3.4.16 | [github](github) |
 | **WhatsApp** | ✅ | WhatsApp Web oficial en una app con Electron 32.3.3 (la oficial pide macOS 11) | [whatsapp](whatsapp) |
 | **Spotify** | ✅ | 1.2.37.701 + icono nuevo | [spotify](spotify) |
