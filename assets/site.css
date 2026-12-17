@@ -109,6 +109,7 @@ code, pre, kbd { font-family: var(--mono); }
 /* Apps: two groups, real rows */
 .apps { display: grid; grid-template-columns: 1.6fr 1fr; gap: 28px; align-items: start; }
 .group { background: var(--surface); border-radius: var(--radius-lg); padding: 8px; box-shadow: 0 1px 0 var(--line); }
+.group--wide { grid-column: 1 / -1; }
 .group__title { font-size: 15px; font-weight: 600; color: var(--muted); margin: 14px 18px 6px; }
 .app { display: grid; grid-template-columns: 34px 1fr; gap: 14px; align-items: center; padding: 14px 18px; border-radius: var(--radius); color: var(--ink); text-decoration: none; transition: background-color .25s var(--ease); }
 .app:hover { background: color-mix(in srgb, var(--accent) 7%, transparent); }
