@@ -35,7 +35,7 @@ less build.sh app/main.js     # léelos antes de ejecutarlos
 `build.sh` hace esto:
 
 1. Descarga `electron-v32.3.3-darwin-x64.zip` del GitHub de Electron y comprueba su SHA-256 con el `SHASUMS256.txt` oficial (`0499216f…f465a6`).
-2. Hace una copia llamada `WhatsApp.app`, le pone `app/main.js`, el nombre, el permiso de micrófono y cámara, y el icono de WhatsApp Web (se descarga al construir; no está en el repo).
+2. Hace una copia llamada `WhatsApp.app`, le pone `app/main.js`, el nombre, el permiso de micrófono y cámara, y un icono a 1024 px dibujado para esta app (`app/icono.svg`).
 3. La firma en tu Mac (con la identidad local del port de Claude si la tienes; si no, firma *ad hoc*).
 4. La copia a `/Applications/WhatsApp.app`. Si ya hubiera otra `WhatsApp.app` que no sea esta, no la toca y se para.
 

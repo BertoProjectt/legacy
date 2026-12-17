@@ -37,21 +37,15 @@ pb "Set :NSMicrophoneUsageDescription WhatsApp usa el micrófono para las notas 
 pb "Set :NSCameraUsageDescription WhatsApp usa la cámara para las videollamadas."
 pb "Delete :ElectronAsarIntegrity"
 
-# 3. Icono: el de WhatsApp Web (se descarga al construir; no lo guardamos en el repo)
-ICON_PNG="$W/dist/icono.png"
-for u in https://static.whatsapp.net/rsrc.php/v4/yz/r/ujTY9i_Jhs1.png https://web.whatsapp.com/img/favicon/1x/favicon.png; do
-  if curl -fsL -o "$ICON_PNG" "$u" && sips -g pixelWidth "$ICON_PNG" >/dev/null 2>&1; then break; fi
-  rm -f "$ICON_PNG"
+# 3. Icono propio a 1024 px (app/icono.svg, dibujado para este proyecto; app/icono.png es su render)
+IS="$W/dist/icono.iconset"; rm -rf "$IS"; mkdir -p "$IS"
+for s in 16 32 128 256 512; do
+  sips -z $s $s app/icono.png --out "$IS/icon_${s}x${s}.png" >/dev/null
+  sips -z $((s*2)) $((s*2)) app/icono.png --out "$IS/icon_${s}x${s}@2x.png" >/dev/null
 done
-if [ -f "$ICON_PNG" ]; then
-  IS="$W/dist/icono.iconset"; rm -rf "$IS"; mkdir "$IS"
-  for s in 16 32 128 256 512; do
-    sips -z $s $s "$ICON_PNG" --out "$IS/icon_${s}x${s}.png" >/dev/null
-    sips -z $((s*2)) $((s*2)) "$ICON_PNG" --out "$IS/icon_${s}x${s}@2x.png" >/dev/null
-  done
-  iconutil -c icns "$IS" -o "$OUT/Contents/Resources/electron.icns" && echo "Icono puesto"
-  rm -rf "$IS"
-fi
+iconutil -c icns "$IS" -o "$OUT/Contents/Resources/electron.icns" && echo "Icono puesto"
+rm -rf "$IS"
+touch "$OUT"
 
 # 4. Firma local (la misma identidad que el port de Claude si existe; si no, ad hoc)
 SIGN_ID=$(security find-identity -p codesigning 2>/dev/null | awk '/"Claude Port Local Signing"/{print $2; exit}')
