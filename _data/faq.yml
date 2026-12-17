@@ -1054,3 +1054,25 @@ macos-catalina/whatsapp/README.en.md:
   a: Yes. The app asks for notification permission the first time and shows the unread count on its Dock icon.
 - q: Can I send voice notes?
   a: Yes, the app can use the microphone; macOS asks for permission the first time.
+macos-catalina/vscode-actual/README.md:
+- q: ¿Se puede usar el VS Code más reciente en macOS Catalina?
+  a: 'Sí. El VS Code 1.151 oficial pide macOS 12, pero los scripts de esta carpeta lo adaptan en tu Mac: le bajan la versión mínima, le añaden las funciones de macOS 11–14 que le faltan con dylibs puente y lo firman en local. Lo probamos en un MacBook Pro de 2013 con macOS 10.15.7.'
+- q: ¿Funciona la extensión Claude Code 2.x en Catalina?
+  a: Sí, en «VS Code Actual». Su binario nativo pide macOS 13, así que install.sh configura claudeCode.claudeProcessWrapper para que se reenlace con las dylibs puente al arrancar. Probado con la 2.1.350.
+- q: ¿Es seguro? ¿Me bajo un VS Code modificado de internet?
+  a: No se descarga nada modificado. El script baja el zip oficial de Microsoft, comprueba su firma y hace los cambios en tu Mac. Pierde la firma de Microsoft porque se vuelve a firmar en local, pero no se toca SIP, Gatekeeper ni nada del sistema.
+- q: ¿Borra o cambia mi VS Code de siempre?
+  a: No. Se instala aparte, como «VS Code Actual», con su propia carpeta de ajustes y extensiones (~/.vscode-actual).
+- q: ¿Cómo lo actualizo?
+  a: Vuelve a ejecutar bash build.sh y bash install.sh. La actualización automática está desactivada porque la versión nueva llegaría sin parchear y no abriría.
+macos-catalina/vscode-actual/README.en.md:
+- q: Can I use the latest VS Code on macOS Catalina?
+  a: 'Yes. The official VS Code 1.151 needs macOS 12, but the scripts in this folder adapt it on your Mac: they lower its minimum version, add the macOS 11–14 functions it is missing with bridge dylibs and sign it locally. We tested it on a 2013 MacBook Pro running macOS 10.15.7.'
+- q: Does the Claude Code 2.x extension work on Catalina?
+  a: Yes, in "VS Code Actual". Its native binary needs macOS 13, so install.sh sets claudeCode.claudeProcessWrapper so it is relinked against the bridge dylibs when it starts. Tested with 2.1.350.
+- q: Is it safe? Am I downloading a modified VS Code from the internet?
+  a: Nothing modified is downloaded. The script fetches Microsoft's official zip, checks its signature and makes the changes on your Mac. It loses Microsoft's signature because it is re-signed locally, but SIP, Gatekeeper and the system are not touched.
+- q: Does it remove or change my usual VS Code?
+  a: No. It installs separately as "VS Code Actual", with its own settings and extensions folder (~/.vscode-actual).
+- q: How do I update it?
+  a: Run bash build.sh and bash install.sh again. Auto-update is off because the new version would arrive unpatched and would not open.

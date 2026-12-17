@@ -100,3 +100,8 @@
   en: WhatsApp on Catalina
   es_txt: La app oficial pide macOS 11; WhatsApp Web en una app propia, probado.
   en_txt: The official app needs macOS 11; WhatsApp Web in its own app, tested.
+- dir: macos-catalina/vscode-actual
+  es: VS Code actual en Catalina
+  en: Current VS Code on Catalina
+  es_txt: El VS Code 1.151 (pide macOS 12) adaptado con dylibs puente, probado.
+  en_txt: VS Code 1.151 (needs macOS 12) adapted with bridge dylibs, tested.

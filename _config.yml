@@ -512,6 +512,20 @@ defaults:
       locale: es_ES
       description: "La app de WhatsApp para Mac pide macOS 11. En Catalina 10.15, WhatsApp Web oficial como app propia con Electron 32.3.3: un script, notificaciones, probado."
   - scope:
+      path: "macos-catalina/vscode-actual/README.en.md"
+    values:
+      title: "Latest VS Code on macOS Catalina 10.15 (1.151, tested)"
+      lang: en
+      locale: en_US
+      description: "VS Code 1.151 needs macOS 12. Two scripts adapt Microsoft's official build on your Catalina Mac with bridge dylibs, plus the native Claude Code 2.x extension. Tested."
+  - scope:
+      path: "macos-catalina/vscode-actual/README.md"
+    values:
+      title: "El VS Code más reciente en macOS Catalina 10.15 (1.151, probado)"
+      lang: es
+      locale: es_ES
+      description: "VS Code 1.151 pide macOS 12. Dos scripts adaptan el VS Code oficial de Microsoft en tu Mac con Catalina con dylibs puente, con la extensión Claude Code 2.x nativa. Probado."
+  - scope:
       path: "mac-antiguo/office/README.en.md"
     values:
       title: "Microsoft Office for old Macs: last Word & Excel for Catalina, Mojave"
