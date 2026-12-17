@@ -1116,3 +1116,21 @@ macos-catalina/discord-actual/README.en.md:
   a: The script downloads Discord's official package, checks that Discord, Inc. signed it and adapts it on your Mac. It loses Discord's signature and doesn't update itself, but SIP, Gatekeeper and the system are not touched.
 - q: Why doesn't it update itself?
   a: Because the new version would arrive unadapted and wouldn't open on Catalina. To update, run build.sh and install.sh again. Discord's internal modules do update, and the launcher adapts them at startup.
+macos-catalina/obsidian-actual/README.md:
+- q: ¿Se puede usar el Obsidian actual en macOS Catalina?
+  a: 'Sí. El Obsidian 1.15 oficial pide macOS 12, pero los scripts de esta carpeta lo adaptan en tu Mac con dylibs puente. Lo probamos en un MacBook Pro de 2013 con macOS 10.15.7: abre bóvedas, edita y guarda notas.'
+- q: ¿Se actualizará solo y dejará de abrir?
+  a: 'No. Obsidian solo actualiza su JavaScript, que va aparte de la app adaptada. Cuando salga un Electron nuevo, Obsidian te pedirá reinstalar: entonces vuelve a ejecutar build.sh e install.sh.'
+- q: ¿Mis notas corren algún riesgo?
+  a: No. Las notas son archivos Markdown en la carpeta de tu bóveda y la app adaptada las lee y escribe igual que la oficial. Como siempre, haz copia de seguridad de la bóveda antes de cambiar de versión.
+- q: ¿Es seguro?
+  a: Se usa el Obsidian oficial, con la firma comprobada antes de tocarlo. Pierde la firma de Obsidian porque se vuelve a firmar en tu Mac, pero no se toca SIP, Gatekeeper ni nada del sistema.
+macos-catalina/obsidian-actual/README.en.md:
+- q: Can I use current Obsidian on macOS Catalina?
+  a: 'Yes. The official Obsidian 1.15 needs macOS 12, but the scripts in this folder adapt it on your Mac with bridge dylibs. We tested it on a 2013 MacBook Pro with macOS 10.15.7: it opens vaults, edits and saves notes.'
+- q: Will it update itself and stop opening?
+  a: 'No. Obsidian only updates its JavaScript, which lives apart from the adapted app. When a new Electron comes out, Obsidian will ask you to reinstall: then run build.sh and install.sh again.'
+- q: Are my notes at any risk?
+  a: No. Notes are Markdown files in your vault folder, and the adapted app reads and writes them just like the official one. As always, back up your vault before switching versions.
+- q: Is it safe?
+  a: It uses the official Obsidian, with its signature checked before it is changed. It loses Obsidian's signature because it is re-signed on your Mac, but SIP, Gatekeeper and the system are not touched.
