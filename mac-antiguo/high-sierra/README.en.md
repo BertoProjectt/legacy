@@ -1,0 +1,88 @@
+# Apps for macOS 10.13 High Sierra: which version works in 2026
+
+🇪🇸 [Versión en español](README.md)
+
+> **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 10.13 High Sierra**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on High Sierra is labelled.
+
+**All 17 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1013-high-sierra).
+
+| Fact sheet | |
+|---|---|
+| Status | 📚 Reference · tested only on Catalina, not on High Sierra |
+| System | macOS 10.13 High Sierra |
+| Reviewed | December 2026 |
+
+## The High Sierra table
+
+| App | Last version on macOS 10.13 High Sierra |
+|---|---|
+| **Claude Code** (official needs macOS 13) | ❔ Untested and hard: 2.1.112 needs Node 18, whose official binaries need 10.15 ([see](../claude-code/README.en.md)) |
+| **Claude Desktop** (official needs macOS 13) | ❌ No port: Electron 32 needs 10.15. Use claude.ai in Firefox 115 ESR ([see](../claude-desktop/README.en.md)) |
+| **Google Chrome** | 116.0.5845.187 ([see](../navegadores/README.en.md)) |
+| **Firefox** | 115 ESR (patches until March 2027) |
+| **VS Code** | 1.85 ([see](../vscode/README.en.md)) |
+| **Spotify** | **1.2.20.1218** ([see](../spotify/README.en.md)) |
+| **GitHub Desktop** | **3.3.13** ([see](../github/README.en.md)) |
+| **GitHub CLI (`gh`)** | ❔ Untested (Go 1.21 and later officially need 10.15) |
+| **[Codex CLI](../codex/README.en.md)** (OpenAI) | ❔ Untested, should work with Node 16 |
+| **[LibreOffice](../libreoffice/README.en.md)** | **7.4.7** (7.5 needs 10.14) |
+| **[Microsoft Office](../office/README.en.md)** (Word, Excel, PowerPoint) | **16.43** (16.44 needs 10.14) |
+| **[Discord](../discord/README.en.md)** | **0.0.297** (0.0.298 needs 10.15) |
+| **[Zoom](../zoom/README.en.md)** | 6.7.6, can no longer join meetings (use the web client) |
+| **[Telegram](../telegram/README.en.md)** | Current (needs 10.13) |
+| **[Electron](../electron/README.en.md)** (for your own apps) | 26 (Electron 27 and later need 10.15) |
+| **[Node.js](../node/README.en.md)** (official binaries) | 16 |
+| **[DisplayLink](../displaylink/README.en.md)** (USB monitors) | **4.3.1** |
+| **[Xcode](../xcode/README.en.md)** (and Command Line Tools) | **10.1 (needs 10.13.6)** |
+
+For these apps High Sierra and Mojave are in the same place: Chrome, VS Code and Electron dropped both at once, and Firefox 115 ESR is the browser that still gets patches.
+
+## Claude on High Sierra
+
+- **In the browser:** [claude.ai](https://claude.ai) works in Firefox 115 ESR.
+- **Claude Code and Claude Desktop:** the official ones need macOS 13. What's tested is Catalina; for High Sierra, install the first Claude Code that starts and paste [the prompt that adapts the guides to your system](../adaptar/README.en.md).
+
+## Spotify on High Sierra
+
+The installer on Spotify's site always ships the current version, which needs macOS 13, so on High Sierra it says *"Unsupported Platform"* or won't open. The last version for macOS 10.13 High Sierra is **Spotify 1.2.20.1218**: the [Spotify table for every macOS](../spotify/README.en.md) explains how to get Spotify's original file and check its signature. When it's installed, block updates or Spotify will update itself to a version that won't open.
+
+## GitHub Desktop on High Sierra
+
+The download on GitHub's site (4.x) needs macOS 13. The last one for High Sierra is **GitHub Desktop 3.3.13**, GitHub's original build, signed and notarized: the link (`.../releases/3.3.13-1b0804db/GitHubDesktop-x64.zip`) and the signature check are in [GitHub Desktop and gh for every macOS](../github/README.en.md).
+
+## Check what any app needs
+
+```bash
+sw_vers -productVersion
+/usr/libexec/PlistBuddy -c 'Print LSMinimumSystemVersion' "/Applications/App.app/Contents/Info.plist"
+```
+
+If `LSMinimumSystemVersion` is higher than 10.13, look for an older version of the app (and block its updates). The full method is in [the all-versions table](../README.en.md).
+
+## FAQ
+
+**Which browser should I use on High Sierra?**
+Firefox 115 ESR, which gets security patches until March 2027. Chrome stopped at 116.0.5845.187.
+
+**What is the last VS Code for High Sierra?**
+1.85.
+
+**What is the last Spotify for High Sierra?**
+Spotify 1.2.20.1218. The current version needs macOS 13; the [Spotify table](../spotify/README.en.md) explains how to install the right one.
+
+**What is the last GitHub Desktop for High Sierra?**
+GitHub Desktop 3.3.13. It is still on GitHub's download server, signed and notarized ([link and steps](../github/README.en.md)).
+
+**Does Claude Code work on High Sierra?**
+We haven't tested it. The problem starts with Node.js: 2.1.112 needs Node 18, whose official binaries need 10.15.
+
+**Do I have to upgrade macOS?**
+No. This site never recommends it: the apps are adapted to the system you have.
+
+**What is the last Xcode for macOS 10.13 High Sierra?**
+Xcode 10.1, which needs macOS 10.13.6. Xcode 10.2 already needs 10.14.3. For building with Homebrew or MacPorts, its Command Line Tools are enough. See [Xcode](../xcode/README.en.md).
+
+**Which DisplayLink driver works on macOS 10.13 High Sierra?**
+DisplayLink 4.3.1, the last one whose installer accepts 10.13. See [DisplayLink](../displaylink/README.en.md).
+
+[← All macOS versions](../README.en.md)

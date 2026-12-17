@@ -1,0 +1,19 @@
+{%- comment -%} Caja final «¿Te ha servido?»: dar estrella en GitHub y donar en Ko-fi. Se mide en track.js con data-cta (estrella, cafe-caja). {%- endcomment -%}
+<aside class="star" aria-labelledby="star-t">
+  <svg class="star__mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg>
+  <div class="star__txt">
+    {%- if include.es %}
+    <h2 id="star-t">¿Te ha servido?</h2>
+    <p>Dale una estrella en GitHub: es gratis y ayuda a que lo encuentre el siguiente que tenga un Mac antiguo.</p>
+    <p>Pruebo cada app en Macs antiguos de verdad y escribo las guías gratis. Si alguna te ha ahorrado horas, puedes apoyar el proyecto con lo que quieras.</p>
+    {%- else %}
+    <h2 id="star-t">Did this help?</h2>
+    <p>Give it a star on GitHub: it's free and helps the next person with an old Mac find it.</p>
+    <p>I test every app on real old Macs and write the guides for free. If one saved you hours, you can support the project with whatever you like.</p>
+    {%- endif %}
+  </div>
+  <div class="star__cta">
+    <a class="btn btn--primary" data-cta="estrella" href="https://github.com/BertoProjectt/legacy">{% if include.es %}Dar estrella{% else %}Star on GitHub{% endif %}<span class="btn__ico"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></svg></span></a>
+    <a class="btn btn--donar" data-cta="cafe-caja" data-donar href="https://ko-fi.com/bertoproject">{% if include.es %}Donar{% else %}Donate{% endif %}<span class="btn__ico"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 20.3l-1.2-1.1C6.4 15.2 3.5 12.6 3.5 9.4 3.5 6.8 5.5 4.8 8.1 4.8c1.5 0 2.9.7 3.9 1.8 1-1.1 2.4-1.8 3.9-1.8 2.6 0 4.6 2 4.6 4.6 0 3.2-2.9 5.8-7.3 9.8z"/></svg></span></a>
+  </div>
+</aside>

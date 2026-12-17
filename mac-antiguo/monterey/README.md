@@ -1,0 +1,88 @@
+# Apps para macOS 12 Monterey: qué versión funciona en 2026
+
+🇬🇧 [English version](README.en.md)
+
+> **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop** que funciona en **macOS 12 Monterey**, sin actualizar el sistema. Sale de las notas oficiales de cada fabricante ([fuentes](..#fuentes)); lo que no está probado en Monterey se dice.
+
+**Las 17 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-12-monterey).
+
+| Ficha | |
+|---|---|
+| Estado | 📚 Referencia · probado solo en Catalina, no en Monterey |
+| Sistema | macOS 12 Monterey |
+| Revisado | Diciembre de 2026 |
+
+## La tabla de Monterey
+
+| App | Última versión en macOS 12 Monterey |
+|---|---|
+| **Claude Code** (oficial pide macOS 13) | ❔ Sin probar: 2.1.112 por npm y adaptar el script de Catalina ([ver](../claude-code)) |
+| **Claude Desktop** (oficial pide macOS 13) | ❔ Sin probar: el port de Catalina (Electron 32) debería arrancar ([ver](../claude-desktop)) |
+| **Google Chrome** | 150 ([ver](../navegadores)) |
+| **Firefox** | Actual |
+| **VS Code** | Actual (pide macOS 12.0) ([ver](../vscode)) |
+| **Spotify** | **1.2.98.301** ([ver](../spotify)) |
+| **GitHub Desktop** | **3.6.7** ([ver](../github)) |
+| **GitHub CLI (`gh`)** | 2.100.0 (`minos 12.0`) |
+| **[Codex CLI](../codex)** (OpenAI) | ❔ Sin probar, debería funcionar (el binario pide 10.12) |
+| **[LibreOffice](../libreoffice)** | La actual (26.8) |
+| **[Microsoft Office](../office)** (Word, Excel, PowerPoint) | **16.88** (la 16.89 pide macOS 13) |
+| **[Discord](../discord)** | **0.0.419** (la 0.0.420 pide macOS 13) |
+| **[Zoom](../zoom)** | La actual |
+| **[Telegram](../telegram)** | La actual |
+| **[Electron](../electron)** (para apps propias) | 43 (desde Electron 44 pide macOS 13) |
+| **[Node.js](../node)** (binarios oficiales) | 22 |
+| **[DisplayLink](../displaylink)** (monitores USB) | **Manager 1.9.0 (12.0–12.2) · 1.11.0 (desde 12.3)** |
+| **[Xcode](../xcode)** (y Command Line Tools) | **14.2 (pide 12.5)** |
+
+Claude Desktop pide macOS 13 por dos cosas: su motor, Electron 45 (desde Electron 44 pide macOS 13; [el último para Monterey es el 43](../electron/)), y el complemento nativo en Swift (`@ant/claude-swift`). El port de Catalina resuelve las dos: pasa la app a Electron 32 y sustituye el complemento por JavaScript. Chrome dejó Monterey con la 151 (julio de 2026), así que a partir de ahora irán cayendo más apps.
+
+## Claude en Monterey
+
+- **En el navegador:** [claude.ai](https://claude.ai) funciona en el Firefox actual o en Chrome 150.
+- **Claude Code y Claude Desktop:** los oficiales piden macOS 13. Lo probado es Catalina; para Monterey, instala el primer Claude Code que arranque y pégale [el prompt que adapta las guías a tu sistema](../adaptar).
+
+## Spotify en Monterey
+
+El instalador de la web de Spotify siempre trae la versión actual, que pide macOS 13, así que en Monterey dice *"Unsupported Platform"* o no abre. La última versión para macOS 12 Monterey es **Spotify 1.2.98.301**: la [tabla de Spotify para cada macOS](../spotify) explica cómo conseguir el archivo original de Spotify y comprobar su firma. Cuando esté instalada, bloquea las actualizaciones o Spotify se actualizará sola a una versión que no abre.
+
+## GitHub Desktop en Monterey
+
+La descarga de la web de GitHub (4.x) pide macOS 13. La última para Monterey es **GitHub Desktop 3.6.7**, la versión original de GitHub, firmada y notarizada: el enlace (`.../releases/3.6.7-dbc92f97/GitHubDesktop-x64.zip`) y cómo comprobar la firma están en [GitHub Desktop y gh para cada macOS](../github).
+
+## Comprobar qué pide cualquier app
+
+```bash
+sw_vers -productVersion
+/usr/libexec/PlistBuddy -c 'Print LSMinimumSystemVersion' "/Applications/App.app/Contents/Info.plist"
+```
+
+Si `LSMinimumSystemVersion` es mayor que 12, busca una versión anterior de la app (y bloquea sus actualizaciones). El método completo está en [la tabla de todas las versiones](..).
+
+## Preguntas frecuentes
+
+**¿Qué navegador uso en Monterey?**
+El Firefox actual, que sigue admitiendo Monterey. Chrome se quedó en la 150.
+
+**¿Cuál es la última VS Code para Monterey?**
+La actual (diciembre de 2026) todavía admite macOS 12.
+
+**¿Cuál es la última Spotify para Monterey?**
+Spotify 1.2.98.301. La versión actual pide macOS 13; la [tabla de Spotify](../spotify) explica cómo instalar la correcta.
+
+**¿Cuál es el último GitHub Desktop para Monterey?**
+GitHub Desktop 3.6.7. Sigue en el servidor de descargas de GitHub, firmado y notarizado ([enlace y pasos](../github)).
+
+**¿Funciona Claude Code en Monterey?**
+No lo hemos probado en Monterey. El mismo método de Catalina debería servir: instala la 2.1.112 por npm y pídele a Claude Code que adapte el script a tu sistema con el prompt de esta web.
+
+**¿Tengo que actualizar macOS?**
+No. Esta web nunca lo recomienda: se adaptan las apps al sistema que tienes.
+
+**¿Cuál es el último Xcode para macOS 12 Monterey?**
+Xcode 14.2, que pide macOS 12.5. Xcode 14.3 ya pide macOS 13. Ver [Xcode](../xcode).
+
+**¿Qué driver de DisplayLink va en macOS 12 Monterey?**
+DisplayLink Manager 1.11.0 desde 12.3, o 1.9.0 en 12.0–12.2. Ver [DisplayLink](../displaylink).
+
+[← Todas las versiones de macOS](..)

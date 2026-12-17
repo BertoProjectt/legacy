@@ -1,0 +1,30 @@
+# Avisa a Bing (y a los buscadores que usan IndexNow: Yandex, Seznam, Naver…) de las páginas cambiadas.
+# ChatGPT, Copilot y DuckDuckGo buscan sobre el índice de Bing, así que esto acelera que citen las guías nuevas.
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ["**.md", "**.html", "llms.txt", "_config.yml", "_data/**"]
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Esperar a que GitHub Pages publique
+        run: sleep 150
+      - name: Enviar todas las URL del sitemap
+        run: |
+          set -e
+          HOST=legacy.bertoproject.com
+          KEY=b8f5f9696db546eab272d6684320a510
+          curl -fsSL "https://$HOST/sitemap.xml" | grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g' | grep -v '/panel/' > urls.txt
+          wc -l urls.txt
+          python3 - "$HOST" "$KEY" <<'PY'
+          import json, sys
+          host, key = sys.argv[1], sys.argv[2]
+          urls = [u.strip() for u in open("urls.txt") if u.strip()][:10000]
+          json.dump({"host": host, "key": key, "keyLocation": f"https://{host}/{key}.txt", "urlList": urls}, open("body.json", "w"))
+          PY
+          curl -sS -o resp.txt -w "%{http_code}\n" -X POST "https://api.indexnow.org/indexnow" -H "Content-Type: application/json; charset=utf-8" --data @body.json | tee code.txt
+          cat resp.txt
+          grep -qE '^(200|202)$' code.txt

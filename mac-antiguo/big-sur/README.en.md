@@ -1,0 +1,88 @@
+# Apps for macOS 11 Big Sur: which version works in 2026
+
+🇪🇸 [Versión en español](README.md)
+
+> **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 11 Big Sur**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on Big Sur is labelled.
+
+**All 17 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-11-big-sur).
+
+| Fact sheet | |
+|---|---|
+| Status | 📚 Reference · tested only on Catalina, not on Big Sur |
+| System | macOS 11 Big Sur |
+| Reviewed | December 2026 |
+
+## The Big Sur table
+
+| App | Last version on macOS 11 Big Sur |
+|---|---|
+| **Claude Code** (official needs macOS 13) | ❔ Untested: 2.1.112 from npm, then adapt the Catalina script ([see](../claude-code/README.en.md)) |
+| **Claude Desktop** (official needs macOS 13) | ❔ Untested: the Catalina port (Electron 32) should start ([see](../claude-desktop/README.en.md)) |
+| **Google Chrome** | 138 ([see](../navegadores/README.en.md)) |
+| **Firefox** | Current |
+| **VS Code** | 1.106 ([see](../vscode/README.en.md)) |
+| **Spotify** | **1.2.66.447** ([see](../spotify/README.en.md)) |
+| **GitHub Desktop** | **3.5.2** ([see](../github/README.en.md)) |
+| **GitHub CLI (`gh`)** | 2.82.x (`minos 11.0`) |
+| **[Codex CLI](../codex/README.en.md)** (OpenAI) | ❔ Untested, should work (binary asks for 10.12) |
+| **[LibreOffice](../libreoffice/README.en.md)** | Current (26.8; 26.2 and later need macOS 11) |
+| **[Microsoft Office](../office/README.en.md)** (Word, Excel, PowerPoint) | **16.77** (16.78 needs macOS 12) |
+| **[Discord](../discord/README.en.md)** | **0.0.402** (0.0.403 needs macOS 12) |
+| **[Zoom](../zoom/README.en.md)** | Current |
+| **[Telegram](../telegram/README.en.md)** | Current |
+| **[Electron](../electron/README.en.md)** (for your own apps) | 37 (Electron 38 and later need macOS 12) |
+| **[Node.js](../node/README.en.md)** (official binaries) | 22 |
+| **[DisplayLink](../displaylink/README.en.md)** (USB monitors) | **Manager 1.9.0** |
+| **[Xcode](../xcode/README.en.md)** (and Command Line Tools) | **13.2.1 (needs 11.3)** |
+
+Big Sur is the first macOS for Apple silicon Macs (M1). The Catalina script is Intel-only (`x86_64`): on an M1 Mac it has to be adapted to the `darwin-arm64` binary, and the [prompt](../adaptar/README.en.md) asks Claude Code to do that.
+
+## Claude on Big Sur
+
+- **In the browser:** [claude.ai](https://claude.ai) works in current Firefox or Chrome 138.
+- **Claude Code and Claude Desktop:** the official ones need macOS 13. What's tested is Catalina; for Big Sur, install the first Claude Code that starts and paste [the prompt that adapts the guides to your system](../adaptar/README.en.md).
+
+## Spotify on Big Sur
+
+The installer on Spotify's site always ships the current version, which needs macOS 13, so on Big Sur it says *"Unsupported Platform"* or won't open. The last version for macOS 11 Big Sur is **Spotify 1.2.66.447**: the [Spotify table for every macOS](../spotify/README.en.md) explains how to get Spotify's original file and check its signature. When it's installed, block updates or Spotify will update itself to a version that won't open.
+
+## GitHub Desktop on Big Sur
+
+The download on GitHub's site (4.x) needs macOS 13. The last one for Big Sur is **GitHub Desktop 3.5.2**, GitHub's original build, signed and notarized: the link (`.../releases/3.5.2-14087268/GitHubDesktop-x64.zip`) and the signature check are in [GitHub Desktop and gh for every macOS](../github/README.en.md).
+
+## Check what any app needs
+
+```bash
+sw_vers -productVersion
+/usr/libexec/PlistBuddy -c 'Print LSMinimumSystemVersion' "/Applications/App.app/Contents/Info.plist"
+```
+
+If `LSMinimumSystemVersion` is higher than 11, look for an older version of the app (and block its updates). The full method is in [the all-versions table](../README.en.md).
+
+## FAQ
+
+**Which browser should I use on Big Sur?**
+Current Firefox, which still supports Big Sur. Chrome stopped at 138.
+
+**What is the last VS Code for Big Sur?**
+1.106.
+
+**What is the last Spotify for Big Sur?**
+Spotify 1.2.66.447. The current version needs macOS 13; the [Spotify table](../spotify/README.en.md) explains how to install the right one.
+
+**What is the last GitHub Desktop for Big Sur?**
+GitHub Desktop 3.5.2. It is still on GitHub's download server, signed and notarized ([link and steps](../github/README.en.md)).
+
+**Does Claude Code work on Big Sur?**
+We haven't tested it on Big Sur. The Catalina method should work: install 2.1.112 from npm and ask Claude Code to adapt the script to your system with this site's prompt.
+
+**Do I have to upgrade macOS?**
+No. This site never recommends it: the apps are adapted to the system you have.
+
+**What is the last Xcode for macOS 11 Big Sur?**
+Xcode 13.2.1, which needs macOS 11.3. Xcode 13.3 already needs Monterey. See [Xcode](../xcode/README.en.md).
+
+**Which DisplayLink driver works on macOS 11 Big Sur?**
+DisplayLink Manager 1.9.0, whose notes say it works on macOS 11, 12 and 13. See [DisplayLink](../displaylink/README.en.md).
+
+[← All macOS versions](../README.en.md)
