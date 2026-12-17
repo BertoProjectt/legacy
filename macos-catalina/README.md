@@ -22,6 +22,7 @@ Guías probadas en un **MacBook Pro de finales de 2013** (MacBookPro11,1: Intel 
 | **Signal actual** (8.38, pide macOS 13) | ✅ | Signal oficial adaptado en tu Mac con dylibs puente y un parche de una línea; muestra el QR para vincular | [signal-actual](signal-actual) |
 | **Notion actual** (7.48, pide macOS 13) | ✅ | App oficial de Notion adaptada en tu Mac con dylibs puente y un lanzador; abre el inicio de sesión | [notion-actual](notion-actual) |
 | **Brave actual** (1.101, pide macOS 13) | ✅ | Brave oficial adaptado en tu Mac con el método de Chrome actual; perfil propio, vídeo y 60 fps, sin GPU | [brave-actual](brave-actual) |
+| **Postman actual** (12.41, pide macOS 12) | ✅ | Postman oficial adaptado en tu Mac con dylibs puente; envía peticiones incluso sin cuenta | [postman-actual](postman-actual) |
 | **GitHub** (CLI `gh` y GitHub Desktop) | ✅ | `gh` 2.107.0 con puente + GitHub Desktop 3.4.16 | [github](github) |
 | **WhatsApp** | ✅ | WhatsApp Web oficial en una app con Electron 32.3.3 (la oficial pide macOS 11) | [whatsapp](whatsapp) |
 | **Spotify** | ✅ | 1.2.37.701 + icono nuevo | [spotify](spotify) |

@@ -74,6 +74,7 @@ busca la última versión que funcione, comprueba su firma, bloquea las actualiz
 | **Signal** (pide macOS 13 y las versiones viejas caducan) | Signal **8.38** oficial adaptado en tu Mac con dylibs puente; abre su base de datos cifrada y vincula con QR | [signal-actual](macos-catalina/signal-actual) |
 | **La app de Notion** (pide macOS 13) | Notion **7.48** oficial adaptado en tu Mac con dylibs puente y un lanzador contra la ventana en blanco | [notion-actual](macos-catalina/notion-actual) |
 | **El Brave más reciente** (pide macOS 13) | Brave **1.101** (Chromium 159) oficial adaptado en tu Mac, al lado de tu Brave de siempre | [brave-actual](macos-catalina/brave-actual) |
+| **Postman** (pide macOS 12) | Postman **12.41** oficial adaptado en tu Mac con dylibs puente; envía peticiones HTTP | [postman-actual](macos-catalina/postman-actual) |
 | **GitHub** (CLI `gh` y GitHub Desktop) | `gh` **2.107.0** con un puente pequeño + GitHub Desktop **3.4.16** | [github](macos-catalina/github) |
 | **WhatsApp** | WhatsApp Web oficial en su propia app con **Electron 32.3.3** (la oficial pide macOS 11) | [whatsapp](macos-catalina/whatsapp) |
 | **Spotify** | **1.2.37.701** (la última para 10.15) + icono nuevo + actualizaciones bloqueadas; Alexa con Spotify Connect | [spotify](macos-catalina/spotify) |
@@ -122,7 +123,7 @@ mac-antiguo/               # qué funciona en cada macOS antiguo (10.11 a 12): i
 macos-catalina/            # una carpeta por app: README.md (ES) + README.en.md (EN) + scripts
   claude-code/  claude-desktop/  vscode/  github/  spotify/  ffmpeg/  codex/  subtitulos-vosk/
   uv-python-graphify/  control-desde-movil/  tapa-cerrada/  skills-claude-code/  displaylink/
-  echo-dot-alexa/  iconos-apps/  gather/  red-y-dns/  phonebox/  whatsapp/  vscode-actual/  chrome-actual/  discord-actual/  obsidian-actual/  signal-actual/  notion-actual/  brave-actual/
+  echo-dot-alexa/  iconos-apps/  gather/  red-y-dns/  phonebox/  whatsapp/  vscode-actual/  chrome-actual/  discord-actual/  obsidian-actual/  signal-actual/  notion-actual/  brave-actual/  postman-actual/
 educaandos/                 # Linux (EducaandOS, ordenadores de instituto) — pequeña, en preparación
 AGENTS.md                  # instrucciones universales para cualquier agente de IA
 AGENTS.override.md         # las mismas, adaptadas a Codex (Codex lo lee en vez de AGENTS.md)

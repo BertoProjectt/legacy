@@ -135,3 +135,8 @@
   en: Current Brave on Catalina
   es_txt: Brave 1.101 (pide macOS 13) adaptado con dylibs puente, probado.
   en_txt: Brave 1.101 (needs macOS 13) adapted with bridge dylibs, tested.
+- dir: macos-catalina/postman-actual
+  es: Postman en Catalina
+  en: Postman on Catalina
+  es_txt: Postman 12.41 (pide macOS 12) adaptado con dylibs puente, probado.
+  en_txt: Postman 12.41 (needs macOS 12) adapted with bridge dylibs, tested.
