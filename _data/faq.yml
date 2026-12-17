@@ -1170,3 +1170,17 @@ macos-catalina/notion-actual/README.en.md:
   a: On Catalina, Chromium thinks the window is covered and stops drawing the page. The launcher opens Notion with --disable-features=MacWebContentsOcclusion, which turns that detection off.
 - q: How do I update?
   a: 'Run build.sh and install.sh again: they always download the latest Notion.'
+macos-catalina/brave-actual/README.md:
+- q: ¿Se puede usar el Brave actual en macOS Catalina?
+  a: 'Sí. El Brave oficial pide macOS 13, pero los scripts de esta carpeta lo adaptan en tu Mac con dylibs puente. Lo probamos en un MacBook Pro de 2013 con macOS 10.15.7: abre webs, reproduce vídeo y anima a 60 fps, sin aceleración GPU.'
+- q: ¿Toca mi Brave de siempre?
+  a: No. «Brave Actual» usa otro perfil (BraveSoftware/BraveActual), otra clave de llavero y otro identificador, así que los dos conviven.
+- q: ¿Es seguro?
+  a: Se usa el Brave oficial, con la firma comprobada, y el sandbox sigue activo. Lo que pierde es la firma de Brave y las actualizaciones automáticas. Para tener los parches de seguridad, vuelve a ejecutar build.sh de vez en cuando.
+macos-catalina/brave-actual/README.en.md:
+- q: Can I use current Brave on macOS Catalina?
+  a: 'Yes. The official Brave needs macOS 13, but the scripts in this folder adapt it on your Mac with bridge dylibs. We tested it on a 2013 MacBook Pro with macOS 10.15.7: it opens websites, plays video and animates at 60 fps, without GPU acceleration.'
+- q: Does it touch my usual Brave?
+  a: No. "Brave Actual" uses a different profile (BraveSoftware/BraveActual), a different keychain key and a different identifier, so both can be installed side by side.
+- q: Is it safe?
+  a: It uses the official Brave, with its signature checked, and the sandbox stays on. What it loses is Brave's signature and automatic updates. For security fixes, run build.sh again from time to time.
