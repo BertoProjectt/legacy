@@ -57,6 +57,12 @@ P="$C/Info.plist"
 /usr/libexec/PlistBuddy -c "Set :CFBundleIdentifier $BID" "$P"
 /usr/libexec/PlistBuddy -c "Set :CFBundleDisplayName $NAME" "$P" 2>/dev/null || /usr/libexec/PlistBuddy -c "Add :CFBundleDisplayName string $NAME" "$P"
 /usr/libexec/PlistBuddy -c "Delete :SUFeedURL" "$P" 2>/dev/null || true
+# lanzador opcional con argumentos fijos (PORT_FLAGS="--disable-features=MacWebContentsOcclusion")
+if [ -n "${PORT_FLAGS:-}" ]; then
+  EXE=$(/usr/libexec/PlistBuddy -c "Print :CFBundleExecutable" "$P")
+  printf '#!/bin/bash\n# Lanzador de Catalina: abre la app con estos argumentos\nexec "$(dirname "$0")/%s" %s "$@"\n' "$EXE" "$PORT_FLAGS" > "$C/MacOS/$NAME"
+  chmod +x "$C/MacOS/$NAME"; /usr/libexec/PlistBuddy -c "Set :CFBundleExecutable $NAME" "$P"
+fi
 echo "[port 5/5] Firmando"
 ID=$(security find-identity -p codesigning 2>/dev/null | awk '/"Claude Port Local Signing"/{print $2; exit}')
 # primero cada Mach-O suelto (también los de Resources, que --deep no firma) y los ejecutables de MacOS

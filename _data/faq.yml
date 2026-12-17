@@ -1152,3 +1152,21 @@ macos-catalina/signal-actual/README.en.md:
   a: 'Because Signal Desktop expires: each version stops working about 90 days after release and forces an update. With these scripts you always get the latest version.'
 - q: How do I update?
   a: Run build.sh and install.sh again. Your messages stay in ~/Library/Application Support/Signal and aren't lost.
+macos-catalina/notion-actual/README.md:
+- q: ¿Se puede usar la app de Notion en macOS Catalina?
+  a: 'Sí. La app oficial de Notion pide macOS 13, pero los scripts de esta carpeta la adaptan en tu Mac con dylibs puente. Lo probamos en un MacBook Pro de 2013 con macOS 10.15.7: abre y muestra el inicio de sesión a 60 fps.'
+- q: ¿No es lo mismo que usar Notion en el navegador?
+  a: Casi. La app añade ventana propia, atajos de teclado, notificaciones y modo sin conexión. Si solo quieres editar páginas, Notion en el navegador también funciona en Catalina.
+- q: ¿Por qué hace falta un lanzador?
+  a: En Catalina, Chromium cree que la ventana está tapada y deja de dibujar la página. El lanzador abre Notion con --disable-features=MacWebContentsOcclusion, que desactiva esa detección.
+- q: ¿Cómo se actualiza?
+  a: 'Vuelve a ejecutar build.sh e install.sh: siempre descargan el Notion más reciente.'
+macos-catalina/notion-actual/README.en.md:
+- q: Can I use the Notion app on macOS Catalina?
+  a: 'Yes. The official Notion app needs macOS 13, but the scripts in this folder adapt it on your Mac with bridge dylibs. We tested it on a 2013 MacBook Pro with macOS 10.15.7: it opens and shows the sign-in screen at 60 fps.'
+- q: Isn't that the same as Notion in the browser?
+  a: Almost. The app adds its own window, keyboard shortcuts, notifications and offline mode. If you only want to edit pages, Notion in the browser also works on Catalina.
+- q: Why is a launcher needed?
+  a: On Catalina, Chromium thinks the window is covered and stops drawing the page. The launcher opens Notion with --disable-features=MacWebContentsOcclusion, which turns that detection off.
+- q: How do I update?
+  a: 'Run build.sh and install.sh again: they always download the latest Notion.'

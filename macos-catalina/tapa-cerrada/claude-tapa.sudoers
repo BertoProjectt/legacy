@@ -1,1 +1,0 @@
-TU_USUARIO ALL=(root) NOPASSWD: /usr/bin/pmset -a disablesleep 0, /usr/bin/pmset -a disablesleep 1

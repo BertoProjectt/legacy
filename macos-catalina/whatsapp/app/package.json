@@ -1,8 +1,0 @@
-{
-  "name": "whatsapp-catalina",
-  "productName": "WhatsApp",
-  "version": "1.0.0",
-  "description": "WhatsApp Web en una ventana propia, con Electron 32 (el último que arranca en macOS 10.15 Catalina)",
-  "main": "main.js",
-  "license": "MIT"
-}

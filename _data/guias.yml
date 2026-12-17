@@ -125,3 +125,8 @@
   en: Signal on Catalina
   es_txt: Signal Desktop 8.38 (pide macOS 13) adaptado con dylibs puente, probado.
   en_txt: Signal Desktop 8.38 (needs macOS 13) adapted with bridge dylibs, tested.
+- dir: macos-catalina/notion-actual
+  es: Notion en Catalina
+  en: Notion on Catalina
+  es_txt: La app de Notion 7.48 (pide macOS 13) adaptada con dylibs puente, probada.
+  en_txt: The Notion 7.48 app (needs macOS 13) adapted with bridge dylibs, tested.
