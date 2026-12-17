@@ -1076,3 +1076,25 @@ macos-catalina/vscode-actual/README.en.md:
   a: No. It installs separately as "VS Code Actual", with its own settings and extensions folder (~/.vscode-actual).
 - q: How do I update it?
   a: Run bash build.sh and bash install.sh again. Auto-update is off because the new version would arrive unpatched and would not open.
+macos-catalina/chrome-actual/README.md:
+- q: ¿Se puede tener el Chrome más reciente en macOS Catalina?
+  a: 'Sí. El último Chrome oficial para Catalina es el 128, pero los scripts de esta carpeta adaptan en tu Mac el Chrome actual (159), que pide macOS 13: le bajan la versión mínima, le añaden las funciones que faltan con dylibs puente, arreglan el sandbox y lo firman en local. Probado en un MacBook Pro de 2013 con macOS 10.15.7.'
+- q: ¿Funciona YouTube?
+  a: Sí, reproduce con normalidad, aunque el vídeo se decodifica por software y gasta más CPU que en el Chrome 128, que sí usa la GPU.
+- q: ¿Es seguro?
+  a: El Chrome que se usa es el oficial de Google, con la firma comprobada antes de tocarlo, y el sandbox sigue activo. Lo que pierde es la firma de Google y la actualización automática. Para tener los parches de seguridad, vuelve a ejecutar build.sh cuando salga una versión nueva.
+- q: ¿Pierdo mi Chrome de siempre o sus datos?
+  a: No. Se instala aparte como «Google Chrome Actual», con su propio perfil y su propia clave en el llavero.
+- q: ¿Por qué no usa la tarjeta gráfica?
+  a: El motor gráfico de Chrome 159 (ANGLE sobre Metal) necesita funciones de Metal que Catalina no tiene, y Google ya ha quitado el motor sobre OpenGL. Chrome detecta el fallo y dibuja todo por software.
+macos-catalina/chrome-actual/README.en.md:
+- q: Can I run the latest Chrome on macOS Catalina?
+  a: 'Yes. The last official Chrome for Catalina is 128, but the scripts in this folder adapt current Chrome (159), which needs macOS 13, on your Mac: they lower its minimum version, add the missing functions with bridge dylibs, fix the sandbox and sign it locally. Tested on a 2013 MacBook Pro with macOS 10.15.7.'
+- q: Does YouTube work?
+  a: Yes, it plays normally, although video is decoded in software and uses more CPU than in Chrome 128, which does use the GPU.
+- q: Is it safe?
+  a: The Chrome used is Google's official build, with its signature checked before it is changed, and the sandbox stays on. What it loses is Google's signature and auto-update. To get security fixes, run build.sh again when a new version comes out.
+- q: Will I lose my usual Chrome or its data?
+  a: No. It installs separately as "Google Chrome Actual", with its own profile and its own keychain key.
+- q: Why doesn't it use the graphics card?
+  a: Chrome 159's graphics engine (ANGLE on Metal) needs Metal features Catalina doesn't have, and Google has already removed the OpenGL engine. Chrome detects the failure and draws everything in software.

@@ -105,3 +105,8 @@
   en: Current VS Code on Catalina
   es_txt: El VS Code 1.151 (pide macOS 12) adaptado con dylibs puente, probado.
   en_txt: VS Code 1.151 (needs macOS 12) adapted with bridge dylibs, tested.
+- dir: macos-catalina/chrome-actual
+  es: Chrome actual en Catalina
+  en: Current Chrome on Catalina
+  es_txt: Chrome 159 (pide macOS 13) adaptado con dylibs puente; YouTube va.
+  en_txt: Chrome 159 (needs macOS 13) adapted with bridge dylibs; YouTube works.

@@ -68,6 +68,7 @@ busca la última versión que funcione, comprueba su firma, bloquea las actualiz
 | La app oficial **Claude Desktop** (18.57950.1) | Reconstruida sobre **Electron 32.3.3** con shims y dylibs puente | [claude-desktop](macos-catalina/claude-desktop) |
 | **VS Code** + extensión Claude Code | VS Code **1.94.2** / 1.97.2 (Intel) + extensión **1.0.31** | [vscode](macos-catalina/vscode) |
 | **El VS Code más reciente** (pide macOS 12) | VS Code **1.151** oficial adaptado en tu Mac con dylibs puente, con la extensión Claude Code **2.x** | [vscode-actual](macos-catalina/vscode-actual) |
+| **El Chrome más reciente** (el último oficial es el 128) | Chrome **159** oficial adaptado en tu Mac con dylibs puente; sesión, vídeo y YouTube probados, sin GPU | [chrome-actual](macos-catalina/chrome-actual) |
 | **GitHub** (CLI `gh` y GitHub Desktop) | `gh` **2.107.0** con un puente pequeño + GitHub Desktop **3.4.16** | [github](macos-catalina/github) |
 | **WhatsApp** | WhatsApp Web oficial en su propia app con **Electron 32.3.3** (la oficial pide macOS 11) | [whatsapp](macos-catalina/whatsapp) |
 | **Spotify** | **1.2.37.701** (la última para 10.15) + icono nuevo + actualizaciones bloqueadas; Alexa con Spotify Connect | [spotify](macos-catalina/spotify) |
@@ -116,7 +117,7 @@ mac-antiguo/               # qué funciona en cada macOS antiguo (10.11 a 12): i
 macos-catalina/            # una carpeta por app: README.md (ES) + README.en.md (EN) + scripts
   claude-code/  claude-desktop/  vscode/  github/  spotify/  ffmpeg/  codex/  subtitulos-vosk/
   uv-python-graphify/  control-desde-movil/  tapa-cerrada/  skills-claude-code/  displaylink/
-  echo-dot-alexa/  iconos-apps/  gather/  red-y-dns/  phonebox/  whatsapp/  vscode-actual/
+  echo-dot-alexa/  iconos-apps/  gather/  red-y-dns/  phonebox/  whatsapp/  vscode-actual/  chrome-actual/
 educaandos/                 # Linux (EducaandOS, ordenadores de instituto) — pequeña, en preparación
 AGENTS.md                  # instrucciones universales para cualquier agente de IA
 AGENTS.override.md         # las mismas, adaptadas a Codex (Codex lo lee en vez de AGENTS.md)

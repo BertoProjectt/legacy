@@ -512,6 +512,20 @@ defaults:
       locale: es_ES
       description: "La app de WhatsApp para Mac pide macOS 11. En Catalina 10.15, WhatsApp Web oficial como app propia con Electron 32.3.3: un script, notificaciones, probado."
   - scope:
+      path: "macos-catalina/chrome-actual/README.en.md"
+    values:
+      title: "Latest Google Chrome on macOS Catalina 10.15 (159, tested)"
+      lang: en
+      locale: en_US
+      description: "The last official Chrome for Catalina is 128. Two scripts adapt Google's current Chrome 159 on your Mac with bridge dylibs and a sandbox fix. YouTube works. Tested."
+  - scope:
+      path: "macos-catalina/chrome-actual/README.md"
+    values:
+      title: "El Chrome más reciente en macOS Catalina 10.15 (159, probado)"
+      lang: es
+      locale: es_ES
+      description: "El último Chrome oficial para Catalina es el 128. Dos scripts adaptan el Chrome 159 de Google en tu Mac con dylibs puente y el sandbox corregido. YouTube va. Probado."
+  - scope:
       path: "macos-catalina/vscode-actual/README.en.md"
     values:
       title: "Latest VS Code on macOS Catalina 10.15 (1.151, tested)"
