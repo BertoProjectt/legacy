@@ -4,6 +4,8 @@
 
 > **Status: ✅ works.** VS Code 1.94.2 or 1.97.2 (Intel) with Claude Code extension 1.0.31, using the patched CLI from [`../claude-code`](../claude-code/README.en.md).
 
+> **Want the latest VS Code?** 1.151, with the Claude Code 2.x extension, also works with bridge dylibs: [current VS Code on Catalina](../vscode-actual/README.en.md).
+
 | Fact sheet | |
 |---|---|
 | Status | ✅ Works |

@@ -4,6 +4,8 @@
 
 > **Status: 📚 reference (✅ Discord 0.0.336 tested on Catalina).** Why the Discord you download today won't open on **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur or 12 Monterey**, which is the last version for each one, and Discord's own download link for it, signed and notarized.
 
+> **Want current Discord on Catalina?** It can be done with bridge dylibs: [current Discord (0.0.421) on Catalina](../../macos-catalina/discord-actual/README.en.md), tested.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference · ✅ 0.0.336 tested on Catalina: opens, loads and says *Host is up to date* |

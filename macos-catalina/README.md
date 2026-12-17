@@ -17,6 +17,7 @@ Guías probadas en un **MacBook Pro de finales de 2013** (MacBookPro11,1: Intel 
 | **VS Code** + extensión Claude Code | ✅ | VS Code 1.94.2 / 1.97.2 Intel + extensión 1.0.31 | [vscode](vscode) |
 | **VS Code actual** (1.151, pide macOS 12) | ✅ | VS Code 1.151.0 oficial adaptado en tu Mac con dylibs puente + extensión Claude Code 2.x nativa | [vscode-actual](vscode-actual) |
 | **Google Chrome actual** (159, pide macOS 13) | ✅ | Chrome 159 oficial adaptado en tu Mac con dylibs puente y sandbox corregido; YouTube va, sin GPU | [chrome-actual](chrome-actual) |
+| **Discord actual** (0.0.421, pide macOS 13) | ✅ | Discord oficial adaptado en tu Mac con dylibs puente; un lanzador adapta los módulos de voz que descarga | [discord-actual](discord-actual) |
 | **GitHub** (CLI `gh` y GitHub Desktop) | ✅ | `gh` 2.107.0 con puente + GitHub Desktop 3.4.16 | [github](github) |
 | **WhatsApp** | ✅ | WhatsApp Web oficial en una app con Electron 32.3.3 (la oficial pide macOS 11) | [whatsapp](whatsapp) |
 | **Spotify** | ✅ | 1.2.37.701 + icono nuevo | [spotify](spotify) |

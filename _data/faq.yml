@@ -1098,3 +1098,21 @@ macos-catalina/chrome-actual/README.en.md:
   a: No. It installs separately as "Google Chrome Actual", with its own profile and its own keychain key.
 - q: Why doesn't it use the graphics card?
   a: Chrome 159's graphics engine (ANGLE on Metal) needs Metal features Catalina doesn't have, and Google has already removed the OpenGL engine. Chrome detects the failure and draws everything in software.
+macos-catalina/discord-actual/README.md:
+- q: ¿Se puede usar el Discord actual en macOS Catalina?
+  a: Sí. El último oficial para Catalina es el 0.0.336, pero los scripts de esta carpeta adaptan en tu Mac el Discord actual (0.0.421, que pide macOS 13) con dylibs puente, y un lanzador adapta los módulos que Discord descarga después. Lo probamos en un MacBook Pro de 2013 con macOS 10.15.7 hasta la pantalla de inicio de sesión.
+- q: ¿Funcionan las llamadas de voz?
+  a: El módulo de voz de Discord (discord_voice) carga y el motor de voz arranca. No hemos probado una llamada real con una cuenta. La supresión de ruido Krisp puede no estar disponible.
+- q: ¿Es seguro?
+  a: El script descarga el paquete oficial de Discord, comprueba que lo firma Discord, Inc. y lo adapta en tu Mac. Pierde la firma de Discord y no se actualiza solo, pero no se toca SIP, Gatekeeper ni nada del sistema.
+- q: ¿Por qué no se actualiza solo?
+  a: Porque la versión nueva llegaría sin adaptar y no abriría en Catalina. Para actualizar, vuelve a ejecutar build.sh e install.sh. Los módulos internos de Discord sí se actualizan, y el lanzador los adapta al arrancar.
+macos-catalina/discord-actual/README.en.md:
+- q: Can I use current Discord on macOS Catalina?
+  a: Yes. The last official one for Catalina is 0.0.336, but the scripts in this folder adapt current Discord (0.0.421, which needs macOS 13) on your Mac with bridge dylibs, and a launcher adapts the modules Discord downloads later. We tested it on a 2013 MacBook Pro with macOS 10.15.7 up to the login screen.
+- q: Do voice calls work?
+  a: Discord's voice module (discord_voice) loads and the voice engine starts. We haven't tested a real call with an account. Krisp noise suppression may not be available.
+- q: Is it safe?
+  a: The script downloads Discord's official package, checks that Discord, Inc. signed it and adapts it on your Mac. It loses Discord's signature and doesn't update itself, but SIP, Gatekeeper and the system are not touched.
+- q: Why doesn't it update itself?
+  a: Because the new version would arrive unadapted and wouldn't open on Catalina. To update, run build.sh and install.sh again. Discord's internal modules do update, and the launcher adapts them at startup.

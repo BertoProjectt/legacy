@@ -4,6 +4,8 @@
 
 > **Status: 📚 reference.** The last **Google Chrome** and **Firefox** version that runs on **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, and which one to use on each to keep getting security patches. Data from Google's and Mozilla's official notes (linked below); Chrome 128 and current Firefox checked on Catalina.
 
+> **Want current Chrome on Catalina?** With bridge dylibs you can run Chrome 159: [current Chrome on Catalina](../../macos-catalina/chrome-actual/README.en.md), tested with YouTube.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference |

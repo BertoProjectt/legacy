@@ -512,6 +512,20 @@ defaults:
       locale: es_ES
       description: "La app de WhatsApp para Mac pide macOS 11. En Catalina 10.15, WhatsApp Web oficial como app propia con Electron 32.3.3: un script, notificaciones, probado."
   - scope:
+      path: "macos-catalina/discord-actual/README.en.md"
+    values:
+      title: "Current Discord on macOS Catalina 10.15 (0.0.421, tested)"
+      lang: en
+      locale: en_US
+      description: "Discord now needs macOS 13 and the last build for Catalina is 0.0.336. Two scripts adapt the official current Discord on your Mac with bridge dylibs. Tested."
+  - scope:
+      path: "macos-catalina/discord-actual/README.md"
+    values:
+      title: "El Discord actual en macOS Catalina 10.15 (0.0.421, probado)"
+      lang: es
+      locale: es_ES
+      description: "Discord pide macOS 13 y el último para Catalina es el 0.0.336. Dos scripts adaptan el Discord oficial actual en tu Mac con dylibs puente. Probado."
+  - scope:
       path: "macos-catalina/chrome-actual/README.en.md"
     values:
       title: "Latest Google Chrome on macOS Catalina 10.15 (159, tested)"
