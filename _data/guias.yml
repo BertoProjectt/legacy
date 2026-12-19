@@ -140,3 +140,8 @@
   en: Postman on Catalina
   es_txt: Postman 12.41 (pide macOS 12) adaptado con dylibs puente, probado.
   en_txt: Postman 12.41 (needs macOS 12) adapted with bridge dylibs, tested.
+- dir: macos-catalina/chatgpt-actual
+  es: La app de ChatGPT en Catalina
+  en: The ChatGPT app on Catalina
+  es_txt: ChatGPT 26.12 (pide macOS 13) adaptado con dylibs puente, probado.
+  en_txt: ChatGPT 26.12 (needs macOS 13) adapted with bridge dylibs, tested.

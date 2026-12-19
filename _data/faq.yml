@@ -1202,3 +1202,17 @@ macos-catalina/postman-actual/README.en.md:
   a: Because Postman calls -[NSScreen minimumRefreshInterval], which doesn't exist before macOS 12. The AppKit bridge (compat/appkit.m) adds it, and tools/relink.py loads it into every binary that uses AppKit.
 - q: How do I update?
   a: 'Run build.sh and install.sh again: they always download the latest Postman.'
+macos-catalina/chatgpt-actual/README.md:
+- q: ¿Se puede usar la app de ChatGPT en macOS Catalina?
+  a: 'Sí. La app oficial pide macOS 13, pero los scripts de esta carpeta la adaptan en tu Mac. La probamos en un MacBook Pro de 2013 con macOS 10.15.7: arranca, entra con tu cuenta y va fluida. Solo pierde el uso del ordenador y dos extras nativos.'
+- q: ¿Y Microsoft Teams?
+  a: 'No se puede adaptar así: el Teams actual es nativo en SwiftUI y Swift 6, y le faltan unos 200 símbolos del runtime de Swift y de SwiftUI que no existen en 10.15. Úsalo en el navegador, con el Chrome actual o el Brave actual.'
+- q: ¿Por qué no está el uso del ordenador?
+  a: Porque está hecho en SwiftUI para macOS 26 y usa Swift Concurrency, que el runtime de Swift de Catalina no tiene.
+macos-catalina/chatgpt-actual/README.en.md:
+- q: Can I use the ChatGPT app on macOS Catalina?
+  a: 'Yes. The official app needs macOS 13, but the scripts in this folder adapt it on your Mac. We tested it on a 2013 MacBook Pro with macOS 10.15.7: it launches, signs in and runs smoothly. It only loses computer use and two native extras.'
+- q: What about Microsoft Teams?
+  a: It can't be adapted this way. Current Teams is native SwiftUI and Swift 6, and it's missing about 200 symbols from the Swift runtime and SwiftUI that don't exist on 10.15. Use it in the browser with current Chrome or current Brave.
+- q: Why is computer use missing?
+  a: Because it's built with SwiftUI for macOS 26 and uses Swift Concurrency, which Catalina's Swift runtime doesn't have.

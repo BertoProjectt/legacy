@@ -23,6 +23,7 @@ Guides tested on a **late-2013 MacBook Pro** (MacBookPro11,1: dual-core Intel Co
 | **Current Notion** (7.48, needs macOS 13) | ✅ | Official Notion app adapted on your Mac with bridge dylibs and a launcher; opens the sign-in screen | [notion-actual](notion-actual/README.en.md) |
 | **Current Brave** (1.101, needs macOS 13) | ✅ | Official Brave adapted on your Mac with the current-Chrome method; own profile, video and 60 fps, no GPU | [brave-actual](brave-actual/README.en.md) |
 | **Current Postman** (12.41, needs macOS 12) | ✅ | Official Postman adapted on your Mac with bridge dylibs; sends requests even without an account | [postman-actual](postman-actual/README.en.md) |
+| **ChatGPT for Mac** (26.12, needs macOS 13) | ✅ | The official app (now the same as Codex) adapted on your Mac; Codex session, no computer use. Teams can't be done: it's SwiftUI | [chatgpt-actual](chatgpt-actual/README.en.md) |
 | **GitHub** (`gh` CLI and GitHub Desktop) | ✅ | `gh` 2.107.0 with a bridge + GitHub Desktop 3.4.16 | [github](github/README.en.md) |
 | **WhatsApp** | ✅ | Official WhatsApp Web in an app built on Electron 32.3.3 (the official app needs macOS 11) | [whatsapp](whatsapp/README.en.md) |
 | **Spotify** | ✅ | 1.2.37.701 + new icon | [spotify](spotify/README.en.md) |

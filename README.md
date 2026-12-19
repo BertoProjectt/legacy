@@ -76,6 +76,7 @@ find the latest version that works, check its signature, block updates and docum
 | **The Notion app** (needs macOS 13) | Official Notion **7.48** adapted on your Mac with bridge dylibs and a launcher against the blank window | [notion-actual](macos-catalina/notion-actual/README.en.md) |
 | **The latest Brave** (needs macOS 13) | Official Brave **1.101** (Chromium 159) adapted on your Mac, next to your usual Brave | [brave-actual](macos-catalina/brave-actual/README.en.md) |
 | **Postman** (needs macOS 12) | Official Postman **12.41** adapted on your Mac with bridge dylibs; sends HTTP requests | [postman-actual](macos-catalina/postman-actual/README.en.md) |
+| **The ChatGPT app** (needs macOS 13) | Official ChatGPT **26.12** adapted on your Mac, without computer use | [chatgpt-actual](macos-catalina/chatgpt-actual/README.en.md) |
 | **GitHub** (`gh` CLI and GitHub Desktop) | `gh` **2.107.0** with a small bridge + GitHub Desktop **3.4.16** | [github](macos-catalina/github/README.en.md) |
 | **WhatsApp** | Official WhatsApp Web in its own app on **Electron 32.3.3** (the official app needs macOS 11) | [whatsapp](macos-catalina/whatsapp/README.en.md) |
 | **Spotify** | **1.2.37.701** (last version for 10.15) + new icon + updates blocked; Alexa via Spotify Connect | [spotify](macos-catalina/spotify/README.en.md) |
@@ -127,7 +128,7 @@ mac-antiguo/               # what runs on each old macOS (10.11 to 12): ia/ clau
 macos-catalina/            # one folder per app, README.md (ES) + README.en.md (EN) + scripts
   claude-code/  claude-desktop/  vscode/  github/  spotify/  ffmpeg/  codex/  subtitulos-vosk/
   uv-python-graphify/  control-desde-movil/  tapa-cerrada/  skills-claude-code/  displaylink/
-  echo-dot-alexa/  iconos-apps/  gather/  red-y-dns/  phonebox/  whatsapp/  vscode-actual/  chrome-actual/  discord-actual/  obsidian-actual/  signal-actual/  notion-actual/  brave-actual/  postman-actual/
+  echo-dot-alexa/  iconos-apps/  gather/  red-y-dns/  phonebox/  whatsapp/  vscode-actual/  chrome-actual/  discord-actual/  obsidian-actual/  signal-actual/  notion-actual/  brave-actual/  postman-actual/  chatgpt-actual/
 educaandos/                 # Linux (EducaandOS, school computers) — small, in progress
 AGENTS.md                  # universal instructions for any AI agent
 AGENTS.override.md         # the same, adapted to Codex (Codex reads it instead of AGENTS.md)

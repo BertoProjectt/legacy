@@ -50,6 +50,20 @@ defaults:
 
 # --- SEO por página (descripción e idioma) ---
   - scope:
+      path: "macos-catalina/chatgpt-actual/README.en.md"
+    values:
+      title: "ChatGPT app on macOS Catalina 10.15: current version 26.12 (tested)"
+      lang: en
+      locale: en_US
+      description: "The ChatGPT desktop app now needs macOS 13. Two scripts adapt the official current app on your Catalina Mac with bridge dylibs. Tested: launches and signs in."
+  - scope:
+      path: "macos-catalina/chatgpt-actual/README.md"
+    values:
+      title: "La app de ChatGPT en macOS Catalina 10.15: la versión actual 26.12 (probado)"
+      lang: es
+      locale: es_ES
+      description: "La app de escritorio de ChatGPT pide macOS 13. Dos scripts adaptan la app oficial actual en tu Mac con Catalina con dylibs puente. Probado: arranca e inicia sesión."
+  - scope:
       path: "macos-catalina/README.en.md"
     values:
       title: "macOS Catalina in 2026: modern apps that still work (tested)"
