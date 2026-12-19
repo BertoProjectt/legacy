@@ -50,6 +50,20 @@ defaults:
 
 # --- SEO por página (descripción e idioma) ---
   - scope:
+      path: "macos-catalina/claude-desktop-actual/README.en.md"
+    values:
+      title: "Current Claude Desktop on macOS Catalina 10.15 (19.39, original Electron)"
+      lang: en
+      locale: en_US
+      description: "Claude Desktop 19 needs macOS 13. Two scripts adapt the official current app on your Catalina Mac with bridge dylibs, keeping its Electron 45. Tested on 10.15.7."
+  - scope:
+      path: "macos-catalina/claude-desktop-actual/README.md"
+    values:
+      title: "Claude Desktop actual en macOS Catalina 10.15 (19.39, Electron original)"
+      lang: es
+      locale: es_ES
+      description: "Claude Desktop 19 pide macOS 13. Dos scripts adaptan la app oficial actual en tu Mac con Catalina con dylibs puente, conservando su Electron 45. Probado en 10.15.7."
+  - scope:
       path: "macos-catalina/chatgpt-actual/README.en.md"
     values:
       title: "ChatGPT app on macOS Catalina 10.15: current version 26.12 (tested)"

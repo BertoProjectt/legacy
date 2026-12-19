@@ -2,6 +2,8 @@
 
 🇬🇧 [English version](README.en.md) · ¿Otra versión de macOS? Ver [Claude Desktop en Big Sur, Monterey, Mojave…](../../mac-antiguo/claude-desktop)
 
+> **¿Prefieres la versión 19 actual con su Electron original?** Ver [Claude Desktop actual](../claude-desktop-actual): arranca en 10.15 con dylibs puente, al lado de esta, sin uso del ordenador.
+
 > **Estado: ✅ funciona.** La app oficial de Claude para Mac, con navegador interno, pestaña Code, notificaciones, uso del ordenador y menú de uso en la barra, reconstruida para arrancar en macOS 10.15 Catalina **sin actualizar el sistema**.
 
 | Ficha | |

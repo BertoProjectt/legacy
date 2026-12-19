@@ -1216,3 +1216,17 @@ macos-catalina/chatgpt-actual/README.en.md:
   a: It can't be adapted this way. Current Teams is native SwiftUI and Swift 6, and it's missing about 200 symbols from the Swift runtime and SwiftUI that don't exist on 10.15. Use it in the browser with current Chrome or current Brave.
 - q: Why is computer use missing?
   a: Because it's built with SwiftUI for macOS 26 and uses Swift Concurrency, which Catalina's Swift runtime doesn't have.
+macos-catalina/claude-desktop-actual/README.md:
+- q: ¿Cuál uso, esta o claude-desktop?
+  a: Si usas el uso del ordenador, la de siempre. Si prefieres el Electron original, con parches de seguridad al día, esta. Puedes tener las dos.
+- q: ¿Toca mi Claude de siempre?
+  a: No. Tiene otro nombre, otro identificador y otra carpeta de datos. install.sh solo sustituye «Claude Actual.app».
+- q: ¿Por qué no se actualiza sola?
+  a: Porque la actualización oficial llegaría sin adaptar y no abriría en Catalina. Para actualizar, vuelve a ejecutar build.sh e install.sh.
+macos-catalina/claude-desktop-actual/README.en.md:
+- q: Which one should I use, this or claude-desktop?
+  a: If you use computer use, the usual one. If you'd rather have the original Electron with up-to-date security fixes, this one. You can have both.
+- q: Does it touch my usual Claude?
+  a: No. It has a different name, a different identifier and a different data folder. install.sh only replaces "Claude Actual.app".
+- q: Why doesn't it update itself?
+  a: Because the official update would arrive unadapted and wouldn't open on Catalina. To update, run build.sh and install.sh again.

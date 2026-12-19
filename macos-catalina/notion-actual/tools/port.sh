@@ -57,6 +57,8 @@ P="$C/Info.plist"
 /usr/libexec/PlistBuddy -c "Set :CFBundleIdentifier $BID" "$P"
 /usr/libexec/PlistBuddy -c "Set :CFBundleDisplayName $NAME" "$P" 2>/dev/null || /usr/libexec/PlistBuddy -c "Add :CFBundleDisplayName string $NAME" "$P"
 /usr/libexec/PlistBuddy -c "Delete :SUFeedURL" "$P" 2>/dev/null || true
+# sin actualizador de Squirrel: una versión nueva llegaría sin adaptar y la app dejaría de abrir en 10.15
+SH="$C/Frameworks/Squirrel.framework/Versions/A/Resources/ShipIt"; [ -e "$SH" ] && rm -f "$SH" && echo "  quitado: ShipIt (actualizador)"
 # lanzador opcional con argumentos fijos (PORT_FLAGS="--disable-features=MacWebContentsOcclusion")
 if [ -n "${PORT_FLAGS:-}" ]; then
   EXE=$(/usr/libexec/PlistBuddy -c "Print :CFBundleExecutable" "$P")

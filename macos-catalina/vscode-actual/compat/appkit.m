@@ -5,6 +5,7 @@
 #import "stub.h"
 @class UTType;
 STUBCLASS(NSImageSymbolConfiguration, NSObject)
+STUBCLASS(NSPreviewRepresentingActivityItem, NSObject)
 
 @implementation NSSavePanel (CatalinaCompat)
 - (NSArray *)allowedContentTypes {
@@ -65,4 +66,12 @@ STUBCLASS(NSImageSymbolConfiguration, NSObject)
   return a.count ? [self URLForApplicationWithBundleIdentifier:a[0]] : nil;
 }
 - (NSImage *)iconForContentType:(id)t { NSString *i = [t valueForKey:@"identifier"]; return [self iconForFileType:i ?: @"public.data"]; }
+@end
+
+// macOS 14: Brave (Chromium) lo consulta al montar el menú
+@implementation NSMenuItem (CatalinaCompat)
+- (BOOL)allowsAutomaticKeyEquivalentLocalization { return YES; }
+- (void)setAllowsAutomaticKeyEquivalentLocalization:(BOOL)v { }
+- (BOOL)allowsAutomaticKeyEquivalentMirroring { return YES; }
+- (void)setAllowsAutomaticKeyEquivalentMirroring:(BOOL)v { }
 @end

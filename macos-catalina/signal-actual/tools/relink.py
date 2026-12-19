@@ -34,6 +34,9 @@ need = set()
 out = subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), 'missing.py'), f], capture_output=True, text=True).stdout
 for l in out.splitlines():
     if l.startswith('## '): need.add(l[3:].rsplit(' (', 1)[0])
+# AppKit siempre: su puente añade métodos Objective-C (NSScreen, NSMenuItem…) que missing.py no ve
+AK = '/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit'
+if AK in subprocess.run(['otool', '-L', f], capture_output=True, text=True).stdout: need.add(AK)
 rel = os.path.relpath(compat_dir, os.path.dirname(os.path.realpath(f)))
 args = []
 for lib in need:

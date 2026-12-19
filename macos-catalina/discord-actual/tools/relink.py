@@ -34,6 +34,9 @@ need = set()
 out = subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), 'missing.py'), f], capture_output=True, text=True).stdout
 for l in out.splitlines():
     if l.startswith('## '): need.add(l[3:].rsplit(' (', 1)[0])
+# AppKit siempre: su puente añade métodos Objective-C (NSScreen, NSMenuItem…) que missing.py no ve
+AK = '/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit'
+if AK in subprocess.run(['otool', '-L', f], capture_output=True, text=True).stdout: need.add(AK)
 rel = os.path.relpath(compat_dir, os.path.dirname(os.path.realpath(f)))
 args = []
 for lib in need:
@@ -41,7 +44,27 @@ for lib in need:
     elif lib in MAP: args += ['-change', lib, '@loader_path/' + rel + '/' + MAP[lib]]
     else: print('SIN PUENTE:', lib, file=sys.stderr); sys.exit(2)
 if args:
+    def freepad(path):
+        # bytes libres entre los load commands y la primera sección (la firma necesita 16)
+        import struct
+        b = open(path, 'rb').read(65536)
+        if struct.unpack_from('<I', b, 0)[0] != 0xfeedfacf: return 1 << 20
+        n, sz = struct.unpack_from('<II', b, 16); o = 32; first = 1 << 40
+        for _ in range(n):
+            c, cs = struct.unpack_from('<II', b, o)
+            if c == 0x19:
+                ns = struct.unpack_from('<I', b, o + 64)[0]
+                for k in range(ns):
+                    so = o + 72 + k * 80; off = struct.unpack_from('<I', b, so + 48)[0]
+                    if off: first = min(first, off)
+            o += cs
+        return first - (32 + sz)
     r = subprocess.run(['install_name_tool'] + args + [f], stderr=subprocess.DEVNULL)
+    if r.returncode == 0 and freepad(f) < 32:
+        # cabe, pero no deja sitio para la firma: se deshace y se usan nombres cortos
+        back = []
+        for i in range(0, len(args), 3): back += ['-change', args[i+2], args[i+1]]
+        subprocess.run(['install_name_tool'] + back + [f], check=True); r.returncode = 1
     if r.returncode != 0:
         # sin sitio en la cabecera para la ruta larga: enlace simbólico corto junto al binario
         args2 = []
