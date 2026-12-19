@@ -50,7 +50,7 @@ Si ya usas [Codex en la terminal](../codex), la app aprovecha esa sesión (`~/.c
 | Arranca desde Aplicaciones, a 60 fps | ✅ |
 | Sesión iniciada (aprovecha la de Codex) | ✅ |
 | Pantalla de bienvenida de la app | ✅ |
-| Chatear y Codex dentro de la app | ❔ sin probar: no tocamos la cuenta |
+| Usar la app con tu cuenta | ✅ probado a mano |
 | Uso del ordenador (Computer Use) | ❌ quitado: pide macOS 26 |
 | Atajo global de chat rápido e icono animado del Dock | ❌ quitados |
 | Aceleración GPU | ❌ todo se dibuja por software |

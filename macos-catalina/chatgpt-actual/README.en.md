@@ -50,7 +50,7 @@ If you already use [Codex in the terminal](../codex/README.en.md), the app reuse
 | Launches from Applications, at 60 fps | ✅ |
 | Signed in (reuses the Codex session) | ✅ |
 | The app's welcome screen | ✅ |
-| Chatting and Codex inside the app | ❔ untested: we didn't touch the account |
+| Using the app with your account | ✅ tested by hand |
 | Computer use | ❌ removed: needs macOS 26 |
 | Global quick-chat shortcut and animated Dock icon | ❌ removed |
 | GPU acceleration | ❌ everything is drawn in software |

@@ -261,11 +261,17 @@ macos-catalina/claude-code/README.en.md:
 macos-catalina/claude-code/README.md:
   cambiada: '2026-12-17'
   creada: '2026-12-02'
+macos-catalina/claude-desktop-actual/README.en.md:
+  cambiada: '2026-12-19'
+  creada: '2026-12-19'
+macos-catalina/claude-desktop-actual/README.md:
+  cambiada: '2026-12-19'
+  creada: '2026-12-19'
 macos-catalina/claude-desktop/README.en.md:
-  cambiada: '2026-12-17'
+  cambiada: '2026-12-19'
   creada: '2026-12-02'
 macos-catalina/claude-desktop/README.md:
-  cambiada: '2026-12-17'
+  cambiada: '2026-12-19'
   creada: '2026-12-02'
 macos-catalina/codex/README.en.md:
   cambiada: '2026-12-17'
