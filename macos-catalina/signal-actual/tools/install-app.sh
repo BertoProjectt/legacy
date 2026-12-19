@@ -18,6 +18,6 @@ if [ -d "$OLD" ] && [ "$(bid "$OLD")" = "$ID" ]; then
 fi
 pkill -f "$DST/Contents/" 2>/dev/null || true
 if [ -d "$DST" ]; then B="$HOME/.Trash/${N%.app} $(date +%Y%m%d-%H%M%S).app"; mv "$DST" "$B"; echo "Versión anterior movida a $B"; fi
-ditto "$SRC" "$DST"
+ditto "$SRC" "$DST"; touch "$DST"   # que macOS relea el Info.plist (si no, puede buscar el ejecutable viejo)
 /System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -f "$DST"
 echo "Instalado: $DST"

@@ -238,10 +238,10 @@ macos-catalina/README.md:
   cambiada: '2026-12-19'
   creada: '2026-12-02'
 macos-catalina/brave-actual/README.en.md:
-  cambiada: '2026-12-17'
+  cambiada: '2026-12-19'
   creada: '2026-12-17'
 macos-catalina/brave-actual/README.md:
-  cambiada: '2026-12-17'
+  cambiada: '2026-12-19'
   creada: '2026-12-17'
 macos-catalina/chatgpt-actual/README.en.md:
   cambiada: '2026-12-19'
@@ -285,6 +285,12 @@ macos-catalina/control-desde-movil/README.en.md:
 macos-catalina/control-desde-movil/README.md:
   cambiada: '2026-12-17'
   creada: '2026-12-02'
+macos-catalina/deepseek/README.en.md:
+  cambiada: '2026-12-19'
+  creada: '2026-12-19'
+macos-catalina/deepseek/README.md:
+  cambiada: '2026-12-19'
+  creada: '2026-12-19'
 macos-catalina/discord-actual/README.en.md:
   cambiada: '2026-12-19'
   creada: '2026-12-17'
@@ -328,16 +334,16 @@ macos-catalina/iconos-apps/README.md:
   cambiada: '2026-12-17'
   creada: '2026-12-02'
 macos-catalina/notion-actual/README.en.md:
-  cambiada: '2026-12-17'
+  cambiada: '2026-12-19'
   creada: '2026-12-17'
 macos-catalina/notion-actual/README.md:
-  cambiada: '2026-12-17'
+  cambiada: '2026-12-19'
   creada: '2026-12-17'
 macos-catalina/obsidian-actual/README.en.md:
-  cambiada: '2026-12-17'
+  cambiada: '2026-12-19'
   creada: '2026-12-17'
 macos-catalina/obsidian-actual/README.md:
-  cambiada: '2026-12-17'
+  cambiada: '2026-12-19'
   creada: '2026-12-17'
 macos-catalina/phonebox/README.en.md:
   cambiada: '2026-12-17'
@@ -346,10 +352,10 @@ macos-catalina/phonebox/README.md:
   cambiada: '2026-12-17'
   creada: '2026-12-08'
 macos-catalina/postman-actual/README.en.md:
-  cambiada: '2026-12-17'
+  cambiada: '2026-12-19'
   creada: '2026-12-17'
 macos-catalina/postman-actual/README.md:
-  cambiada: '2026-12-17'
+  cambiada: '2026-12-19'
   creada: '2026-12-17'
 macos-catalina/red-y-dns/README.en.md:
   cambiada: '2026-12-17'
@@ -358,10 +364,10 @@ macos-catalina/red-y-dns/README.md:
   cambiada: '2026-12-17'
   creada: '2026-12-02'
 macos-catalina/signal-actual/README.en.md:
-  cambiada: '2026-12-17'
+  cambiada: '2026-12-19'
   creada: '2026-12-17'
 macos-catalina/signal-actual/README.md:
-  cambiada: '2026-12-17'
+  cambiada: '2026-12-19'
   creada: '2026-12-17'
 macos-catalina/skills-claude-code/README.en.md:
   cambiada: '2026-12-17'
@@ -394,10 +400,10 @@ macos-catalina/uv-python-graphify/README.md:
   cambiada: '2026-12-17'
   creada: '2026-12-02'
 macos-catalina/vscode-actual/README.en.md:
-  cambiada: '2026-12-17'
+  cambiada: '2026-12-19'
   creada: '2026-12-17'
 macos-catalina/vscode-actual/README.md:
-  cambiada: '2026-12-17'
+  cambiada: '2026-12-19'
   creada: '2026-12-17'
 macos-catalina/vscode/README.en.md:
   cambiada: '2026-12-17'
