@@ -3,6 +3,8 @@
 🇬🇧 [English version](README.en.md)
 
 > **Estado: ✅ funciona.** El Postman actual pide **macOS 12 Monterey**. Estos scripts descargan el Postman oficial y lo adaptan **en tu Mac** con dylibs puente, el mismo kit que [Notion actual](../notion-actual). Te queda **«Postman Actual»** en Aplicaciones, y con él puedes enviar peticiones incluso sin cuenta.
+>
+> ✅ **Validada por el usuario en su Mac** (MacBook Pro de 2013 con macOS 10.15.7): la ha usado a mano y funciona.
 
 | Ficha | |
 |---|---|
@@ -40,7 +42,7 @@ Abre **Postman Actual** desde Aplicaciones. Inicia sesión o pulsa **Continue wi
    - Deja solo la parte Intel y quita las firmas (`tools/unsign.py` si `codesign` no puede).
    - Compila 20 dylibs puente (`compat/`), reenlaza y baja el `minos` a 10.15.
    - Cambia el id a `com.postmanlabs.mac.actual` y firma en local.
-3. **Lanzador** (`PORT_FLAGS`): «Postman Actual» abre Postman con `--disable-features=MacWebContentsOcclusion`.
+3. **Argumentos fijos** (`PORT_FLAGS`): el puente de AppKit abre Postman con `--disable-features=MacWebContentsOcclusion` (`compat/args.c`), sin lanzador.
 
 ## Qué funciona y qué no
 

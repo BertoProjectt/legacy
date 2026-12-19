@@ -3,6 +3,8 @@
 🇬🇧 [English version](README.en.md) · ¿Buscas la reconstrucción completa sobre Electron 32? Ver [Claude Desktop en Catalina](../claude-desktop)
 
 > **Estado: ✅ arranca y carga claude.ai, sin uso del ordenador.** Claude Desktop pide **macOS 13 Ventura**. Esta carpeta es otro camino distinto de [la guía de siempre](../claude-desktop): en vez de pasar el código de la app a Electron 32, deja la app **tal cual, con su Electron 45 (Chromium 156)**, y la adapta con dylibs puente, igual que [Chrome actual](../chrome-actual). Te queda **«Claude Actual»** al lado de tu Claude de siempre, con su propia carpeta de datos.
+>
+> ✅ **Validada por el usuario en su Mac** (MacBook Pro de 2013 con macOS 10.15.7): la ha usado a mano y funciona.
 
 | Ficha | |
 |---|---|

@@ -3,6 +3,8 @@
 🇪🇸 [Versión en español](README.md)
 
 > **Status: ✅ works (tested up to linking with the phone).** Current Signal Desktop needs **macOS 13 Ventura**. These scripts download the official Signal and adapt it **on your Mac** with bridge dylibs, the same kit as [current Obsidian](../obsidian-actual/README.en.md), plus a one-line patch so the window doesn't hang on the logo. You get **"Signal Actual"** in Applications.
+>
+> ✅ **Validated by the user on their Mac** (2013 MacBook Pro, macOS 10.15.7): used by hand, it works.
 
 | Fact sheet | |
 |---|---|

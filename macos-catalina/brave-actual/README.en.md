@@ -3,6 +3,8 @@
 🇪🇸 [Versión en español](README.md)
 
 > **Status: ✅ works, without GPU acceleration.** Current Brave needs **macOS 13 Ventura**. These scripts download the official Brave and adapt it **on your Mac** with the same method as [current Chrome](../chrome-actual/README.en.md): bridge dylibs, two sandbox rules fixed for 10.15, and a launcher. You get **"Brave Actual"** next to your usual Brave, with its own profile and keychain key, and no updater.
+>
+> ✅ **Validated by the user on their Mac** (2013 MacBook Pro, macOS 10.15.7): used by hand, it works.
 
 | Fact sheet | |
 |---|---|

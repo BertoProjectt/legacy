@@ -1,6 +1,6 @@
 #!/bin/bash
 # ChatGPT actual (app de escritorio, pide macOS 13) para macOS 10.15 Catalina con dylibs puente.
-# Uso: bash build.sh [ChatGPT-darwin-x64.zip]   -> dist/ChatGPT Actual.app
+# Uso: bash build.sh [ChatGPT-darwin-x64.zip]   -> dist/ChatGPT.app
 set -euo pipefail
 W="$(cd "$(dirname "$0")" && pwd)"; cd "$W"
 ZIP="${1:-}"
@@ -23,5 +23,5 @@ python3 tools/patchstr.py "$FW" "raw:iokit-open-service=>iokit-open" "raw:iokit-
 # El icono animado del Dock tampoco carga en 10.15.
 PORT_REMOVE="Contents/Resources/Hyperdrive.app:Contents/Resources/Skydive.app:Contents/Resources/Spot.app:Contents/PlugIns/CodexDockTilePlugin.docktileplugin:Contents/Resources/native/sky.node:Contents/Resources/native/launch-services-helper:Contents/Resources/native/bare-modifier-monitor:Contents/Resources/native/system-audio-spectrum:Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app" \
 PORT_FLAGS="--disable-features=MacWebContentsOcclusion" \
-  bash tools/port.sh "$T/ChatGPT.app" "$W/dist/ChatGPT Actual.app" com.openai.codex.actual "ChatGPT Actual"
-echo "Listo: $W/dist/ChatGPT Actual.app"
+  bash tools/port.sh "$T/ChatGPT.app" "$W/dist/ChatGPT.app" com.openai.codex.actual "ChatGPT"
+echo "Listo: $W/dist/ChatGPT.app"

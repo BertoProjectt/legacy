@@ -2,7 +2,9 @@
 
 🇪🇸 [Versión en español](README.md) · Prefer an old, unpatched version? See [VS Code 1.94/1.97](../vscode/README.en.md)
 
-> **Status: ✅ works.** Current VS Code needs **macOS 12 Monterey**, because its Electron 43 is built for macOS 12. These scripts download the official VS Code from Microsoft and adapt it to Catalina **on your Mac**: they lower its minimum version, add the system functions it is missing (bridge dylibs) and sign it locally. You get **"VS Code Actual"** next to your usual VS Code, with the **Claude Code 2.x extension** and its native binary working.
+> **Status: ✅ works.** Current VS Code needs **macOS 12 Monterey**, because its Electron 43 is built for macOS 12. These scripts download the official VS Code from Microsoft and adapt it to Catalina **on your Mac**: they lower its minimum version, add the system functions it is missing (bridge dylibs) and sign it locally. You get **"Visual Studio Code"** in Applications, replacing the old 1.97, with the **Claude Code 2.x extension** and its native binary working.
+>
+> ✅ **Validated by the user on their Mac** (2013 MacBook Pro, macOS 10.15.7): used by hand, it works.
 
 | Fact sheet | |
 |---|---|
@@ -26,13 +28,13 @@ You need the Command Line Tools (`xcode-select --install`) and about 2 GB free.
 git clone --depth 1 https://github.com/BertoProjectt/legacy.git
 cd legacy/macos-catalina/vscode-actual
 less build.sh install.sh      # read them before running them
-bash build.sh                 # about 2 minutes -> dist/VS Code Actual.app
-bash install.sh               # -> /Applications/VS Code Actual.app
+bash build.sh                 # about 2 minutes -> dist/Visual Studio Code.app
+bash install.sh               # -> /Applications/Visual Studio Code.app
 ```
 
 `build.sh` downloads the latest stable VS Code. To repeat exactly the tested version, download the 1.151.0 zip first and pass it in: `bash build.sh VSCode-darwin.zip`.
 
-Open **VS Code Actual** from Applications. From the terminal there is also `~/.local/bin/code-actual`.
+Open **Visual Studio Code** from Applications. From the terminal there is also `~/.local/bin/code-actual`.
 
 ## What `build.sh` does
 
@@ -79,7 +81,7 @@ Open **VS Code Actual** from Applications. From the terminal there is also `~/.l
 ## Uninstall
 
 ```bash
-mv "/Applications/VS Code Actual.app" ~/.Trash/
+mv "/Applications/Visual Studio Code.app" ~/.Trash/
 rm -f ~/.local/bin/code-actual
 # Optional, also removes this copy's settings and extensions:
 mv "$HOME/Library/Application Support/Code Actual" ~/.vscode-actual ~/.Trash/
@@ -97,13 +99,13 @@ On macOS 11 Big Sur fewer dylibs are needed. Follow [the adaptation guide](../..
 Yes. The official VS Code 1.151 needs macOS 12, but the scripts in this folder adapt it on your Mac: they lower its minimum version, add the macOS 11–14 functions it is missing with bridge dylibs and sign it locally. We tested it on a 2013 MacBook Pro running macOS 10.15.7.
 
 **Does the Claude Code 2.x extension work on Catalina?**
-Yes, in "VS Code Actual". Its native binary needs macOS 13, so `install.sh` sets `claudeCode.claudeProcessWrapper` so it is relinked against the bridge dylibs when it starts. Tested with 2.1.350.
+Yes. Its native binary needs macOS 13, so `install.sh` sets `claudeCode.claudeProcessWrapper` so it is relinked against the bridge dylibs when it starts. Tested with 2.1.350.
 
 **Is it safe? Am I downloading a modified VS Code from the internet?**
 Nothing modified is downloaded. The script fetches Microsoft's official zip, checks its signature and makes the changes on your Mac. It loses Microsoft's signature because it is re-signed locally, but SIP, Gatekeeper and the system are not touched.
 
-**Does it remove or change my usual VS Code?**
-No. It installs separately as "VS Code Actual", with its own settings and extensions folder (`~/.vscode-actual`).
+**What about my usual VS Code?**
+This one installs as "Visual Studio Code", the usual name, but with its own settings and extensions folder (`Code Actual`, `~/.vscode-actual`). If you already have the official VS Code (1.97, the last one for Catalina), `install.sh` warns you and leaves it alone: copy your settings (`~/Library/Application Support/Code/User`) and extensions over, then move the old one to the Trash.
 
 **How do I update it?**
 Run `bash build.sh` and `bash install.sh` again. Auto-update is off because the new version would arrive unpatched and would not open.

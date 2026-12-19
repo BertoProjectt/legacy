@@ -75,3 +75,36 @@ STUBCLASS(NSPreviewRepresentingActivityItem, NSObject)
 - (BOOL)allowsAutomaticKeyEquivalentMirroring { return YES; }
 - (void)setAllowsAutomaticKeyEquivalentMirroring:(BOOL)v { }
 @end
+// Catalina: Electron (trafficLightPosition) coloca los botones de la ventana contando con la barra de título
+// más alta de macOS 11+. En 10.15 la barra mide 22 pt y los botones quedan cortados por arriba. Si un botón
+// estándar cae por encima de la barra (y < 0), se agranda la barra para que quepa centrado, como en el original.
+static char kBase, kNeed;
+static void tl_install(void) {
+  Class cc = NSClassFromString(@"NSTitlebarContainerView"); if (!cc) return;
+  { SEL sel = @selector(setFrame:); Method om = class_getInstanceMethod(cc, sel); IMP o = method_getImplementation(om);
+    IMP n = imp_implementationWithBlock(^(NSView *self, NSRect r) {
+      objc_setAssociatedObject(self, &kBase, @(r.size.height), OBJC_ASSOCIATION_RETAIN_NONATOMIC);
+      CGFloat need = [objc_getAssociatedObject(self, &kNeed) doubleValue];
+      if (need > r.size.height) { r.origin.y -= need - r.size.height; r.size.height = need; }
+      ((void (*)(id, SEL, NSRect))o)(self, sel, r); });
+    if (!class_addMethod(cc, sel, n, method_getTypeEncoding(om))) method_setImplementation(om, n); }
+  for (NSString *name in @[@"_NSThemeCloseWidget", @"_NSThemeWidget", @"_NSThemeZoomWidget"]) {
+    Class bc = NSClassFromString(name); if (!bc) continue;
+    SEL sel = @selector(setFrameOrigin:); Method om = class_getInstanceMethod(bc, sel); IMP o = method_getImplementation(om);
+    IMP n = imp_implementationWithBlock(^(NSView *self, NSPoint p) {
+      NSView *cv = self.superview.superview;
+      if (p.y < 0 && [cv isKindOfClass:cc]) {
+        NSNumber *b = objc_getAssociatedObject(cv, &kBase);
+        CGFloat base = b ? b.doubleValue : NSHeight(cv.frame), bh = NSHeight(self.frame);
+        CGFloat m = base - bh - p.y, need = bh + 2 * m;
+        if (need > NSHeight(cv.frame)) {
+          objc_setAssociatedObject(cv, &kNeed, @(need), OBJC_ASSOCIATION_RETAIN_NONATOMIC);
+          NSRect r = cv.frame; r.size.height = base; r.origin.y = NSMaxY(cv.frame) - base; [cv setFrame:r];
+        }
+        p.y = NSHeight(cv.frame) - bh - m;
+      }
+      ((void (*)(id, SEL, NSPoint))o)(self, sel, p); });
+    if (!class_addMethod(bc, sel, n, method_getTypeEncoding(om))) method_setImplementation(om, n);
+  }
+}
+__attribute__((constructor)) static void tl_init(void) { tl_install(); }

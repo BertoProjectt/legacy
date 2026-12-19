@@ -50,6 +50,20 @@ defaults:
 
 # --- SEO por página (descripción e idioma) ---
   - scope:
+      path: "macos-catalina/deepseek/README.en.md"
+    values:
+      title: "DeepSeek app on macOS Catalina 10.15 (official chat, tested)"
+      lang: en
+      locale: en_US
+      description: "DeepSeek has no Mac app for chatting. One script builds a DeepSeek app for Catalina with Electron 32 and the official chat.deepseek.com, with its original icon. Tested."
+  - scope:
+      path: "macos-catalina/deepseek/README.md"
+    values:
+      title: "App de DeepSeek en macOS Catalina 10.15 (chat oficial, probado)"
+      lang: es
+      locale: es_ES
+      description: "DeepSeek no tiene app de Mac para chatear. Un script crea una app DeepSeek para Catalina con Electron 32 y el chat oficial chat.deepseek.com, con su icono original. Probado."
+  - scope:
       path: "macos-catalina/claude-desktop-actual/README.en.md"
     values:
       title: "Current Claude Desktop on macOS Catalina 10.15 (19.39, original Electron)"

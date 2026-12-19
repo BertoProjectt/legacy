@@ -1,6 +1,6 @@
 #!/bin/bash
 # Obsidian actual (pide macOS 12) para macOS 10.15 Catalina con dylibs puente.
-# Uso: bash build.sh [Obsidian.dmg]   -> dist/Obsidian Actual.app
+# Uso: bash build.sh [Obsidian.dmg]   -> dist/Obsidian.app
 set -euo pipefail
 W="$(cd "$(dirname "$0")" && pwd)"; cd "$W"
 DMG="${1:-}"
@@ -14,5 +14,5 @@ echo "Comprobando la firma de Dynalist Inc. (Obsidian, 6JSW4SJWN9)"
 codesign --verify "$M/Obsidian.app" || { echo "Firma no válida"; exit 1; }
 case "$(codesign -dvv "$M/Obsidian.app" 2>&1)" in *TeamIdentifier=6JSW4SJWN9*) ;; *) echo "No es de Obsidian"; exit 1;; esac
 # la vista previa de QuickLook (Swift, libswiftos de macOS 11) no es imprescindible
-PORT_REMOVE="Contents/PlugIns/ObsidianQuickLook.appex" bash tools/port.sh "$M/Obsidian.app" "$W/dist/Obsidian Actual.app" md.obsidian.actual "Obsidian Actual"
-echo "Listo: $W/dist/Obsidian Actual.app"
+PORT_REMOVE="Contents/PlugIns/ObsidianQuickLook.appex" bash tools/port.sh "$M/Obsidian.app" "$W/dist/Obsidian.app" md.obsidian.actual "Obsidian"
+echo "Listo: $W/dist/Obsidian.app"

@@ -2,7 +2,9 @@
 
 🇬🇧 [English version](README.en.md) · ¿Solo quieres Codex en la terminal? Ver [Codex en Catalina](../codex)
 
-> **Estado: ✅ funciona, sin uso del ordenador.** La app de escritorio de ChatGPT (ahora la misma que Codex) pide **macOS 13 Ventura**. Estos scripts descargan la app oficial de OpenAI y la adaptan **en tu Mac** con dylibs puente, igual que [Chrome actual](../chrome-actual). Te queda **«ChatGPT Actual»** en Aplicaciones, que abre ya con tu cuenta si usas Codex.
+> **Estado: ✅ funciona, sin uso del ordenador.** La app de escritorio de ChatGPT (ahora la misma que Codex) pide **macOS 13 Ventura**. Estos scripts descargan la app oficial de OpenAI y la adaptan **en tu Mac** con dylibs puente, igual que [Chrome actual](../chrome-actual). Te queda **«ChatGPT»** en Aplicaciones, que abre ya con tu cuenta si usas Codex.
+>
+> ✅ **Validada por el usuario en su Mac** (MacBook Pro de 2013 con macOS 10.15.7): la ha usado a mano y funciona.
 
 | Ficha | |
 |---|---|
@@ -29,8 +31,8 @@ Necesitas las Command Line Tools (`xcode-select --install`) y unos 3 GB libres.
 git clone --depth 1 https://github.com/BertoProjectt/legacy.git
 cd legacy/macos-catalina/chatgpt-actual
 less build.sh install.sh      # léelos antes de ejecutarlos
-bash build.sh                 # unos 6 minutos -> dist/ChatGPT Actual.app
-bash install.sh               # -> /Applications/ChatGPT Actual.app
+bash build.sh                 # unos 6 minutos -> dist/ChatGPT.app
+bash install.sh               # -> /Applications/ChatGPT.app
 ```
 
 Si ya usas [Codex en la terminal](../codex), la app aprovecha esa sesión (`~/.codex`) y entra directamente con tu cuenta.
@@ -41,7 +43,8 @@ Si ya usas [Codex en la terminal](../codex), la app aprovecha esa sesión (`~/.c
 2. Parchea el sandbox de la GPU en `Codex Framework`, sin cambiar su tamaño: `iokit-open-service` e `iokit-open-user-client` → `iokit-open`.
 3. Quita los ayudantes que no pueden ir en 10.15 (`PORT_REMOVE`, lista en el script).
 4. Llama a `tools/port.sh`: dylibs puente, reenlazado, `minos` 10.15, id `com.openai.codex.actual` y firma local.
-5. Lanzador (`PORT_FLAGS`): «ChatGPT Actual» abre la app con `--disable-features=MacWebContentsOcclusion`.
+5. Argumentos fijos (`PORT_FLAGS`): el puente de AppKit le añade `--disable-features=MacWebContentsOcclusion` al arrancar (`compat/args.c`), sin lanzador, para que macOS reconozca la app abierta.
+6. Firma el ejecutable real con el id de la app: si no, macOS no le deja mandar notificaciones.
 
 ## Qué funciona y qué no
 
@@ -51,6 +54,9 @@ Si ya usas [Codex en la terminal](../codex), la app aprovecha esa sesión (`~/.c
 | Sesión iniciada (aprovecha la de Codex) | ✅ |
 | Pantalla de bienvenida de la app | ✅ |
 | Usar la app con tu cuenta | ✅ probado a mano |
+| Botones de la ventana (cerrar, minimizar, ampliar) en su sitio | ✅ arreglado en el puente de AppKit |
+| Notificaciones con la app abierta | ✅ la primera vez macOS pregunta: pulsa «Permitir» |
+| Avisos «push» con la app cerrada | ❌ necesitan el permiso de Apple de OpenAI, que una app adaptada no tiene |
 | Uso del ordenador (Computer Use) | ❌ quitado: pide macOS 26 |
 | Atajo global de chat rápido e icono animado del Dock | ❌ quitados |
 | Aceleración GPU | ❌ todo se dibuja por software |
@@ -59,7 +65,7 @@ Si ya usas [Codex en la terminal](../codex), la app aprovecha esa sesión (`~/.c
 ## Desinstalar
 
 ```bash
-mv "/Applications/ChatGPT Actual.app" ~/.Trash/
+mv "/Applications/ChatGPT.app" ~/.Trash/
 mv "$HOME/Library/Application Support/Codex" ~/.Trash/   # opcional: datos de la app (tu Codex de terminal no se toca)
 ```
 

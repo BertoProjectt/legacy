@@ -1,0 +1,8 @@
+{
+  "name": "deepseek-catalina",
+  "productName": "DeepSeek",
+  "version": "1.0.0",
+  "description": "DeepSeek (chat.deepseek.com) en una ventana propia, con Electron 32 (el último que arranca en macOS 10.15 Catalina)",
+  "main": "main.js",
+  "license": "MIT"
+}

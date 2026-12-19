@@ -2,7 +2,9 @@
 
 🇬🇧 [English version](README.en.md)
 
-> **Estado: ✅ funciona.** El Obsidian actual pide **macOS 12 Monterey** (su Electron 43 está compilado para macOS 12). Estos scripts descargan el Obsidian oficial y lo adaptan **en tu Mac** con dylibs puente, el mismo kit que [Discord actual](../discord-actual). Te queda **«Obsidian Actual»** en Aplicaciones, que abre tus bóvedas de siempre.
+> **Estado: ✅ funciona.** El Obsidian actual pide **macOS 12 Monterey** (su Electron 43 está compilado para macOS 12). Estos scripts descargan el Obsidian oficial y lo adaptan **en tu Mac** con dylibs puente, el mismo kit que [Discord actual](../discord-actual). Te queda **«Obsidian»** en Aplicaciones, que abre tus bóvedas de siempre.
+>
+> ✅ **Validada por el usuario en su Mac** (MacBook Pro de 2013 con macOS 10.15.7): la ha usado a mano y funciona.
 
 | Ficha | |
 |---|---|
@@ -24,11 +26,22 @@ Necesitas las Command Line Tools (`xcode-select --install`) y unos 2 GB libres.
 git clone --depth 1 https://github.com/BertoProjectt/legacy.git
 cd legacy/macos-catalina/obsidian-actual
 less build.sh install.sh tools/port.sh   # léelos antes de ejecutarlos
-bash build.sh                 # unos 3 minutos -> dist/Obsidian Actual.app
-bash install.sh               # -> /Applications/Obsidian Actual.app
+bash build.sh                 # unos 3 minutos -> dist/Obsidian.app
+bash install.sh               # -> /Applications/Obsidian.app
 ```
 
-Abre **Obsidian Actual** desde Aplicaciones y elige tu bóveda. Si ya usabas Obsidian en otro Mac, la bóveda es una carpeta normal: ábrela con «Abrir carpeta como bóveda».
+Abre **Obsidian** desde Aplicaciones y elige tu bóveda. Si ya usabas Obsidian en otro Mac, la bóveda es una carpeta normal: ábrela con «Abrir carpeta como bóveda».
+
+## Sincronizar la bóveda con GitHub (como en el móvil)
+
+Si tu bóveda vive en un repositorio de GitHub (por ejemplo, la usas en el móvil con Obsidian Git), el Mac puede sincronizarla solo:
+
+1. Clónala en una carpeta normal: `git clone https://github.com/<usuario>/<repo>.git ~/Documents/<Bóveda>` (con `gh auth login` hecho, git usa tu sesión de `gh`).
+2. En Obsidian: «Abrir carpeta como bóveda» → esa carpeta.
+3. Ajustes → Complementos de la comunidad → activa **Git** (Obsidian Git, de Vinzent03).
+4. En sus ajustes: *Auto commit-and-sync interval* = 5, *Auto pull interval* = 5 y *Pull on startup* activado.
+
+Así, al abrir Obsidian trae los cambios del móvil, y cada 5 minutos guarda y sube los tuyos. Probado en 10.15.7 con Obsidian Git 2.45: una nota creada en el Mac llegó a GitHub y su borrado también.
 
 ## Qué hace `build.sh`
 
@@ -57,7 +70,7 @@ Abre **Obsidian Actual** desde Aplicaciones y elige tu bóveda. Si ya usabas Obs
 ## Desinstalar
 
 ```bash
-mv "/Applications/Obsidian Actual.app" ~/.Trash/
+mv "/Applications/Obsidian.app" ~/.Trash/
 # Opcional: ajustes de la app (tus bóvedas son carpetas aparte y no se tocan)
 mv "$HOME/Library/Application Support/obsidian" ~/.Trash/
 ```

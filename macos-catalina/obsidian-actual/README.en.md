@@ -2,7 +2,9 @@
 
 🇪🇸 [Versión en español](README.md)
 
-> **Status: ✅ works.** Current Obsidian needs **macOS 12 Monterey**, because its Electron 43 is built for macOS 12. These scripts download the official Obsidian and adapt it **on your Mac** with bridge dylibs, the same kit as [current Discord](../discord-actual/README.en.md). You get **"Obsidian Actual"** in Applications, and it opens your usual vaults.
+> **Status: ✅ works.** Current Obsidian needs **macOS 12 Monterey**, because its Electron 43 is built for macOS 12. These scripts download the official Obsidian and adapt it **on your Mac** with bridge dylibs, the same kit as [current Discord](../discord-actual/README.en.md). You get **"Obsidian"** in Applications, and it opens your usual vaults.
+>
+> ✅ **Validated by the user on their Mac** (2013 MacBook Pro, macOS 10.15.7): used by hand, it works.
 
 | Fact sheet | |
 |---|---|
@@ -24,11 +26,22 @@ You need the Command Line Tools (`xcode-select --install`) and about 2 GB free.
 git clone --depth 1 https://github.com/BertoProjectt/legacy.git
 cd legacy/macos-catalina/obsidian-actual
 less build.sh install.sh tools/port.sh   # read them before running them
-bash build.sh                 # about 3 minutes -> dist/Obsidian Actual.app
-bash install.sh               # -> /Applications/Obsidian Actual.app
+bash build.sh                 # about 3 minutes -> dist/Obsidian.app
+bash install.sh               # -> /Applications/Obsidian.app
 ```
 
-Open **Obsidian Actual** from Applications and pick your vault. If you already used Obsidian on another Mac, your vault is a normal folder: open it with "Open folder as vault".
+Open **Obsidian** from Applications and pick your vault. If you already used Obsidian on another Mac, your vault is a normal folder: open it with "Open folder as vault".
+
+## Sync the vault with GitHub (like on your phone)
+
+If your vault lives in a GitHub repository (for example, you use it on your phone with Obsidian Git), the Mac can sync it on its own:
+
+1. Clone it into a normal folder: `git clone https://github.com/<user>/<repo>.git ~/Documents/<Vault>` (after `gh auth login`, git uses your `gh` session).
+2. In Obsidian: "Open folder as vault" → that folder.
+3. Settings → Community plugins → enable **Git** (Obsidian Git, by Vinzent03).
+4. In its settings: *Auto commit-and-sync interval* = 5, *Auto pull interval* = 5 and *Pull on startup* on.
+
+Obsidian then pulls your phone's changes when it opens, and commits and pushes yours every 5 minutes. Tested on 10.15.7 with Obsidian Git 2.45: a note created on the Mac reached GitHub, and so did its deletion.
 
 ## What `build.sh` does
 
@@ -57,7 +70,7 @@ Open **Obsidian Actual** from Applications and pick your vault. If you already u
 ## Uninstall
 
 ```bash
-mv "/Applications/Obsidian Actual.app" ~/.Trash/
+mv "/Applications/Obsidian.app" ~/.Trash/
 # Optional: app settings (your vaults are separate folders and are not touched)
 mv "$HOME/Library/Application Support/obsidian" ~/.Trash/
 ```

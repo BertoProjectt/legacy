@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](README.en.md)
 
-> **Estado: ✅ funciona (probado hasta el inicio de sesión).** La app de escritorio de Notion pide **macOS 13 Ventura**. Estos scripts descargan el Notion oficial y lo adaptan **en tu Mac** con dylibs puente, el mismo kit que [Signal actual](../signal-actual), y un lanzador que evita que la ventana se quede en blanco. Te queda **«Notion Actual»** en Aplicaciones.
+> **Estado: ✅ funciona (probado hasta el inicio de sesión).** La app de escritorio de Notion pide **macOS 13 Ventura**. Estos scripts descargan el Notion oficial y lo adaptan **en tu Mac** con dylibs puente, el mismo kit que [Signal actual](../signal-actual), y un ajuste que evita que la ventana se quede en blanco. Te queda **«Notion»** en Aplicaciones.
 
 | Ficha | |
 |---|---|
@@ -28,11 +28,11 @@ Necesitas las Command Line Tools (`xcode-select --install`) y unos 2 GB libres.
 git clone --depth 1 https://github.com/BertoProjectt/legacy.git
 cd legacy/macos-catalina/notion-actual
 less build.sh install.sh tools/port.sh   # léelos antes de ejecutarlos
-bash build.sh                 # unos 4 minutos -> dist/Notion Actual.app
-bash install.sh               # -> /Applications/Notion Actual.app
+bash build.sh                 # unos 4 minutos -> dist/Notion.app
+bash install.sh               # -> /Applications/Notion.app
 ```
 
-Abre **Notion Actual** desde Aplicaciones y pulsa **Continuar en el navegador** para iniciar sesión. El navegador te devuelve a la app al terminar.
+Abre **Notion** desde Aplicaciones y pulsa **Continuar en el navegador** para iniciar sesión. El navegador te devuelve a la app al terminar.
 
 ## Qué hace `build.sh`
 
@@ -42,7 +42,7 @@ Abre **Notion Actual** desde Aplicaciones y pulsa **Continuar en el navegador** 
    - Quita las firmas; si `codesign` no puede, lo hace `tools/unsign.py`.
    - Compila 20 dylibs puente (`compat/`) y reenlaza con `install_name_tool`. Si después no queda sitio en la cabecera para la firma, `tools/relink.py` deshace el cambio y usa nombres cortos.
    - Baja el `minos` a 10.15, cambia el id a `notion.id.actual` y firma en local.
-3. **Lanzador** (`PORT_FLAGS`): «Notion Actual» es un script de tres líneas que abre Notion con `--disable-features=MacWebContentsOcclusion`, el mismo arreglo que en [Chrome actual](../chrome-actual).
+3. **Argumentos fijos** (`PORT_FLAGS`): el puente de AppKit le añade `--disable-features=MacWebContentsOcclusion` al arrancar (`compat/args.c`), el mismo arreglo que en [Chrome actual](../chrome-actual). Antes era un lanzador, pero con él macOS no reconocía la app abierta y el enlace `notion://` con el que el navegador te devuelve a la app al iniciar sesión se perdía.
 
 ## Qué funciona y qué no
 
@@ -52,14 +52,15 @@ Abre **Notion Actual** desde Aplicaciones y pulsa **Continuar en el navegador** 
 | Pantalla de inicio de sesión, a 60 fps | ✅ |
 | Módulo nativo de Notion (`mac_utils.node`) | ✅ sin errores de carga |
 | Avisos del llavero al arrancar | ✅ ninguno |
-| Volver del navegador a la app tras iniciar sesión, páginas, modo sin conexión | ❔ sin probar: no iniciamos sesión |
+| Recibir el enlace `notion://` del navegador al iniciar sesión | ✅ arreglado: antes la app se quedaba cargando y volvía atrás |
+| Páginas y modo sin conexión con tu cuenta | ❔ sin probar |
 | Aceleración GPU | ❌ todo se dibuja por software |
 | Actualizaciones automáticas | 🚫 la versión nueva llegaría sin adaptar. Para actualizar, vuelve a ejecutar `build.sh` e `install.sh` |
 
 ## Desinstalar
 
 ```bash
-mv "/Applications/Notion Actual.app" ~/.Trash/
+mv "/Applications/Notion.app" ~/.Trash/
 # Opcional: sesión y caché (tus páginas están en la nube de Notion)
 mv "$HOME/Library/Application Support/Notion" ~/.Trash/
 ```
@@ -72,8 +73,8 @@ Sí. La app oficial de Notion pide macOS 13, pero los scripts de esta carpeta la
 **¿No es lo mismo que usar Notion en el navegador?**
 Casi. La app añade ventana propia, atajos de teclado, notificaciones y modo sin conexión. Si solo quieres editar páginas, Notion en el navegador también funciona en Catalina.
 
-**¿Por qué hace falta un lanzador?**
-En Catalina, Chromium cree que la ventana está tapada y deja de dibujar la página. El lanzador abre Notion con `--disable-features=MacWebContentsOcclusion`, que desactiva esa detección.
+**¿Por qué ese argumento de más?**
+En Catalina, Chromium cree que la ventana está tapada y deja de dibujar la página. El puente de AppKit abre Notion con `--disable-features=MacWebContentsOcclusion`, que desactiva esa detección. Ya no es un script lanzador: con él, el enlace del navegador al iniciar sesión no llegaba a la app.
 
 **¿Cómo se actualiza?**
 Vuelve a ejecutar `build.sh` e `install.sh`: siempre descargan el Notion más reciente.

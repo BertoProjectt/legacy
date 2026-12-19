@@ -1,11 +1,11 @@
 #!/bin/bash
 # VS Code actual (Electron moderno, minos 12) para macOS 10.15 Catalina con dylibs puente.
-# Uso: bash build.sh [vscode-darwin-x64.zip]   -> dist/VS Code Actual.app
+# Uso: bash build.sh [vscode-darwin-x64.zip]   -> dist/Visual Studio Code.app
 set -euo pipefail
 W="$(cd "$(dirname "$0")" && pwd)"; cd "$W"
 ZIP="${1:-$W/dl/vscode.zip}"
 if [ ! -f "$ZIP" ]; then mkdir -p dl; curl -fL -o "$ZIP" "https://update.code.visualstudio.com/latest/darwin/stable"; fi
-OUT="$W/dist/VS Code Actual.app"; C="$OUT/Contents"
+OUT="$W/dist/Visual Studio Code.app"; C="$OUT/Contents"
 if [ -z "${COMPAT_ONLY:-}" ]; then
 rm -rf build dist; mkdir -p build dist
 echo "[1/6] Extrayendo $ZIP"
@@ -56,7 +56,7 @@ done
 echo "[4/6] Info.plist y product.json (datos aparte, sin autoactualización)"
 find "$C" -name Info.plist -maxdepth 6 | while read -r p; do /usr/libexec/PlistBuddy -c "Set :LSMinimumSystemVersion 10.15" "$p" 2>/dev/null || true; done
 P="$C/Info.plist"
-/usr/libexec/PlistBuddy -c "Set :CFBundleIdentifier com.microsoft.VSCodeActual" -c "Set :CFBundleDisplayName VS Code Actual" "$P"
+/usr/libexec/PlistBuddy -c "Set :CFBundleIdentifier com.microsoft.VSCodeActual" -c "Set :CFBundleDisplayName Visual Studio Code" -c "Set :CFBundleName Code" "$P"
 python3 tools/product.py "$C/Resources/app/product.json"
 fi
 echo "[5/6] Quitando cuarentena"

@@ -34,7 +34,13 @@ cc libAuthenticationServicesCompat.dylib authsvc.m $SL/AuthenticationServices.fr
 cc libGameControllerCompat.dylib gc.m $SL/GameController.framework/Versions/A/GameController -- -framework Foundation
 cc libCoreAudioCompat.dylib coreaudio.m $SL/CoreAudio.framework/Versions/A/CoreAudio -- -framework Foundation
 cc libMetalCompat.dylib metal.m $SL/Metal.framework/Versions/A/Metal -- -framework Foundation
-cc libAppKitCompat.dylib appkit.m $SL/AppKit.framework/Versions/C/AppKit -- -framework Foundation -framework CoreServices
+# en apps de Electron, el puente de AppKit también añade los argumentos de PORT_FLAGS (args.c) sin lanzador
+MEXE=$(/usr/libexec/PlistBuddy -c "Print :CFBundleExecutable" "$C/Info.plist")
+MAINFN=$(nm -u "$C/MacOS/$MEXE" 2>/dev/null | grep -oE '^_(ElectronMain|ChromeMain)$' | head -1 | tr -d _)
+if [ -n "$MAINFN" ]; then
+  clang $F "$K/compat/appkit.m" "$K/compat/args.c" -I"$K/compat" -Wl,-reexport_library,$SL/AppKit.framework/Versions/C/AppKit \
+    -framework Foundation -framework CoreServices -install_name @loader_path/libAppKitCompat.dylib -o "$CD/libAppKitCompat.dylib"
+else cc libAppKitCompat.dylib appkit.m $SL/AppKit.framework/Versions/C/AppKit -- -framework Foundation -framework CoreServices; fi
 cc libWebKitCompat.dylib webkit.m $SL/WebKit.framework/Versions/A/WebKit -- -framework Foundation
 cc libAccessibilityCompat.dylib a11y.m -- -framework Foundation
 cc libLAEmbeddedUICompat.dylib laui.m -- -framework Foundation
@@ -56,20 +62,36 @@ find "$C" -name Info.plist | while read -r p; do /usr/libexec/PlistBuddy -c "Set
 P="$C/Info.plist"
 /usr/libexec/PlistBuddy -c "Set :CFBundleIdentifier $BID" "$P"
 /usr/libexec/PlistBuddy -c "Set :CFBundleDisplayName $NAME" "$P" 2>/dev/null || /usr/libexec/PlistBuddy -c "Add :CFBundleDisplayName string $NAME" "$P"
+/usr/libexec/PlistBuddy -c "Set :CFBundleName $NAME" "$P" 2>/dev/null || true
 /usr/libexec/PlistBuddy -c "Delete :SUFeedURL" "$P" 2>/dev/null || true
 # sin actualizador de Squirrel: una versión nueva llegaría sin adaptar y la app dejaría de abrir en 10.15
 SH="$C/Frameworks/Squirrel.framework/Versions/A/Resources/ShipIt"; [ -e "$SH" ] && rm -f "$SH" && echo "  quitado: ShipIt (actualizador)"
-# lanzador opcional con argumentos fijos (PORT_FLAGS="--disable-features=MacWebContentsOcclusion")
+# argumentos fijos (PORT_FLAGS="--disable-features=MacWebContentsOcclusion"). En Electron van en la clave
+# CatalinaArgs de Info.plist y los añade el puente; un lanzador haría que macOS no reconociera la app abierta
+# (se perderían los enlaces como notion:// y las notificaciones). Si no es Electron, se usa un lanzador.
 if [ -n "${PORT_FLAGS:-}" ]; then
-  EXE=$(/usr/libexec/PlistBuddy -c "Print :CFBundleExecutable" "$P")
-  printf '#!/bin/bash\n# Lanzador de Catalina: abre la app con estos argumentos\nexec "$(dirname "$0")/%s" %s "$@"\n' "$EXE" "$PORT_FLAGS" > "$C/MacOS/$NAME"
-  chmod +x "$C/MacOS/$NAME"; /usr/libexec/PlistBuddy -c "Set :CFBundleExecutable $NAME" "$P"
+  # PORT_LAUNCHER=1 fuerza el lanzador (hace falta si los argumentos usan variables como $HOME)
+  if [ -n "$MAINFN" ] && [ -z "${PORT_LAUNCHER:-}" ]; then
+    /usr/libexec/PlistBuddy -c "Delete :CatalinaArgs" "$P" 2>/dev/null || true; /usr/libexec/PlistBuddy -c "Add :CatalinaArgs array" "$P"
+    i=0; for a in $PORT_FLAGS; do /usr/libexec/PlistBuddy -c "Add :CatalinaArgs:$i string $a" "$P"; i=$((i+1)); done
+  else
+    EXE=$(/usr/libexec/PlistBuddy -c "Print :CFBundleExecutable" "$P")
+    L="$EXE-catalina"
+    printf '#!/bin/bash\n# Lanzador de Catalina: abre la app con estos argumentos\nexec "$(dirname "$0")/%s" %s "$@"\n' "$EXE" "$PORT_FLAGS" > "$C/MacOS/$L"
+    chmod +x "$C/MacOS/$L"; /usr/libexec/PlistBuddy -c "Set :CFBundleExecutable $L" "$P"
+  fi
 fi
 echo "[port 5/5] Firmando"
 ID=$(security find-identity -p codesigning 2>/dev/null | awk '/"Claude Port Local Signing"/{print $2; exit}')
 # primero cada Mach-O suelto (también los de Resources, que --deep no firma) y los ejecutables de MacOS
 find "$C" -type f | while read -r f; do case "$f" in *.app/Contents/MacOS/*) continue;; esac
   file "$f" | grep -q Mach-O && codesign --force --sign "${ID:--}" "$f" 2>/dev/null || true; done
-find "$C/MacOS" -type f | while read -r f; do file "$f" | grep -q Mach-O && codesign --force --sign "${ID:--}" "$f" 2>/dev/null || true; done
+# el ejecutable real lleva el identificador de la app aunque arranque desde el lanzador: si no, macOS no le deja
+# mandar notificaciones («Signed identifier … doesn't match requested identifier»)
+find "$C/MacOS" -type f | while read -r f; do file "$f" | grep -q Mach-O && codesign --force --sign "${ID:--}" -i "$BID" "$f" 2>/dev/null || true; done
 codesign --force --deep --sign "${ID:--}" "$OUT" 2>&1 | tail -1
+# --deep vuelve a firmar el ejecutable real con su nombre de archivo: se le devuelve el identificador de la app
+RE=$(/usr/libexec/PlistBuddy -c "Print :CFBundleExecutable" "$P"); RE="${RE%-catalina}"
+if [ -f "$C/MacOS/$RE" ] && [ "$RE" != "$(/usr/libexec/PlistBuddy -c "Print :CFBundleExecutable" "$P")" ]; then
+  codesign --force --sign "${ID:--}" -i "$BID" "$C/MacOS/$RE" && codesign --force --sign "${ID:--}" "$OUT"; fi
 codesign --verify --deep --strict "$OUT" && echo "firma OK"

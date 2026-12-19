@@ -20,6 +20,6 @@ case "$(codesign -dvv "$T/Claude.app" 2>&1)" in *TeamIdentifier=Q6L2SF6YDW*) ;; 
 # que no existe en 10.15: se quitan. La app ya sabe vivir sin ellos.
 # Lanzador: sin detección de oclusión y con carpeta de datos propia, para no tocar la de tu Claude de siempre.
 PORT_REMOVE="Contents/Helpers/Claude iOS Sim.app:Contents/Resources/app.asar.unpacked/node_modules/@ant/claude-swift/build/Release" \
-PORT_FLAGS='--disable-features=MacWebContentsOcclusion "--user-data-dir=$HOME/Library/Application Support/Claude Actual"' \
+PORT_LAUNCHER=1 PORT_FLAGS='--disable-features=MacWebContentsOcclusion "--user-data-dir=$HOME/Library/Application Support/Claude Actual"' \
   bash tools/port.sh "$T/Claude.app" "$W/dist/Claude Actual.app" com.anthropic.claudefordesktop.actual "Claude Actual"
 echo "Listo: $W/dist/Claude Actual.app"

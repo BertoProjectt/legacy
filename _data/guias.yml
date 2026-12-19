@@ -150,3 +150,8 @@
   en: Current Claude Desktop on Catalina
   es_txt: Claude 19.39 (pide macOS 13) con su Electron 45, adaptado con dylibs puente.
   en_txt: Claude 19.39 (needs macOS 13) with its Electron 45, adapted with bridge dylibs.
+- dir: macos-catalina/deepseek
+  es: DeepSeek en Catalina
+  en: DeepSeek on Catalina
+  es_txt: El chat oficial de DeepSeek en una app propia con Electron 32, probado.
+  en_txt: DeepSeek's official chat in an app of its own with Electron 32, tested.
