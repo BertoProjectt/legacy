@@ -90,8 +90,33 @@ function patchSession(s) {
   for (const C of [electron.View, electron.WebContentsView]) if (C && !C.prototype.setBorderRadius) C.prototype.setBorderRadius = function () {};
 })();
 for (const k of ["on", "setImage", "setToolTip"]) { const T = electron.Tray.prototype, o = T[k]; T[k] = function (...a) { globalThis.__ccTray = this; return o.apply(this, a); }; }
-app.on("session-created", patchSession);
-app.whenReady().then(() => patchSession(electron.session.defaultSession));
+// Electron 32 no enseña la cabecera Cookie en webRequest.onBeforeSendHeaders (la añade después la red).
+// La app ata sus peticiones con sesión (/v1/oauth/.../authorize, /api/account) a una cookie sessionKey con la
+// cabecera x-desktop-session-pin y, si en ese hook no ve esa cookie, cancela (net::ERR_BLOCKED_BY_CLIENT):
+// "Approve Claude on this computer" vuelve a salir en bucle. Se rellena Cookie con el bote de la sesión antes.
+const pinPatched = new WeakSet();
+function patchWebRequest(s) {
+  try {
+    const wr = s && s.webRequest;
+    if (!wr || pinPatched.has(wr) || typeof wr.onBeforeSendHeaders !== "function") return;
+    pinPatched.add(wr);
+    const o = wr.onBeforeSendHeaders.bind(wr);
+    wr.onBeforeSendHeaders = function (...a) {
+      const i = a.length - 1, fn = a[i];
+      if (typeof fn === "function") a[i] = (d, cb) => {
+        const h = d && d.requestHeaders, ks = h ? Object.keys(h).map((k) => k.toLowerCase()) : [];
+        if (d.webContentsId !== undefined || !ks.includes("x-desktop-session-pin") || ks.includes("cookie")) return fn(d, cb);
+        s.cookies.get({ url: d.url }).then((cs) => {
+          const line = cs.map((c) => c.name + "=" + c.value).join("; ");
+          if (line) d.requestHeaders = { ...h, Cookie: line };
+        }).catch(() => {}).then(() => fn(d, cb));
+      };
+      return o(...a);
+    };
+  } catch (e) { console.error("[cc-port] webRequest pin", e); }
+}
+app.on("session-created", (s) => { patchSession(s); patchWebRequest(s); });
+app.whenReady().then(() => { patchSession(electron.session.defaultSession); patchWebRequest(electron.session.defaultSession); });
 if (process.platform === "darwin") app.whenReady().then(() => setTimeout(() => {
   try { if (electron.systemPreferences.getMediaAccessStatus("screen") !== "granted") electron.desktopCapturer.getSources({ types: ["screen"], thumbnailSize: { width: 16, height: 16 } }).catch(() => {}); } catch (e) {}
 }, 4000));
