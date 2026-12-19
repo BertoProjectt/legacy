@@ -22,4 +22,6 @@ find "$DATA" -type f \( -name "*.node" -o -name "*.dylib" -o -perm -u+x \) ! -na
   fi
   xattr -w com.legacy.catalina 1 "$f"
 done
+# sin el aviso de «macOS obsoleto»: el módulo central le dice a la web que el sistema es macOS 13
+find "$DATA" -name core.asar -path "*discord_desktop_core*" 2>/dev/null | while read -r a; do python3 "$CD/osrelease.py" "$a"; done
 exit 0

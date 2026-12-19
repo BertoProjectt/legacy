@@ -37,14 +37,25 @@ pb "Set :NSMicrophoneUsageDescription WhatsApp usa el micrófono para las notas 
 pb "Set :NSCameraUsageDescription WhatsApp usa la cámara para las videollamadas."
 pb "Delete :ElectronAsarIntegrity"
 
-# 3. Icono propio a 1024 px (app/icono.svg, dibujado para este proyecto; app/icono.png es su render)
-IS="$W/dist/icono.iconset"; rm -rf "$IS"; mkdir -p "$IS"
+# 3. Icono ORIGINAL de la última versión de WhatsApp para Mac: se saca del instalador oficial
+#    (web.whatsapp.com, firma de WhatsApp Inc. 57T9237FN3 comprobada). El icono no se guarda en el repo.
+#    El instalador pesa unos 400 MB; se guarda en dl/ para no volver a bajarlo.
+WAURL=$(curl -fsS https://formulae.brew.sh/api/cask/whatsapp.json | python3 -c 'import json,sys;print(json.load(sys.stdin)["url"])')
+case "$WAURL" in https://web.whatsapp.com/desktop/mac_native/*) ;; *) echo "URL inesperada: $WAURL"; exit 1;; esac
+WAV=$(printf '%s' "$WAURL" | sed -n 's/.*version=\([0-9.]*\).*/\1/p'); mkdir -p dl; WZ="dl/WhatsApp-$WAV.zip"
+[ -f "$WZ" ] || { echo "Descargando WhatsApp $WAV oficial (solo para su icono)"; curl -fL -o "$WZ" "$WAURL"; }
+WT="$(mktemp -d)"; ditto -x -k "$WZ" "$WT"
+codesign --verify --deep --strict "$WT/WhatsApp.app" || { echo "Firma de WhatsApp no válida"; exit 1; }
+case "$(codesign -dvv "$WT/WhatsApp.app" 2>&1)" in *TeamIdentifier=57T9237FN3*) ;; *) echo "No es de WhatsApp"; exit 1;; esac
+clang -fobjc-arc -framework Cocoa tools/icono.m -o "$WT/icono"
+"$WT/icono" "$WT/WhatsApp.app" "$WT/icono.png" 1024
+IS="$WT/icono.iconset"; mkdir -p "$IS"
 for s in 16 32 128 256 512; do
-  sips -z $s $s app/icono.png --out "$IS/icon_${s}x${s}.png" >/dev/null
-  sips -z $((s*2)) $((s*2)) app/icono.png --out "$IS/icon_${s}x${s}@2x.png" >/dev/null
+  sips -z $s $s "$WT/icono.png" --out "$IS/icon_${s}x${s}.png" >/dev/null
+  sips -z $((s*2)) $((s*2)) "$WT/icono.png" --out "$IS/icon_${s}x${s}@2x.png" >/dev/null
 done
-iconutil -c icns "$IS" -o "$OUT/Contents/Resources/electron.icns" && echo "Icono puesto"
-rm -rf "$IS"
+iconutil -c icns "$IS" -o "$OUT/Contents/Resources/electron.icns" && echo "Icono original de WhatsApp $WAV puesto"
+rm -rf "$WT"
 touch "$OUT"
 
 # 4. Firma local (la misma identidad que el port de Claude si existe; si no, ad hoc)

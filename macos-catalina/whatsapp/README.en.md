@@ -35,7 +35,7 @@ less build.sh app/main.js     # read them before running them
 `build.sh` does this:
 
 1. Downloads `electron-v32.3.3-darwin-x64.zip` from Electron's GitHub and checks its SHA-256 against the official `SHASUMS256.txt` (`0499216f…f465a6`).
-2. Makes a copy called `WhatsApp.app` and adds `app/main.js`, the name, the microphone and camera permission strings and a 1024 px icon drawn for this app (`app/icono.svg`).
+2. Makes a copy called `WhatsApp.app` and adds `app/main.js`, the name, the microphone and camera permission strings and the **original icon** of the latest WhatsApp for Mac: it takes it from the official installer (WhatsApp signature checked, about 400 MB kept in `dl/`) with `tools/icono.m`. The icon isn't stored in the repo.
 3. Signs it on your Mac (with the Claude port's local identity if you have it; otherwise *ad hoc*).
 4. Copies it to `/Applications/WhatsApp.app`. If there's another `WhatsApp.app` that isn't this one, it leaves it alone and stops.
 

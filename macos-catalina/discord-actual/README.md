@@ -54,7 +54,8 @@ Abre **Discord Actual** desde Aplicaciones e inicia sesión con tu correo o con 
 | Animaciones de la interfaz a 60 fps | ✅ |
 | Módulos nativos: voz, notificaciones, utils, intents, erlpack, zstd, cloudsync, game_utils, corrector | ✅ cargan |
 | Avisos del llavero al arrancar | ✅ ninguno |
-| Chat, llamadas y compartir pantalla con una cuenta real | ❔ sin probar: no iniciamos sesión |
+| Aviso naranja de «macOS obsoleto» | ✅ quitado: `compat/osrelease.py` hace que el módulo central le diga a la web que el sistema es macOS 13 (solo para ese aviso). El lanzador lo vuelve a aplicar cuando Discord actualiza sus módulos |
+| Chat con una cuenta real | ✅ validado a mano: sesión iniciada, servidores y mensajes |
 | Supresión de ruido **Krisp** | ⚠️ Krisp comprueba su propia firma (`KRISP_INIT_ERROR_UNSIGNED` si se toca). `fixdata.sh` ya la deja intacta, pero no lo hemos podido comprobar |
 | Aceleración GPU | ❌ igual que en Chrome actual: todo se dibuja por software |
 | Actualización de la app | 🚫 desactivada a propósito; para actualizar, vuelve a ejecutar `build.sh` e `install.sh` |

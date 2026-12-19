@@ -54,7 +54,8 @@ Open **Discord Actual** from Applications and sign in with your email, or with t
 | UI animations at 60 fps | ✅ |
 | Native modules: voice, notifications, utils, intents, erlpack, zstd, cloudsync, game_utils, spellcheck | ✅ load |
 | Keychain prompts at launch | ✅ none |
-| Chat, calls and screen sharing with a real account | ❔ untested: we didn't sign in |
+| Orange "macOS is outdated" banner | ✅ removed: `compat/osrelease.py` makes the core module tell the web app the system is macOS 13 (only for that banner). The launcher reapplies it whenever Discord updates its modules |
+| Chat with a real account | ✅ validated by hand: signed in, servers and messages |
 | **Krisp** noise suppression | ⚠️ Krisp checks its own signature (`KRISP_INIT_ERROR_UNSIGNED` if it's touched). `fixdata.sh` now leaves it untouched, but we couldn't confirm it |
 | GPU acceleration | ❌ same as current Chrome: everything is drawn in software |
 | App updates | 🚫 off on purpose; to update, run `build.sh` and `install.sh` again |

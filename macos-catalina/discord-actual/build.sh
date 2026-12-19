@@ -51,7 +51,7 @@ cc libServiceManagementCompat.dylib sm.m $SL/ServiceManagement.framework/Version
 cc libUniformTypeIdentifiersCompat.dylib uti.m -- -framework Foundation -framework CoreServices -framework Intents
 # fixdata.sh y sus herramientas, para los módulos que Discord descarga después
 mkdir -p "$CD/tools"; cp tools/setminos.py tools/relink.py tools/missing.py "$CD/tools/"
-cp compat/fixdata.sh "$CD/fixdata.sh"; chmod +x "$CD/fixdata.sh"
+cp compat/fixdata.sh compat/osrelease.py "$CD/"; chmod +x "$CD/fixdata.sh"
 printf '' > build/empty.c
 clang $F build/empty.c -Wl,-reexport_library,$SL/Foundation.framework/Versions/C/Foundation -Wl,-reexport_library,/usr/lib/swift/libswiftFoundation.dylib -install_name @loader_path/libFoundationCompat.dylib -o "$CD/libFoundationCompat.dylib"
 if [ -z "${COMPAT_ONLY:-}" ]; then
