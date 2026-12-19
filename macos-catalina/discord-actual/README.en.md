@@ -2,7 +2,7 @@
 
 🇪🇸 [Versión en español](README.md) · Prefer the last official Discord for Catalina without patches? That's 0.0.336: see [Discord on an old Mac](../../mac-antiguo/discord/README.en.md)
 
-> **Status: ✅ works (tested up to the login screen).** Since 0.0.420 Discord needs **macOS 13 Ventura**. These scripts download the official Discord and adapt it **on your Mac** with the same bridge dylibs as [current Chrome](../chrome-actual/README.en.md), and add a launcher that adapts the native modules Discord downloads later (voice, notifications…). You get **"Discord Actual"** in Applications.
+> **Status: ✅ works (tested up to the login screen).** Since 0.0.420 Discord needs **macOS 13 Ventura**. These scripts download the official Discord and adapt it **on your Mac** with the same bridge dylibs as [current Chrome](../chrome-actual/README.en.md), and add a launcher that adapts the native modules Discord downloads later (voice, notifications…). You get **"Discord"** in Applications.
 
 | Fact sheet | |
 |---|---|
@@ -26,11 +26,11 @@ You need the Command Line Tools (`xcode-select --install`) and about 2 GB free.
 git clone --depth 1 https://github.com/BertoProjectt/legacy.git
 cd legacy/macos-catalina/discord-actual
 less build.sh install.sh compat/fixdata.sh   # read them before running them
-bash build.sh                 # about 3 minutes -> dist/Discord Actual.app
-bash install.sh               # -> /Applications/Discord Actual.app
+bash build.sh                 # about 3 minutes -> dist/Discord.app
+bash install.sh               # -> /Applications/Discord.app
 ```
 
-Open **Discord Actual** from Applications and sign in with your email, or with the QR code from the mobile app.
+Open **Discord** from Applications and sign in with your email, or with the QR code from the mobile app.
 
 ## What `build.sh` does
 
@@ -72,7 +72,7 @@ Open **Discord Actual** from Applications and sign in with your email, or with t
 ## Uninstall
 
 ```bash
-mv "/Applications/Discord Actual.app" ~/.Trash/
+mv "/Applications/Discord.app" ~/.Trash/
 # Optional, also removes your session and the downloaded modules:
 mv "$HOME/Library/Application Support/discord" ~/.Trash/
 ```

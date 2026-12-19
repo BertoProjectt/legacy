@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](README.en.md)
 
-> **Estado: ✅ funciona.** El Postman actual pide **macOS 12 Monterey**. Estos scripts descargan el Postman oficial y lo adaptan **en tu Mac** con dylibs puente, el mismo kit que [Notion actual](../notion-actual). Te queda **«Postman Actual»** en Aplicaciones, y con él puedes enviar peticiones incluso sin cuenta.
+> **Estado: ✅ funciona.** El Postman actual pide **macOS 12 Monterey**. Estos scripts descargan el Postman oficial y lo adaptan **en tu Mac** con dylibs puente, el mismo kit que [Notion actual](../notion-actual). Te queda **«Postman»** en Aplicaciones, y con él puedes enviar peticiones incluso sin cuenta.
 >
 > ✅ **Validada por el usuario en su Mac** (MacBook Pro de 2013 con macOS 10.15.7): la ha usado a mano y funciona.
 
@@ -29,11 +29,11 @@ Necesitas las Command Line Tools (`xcode-select --install`) y unos 2 GB libres.
 git clone --depth 1 https://github.com/BertoProjectt/legacy.git
 cd legacy/macos-catalina/postman-actual
 less build.sh install.sh tools/port.sh   # léelos antes de ejecutarlos
-bash build.sh                 # unos 4 minutos -> dist/Postman Actual.app
-bash install.sh               # -> /Applications/Postman Actual.app
+bash build.sh                 # unos 4 minutos -> dist/Postman.app
+bash install.sh               # -> /Applications/Postman.app
 ```
 
-Abre **Postman Actual** desde Aplicaciones. Inicia sesión o pulsa **Continue without an account → Open Lightweight API Client** para usarlo sin cuenta.
+Abre **Postman** desde Aplicaciones. Inicia sesión o pulsa **Continue without an account → Open Lightweight API Client** para usarlo sin cuenta.
 
 ## Qué hace `build.sh`
 
@@ -58,7 +58,7 @@ Abre **Postman Actual** desde Aplicaciones. Inicia sesión o pulsa **Continue wi
 ## Desinstalar
 
 ```bash
-mv "/Applications/Postman Actual.app" ~/.Trash/
+mv "/Applications/Postman.app" ~/.Trash/
 # Opcional: ajustes e historial de este ordenador
 mv "$HOME/Library/Application Support/Postman" ~/.Trash/
 ```

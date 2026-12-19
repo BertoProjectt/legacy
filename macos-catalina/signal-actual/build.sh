@@ -1,6 +1,6 @@
 #!/bin/bash
 # Signal Desktop actual (pide macOS 13) para macOS 10.15 Catalina con dylibs puente.
-# Uso: bash build.sh   -> dist/Signal Actual.app
+# Uso: bash build.sh   -> dist/Signal.app
 # Descarga el zip x64 oficial de updates.signal.org, comprueba su SHA-512 (latest-mac.yml) y la firma
 # de Signal Messenger, LLC (U68MSDN6DR), y lo adapta con tools/port.sh.
 set -euo pipefail
@@ -16,11 +16,11 @@ T="$(mktemp -d)"; trap 'rm -rf "$T"' EXIT
 ditto -x -k "$ZIP" "$T"
 codesign --verify --deep --strict "$T/Signal.app" || { echo "Firma no válida"; exit 1; }
 case "$(codesign -dvv "$T/Signal.app" 2>&1)" in *TeamIdentifier=U68MSDN6DR*) ;; *) echo "No es de Signal"; exit 1;; esac
-bash tools/port.sh "$T/Signal.app" "$W/dist/Signal Actual.app" org.whispersystems.signal-desktop.actual "Signal Actual"
+bash tools/port.sh "$T/Signal.app" "$W/dist/Signal.app" org.whispersystems.signal-desktop.actual "Signal"
 # En Catalina, Electron no emite el evento «show» de la ventana (sale del estado de oclusión), y Signal
 # espera ese evento para mostrar la pantalla de vincular. Se envía «activate» también al mostrar la ventana,
 # igual que hace Signal en sus pruebas automáticas (mismo tamaño; se actualiza la integridad del asar).
-python3 tools/asarpatch.py "$W/dist/Signal Actual.app" bundles/main.js 'Z.info(`showing main window`)' 'x(),Z.info(`showing window`)'
-bash tools/sign.sh "$W/dist/Signal Actual.app"
-codesign --verify --deep --strict "$W/dist/Signal Actual.app" && echo "firma OK"
-echo "Listo: $W/dist/Signal Actual.app"
+python3 tools/asarpatch.py "$W/dist/Signal.app" bundles/main.js 'Z.info(`showing main window`)' 'x(),Z.info(`showing window`)'
+bash tools/sign.sh "$W/dist/Signal.app"
+codesign --verify --deep --strict "$W/dist/Signal.app" && echo "firma OK"
+echo "Listo: $W/dist/Signal.app"

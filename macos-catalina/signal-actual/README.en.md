@@ -2,7 +2,7 @@
 
 🇪🇸 [Versión en español](README.md)
 
-> **Status: ✅ works (tested up to linking with the phone).** Current Signal Desktop needs **macOS 13 Ventura**. These scripts download the official Signal and adapt it **on your Mac** with bridge dylibs, the same kit as [current Obsidian](../obsidian-actual/README.en.md), plus a one-line patch so the window doesn't hang on the logo. You get **"Signal Actual"** in Applications.
+> **Status: ✅ works (tested up to linking with the phone).** Current Signal Desktop needs **macOS 13 Ventura**. These scripts download the official Signal and adapt it **on your Mac** with bridge dylibs, the same kit as [current Obsidian](../obsidian-actual/README.en.md), plus a one-line patch so the window doesn't hang on the logo. You get **"Signal"** in Applications.
 >
 > ✅ **Validated by the user on their Mac** (2013 MacBook Pro, macOS 10.15.7): used by hand, it works.
 
@@ -31,11 +31,11 @@ You need the Command Line Tools (`xcode-select --install`) and about 2 GB free.
 git clone --depth 1 https://github.com/BertoProjectt/legacy.git
 cd legacy/macos-catalina/signal-actual
 less build.sh install.sh tools/port.sh tools/asarpatch.py   # read them before running them
-bash build.sh                 # about 4 minutes -> dist/Signal Actual.app
-bash install.sh               # -> /Applications/Signal Actual.app
+bash build.sh                 # about 4 minutes -> dist/Signal.app
+bash install.sh               # -> /Applications/Signal.app
 ```
 
-Open **Signal Actual** from Applications. On your phone go to **Settings → Linked devices → Link new device** and scan the QR code.
+Open **Signal** from Applications. On your phone go to **Settings → Linked devices → Link new device** and scan the QR code.
 
 ## What `build.sh` does
 
@@ -67,7 +67,7 @@ Open **Signal Actual** from Applications. On your phone go to **Settings → Lin
 ## Uninstall
 
 ```bash
-mv "/Applications/Signal Actual.app" ~/.Trash/
+mv "/Applications/Signal.app" ~/.Trash/
 # Optional: removes the messages on this computer (they stay on your phone)
 mv "$HOME/Library/Application Support/Signal" ~/.Trash/
 ```

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Discord actual (host 0.0.421, Electron 44, pide macOS 13) para macOS 10.15 Catalina con dylibs puente.
-# Uso: bash build.sh [Discord.zip]   -> dist/Discord Actual.app
+# Uso: bash build.sh [Discord.zip]   -> dist/Discord.app
 # Descarga el paquete completo oficial (el mismo que usa el actualizador de Discord), comprueba la firma
 # de Discord, Inc. (53Q6R32WPB) y lo adapta. install.sh desactiva la actualización del host (SKIP_HOST_UPDATE).
 set -euo pipefail
@@ -11,7 +11,7 @@ if [ -z "$ZIP" ]; then
   ZIP="$W/dl/$(basename "$(dirname "$URL")")-Discord.zip"
   [ -f "$ZIP" ] || { mkdir -p dl; echo "Descargando $URL"; curl -fL -o "$ZIP" "$URL"; }
 fi
-OUT="$W/dist/Discord Actual.app"; C="$OUT/Contents"
+OUT="$W/dist/Discord.app"; C="$OUT/Contents"
 if [ -z "${COMPAT_ONLY:-}" ]; then
   rm -rf build dist; mkdir -p build dist
   echo "[1/7] Extrayendo y comprobando la firma de Discord"
@@ -66,11 +66,11 @@ if [ -z "${COMPAT_ONLY:-}" ]; then
   find "$C" -name Info.plist | while read -r p; do /usr/libexec/PlistBuddy -c "Set :LSMinimumSystemVersion 10.15" "$p" 2>/dev/null || true; done
   P="$C/Info.plist"
   /usr/libexec/PlistBuddy -c "Set :CFBundleIdentifier com.hnc.Discord.actual" "$P"
-  /usr/libexec/PlistBuddy -c "Set :CFBundleDisplayName Discord Actual" "$P" 2>/dev/null || /usr/libexec/PlistBuddy -c "Add :CFBundleDisplayName string Discord Actual" "$P"
+  /usr/libexec/PlistBuddy -c "Set :CFBundleDisplayName Discord" "$P" 2>/dev/null || /usr/libexec/PlistBuddy -c "Add :CFBundleDisplayName string Discord" "$P"
   /usr/libexec/PlistBuddy -c "Delete :SUFeedURL" "$P" 2>/dev/null || true
   # lanzador (compat/launcher.sh): adapta los módulos descargados en cada arranque
-  cp compat/launcher.sh "$C/MacOS/Discord Actual"; chmod +x "$C/MacOS/Discord Actual"
-  /usr/libexec/PlistBuddy -c "Set :CFBundleExecutable Discord Actual" "$P"
+  cp compat/launcher.sh "$C/MacOS/Discord"; chmod +x "$C/MacOS/Discord"
+  /usr/libexec/PlistBuddy -c "Set :CFBundleExecutable Discord" "$P"
 fi
 echo "[6/7] Quitando cuarentena"
 xattr -cr "$OUT"

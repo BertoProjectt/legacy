@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](README.en.md)
 
-> **Estado: ✅ funciona (probado hasta la vinculación con el móvil).** El Signal Desktop actual pide **macOS 13 Ventura**. Estos scripts descargan el Signal oficial y lo adaptan **en tu Mac** con dylibs puente, el mismo kit que [Obsidian actual](../obsidian-actual), y un parche de una línea para que la ventana no se quede en el logo. Te queda **«Signal Actual»** en Aplicaciones.
+> **Estado: ✅ funciona (probado hasta la vinculación con el móvil).** El Signal Desktop actual pide **macOS 13 Ventura**. Estos scripts descargan el Signal oficial y lo adaptan **en tu Mac** con dylibs puente, el mismo kit que [Obsidian actual](../obsidian-actual), y un parche de una línea para que la ventana no se quede en el logo. Te queda **«Signal»** en Aplicaciones.
 >
 > ✅ **Validada por el usuario en su Mac** (MacBook Pro de 2013 con macOS 10.15.7): la ha usado a mano y funciona.
 
@@ -31,11 +31,11 @@ Necesitas las Command Line Tools (`xcode-select --install`) y unos 2 GB libres.
 git clone --depth 1 https://github.com/BertoProjectt/legacy.git
 cd legacy/macos-catalina/signal-actual
 less build.sh install.sh tools/port.sh tools/asarpatch.py   # léelos antes de ejecutarlos
-bash build.sh                 # unos 4 minutos -> dist/Signal Actual.app
-bash install.sh               # -> /Applications/Signal Actual.app
+bash build.sh                 # unos 4 minutos -> dist/Signal.app
+bash install.sh               # -> /Applications/Signal.app
 ```
 
-Abre **Signal Actual** desde Aplicaciones. En el móvil ve a **Ajustes → Dispositivos vinculados → Vincular un nuevo dispositivo** y escanea el QR.
+Abre **Signal** desde Aplicaciones. En el móvil ve a **Ajustes → Dispositivos vinculados → Vincular un nuevo dispositivo** y escanea el QR.
 
 ## Qué hace `build.sh`
 
@@ -67,7 +67,7 @@ Abre **Signal Actual** desde Aplicaciones. En el móvil ve a **Ajustes → Dispo
 ## Desinstalar
 
 ```bash
-mv "/Applications/Signal Actual.app" ~/.Trash/
+mv "/Applications/Signal.app" ~/.Trash/
 # Opcional: borra los mensajes de este ordenador (en el móvil siguen)
 mv "$HOME/Library/Application Support/Signal" ~/.Trash/
 ```

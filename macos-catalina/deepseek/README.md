@@ -3,6 +3,8 @@
 🇬🇧 [English version](README.en.md)
 
 > **Estado: ✅ funciona (probado hasta la pantalla de inicio de sesión).** DeepSeek no tiene app de Mac para chatear: solo la web y las apps del móvil (su programa de escritorio «DeepSeek Harness» es un agente aparte y solo existe para Mac con Apple Silicon). La solución es la misma que con [WhatsApp](../whatsapp): **Electron 32.3.3**, el último que arranca en Catalina, con **el chat oficial de DeepSeek** (`chat.deepseek.com`) dentro. Te queda una app «DeepSeek» con su icono original en el Dock, sin actualizar macOS.
+>
+> ✅ **Validada por el usuario en su Mac** (MacBook Pro de 2013 con macOS 10.15.7): la ha usado a mano y funciona.
 
 | Ficha | |
 |---|---|
