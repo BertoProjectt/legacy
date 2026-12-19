@@ -99,6 +99,8 @@ function patchWebRequest(s) {
   try {
     const wr = s && s.webRequest;
     if (!wr || pinPatched.has(wr) || typeof wr.onBeforeSendHeaders !== "function") return;
+    // Para no aplicarlo en un Mac concreto: crear ~/Library/Application Support/Claude/cc-port-no-pin-fix
+    if (fs.existsSync(path.join(app.getPath("userData"), "cc-port-no-pin-fix"))) return;
     pinPatched.add(wr);
     const o = wr.onBeforeSendHeaders.bind(wr);
     wr.onBeforeSendHeaders = function (...a) {
