@@ -26,13 +26,28 @@
 
 > **On Catalina? Not just Spotify:** the **current** versions of [Chrome (159)](../../macos-catalina/chrome-actual/README.en.md), [Discord](../../macos-catalina/discord-actual/README.en.md), [the ChatGPT app](../../macos-catalina/chatgpt-actual/README.en.md), [Claude Desktop](../../macos-catalina/claude-desktop/README.en.md), [WhatsApp](../../macos-catalina/whatsapp/README.en.md) and [VS Code](../../macos-catalina/vscode-actual/README.en.md) also run, adapted on your Mac without upgrading macOS. [See them all](../../macos-catalina/README.en.md).
 
+## Install it with one command (High Sierra, Mojave, Catalina and Big Sur)
+
+On an Intel Mac, open **Terminal** and paste:
+
+```bash
+curl -fLO https://raw.githubusercontent.com/BertoProjectt/legacy/main/mac-antiguo/spotify/instalar-spotify.sh
+bash instalar-spotify.sh
+```
+
+[`instalar-spotify.sh`](instalar-spotify.sh) checks which macOS you have, downloads Spotify's original file from the Internet Archive, verifies Spotify's signature, installs it and blocks updates. If you already had Spotify, it goes to the Trash.
+
+> ❔ **This script hasn't been run on a Mac yet.** It repeats the steps of the [Catalina installer](../../macos-catalina/spotify/README.en.md), which is tested; on Catalina use that one. If you run it on High Sierra, Mojave or Big Sur, [tell us whether it worked](https://github.com/BertoProjectt/legacy/issues/new?template=pregunta.yml).
+
+If the download fails in Terminal, get the `.tbz` from the table below with Firefox and run `bash instalar-spotify.sh ~/Downloads/file.tbz`. For El Capitan, Sierra and Monterey we don't know of an archived copy, so there the script only helps if you already have the file.
+
 ## Why the Spotify installer fails on an old Mac
 
 - The official installer (`download.scdn.co/Spotify.dmg`) **always ships the current version**, which in December 2026 needs **macOS 13**. On an older Mac it says *"Unsupported Platform"* or the app won't open.
 - Spotify **no longer serves old versions**: `upgrade.scdn.co` returns **403 Forbidden** for every `.tbz`.
 - "10.15 installers" such as a supposed `Spotify-10.15.dmg` are going around. **We found no official one**: don't trust any Spotify `.dmg` that doesn't come from Spotify's site.
 
-## How to install the right version
+## Install it by hand
 
 1. **On Catalina**: use the [Catalina guide](../../macos-catalina/spotify/README.en.md). Its script downloads the original 1.2.37.701 from the Internet Archive, checks Spotify's signature, installs it with the new icon and blocks updates.
 2. **On another macOS**: same method, different version. These are Spotify's official file names for Intel Macs (from [TBZify](https://github.com/jetfir3/TBZify)'s list):
@@ -51,7 +66,7 @@
    If there's a copy, download it with `id_` after the timestamp (that returns the original file) and follow the Catalina guide's steps. Before opening it, always check the signature: `codesign -dvv Spotify.app` must show Spotify's team `2FNC3A47ZF`.
 3. **With Claude Code**: paste the [prompt to adapt the guides](../adaptar/README.en.md) and ask it to adapt the Spotify guide to your system.
 
-Whatever your version, **block updates** when you're done (step 5 of the Catalina guide). Otherwise Spotify updates itself to a version that won't open.
+If you don't use the script, **block updates** when you're done (step 5 of the Catalina guide). Otherwise Spotify updates itself to a version that won't open.
 
 ## FAQ
 
@@ -63,6 +78,9 @@ It depends on your macOS: 1.1.89.862 on El Capitan and Sierra, 1.2.20.1218 on Hi
 
 **Why does Spotify say "Unsupported Platform" on my Mac?**
 Because the installer on its site always ships the latest version, which needs macOS 13. You need the last version your system supports, from the table above.
+
+**How do I install Spotify on Big Sur, Mojave or High Sierra?**
+With the instalar-spotify.sh script on this page, on an Intel Mac: it picks the version for your macOS, checks Spotify's signature and blocks updates. We haven't tested it on those systems yet; the same steps do work on Catalina.
 
 **Is there an official Spotify-10.15.dmg?**
 We found none. For Catalina, the [guide with script](../../macos-catalina/spotify/README.en.md) installs Spotify's original 1.2.37.701 and checks its signature.

@@ -44,7 +44,7 @@ Para estas apps, High Sierra y Mojave están en el mismo punto: Chrome, VS Code 
 
 ## Spotify en High Sierra
 
-El instalador de la web de Spotify siempre trae la versión actual, que pide macOS 13, así que en High Sierra dice *"Unsupported Platform"* o no abre. La última versión para macOS 10.13 High Sierra es **Spotify 1.2.20.1218**: la [tabla de Spotify para cada macOS](../spotify) explica cómo conseguir el archivo original de Spotify y comprobar su firma. Cuando esté instalada, bloquea las actualizaciones o Spotify se actualizará sola a una versión que no abre.
+El instalador de la web de Spotify siempre trae la versión actual, que pide macOS 13, así que en High Sierra dice *"Unsupported Platform"* o no abre. La última versión para macOS 10.13 High Sierra es **Spotify 1.2.20.1218**: la [tabla de Spotify para cada macOS](../spotify) trae un script que descarga el archivo original de Spotify, comprueba su firma y lo instala (sin probar aún en este macOS). Cuando esté instalada, bloquea las actualizaciones o Spotify se actualizará sola a una versión que no abre.
 
 ## GitHub Desktop en High Sierra
 

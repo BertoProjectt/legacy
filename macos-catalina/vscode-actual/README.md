@@ -91,7 +91,7 @@ Tu `Visual Studio Code.app` normal no se ha tocado.
 
 ## ¿Otro macOS?
 
-En macOS 11 Big Sur hacen falta menos dylibs. Sigue [la guía para adaptar](../../mac-antiguo/adaptar) y compara qué símbolos faltan con `nm -u` frente a los `.tbd` de tu SDK. En macOS 12 o posterior, el VS Code oficial ya se instala tal cual.
+En macOS 11 Big Sur hacen falta menos dylibs. Sigue [la guía para adaptar](../../mac-antiguo/adaptar) y compara qué símbolos faltan con `nm -u` frente a los `.tbd` de tu SDK. En macOS 12 o posterior, el VS Code oficial 1.151 se instala tal cual, aunque Microsoft ya solo da soporte desde macOS 15.
 
 ## Preguntas frecuentes
 

@@ -169,6 +169,8 @@ mac-antiguo/spotify/README.md:
   a: 'Depende de tu macOS: 1.1.89.862 en El Capitan y Sierra, 1.2.20.1218 en High Sierra y Mojave, 1.2.37.701 en Catalina, 1.2.66.447 en Big Sur y 1.2.98.301 en Monterey. Desde macOS 13 vale la versión actual.'
 - q: ¿Por qué Spotify dice "Unsupported Platform" en mi Mac?
   a: Porque el instalador de su web siempre trae la última versión, que pide macOS 13. Hay que instalar la última versión que admite tu sistema, de la tabla de arriba.
+- q: ¿Cómo instalo Spotify en Big Sur, Mojave o High Sierra?
+  a: 'Con el script instalar-spotify.sh de esta página, en un Mac Intel: elige la versión de tu macOS, comprueba la firma de Spotify y bloquea las actualizaciones. Aún no lo hemos probado en esos sistemas; los mismos pasos sí funcionan en Catalina.'
 - q: ¿Hay un Spotify-10.15.dmg oficial?
   a: No hemos encontrado ninguno. Para Catalina, la guía con script instala la 1.2.37.701 original de Spotify y comprueba su firma.
 - q: ¿Qué Spotify funciona en macOS Big Sur?
@@ -192,6 +194,8 @@ mac-antiguo/spotify/README.en.md:
   a: 'It depends on your macOS: 1.1.89.862 on El Capitan and Sierra, 1.2.20.1218 on High Sierra and Mojave, 1.2.37.701 on Catalina, 1.2.66.447 on Big Sur and 1.2.98.301 on Monterey. From macOS 13 the current version works.'
 - q: Why does Spotify say "Unsupported Platform" on my Mac?
   a: Because the installer on its site always ships the latest version, which needs macOS 13. You need the last version your system supports, from the table above.
+- q: How do I install Spotify on Big Sur, Mojave or High Sierra?
+  a: 'With the instalar-spotify.sh script on this page, on an Intel Mac: it picks the version for your macOS, checks Spotify''s signature and blocks updates. We haven''t tested it on those systems yet; the same steps do work on Catalina.'
 - q: Is there an official Spotify-10.15.dmg?
   a: We found none. For Catalina, the guide with script installs Spotify's original 1.2.37.701 and checks its signature.
 - q: What Spotify works on macOS Big Sur?
@@ -294,7 +298,7 @@ mac-antiguo/monterey/README.md:
 - q: ¿Qué navegador uso en Monterey?
   a: El Firefox actual, que sigue admitiendo Monterey. Chrome se quedó en la 150.
 - q: ¿Cuál es la última VS Code para Monterey?
-  a: La actual (diciembre de 2026) todavía admite macOS 12.
+  a: 'La 1.151 (diciembre de 2026) todavía declara macOS 12.0 como mínimo, pero Microsoft ya no da soporte ni a macOS 13 y 14. Usa Electron 43, el último para Monterey: cuando VS Code pase a Electron 44, pedirá macOS 13. Si te funciona bien, desactiva las actualizaciones automáticas.'
 - q: ¿Cuál es la última Spotify para Monterey?
   a: Spotify 1.2.98.301. La versión actual pide macOS 13; la tabla de Spotify explica cómo instalar la correcta.
 - q: ¿Cuál es el último GitHub Desktop para Monterey?
@@ -311,7 +315,7 @@ mac-antiguo/monterey/README.en.md:
 - q: Which browser should I use on Monterey?
   a: Current Firefox, which still supports Monterey. Chrome stopped at 150.
 - q: What is the last VS Code for Monterey?
-  a: The current one (December 2026) still supports macOS 12.
+  a: '1.151 (December 2026) still declares macOS 12.0 as its minimum, but Microsoft no longer supports even macOS 13 and 14. It uses Electron 43, the last one for Monterey: once VS Code moves to Electron 44 it will need macOS 13. If it works for you, turn off automatic updates.'
 - q: What is the last Spotify for Monterey?
   a: Spotify 1.2.98.301. The current version needs macOS 13; the Spotify table explains how to install the right one.
 - q: What is the last GitHub Desktop for Monterey?

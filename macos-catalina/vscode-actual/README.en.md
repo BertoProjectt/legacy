@@ -91,7 +91,7 @@ Your normal `Visual Studio Code.app` was not touched.
 
 ## Another macOS?
 
-On macOS 11 Big Sur fewer dylibs are needed. Follow [the adaptation guide](../../mac-antiguo/adaptar/README.en.md) and compare the missing symbols with `nm -u` against your SDK's `.tbd` files. On macOS 12 or later the official VS Code installs as is.
+On macOS 11 Big Sur fewer dylibs are needed. Follow [the adaptation guide](../../mac-antiguo/adaptar/README.en.md) and compare the missing symbols with `nm -u` against your SDK's `.tbd` files. On macOS 12 or later the official VS Code 1.151 installs as is, although Microsoft now only supports macOS 15 and later.
 
 ## FAQ
 

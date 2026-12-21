@@ -30,7 +30,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple silicon
 | **Claude Desktop** (official needs macOS 13) | ❌ Electron 32 won't start: it would need Electron 26 | ✅ Ported to Electron 32.3.3 ([guide](../macos-catalina/claude-desktop/README.en.md)) · current 19.39 adapted ([guide](../macos-catalina/claude-desktop-actual/README.en.md)) | ❔ Untested ([see](claude-desktop/README.en.md)) | ❔ Untested ([see](claude-desktop/README.en.md)) |
 | **Google Chrome** | 116.0.5845.187 | 128 official · ✅ 159 adapted ([guide](../macos-catalina/chrome-actual/README.en.md)) | 138 | 150 |
 | **Firefox** | 115 ESR (patches until March 2027) | Current (162, needs 10.15) ✅ | Current | Current |
-| **VS Code** | 1.85 | 1.97.2 Intel / 1.94.2 universal ✅ ([guide](../macos-catalina/vscode/README.en.md)) · ✅ 1.151 adapted ([guide](../macos-catalina/vscode-actual/README.en.md)) | 1.106 | Current (needs macOS 12) |
+| **VS Code** | 1.85 | 1.97.2 Intel / 1.94.2 universal ✅ ([guide](../macos-catalina/vscode/README.en.md)) · ✅ 1.151 adapted ([guide](../macos-catalina/vscode-actual/README.en.md)) | 1.106 | 1.151 (unsupported by Microsoft) |
 | **[Spotify](spotify/README.en.md)** | 1.2.20.1218 | 1.2.37.701 ✅ ([guide](../macos-catalina/spotify/README.en.md)) | 1.2.66.447 | 1.2.98.301 |
 | **[Codex CLI](codex/README.en.md)** (OpenAI) | ❔ With Node 16, untested | ✅ As is ([guide](../macos-catalina/codex/README.en.md)) | ❔ Should work | ❔ Should work |
 | **[GitHub Desktop](github/README.en.md)** | 3.3.13 | 3.4.16 ✅ ([guide](../macos-catalina/github/README.en.md)) | 3.5.2 | 3.6.7 |

@@ -46,7 +46,7 @@ Big Sur es el primer macOS para Mac con chip Apple (M1). El script de Catalina e
 
 ## Spotify en Big Sur
 
-El instalador de la web de Spotify siempre trae la versión actual, que pide macOS 13, así que en Big Sur dice *"Unsupported Platform"* o no abre. La última versión para macOS 11 Big Sur es **Spotify 1.2.66.447**: la [tabla de Spotify para cada macOS](../spotify) explica cómo conseguir el archivo original de Spotify y comprobar su firma. Cuando esté instalada, bloquea las actualizaciones o Spotify se actualizará sola a una versión que no abre.
+El instalador de la web de Spotify siempre trae la versión actual, que pide macOS 13, así que en Big Sur dice *"Unsupported Platform"* o no abre. La última versión para macOS 11 Big Sur es **Spotify 1.2.66.447**: la [tabla de Spotify para cada macOS](../spotify) trae un script que descarga el archivo original de Spotify, comprueba su firma y lo instala (sin probar aún en este macOS). Cuando esté instalada, bloquea las actualizaciones o Spotify se actualizará sola a una versión que no abre.
 
 ## GitHub Desktop en Big Sur
 

@@ -13,7 +13,7 @@ Key facts: official Claude Code and Claude Desktop need macOS 13. On Catalina, C
 - [Claude Desktop on an old Mac](https://legacy.bertoproject.com/mac-antiguo/claude-desktop/README.en.html)
 - [Last Chrome and Firefox for old macOS](https://legacy.bertoproject.com/mac-antiguo/navegadores/README.en.html)
 - [Last VS Code for old macOS](https://legacy.bertoproject.com/mac-antiguo/vscode/README.en.html)
-- [Last Spotify for each macOS (10.11 to 12)](https://legacy.bertoproject.com/mac-antiguo/spotify/README.en.html)
+- [Last Spotify for each macOS (10.11 to 12), with an install script for Intel Macs on 10.13 to 11 (tested steps on Catalina only)](https://legacy.bertoproject.com/mac-antiguo/spotify/README.en.html)
 - [Last GitHub Desktop and gh CLI for each macOS: 3.1.7 (10.11–10.12), 3.3.13 (10.13–10.14), 3.4.16 (10.15, tested), 3.5.2 (11), 3.6.7 (12), with official download links](https://legacy.bertoproject.com/mac-antiguo/github/README.en.html)
 - [Last Node.js for each macOS: 14 (10.11–10.12), 16 (10.13–10.14), 20 on Catalina with 22 tested, 22 (11–12); Node 24+ needs 13.5](https://legacy.bertoproject.com/mac-antiguo/node/README.en.html)
 - [Codex CLI (OpenAI) on each old macOS: binary asks for 10.12, Node >= 16; works as is on Catalina (tested); voice mode needs macOS 14](https://legacy.bertoproject.com/mac-antiguo/codex/README.en.html)

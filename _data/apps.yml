@@ -129,7 +129,7 @@ apps:
       mojave: {s: doc, t: "1.85"}
       catalina: {s: ok, es: "1.151 adaptado · 1.97.2 sin parches", en: "1.151 adapted · 1.97.2 unpatched"}
       big-sur: {s: doc, t: "1.106"}
-      monterey: {s: doc, es: "Actual", en: "Current"}
+      monterey: {s: doc, es: "1.151 (sin soporte de Microsoft)", en: "1.151 (unsupported by Microsoft)"}
   - id: spotify
     es: Spotify
     en: Spotify

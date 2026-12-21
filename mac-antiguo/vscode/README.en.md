@@ -21,7 +21,8 @@
 | **10.13 High Sierra / 10.14 Mojave** | **1.85** (November 2023) | [1.85 release notes](https://code.visualstudio.com/updates/v1_85) |
 | **10.15 Catalina** | **1.97.2 Intel** (`darwin`) or **1.94.2** universal | ✅ Tested: [Catalina guide](../../macos-catalina/vscode/README.en.md) |
 | **11 Big Sur** | **1.106** | [VS Code FAQ](https://code.visualstudio.com/docs/supporting/faq) |
-| **12 Monterey** | Current (needs macOS 12.0) | Checked: 1.146 asks for "macOS 12.0 or later" |
+| **12 Monterey** | **1.151** (December 2026) still installs, unsupported by Microsoft | The app declares macOS 12.0 as its minimum, but [Microsoft](https://code.visualstudio.com/updates/v1_151) no longer supports macOS 13 and 14, or anything older |
+| **13 Ventura / 14 Sonoma** | **1.150** is the last supported one | [VS Code FAQ](https://code.visualstudio.com/docs/supporting/faq) |
 
 **What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
 

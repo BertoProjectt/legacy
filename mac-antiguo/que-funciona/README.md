@@ -243,7 +243,7 @@ Más detalle de este sistema: [macOS 11 Big Sur](../big-sur/).
 | [ChatGPT y Gemini](../ia/) | **Solo web** | 📚 Según el fabricante |
 | [Google Chrome](../navegadores/) | **150** | 📚 Según el fabricante |
 | [Firefox](../navegadores/) | **Actual** | 📚 Según el fabricante |
-| [VS Code](../vscode/) | **Actual** | 📚 Según el fabricante |
+| [VS Code](../vscode/) | **1.151 (sin soporte de Microsoft)** | 📚 Según el fabricante |
 | [Spotify](../spotify/) | **1.2.98.301** | 📚 Según el fabricante |
 | [GitHub Desktop](../github/) | **3.6.7** | 📚 Según el fabricante |
 | [Codex CLI (OpenAI)](../codex/) | Debería funcionar | ❔ Sin probar |

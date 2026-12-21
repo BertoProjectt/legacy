@@ -243,7 +243,7 @@ More on this system: [macOS 11 Big Sur](../big-sur/README.en.md).
 | [ChatGPT and Gemini](../ia/README.en.md) | **Web only** | 📚 Per the vendor |
 | [Google Chrome](../navegadores/README.en.md) | **150** | 📚 Per the vendor |
 | [Firefox](../navegadores/README.en.md) | **Current** | 📚 Per the vendor |
-| [VS Code](../vscode/README.en.md) | **Current** | 📚 Per the vendor |
+| [VS Code](../vscode/README.en.md) | **1.151 (unsupported by Microsoft)** | 📚 Per the vendor |
 | [Spotify](../spotify/README.en.md) | **1.2.98.301** | 📚 Per the vendor |
 | [GitHub Desktop](../github/README.en.md) | **3.6.7** | 📚 Per the vendor |
 | [Codex CLI (OpenAI)](../codex/README.en.md) | Should work | ❔ Untested |

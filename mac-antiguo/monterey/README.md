@@ -22,7 +22,7 @@
 | **Claude Desktop** (oficial pide macOS 13) | ❔ Sin probar: el port de Catalina (Electron 32) debería arrancar ([ver](../claude-desktop)) |
 | **Google Chrome** | 150 ([ver](../navegadores)) |
 | **Firefox** | Actual |
-| **VS Code** | Actual (pide macOS 12.0) ([ver](../vscode)) |
+| **VS Code** | 1.151: aún declara macOS 12.0, pero sin soporte de Microsoft ([ver](../vscode)) |
 | **Spotify** | **1.2.98.301** ([ver](../spotify)) |
 | **GitHub Desktop** | **3.6.7** ([ver](../github)) |
 | **GitHub CLI (`gh`)** | 2.100.0 (`minos 12.0`) |
@@ -67,7 +67,7 @@ Si `LSMinimumSystemVersion` es mayor que 12, busca una versión anterior de la a
 El Firefox actual, que sigue admitiendo Monterey. Chrome se quedó en la 150.
 
 **¿Cuál es la última VS Code para Monterey?**
-La actual (diciembre de 2026) todavía admite macOS 12.
+La 1.151 (diciembre de 2026) todavía declara macOS 12.0 como mínimo, pero Microsoft ya no da soporte ni a macOS 13 y 14. Usa Electron 43, el último para Monterey: cuando VS Code pase a Electron 44, pedirá macOS 13. Si te funciona bien, desactiva las actualizaciones automáticas.
 
 **¿Cuál es la última Spotify para Monterey?**
 Spotify 1.2.98.301. La versión actual pide macOS 13; la [tabla de Spotify](../spotify) explica cómo instalar la correcta.
