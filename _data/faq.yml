@@ -766,7 +766,7 @@ macos-catalina/claude-desktop/README.md:
 - q: ¿Es seguro?
   a: 'El código de la app es el de Anthropic y no se redistribuye: se reconstruye en tu Mac. Electron 32 ya no recibe parches de seguridad y la firma es local (ad-hoc), así que úsala con cuentas y webs de confianza.'
 - q: ¿Cómo instalo Claude Desktop en un Mac antiguo con Catalina?
-  a: 'Instala las Command Line Tools de Xcode y Node.js 18 o superior, y ejecuta setup.sh de esta carpeta como explica Instalar: descarga la app oficial y la reconstruye en tu Mac.'
+  a: 'Instala las Command Line Tools de Xcode y Node.js 22.12 o superior, y ejecuta setup.sh de esta carpeta como explica Instalar: descarga la app oficial y la reconstruye en tu Mac.'
 - q: ¿Funciona Claude Desktop en Mojave, High Sierra, Big Sur o Monterey?
   a: 'En Mojave y High Sierra no: Electron 32 no arranca y haría falta Electron 26. En Big Sur y Monterey no lo hemos probado. En todos ellos puedes usar claude.ai en Firefox (115 ESR en Mojave y High Sierra). Más en Claude Desktop en un Mac antiguo.'
 - q: ¿Puedo usar Claude en un Mac antiguo sin instalar la app?
@@ -779,7 +779,7 @@ macos-catalina/claude-desktop/README.en.md:
 - q: Is it safe?
   a: 'The app code is Anthropic''s own and is not redistributed: it is rebuilt on your Mac. Electron 32 no longer gets security patches and the signature is local and ad-hoc, so use it with trusted accounts and sites.'
 - q: How do I install Claude Desktop on an old Mac with Catalina?
-  a: 'Install the Xcode Command Line Tools and Node.js 18 or later, then run setup.sh from this folder as explained in Install: it downloads the official app and rebuilds it on your Mac.'
+  a: 'Install the Xcode Command Line Tools and Node.js 22.12 or later, then run setup.sh from this folder as explained in Install: it downloads the official app and rebuilds it on your Mac.'
 - q: Does Claude Desktop run on Mojave, High Sierra, Big Sur or Monterey?
   a: 'Not on Mojave or High Sierra: Electron 32 won''t start and it would need Electron 26. We haven''t tested Big Sur or Monterey. On all of them you can use claude.ai in Firefox (115 ESR on Mojave and High Sierra). More in Claude Desktop on an old Mac.'
 - q: Can I use Claude on an old Mac without the app?

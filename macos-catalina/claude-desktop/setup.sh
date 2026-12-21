@@ -3,7 +3,9 @@
 set -euo pipefail
 W="$(cd "$(dirname "$0")" && pwd)"; cd "$W"
 command -v clang >/dev/null || { echo "Falta clang: ejecuta  xcode-select --install"; exit 1; }
-command -v node >/dev/null || { echo "Falta Node.js (>= 18)"; exit 1; }
+# @electron/asar 4 pide Node 22.12 o superior; con Node 18 o 20 falla más adelante con un error poco claro.
+NODE_OK="$(node -p 'const [a,b]=process.versions.node.split(".").map(Number); a>22||(a===22&&b>=12)?1:0' 2>/dev/null || true)"
+[ "$NODE_OK" = 1 ] || { echo "Hace falta Node.js 22.12 o superior (tienes: $(node -v 2>/dev/null || echo ninguno)). Con nvm: nvm install 22"; exit 1; }
 echo "[a] Herramientas (asar, esbuild-wasm, fzstd)"
 (cd tools && npm ci --no-audit --no-fund)
 if [ ! -x e32/Electron.app/Contents/MacOS/Electron ]; then

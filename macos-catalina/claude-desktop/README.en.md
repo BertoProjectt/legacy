@@ -47,7 +47,7 @@ You don't need to upgrade macOS. Full comparison in [Claude on an old Mac](../..
 ## Requirements
 
 - Xcode **Command Line Tools** (`xcode-select --install`)
-- **Node.js 18+** (nvm fine; tested with Node 22)
+- **Node.js 22.12 or later** (with nvm: `nvm install 22`; on Node 18 or 20 the `@electron/asar` tool fails)
 - ~3 GB free
 
 ## Install
@@ -140,7 +140,7 @@ The local VM and Cowork (they need Virtualization.framework from macOS 13), the 
 The app code is Anthropic's own and is not redistributed: it is rebuilt on your Mac. Electron 32 no longer gets security patches and the signature is local and ad-hoc, so use it with trusted accounts and sites.
 
 **How do I install Claude Desktop on an old Mac with Catalina?**
-Install the Xcode Command Line Tools and Node.js 18 or later, then run `setup.sh` from this folder as explained in [Install](#install): it downloads the official app and rebuilds it on your Mac.
+Install the Xcode Command Line Tools and Node.js 22.12 or later, then run `setup.sh` from this folder as explained in [Install](#install): it downloads the official app and rebuilds it on your Mac.
 
 **Does Claude Desktop run on Mojave, High Sierra, Big Sur or Monterey?**
 Not on Mojave or High Sierra: Electron 32 won't start and it would need Electron 26. We haven't tested Big Sur or Monterey. On all of them you can use claude.ai in Firefox (115 ESR on Mojave and High Sierra). More in [Claude Desktop on an old Mac](../../mac-antiguo/claude-desktop/README.en.md).
