@@ -1,7 +1,7 @@
 # Fechas de cada página (datePublished / dateModified y la línea 'Actualizado').
 # Se regenera con: python3 _tools/genfechas.py
 404.html:
-  cambiada: '2026-12-17'
+  cambiada: '2026-12-21'
   creada: '2026-12-16'
 AGENTS.md:
   cambiada: '2026-12-17'
@@ -40,7 +40,7 @@ _includes/star.html:
   cambiada: '2026-12-17'
   creada: '2026-12-16'
 _layouts/guide.html:
-  cambiada: '2026-12-17'
+  cambiada: '2026-12-21'
   creada: '2026-12-16'
 bugs/README.en.md:
   cambiada: '2026-12-17'
@@ -274,10 +274,10 @@ macos-catalina/claude-desktop/README.md:
   cambiada: '2026-12-19'
   creada: '2026-12-16'
 macos-catalina/codex/README.en.md:
-  cambiada: '2026-12-17'
+  cambiada: '2026-12-21'
   creada: '2026-12-16'
 macos-catalina/codex/README.md:
-  cambiada: '2026-12-17'
+  cambiada: '2026-12-21'
   creada: '2026-12-16'
 macos-catalina/control-desde-movil/README.en.md:
   cambiada: '2026-12-17'
@@ -418,7 +418,7 @@ macos-catalina/whatsapp/README.md:
   cambiada: '2026-12-19'
   creada: '2026-12-16'
 panel/index.html:
-  cambiada: '2026-12-17'
+  cambiada: '2026-12-21'
   creada: '2026-12-16'
 pruebas/donar-con-widget/README.md:
   cambiada: '2026-12-17'
