@@ -395,3 +395,8 @@ code, pre, kbd { font-family: var(--mono); }
 .idioma-aviso__go:hover { filter: brightness(1.08); }
 .idioma-aviso__x { border: 0; background: none; color: var(--muted); font-size: 22px; line-height: 1; padding: 6px 8px; cursor: pointer; border-radius: 8px; }
 .idioma-aviso__x:hover { background: var(--bg); color: var(--ink); }
+
+/* Botón Copiar en los bloques de comandos de las guías (assets/copiar.js) */
+.doc .copywrap { position: relative; }
+.doc .copywrap pre { padding-top: 40px; }
+.doc .copywrap .copy { position: absolute; top: 9px; right: 9px; padding: 5px 12px; font-size: 13px; }

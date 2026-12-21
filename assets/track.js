@@ -41,7 +41,7 @@
   function zone(el) {
     if (el.dataset && el.dataset.cta) return place(el);
     var z = [['.idioma-aviso', 'aviso-idioma'], ['#aviso', 'aviso'], ['.more', 'mas-guias'], ['.finder', 'buscador'], ['.faq', 'faq'], ['.lang', 'idioma'],
-             ['pre', 'copiar'], ['.kofi', 'donar-ventana'], ['header, .bar, nav', 'menu'], ['.hero', 'portada'],
+             ['pre, .copywrap', 'copiar'], ['.kofi', 'donar-ventana'], ['header, .bar, nav', 'menu'], ['.hero', 'portada'],
              ['footer', 'pie'], ['table', 'tabla'], ['.doc, main', 'guia']];
     for (var i = 0; i < z.length; i++) if (el.closest(z[i][0])) return z[i][1];
     return 'otro';
