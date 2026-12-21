@@ -4,8 +4,22 @@
 <nav class="more" aria-labelledby="more-t">
   <h2 id="more-t">{% if include.es %}Más guías probadas para tu Mac antiguo{% else %}More tested guides for your old Mac{% endif %}</h2>
   <ul class="more__grid">
-  {%- for g in site.data.guias -%}
-    {%- if g.dir == here or n >= 6 -%}{%- continue -%}{%- endif -%}
+  {%- comment -%} 3 fijas (las primeras de guias.yml) y 3 que rotan: las siguientes a esta página en la lista, en anillo, para que todas las guías reciban enlaces. {%- endcomment -%}
+  {%- assign gs = site.data.guias -%}
+  {%- assign total = gs | size -%}
+  {%- assign idx = here | size -%}
+  {%- for g in gs -%}{%- if g.dir == here -%}{%- assign idx = forloop.index0 -%}{%- endif -%}{%- endfor -%}
+  {%- for g in gs limit: 3 -%}
+    {%- if g.dir == here or n >= 3 -%}{%- continue -%}{%- endif -%}
+    {%- assign n = n | plus: 1 %}
+    <li><a href="/{{ g.dir }}/{% unless include.es %}README.en.html{% endunless %}"><strong>{% if include.es %}{{ g.es }}{% else %}{{ g.en }}{% endif %}</strong><span>{% if include.es %}{{ g.es_txt }}{% else %}{{ g.en_txt }}{% endif %}</span></a></li>
+  {%- endfor -%}
+  {%- for k in (1..total) -%}
+    {%- if n >= 6 -%}{%- break -%}{%- endif -%}
+    {%- assign j = idx | plus: k | modulo: total -%}
+    {%- if j < 3 -%}{%- continue -%}{%- endif -%}
+    {%- assign g = gs[j] -%}
+    {%- if g.dir == here -%}{%- continue -%}{%- endif -%}
     {%- assign n = n | plus: 1 %}
     <li><a href="/{{ g.dir }}/{% unless include.es %}README.en.html{% endunless %}"><strong>{% if include.es %}{{ g.es }}{% else %}{{ g.en }}{% endif %}</strong><span>{% if include.es %}{{ g.es_txt }}{% else %}{{ g.en_txt }}{% endif %}</span></a></li>
   {%- endfor %}
