@@ -377,14 +377,14 @@ defaults:
       title: "ChatGPT, Gemini and Claude on an old Mac: what works"
       lang: en
       locale: en_US
-      description: "ChatGPT's Mac app needs macOS 14, Gemini's macOS 15, Claude's macOS 13. What works on Catalina, Big Sur and Mojave, and the Claude apps that run on 10.15."
+      description: "ChatGPT's Mac app needs macOS 14, Gemini's macOS 15, Claude's macOS 13. What works on Catalina, Big Sur and Mojave: the ChatGPT and Claude apps both run on 10.15, adapted."
   - scope:
       path: "mac-antiguo/ia/README.md"
     values:
       title: "ChatGPT, Gemini y Claude en un Mac antiguo: qué funciona"
       lang: es
       locale: es_ES
-      description: "La app de ChatGPT pide macOS 14, la de Gemini macOS 15 y la de Claude macOS 13. Qué funciona en Catalina, Big Sur y Mojave, y las apps de Claude que van en 10.15."
+      description: "La app de ChatGPT pide macOS 14, la de Gemini macOS 15 y la de Claude macOS 13. Qué funciona en Catalina, Big Sur y Mojave: las apps de ChatGPT y de Claude van en 10.15, adaptadas."
   - scope:
       path: "mac-antiguo/claude/README.en.md"
     values:
