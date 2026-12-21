@@ -4,6 +4,8 @@
 
 > **Estado: 📚 referencia (✅ probado en Catalina).** Si la **Codex CLI** de OpenAI funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**. A diferencia de Claude Code, su binario para Intel pide **macOS 10.12**, así que en Catalina no necesita parches; en sistemas más antiguos el límite es Node.js.
 
+> **¿Buscas la app de escritorio?** La app de ChatGPT (ahora la misma que Codex) también funciona en Catalina adaptada en tu Mac: [ChatGPT para Mac en Catalina](../../macos-catalina/chatgpt-actual), probada.
+
 | Ficha | |
 |---|---|
 | Estado | 📚 Referencia · ✅ Catalina probado ([guía](../../macos-catalina/codex)) |

@@ -4,6 +4,8 @@
 
 > **Estado: 📚 referencia (✅ probado en Catalina).** La última **Visual Studio Code** que abre en **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, cómo descargarla de Microsoft, cómo bloquear las actualizaciones y qué extensión de **Claude Code** usar.
 
+> **¿Quieres el VS Code actual en Catalina?** Con dylibs puente se puede usar el 1.151 con la extensión Claude Code 2.x: [VS Code actual en Catalina](../../macos-catalina/vscode-actual), probado.
+
 | Ficha | |
 |---|---|
 | Estado | 📚 Referencia · ✅ Catalina probado ([guía](../../macos-catalina/vscode)) |

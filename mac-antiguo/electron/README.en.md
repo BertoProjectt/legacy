@@ -4,6 +4,8 @@
 
 > **Status: 📚 reference (✅ Electron 32 tested on Catalina).** Which **Electron** version is the last that runs on each macOS, from **El Capitan** to **Monterey**, according to Electron's official notes. Use it to know which version of an Electron app (VS Code, GitHub Desktop, Claude Desktop, Slack, Discord…) runs on your Mac, or which Electron to use for your own app.
 
+> **A current Electron app that needs macOS 12 or 13?** On Catalina we adapted the official ones with bridge dylibs: [Discord](../../macos-catalina/discord-actual/README.en.md), [Obsidian](../../macos-catalina/obsidian-actual/README.en.md), [Signal](../../macos-catalina/signal-actual/README.en.md), [Notion](../../macos-catalina/notion-actual/README.en.md), [Postman](../../macos-catalina/postman-actual/README.en.md) and [VS Code](../../macos-catalina/vscode-actual/README.en.md), all tested.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference · ✅ Electron 32.3.3 tested on Catalina (it's what our [Claude Desktop port](../../macos-catalina/claude-desktop/README.en.md) uses) |
