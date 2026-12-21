@@ -1,6 +1,6 @@
 # Codex CLI (OpenAI) on macOS 10.15 Catalina
 
-🇪🇸 [Versión en español](README.md)
+🇪🇸 [Versión en español](README.md) · Want the desktop app? [ChatGPT for Mac (current app) on Catalina](../chatgpt-actual/README.en.md)
 
 > **Status: ✅ works** with `npm install -g @openai/codex` (codex-cli 0.175.0). The native Intel binary requires macOS 10.12, so no patch or bridge dylib is needed.
 
