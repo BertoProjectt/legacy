@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](README.en.md)
 
-> **Estado: 📚 referencia (✅ probado en Catalina).** Elige tu sistema y verás, en una sola lista, la **última versión de Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord y más** que funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, sin actualizar macOS. Cada app enlaza a su página con descargas y fuentes oficiales.
+> **Estado: 📚 referencia (✅ probado en Catalina).** Elige tu sistema y verás, en una sola lista, la **última versión de Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord, ChatGPT, Obsidian, Signal, Notion, Brave, Postman y más** que funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, sin actualizar macOS. Cada app enlaza a su página con descargas y fuentes oficiales.
 
 | Ficha | |
 |---|---|
@@ -49,6 +49,12 @@
 | [Discord](../discord/) | Sin datos | — Sin datos |
 | [Xcode y Command Line Tools](../xcode/) | Sin datos | — Sin datos |
 | [Electron (para tus apps)](../electron/) | **19** | 📚 Según el fabricante |
+| [Obsidian](../../macos-catalina/obsidian-actual/) | Sin datos | — Sin datos |
+| [Signal](../../macos-catalina/signal-actual/) | Sin datos | — Sin datos |
+| [Notion (app)](../../macos-catalina/notion-actual/) | Sin datos | — Sin datos |
+| [Brave](../../macos-catalina/brave-actual/) | Sin datos | — Sin datos |
+| [Postman](../../macos-catalina/postman-actual/) | Sin datos | — Sin datos |
+| [DeepSeek](../../macos-catalina/deepseek/) | Sin datos | — Sin datos |
 
 Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 
@@ -78,6 +84,12 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [Discord](../discord/) | Sin datos | — Sin datos |
 | [Xcode y Command Line Tools](../xcode/) | Sin datos | — Sin datos |
 | [Electron (para tus apps)](../electron/) | **19** | 📚 Según el fabricante |
+| [Obsidian](../../macos-catalina/obsidian-actual/) | Sin datos | — Sin datos |
+| [Signal](../../macos-catalina/signal-actual/) | Sin datos | — Sin datos |
+| [Notion (app)](../../macos-catalina/notion-actual/) | Sin datos | — Sin datos |
+| [Brave](../../macos-catalina/brave-actual/) | Sin datos | — Sin datos |
+| [Postman](../../macos-catalina/postman-actual/) | Sin datos | — Sin datos |
+| [DeepSeek](../../macos-catalina/deepseek/) | Sin datos | — Sin datos |
 
 Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 
@@ -107,6 +119,12 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [Discord](../discord/) | **0.0.297** | 📚 Según el fabricante |
 | [Xcode y Command Line Tools](../xcode/) | **10.1** | 📚 Según el fabricante |
 | [Electron (para tus apps)](../electron/) | **26** | 📚 Según el fabricante |
+| [Obsidian](../../macos-catalina/obsidian-actual/) | Sin datos | — Sin datos |
+| [Signal](../../macos-catalina/signal-actual/) | Sin datos | — Sin datos |
+| [Notion (app)](../../macos-catalina/notion-actual/) | Sin datos | — Sin datos |
+| [Brave](../../macos-catalina/brave-actual/) | Sin datos | — Sin datos |
+| [Postman](../../macos-catalina/postman-actual/) | Sin datos | — Sin datos |
+| [DeepSeek](../../macos-catalina/deepseek/) | Sin datos | — Sin datos |
 
 Más detalle de este sistema: [macOS 10.13 High Sierra](../high-sierra/).
 
@@ -136,6 +154,12 @@ Más detalle de este sistema: [macOS 10.13 High Sierra](../high-sierra/).
 | [Discord](../discord/) | **0.0.297** | 📚 Según el fabricante |
 | [Xcode y Command Line Tools](../xcode/) | **11.3.1** | 📚 Según el fabricante |
 | [Electron (para tus apps)](../electron/) | **26** | 📚 Según el fabricante |
+| [Obsidian](../../macos-catalina/obsidian-actual/) | Sin datos | — Sin datos |
+| [Signal](../../macos-catalina/signal-actual/) | Sin datos | — Sin datos |
+| [Notion (app)](../../macos-catalina/notion-actual/) | Sin datos | — Sin datos |
+| [Brave](../../macos-catalina/brave-actual/) | Sin datos | — Sin datos |
+| [Postman](../../macos-catalina/postman-actual/) | Sin datos | — Sin datos |
+| [DeepSeek](../../macos-catalina/deepseek/) | Sin datos | — Sin datos |
 
 Más detalle de este sistema: [macOS 10.14 Mojave](../mojave/).
 
@@ -165,6 +189,12 @@ Más detalle de este sistema: [macOS 10.14 Mojave](../mojave/).
 | [Discord](../../macos-catalina/discord-actual/) | **0.0.421 adaptado (la última oficial es la 0.0.336)** | ✅ Probado |
 | [Xcode y Command Line Tools](../xcode/) | **12.4 (Command Line Tools probadas)** | ✅ Probado |
 | [Electron (para tus apps)](../electron/) | **32 (32.3.3 probado)** | ✅ Probado |
+| [Obsidian](../../macos-catalina/obsidian-actual/) | **1.15 adaptado** | ✅ Probado |
+| [Signal](../../macos-catalina/signal-actual/) | **8.38 adaptado** | ✅ Probado |
+| [Notion (app)](../../macos-catalina/notion-actual/) | **7.48 adaptado** | ✅ Probado |
+| [Brave](../../macos-catalina/brave-actual/) | **1.101 adaptado** | ✅ Probado |
+| [Postman](../../macos-catalina/postman-actual/) | **12.41 adaptado** | ✅ Probado |
+| [DeepSeek](../../macos-catalina/deepseek/) | **Chat oficial en app propia (Electron 32)** | ✅ Probado |
 
 Todas las guías paso a paso de Catalina: [macOS Catalina](../../macos-catalina/).
 
@@ -194,6 +224,12 @@ Todas las guías paso a paso de Catalina: [macOS Catalina](../../macos-catalina/
 | [Discord](../discord/) | **0.0.402** | 📚 Según el fabricante |
 | [Xcode y Command Line Tools](../xcode/) | **13.2.1** | 📚 Según el fabricante |
 | [Electron (para tus apps)](../electron/) | **37** | 📚 Según el fabricante |
+| [Obsidian](../../macos-catalina/obsidian-actual/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
+| [Signal](../../macos-catalina/signal-actual/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
+| [Notion (app)](../../macos-catalina/notion-actual/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
+| [Brave](../../macos-catalina/brave-actual/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
+| [Postman](../../macos-catalina/postman-actual/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
+| [DeepSeek](../../macos-catalina/deepseek/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
 
 Más detalle de este sistema: [macOS 11 Big Sur](../big-sur/).
 
@@ -223,6 +259,12 @@ Más detalle de este sistema: [macOS 11 Big Sur](../big-sur/).
 | [Discord](../discord/) | **0.0.419** | 📚 Según el fabricante |
 | [Xcode y Command Line Tools](../xcode/) | **14.2** | 📚 Según el fabricante |
 | [Electron (para tus apps)](../electron/) | **43** | 📚 Según el fabricante |
+| [Obsidian](../../macos-catalina/obsidian-actual/) | **Actual** | 📚 Según el fabricante |
+| [Signal](../../macos-catalina/signal-actual/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
+| [Notion (app)](../../macos-catalina/notion-actual/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
+| [Brave](../../macos-catalina/brave-actual/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
+| [Postman](../../macos-catalina/postman-actual/) | **Actual** | 📚 Según el fabricante |
+| [DeepSeek](../../macos-catalina/deepseek/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
 
 Más detalle de este sistema: [macOS 12 Monterey](../monterey/).
 

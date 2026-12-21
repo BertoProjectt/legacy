@@ -2,7 +2,7 @@
 
 🇪🇸 [Versión en español](README.md)
 
-> **Status: 📚 reference (✅ tested on Catalina).** Pick your system and see, in one list, the **last version of Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord and more** that runs on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, without upgrading macOS. Each app links to its page with downloads and official sources.
+> **Status: 📚 reference (✅ tested on Catalina).** Pick your system and see, in one list, the **last version of Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord, ChatGPT, Obsidian, Signal, Notion, Brave, Postman and more** that runs on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, without upgrading macOS. Each app links to its page with downloads and official sources.
 
 | Fact sheet | |
 |---|---|
@@ -49,6 +49,12 @@ Not sure which one you have? Apple menu → **About This Mac**, or in Terminal: 
 | [Discord](../discord/README.en.md) | No data | — No data |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | No data | — No data |
 | [Electron (for your apps)](../electron/README.en.md) | **19** | 📚 Per the vendor |
+| [Obsidian](../../macos-catalina/obsidian-actual/README.en.md) | No data | — No data |
+| [Signal](../../macos-catalina/signal-actual/README.en.md) | No data | — No data |
+| [Notion (app)](../../macos-catalina/notion-actual/README.en.md) | No data | — No data |
+| [Brave](../../macos-catalina/brave-actual/README.en.md) | No data | — No data |
+| [Postman](../../macos-catalina/postman-actual/README.en.md) | No data | — No data |
+| [DeepSeek](../../macos-catalina/deepseek/README.en.md) | No data | — No data |
 
 More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 
@@ -78,6 +84,12 @@ More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 | [Discord](../discord/README.en.md) | No data | — No data |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | No data | — No data |
 | [Electron (for your apps)](../electron/README.en.md) | **19** | 📚 Per the vendor |
+| [Obsidian](../../macos-catalina/obsidian-actual/README.en.md) | No data | — No data |
+| [Signal](../../macos-catalina/signal-actual/README.en.md) | No data | — No data |
+| [Notion (app)](../../macos-catalina/notion-actual/README.en.md) | No data | — No data |
+| [Brave](../../macos-catalina/brave-actual/README.en.md) | No data | — No data |
+| [Postman](../../macos-catalina/postman-actual/README.en.md) | No data | — No data |
+| [DeepSeek](../../macos-catalina/deepseek/README.en.md) | No data | — No data |
 
 More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 
@@ -107,6 +119,12 @@ More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 | [Discord](../discord/README.en.md) | **0.0.297** | 📚 Per the vendor |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | **10.1** | 📚 Per the vendor |
 | [Electron (for your apps)](../electron/README.en.md) | **26** | 📚 Per the vendor |
+| [Obsidian](../../macos-catalina/obsidian-actual/README.en.md) | No data | — No data |
+| [Signal](../../macos-catalina/signal-actual/README.en.md) | No data | — No data |
+| [Notion (app)](../../macos-catalina/notion-actual/README.en.md) | No data | — No data |
+| [Brave](../../macos-catalina/brave-actual/README.en.md) | No data | — No data |
+| [Postman](../../macos-catalina/postman-actual/README.en.md) | No data | — No data |
+| [DeepSeek](../../macos-catalina/deepseek/README.en.md) | No data | — No data |
 
 More on this system: [macOS 10.13 High Sierra](../high-sierra/README.en.md).
 
@@ -136,6 +154,12 @@ More on this system: [macOS 10.13 High Sierra](../high-sierra/README.en.md).
 | [Discord](../discord/README.en.md) | **0.0.297** | 📚 Per the vendor |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | **11.3.1** | 📚 Per the vendor |
 | [Electron (for your apps)](../electron/README.en.md) | **26** | 📚 Per the vendor |
+| [Obsidian](../../macos-catalina/obsidian-actual/README.en.md) | No data | — No data |
+| [Signal](../../macos-catalina/signal-actual/README.en.md) | No data | — No data |
+| [Notion (app)](../../macos-catalina/notion-actual/README.en.md) | No data | — No data |
+| [Brave](../../macos-catalina/brave-actual/README.en.md) | No data | — No data |
+| [Postman](../../macos-catalina/postman-actual/README.en.md) | No data | — No data |
+| [DeepSeek](../../macos-catalina/deepseek/README.en.md) | No data | — No data |
 
 More on this system: [macOS 10.14 Mojave](../mojave/README.en.md).
 
@@ -165,6 +189,12 @@ More on this system: [macOS 10.14 Mojave](../mojave/README.en.md).
 | [Discord](../../macos-catalina/discord-actual/README.en.md) | **0.0.421 adapted (the last official one is 0.0.336)** | ✅ Tested |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | **12.4 (Command Line Tools tested)** | ✅ Tested |
 | [Electron (for your apps)](../electron/README.en.md) | **32 (32.3.3 tested)** | ✅ Tested |
+| [Obsidian](../../macos-catalina/obsidian-actual/README.en.md) | **1.15 adapted** | ✅ Tested |
+| [Signal](../../macos-catalina/signal-actual/README.en.md) | **8.38 adapted** | ✅ Tested |
+| [Notion (app)](../../macos-catalina/notion-actual/README.en.md) | **7.48 adapted** | ✅ Tested |
+| [Brave](../../macos-catalina/brave-actual/README.en.md) | **1.101 adapted** | ✅ Tested |
+| [Postman](../../macos-catalina/postman-actual/README.en.md) | **12.41 adapted** | ✅ Tested |
+| [DeepSeek](../../macos-catalina/deepseek/README.en.md) | **Official chat in its own app (Electron 32)** | ✅ Tested |
 
 Every step-by-step Catalina guide: [macOS Catalina](../../macos-catalina/README.en.md).
 
@@ -194,6 +224,12 @@ Every step-by-step Catalina guide: [macOS Catalina](../../macos-catalina/README.
 | [Discord](../discord/README.en.md) | **0.0.402** | 📚 Per the vendor |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | **13.2.1** | 📚 Per the vendor |
 | [Electron (for your apps)](../electron/README.en.md) | **37** | 📚 Per the vendor |
+| [Obsidian](../../macos-catalina/obsidian-actual/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
+| [Signal](../../macos-catalina/signal-actual/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
+| [Notion (app)](../../macos-catalina/notion-actual/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
+| [Brave](../../macos-catalina/brave-actual/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
+| [Postman](../../macos-catalina/postman-actual/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
+| [DeepSeek](../../macos-catalina/deepseek/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
 
 More on this system: [macOS 11 Big Sur](../big-sur/README.en.md).
 
@@ -223,6 +259,12 @@ More on this system: [macOS 11 Big Sur](../big-sur/README.en.md).
 | [Discord](../discord/README.en.md) | **0.0.419** | 📚 Per the vendor |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | **14.2** | 📚 Per the vendor |
 | [Electron (for your apps)](../electron/README.en.md) | **43** | 📚 Per the vendor |
+| [Obsidian](../../macos-catalina/obsidian-actual/README.en.md) | **Current** | 📚 Per the vendor |
+| [Signal](../../macos-catalina/signal-actual/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
+| [Notion (app)](../../macos-catalina/notion-actual/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
+| [Brave](../../macos-catalina/brave-actual/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
+| [Postman](../../macos-catalina/postman-actual/README.en.md) | **Current** | 📚 Per the vendor |
+| [DeepSeek](../../macos-catalina/deepseek/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
 
 More on this system: [macOS 12 Monterey](../monterey/README.en.md).
 

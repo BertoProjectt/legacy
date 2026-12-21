@@ -122,6 +122,8 @@ cp "$A/xpui.spa.bak" "$A/xpui.spa" && codesign --force --deep --sign - /Applicat
 
 **If you want the real app** (downloads, media keys, its own window), this guide installs it in a few minutes without touching the system. **OpenCore Legacy Patcher** installs a macOS that Apple doesn't support on your Mac and changes how it boots; on many models it also patches the system. You don't need it to run an app, and this site doesn't recommend it.
 
+> **More current apps on your Catalina:** [Chrome 159](../chrome-actual/README.en.md), [Discord](../discord-actual/README.en.md), [the ChatGPT app](../chatgpt-actual/README.en.md), [WhatsApp](../whatsapp/README.en.md) and [all the others](../README.en.md).
+
 ## Alexa / Echo Dot
 
 1. **Spotify Connect** (recommended): sign in to Spotify; in the **Alexa** phone app → Settings → Music & Podcasts → **link Spotify** and set it as default. Spotify's **Devices** button on the Mac now lists your Echo. Or: "Alexa, play … on Spotify".

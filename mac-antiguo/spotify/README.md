@@ -24,6 +24,8 @@
 
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
 
+> **¿Tienes Catalina? No solo Spotify:** también funcionan las versiones **actuales** de [Chrome (159)](../../macos-catalina/chrome-actual), [Discord](../../macos-catalina/discord-actual), [la app de ChatGPT](../../macos-catalina/chatgpt-actual), [Claude Desktop](../../macos-catalina/claude-desktop), [WhatsApp](../../macos-catalina/whatsapp) y [VS Code](../../macos-catalina/vscode-actual), adaptadas en tu Mac sin actualizar macOS. [Ver todas](../../macos-catalina/).
+
 ## Por qué el instalador de Spotify no funciona en un Mac antiguo
 
 - El instalador oficial (`download.scdn.co/Spotify.dmg`) **siempre trae la versión actual**, que en diciembre de 2026 pide **macOS 13**. En un Mac más antiguo dice *"Unsupported Platform"* o la app no abre.

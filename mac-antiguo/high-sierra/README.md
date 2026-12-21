@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop** que funciona en **macOS 10.13 High Sierra**, sin actualizar el sistema. Sale de las notas oficiales de cada fabricante ([fuentes](..#fuentes)); lo que no está probado en High Sierra se dice.
 
-**Las 17 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1013-high-sierra).
+**Las 28 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1013-high-sierra).
 
 | Ficha | |
 |---|---|

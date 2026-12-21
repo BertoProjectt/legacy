@@ -316,3 +316,81 @@ apps:
       catalina: {s: ok, es: "32 (32.3.3 probado)", en: "32 (32.3.3 tested)"}
       big-sur: {s: doc, t: "37"}
       monterey: {s: doc, t: "43"}
+  - id: obsidian
+    es: Obsidian
+    en: Obsidian
+    ref: ../macos-catalina/obsidian-actual
+    guia: obsidian-actual
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: none}
+      mojave: {s: none}
+      catalina: {s: ok, es: "1.15 adaptado", en: "1.15 adapted"}
+      big-sur: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
+      monterey: {s: doc, es: "Actual", en: "Current"}
+  - id: signal
+    es: Signal
+    en: Signal
+    ref: ../macos-catalina/signal-actual
+    guia: signal-actual
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: none}
+      mojave: {s: none}
+      catalina: {s: ok, es: "8.38 adaptado", en: "8.38 adapted"}
+      big-sur: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
+      monterey: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
+  - id: notion
+    es: Notion (app)
+    en: Notion (app)
+    ref: ../macos-catalina/notion-actual
+    guia: notion-actual
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: none}
+      mojave: {s: none}
+      catalina: {s: ok, es: "7.48 adaptado", en: "7.48 adapted"}
+      big-sur: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
+      monterey: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
+  - id: brave
+    es: Brave
+    en: Brave
+    ref: ../macos-catalina/brave-actual
+    guia: brave-actual
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: none}
+      mojave: {s: none}
+      catalina: {s: ok, es: "1.101 adaptado", en: "1.101 adapted"}
+      big-sur: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
+      monterey: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
+  - id: postman
+    es: Postman
+    en: Postman
+    ref: ../macos-catalina/postman-actual
+    guia: postman-actual
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: none}
+      mojave: {s: none}
+      catalina: {s: ok, es: "12.41 adaptado", en: "12.41 adapted"}
+      big-sur: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
+      monterey: {s: doc, es: "Actual", en: "Current"}
+  - id: deepseek
+    es: DeepSeek
+    en: DeepSeek
+    ref: ../macos-catalina/deepseek
+    guia: deepseek
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: none}
+      mojave: {s: none}
+      catalina: {s: ok, es: "Chat oficial en app propia (Electron 32)", en: "Official chat in its own app (Electron 32)"}
+      big-sur: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
+      monterey: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}

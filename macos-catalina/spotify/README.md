@@ -181,6 +181,8 @@ cp "$A/xpui.spa.bak" "$A/xpui.spa" && codesign --force --deep --sign - /Applicat
 
 **Si quieres la app de verdad** (descargas, teclas, ventana propia), esta guía la instala en unos minutos sin tocar el sistema. **OpenCore Legacy Patcher** instala un macOS que Apple no admite en tu Mac y modifica su arranque; en muchos modelos además parchea el sistema. Para usar una app no hace falta, y esta web no lo recomienda.
 
+> **Más apps actuales en tu Catalina:** [Chrome 159](../chrome-actual), [Discord](../discord-actual), [la app de ChatGPT](../chatgpt-actual), [WhatsApp](../whatsapp) y [todas las demás](../).
+
 ## Alexa / Echo Dot
 
 Hay dos formas:
