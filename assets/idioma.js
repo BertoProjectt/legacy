@@ -15,8 +15,8 @@
   box.className = 'idioma-aviso';
   box.lang = want;
   box.innerHTML = (want === 'en'
-    ? '<span>This guide is also in English.</span><a class="idioma-aviso__go" hreflang="en" href="' + alt.href + '">Read it in English</a><button type="button" class="idioma-aviso__x" aria-label="Close">×</button>'
-    : '<span>Esta guía también está en español.</span><a class="idioma-aviso__go" hreflang="es" href="' + alt.href + '">Leer en español</a><button type="button" class="idioma-aviso__x" aria-label="Cerrar">×</button>');
+    ? '<span>This page is also in English.</span><a class="idioma-aviso__go" hreflang="en" href="' + alt.href + '">Read it in English</a><button type="button" class="idioma-aviso__x" aria-label="Close">×</button>'
+    : '<span>Esta página también está en español.</span><a class="idioma-aviso__go" hreflang="es" href="' + alt.href + '">Leer en español</a><button type="button" class="idioma-aviso__x" aria-label="Cerrar">×</button>');
   box.querySelector('.idioma-aviso__x').addEventListener('click', function () {
     box.remove();
     try { sessionStorage.setItem('lg-idioma-no', '1'); } catch (e) {}
