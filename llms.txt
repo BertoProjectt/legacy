@@ -43,6 +43,14 @@ Key facts: official Claude Code and Claude Desktop need macOS 13. On Catalina, C
 - By system: [Sierra and El Capitan (Chrome 103, Firefox 115/78 ESR, Spotify 1.1.89.862, VS Code 1.77)](https://legacy.bertoproject.com/mac-antiguo/sierra/README.en.html), [Big Sur](https://legacy.bertoproject.com/mac-antiguo/big-sur/README.en.html), [Monterey](https://legacy.bertoproject.com/mac-antiguo/monterey/README.en.html), [Mojave](https://legacy.bertoproject.com/mac-antiguo/mojave/README.en.html), [High Sierra](https://legacy.bertoproject.com/mac-antiguo/high-sierra/README.en.html)
 - [Prompt to adapt the Catalina guides to another system](https://legacy.bertoproject.com/mac-antiguo/adaptar/README.en.html): paste into Claude Code on Big Sur, Monterey, Mojave or another OS
 
+## Old Windows (7, 8.1, 10): from official requirements, not tested by us
+
+- [Last version of 18 apps for Windows 7, 8.1 and 10: Firefox 115 ESR (patched until March 2027), Chrome and Edge 109, VS Code 1.70.3 / 1.79.2, LibreOffice 25.2.7, Discord, Zoom, Steam, Spotify; Windows 10 ESU until October 12, 2027](https://legacy.bertoproject.com/windows-antiguo/README.en.html)
+- [Browsers for Windows 7 and 8.1 that still get patches](https://legacy.bertoproject.com/windows-antiguo/navegadores/README.en.html)
+- [Claude and ChatGPT on Windows 7, 8.1 and 10: Claude Code needs Windows 10 1809, Opus 5.6 and Sonnet 5.6 need 2.1.354](https://legacy.bertoproject.com/windows-antiguo/claude/README.en.html)
+- [Last VS Code, Node.js, Python and Git for Windows 7 and 8.1](https://legacy.bertoproject.com/windows-antiguo/programar/README.en.html)
+- [Versión en español](https://legacy.bertoproject.com/windows-antiguo/)
+
 ## macOS 10.15 Catalina guides (tested)
 
 - [Catalina overview and recurring techniques](https://legacy.bertoproject.com/macos-catalina/README.en.html)

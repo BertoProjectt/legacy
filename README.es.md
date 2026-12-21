@@ -129,6 +129,7 @@ macos-catalina/            # una carpeta por app: README.md (ES) + README.en.md 
   claude-code/  claude-desktop/  vscode/  github/  spotify/  ffmpeg/  codex/  subtitulos-vosk/
   uv-python-graphify/  control-desde-movil/  tapa-cerrada/  skills-claude-code/  displaylink/
   echo-dot-alexa/  iconos-apps/  gather/  red-y-dns/  phonebox/  whatsapp/  vscode-actual/  chrome-actual/  discord-actual/  obsidian-actual/  signal-actual/  notion-actual/  brave-actual/  postman-actual/  chatgpt-actual/  claude-desktop-actual/  deepseek/
+windows-antiguo/            # Windows 7, 8.1 y 10: última versión de cada app (referencia, sin probar)
 educaandos/                 # Linux (EducaandOS, ordenadores de instituto) — pequeña, en preparación
 AGENTS.md                  # instrucciones universales para cualquier agente de IA
 AGENTS.override.md         # las mismas, adaptadas a Codex (Codex lo lee en vez de AGENTS.md)
@@ -147,6 +148,8 @@ CONTRIBUTING.md            # cómo añadir un sistema o una app (con plantilla)
 | Gemini CLI | [GEMINI.md](GEMINI.md) → [AGENTS.md](AGENTS.md) |
 | GitHub Copilot, Cursor, Jules, Aider, Windsurf y otros agentes compatibles con [agents.md](https://agents.md) | [AGENTS.md](AGENTS.md), la versión universal |
 | ChatGPT, Gemini o Claude en el navegador (sin terminal) | Pégale el enlace de [AGENTS.md](AGENTS.md): le pide que te guíe comando a comando |
+
+**¿Tienes un PC con Windows antiguo?** Mira la [última versión de cada app para Windows 7, 8.1 y 10](windows-antiguo/README.md) (referencia, sin probar por nosotros).
 
 **¿No usas Catalina?** El método vale para otros sistemas antiguos: versiones viejas de macOS (Mojave, High Sierra…), distribuciones Linux antiguas, Windows 7/8 u ordenadores de instituto. Dale a tu agente de IA este repo, tu versión del sistema y el error exacto, y podrá aplicar los mismos pasos (mirar qué pide la app, buscar la última versión compatible, verificar la firma, bloquear actualizaciones, puentear o reconstruir). Si te funciona, añade tu guía.
 

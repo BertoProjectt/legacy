@@ -59,7 +59,7 @@ mac-antiguo/claude/README.md:
   a: Oficialmente, macOS 13 Ventura o superior para Claude Desktop y para Claude Code. La web no tiene requisito de macOS, solo un navegador moderno.
 - q: ¿Puedo usar Claude Opus 5.5 en macOS Catalina?
   a: 'Sí: en claude.ai, en el port de Claude Desktop y en Claude Code (versión 2.1.280 o posterior; probado con la 2.1.337).'
-- q: ¿Y Claude Opus 5.6?
+- q: ¿Y Claude Opus 5.6 y Sonnet 5.6?
   a: En Claude Code hace falta la 2.1.354 o posterior. El script de la guía de Catalina la instala, pero aún no la hemos ejecutado en Catalina.
 - q: ¿Puedo usar Claude Code en VS Code en un Mac antiguo?
   a: Sí, con VS Code 1.94.2 o 1.97.2 y la extensión de Claude Code 1.0.31. Está en la guía de VS Code.
@@ -70,8 +70,8 @@ mac-antiguo/claude/README.en.md:
   a: Officially, macOS 13 Ventura or later for Claude Desktop and Claude Code. The website has no macOS requirement, only a modern browser.
 - q: Can I use Claude Opus 5.5 on macOS Catalina?
   a: 'Yes: on claude.ai, in the Claude Desktop port and in Claude Code (version 2.1.280 or later; tested with 2.1.337).'
-- q: What about Claude Opus 5.6?
-  a: Claude Code needs 2.1.354 or later for it. The script in the Catalina guide installs that version, but we haven't run it on Catalina yet.
+- q: What about Claude Opus 5.6 and Sonnet 5.6?
+  a: Claude Code needs 2.1.354 or later for them. The script in the Catalina guide installs that version, but we haven't run it on Catalina yet.
 - q: Can I use Claude Code in VS Code on an old Mac?
   a: Yes, with VS Code 1.94.2 or 1.97.2 and the Claude Code extension 1.0.31. See the VS Code guide.
 mac-antiguo/claude-code/README.md:
@@ -79,8 +79,8 @@ mac-antiguo/claude-code/README.md:
   a: Oficialmente macOS 13.0 o superior. En Catalina (10.15) funciona con el método de esta web; en Big Sur y Monterey debería, pero no está probado.
 - q: ¿Funciona Claude Code con Opus 5.5 en un Mac antiguo?
   a: Sí en Catalina, con el binario nativo actual (2.1.337) enlazado a dylibs puente. La 2.1.112 sola solo sirve para modelos anteriores, porque el servidor pide la 2.1.280 o superior para los nuevos.
-- q: ¿Y Claude Opus 5.6?
-  a: Llega con Claude Code 2.1.354 (21 de diciembre de 2026). En Catalina lo instala el mismo script de la guía de Catalina, pero aún no lo hemos ejecutado allí; lo probado es la 2.1.337 con Opus 5.5.
+- q: ¿Y Claude Opus 5.6 y Sonnet 5.6?
+  a: Llegan con Claude Code 2.1.354 (21 de diciembre de 2026). En Catalina lo instala el mismo script de la guía de Catalina, pero aún no lo hemos ejecutado allí; lo probado es la 2.1.337 con Opus 5.5.
 - q: ¿Y la extensión de VS Code?
   a: 'Ver VS Code en un Mac antiguo: la extensión 2.x trae el mismo binario para macOS 13.'
 - q: ¿Y la app Claude Desktop?
@@ -90,8 +90,8 @@ mac-antiguo/claude-code/README.en.md:
   a: Officially macOS 13.0 or later. On Catalina (10.15) it works with this site's method; on Big Sur and Monterey it should, but it's untested.
 - q: Does Claude Code work with Opus 5.5 on an old Mac?
   a: Yes on Catalina, with the current native binary (2.1.337) linked to bridge dylibs. 2.1.112 on its own only works with older models, because the server wants 2.1.280 or later for new ones.
-- q: What about Claude Opus 5.6?
-  a: It arrives with Claude Code 2.1.354 (December 21, 2026). On Catalina the same script from the Catalina guide installs it, but we haven't run it there yet; what we tested is 2.1.337 with Opus 5.5.
+- q: What about Claude Opus 5.6 and Sonnet 5.6?
+  a: They arrive with Claude Code 2.1.354 (December 21, 2026). On Catalina the same script from the Catalina guide installs it, but we haven't run it there yet; what we tested is 2.1.337 with Opus 5.5.
 - q: What about the VS Code extension?
   a: 'See VS Code on an old Mac: extension 2.x ships the same macOS 13 binary.'
 - q: And the Claude Desktop app?
@@ -723,8 +723,8 @@ macos-catalina/claude-code/README.md:
   a: Desde la 2.1.114 el paquete de npm envuelve un binario nativo compilado para macOS 13 que usa símbolos del sistema y de la biblioteca de C++ que no existen en 10.15. Las dylibs puente del paso 5 los aportan.
 - q: ¿Qué significa "claude_code_version_too_old"?
   a: 'El servidor rechaza versiones antiguas del CLI para los modelos más nuevos: la 2.1.112 sigue funcionando en Catalina como JavaScript puro y sirve con Opus 4.6, pero Opus 5.5 pide la 2.1.280 o posterior. La ruta rápida de arriba instala la versión actual de verdad.'
-- q: ¿Funciona Claude Opus 5.6 en macOS Catalina?
-  a: Debería, pero aún no lo hemos ejecutado. Opus 5.6 llega con Claude Code 2.1.354 (21 de diciembre de 2026), y su binario no pide funciones del sistema que las dylibs puente de esta guía no cubran ya. Vuelve a ejecutar actualizar-claude-code.sh y lanza claude --model claude-opus-5-6. Con Opus 5.5 y la 2.1.337 sí está probado.
+- q: ¿Funcionan Claude Opus 5.6 y Sonnet 5.6 en macOS Catalina?
+  a: Deberían, pero aún no los hemos ejecutado. Llegan con Claude Code 2.1.354 (21 de diciembre de 2026), y su binario no pide funciones del sistema que las dylibs puente de esta guía no cubran ya. Vuelve a ejecutar actualizar-claude-code.sh y lanza claude --model claude-opus-5-6 o claude --model claude-sonnet-5-6. Con Opus 5.5 y la 2.1.337 sí está probado.
 - q: ¿Cómo cambio de modelo en Claude Code (Opus 5.6, Opus 5.5, Fable 5.2, Sonnet 5.6, Haiku 5.5)?
   a: Escribe /model opus, /model fable, /model sonnet o /model haiku, o lanza claude --model claude-opus-5-5. Con la 2.1.112 hay que usar el ID exacto y solo sirven modelos anteriores; con el Claude Code nativo del paso 5 valen los que conozca tu versión (Opus 5.6 y Sonnet 5.6, desde la 2.1.354). La lista completa está en el paso 4.
 - q: ¿Funciona Claude Code dentro de VS Code en Catalina?
@@ -744,8 +744,8 @@ macos-catalina/claude-code/README.en.md:
   a: Since 2.1.114 the npm package wraps a native binary built for macOS 13 that uses system and C++ library symbols missing on 10.15. The bridge dylibs from step 5 provide them.
 - q: What does "claude_code_version_too_old" mean?
   a: 'The server rejects old CLI versions for the newest models: 2.1.112 still runs on Catalina as pure JavaScript and works with Opus 4.6, but Opus 5.5 needs 2.1.280 or later. The quick route above installs the real current version.'
-- q: Does Claude Opus 5.6 work on macOS Catalina?
-  a: It should, but we haven't run it yet. Opus 5.6 arrives with Claude Code 2.1.354 (December 21, 2026), and its binary asks for no system function this guide's bridge dylibs don't already cover. Run actualizar-claude-code.sh again and launch claude --model claude-opus-5-6. Opus 5.5 with 2.1.337 is tested.
+- q: Do Claude Opus 5.6 and Sonnet 5.6 work on macOS Catalina?
+  a: They should, but we haven't run them yet. They arrive with Claude Code 2.1.354 (December 21, 2026), and its binary asks for no system function this guide's bridge dylibs don't already cover. Run actualizar-claude-code.sh again and launch claude --model claude-opus-5-6 or claude --model claude-sonnet-5-6. Opus 5.5 with 2.1.337 is tested.
 - q: How do I switch models in Claude Code (Opus 5.6, Opus 5.5, Fable 5.2, Sonnet 5.6, Haiku 5.5)?
   a: Type /model opus, /model fable, /model sonnet or /model haiku, or launch claude --model claude-opus-5-5. With 2.1.112 you must use the exact ID and only older models work; with the native Claude Code from step 5 you can use every model your version knows (Opus 5.6 and Sonnet 5.6 from 2.1.354). The full list is in step 4.
 - q: Does Claude Code work inside VS Code on Catalina?
@@ -1264,3 +1264,87 @@ macos-catalina/deepseek/README.en.md:
   a: The window loads DeepSeek's official website and nothing else. The app's own code is about 100 lines (app/main.js) that you can read, and Electron is downloaded from its official GitHub with the SHA-256 checked.
 - q: Can I sign in with Google?
   a: The app lets Google's window open inside, which is what's needed. We tested it up to the sign-in screen, not with an account.
+windows-antiguo/README.md:
+- q: ¿Qué navegador puedo usar en Windows 7 en 2026?
+  a: Firefox 115 ESR. Mozilla mantiene sus parches de seguridad para Windows 7, 8 y 8.1 hasta marzo de 2027. Chrome y Edge se quedaron en la 109 y no reciben parches.
+- q: ¿Cuál es la última versión de Spotify para Windows 7?
+  a: Los usuarios del foro de Spotify citan la 1.2.5.1006, pero Spotify no publica una lista oficial. Hoy pide Windows 10 de 64 bits o Windows 11.
+- q: ¿Funciona Discord en Windows 7?
+  a: La app no tiene soporte desde el 15 de marzo de 2024. Discord dice que puedes seguir usándolo en el navegador si este cumple sus requisitos.
+- q: ¿Funciona Zoom en Windows 7 u 8.1?
+  a: La última app fue la 5.17.11. Desde agosto de 2026 Zoom pide la 7.1.5 o posterior para entrar en reuniones, así que esa ya no sirve. La alternativa es entrar desde el navegador con el enlace de la invitación.
+- q: ¿Hasta cuándo tiene actualizaciones Windows 10?
+  a: Con el programa ESU para particulares, hasta el 12 de octubre de 2027. Sin él, dejó de recibirlas en octubre de 2025.
+- q: ¿Habéis probado estas versiones?
+  a: No. Las guías de Mac de esta web están probadas en un Mac real, pero esta sección sale de los requisitos oficiales. Si pruebas una en tu PC, cuéntanoslo en GitHub y lo apuntamos.
+windows-antiguo/README.en.md:
+- q: Which browser can I use on Windows 7 in 2026?
+  a: Firefox 115 ESR. Mozilla keeps patching it on Windows 7, 8 and 8.1 until March 2027. Chrome and Edge stopped at 109 and get no patches.
+- q: What is the last Spotify version for Windows 7?
+  a: Users on Spotify's forum name 1.2.5.1006, but Spotify publishes no official list. Today it needs 64-bit Windows 10 or Windows 11.
+- q: Does Discord work on Windows 7?
+  a: The app has been unsupported since 15 March 2024. Discord says you can keep using it in the browser if yours meets its requirements.
+- q: Does Zoom work on Windows 7 or 8.1?
+  a: The last app was 5.17.11. Since August 2026 Zoom asks for 7.1.5 or later to join meetings, so that one no longer does the job. The alternative is joining from the browser with the invitation link.
+- q: How long does Windows 10 get updates?
+  a: With the consumer ESU program, until 12 October 2027. Without it, updates stopped in October 2025.
+- q: Did you test these versions?
+  a: No. The Mac guides on this site are tested on a real Mac, but this section comes from official requirements. If you try one on your PC, tell us on GitHub and we'll add it.
+windows-antiguo/navegadores/README.md:
+- q: ¿Cuál es la última versión de Chrome para Windows 7?
+  a: Chrome 109, de enero de 2023. También es la última para Windows 8 y 8.1. Sigue abriéndose, pero no recibe parches.
+- q: ¿Hasta cuándo funciona Firefox en Windows 7?
+  a: Mozilla ha ampliado los parches de Firefox 115 ESR hasta marzo de 2027 y luego volverá a decidir. Antes la fecha era agosto de 2026.
+- q: ¿Chrome va a dejar Windows 10?
+  a: Google no ha puesto fecha. En las empresas con soporte ampliado de Windows 10 dice que seguirá hasta octubre de 2028.
+- q: ¿Por qué algunas webs fallan en Firefox 115?
+  a: Porque es una versión de 2023 con parches de seguridad, sin las funciones web nuevas. Las webs que solo aceptan navegadores muy recientes pueden avisar o verse mal.
+windows-antiguo/navegadores/README.en.md:
+- q: What is the last Chrome version for Windows 7?
+  a: Chrome 109, from January 2023. It's also the last one for Windows 8 and 8.1. It still opens but gets no patches.
+- q: How long will Firefox work on Windows 7?
+  a: Mozilla has extended patches for Firefox 115 ESR to March 2027 and will decide again after that. The date used to be August 2026.
+- q: Is Chrome dropping Windows 10?
+  a: Google hasn't set a date. For companies on extended Windows 10 support, it says Chrome will continue until October 2028.
+- q: Why do some sites fail in Firefox 115?
+  a: Because it's a 2023 version with security patches, without newer web features. Sites that only accept very recent browsers may show a warning or look wrong.
+windows-antiguo/claude/README.md:
+- q: ¿Funciona Claude Code en Windows 7?
+  a: No. Pide Windows 10 versión 1809 o posterior. En Windows 7 puedes usar Claude desde la web con Firefox 115 ESR.
+- q: ¿Funciona Claude Desktop en Windows 10?
+  a: Sí, Anthropic pide Windows 10 o posterior.
+- q: ¿Puedo usar Claude Opus 5.6 y Sonnet 5.6 en Windows 10?
+  a: 'Sí, según los requisitos oficiales: necesitas Claude Code 2.1.354 o posterior, que funciona desde Windows 10 1809. Nosotros no lo hemos ejecutado en un PC con Windows 10.'
+- q: ¿Hay app de ChatGPT para Windows 7 u 8.1?
+  a: No. La app clásica pide Windows 10 17763 (1809) o posterior. Queda la web.
+windows-antiguo/claude/README.en.md:
+- q: Does Claude Code work on Windows 7?
+  a: No. It needs Windows 10 version 1809 or later. On Windows 7 you can use Claude on the web with Firefox 115 ESR.
+- q: Does Claude Desktop work on Windows 10?
+  a: Yes, Anthropic asks for Windows 10 or later.
+- q: Can I use Claude Opus 5.6 and Sonnet 5.6 on Windows 10?
+  a: 'Yes, going by the official requirements: you need Claude Code 2.1.354 or later, which runs from Windows 10 1809. We haven''t run it on a Windows 10 PC.'
+- q: Is there a ChatGPT app for Windows 7 or 8.1?
+  a: No. The classic app needs Windows 10 17763 (1809) or later. The website is what's left.
+windows-antiguo/programar/README.md:
+- q: ¿Cuál es la última versión de VS Code para Windows 7?
+  a: La 1.70.3. Desde la 1.71 (agosto de 2022) ya no arranca en Windows 7. En Windows 8 y 8.1 la última es la 1.79.
+- q: ¿Cuál es el último Node.js para Windows 7?
+  a: Node 13.14.0, según los requisitos de cada rama. Desde Node 14 hace falta Windows 8.1, y desde Node 18, Windows 10.
+- q: ¿Qué Python instalo en Windows 7?
+  a: Python 3.8.10. Desde Python 3.9 hace falta Windows 8.1.
+- q: ¿Qué Python instalo en Windows 8.1?
+  a: La documentación de Python recomienda la 3.12. Python 3.14 pide Windows 10.
+- q: ¿Qué Git funciona en Windows 7 y 8.1?
+  a: 'Git para Windows 2.46.2 en Windows 7 y 8. En Windows 8.1, hasta la rama 2.55: la 2.56 dejó ese sistema.'
+windows-antiguo/programar/README.en.md:
+- q: What is the last VS Code version for Windows 7?
+  a: 1.70.3. From 1.71 (August 2022) it no longer starts on Windows 7. On Windows 8 and 8.1 the last one is 1.79.
+- q: What is the last Node.js for Windows 7?
+  a: Node 13.14.0, going by each branch's requirements. Node 14 and later need Windows 8.1, and Node 18 and later need Windows 10.
+- q: Which Python should I install on Windows 7?
+  a: Python 3.8.10. From Python 3.9 you need Windows 8.1.
+- q: Which Python should I install on Windows 8.1?
+  a: Python's documentation recommends 3.12. Python 3.14 needs Windows 10.
+- q: Which Git works on Windows 7 and 8.1?
+  a: 'Git for Windows 2.46.2 on Windows 7 and 8. On Windows 8.1, up to the 2.55 branch: 2.56 dropped that system.'

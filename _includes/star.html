@@ -5,11 +5,11 @@
     {%- if include.es %}
     <h2 id="star-t">¿Te ha servido?</h2>
     <p>Dale una estrella en GitHub: es gratis y ayuda a que lo encuentre el siguiente que tenga un {% if include.win %}ordenador{% else %}Mac{% endif %} antiguo.</p>
-    <p>Pruebo cada app en Macs antiguos de verdad y escribo las guías gratis. Si alguna te ha ahorrado horas, puedes apoyar el proyecto con lo que quieras.</p>
+    <p>{% if include.win %}Escribo estas guías gratis.{% else %}Pruebo cada app en Macs antiguos de verdad y escribo las guías gratis.{% endif %} Si alguna te ha ahorrado horas, puedes apoyar el proyecto con lo que quieras.</p>
     {%- else %}
     <h2 id="star-t">Did this help?</h2>
     <p>Give it a star on GitHub: it's free and helps the next person with an old {% if include.win %}computer{% else %}Mac{% endif %} find it.</p>
-    <p>I test every app on real old Macs and write the guides for free. If one saved you hours, you can support the project with whatever you like.</p>
+    <p>{% if include.win %}I write these guides for free.{% else %}I test every app on real old Macs and write the guides for free.{% endif %} If one saved you hours, you can support the project with whatever you like.</p>
     {%- endif %}
   </div>
   <div class="star__cta">

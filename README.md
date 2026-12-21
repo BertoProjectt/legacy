@@ -133,6 +133,7 @@ macos-catalina/            # one folder per app, README.md (ES) + README.en.md (
   claude-code/  claude-desktop/  vscode/  github/  spotify/  ffmpeg/  codex/  subtitulos-vosk/
   uv-python-graphify/  control-desde-movil/  tapa-cerrada/  skills-claude-code/  displaylink/
   echo-dot-alexa/  iconos-apps/  gather/  red-y-dns/  phonebox/  whatsapp/  vscode-actual/  chrome-actual/  discord-actual/  obsidian-actual/  signal-actual/  notion-actual/  brave-actual/  postman-actual/  chatgpt-actual/  claude-desktop-actual/  deepseek/
+windows-antiguo/            # Windows 7, 8.1 and 10: last version of each app (reference, untested)
 educaandos/                 # Linux (EducaandOS, school computers) — small, in progress
 AGENTS.md                  # universal instructions for any AI agent
 AGENTS.override.md         # the same, adapted to Codex (Codex reads it instead of AGENTS.md)
@@ -151,6 +152,8 @@ Using an AI agent to install something on an old machine? Clone this repo and th
 | Gemini CLI | [GEMINI.md](GEMINI.md) → [AGENTS.md](AGENTS.md) |
 | GitHub Copilot, Cursor, Jules, Aider, Windsurf and other [agents.md](https://agents.md) agents | [AGENTS.md](AGENTS.md), the universal version |
 | ChatGPT, Gemini or Claude in the browser (no terminal) | Paste the link to [AGENTS.md](AGENTS.md): it tells the assistant to guide you one command at a time |
+
+**On an old Windows PC?** See the [last version of each app for Windows 7, 8.1 and 10](windows-antiguo/README.en.md) (reference, not tested by us).
 
 **Not on Catalina?** The method is the same for other old systems: older macOS versions (Mojave, High Sierra…), old Linux distributions, Windows 7/8 or school computers. Give your AI agent this repo plus your system version and the exact error, and it can apply the same steps (check what the app needs, find the last compatible version, verify the signature, block updates, bridge or rebuild). If it works, add your guide.
 
