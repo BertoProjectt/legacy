@@ -17,7 +17,6 @@ permalink: /es/
   <link rel="alternate" hreflang="en" href="https://legacy.bertoproject.com/">
   <link rel="alternate" hreflang="es" href="https://legacy.bertoproject.com/es/">
   <link rel="alternate" hreflang="x-default" href="https://legacy.bertoproject.com/">
-  <link rel="preconnect" href="https://unpkg.com" crossorigin>
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
@@ -34,7 +33,7 @@ permalink: /es/
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/icon-96.png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="stylesheet" href="/assets/site.css?v={{ site.time | date: '%s' }}">
-  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/light/style.css">
+  <link rel="stylesheet" href="/assets/icons.css?v={{ site.time | date: '%s' }}">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -43,7 +42,7 @@ permalink: /es/
       {"@type": "Question", "name": "¿Cómo sé qué apps funcionan en mi Mac antiguo?",
        "acceptedAnswer": {"@type": "Answer", "text": "Elige tu macOS en el buscador «Qué funciona en tu Mac» (de El Capitan a Monterey) y verás la última versión de Chrome, Firefox, Spotify, VS Code, Node, Xcode, Claude, Claude Code y más, marcada como probada, según el fabricante o sin probar."}},
       {"@type": "Question", "name": "¿Se puede usar Claude Code con Claude Opus 5.5 en macOS 10.15 Catalina?",
-       "acceptedAnswer": {"@type": "Answer", "text": "Sí. Instala la 2.1.112 (la última en JavaScript puro) y deja que se actualice sola al Claude Code nativo actual (2.1.337) con dylibs puente que añaden los símbolos que le faltan a Catalina. Plan B: parchear la 2.1.112 para que diga 2.1.280."}},
+       "acceptedAnswer": {"@type": "Answer", "text": "Sí. Instala la 2.1.112 (la última en JavaScript puro) y deja que se actualice sola al Claude Code nativo actual (2.1.337) con dylibs puente que añaden los símbolos que le faltan a Catalina. Plan B: parchear la 2.1.112 para que diga 2.1.280. Opus 5.6 llega con Claude Code 2.1.354: lo instala el mismo script, aún sin probar en Catalina."}},
       {"@type": "Question", "name": "¿Cuál es la última versión de Spotify para macOS Catalina?",
        "acceptedAnswer": {"@type": "Answer", "text": "Spotify 1.2.37.701. La 1.2.38.720 y posteriores piden macOS 11, y la actual 1.3.x pide macOS 13."}},
       {"@type": "Question", "name": "¿Cuál es la última versión de VS Code para macOS 10.15?",
@@ -125,12 +124,12 @@ claude --model claude-opus-4-6</code></pre>
           </li>
           <li>
             <h3>Que se actualice solo</h3>
-            <p>Pégale esto. Compila tres librerías puente, baja el Claude Code oficial más reciente y lo deja listo para Opus 5.5.</p>
+            <p>Pégale esto. Compila tres librerías puente, baja el Claude Code oficial más reciente y lo deja listo para el Opus actual.</p>
             <pre class="cmd"><code>Clona github.com/BertoProjectt/legacy, lee AGENTS.md y ejecuta macos-catalina/claude-code/actualizar-claude-code.sh. Comprueba que claude --version funciona.</code></pre>
           </li>
           <li>
             <h3>Pídele lo que quieras</h3>
-            <p>En una terminal nueva, <code>claude --model claude-opus-5-5</code>. Buscará la versión que funciona, verificará la firma y bloqueará las actualizaciones.</p>
+            <p>En una terminal nueva, <code>claude --model opus</code>. Buscará la versión que funciona, verificará la firma y bloqueará las actualizaciones.</p>
             <pre class="cmd"><code>Instala Spotify en este Mac sin actualizar macOS, siguiendo AGENTS.md de legacy.</code></pre>
           </li>
         </ol>
@@ -162,7 +161,7 @@ claude --model claude-opus-4-6</code></pre>
           <div class="group">
             <p class="group__title">Funciona</p>
             <div class="apps__grid">
-              <a class="app" href="/macos-catalina/claude-code/"><i class="ph-light ph-terminal-window" aria-hidden="true"></i><div><strong>Claude Code</strong><span>Opus 5.5, 2.1.112 o la nativa 2.1.330</span></div></a>
+              <a class="app" href="/macos-catalina/claude-code/"><i class="ph-light ph-terminal-window" aria-hidden="true"></i><div><strong>Claude Code</strong><span>Opus 5.5 probado, nativa 2.1.337</span></div></a>
               <a class="app" href="/macos-catalina/claude-desktop/"><i class="ph-light ph-desktop" aria-hidden="true"></i><div><strong>Claude Desktop</strong><span>18.57950.1 reconstruida sobre Electron 32.3.3</span></div></a>
               <a class="app" href="/macos-catalina/vscode/"><i class="ph-light ph-code" aria-hidden="true"></i><div><strong>VS Code</strong><span>1.94.2 + extensión Claude 1.0.31</span></div></a>
               <a class="app" href="/macos-catalina/github/"><i class="ph-light ph-github-logo" aria-hidden="true"></i><div><strong>GitHub</strong><span>gh 2.107 + GitHub Desktop 3.4.16</span></div></a>
@@ -256,8 +255,8 @@ claude --model claude-opus-4-6</code></pre>
         <ul class="errs">
           <li><a href="/macos-catalina/claude-code/"><code>dyld: Symbol not found: __ZTVNSt3__115basic_stringbuf… (built for Mac OS X 13.0)</code><span>Claude Code</span></a></li>
           <li><a href="/macos-catalina/claude-code/"><code>Claude Code 2.1.112 does not support this model; version 2.1.280 or newer is required</code><span>Claude Code</span></a></li>
-                    <li><a href="/macos-catalina/github/"><code>dyld: Symbol not found: _SecTrustCopyCertificateChain</code><span>GitHub CLI</span></a></li>
-<li><a href="/macos-catalina/vscode/"><code>Claude Code process terminated by signal SIGABRT</code><span>VS Code</span></a></li>
+          <li><a href="/macos-catalina/github/"><code>dyld: Symbol not found: _SecTrustCopyCertificateChain</code><span>GitHub CLI</span></a></li>
+          <li><a href="/macos-catalina/vscode/"><code>Claude Code process terminated by signal SIGABRT</code><span>VS Code</span></a></li>
           <li><a href="/macos-catalina/vscode/"><code>Esta aplicación requiere macOS 12.0 o posterior</code><span>VS Code</span></a></li>
           <li><a href="/macos-catalina/vscode/"><code>dyld: Library not loaded: /System/Library/Frameworks/AVFAudio.framework</code><span>VS Code</span></a></li>
           <li><a href="/macos-catalina/spotify/"><code>Unsupported Platform: this version of Spotify is for macOS 11.0 or later</code><span>Spotify</span></a></li>
@@ -306,7 +305,7 @@ claude --model claude-opus-4-6</code></pre>
         <div class="faq">
           <details class="faq__item"><summary>¿Cómo sé qué apps funcionan en mi Mac antiguo?</summary><div class="faq__a"><p>Elige tu macOS en el buscador «Qué funciona en tu Mac» (de El Capitan a Monterey) y verás la última versión de Chrome, Firefox, Spotify, VS Code, Node, Xcode, Claude, Claude Code y más, marcada como probada, según el fabricante o sin probar. <a href="/mac-antiguo/que-funciona/">Abrir el buscador</a></p></div></details>
           <details class="faq__item"><summary>¿Puedo tener el Chrome, Discord o ChatGPT actuales en macOS Catalina?</summary><div class="faq__a"><p>Sí. Las apps oficiales piden macOS 12 o 13, pero en Catalina se pueden adaptar en el propio Mac con dylibs puente: Chrome 159, Brave 1.101, Discord 0.0.421, la app de ChatGPT 26.12, Claude Desktop 19.39, Obsidian 1.15, Signal 8.38, Notion 7.48, Postman 12.41 y VS Code 1.151, todas probadas en 10.15.7 (sin GPU). <a href="/macos-catalina/">Ver todas las guías de Catalina</a></p></div></details>
-          <details class="faq__item"><summary>¿Se puede usar Claude Code con Claude Opus 5.5 en macOS 10.15 Catalina?</summary><div class="faq__a"><p>Sí. Instala la 2.1.112 (la última en JavaScript puro) y deja que se actualice sola al Claude Code nativo actual (2.1.337) con dylibs puente que añaden los símbolos que le faltan a Catalina. Plan B: parchear la 2.1.112 para que diga 2.1.280. <a href="/macos-catalina/claude-code/">Ver la guía</a></p></div></details>
+          <details class="faq__item"><summary>¿Se puede usar Claude Code con Claude Opus 5.5 en macOS 10.15 Catalina?</summary><div class="faq__a"><p>Sí. Instala la 2.1.112 (la última en JavaScript puro) y deja que se actualice sola al Claude Code nativo actual (2.1.337) con dylibs puente que añaden los símbolos que le faltan a Catalina. Plan B: parchear la 2.1.112 para que diga 2.1.280. Opus 5.6 llega con Claude Code 2.1.354: lo instala el mismo script, aún sin probar en Catalina. <a href="/macos-catalina/claude-code/">Ver la guía</a></p></div></details>
           <details class="faq__item"><summary>¿Cuál es la última versión de Spotify para macOS Catalina?</summary><div class="faq__a"><p>Spotify 1.2.37.701. La 1.2.38.720 y posteriores piden macOS 11, y la actual 1.3.x pide macOS 13. <a href="/macos-catalina/spotify/">Ver la guía</a></p></div></details>
           <details class="faq__item"><summary>¿Cuál es la última versión de VS Code para macOS 10.15?</summary><div class="faq__a"><p>VS Code 1.94.2 (universal) o 1.97.2 (Intel). Las más nuevas dicen 'requiere macOS 12.0 o posterior'. Pon update.mode en none para que no se actualice sola. <a href="/macos-catalina/vscode/">Ver la guía</a></p></div></details>
           <details class="faq__item"><summary>¿Funciona la app Claude Desktop en macOS Catalina?</summary><div class="faq__a"><p>La app oficial pide macOS 13, pero se puede reconstruir sobre Electron 32.3.3 rellenando las APIs que faltan. Funcionan el navegador interno, la pestaña Code, las notificaciones y el uso del ordenador. <a href="/macos-catalina/claude-desktop/">Ver la guía</a></p></div></details>

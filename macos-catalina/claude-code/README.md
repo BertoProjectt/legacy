@@ -4,6 +4,8 @@
 
 > **Estado: ✅ funciona.** Claude Code en la terminal y en VS Code con los modelos actuales (`claude-opus-5-5`, Fable, Sonnet…) en un Mac con macOS 10.15 Catalina, **sin actualizar el sistema**.
 
+> **Novedad del 21 de diciembre de 2026: Opus 5.6 y Sonnet 5.6.** Llegan con la **2.1.354**. Vuelve a ejecutar [`actualizar-claude-code.sh`](actualizar-claude-code.sh), comprueba que `claude --version` dice 2.1.354 o superior y lanza `claude --model claude-opus-5-6`. Hemos comparado su binario con el de la 2.1.337, que sí probamos en el Mac: no pide ninguna función del sistema que falte en Catalina y que las dylibs puente no cubran ya. **Aún no la hemos ejecutado en Catalina**; si algo falla, vuelve a la probada con `bash actualizar-claude-code.sh 2.1.337`.
+
 | Ficha | |
 |---|---|
 | Estado | ✅ Funciona |
@@ -11,7 +13,7 @@
 | Origen | npm oficial de Anthropic (2.1.112) y binario nativo oficial de npm, reenlazado a las dylibs puente en tu Mac |
 | Seguridad | El binario reenlazado pierde la firma de Anthropic y se firma ad-hoc en local. El parche de versión puede dejar de valer sin aviso. |
 | Sistema | macOS 10.15.7 Catalina, Intel x86_64 |
-| Versión que funciona | **Claude Code nativo 2.1.337** (el último, 5 de diciembre de 2026) con dylibs puente vía [`actualizar-claude-code.sh`](actualizar-claude-code.sh) · plan B: CLI `@anthropic-ai/claude-code@2.1.112` (JS puro) con la versión parcheada a `2.1.280` |
+| Versión que funciona | **Claude Code nativo 2.1.337** (probado el 5 de diciembre de 2026; la 2.1.350 también, [dentro de VS Code](../vscode-actual)) con dylibs puente vía [`actualizar-claude-code.sh`](actualizar-claude-code.sh) · plan B: CLI `@anthropic-ai/claude-code@2.1.112` (JS puro) con la versión parcheada a `2.1.280` |
 | Editor | VS Code 1.94.2 / 1.97.2 + extensión Claude Code **1.0.31** → ver [`../vscode`](../vscode) |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
 
@@ -169,11 +171,11 @@ Con el Claude Code nativo actual (paso 5, probado con la **2.1.337**) el menú `
 Dentro de Claude Code (terminal o panel de VS Code):
 
 ```
-/model opus                  # Opus 5.5
+/model opus                  # Opus 5.6 (desde la 2.1.354; antes, Opus 5.5)
 /model fable                 # Fable 5.2, el más capaz
-/model sonnet                # Sonnet 5.5
+/model sonnet                # Sonnet 5.6 (desde la 2.1.354; antes, Sonnet 5.5)
 /model haiku                 # Haiku 5.5, el más rápido y barato
-/model opusplan              # Opus 5.5 para planear y Sonnet 5.5 para ejecutar
+/model opusplan              # Opus para planear y Sonnet para ejecutar
 /model claude-opus-5-5       # o cualquier ID exacto de la tabla
 ```
 
@@ -189,15 +191,17 @@ ANTHROPIC_MODEL=claude-sonnet-5-5 claude
 
 | Modelo | ID exacto | Alias | En Catalina |
 |---|---|---|---|
-| **Opus 5.5** | `claude-opus-5-5` | `opus`, `default` | ✅ Probado (2.1.337) |
+| **Opus 5.6** | `claude-opus-5-6` | `opus` (2.1.354 o superior) | Nuevo, sin probar aún |
+| **Opus 5.5** | `claude-opus-5-5` | `opus` hasta la 2.1.353 | ✅ Probado (2.1.337) |
 | **Fable 5.2** | `claude-fable-5-2` | `fable` | Sin probar aún |
-| **Sonnet 5.5** | `claude-sonnet-5-5` | `sonnet` | Sin probar aún |
+| **Sonnet 5.6** | `claude-sonnet-5-6` | `sonnet` (2.1.354 o superior) | Nuevo, sin probar aún |
+| **Sonnet 5.5** | `claude-sonnet-5-5` | `sonnet` hasta la 2.1.353 | Sin probar aún |
 | **Haiku 5.5** | `claude-haiku-5-5` | `haiku` | Sin probar aún |
 | Opus 4.6 | `claude-opus-4-6` | | ✅ Probado (también con la 2.1.112) |
 
-Modelos anteriores que aún se pueden pedir por su ID: `claude-fable-5-1`, `claude-opus-5`, `claude-sonnet-5`, `claude-opus-4-8`, `claude-opus-4-7`, `claude-sonnet-4-6` y `claude-haiku-4-5`. Alias e IDs según la [documentación oficial de Claude Code](https://code.claude.com/docs/en/model-config) (diciembre de 2026).
+Modelos anteriores que aún se pueden pedir por su ID: `claude-fable-5-1`, `claude-opus-5`, `claude-sonnet-5`, `claude-opus-4-8`, `claude-opus-4-7`, `claude-sonnet-4-6` y `claude-haiku-4-5`. Alias e IDs según la [documentación oficial de Claude Code](https://code.claude.com/docs/en/model-config) (diciembre de 2026); los de Opus 5.6 y Sonnet 5.6, según las [notas de la 2.1.354](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md).
 
-**Esfuerzo** (cuánto piensa antes de responder; en Opus 5.5, Fable 5.2, Sonnet 5.5 y Haiku 5.5 viene en `medium`):
+**Esfuerzo** (cuánto piensa antes de responder; en Opus 5.6, Opus 5.5, Fable 5.2, Sonnet 5.6, Sonnet 5.5 y Haiku 5.5 viene en `medium`):
 
 ```
 /effort high                 # low, medium, high, xhigh o max
@@ -242,7 +246,7 @@ Ese mismo binario funciona en la terminal, porque ya está enlazado a las dylibs
 
 ```bash
 CC=$(ls -d ~/Library/Application\ Support/Claude/claude-code/*/*/claude.app/Contents/MacOS/claude | tail -1)
-"$CC" --version          # 2.1.330 (Claude Code)
+"$CC" --version          # por ejemplo, 2.1.337 (Claude Code)
 alias claude-new="\"$CC\""
 ```
 
@@ -301,14 +305,17 @@ Desde la 2.1.114 el paquete de npm envuelve un binario nativo compilado para mac
 **¿Qué significa "claude_code_version_too_old"?**
 El servidor rechaza versiones antiguas del CLI para los modelos más nuevos: la 2.1.112 sigue funcionando en Catalina como JavaScript puro y sirve con Opus 4.6, pero Opus 5.5 pide la 2.1.280 o posterior. La ruta rápida de arriba instala la versión actual de verdad.
 
-**¿Cómo cambio de modelo en Claude Code (Opus 5.5, Fable 5.2, Sonnet 5.5, Haiku 5.5)?**
-Escribe `/model opus`, `/model fable`, `/model sonnet` o `/model haiku`, o lanza `claude --model claude-opus-5-5`. Con la 2.1.112 hay que usar el ID exacto y solo sirven modelos anteriores; con el Claude Code nativo del paso 5 valen todos. La lista completa está en el [paso 4](#4-elegir-modelo-todos-los-comandos-actuales).
+**¿Funciona Claude Opus 5.6 en macOS Catalina?**
+Debería, pero aún no lo hemos ejecutado. Opus 5.6 llega con Claude Code 2.1.354 (21 de diciembre de 2026), y su binario no pide funciones del sistema que las dylibs puente de esta guía no cubran ya. Vuelve a ejecutar [`actualizar-claude-code.sh`](actualizar-claude-code.sh) y lanza `claude --model claude-opus-5-6`. Con Opus 5.5 y la 2.1.337 sí está probado.
+
+**¿Cómo cambio de modelo en Claude Code (Opus 5.6, Opus 5.5, Fable 5.2, Sonnet 5.6, Haiku 5.5)?**
+Escribe `/model opus`, `/model fable`, `/model sonnet` o `/model haiku`, o lanza `claude --model claude-opus-5-5`. Con la 2.1.112 hay que usar el ID exacto y solo sirven modelos anteriores; con el Claude Code nativo del paso 5 valen los que conozca tu versión (Opus 5.6 y Sonnet 5.6, desde la 2.1.354). La lista completa está en el [paso 4](#4-elegir-modelo-todos-los-comandos-actuales).
 
 **¿Funciona Claude Code dentro de VS Code en Catalina?**
 Sí, con VS Code 1.94.2 o 1.97.2 y la extensión de Claude Code 1.0.31, la última sin binario nativo. Mira la [guía de VS Code](../vscode/README.md).
 
 **¿Cuál es la última versión de Claude Code que funciona en Catalina?**
-La actual. Con las dylibs puente de esta guía funciona el binario nativo oficial más reciente (probado con la 2.1.337 el 5 de diciembre de 2026), y el script se puede volver a ejecutar para actualizar. Sin ese arreglo, la última que arranca tal cual es la 2.1.112.
+Con las dylibs puente de esta guía funciona el binario nativo oficial (probado con la 2.1.337 en la terminal y con la 2.1.350 dentro de VS Code, en diciembre de 2026), y el script se puede volver a ejecutar para actualizar. Sin ese arreglo, la última que arranca tal cual es la 2.1.112.
 
 **¿Cómo instalo Claude Code en un Mac antiguo con Catalina?**
 Instala la 2.1.112 con `npm install -g @anthropic-ai/claude-code@2.1.112` (arranca tal cual) y ejecuta [`actualizar-claude-code.sh`](actualizar-claude-code.sh), que instala la versión actual en `~/.local/bin/claude`. Necesitas Node.js 18 o superior y las Command Line Tools de Xcode.

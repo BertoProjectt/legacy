@@ -28,7 +28,7 @@ Found another one? Open an [issue](https://github.com/BertoProjectt/legacy/issue
 
 With the built-in browser open, as soon as a menu, tooltip or submenu covers part of the page, the whole panel turns **black**. It also happened in file previews and some dropdowns (such as the plugins one).
 
-![Before: the built-in browser turns black under the model submenu](img/paneles-negros-antes.png)
+<img src="img/paneles-negros-antes.png" alt="Before: the built-in browser turns black under the model submenu" width="1000" height="812" loading="lazy">
 
 ### Why it happens
 
@@ -47,7 +47,7 @@ app.commandLine.appendSwitch("disable-accelerated-2d-canvas");
 
 The 2D canvas is then drawn in software and composited like the rest of the page, which always shows up. The cost is tiny: it only affects 2D `<canvas>` elements, not scrolling or video.
 
-![After: the submenu sits on top and the page stays visible underneath](img/paneles-negros-despues.png)
+<img src="img/paneles-negros-despues.png" alt="After: the submenu sits on top and the page stays visible underneath" width="1000" height="812" loading="lazy">
 
 To try it without rebuilding: quit Claude and run `open -a Claude --args --disable-accelerated-2d-canvas`.
 
@@ -96,7 +96,7 @@ Clicking the menu bar icon also changed (it now opens the quick window, which ne
 
 The "New project" dialog shows its title and buttons, but the whole inside is black. Same for long scrolling menus (plugins, instructions), which show black with a gradient at the bottom.
 
-![Before: the New project dialog with a black body](img/modal-negro-antes.png)
+<img src="img/modal-negro-antes.png" alt="Before: the New project dialog with a black body" width="1000" height="624" loading="lazy">
 
 ### Why it happens
 
@@ -106,7 +106,7 @@ Those areas scroll and fade at the edges with `mask-image: linear-gradient(...)`
 
 [`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js) injects into every page, in an isolated world, a script that walks the stylesheets and sets `mask-image: none` only on rules whose mask is a gradient (`linear-gradient`, `radial-gradient` or the `--tw-mask-*`, `--fade`… variables). `url()` masks (icons) are left alone. A `MutationObserver` does the same for stylesheets loaded later. The only loss is the edge fade while scrolling.
 
-![After: the full dialog with name, description and context](img/modal-negro-despues.png)
+<img src="img/modal-negro-despues.png" alt="After: the full dialog with name, description and context" width="1000" height="625" loading="lazy">
 
 ---
 
@@ -121,7 +121,7 @@ Those areas scroll and fade at the edges with `mask-image: linear-gradient(...)`
 
 With Claude in full screen, moving the pointer to the top makes macOS slide down the menu bar and a grey title bar reading "Claude". Both sit on top of Claude's own bar (sidebar toggle, back, forward…), the traffic lights are cut off and those buttons can't be clicked.
 
-![Before: menu bar and title bar covering Claude's top bar](img/pantalla-completa-antes.png)
+<img src="img/pantalla-completa-antes.png" alt="Before: menu bar and title bar covering Claude's top bar" width="1000" height="300" loading="lazy">
 
 ### Why it happens
 
@@ -137,7 +137,7 @@ In macOS's native full screen, Electron makes the title bar of frameless windows
 
 Two earlier attempts were dropped: moving the views down 46 px when the pointer reached the top (left a white block) and macOS simple full screen (removes the traffic lights).
 
-![After: the window fills the screen, traffic lights built in, no grey bar](img/pantalla-completa-despues.png)
+<img src="img/pantalla-completa-despues.png" alt="After: the window fills the screen, traffic lights built in, no grey bar" width="1000" height="300" loading="lazy">
 
 ### Side effect it also fixes
 
@@ -179,7 +179,7 @@ Note: if the thread runs on **another computer** ("Running on pc6-11"), "Browser
 
 ### What it looks like
 
-![The Code tab shows "This version of macOS isn't supported. Update macOS to continue."](img/claude-code-macos-no-compatible.png)
+<img src="img/claude-code-macos-no-compatible.png" alt="The Code tab shows &quot;This version of macOS isn't supported. Update macOS to continue.&quot;" width="816" height="540" loading="lazy">
 
 In `main.log`: `Claude Code process exited with code 134. dyld: Symbol not found: __ZTTNSt3__119basic_ostringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE`. Before that, downloading the new version already failed with `Cannot perform %TypedArray%.prototype.set on a detached ArrayBuffer` and it stayed on 2.1.330.
 

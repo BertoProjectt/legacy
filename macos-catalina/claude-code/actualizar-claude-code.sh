@@ -76,7 +76,14 @@ say "4/4 Instalar / install → $BIN_DIR/claude"
 mkdir -p "$BIN_DIR"
 ln -sf "$DEST/claude" "$BIN_DIR/claude"
 
-PROFILE="$HOME/.profile"; [ -n "${ZSH_VERSION:-}" ] && PROFILE="$HOME/.zprofile"
+# The user's shell, not the one running this script: zsh (Catalina's default) never reads ~/.profile,
+# and bash skips it when ~/.bash_profile or ~/.bash_login exists.
+case "${SHELL:-/bin/zsh}" in
+  */zsh) PROFILE="${ZDOTDIR:-$HOME}/.zprofile" ;;
+  *) PROFILE="$HOME/.profile"
+     if [ -f "$HOME/.bash_profile" ]; then PROFILE="$HOME/.bash_profile"
+     elif [ -f "$HOME/.bash_login" ]; then PROFILE="$HOME/.bash_login"; fi ;;
+esac
 grep -q 'claude-legacy' "$PROFILE" 2>/dev/null || cat >> "$PROFILE" <<'EOF'
 
 # claude-legacy: native Claude Code with bridge dylibs (legacy.bertoproject.com)
@@ -88,8 +95,8 @@ EOF
 cat <<EOF
 
 Listo / Done: $("$DEST/claude" --version)
-Abre una terminal nueva y ejecuta:  claude --model claude-opus-5-5
-Open a new terminal and run:        claude --model claude-opus-5-5
+Abre una terminal nueva y ejecuta:  claude --model opus
+Open a new terminal and run:        claude --model opus
 
 No uses 'claude update' ni el instalador oficial: traerían un binario sin enlazar.
 Para otra versión, vuelve a ejecutar este script / To update again, re-run this script.

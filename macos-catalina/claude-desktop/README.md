@@ -38,7 +38,7 @@ No hace falta actualizar macOS. Comparativa completa en [Claude en un Mac antigu
 | APIs de Electron 33–45 | `app.configureWebAuthn`, `session.registerPreloadScript`, `contextBridge.executeInMainWorld`, `net.WebSocket`, `clipboard.read()`/`ClipboardItem`, `View.setBorderRadius` | `shims/preload-shim.js`, `shims/main-shim.js` y parches en `inject.js` |
 | Addon `@ant/claude-swift` | Compilado para macOS 13 (AVFAudio, etc.) | Sustituido por `shims/claude-swift.js`: notificaciones con `Electron.Notification`, uso del ordenador con un helper propio (`compat/cuhelper.m`) + `claude-native` para ratón/teclado |
 | Uso del ordenador | La app lo bloquea por debajo de macOS 14 | Se parchea `isMacosBelowComputerUseFloor` a `false` |
-| Claude Code nativo (pestaña Code) | Binario para macOS 13: faltan símbolos de libc++, libSystem e ICU | Dylibs puente `compat/` + `install_name_tool` automático (ver [`../claude-code`](../claude-code#5-claude-code-nativo-actual-21330--opcional)) |
+| Claude Code nativo (pestaña Code) | Binario para macOS 13: faltan símbolos de libc++, libSystem e ICU | Dylibs puente `compat/` + `install_name_tool` automático (ver [`../claude-code`](../claude-code#5-claude-code-nativo-actual-con-dylibs-puente)) |
 | Firma | La firma ad-hoc cambia en cada build: pide el llavero, bloquea la red y pierde permisos | Identidad local estable **"Claude Port Local Signing"** |
 | Actualizaciones | El auto-updater instalaría la versión que no arranca | Desactivado (sin `SUFeedURL`); se actualiza con `update.sh` |
 | `node:sqlite` (Node 22) | La importación de cookies del navegador lo usa | Polyfill en `node-shim.js` sobre `/usr/bin/sqlite3` (modo `quote`, parámetros enlazados) |

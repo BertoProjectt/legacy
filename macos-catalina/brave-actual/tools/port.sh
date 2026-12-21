@@ -36,7 +36,7 @@ cc libCoreAudioCompat.dylib coreaudio.m $SL/CoreAudio.framework/Versions/A/CoreA
 cc libMetalCompat.dylib metal.m $SL/Metal.framework/Versions/A/Metal -- -framework Foundation
 # en apps de Electron, el puente de AppKit también añade los argumentos de PORT_FLAGS (args.c) sin lanzador
 MEXE=$(/usr/libexec/PlistBuddy -c "Print :CFBundleExecutable" "$C/Info.plist")
-MAINFN=$(nm -u "$C/MacOS/$MEXE" 2>/dev/null | grep -oE '^_(ElectronMain|ChromeMain)$' | head -1 | tr -d _)
+MAINFN=$(nm -u "$C/MacOS/$MEXE" 2>/dev/null | grep -oE '^_(ElectronMain|ChromeMain)$' | head -1 | tr -d _ || true)
 if [ -n "$MAINFN" ]; then
   clang $F "$K/compat/appkit.m" "$K/compat/args.c" -I"$K/compat" -Wl,-reexport_library,$SL/AppKit.framework/Versions/C/AppKit \
     -framework Foundation -framework CoreServices -install_name @loader_path/libAppKitCompat.dylib -o "$CD/libAppKitCompat.dylib"

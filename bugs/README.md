@@ -28,7 +28,7 @@ Aquí se documentan los fallos que aparecen al usar apps modernas en sistemas an
 
 Con el navegador integrado abierto, en cuanto un menú, un tooltip o un submenú tapa parte de la página, el panel entero se queda **en negro**. También pasaba en vistas previas de archivos y en algunos desplegables (por ejemplo el de plugins).
 
-![Antes: el navegador integrado sale en negro bajo el submenú de modelos](img/paneles-negros-antes.png)
+<img src="img/paneles-negros-antes.png" alt="Antes: el navegador integrado sale en negro bajo el submenú de modelos" width="1000" height="812" loading="lazy">
 
 ### Por qué pasa
 
@@ -47,7 +47,7 @@ app.commandLine.appendSwitch("disable-accelerated-2d-canvas");
 
 Con esto el canvas 2D se dibuja por software y se compone como el resto de la página, que siempre se ve bien. El coste es mínimo: solo afecta a los `<canvas>` 2D, no al scroll ni al vídeo.
 
-![Después: el submenú se ve encima y la página sigue visible debajo](img/paneles-negros-despues.png)
+<img src="img/paneles-negros-despues.png" alt="Después: el submenú se ve encima y la página sigue visible debajo" width="1000" height="812" loading="lazy">
 
 Para probarlo sin reconstruir: cierra Claude y ábrelo con `open -a Claude --args --disable-accelerated-2d-canvas`.
 
@@ -96,7 +96,7 @@ También cambió el clic en el icono de la barra de menús (ahora abre la ventan
 
 El modal «Nuevo proyecto» sale con el título y los botones, pero todo el interior en negro. Igual en menús largos con scroll (por ejemplo el de plugins o el de instrucciones), que además se ven negros con un degradado abajo.
 
-![Antes: el modal Nuevo proyecto con el interior en negro](img/modal-negro-antes.png)
+<img src="img/modal-negro-antes.png" alt="Antes: el modal Nuevo proyecto con el interior en negro" width="1000" height="624" loading="lazy">
 
 ### Por qué pasa
 
@@ -106,7 +106,7 @@ Esas zonas tienen scroll y un difuminado arriba y abajo hecho con `mask-image: l
 
 [`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js) inyecta en cada página, en un mundo aislado, un script que recorre las hojas de estilo y pone `mask-image: none` solo en las reglas cuya máscara es un degradado (`linear-gradient`, `radial-gradient` o las variables `--tw-mask-*`, `--fade`…). Las máscaras con `url()` (iconos) no se tocan. Un `MutationObserver` aplica lo mismo a las hojas que se cargan después. Lo único que se pierde es el difuminado de los bordes al hacer scroll.
 
-![Después: el modal completo, con nombre, descripción y contexto](img/modal-negro-despues.png)
+<img src="img/modal-negro-despues.png" alt="Después: el modal completo, con nombre, descripción y contexto" width="1000" height="625" loading="lazy">
 
 ---
 
@@ -121,7 +121,7 @@ Esas zonas tienen scroll y un difuminado arriba y abajo hecho con `mask-image: l
 
 Con Claude en pantalla completa, al llevar el ratón arriba macOS baja la barra de menús y una barra de título gris con el texto «Claude». Las dos se ponen encima de la barra de Claude (mostrar barra lateral, atrás, adelante…), los semáforos quedan cortados y esos botones no se pueden pulsar.
 
-![Antes: barra de menús y barra de título encima de la barra de Claude](img/pantalla-completa-antes.png)
+<img src="img/pantalla-completa-antes.png" alt="Antes: barra de menús y barra de título encima de la barra de Claude" width="1000" height="300" loading="lazy">
 
 ### Por qué pasa
 
@@ -137,7 +137,7 @@ En la pantalla completa nativa de macOS, Electron vuelve opaca y visible la barr
 
 Se descartaron dos intentos: bajar 46 px las vistas al llevar el ratón arriba (dejaba un bloque blanco) y la pantalla completa simple de macOS (quita los semáforos).
 
-![Después: la ventana ocupa toda la pantalla, con los semáforos integrados y sin barra gris](img/pantalla-completa-despues.png)
+<img src="img/pantalla-completa-despues.png" alt="Después: la ventana ocupa toda la pantalla, con los semáforos integrados y sin barra gris" width="1000" height="300" loading="lazy">
 
 ### Efecto secundario que también arregla
 
@@ -179,7 +179,7 @@ Nota: si el hilo se ejecuta en **otro ordenador** («Se está ejecutando en pc6-
 
 ### Cómo se ve
 
-![La pestaña Code muestra «Esta versión de macOS no es compatible. Actualiza macOS para continuar.»](img/claude-code-macos-no-compatible.png)
+<img src="img/claude-code-macos-no-compatible.png" alt="La pestaña Code muestra «Esta versión de macOS no es compatible. Actualiza macOS para continuar.»" width="816" height="540" loading="lazy">
 
 En `main.log`: `Claude Code process exited with code 134. dyld: Symbol not found: __ZTTNSt3__119basic_ostringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE`. Antes, la descarga de la versión nueva ya fallaba con `Cannot perform %TypedArray%.prototype.set on a detached ArrayBuffer` y se quedaba en la 2.1.330.
 

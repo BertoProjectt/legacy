@@ -47,6 +47,9 @@ Oficialmente, macOS 13 Ventura o superior para Claude Desktop y para Claude Code
 **¿Puedo usar Claude Opus 5.5 en macOS Catalina?**
 Sí: en claude.ai, en el port de Claude Desktop y en Claude Code (versión 2.1.280 o posterior; probado con la 2.1.337).
 
+**¿Y Claude Opus 5.6?**
+En Claude Code hace falta la 2.1.354 o posterior. El script de la [guía de Catalina](../../macos-catalina/claude-code) la instala, pero aún no la hemos ejecutado en Catalina.
+
 **¿Puedo usar Claude Code en VS Code en un Mac antiguo?**
 Sí, con VS Code 1.94.2 o 1.97.2 y la extensión de Claude Code 1.0.31. Está en la [guía de VS Code](../vscode).
 

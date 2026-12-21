@@ -58,7 +58,7 @@ Al terminar, escribe lo que has hecho como README.md (español) y README.en.md (
 para que pueda compartirlo en el repo.
 ```
 
-Cuando acabe, abre una terminal nueva y prueba `claude --model claude-opus-5-5`.
+Cuando acabe, abre una terminal nueva y prueba `claude --model opus`.
 
 ## Prompt 2: adaptar cualquier guía a tu sistema
 

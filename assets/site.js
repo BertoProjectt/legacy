@@ -16,6 +16,7 @@
       }, function () {});
     });
     pre.appendChild(b);
+    pre.classList.add('cmd--copy');
   });
 
   var hasGsap = typeof window.gsap !== 'undefined';

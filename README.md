@@ -45,8 +45,10 @@ Check that `claude --version` works and that auto-updates stay off.
 [`actualizar-claude-code.sh`](macos-catalina/claude-code/actualizar-claude-code.sh) builds three small libraries that add the symbols Catalina is missing (42 as of 2.1.337), downloads Anthropic's **official** binary from npm, links it against them and installs it as `~/.local/bin/claude`. In a new terminal:
 
 ```bash
-claude --model claude-opus-5-5
+claude --model opus
 ```
+
+`opus` is the newest Opus your version knows: Opus 5.6 from Claude Code 2.1.354 (out December 21, not tested on Catalina yet) and Opus 5.5 before that (tested with 2.1.337).
 
 If anything fails, plan B in the [Claude Code guide](macos-catalina/claude-code/README.en.md) is to change 2.1.112's version number to 2.1.280.
 

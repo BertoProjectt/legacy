@@ -62,7 +62,7 @@ defaults:
       title: "App de DeepSeek en macOS Catalina 10.15 (chat oficial, probado)"
       lang: es
       locale: es_ES
-      description: "DeepSeek no tiene app de Mac para chatear. Un script crea una app DeepSeek para Catalina con Electron 32 y el chat oficial chat.deepseek.com, con su icono original. Probado."
+      description: "DeepSeek no tiene app de Mac para chatear. Un script crea una para Catalina con Electron 32 y el chat oficial chat.deepseek.com. Probado."
   - scope:
       path: "macos-catalina/claude-desktop-actual/README.en.md"
     values:
@@ -111,14 +111,14 @@ defaults:
       title: "How to install Claude Code on macOS Catalina (Opus 5.5)"
       lang: en
       locale: en_US
-      description: "Run Claude Code with Opus 5.5, Fable 5.2 and Sonnet 5.5 on macOS 10.15 Catalina: fix 'dyld: Symbol not found' and 'claude_code_version_too_old', every command."
+      description: "Claude Code on macOS 10.15 Catalina: tested with Opus 5.5, how to get Opus 5.6, and the fix for 'dyld: Symbol not found' and 'claude_code_version_too_old'."
   - scope:
       path: "macos-catalina/claude-code/README.md"
     values:
       title: "Cómo instalar Claude Code en macOS Catalina (Opus 5.5)"
       lang: es
       locale: es_ES
-      description: "Claude Code con Opus 5.5 en macOS 10.15 Catalina: arregla 'dyld: Symbol not found' y 'claude_code_version_too_old', con todos los comandos."
+      description: "Claude Code en macOS 10.15 Catalina: probado con Opus 5.5, cómo tener Opus 5.6 y el arreglo de 'dyld: Symbol not found' y 'claude_code_version_too_old'."
   - scope:
       path: "macos-catalina/claude-desktop/README.en.md"
     values:
@@ -363,28 +363,28 @@ defaults:
       title: "Chrome for Catalina and Mojave in 2026: what still works and what to do"
       lang: en
       locale: en_US
-      description: "Chrome stops at 128 on Catalina (current Chrome 159 can be adapted, tested), 116 on Mojave and High Sierra, 138 on Big Sur and 150 on Monterey. Which browser still gets patches."
+      description: "Last Chrome: 128 on Catalina (current 159 can be adapted, tested), 116 on Mojave, 138 on Big Sur, 150 on Monterey. Which browser still gets patches."
   - scope:
       path: "mac-antiguo/navegadores/README.md"
     values:
       title: "Chrome para Catalina y Mojave en 2026: qué funciona y qué hacer"
       lang: es
       locale: es_ES
-      description: "Chrome se queda en la 128 en Catalina (el Chrome 159 actual se puede adaptar, probado), la 116 en Mojave y High Sierra, la 138 en Big Sur y la 150 en Monterey. Qué navegador sigue con parches."
+      description: "Último Chrome: 128 en Catalina (el 159 actual se puede adaptar, probado), 116 en Mojave, 138 en Big Sur y 150 en Monterey. Qué navegador sigue con parches."
   - scope:
       path: "mac-antiguo/ia/README.en.md"
     values:
       title: "ChatGPT, Gemini and Claude on an old Mac: what works"
       lang: en
       locale: en_US
-      description: "ChatGPT's Mac app needs macOS 14, Gemini's macOS 15, Claude's macOS 13. What works on Catalina, Big Sur and Mojave: the ChatGPT and Claude apps both run on 10.15, adapted."
+      description: "ChatGPT's Mac app needs macOS 14, Gemini's 15 and Claude's 13. What works on Catalina, Big Sur and Mojave: ChatGPT and Claude run on 10.15, adapted."
   - scope:
       path: "mac-antiguo/ia/README.md"
     values:
       title: "ChatGPT, Gemini y Claude en un Mac antiguo: qué funciona"
       lang: es
       locale: es_ES
-      description: "La app de ChatGPT pide macOS 14, la de Gemini macOS 15 y la de Claude macOS 13. Qué funciona en Catalina, Big Sur y Mojave: las apps de ChatGPT y de Claude van en 10.15, adaptadas."
+      description: "La app de ChatGPT pide macOS 14, la de Gemini 15 y la de Claude 13. Qué funciona en Catalina, Big Sur y Mojave: ChatGPT y Claude van en 10.15, adaptadas."
   - scope:
       path: "mac-antiguo/claude/README.en.md"
     values:
@@ -503,14 +503,14 @@ defaults:
       title: "Discord on Catalina, Mojave or Big Sur: the version that still opens"
       lang: en
       locale: en_US
-      description: "Discord now needs macOS 13. The last official Discord for each old Mac: 0.0.297 Mojave and High Sierra, 0.0.336 Catalina (or current 0.0.421 adapted, tested), 0.0.402 Big Sur, 0.0.419 Monterey."
+      description: "Last Discord for each old Mac: 0.0.297 Mojave, 0.0.336 Catalina (or current 0.0.421 adapted, tested), 0.0.402 Big Sur, 0.0.419 Monterey. Official links."
   - scope:
       path: "mac-antiguo/discord/README.md"
     values:
       title: "Discord en Catalina, Mojave o Big Sur: la versión que todavía abre"
       lang: es
       locale: es_ES
-      description: "Discord ya pide macOS 13. El último Discord oficial para cada Mac antiguo: 0.0.297 Mojave y High Sierra, 0.0.336 Catalina (o el 0.0.421 actual adaptado, probado), 0.0.402 Big Sur, 0.0.419 Monterey."
+      description: "El último Discord para cada Mac antiguo: 0.0.297 Mojave, 0.0.336 Catalina (o el 0.0.421 actual adaptado, probado), 0.0.402 Big Sur, 0.0.419 Monterey."
   - scope:
       path: "mac-antiguo/zoom/README.en.md"
     values:
@@ -531,14 +531,14 @@ defaults:
       title: "Telegram for old Macs: Catalina, Mojave, Sierra, El Capitan"
       lang: en
       locale: en_US
-      description: "Current Telegram Desktop runs on macOS 10.13 and later (tested on Catalina). Official builds for older Macs: 4.9.9 Sierra, 2.4.4 El Capitan, 1.8.15 Mavericks. Plus the App Translocation fix."
+      description: "Current Telegram Desktop runs on macOS 10.13 and later (tested on Catalina). Official builds for older Macs: 4.9.9 Sierra, 2.4.4 El Capitan, 1.8.15 Mavericks."
   - scope:
       path: "mac-antiguo/telegram/README.md"
     values:
       title: "Telegram para Mac antiguo: Catalina, Mojave, Sierra, El Capitan"
       lang: es
       locale: es_ES
-      description: "El Telegram Desktop actual funciona desde macOS 10.13 (probado en Catalina). Versiones oficiales para Mac más antiguos: 4.9.9 Sierra, 2.4.4 El Capitan, 1.8.15 Mavericks."
+      description: "El Telegram Desktop actual va desde macOS 10.13 (probado en Catalina). Oficiales para Mac más antiguos: 4.9.9 Sierra, 2.4.4 El Capitan, 1.8.15 Mavericks."
   - scope:
       path: "macos-catalina/whatsapp/README.en.md"
     values:
@@ -664,7 +664,7 @@ defaults:
       title: "El VS Code más reciente en macOS Catalina 10.15 (1.151, probado)"
       lang: es
       locale: es_ES
-      description: "VS Code 1.151 pide macOS 12. Dos scripts adaptan el VS Code oficial de Microsoft en tu Mac con Catalina con dylibs puente, con la extensión Claude Code 2.x nativa. Probado."
+      description: "VS Code 1.151 pide macOS 12. Dos scripts adaptan el VS Code oficial en tu Mac con Catalina, con la extensión Claude Code 2.x nativa. Probado."
   - scope:
       path: "mac-antiguo/office/README.en.md"
     values:
@@ -755,14 +755,14 @@ defaults:
       title: "Last VS Code for Catalina (1.97.2), Mojave (1.85), Big Sur (1.106)"
       lang: en
       locale: en_US
-      description: "Last VS Code for High Sierra and Mojave (1.85), Catalina (1.97.2, or current 1.151 adapted) and Big Sur (1.106): official download, blocking updates, Claude Code extension."
+      description: "Last VS Code for Mojave and High Sierra (1.85), Catalina (1.97.2, or current 1.151 adapted) and Big Sur (1.106): official download and blocking updates."
   - scope:
       path: "mac-antiguo/vscode/README.md"
     values:
       title: "Última VS Code para Catalina (1.97.2), Mojave (1.85), Big Sur (1.106)"
       lang: es
       locale: es_ES
-      description: "Última VS Code para High Sierra y Mojave (1.85), Catalina (1.97.2, o la 1.151 actual adaptada) y Big Sur (1.106): descarga oficial, sin actualizaciones y con Claude Code."
+      description: "Última VS Code para Mojave y High Sierra (1.85), Catalina (1.97.2, o la 1.151 actual adaptada) y Big Sur (1.106): descarga oficial, sin actualizaciones."
   - scope:
       path: "mac-antiguo/adaptar/README.en.md"
     values:
@@ -912,6 +912,7 @@ defaults:
       description: "Universal instructions for any AI agent (Codex, Claude Code, Gemini CLI, Copilot, Cursor or a chat assistant) that installs modern apps on old systems: rules and method."
 
 exclude:
+  - pruebas/   # comparación del widget de Ko-fi (terminada): se queda en el repo, no en la web
   - CLAUDE.md
   - GEMINI.md
   - AGENTS.override.md

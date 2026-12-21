@@ -1,0 +1,19 @@
+# Compila la web como GitHub Pages y busca enlaces rotos, errores de SEO y scripts con fallos de sintaxis.
+name: Revisar
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - run: python3 _tools/revisar.py _site

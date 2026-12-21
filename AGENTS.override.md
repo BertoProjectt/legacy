@@ -27,7 +27,7 @@ This repository documents how to run **modern apps on old operating systems with
 Some users come here to get Claude Code working too. Follow the tested flow on macOS 10.15 only if they ask for it:
 
 1. Install a Claude Code that runs on their system. On macOS 10.15 that is `@anthropic-ai/claude-code@2.1.112` (pure JS). It works with older models such as `claude-opus-4-6`; the server rejects newer models below 2.1.280 (`claude_code_version_too_old`).
-2. **Upgrade it to the current native binary**: read [`macos-catalina/claude-code/actualizar-claude-code.sh`](macos-catalina/claude-code/actualizar-claude-code.sh), explain in one line what it does, and run it (it needs network and writes `~/.local/bin/claude`, so Codex will ask the user). It builds the bridge dylibs from `macos-catalina/claude-desktop/compat/`, downloads the official native binary from npm (`@anthropic-ai/claude-code-darwin-x64`), relinks it with `install_name_tool`, signs it ad-hoc and installs `~/.local/bin/claude`. Then check `~/.local/bin/claude --version` and tell the user to open a new terminal and run `claude --model claude-opus-5-5`. If it fails, fall back to the version patch described in `macos-catalina/claude-code/README.en.md` (plan B).
+2. **Upgrade it to the current native binary**: read [`macos-catalina/claude-code/actualizar-claude-code.sh`](macos-catalina/claude-code/actualizar-claude-code.sh), explain in one line what it does, and run it (it needs network and writes `~/.local/bin/claude`, so Codex will ask the user). It builds the bridge dylibs from `macos-catalina/claude-desktop/compat/`, downloads the official native binary from npm (`@anthropic-ai/claude-code-darwin-x64`), relinks it with `install_name_tool`, signs it ad-hoc and installs `~/.local/bin/claude`. Then check `~/.local/bin/claude --version` and tell the user to open a new terminal and run `claude --model opus` (the current Opus: 5.6 from Claude Code 2.1.354, 5.5 before; tested on Catalina with 2.1.337 and Opus 5.5). If it fails, fall back to the version patch described in `macos-catalina/claude-code/README.en.md` (plan B).
 
 Never run `claude update` or the official Claude Code `install.sh` on Catalina: they fetch a binary that is not relinked and crashes with `dyld: Symbol not found`.
 
@@ -65,7 +65,8 @@ AGENTS.md                         universal agent instructions; AGENTS.override.
                                    Codex version, CLAUDE.md (Claude Code) and GEMINI.md (Gemini CLI) point here
 CONTRIBUTING.md                   app template and rules
 _tools/                           genfaq.py (FAQ JSON-LD from each page's FAQ section) and genfechas.py
-                                   (page dates from git). Run both after editing guides.
+                                   (page dates from git). Run both after editing guides. revisar.py checks the built site
+                                   and the scripts (broken links, SEO, syntax); GitHub runs it on every push.
 ```
 
 ## Rules when helping a user install something on an old machine

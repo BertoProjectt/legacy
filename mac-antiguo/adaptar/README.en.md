@@ -58,7 +58,7 @@ When you're done, write up what you did as README.md (Spanish) and README.en.md 
 so I can share it in the repo.
 ```
 
-When it finishes, open a new terminal and try `claude --model claude-opus-5-5`.
+When it finishes, open a new terminal and try `claude --model opus`.
 
 ## Prompt 2: adapt any guide to your system
 

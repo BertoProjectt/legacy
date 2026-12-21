@@ -86,6 +86,9 @@ Oficialmente macOS 13.0 o superior. En Catalina (10.15) funciona con el método 
 **¿Funciona Claude Code con Opus 5.5 en un Mac antiguo?**
 Sí en Catalina, con el binario nativo actual (2.1.337) enlazado a dylibs puente. La 2.1.112 sola solo sirve para modelos anteriores, porque el servidor pide la 2.1.280 o superior para los nuevos.
 
+**¿Y Claude Opus 5.6?**
+Llega con Claude Code 2.1.354 (21 de diciembre de 2026). En Catalina lo instala el mismo script de la [guía de Catalina](../../macos-catalina/claude-code), pero aún no lo hemos ejecutado allí; lo probado es la 2.1.337 con Opus 5.5.
+
 **¿Y la extensión de VS Code?**
 Ver [VS Code en un Mac antiguo](../vscode): la extensión 2.x trae el mismo binario para macOS 13.
 
