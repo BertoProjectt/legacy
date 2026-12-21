@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop** que funciona en **macOS 10.13 High Sierra**, sin actualizar el sistema. Sale de las notas oficiales de cada fabricante ([fuentes](..#fuentes)); lo que no está probado en High Sierra se dice.
 
-**Las 28 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1013-high-sierra).
+**Las 37 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1013-high-sierra).
 
 | Ficha | |
 |---|---|
@@ -30,6 +30,15 @@
 | **[Discord](../discord)** | **0.0.297** (la 0.0.298 pide 10.15) |
 | **[Zoom](../zoom)** | 6.7.6, ya no entra en reuniones (usa el cliente web) |
 | **[Telegram](../telegram)** | La actual (pide 10.13) |
+| **[OBS Studio](../obs)** | **27.2.4** |
+| **[Steam](../steam)** | ❌ No: el cliente ya no tiene soporte |
+| **[Slack](../slack)** | ❌ No: ningún navegador llega al mínimo |
+| **[Blender (Intel)](../blender)** | **3.4** |
+| **[Audacity](../audacity)** | **3.7.9 (el .dmg de Intel)** |
+| **[VLC](../vlc)** | Actual (3.0.x) |
+| **[HandBrake](../vlc)** | Actual (1.12.0) |
+| **[Dropbox](../dropbox-google-drive)** | App simplificada |
+| **[Google Drive para ordenador](../dropbox-google-drive)** | ❌ Ya no (usa la web) |
 | **[Electron](../electron)** (para apps propias) | 26 (desde Electron 27 pide 10.15) |
 | **[Node.js](../node)** (binarios oficiales) | 16 |
 | **[DisplayLink](../displaylink)** (monitores USB) | **4.3.1** |

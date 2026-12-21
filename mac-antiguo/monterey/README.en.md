@@ -4,7 +4,7 @@
 
 > **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 12 Monterey**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on Monterey is labelled.
 
-**All 28 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-12-monterey).
+**All 37 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-12-monterey).
 
 > **Want the current version of an app that asks for macOS 13 (Chrome, Discord, Signal, Notion, the ChatGPT app…)?** On Catalina we adapted them with bridge dylibs ([see the list](../../macos-catalina/README.en.md)). On Monterey fewer functions are missing, and [the adaptation prompt](../adaptar/README.en.md) tells Claude Code how to do the same. Untested on Monterey.
 
@@ -32,6 +32,15 @@
 | **[Discord](../discord/README.en.md)** | **0.0.419** (0.0.420 needs macOS 13) |
 | **[Zoom](../zoom/README.en.md)** | Current |
 | **[Telegram](../telegram/README.en.md)** | Current |
+| **[OBS Studio](../obs/README.en.md)** | **32.1.2** |
+| **[Steam](../steam/README.en.md)** | Current |
+| **[Slack](../slack/README.en.md)** | On the web, in current Firefox |
+| **[Blender (Intel)](../blender/README.en.md)** | **4.5 LTS** |
+| **[Audacity](../audacity/README.en.md)** | **3.7.9** |
+| **[VLC](../vlc/README.en.md)** | Current (3.0.x) |
+| **[HandBrake](../vlc/README.en.md)** | Current (1.12.0) |
+| **[Dropbox](../dropbox-google-drive/README.en.md)** | Full app |
+| **[Google Drive for desktop](../dropbox-google-drive/README.en.md)** | ❌ No longer (use the website) |
 | **[Electron](../electron/README.en.md)** (for your own apps) | 43 (Electron 44 and later need macOS 13) |
 | **[Node.js](../node/README.en.md)** (official binaries) | 22 |
 | **[DisplayLink](../displaylink/README.en.md)** (USB monitors) | **Manager 1.9.0 (12.0–12.2) · 1.11.0 (12.3+)** |

@@ -24,6 +24,8 @@
 
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
 
+**También para tu macOS:** [OBS Studio](../obs) · [Steam](../steam) · [Slack](../slack) · [Blender](../blender) · [Audacity](../audacity) · [VLC y HandBrake](../vlc) · [Dropbox y Google Drive](../dropbox-google-drive).
+
 > **¿Tienes Catalina? No solo Spotify:** también funcionan las versiones **actuales** de [Chrome (159)](../../macos-catalina/chrome-actual), [Discord](../../macos-catalina/discord-actual), [la app de ChatGPT](../../macos-catalina/chatgpt-actual), [Claude Desktop](../../macos-catalina/claude-desktop), [WhatsApp](../../macos-catalina/whatsapp) y [VS Code](../../macos-catalina/vscode-actual), adaptadas en tu Mac sin actualizar macOS. [Ver todas](../../macos-catalina/).
 
 ## Instalarla con un comando (High Sierra, Mojave, Catalina y Big Sur)

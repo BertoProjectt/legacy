@@ -85,6 +85,41 @@
   en: Zoom on an old Mac
   es_txt: El Zoom actual funciona en Catalina; probado.
   en_txt: Current Zoom works on Catalina; tested.
+- dir: mac-antiguo/obs
+  es: Último OBS para tu Mac
+  en: Last OBS for your Mac
+  es_txt: "La de cada macOS: 29.0.2 en Catalina, 27.2.4 en Mojave."
+  en_txt: "The one for each macOS: 29.0.2 on Catalina, 27.2.4 on Mojave."
+- dir: mac-antiguo/steam
+  es: Steam en Mac antiguo
+  en: Steam on an old Mac
+  es_txt: "Qué macOS sigue funcionando y cómo abrir tus juegos."
+  en_txt: "Which macOS still works and how to open your games."
+- dir: mac-antiguo/slack
+  es: Slack en Mac antiguo
+  en: Slack on an old Mac
+  es_txt: "La app pide macOS 14; en Catalina, con Firefox."
+  en_txt: "The app needs macOS 14; on Catalina, use Firefox."
+- dir: mac-antiguo/blender
+  es: Último Blender para tu Mac
+  en: Last Blender for your Mac
+  es_txt: "3.6 LTS en Catalina; 4.5 LTS, el último para Intel."
+  en_txt: "3.6 LTS on Catalina; 4.5 LTS, the last one for Intel."
+- dir: mac-antiguo/audacity
+  es: Audacity en Mac antiguo
+  en: Audacity on an old Mac
+  es_txt: "La 3.7.9, y qué .dmg elegir en Mojave."
+  en_txt: "3.7.9, and which .dmg to pick on Mojave."
+- dir: mac-antiguo/vlc
+  es: VLC y HandBrake
+  en: VLC and HandBrake
+  es_txt: "El VLC actual funciona desde Lion."
+  en_txt: "Current VLC runs from Lion on."
+- dir: mac-antiguo/dropbox-google-drive
+  es: Dropbox y Google Drive
+  en: Dropbox and Google Drive
+  es_txt: "Qué nube sigue sincronizando en tu macOS."
+  en_txt: "Which cloud still syncs on your macOS."
 - dir: mac-antiguo/telegram
   es: Telegram en Mac antiguo
   en: Telegram on an old Mac

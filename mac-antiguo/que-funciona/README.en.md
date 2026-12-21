@@ -2,7 +2,7 @@
 
 🇪🇸 [Versión en español](README.md)
 
-> **Status: 📚 reference (✅ tested on Catalina).** Pick your system and see, in one list, the **last version of Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord, ChatGPT, Obsidian, Signal, Notion, Brave, Postman and more** that runs on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, without upgrading macOS. Each app links to its page with downloads and official sources.
+> **Status: 📚 reference (✅ tested on Catalina).** Pick your system and see, in one list, the **last version of Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord, ChatGPT, Obsidian, Signal, Notion, Brave, Postman, OBS, Steam, Slack, Blender, Audacity, VLC, Dropbox and more** that runs on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, without upgrading macOS. Each app links to its page with downloads and official sources.
 
 | Fact sheet | |
 |---|---|
@@ -55,6 +55,15 @@ Not sure which one you have? Apple menu → **About This Mac**, or in Terminal: 
 | [Brave](../../macos-catalina/brave-actual/README.en.md) | No data | — No data |
 | [Postman](../../macos-catalina/postman-actual/README.en.md) | No data | — No data |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | No data | — No data |
+| [OBS Studio](../obs/README.en.md) | **21.1.1** | 📚 Per the vendor |
+| [Steam](../steam/README.en.md) | No: the client is no longer supported | ❌ Doesn't work |
+| [Slack](../slack/README.en.md) | No: no browser meets the minimum | ❌ Doesn't work |
+| [Blender (Intel)](../blender/README.en.md) | **2.79b** | 📚 Per the vendor |
+| [Audacity](../audacity/README.en.md) | **3.7.9 (the Intel .dmg)** | 📚 Per the vendor |
+| [VLC](../vlc/README.en.md) | **Current (3.0.x)** | 📚 Per the vendor |
+| [HandBrake](../vlc/README.en.md) | **1.4.2** | 📚 Per the vendor |
+| [Dropbox](../dropbox-google-drive/README.en.md) | No longer (since October 2022) | ❌ Doesn't work |
+| [Google Drive for desktop](../dropbox-google-drive/README.en.md) | No longer (use the website) | ❌ Doesn't work |
 
 More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 
@@ -90,6 +99,15 @@ More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 | [Brave](../../macos-catalina/brave-actual/README.en.md) | No data | — No data |
 | [Postman](../../macos-catalina/postman-actual/README.en.md) | No data | — No data |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | No data | — No data |
+| [OBS Studio](../obs/README.en.md) | **24.0.6** | 📚 Per the vendor |
+| [Steam](../steam/README.en.md) | No: the client is no longer supported | ❌ Doesn't work |
+| [Slack](../slack/README.en.md) | No: no browser meets the minimum | ❌ Doesn't work |
+| [Blender (Intel)](../blender/README.en.md) | **2.83 LTS** | 📚 Per the vendor |
+| [Audacity](../audacity/README.en.md) | **3.7.9 (the Intel .dmg)** | 📚 Per the vendor |
+| [VLC](../vlc/README.en.md) | **Current (3.0.x)** | 📚 Per the vendor |
+| [HandBrake](../vlc/README.en.md) | **1.4.2** | 📚 Per the vendor |
+| [Dropbox](../dropbox-google-drive/README.en.md) | No longer | ❌ Doesn't work |
+| [Google Drive for desktop](../dropbox-google-drive/README.en.md) | No longer (use the website) | ❌ Doesn't work |
 
 More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 
@@ -125,6 +143,15 @@ More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 | [Brave](../../macos-catalina/brave-actual/README.en.md) | No data | — No data |
 | [Postman](../../macos-catalina/postman-actual/README.en.md) | No data | — No data |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | No data | — No data |
+| [OBS Studio](../obs/README.en.md) | **27.2.4** | 📚 Per the vendor |
+| [Steam](../steam/README.en.md) | No: the client is no longer supported | ❌ Doesn't work |
+| [Slack](../slack/README.en.md) | No: no browser meets the minimum | ❌ Doesn't work |
+| [Blender (Intel)](../blender/README.en.md) | **3.4** | 📚 Per the vendor |
+| [Audacity](../audacity/README.en.md) | **3.7.9 (the Intel .dmg)** | 📚 Per the vendor |
+| [VLC](../vlc/README.en.md) | **Current (3.0.x)** | 📚 Per the vendor |
+| [HandBrake](../vlc/README.en.md) | **Current (1.12.0)** | 📚 Per the vendor |
+| [Dropbox](../dropbox-google-drive/README.en.md) | **Simplified app** | 📚 Per the vendor |
+| [Google Drive for desktop](../dropbox-google-drive/README.en.md) | No longer (use the website) | ❌ Doesn't work |
 
 More on this system: [macOS 10.13 High Sierra](../high-sierra/README.en.md).
 
@@ -160,6 +187,15 @@ More on this system: [macOS 10.13 High Sierra](../high-sierra/README.en.md).
 | [Brave](../../macos-catalina/brave-actual/README.en.md) | No data | — No data |
 | [Postman](../../macos-catalina/postman-actual/README.en.md) | No data | — No data |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | No data | — No data |
+| [OBS Studio](../obs/README.en.md) | **27.2.4** | 📚 Per the vendor |
+| [Steam](../steam/README.en.md) | No: the client is no longer supported | ❌ Doesn't work |
+| [Slack](../slack/README.en.md) | No: no browser meets the minimum | ❌ Doesn't work |
+| [Blender (Intel)](../blender/README.en.md) | **3.4** | 📚 Per the vendor |
+| [Audacity](../audacity/README.en.md) | **3.7.9 (the Intel .dmg)** | 📚 Per the vendor |
+| [VLC](../vlc/README.en.md) | **Current (3.0.x)** | 📚 Per the vendor |
+| [HandBrake](../vlc/README.en.md) | **Current (1.12.0)** | 📚 Per the vendor |
+| [Dropbox](../dropbox-google-drive/README.en.md) | **Simplified app** | 📚 Per the vendor |
+| [Google Drive for desktop](../dropbox-google-drive/README.en.md) | No longer (use the website) | ❌ Doesn't work |
 
 More on this system: [macOS 10.14 Mojave](../mojave/README.en.md).
 
@@ -195,6 +231,15 @@ More on this system: [macOS 10.14 Mojave](../mojave/README.en.md).
 | [Brave](../../macos-catalina/brave-actual/README.en.md) | **1.101 adapted** | ✅ Tested |
 | [Postman](../../macos-catalina/postman-actual/README.en.md) | **12.41 adapted** | ✅ Tested |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | **Official chat in its own app (Electron 32)** | ✅ Tested |
+| [OBS Studio](../obs/README.en.md) | **29.0.2** | 📚 Per the vendor |
+| [Steam](../steam/README.en.md) | No: the client is no longer supported | ❌ Doesn't work |
+| [Slack](../slack/README.en.md) | **On the web, in current Firefox** | 📚 Per the vendor |
+| [Blender (Intel)](../blender/README.en.md) | **3.6 LTS** | 📚 Per the vendor |
+| [Audacity](../audacity/README.en.md) | **3.7.9** | 📚 Per the vendor |
+| [VLC](../vlc/README.en.md) | **Current (3.0.x)** | 📚 Per the vendor |
+| [HandBrake](../vlc/README.en.md) | **Current (1.12.0)** | 📚 Per the vendor |
+| [Dropbox](../dropbox-google-drive/README.en.md) | **Simplified app** | 📚 Per the vendor |
+| [Google Drive for desktop](../dropbox-google-drive/README.en.md) | No longer (use the website) | ❌ Doesn't work |
 
 Every step-by-step Catalina guide: [macOS Catalina](../../macos-catalina/README.en.md).
 
@@ -230,6 +275,15 @@ Every step-by-step Catalina guide: [macOS Catalina](../../macos-catalina/README.
 | [Brave](../../macos-catalina/brave-actual/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
 | [Postman](../../macos-catalina/postman-actual/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
+| [OBS Studio](../obs/README.en.md) | **31.0.4** | 📚 Per the vendor |
+| [Steam](../steam/README.en.md) | No: the client is no longer supported | ❌ Doesn't work |
+| [Slack](../slack/README.en.md) | **On the web, in current Firefox** | 📚 Per the vendor |
+| [Blender (Intel)](../blender/README.en.md) | **4.5 LTS** | 📚 Per the vendor |
+| [Audacity](../audacity/README.en.md) | **3.7.9** | 📚 Per the vendor |
+| [VLC](../vlc/README.en.md) | **Current (3.0.x)** | 📚 Per the vendor |
+| [HandBrake](../vlc/README.en.md) | **Current (1.12.0)** | 📚 Per the vendor |
+| [Dropbox](../dropbox-google-drive/README.en.md) | **Full app** | 📚 Per the vendor |
+| [Google Drive for desktop](../dropbox-google-drive/README.en.md) | No longer (use the website) | ❌ Doesn't work |
 
 More on this system: [macOS 11 Big Sur](../big-sur/README.en.md).
 
@@ -265,6 +319,15 @@ More on this system: [macOS 11 Big Sur](../big-sur/README.en.md).
 | [Brave](../../macos-catalina/brave-actual/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
 | [Postman](../../macos-catalina/postman-actual/README.en.md) | **Current** | 📚 Per the vendor |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
+| [OBS Studio](../obs/README.en.md) | **32.1.2** | 📚 Per the vendor |
+| [Steam](../steam/README.en.md) | **Current** | 📚 Per the vendor |
+| [Slack](../slack/README.en.md) | **On the web, in current Firefox** | 📚 Per the vendor |
+| [Blender (Intel)](../blender/README.en.md) | **4.5 LTS** | 📚 Per the vendor |
+| [Audacity](../audacity/README.en.md) | **3.7.9** | 📚 Per the vendor |
+| [VLC](../vlc/README.en.md) | **Current (3.0.x)** | 📚 Per the vendor |
+| [HandBrake](../vlc/README.en.md) | **Current (1.12.0)** | 📚 Per the vendor |
+| [Dropbox](../dropbox-google-drive/README.en.md) | **Full app** | 📚 Per the vendor |
+| [Google Drive for desktop](../dropbox-google-drive/README.en.md) | No longer (use the website) | ❌ Doesn't work |
 
 More on this system: [macOS 12 Monterey](../monterey/README.en.md).
 

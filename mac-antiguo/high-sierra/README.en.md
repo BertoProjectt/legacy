@@ -4,7 +4,7 @@
 
 > **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 10.13 High Sierra**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on High Sierra is labelled.
 
-**All 28 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1013-high-sierra).
+**All 37 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1013-high-sierra).
 
 | Fact sheet | |
 |---|---|
@@ -30,6 +30,15 @@
 | **[Discord](../discord/README.en.md)** | **0.0.297** (0.0.298 needs 10.15) |
 | **[Zoom](../zoom/README.en.md)** | 6.7.6, can no longer join meetings (use the web client) |
 | **[Telegram](../telegram/README.en.md)** | Current (needs 10.13) |
+| **[OBS Studio](../obs/README.en.md)** | **27.2.4** |
+| **[Steam](../steam/README.en.md)** | ❌ No: the client is no longer supported |
+| **[Slack](../slack/README.en.md)** | ❌ No: no browser meets the minimum |
+| **[Blender (Intel)](../blender/README.en.md)** | **3.4** |
+| **[Audacity](../audacity/README.en.md)** | **3.7.9 (the Intel .dmg)** |
+| **[VLC](../vlc/README.en.md)** | Current (3.0.x) |
+| **[HandBrake](../vlc/README.en.md)** | Current (1.12.0) |
+| **[Dropbox](../dropbox-google-drive/README.en.md)** | Simplified app |
+| **[Google Drive for desktop](../dropbox-google-drive/README.en.md)** | ❌ No longer (use the website) |
 | **[Electron](../electron/README.en.md)** (for your own apps) | 26 (Electron 27 and later need 10.15) |
 | **[Node.js](../node/README.en.md)** (official binaries) | 16 |
 | **[DisplayLink](../displaylink/README.en.md)** (USB monitors) | **4.3.1** |

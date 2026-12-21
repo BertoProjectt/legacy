@@ -4,7 +4,7 @@
 
 > **Status: 📚 reference.** The last version of **Chrome, Firefox, Spotify, VS Code, GitHub Desktop and Claude** that runs on **macOS 10.12 Sierra** and **OS X 10.11 El Capitan**, the systems of many 2008–2010 Macs, without upgrading. It comes from each vendor's official notes and source code ([sources](#sources)); nothing here is tested on Sierra or El Capitan, and it says so.
 
-**All 28 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1012-sierra).
+**All 37 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1012-sierra).
 
 | Fact sheet | |
 |---|---|
@@ -28,6 +28,15 @@
 | **[Microsoft Office](../office/README.en.md)** (Word, Excel, PowerPoint) | **16.30** (16.31 needs 10.13) | No data |
 | **[Telegram](../telegram/README.en.md)** | **4.9.9** (official, from Telegram) | **2.4.4** (official, from Telegram) |
 | **[Zoom](../zoom/README.en.md)** | ❌ Zoom dropped it in 2024 | ❌ |
+| **[OBS Studio](../obs/README.en.md)** | **24.0.6** | **21.1.1** |
+| **[Steam](../steam/README.en.md)** | ❌ No: the client is no longer supported | ❌ No: the client is no longer supported |
+| **[Slack](../slack/README.en.md)** | ❌ No: no browser meets the minimum | ❌ No: no browser meets the minimum |
+| **[Blender (Intel)](../blender/README.en.md)** | **2.83 LTS** | **2.79b** |
+| **[Audacity](../audacity/README.en.md)** | **3.7.9 (the Intel .dmg)** | **3.7.9 (the Intel .dmg)** |
+| **[VLC](../vlc/README.en.md)** | Current (3.0.x) | Current (3.0.x) |
+| **[HandBrake](../vlc/README.en.md)** | **1.4.2** | **1.4.2** |
+| **[Dropbox](../dropbox-google-drive/README.en.md)** | ❌ No longer | ❌ No longer (since October 2022) |
+| **[Google Drive for desktop](../dropbox-google-drive/README.en.md)** | ❌ No longer (use the website) | ❌ No longer (use the website) |
 | **[Electron](../electron/README.en.md)** (for your own apps) | 19 (Electron 20 and later need 10.13) | 19 |
 
 **In short:** on Sierra, use **Firefox 115 ESR**, which still gets security patches. On El Capitan the newest browser is Firefox 78.15 ESR, with no patches since October 2021: use it for everyday browsing and avoid banking or entering passwords on it.

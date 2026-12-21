@@ -4,7 +4,7 @@
 
 > **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 11 Big Sur**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on Big Sur is labelled.
 
-**All 28 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-11-big-sur).
+**All 37 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-11-big-sur).
 
 > **Want the current version of an app that asks for macOS 13 (Chrome, Discord, Signal, Notion, the ChatGPT app…)?** On Catalina we adapted them with bridge dylibs ([see the list](../../macos-catalina/README.en.md)). On Big Sur fewer functions are missing, and [the adaptation prompt](../adaptar/README.en.md) tells Claude Code how to do the same. Untested on Big Sur.
 
@@ -32,6 +32,15 @@
 | **[Discord](../discord/README.en.md)** | **0.0.402** (0.0.403 needs macOS 12) |
 | **[Zoom](../zoom/README.en.md)** | Current |
 | **[Telegram](../telegram/README.en.md)** | Current |
+| **[OBS Studio](../obs/README.en.md)** | **31.0.4** |
+| **[Steam](../steam/README.en.md)** | ❌ No: the client is no longer supported |
+| **[Slack](../slack/README.en.md)** | On the web, in current Firefox |
+| **[Blender (Intel)](../blender/README.en.md)** | **4.5 LTS** |
+| **[Audacity](../audacity/README.en.md)** | **3.7.9** |
+| **[VLC](../vlc/README.en.md)** | Current (3.0.x) |
+| **[HandBrake](../vlc/README.en.md)** | Current (1.12.0) |
+| **[Dropbox](../dropbox-google-drive/README.en.md)** | Full app |
+| **[Google Drive for desktop](../dropbox-google-drive/README.en.md)** | ❌ No longer (use the website) |
 | **[Electron](../electron/README.en.md)** (for your own apps) | 37 (Electron 38 and later need macOS 12) |
 | **[Node.js](../node/README.en.md)** (official binaries) | 22 |
 | **[DisplayLink](../displaylink/README.en.md)** (USB monitors) | **Manager 1.9.0** |

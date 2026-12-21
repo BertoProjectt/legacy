@@ -512,6 +512,104 @@ defaults:
       locale: es_ES
       description: "El último Discord para cada Mac antiguo: 0.0.297 Mojave, 0.0.336 Catalina (o el 0.0.421 actual adaptado, probado), 0.0.402 Big Sur, 0.0.419 Monterey."
   - scope:
+      path: "mac-antiguo/obs/README.en.md"
+    values:
+      title: "OBS for macOS Catalina, Mojave, High Sierra: last version"
+      lang: en
+      locale: en_US
+      description: "The last OBS Studio for each old macOS: 27.2.4 on High Sierra and Mojave, 29.0.2 on Catalina, 31.0.4 on Big Sur, 32.1.2 on Monterey. How to install it."
+  - scope:
+      path: "mac-antiguo/obs/README.md"
+    values:
+      title: "OBS Studio en Catalina, Mojave o High Sierra: la última versión"
+      lang: es
+      locale: es_ES
+      description: "La última versión de OBS para cada Mac antiguo: 27.2.4 en High Sierra y Mojave, 29.0.2 en Catalina, 31.0.4 en Big Sur y 32.1.2 en Monterey. Cómo instalarla."
+  - scope:
+      path: "mac-antiguo/steam/README.en.md"
+    values:
+      title: "Steam on macOS Catalina, Big Sur or Mojave: does it still work?"
+      lang: en
+      locale: en_US
+      description: "Steam now needs macOS 12. What happens on High Sierra, Mojave, Catalina and Big Sur, since when, and how to open the games you already downloaded."
+  - scope:
+      path: "mac-antiguo/steam/README.md"
+    values:
+      title: "Steam en macOS Catalina, Big Sur o Mojave: ¿sigue funcionando?"
+      lang: es
+      locale: es_ES
+      description: "Steam pide macOS 12. Qué pasa en High Sierra, Mojave, Catalina y Big Sur, desde qué fecha, y cómo abrir los juegos que ya tienes descargados."
+  - scope:
+      path: "mac-antiguo/slack/README.en.md"
+    values:
+      title: "Slack on an old Mac: the app won't let you in? What works"
+      lang: en
+      locale: en_US
+      description: "The Slack app needs macOS 14 since November 2026. How to keep using Slack on Catalina, Big Sur and Monterey in Firefox, and why an old version won't help."
+  - scope:
+      path: "mac-antiguo/slack/README.md"
+    values:
+      title: "Slack en Mac antiguo: la app ya no deja entrar, qué hacer"
+      lang: es
+      locale: es_ES
+      description: "La app de Slack pide macOS 14 desde noviembre de 2026. Cómo seguir en Catalina, Big Sur y Monterey con Firefox, y por qué la versión antigua no sirve."
+  - scope:
+      path: "mac-antiguo/blender/README.en.md"
+    values:
+      title: "Last Blender for Intel Mac, Catalina, Mojave and Big Sur"
+      lang: en
+      locale: en_US
+      description: "The last Blender for each Mac: 3.4 on Mojave, 3.6 LTS on Catalina, and 4.5 LTS on any Intel Mac with macOS 11.2 or later. Official downloads and GPU limits."
+  - scope:
+      path: "mac-antiguo/blender/README.md"
+    values:
+      title: "Blender en Mac antiguo o Intel: la última versión de cada macOS"
+      lang: es
+      locale: es_ES
+      description: "El último Blender para cada Mac: 3.4 en Mojave, 3.6 LTS en Catalina y 4.5 LTS en cualquier Mac Intel con macOS 11.2 o más. Descarga oficial y gráficas."
+  - scope:
+      path: "mac-antiguo/audacity/README.en.md"
+    values:
+      title: "Audacity for macOS Catalina, Mojave, High Sierra: last version"
+      lang: en
+      locale: en_US
+      description: "Audacity 4 needs macOS 13. On macOS 12 or older the last one is 3.7.9; on Mojave or older only the Intel .dmg opens. Official download and steps."
+  - scope:
+      path: "mac-antiguo/audacity/README.md"
+    values:
+      title: "Audacity en macOS Catalina, Mojave o High Sierra: la última"
+      lang: es
+      locale: es_ES
+      description: "Audacity 4 pide macOS 13. En macOS 12 o anterior la última es la 3.7.9; en Mojave o anterior, solo se abre el .dmg de Intel. Descarga oficial y pasos."
+  - scope:
+      path: "mac-antiguo/vlc/README.en.md"
+    values:
+      title: "VLC and HandBrake on old Macs: which version for each macOS"
+      lang: en
+      locale: en_US
+      description: "Current VLC runs from Mac OS X 10.7.5 and HandBrake from macOS 10.13. Versions for Snow Leopard, El Capitan and Sierra, and how to fix stuttering video."
+  - scope:
+      path: "mac-antiguo/vlc/README.md"
+    values:
+      title: "VLC y HandBrake en Mac antiguo: qué versión para cada macOS"
+      lang: es
+      locale: es_ES
+      description: "El VLC actual funciona desde Mac OS X 10.7.5 y HandBrake desde macOS 10.13. Versiones para Snow Leopard, El Capitan y Sierra, y qué hacer si un vídeo va a saltos."
+  - scope:
+      path: "mac-antiguo/dropbox-google-drive/README.en.md"
+    values:
+      title: "Dropbox and Google Drive on old Macs: what still works"
+      lang: en
+      locale: en_US
+      description: "Dropbox still syncs from macOS 10.13 with its simplified app; Google Drive now needs macOS 13. What to do on Mojave, Catalina, Big Sur and Monterey."
+  - scope:
+      path: "mac-antiguo/dropbox-google-drive/README.md"
+    values:
+      title: "Dropbox y Google Drive en Mac antiguo: qué funciona"
+      lang: es
+      locale: es_ES
+      description: "Dropbox sigue sincronizando desde macOS 10.13 con su app simplificada; Google Drive pide ya macOS 13. Qué hacer en Mojave, Catalina, Big Sur y Monterey."
+  - scope:
       path: "mac-antiguo/zoom/README.en.md"
     values:
       title: "Zoom on macOS Catalina and older Macs: what still works (tested)"

@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop** que funciona en **macOS 12 Monterey**, sin actualizar el sistema. Sale de las notas oficiales de cada fabricante ([fuentes](..#fuentes)); lo que no está probado en Monterey se dice.
 
-**Las 28 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-12-monterey).
+**Las 37 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-12-monterey).
 
 > **¿Quieres la versión actual de una app que pide macOS 13 (Chrome, Discord, Signal, Notion, la app de ChatGPT…)?** En Catalina las hemos adaptado con dylibs puente ([ver la lista](../../macos-catalina/)). En Monterey faltan menos funciones, y [el prompt para adaptar](../adaptar/) le explica a Claude Code cómo hacer lo mismo. Sin probar en Monterey.
 
@@ -32,6 +32,15 @@
 | **[Discord](../discord)** | **0.0.419** (la 0.0.420 pide macOS 13) |
 | **[Zoom](../zoom)** | La actual |
 | **[Telegram](../telegram)** | La actual |
+| **[OBS Studio](../obs)** | **32.1.2** |
+| **[Steam](../steam)** | Actual |
+| **[Slack](../slack)** | En la web, con Firefox actual |
+| **[Blender (Intel)](../blender)** | **4.5 LTS** |
+| **[Audacity](../audacity)** | **3.7.9** |
+| **[VLC](../vlc)** | Actual (3.0.x) |
+| **[HandBrake](../vlc)** | Actual (1.12.0) |
+| **[Dropbox](../dropbox-google-drive)** | App completa |
+| **[Google Drive para ordenador](../dropbox-google-drive)** | ❌ Ya no (usa la web) |
 | **[Electron](../electron)** (para apps propias) | 43 (desde Electron 44 pide macOS 13) |
 | **[Node.js](../node)** (binarios oficiales) | 22 |
 | **[DisplayLink](../displaylink)** (monitores USB) | **Manager 1.9.0 (12.0–12.2) · 1.11.0 (desde 12.3)** |

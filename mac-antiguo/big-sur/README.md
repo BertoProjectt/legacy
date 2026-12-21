@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop** que funciona en **macOS 11 Big Sur**, sin actualizar el sistema. Sale de las notas oficiales de cada fabricante ([fuentes](..#fuentes)); lo que no está probado en Big Sur se dice.
 
-**Las 28 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-11-big-sur).
+**Las 37 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-11-big-sur).
 
 > **¿Quieres la versión actual de una app que pide macOS 13 (Chrome, Discord, Signal, Notion, la app de ChatGPT…)?** En Catalina las hemos adaptado con dylibs puente ([ver la lista](../../macos-catalina/)). En Big Sur faltan menos funciones, y [el prompt para adaptar](../adaptar/) le explica a Claude Code cómo hacer lo mismo. Sin probar en Big Sur.
 
@@ -32,6 +32,15 @@
 | **[Discord](../discord)** | **0.0.402** (la 0.0.403 pide macOS 12) |
 | **[Zoom](../zoom)** | La actual |
 | **[Telegram](../telegram)** | La actual |
+| **[OBS Studio](../obs)** | **31.0.4** |
+| **[Steam](../steam)** | ❌ No: el cliente ya no tiene soporte |
+| **[Slack](../slack)** | En la web, con Firefox actual |
+| **[Blender (Intel)](../blender)** | **4.5 LTS** |
+| **[Audacity](../audacity)** | **3.7.9** |
+| **[VLC](../vlc)** | Actual (3.0.x) |
+| **[HandBrake](../vlc)** | Actual (1.12.0) |
+| **[Dropbox](../dropbox-google-drive)** | App completa |
+| **[Google Drive para ordenador](../dropbox-google-drive)** | ❌ Ya no (usa la web) |
 | **[Electron](../electron)** (para apps propias) | 37 (desde Electron 38 pide macOS 12) |
 | **[Node.js](../node)** (binarios oficiales) | 22 |
 | **[DisplayLink](../displaylink)** (monitores USB) | **Manager 1.9.0** |

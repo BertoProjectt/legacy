@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](README.en.md)
 
-> **Estado: 📚 referencia (✅ probado en Catalina).** Elige tu sistema y verás, en una sola lista, la **última versión de Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord, ChatGPT, Obsidian, Signal, Notion, Brave, Postman y más** que funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, sin actualizar macOS. Cada app enlaza a su página con descargas y fuentes oficiales.
+> **Estado: 📚 referencia (✅ probado en Catalina).** Elige tu sistema y verás, en una sola lista, la **última versión de Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord, ChatGPT, Obsidian, Signal, Notion, Brave, Postman, OBS, Steam, Slack, Blender, Audacity, VLC, Dropbox y más** que funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, sin actualizar macOS. Cada app enlaza a su página con descargas y fuentes oficiales.
 
 | Ficha | |
 |---|---|
@@ -55,6 +55,15 @@
 | [Brave](../../macos-catalina/brave-actual/) | Sin datos | — Sin datos |
 | [Postman](../../macos-catalina/postman-actual/) | Sin datos | — Sin datos |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin datos | — Sin datos |
+| [OBS Studio](../obs/) | **21.1.1** | 📚 Según el fabricante |
+| [Steam](../steam/) | No: el cliente ya no tiene soporte | ❌ No funciona |
+| [Slack](../slack/) | No: ningún navegador llega al mínimo | ❌ No funciona |
+| [Blender (Intel)](../blender/) | **2.79b** | 📚 Según el fabricante |
+| [Audacity](../audacity/) | **3.7.9 (el .dmg de Intel)** | 📚 Según el fabricante |
+| [VLC](../vlc/) | **Actual (3.0.x)** | 📚 Según el fabricante |
+| [HandBrake](../vlc/) | **1.4.2** | 📚 Según el fabricante |
+| [Dropbox](../dropbox-google-drive/) | Ya no (desde octubre de 2022) | ❌ No funciona |
+| [Google Drive para ordenador](../dropbox-google-drive/) | Ya no (usa la web) | ❌ No funciona |
 
 Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 
@@ -90,6 +99,15 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [Brave](../../macos-catalina/brave-actual/) | Sin datos | — Sin datos |
 | [Postman](../../macos-catalina/postman-actual/) | Sin datos | — Sin datos |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin datos | — Sin datos |
+| [OBS Studio](../obs/) | **24.0.6** | 📚 Según el fabricante |
+| [Steam](../steam/) | No: el cliente ya no tiene soporte | ❌ No funciona |
+| [Slack](../slack/) | No: ningún navegador llega al mínimo | ❌ No funciona |
+| [Blender (Intel)](../blender/) | **2.83 LTS** | 📚 Según el fabricante |
+| [Audacity](../audacity/) | **3.7.9 (el .dmg de Intel)** | 📚 Según el fabricante |
+| [VLC](../vlc/) | **Actual (3.0.x)** | 📚 Según el fabricante |
+| [HandBrake](../vlc/) | **1.4.2** | 📚 Según el fabricante |
+| [Dropbox](../dropbox-google-drive/) | Ya no | ❌ No funciona |
+| [Google Drive para ordenador](../dropbox-google-drive/) | Ya no (usa la web) | ❌ No funciona |
 
 Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 
@@ -125,6 +143,15 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [Brave](../../macos-catalina/brave-actual/) | Sin datos | — Sin datos |
 | [Postman](../../macos-catalina/postman-actual/) | Sin datos | — Sin datos |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin datos | — Sin datos |
+| [OBS Studio](../obs/) | **27.2.4** | 📚 Según el fabricante |
+| [Steam](../steam/) | No: el cliente ya no tiene soporte | ❌ No funciona |
+| [Slack](../slack/) | No: ningún navegador llega al mínimo | ❌ No funciona |
+| [Blender (Intel)](../blender/) | **3.4** | 📚 Según el fabricante |
+| [Audacity](../audacity/) | **3.7.9 (el .dmg de Intel)** | 📚 Según el fabricante |
+| [VLC](../vlc/) | **Actual (3.0.x)** | 📚 Según el fabricante |
+| [HandBrake](../vlc/) | **Actual (1.12.0)** | 📚 Según el fabricante |
+| [Dropbox](../dropbox-google-drive/) | **App simplificada** | 📚 Según el fabricante |
+| [Google Drive para ordenador](../dropbox-google-drive/) | Ya no (usa la web) | ❌ No funciona |
 
 Más detalle de este sistema: [macOS 10.13 High Sierra](../high-sierra/).
 
@@ -160,6 +187,15 @@ Más detalle de este sistema: [macOS 10.13 High Sierra](../high-sierra/).
 | [Brave](../../macos-catalina/brave-actual/) | Sin datos | — Sin datos |
 | [Postman](../../macos-catalina/postman-actual/) | Sin datos | — Sin datos |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin datos | — Sin datos |
+| [OBS Studio](../obs/) | **27.2.4** | 📚 Según el fabricante |
+| [Steam](../steam/) | No: el cliente ya no tiene soporte | ❌ No funciona |
+| [Slack](../slack/) | No: ningún navegador llega al mínimo | ❌ No funciona |
+| [Blender (Intel)](../blender/) | **3.4** | 📚 Según el fabricante |
+| [Audacity](../audacity/) | **3.7.9 (el .dmg de Intel)** | 📚 Según el fabricante |
+| [VLC](../vlc/) | **Actual (3.0.x)** | 📚 Según el fabricante |
+| [HandBrake](../vlc/) | **Actual (1.12.0)** | 📚 Según el fabricante |
+| [Dropbox](../dropbox-google-drive/) | **App simplificada** | 📚 Según el fabricante |
+| [Google Drive para ordenador](../dropbox-google-drive/) | Ya no (usa la web) | ❌ No funciona |
 
 Más detalle de este sistema: [macOS 10.14 Mojave](../mojave/).
 
@@ -195,6 +231,15 @@ Más detalle de este sistema: [macOS 10.14 Mojave](../mojave/).
 | [Brave](../../macos-catalina/brave-actual/) | **1.101 adaptado** | ✅ Probado |
 | [Postman](../../macos-catalina/postman-actual/) | **12.41 adaptado** | ✅ Probado |
 | [DeepSeek](../../macos-catalina/deepseek/) | **Chat oficial en app propia (Electron 32)** | ✅ Probado |
+| [OBS Studio](../obs/) | **29.0.2** | 📚 Según el fabricante |
+| [Steam](../steam/) | No: el cliente ya no tiene soporte | ❌ No funciona |
+| [Slack](../slack/) | **En la web, con Firefox actual** | 📚 Según el fabricante |
+| [Blender (Intel)](../blender/) | **3.6 LTS** | 📚 Según el fabricante |
+| [Audacity](../audacity/) | **3.7.9** | 📚 Según el fabricante |
+| [VLC](../vlc/) | **Actual (3.0.x)** | 📚 Según el fabricante |
+| [HandBrake](../vlc/) | **Actual (1.12.0)** | 📚 Según el fabricante |
+| [Dropbox](../dropbox-google-drive/) | **App simplificada** | 📚 Según el fabricante |
+| [Google Drive para ordenador](../dropbox-google-drive/) | Ya no (usa la web) | ❌ No funciona |
 
 Todas las guías paso a paso de Catalina: [macOS Catalina](../../macos-catalina/).
 
@@ -230,6 +275,15 @@ Todas las guías paso a paso de Catalina: [macOS Catalina](../../macos-catalina/
 | [Brave](../../macos-catalina/brave-actual/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
 | [Postman](../../macos-catalina/postman-actual/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
+| [OBS Studio](../obs/) | **31.0.4** | 📚 Según el fabricante |
+| [Steam](../steam/) | No: el cliente ya no tiene soporte | ❌ No funciona |
+| [Slack](../slack/) | **En la web, con Firefox actual** | 📚 Según el fabricante |
+| [Blender (Intel)](../blender/) | **4.5 LTS** | 📚 Según el fabricante |
+| [Audacity](../audacity/) | **3.7.9** | 📚 Según el fabricante |
+| [VLC](../vlc/) | **Actual (3.0.x)** | 📚 Según el fabricante |
+| [HandBrake](../vlc/) | **Actual (1.12.0)** | 📚 Según el fabricante |
+| [Dropbox](../dropbox-google-drive/) | **App completa** | 📚 Según el fabricante |
+| [Google Drive para ordenador](../dropbox-google-drive/) | Ya no (usa la web) | ❌ No funciona |
 
 Más detalle de este sistema: [macOS 11 Big Sur](../big-sur/).
 
@@ -265,6 +319,15 @@ Más detalle de este sistema: [macOS 11 Big Sur](../big-sur/).
 | [Brave](../../macos-catalina/brave-actual/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
 | [Postman](../../macos-catalina/postman-actual/) | **Actual** | 📚 Según el fabricante |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
+| [OBS Studio](../obs/) | **32.1.2** | 📚 Según el fabricante |
+| [Steam](../steam/) | **Actual** | 📚 Según el fabricante |
+| [Slack](../slack/) | **En la web, con Firefox actual** | 📚 Según el fabricante |
+| [Blender (Intel)](../blender/) | **4.5 LTS** | 📚 Según el fabricante |
+| [Audacity](../audacity/) | **3.7.9** | 📚 Según el fabricante |
+| [VLC](../vlc/) | **Actual (3.0.x)** | 📚 Según el fabricante |
+| [HandBrake](../vlc/) | **Actual (1.12.0)** | 📚 Según el fabricante |
+| [Dropbox](../dropbox-google-drive/) | **App completa** | 📚 Según el fabricante |
+| [Google Drive para ordenador](../dropbox-google-drive/) | Ya no (usa la web) | ❌ No funciona |
 
 Más detalle de este sistema: [macOS 12 Monterey](../monterey/).
 

@@ -44,6 +44,13 @@ uname -m                  # x86_64 = Intel, arm64 = Apple silicon
 | **[Discord](discord/README.en.md)** (current needs macOS 13) | 0.0.297 | 0.0.336 official · ✅ 0.0.421 adapted ([guide](../macos-catalina/discord-actual/README.en.md)) | 0.0.402 | 0.0.419 |
 | **[Zoom](zoom/README.en.md)** | 6.7.6 (can no longer join meetings) | Current (7.2.5) ✅ | Current | Current |
 | **[Telegram](telegram/README.en.md)** | Current | Current (7.5.3) ✅ | Current | Current |
+| **[OBS Studio](obs/README.en.md)** (current needs macOS 13) | 27.2.4 | 29.0.2 | 31.0.4 | 32.1.2 |
+| **[Steam](steam/README.en.md)** | ❌ | ❌ Since February 2025 | ❌ Since October 2025 | Current |
+| **[Slack](slack/README.en.md)** (the app needs macOS 14) | ❌ | In Firefox | In Firefox | In Firefox or Chrome |
+| **[Blender](blender/README.en.md)** (Intel) | 3.4 | 3.6 LTS | 4.5 LTS | 4.5 LTS |
+| **[Audacity](audacity/README.en.md)** | 3.7.9 (Intel `.dmg`) | 3.7.9 | 3.7.9 | 3.7.9 |
+| **[VLC and HandBrake](vlc/README.en.md)** | Current | Current | Current | Current |
+| **[Dropbox and Google Drive](dropbox-google-drive/README.en.md)** | Simplified Dropbox · Drive on the web | Simplified Dropbox · Drive on the web | Dropbox · Drive on the web | Dropbox · Drive on the web |
 | **[Python and Homebrew](python-homebrew/README.en.md)** | Homebrew ❌ · Python via `uv` | Homebrew ❌ · ✅ `uv` + Python 3.12 and MacPorts | Homebrew tier 3 · `uv` | Homebrew tier 3 · `uv` |
 
 **Not on Catalina?** Use [the prompt that makes Claude Code adapt the guides to your system](adaptar/README.en.md).
@@ -52,7 +59,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple silicon
 
 By system: [Sierra and El Capitan](sierra/README.en.md) · [High Sierra](high-sierra/README.en.md) · [Mojave](mojave/README.en.md) · [Big Sur](big-sur/README.en.md) · [Monterey](monterey/README.en.md) · [Catalina](../macos-catalina/README.en.md).
 
-Details and sources: [ChatGPT, Gemini and Claude](ia/README.en.md) · [Claude: web, app and Code, which to pick](claude/README.en.md) · [browsers (Chrome and Firefox)](navegadores/README.en.md) · [VS Code](vscode/README.en.md) · [Claude Code](claude-code/README.en.md) · [Claude Desktop](claude-desktop/README.en.md) · [Python and Homebrew](python-homebrew/README.en.md) · [Spotify](spotify/README.en.md) · [GitHub Desktop and gh](github/README.en.md) · [Node.js](node/README.en.md) · [Codex CLI](codex/README.en.md) · [ffmpeg without Homebrew](ffmpeg/README.en.md) · [DisplayLink](displaylink/README.en.md) · [Electron](electron/README.en.md) · [Xcode](xcode/README.en.md) · [LibreOffice](libreoffice/README.en.md) · [Microsoft Office](office/README.en.md) · [Discord](discord/README.en.md) · [Zoom](zoom/README.en.md) · [Telegram](telegram/README.en.md).
+Details and sources: [ChatGPT, Gemini and Claude](ia/README.en.md) · [Claude: web, app and Code, which to pick](claude/README.en.md) · [browsers (Chrome and Firefox)](navegadores/README.en.md) · [VS Code](vscode/README.en.md) · [Claude Code](claude-code/README.en.md) · [Claude Desktop](claude-desktop/README.en.md) · [Python and Homebrew](python-homebrew/README.en.md) · [Spotify](spotify/README.en.md) · [GitHub Desktop and gh](github/README.en.md) · [Node.js](node/README.en.md) · [Codex CLI](codex/README.en.md) · [ffmpeg without Homebrew](ffmpeg/README.en.md) · [DisplayLink](displaylink/README.en.md) · [Electron](electron/README.en.md) · [Xcode](xcode/README.en.md) · [LibreOffice](libreoffice/README.en.md) · [Microsoft Office](office/README.en.md) · [Discord](discord/README.en.md) · [Zoom](zoom/README.en.md) · [Telegram](telegram/README.en.md) · [OBS Studio](obs/README.en.md) · [Steam](steam/README.en.md) · [Slack](slack/README.en.md) · [Blender](blender/README.en.md) · [Audacity](audacity/README.en.md) · [VLC and HandBrake](vlc/README.en.md) · [Dropbox and Google Drive](dropbox-google-drive/README.en.md).
 
 > If your Mac **can** upgrade to a newer macOS, this site still won't tell you to: the point is to keep the system you have. It will tell you when an app has no reasonable fix on it, though.
 

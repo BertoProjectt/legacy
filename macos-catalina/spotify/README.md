@@ -209,6 +209,8 @@ rm -rf /Applications/Spotify.app "$HOME/Library/Application Support/Spotify" "$H
 - [TBZify `examples.txt`](https://github.com/jetfir3/TBZify): lista de URLs oficiales `upgrade.scdn.co`
 - [Comunidad de Spotify: Catalina 10.15.7](https://community.spotify.com/t5/Desktop-Mac/Cant-download-Spotify-on-Mac-OS-10-15-7/td-p/6993828)
 
+**También para tu macOS:** [OBS Studio](../../mac-antiguo/obs) · [Steam](../../mac-antiguo/steam) · [Slack](../../mac-antiguo/slack) · [Blender](../../mac-antiguo/blender) · [Audacity](../../mac-antiguo/audacity) · [VLC y HandBrake](../../mac-antiguo/vlc) · [Dropbox y Google Drive](../../mac-antiguo/dropbox-google-drive).
+
 ## Preguntas frecuentes
 
 **¿Cómo quito el aviso «Tu sistema operativo está desactualizado» de Spotify?**

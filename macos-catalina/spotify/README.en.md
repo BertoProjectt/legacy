@@ -148,6 +148,8 @@ rm -rf /Applications/Spotify.app "$HOME/Library/Application Support/Spotify" "$H
 - [TBZify `examples.txt`](https://github.com/jetfir3/TBZify)
 - [Spotify Community: Catalina 10.15.7](https://community.spotify.com/t5/Desktop-Mac/Cant-download-Spotify-on-Mac-OS-10-15-7/td-p/6993828)
 
+**Also for your macOS:** [OBS Studio](../../mac-antiguo/obs/README.en.md) · [Steam](../../mac-antiguo/steam/README.en.md) · [Slack](../../mac-antiguo/slack/README.en.md) · [Blender](../../mac-antiguo/blender/README.en.md) · [Audacity](../../mac-antiguo/audacity/README.en.md) · [VLC and HandBrake](../../mac-antiguo/vlc/README.en.md) · [Dropbox and Google Drive](../../mac-antiguo/dropbox-google-drive/README.en.md).
+
 ## FAQ
 
 **How do I remove Spotify's "Your operating system is out of date" notice?**

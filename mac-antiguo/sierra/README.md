@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia.** La última versión de **Chrome, Firefox, Spotify, VS Code, GitHub Desktop y Claude** que funciona en **macOS 10.12 Sierra** y **OS X 10.11 El Capitan**, los sistemas de muchos Mac de 2008 a 2010, sin actualizar. Sale de las notas oficiales y del código fuente de cada fabricante ([fuentes](#fuentes)); nada de esto está probado en Sierra ni en El Capitan, y se dice.
 
-**Las 28 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1012-sierra).
+**Las 37 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1012-sierra).
 
 | Ficha | |
 |---|---|
@@ -28,6 +28,15 @@
 | **[Microsoft Office](../office)** (Word, Excel, PowerPoint) | **16.30** (la 16.31 pide 10.13) | Sin datos |
 | **[Telegram](../telegram)** | **4.9.9** (oficial, de Telegram) | **2.4.4** (oficial, de Telegram) |
 | **[Zoom](../zoom)** | ❌ Zoom lo dejó en 2024 | ❌ |
+| **[OBS Studio](../obs)** | **24.0.6** | **21.1.1** |
+| **[Steam](../steam)** | ❌ No: el cliente ya no tiene soporte | ❌ No: el cliente ya no tiene soporte |
+| **[Slack](../slack)** | ❌ No: ningún navegador llega al mínimo | ❌ No: ningún navegador llega al mínimo |
+| **[Blender (Intel)](../blender)** | **2.83 LTS** | **2.79b** |
+| **[Audacity](../audacity)** | **3.7.9 (el .dmg de Intel)** | **3.7.9 (el .dmg de Intel)** |
+| **[VLC](../vlc)** | Actual (3.0.x) | Actual (3.0.x) |
+| **[HandBrake](../vlc)** | **1.4.2** | **1.4.2** |
+| **[Dropbox](../dropbox-google-drive)** | ❌ Ya no | ❌ Ya no (desde octubre de 2022) |
+| **[Google Drive para ordenador](../dropbox-google-drive)** | ❌ Ya no (usa la web) | ❌ Ya no (usa la web) |
 | **[Electron](../electron)** (para tus apps) | 19 (desde Electron 20 pide 10.13) | 19 |
 
 **En resumen:** en Sierra, usa **Firefox 115 ESR**, que sigue recibiendo parches de seguridad. En El Capitan el navegador más nuevo es Firefox 78.15 ESR, sin parches desde octubre de 2021: úsalo para navegar a diario y evita el banco o meter contraseñas en él.

@@ -720,6 +720,160 @@ mac-antiguo/telegram/README.en.md:
   a: Because macOS is running it from a temporary read-only copy (App Translocation). Drag Telegram to Applications with Finder and open it from there.
 - q: Do I need to upgrade macOS to use Telegram?
   a: No. From High Sierra on the current version works, and for older systems Telegram keeps the last compatible version.
+mac-antiguo/obs/README.md:
+- q: ¿Cuál es la última versión de OBS para macOS Catalina?
+  a: OBS Studio 29.0.2, según la tabla oficial de versiones de OBS para macOS.
+- q: ¿Qué OBS funciona en Mojave o High Sierra?
+  a: OBS Studio 27.2.4. OBS 28 pasó a Qt 6, que ya no admite macOS 10.13 ni 10.14.
+- q: ¿Qué OBS instalo en macOS Big Sur o Monterey?
+  a: OBS 31.0.4 en Big Sur y 32.1.2 en Monterey. OBS 33 pide macOS 13.
+- q: ¿Por qué OBS no graba el sonido del Mac?
+  a: Porque antes de macOS 13 el sistema no ofrece a OBS la captura del audio del ordenador. Hace falta un dispositivo de audio virtual.
+- q: ¿Tengo que actualizar macOS para usar OBS?
+  a: No. Instala la última versión que OBS indica para tu macOS y no aceptes la actualización.
+mac-antiguo/obs/README.en.md:
+- q: What is the last OBS version for macOS Catalina?
+  a: OBS Studio 29.0.2, per OBS's official macOS version table.
+- q: Which OBS works on Mojave or High Sierra?
+  a: OBS Studio 27.2.4. OBS 28 moved to Qt 6, which no longer supports macOS 10.13 or 10.14.
+- q: Which OBS should I install on macOS Big Sur or Monterey?
+  a: OBS 31.0.4 on Big Sur and 32.1.2 on Monterey. OBS 33 needs macOS 13.
+- q: Why doesn't OBS record my Mac's sound?
+  a: Because before macOS 13 the system doesn't offer OBS the computer's audio. You need a virtual audio device.
+- q: Do I have to upgrade macOS to use OBS?
+  a: No. Install the last version OBS lists for your macOS and decline the update.
+mac-antiguo/steam/README.md:
+- q: ¿Funciona Steam en macOS Catalina?
+  a: No. Valve dejó de dar soporte a macOS 10.15 el 15 de febrero de 2025 y avisó de que el cliente ya no se ejecutaría en ese sistema.
+- q: ¿Funciona Steam en macOS Big Sur?
+  a: No. El soporte terminó el 15 de octubre de 2025. Steam pide ahora macOS 12 Monterey o posterior.
+- q: ¿Hay una versión antigua de Steam para Mac?
+  a: 'Valve no publica instaladores antiguos: el cliente se actualiza solo. No descargues versiones de otras webs, porque ahí escribes la contraseña de tu cuenta.'
+- q: ¿Pierdo mis juegos si Steam no abre?
+  a: No pierdes las compras. Los juegos descargados siguen en la carpeta steamapps/common, y los que no llevan protección de Steam se abren con doble clic.
+- q: ¿Steam funciona en macOS Monterey?
+  a: Sí. macOS 12 es el mínimo que pide el Steam actual.
+mac-antiguo/steam/README.en.md:
+- q: Does Steam work on macOS Catalina?
+  a: No. Valve ended support for macOS 10.15 on February 15, 2025, and said the client would no longer run on that system.
+- q: Does Steam work on macOS Big Sur?
+  a: No. Support ended on October 15, 2025. Steam now needs macOS 12 Monterey or later.
+- q: Is there an old version of Steam for Mac?
+  a: 'Valve doesn''t publish old installers: the client updates itself. Don''t download versions from other sites, because you type your account password into them.'
+- q: Do I lose my games if Steam won't open?
+  a: You don't lose your purchases. Downloaded games stay in the steamapps/common folder, and those without Steam protection open with a double click.
+- q: Does Steam work on macOS Monterey?
+  a: Yes. macOS 12 is the minimum for current Steam.
+mac-antiguo/slack/README.md:
+- q: ¿Funciona Slack en macOS Catalina?
+  a: La app no, pero la web de Slack sí cumple los requisitos con el Firefox actual, que todavía se instala en Catalina. Slack pide Firefox 145 o posterior.
+- q: ¿Funciona la app de Slack en macOS Monterey?
+  a: Ya no. Slack terminó el soporte de macOS 12 el 18 de mayo de 2026. En el navegador sí, con Firefox actual o Chrome 150.
+- q: ¿Puedo instalar una versión antigua de Slack?
+  a: 'No sirve: Slack bloquea las versiones sin soporte y pide actualizar para entrar.'
+- q: ¿Y en Mojave o High Sierra?
+  a: 'No hay forma admitida: Slack pide Firefox 145 o Chrome 143, y en esos sistemas los últimos son Firefox 115 ESR y Chrome 116.'
+- q: ¿Pierdo mis mensajes al usar el navegador?
+  a: No. Los mensajes, canales y archivos están en los servidores de Slack y son los mismos.
+mac-antiguo/slack/README.en.md:
+- q: Does Slack work on macOS Catalina?
+  a: The app doesn't, but Slack on the web meets the requirements in current Firefox, which still installs on Catalina. Slack asks for Firefox 145 or later.
+- q: Does the Slack app work on macOS Monterey?
+  a: Not any more. Slack ended support for macOS 12 on May 18, 2026. It does work in the browser, with current Firefox or Chrome 150.
+- q: Can I install an old version of Slack?
+  a: 'It won''t help: Slack blocks unsupported versions and asks you to update before you can get in.'
+- q: What about Mojave or High Sierra?
+  a: 'There is no supported way: Slack needs Firefox 145 or Chrome 143, and the last ones on those systems are Firefox 115 ESR and Chrome 116.'
+- q: Do I lose my messages if I use the browser?
+  a: No. Messages, channels and files live on Slack's servers and are the same.
+mac-antiguo/blender/README.md:
+- q: ¿Cuál es la última versión de Blender para macOS Catalina?
+  a: Blender 3.6 LTS. Blender 4.1 y posteriores piden macOS 11.2.
+- q: ¿Cuál es el último Blender para un Mac Intel?
+  a: Blender 4.5 LTS. Desde Blender 5.0 solo hay versión para Mac con chip Apple.
+- q: ¿Qué Blender funciona en Mojave o High Sierra?
+  a: Blender 3.4, o la 3.3 LTS si prefieres una versión con más correcciones.
+- q: ¿Por qué Blender 4 no abre en mi Mac de 2015?
+  a: Porque Blender 4.0 dejó de admitir las gráficas Intel antiguas. Usa Blender 3.6 LTS.
+- q: ¿Dónde se descargan versiones antiguas de Blender?
+  a: En download.blender.org/release, el archivo oficial de Blender, que conserva todas las versiones.
+mac-antiguo/blender/README.en.md:
+- q: What is the last Blender version for macOS Catalina?
+  a: Blender 3.6 LTS. Blender 4.1 and later need macOS 11.2.
+- q: What is the last Blender for an Intel Mac?
+  a: Blender 4.5 LTS. From Blender 5.0 on there is only a version for Apple silicon Macs.
+- q: Which Blender works on Mojave or High Sierra?
+  a: Blender 3.4, or 3.3 LTS if you prefer a version with more fixes.
+- q: Why won't Blender 4 open on my 2015 Mac?
+  a: Because Blender 4.0 dropped old Intel graphics. Use Blender 3.6 LTS.
+- q: Where can I download old versions of Blender?
+  a: At download.blender.org/release, Blender's official archive, which keeps every version.
+mac-antiguo/audacity/README.md:
+- q: ¿Cuál es la última versión de Audacity para macOS Catalina?
+  a: Audacity 3.7.9. Audacity 4 pide macOS 13 Ventura o posterior.
+- q: ¿Por qué Audacity no abre en Mojave o High Sierra?
+  a: Lo más probable es que hayas descargado el .dmg universal, que no funciona en macOS 10.14 ni anteriores. Descarga el que es solo para Intel.
+- q: ¿Funciona Audacity 4 en macOS Big Sur o Monterey?
+  a: No. Audacity 4 pide macOS 13. En Big Sur y Monterey la última es la 3.7.9.
+- q: ¿Es seguro usar Audacity 3.7.9?
+  a: Es una versión oficial de septiembre de 2026, descargada de audacityteam.org. Evita las webs que ofrecen Audacity con su propio instalador.
+- q: ¿Tengo que actualizar macOS para usar Audacity?
+  a: No. Audacity 3.7.9 funciona desde OS X 10.11, según su página de descarga.
+mac-antiguo/audacity/README.en.md:
+- q: What is the last Audacity version for macOS Catalina?
+  a: Audacity 3.7.9. Audacity 4 needs macOS 13 Ventura or later.
+- q: Why won't Audacity open on Mojave or High Sierra?
+  a: Most likely you downloaded the universal .dmg, which doesn't run on macOS 10.14 or earlier. Download the Intel-only one.
+- q: Does Audacity 4 work on macOS Big Sur or Monterey?
+  a: No. Audacity 4 needs macOS 13. On Big Sur and Monterey the last one is 3.7.9.
+- q: Is it safe to use Audacity 3.7.9?
+  a: It's an official release from September 2026, downloaded from audacityteam.org. Avoid sites that offer Audacity with their own installer.
+- q: Do I have to upgrade macOS to use Audacity?
+  a: No. Audacity 3.7.9 works from OS X 10.11 on, per its download page.
+mac-antiguo/vlc/README.md:
+- q: ¿Funciona VLC en macOS Catalina?
+  a: Sí. El VLC actual pide Mac OS X 10.7.5 o posterior, así que Catalina instala la descarga normal.
+- q: ¿Qué VLC funciona en High Sierra o Mojave?
+  a: El actual, de la rama 3.0. No hace falta buscar una versión antigua.
+- q: ¿Qué versión de VLC necesito en Snow Leopard?
+  a: VLC 2.2.8, según la página de VideoLAN. En Leopard, la 2.0.10.
+- q: ¿Funciona HandBrake en macOS Catalina, Mojave o High Sierra?
+  a: Sí. El HandBrake actual admite desde macOS 10.13. En Sierra y El Capitan la última es la 1.4.2.
+- q: ¿Por qué los vídeos 4K o HEVC van a saltos en mi Mac?
+  a: Porque tu gráfica no los descodifica y todo el trabajo recae en el procesador. Conviértelos a H.264 1080p con HandBrake.
+mac-antiguo/vlc/README.en.md:
+- q: Does VLC work on macOS Catalina?
+  a: Yes. Current VLC needs Mac OS X 10.7.5 or later, so Catalina installs the normal download.
+- q: Which VLC works on High Sierra or Mojave?
+  a: The current one, from the 3.0 branch. You don't need to look for an old version.
+- q: Which VLC version do I need on Snow Leopard?
+  a: VLC 2.2.8, per VideoLAN's page. On Leopard, 2.0.10.
+- q: Does HandBrake work on macOS Catalina, Mojave or High Sierra?
+  a: Yes. Current HandBrake supports macOS 10.13 and later. On Sierra and El Capitan the last one is 1.4.2.
+- q: Why do 4K or HEVC videos stutter on my Mac?
+  a: Because your graphics chip can't decode them and the processor does all the work. Convert them to H.264 1080p with HandBrake.
+mac-antiguo/dropbox-google-drive/README.md:
+- q: ¿Funciona Dropbox en macOS Catalina?
+  a: Sí, con la app simplificada. Dropbox dejó la app completa en macOS 10.13, 10.14 y 10.15 en octubre de 2025, pero dice que la sincronización sigue.
+- q: ¿Funciona Google Drive para ordenador en macOS Catalina?
+  a: No de forma admitida. La versión 91.0 (mayo de 2024) fue la última para macOS 10.15.7. Usa drive.google.com en el navegador.
+- q: ¿Y Google Drive en Monterey?
+  a: Google pide macOS 13 desde mediados de 2026. En Monterey queda la web.
+- q: ¿Qué nube puedo sincronizar en Mojave o High Sierra?
+  a: Dropbox, con su app simplificada, según su página de requisitos.
+- q: ¿Pierdo mis archivos si la app deja de funcionar?
+  a: No, los que ya se subieron siguen en la nube. Comprueba solo que no quede nada pendiente de subir.
+mac-antiguo/dropbox-google-drive/README.en.md:
+- q: Does Dropbox work on macOS Catalina?
+  a: Yes, with the simplified app. Dropbox ended the full app on macOS 10.13, 10.14 and 10.15 in October 2025, but says syncing continues.
+- q: Does Google Drive for desktop work on macOS Catalina?
+  a: Not in a supported way. Version 91.0 (May 2024) was the last for macOS 10.15.7. Use drive.google.com in the browser.
+- q: What about Google Drive on Monterey?
+  a: Google needs macOS 13 since mid-2026. On Monterey you have the website.
+- q: Which cloud can I sync on Mojave or High Sierra?
+  a: Dropbox, with its simplified app, per its requirements page.
+- q: Do I lose my files if the app stops working?
+  a: No, files already uploaded stay in the cloud. Just check that nothing is still waiting to upload.
 macos-catalina/claude-code/README.md:
 - q: ¿Funciona Claude Code en macOS Catalina?
   a: Sí. La versión oficial pide macOS 13, pero en macOS 10.15.7 Catalina el binario nativo oficial (probado con la 2.1.337, diciembre de 2026) funciona enlazado a tres dylibs puente que actualizar-claude-code.sh compila en tu propio Mac, y responde con Claude Opus 5.5. Sin actualizar macOS y sin tocar SIP.

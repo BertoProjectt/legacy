@@ -394,3 +394,111 @@ apps:
       catalina: {s: ok, es: "Chat oficial en app propia (Electron 32)", en: "Official chat in its own app (Electron 32)"}
       big-sur: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
       monterey: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
+  - id: obs
+    es: OBS Studio
+    en: OBS Studio
+    ref: obs
+    v:
+      el-capitan: {s: doc, t: "21.1.1"}
+      sierra: {s: doc, t: "24.0.6"}
+      high-sierra: {s: doc, t: "27.2.4"}
+      mojave: {s: doc, t: "27.2.4"}
+      catalina: {s: doc, t: "29.0.2"}
+      big-sur: {s: doc, t: "31.0.4"}
+      monterey: {s: doc, t: "32.1.2"}
+  - id: steam
+    es: Steam
+    en: Steam
+    ref: steam
+    v:
+      el-capitan: {s: "no", es: "No: el cliente ya no tiene soporte", en: "No: the client is no longer supported"}
+      sierra: {s: "no", es: "No: el cliente ya no tiene soporte", en: "No: the client is no longer supported"}
+      high-sierra: {s: "no", es: "No: el cliente ya no tiene soporte", en: "No: the client is no longer supported"}
+      mojave: {s: "no", es: "No: el cliente ya no tiene soporte", en: "No: the client is no longer supported"}
+      catalina: {s: "no", es: "No: el cliente ya no tiene soporte", en: "No: the client is no longer supported"}
+      big-sur: {s: "no", es: "No: el cliente ya no tiene soporte", en: "No: the client is no longer supported"}
+      monterey: {s: doc, es: "Actual", en: "Current"}
+  - id: slack
+    es: Slack
+    en: Slack
+    ref: slack
+    v:
+      el-capitan: {s: "no", es: "No: ningún navegador llega al mínimo", en: "No: no browser meets the minimum"}
+      sierra: {s: "no", es: "No: ningún navegador llega al mínimo", en: "No: no browser meets the minimum"}
+      high-sierra: {s: "no", es: "No: ningún navegador llega al mínimo", en: "No: no browser meets the minimum"}
+      mojave: {s: "no", es: "No: ningún navegador llega al mínimo", en: "No: no browser meets the minimum"}
+      catalina: {s: doc, es: "En la web, con Firefox actual", en: "On the web, in current Firefox"}
+      big-sur: {s: doc, es: "En la web, con Firefox actual", en: "On the web, in current Firefox"}
+      monterey: {s: doc, es: "En la web, con Firefox actual", en: "On the web, in current Firefox"}
+  - id: blender
+    es: Blender (Intel)
+    en: Blender (Intel)
+    ref: blender
+    v:
+      el-capitan: {s: doc, t: "2.79b"}
+      sierra: {s: doc, t: "2.83 LTS"}
+      high-sierra: {s: doc, t: "3.4"}
+      mojave: {s: doc, t: "3.4"}
+      catalina: {s: doc, t: "3.6 LTS"}
+      big-sur: {s: doc, t: "4.5 LTS"}
+      monterey: {s: doc, t: "4.5 LTS"}
+  - id: audacity
+    es: Audacity
+    en: Audacity
+    ref: audacity
+    v:
+      el-capitan: {s: doc, es: "3.7.9 (el .dmg de Intel)", en: "3.7.9 (the Intel .dmg)"}
+      sierra: {s: doc, es: "3.7.9 (el .dmg de Intel)", en: "3.7.9 (the Intel .dmg)"}
+      high-sierra: {s: doc, es: "3.7.9 (el .dmg de Intel)", en: "3.7.9 (the Intel .dmg)"}
+      mojave: {s: doc, es: "3.7.9 (el .dmg de Intel)", en: "3.7.9 (the Intel .dmg)"}
+      catalina: {s: doc, t: "3.7.9"}
+      big-sur: {s: doc, t: "3.7.9"}
+      monterey: {s: doc, t: "3.7.9"}
+  - id: vlc
+    es: VLC
+    en: VLC
+    ref: vlc
+    v:
+      el-capitan: {s: doc, es: "Actual (3.0.x)", en: "Current (3.0.x)"}
+      sierra: {s: doc, es: "Actual (3.0.x)", en: "Current (3.0.x)"}
+      high-sierra: {s: doc, es: "Actual (3.0.x)", en: "Current (3.0.x)"}
+      mojave: {s: doc, es: "Actual (3.0.x)", en: "Current (3.0.x)"}
+      catalina: {s: doc, es: "Actual (3.0.x)", en: "Current (3.0.x)"}
+      big-sur: {s: doc, es: "Actual (3.0.x)", en: "Current (3.0.x)"}
+      monterey: {s: doc, es: "Actual (3.0.x)", en: "Current (3.0.x)"}
+  - id: handbrake
+    es: HandBrake
+    en: HandBrake
+    ref: vlc
+    v:
+      el-capitan: {s: doc, t: "1.4.2"}
+      sierra: {s: doc, t: "1.4.2"}
+      high-sierra: {s: doc, es: "Actual (1.12.0)", en: "Current (1.12.0)"}
+      mojave: {s: doc, es: "Actual (1.12.0)", en: "Current (1.12.0)"}
+      catalina: {s: doc, es: "Actual (1.12.0)", en: "Current (1.12.0)"}
+      big-sur: {s: doc, es: "Actual (1.12.0)", en: "Current (1.12.0)"}
+      monterey: {s: doc, es: "Actual (1.12.0)", en: "Current (1.12.0)"}
+  - id: dropbox
+    es: Dropbox
+    en: Dropbox
+    ref: dropbox-google-drive
+    v:
+      el-capitan: {s: "no", es: "Ya no (desde octubre de 2022)", en: "No longer (since October 2022)"}
+      sierra: {s: "no", es: "Ya no", en: "No longer"}
+      high-sierra: {s: doc, es: "App simplificada", en: "Simplified app"}
+      mojave: {s: doc, es: "App simplificada", en: "Simplified app"}
+      catalina: {s: doc, es: "App simplificada", en: "Simplified app"}
+      big-sur: {s: doc, es: "App completa", en: "Full app"}
+      monterey: {s: doc, es: "App completa", en: "Full app"}
+  - id: google-drive
+    es: Google Drive para ordenador
+    en: Google Drive for desktop
+    ref: dropbox-google-drive
+    v:
+      el-capitan: {s: "no", es: "Ya no (usa la web)", en: "No longer (use the website)"}
+      sierra: {s: "no", es: "Ya no (usa la web)", en: "No longer (use the website)"}
+      high-sierra: {s: "no", es: "Ya no (usa la web)", en: "No longer (use the website)"}
+      mojave: {s: "no", es: "Ya no (usa la web)", en: "No longer (use the website)"}
+      catalina: {s: "no", es: "Ya no (usa la web)", en: "No longer (use the website)"}
+      big-sur: {s: "no", es: "Ya no (usa la web)", en: "No longer (use the website)"}
+      monterey: {s: "no", es: "Ya no (usa la web)", en: "No longer (use the website)"}

@@ -44,6 +44,13 @@ uname -m                  # x86_64 = Intel, arm64 = Apple Silicon
 | **[Discord](discord)** (el actual pide macOS 13) | 0.0.297 | 0.0.336 oficial · ✅ 0.0.421 adaptado ([guía](../macos-catalina/discord-actual)) | 0.0.402 | 0.0.419 |
 | **[Zoom](zoom)** | 6.7.6 (ya no entra en reuniones) | Actual (7.2.5) ✅ | Actual | Actual |
 | **[Telegram](telegram)** | Actual | Actual (7.5.3) ✅ | Actual | Actual |
+| **[OBS Studio](obs)** (el actual pide macOS 13) | 27.2.4 | 29.0.2 | 31.0.4 | 32.1.2 |
+| **[Steam](steam)** | ❌ | ❌ Desde febrero de 2025 | ❌ Desde octubre de 2025 | Actual |
+| **[Slack](slack)** (la app pide macOS 14) | ❌ | En Firefox | En Firefox | En Firefox o Chrome |
+| **[Blender](blender)** (Intel) | 3.4 | 3.6 LTS | 4.5 LTS | 4.5 LTS |
+| **[Audacity](audacity)** | 3.7.9 (`.dmg` de Intel) | 3.7.9 | 3.7.9 | 3.7.9 |
+| **[VLC y HandBrake](vlc)** | Actuales | Actuales | Actuales | Actuales |
+| **[Dropbox y Google Drive](dropbox-google-drive)** | Dropbox simplificado · Drive en la web | Dropbox simplificado · Drive en la web | Dropbox · Drive en la web | Dropbox · Drive en la web |
 | **[Python y Homebrew](python-homebrew)** | Homebrew ❌ · Python con `uv` | Homebrew ❌ · ✅ `uv` + Python 3.12 y MacPorts | Homebrew nivel 3 · `uv` | Homebrew nivel 3 · `uv` |
 
 **¿Tu sistema no es Catalina?** Usa [el prompt para que Claude Code adapte las guías a tu sistema](adaptar).
@@ -52,7 +59,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple Silicon
 
 Por sistema: [Sierra y El Capitan](sierra) · [High Sierra](high-sierra) · [Mojave](mojave) · [Big Sur](big-sur) · [Monterey](monterey) · [Catalina](../macos-catalina).
 
-Detalle y fuentes: [ChatGPT, Gemini y Claude](ia) · [Claude: web, app y Code, qué elegir](claude) · [navegadores (Chrome y Firefox)](navegadores) · [VS Code](vscode) · [Claude Code](claude-code) · [Claude Desktop](claude-desktop) · [Python y Homebrew](python-homebrew) · [Spotify](spotify) · [GitHub Desktop y gh](github) · [Node.js](node) · [Codex CLI](codex) · [ffmpeg sin Homebrew](ffmpeg) · [DisplayLink](displaylink) · [Electron](electron) · [Xcode](xcode) · [LibreOffice](libreoffice) · [Microsoft Office](office) · [Discord](discord) · [Zoom](zoom) · [Telegram](telegram).
+Detalle y fuentes: [ChatGPT, Gemini y Claude](ia) · [Claude: web, app y Code, qué elegir](claude) · [navegadores (Chrome y Firefox)](navegadores) · [VS Code](vscode) · [Claude Code](claude-code) · [Claude Desktop](claude-desktop) · [Python y Homebrew](python-homebrew) · [Spotify](spotify) · [GitHub Desktop y gh](github) · [Node.js](node) · [Codex CLI](codex) · [ffmpeg sin Homebrew](ffmpeg) · [DisplayLink](displaylink) · [Electron](electron) · [Xcode](xcode) · [LibreOffice](libreoffice) · [Microsoft Office](office) · [Discord](discord) · [Zoom](zoom) · [Telegram](telegram) · [OBS Studio](obs) · [Steam](steam) · [Slack](slack) · [Blender](blender) · [Audacity](audacity) · [VLC y HandBrake](vlc) · [Dropbox y Google Drive](dropbox-google-drive).
 
 > Si tu Mac **puede** actualizar a una versión mayor de macOS, esta web no te va a decir que lo hagas: la idea es seguir con el sistema que tienes. Pero sí te dirá cuándo una app ya no tiene arreglo razonable en él.
 
