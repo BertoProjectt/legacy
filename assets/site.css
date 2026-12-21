@@ -387,3 +387,11 @@ code, pre, kbd { font-family: var(--mono); }
 .ask .btn:hover .btn__ico svg { transform: translateX(3px); }
 .sec--star .ask { margin-top: 16px; }
 @media (max-width: 720px) { .ask { grid-template-columns: 1fr; padding: 22px 24px; } .ask__mark { display: none; } .ask .btn { justify-self: start; } }
+
+/* Aviso de idioma (assets/idioma.js): la otra versión de la guía, si el navegador habla otro idioma */
+.idioma-aviso { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 14px; margin: 0 0 22px; padding: 12px 14px 12px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); font-size: 16px; }
+.idioma-aviso span { flex: 1 1 auto; color: var(--ink); }
+.idioma-aviso__go { background: var(--accent); color: var(--accent-ink); font-weight: 600; text-decoration: none; padding: 9px 16px; border-radius: 999px; }
+.idioma-aviso__go:hover { filter: brightness(1.08); }
+.idioma-aviso__x { border: 0; background: none; color: var(--muted); font-size: 22px; line-height: 1; padding: 6px 8px; cursor: pointer; border-radius: 8px; }
+.idioma-aviso__x:hover { background: var(--bg); color: var(--ink); }

@@ -40,7 +40,7 @@
   // Zona de la página donde está el botón o enlace (más fina que place() para los clics internos).
   function zone(el) {
     if (el.dataset && el.dataset.cta) return place(el);
-    var z = [['#aviso', 'aviso'], ['.more', 'mas-guias'], ['.finder', 'buscador'], ['.faq', 'faq'], ['.lang', 'idioma'],
+    var z = [['.idioma-aviso', 'aviso-idioma'], ['#aviso', 'aviso'], ['.more', 'mas-guias'], ['.finder', 'buscador'], ['.faq', 'faq'], ['.lang', 'idioma'],
              ['pre', 'copiar'], ['.kofi', 'donar-ventana'], ['header, .bar, nav', 'menu'], ['.hero', 'portada'],
              ['footer', 'pie'], ['table', 'tabla'], ['.doc, main', 'guia']];
     for (var i = 0; i < z.length; i++) if (el.closest(z[i][0])) return z[i][1];
