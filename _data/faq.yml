@@ -644,7 +644,7 @@ mac-antiguo/office/README.en.md:
   a: 'LibreOffice opens and saves Word, Excel and PowerPoint documents, and also has a version for each macOS: see the last LibreOffice for your Mac (25.8.7, tested on Catalina).'
 mac-antiguo/discord/README.md:
 - q: ¿Discord funciona en macOS Catalina?
-  a: 'Sí, con Discord 0.0.336, la última versión hecha para macOS 10.15. La actual (0.0.427) pide macOS 13 y no abre. Probamos la 0.0.336 en un MacBook Pro de 2013 con Catalina. Si quieres el Discord actual (0.0.421), se puede adaptar en Catalina con dylibs puente: Discord actual en Catalina, también probado.'
+  a: 'Sí, con Discord 0.0.336, la última versión hecha para macOS 10.15. La actual (0.0.427) pide macOS 13 y no abre. Probamos la 0.0.336 en un MacBook Pro de 2013 con Catalina. Si quieres un Discord reciente (0.0.421), se puede adaptar en Catalina con dylibs puente: Discord actual en Catalina, también probado.'
 - q: ¿Cuál es el último Discord para Mojave o High Sierra?
   a: Discord 0.0.297 (marzo de 2024), en dl.discordapp.net/apps/osx/0.0.297/Discord.dmg. Desde la 0.0.298 pide macOS 10.15.
 - q: ¿Y para Big Sur o Monterey?
@@ -655,7 +655,7 @@ mac-antiguo/discord/README.md:
   a: Porque discord.com solo ofrece la versión actual, que pide macOS 13. Descarga la versión de tu macOS de la tabla.
 mac-antiguo/discord/README.en.md:
 - q: Does Discord work on macOS Catalina?
-  a: 'Yes, with Discord 0.0.336, the last version built for macOS 10.15. The current one (0.0.427) needs macOS 13 and won''t open. We tested 0.0.336 on a 2013 MacBook Pro with Catalina. If you want the current Discord (0.0.421), it can be adapted on Catalina with bridge dylibs: current Discord on Catalina, also tested.'
+  a: 'Yes, with Discord 0.0.336, the last version built for macOS 10.15. The current one (0.0.427) needs macOS 13 and won''t open. We tested 0.0.336 on a 2013 MacBook Pro with Catalina. If you want a recent Discord (0.0.421), it can be adapted on Catalina with bridge dylibs: current Discord on Catalina, also tested.'
 - q: What is the last Discord for Mojave or High Sierra?
   a: Discord 0.0.297 (March 2024), from dl.discordapp.net/apps/osx/0.0.297/Discord.dmg. From 0.0.298 on, it needs macOS 10.15.
 - q: And for Big Sur or Monterey?
