@@ -25,12 +25,12 @@ uname -m                  # x86_64 = Intel, arm64 = Apple silicon
 | App | 10.13 High Sierra / 10.14 Mojave | 10.15 Catalina | 11 Big Sur | 12 Monterey |
 |---|---|---|---|---|
 | **[Claude](claude/README.en.md)** (web) | ✅ Firefox 115 ESR | ✅ Current Firefox | ✅ | ✅ |
-| **[ChatGPT and Gemini](ia/README.en.md)** (apps: macOS 14 and 15) | ❔ Web in Firefox 115 ESR | ✅ Web in current Firefox · app ❌ | Web · app ❌ | Web · app ❌ |
+| **[ChatGPT and Gemini](ia/README.en.md)** (apps: macOS 14 and 15) | ❔ Web in Firefox 115 ESR | ✅ Web in current Firefox · ✅ ChatGPT app 26.12 adapted ([guide](../macos-catalina/chatgpt-actual/README.en.md)) | Web · app ❌ | Web · app ❌ |
 | **Claude Code** (official needs macOS 13) | ❔ Untested ([see](claude-code/README.en.md)) | ✅ Current native build with bridge dylibs ([guide](../macos-catalina/claude-code/README.en.md)) | ❔ Untested, the same method should apply ([see](claude-code/README.en.md)) | ❔ Untested ([see](claude-code/README.en.md)) |
-| **Claude Desktop** (official needs macOS 13) | ❌ Electron 32 won't start: it would need Electron 26 | ✅ Ported to Electron 32.3.3 ([guide](../macos-catalina/claude-desktop/README.en.md)) | ❔ Untested ([see](claude-desktop/README.en.md)) | ❔ Untested ([see](claude-desktop/README.en.md)) |
-| **Google Chrome** | 116.0.5845.187 | 128 (tested: 128.0.6613.138) | 138 | 150 |
+| **Claude Desktop** (official needs macOS 13) | ❌ Electron 32 won't start: it would need Electron 26 | ✅ Ported to Electron 32.3.3 ([guide](../macos-catalina/claude-desktop/README.en.md)) · current 19.39 adapted ([guide](../macos-catalina/claude-desktop-actual/README.en.md)) | ❔ Untested ([see](claude-desktop/README.en.md)) | ❔ Untested ([see](claude-desktop/README.en.md)) |
+| **Google Chrome** | 116.0.5845.187 | 128 official · ✅ 159 adapted ([guide](../macos-catalina/chrome-actual/README.en.md)) | 138 | 150 |
 | **Firefox** | 115 ESR (patches until March 2027) | Current (162, needs 10.15) ✅ | Current | Current |
-| **VS Code** | 1.85 | 1.97.2 Intel / 1.94.2 universal ✅ ([guide](../macos-catalina/vscode/README.en.md)) | 1.106 | Current (needs macOS 12) |
+| **VS Code** | 1.85 | 1.97.2 Intel / 1.94.2 universal ✅ ([guide](../macos-catalina/vscode/README.en.md)) · ✅ 1.151 adapted ([guide](../macos-catalina/vscode-actual/README.en.md)) | 1.106 | Current (needs macOS 12) |
 | **[Spotify](spotify/README.en.md)** | 1.2.20.1218 | 1.2.37.701 ✅ ([guide](../macos-catalina/spotify/README.en.md)) | 1.2.66.447 | 1.2.98.301 |
 | **[Codex CLI](codex/README.en.md)** (OpenAI) | ❔ With Node 16, untested | ✅ As is ([guide](../macos-catalina/codex/README.en.md)) | ❔ Should work | ❔ Should work |
 | **[GitHub Desktop](github/README.en.md)** | 3.3.13 | 3.4.16 ✅ ([guide](../macos-catalina/github/README.en.md)) | 3.5.2 | 3.6.7 |
@@ -41,7 +41,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple silicon
 | **[Xcode](xcode/README.en.md)** (and Command Line Tools) | 10.1 on High Sierra · 11.3.1 on Mojave | 12.4 ✅ (Command Line Tools tested) | 13.2.1 | 14.2 |
 | **[LibreOffice](libreoffice/README.en.md)** | 7.4.7 on High Sierra · 7.5.9 on Mojave | 25.8.7 ✅ | Current (26.8) | Current (26.8) |
 | **[Microsoft Office](office/README.en.md)** (Word, Excel, PowerPoint) | 16.43 on High Sierra · 16.54 on Mojave | 16.66 (installer checked) | 16.77 | 16.88 |
-| **[Discord](discord/README.en.md)** (current needs macOS 13) | 0.0.297 | 0.0.336 ✅ | 0.0.402 | 0.0.419 |
+| **[Discord](discord/README.en.md)** (current needs macOS 13) | 0.0.297 | 0.0.336 official · ✅ 0.0.421 adapted ([guide](../macos-catalina/discord-actual/README.en.md)) | 0.0.402 | 0.0.419 |
 | **[Zoom](zoom/README.en.md)** | 6.7.6 (can no longer join meetings) | Current (7.2.5) ✅ | Current | Current |
 | **[Telegram](telegram/README.en.md)** | Current | Current (7.5.3) ✅ | Current | Current |
 | **[Python and Homebrew](python-homebrew/README.en.md)** | Homebrew ❌ · Python via `uv` | Homebrew ❌ · ✅ `uv` + Python 3.12 and MacPorts | Homebrew tier 3 · `uv` | Homebrew tier 3 · `uv` |

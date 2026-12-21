@@ -25,12 +25,12 @@ uname -m                  # x86_64 = Intel, arm64 = Apple Silicon
 | App | 10.13 High Sierra / 10.14 Mojave | 10.15 Catalina | 11 Big Sur | 12 Monterey |
 |---|---|---|---|---|
 | **[Claude](claude)** (web) | ✅ Firefox 115 ESR | ✅ Firefox actual | ✅ | ✅ |
-| **[ChatGPT y Gemini](ia)** (apps: macOS 14 y 15) | ❔ Web en Firefox 115 ESR | ✅ Web en Firefox actual · app ❌ | Web · app ❌ | Web · app ❌ |
+| **[ChatGPT y Gemini](ia)** (apps: macOS 14 y 15) | ❔ Web en Firefox 115 ESR | ✅ Web en Firefox actual · ✅ app de ChatGPT 26.12 adaptada ([guía](../macos-catalina/chatgpt-actual)) | Web · app ❌ | Web · app ❌ |
 | **Claude Code** (oficial pide macOS 13) | ❔ Sin probar ([ver](claude-code)) | ✅ Nativo actual con dylibs puente ([guía](../macos-catalina/claude-code)) | ❔ Sin probar, el mismo método debería servir ([ver](claude-code)) | ❔ Sin probar ([ver](claude-code)) |
-| **Claude Desktop** (oficial pide macOS 13) | ❌ Electron 32 no arranca: necesitaría Electron 26 | ✅ Port a Electron 32.3.3 ([guía](../macos-catalina/claude-desktop)) | ❔ Sin probar ([ver](claude-desktop)) | ❔ Sin probar ([ver](claude-desktop)) |
-| **Google Chrome** | 116.0.5845.187 | 128 (probado: 128.0.6613.138) | 138 | 150 |
+| **Claude Desktop** (oficial pide macOS 13) | ❌ Electron 32 no arranca: necesitaría Electron 26 | ✅ Port a Electron 32.3.3 ([guía](../macos-catalina/claude-desktop)) · la actual 19.39 adaptada ([guía](../macos-catalina/claude-desktop-actual)) | ❔ Sin probar ([ver](claude-desktop)) | ❔ Sin probar ([ver](claude-desktop)) |
+| **Google Chrome** | 116.0.5845.187 | 128 oficial · ✅ 159 adaptado ([guía](../macos-catalina/chrome-actual)) | 138 | 150 |
 | **Firefox** | 115 ESR (parches hasta marzo de 2027) | Actual (162, pide 10.15) ✅ | Actual | Actual |
-| **VS Code** | 1.85 | 1.97.2 Intel / 1.94.2 universal ✅ ([guía](../macos-catalina/vscode)) | 1.106 | Actual (pide macOS 12) |
+| **VS Code** | 1.85 | 1.97.2 Intel / 1.94.2 universal ✅ ([guía](../macos-catalina/vscode)) · ✅ 1.151 adaptado ([guía](../macos-catalina/vscode-actual)) | 1.106 | Actual (pide macOS 12) |
 | **[Spotify](spotify)** | 1.2.20.1218 | 1.2.37.701 ✅ ([guía](../macos-catalina/spotify)) | 1.2.66.447 | 1.2.98.301 |
 | **[Codex CLI](codex)** (OpenAI) | ❔ Con Node 16, sin probar | ✅ Tal cual ([guía](../macos-catalina/codex)) | ❔ Debería funcionar | ❔ Debería funcionar |
 | **[GitHub Desktop](github)** | 3.3.13 | 3.4.16 ✅ ([guía](../macos-catalina/github)) | 3.5.2 | 3.6.7 |
@@ -41,7 +41,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple Silicon
 | **[Xcode](xcode)** (y Command Line Tools) | 10.1 en High Sierra · 11.3.1 en Mojave | 12.4 ✅ (Command Line Tools probadas) | 13.2.1 | 14.2 |
 | **[LibreOffice](libreoffice)** | 7.4.7 en High Sierra · 7.5.9 en Mojave | 25.8.7 ✅ | Actual (26.8) | Actual (26.8) |
 | **[Microsoft Office](office)** (Word, Excel, PowerPoint) | 16.43 en High Sierra · 16.54 en Mojave | 16.66 (instalador comprobado) | 16.77 | 16.88 |
-| **[Discord](discord)** (el actual pide macOS 13) | 0.0.297 | 0.0.336 ✅ | 0.0.402 | 0.0.419 |
+| **[Discord](discord)** (el actual pide macOS 13) | 0.0.297 | 0.0.336 oficial · ✅ 0.0.421 adaptado ([guía](../macos-catalina/discord-actual)) | 0.0.402 | 0.0.419 |
 | **[Zoom](zoom)** | 6.7.6 (ya no entra en reuniones) | Actual (7.2.5) ✅ | Actual | Actual |
 | **[Telegram](telegram)** | Actual | Actual (7.5.3) ✅ | Actual | Actual |
 | **[Python y Homebrew](python-homebrew)** | Homebrew ❌ · Python con `uv` | Homebrew ❌ · ✅ `uv` + Python 3.12 y MacPorts | Homebrew nivel 3 · `uv` | Homebrew nivel 3 · `uv` |
