@@ -503,14 +503,14 @@ defaults:
       title: "Discord on Catalina, Mojave or Big Sur: the version that still opens"
       lang: en
       locale: en_US
-      description: "Discord now needs macOS 13. The last official Discord for each old Mac: 0.0.297 Mojave and High Sierra, 0.0.336 Catalina (tested), 0.0.402 Big Sur, 0.0.419 Monterey."
+      description: "Discord now needs macOS 13. The last official Discord for each old Mac: 0.0.297 Mojave and High Sierra, 0.0.336 Catalina (or current 0.0.421 adapted, tested), 0.0.402 Big Sur, 0.0.419 Monterey."
   - scope:
       path: "mac-antiguo/discord/README.md"
     values:
       title: "Discord en Catalina, Mojave o Big Sur: la versión que todavía abre"
       lang: es
       locale: es_ES
-      description: "Discord ya pide macOS 13. El último Discord oficial para cada Mac antiguo: 0.0.297 Mojave y High Sierra, 0.0.336 Catalina (probado), 0.0.402 Big Sur, 0.0.419 Monterey."
+      description: "Discord ya pide macOS 13. El último Discord oficial para cada Mac antiguo: 0.0.297 Mojave y High Sierra, 0.0.336 Catalina (o el 0.0.421 actual adaptado, probado), 0.0.402 Big Sur, 0.0.419 Monterey."
   - scope:
       path: "mac-antiguo/zoom/README.en.md"
     values:
@@ -755,14 +755,14 @@ defaults:
       title: "Last VS Code for Catalina (1.97.2), Mojave (1.85), Big Sur (1.106)"
       lang: en
       locale: en_US
-      description: "Last VS Code for High Sierra and Mojave (1.85), Catalina (1.97.2 Intel) and Big Sur (1.106): official download, blocking updates and the Claude Code extension."
+      description: "Last VS Code for High Sierra and Mojave (1.85), Catalina (1.97.2, or current 1.151 adapted) and Big Sur (1.106): official download, blocking updates, Claude Code extension."
   - scope:
       path: "mac-antiguo/vscode/README.md"
     values:
       title: "Última VS Code para Catalina (1.97.2), Mojave (1.85), Big Sur (1.106)"
       lang: es
       locale: es_ES
-      description: "Última VS Code para High Sierra y Mojave (1.85), Catalina (1.97.2 Intel) y Big Sur (1.106): descarga oficial, sin actualizaciones y con Claude Code."
+      description: "Última VS Code para High Sierra y Mojave (1.85), Catalina (1.97.2, o la 1.151 actual adaptada) y Big Sur (1.106): descarga oficial, sin actualizaciones y con Claude Code."
   - scope:
       path: "mac-antiguo/adaptar/README.en.md"
     values:
