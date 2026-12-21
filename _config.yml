@@ -363,14 +363,14 @@ defaults:
       title: "Chrome for Catalina and Mojave in 2026: what still works and what to do"
       lang: en
       locale: en_US
-      description: "Chrome stops at 128 on Catalina, 116 on Mojave and High Sierra, 138 on Big Sur and 150 on Monterey. How to check yours, why to skip unofficial downloads and which browser still gets patches."
+      description: "Chrome stops at 128 on Catalina (current Chrome 159 can be adapted, tested), 116 on Mojave and High Sierra, 138 on Big Sur and 150 on Monterey. Which browser still gets patches."
   - scope:
       path: "mac-antiguo/navegadores/README.md"
     values:
       title: "Chrome para Catalina y Mojave en 2026: qué funciona y qué hacer"
       lang: es
       locale: es_ES
-      description: "Chrome se queda en la 128 en Catalina, la 116 en Mojave y High Sierra, la 138 en Big Sur y la 150 en Monterey. Cómo ver la tuya, por qué no bajarlo de webs no oficiales y qué navegador sigue con parches."
+      description: "Chrome se queda en la 128 en Catalina (el Chrome 159 actual se puede adaptar, probado), la 116 en Mojave y High Sierra, la 138 en Big Sur y la 150 en Monterey. Qué navegador sigue con parches."
   - scope:
       path: "mac-antiguo/ia/README.en.md"
     values:
