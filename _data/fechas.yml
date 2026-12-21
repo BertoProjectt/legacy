@@ -33,11 +33,14 @@ _includes/footer.html:
 _includes/mas-guias.html:
   cambiada: '2026-12-21'
   creada: '2026-12-16'
+_includes/mas-windows.html:
+  cambiada: '2026-12-21'
+  creada: '2026-12-21'
 _includes/pregunta.html:
   cambiada: '2026-12-17'
   creada: '2026-12-16'
 _includes/star.html:
-  cambiada: '2026-12-17'
+  cambiada: '2026-12-21'
   creada: '2026-12-16'
 _layouts/guide.html:
   cambiada: '2026-12-21'
@@ -406,10 +409,10 @@ macos-catalina/vscode-actual/README.md:
   cambiada: '2026-12-19'
   creada: '2026-12-17'
 macos-catalina/vscode/README.en.md:
-  cambiada: '2026-12-17'
+  cambiada: '2026-12-21'
   creada: '2026-12-16'
 macos-catalina/vscode/README.md:
-  cambiada: '2026-12-17'
+  cambiada: '2026-12-21'
   creada: '2026-12-16'
 macos-catalina/whatsapp/README.en.md:
   cambiada: '2026-12-19'
@@ -426,3 +429,27 @@ pruebas/donar-con-widget/README.md:
 pruebas/donar-sin-widget/README.md:
   cambiada: '2026-12-17'
   creada: '2026-12-16'
+windows-antiguo/README.en.md:
+  cambiada: '2026-12-21'
+  creada: '2026-12-21'
+windows-antiguo/README.md:
+  cambiada: '2026-12-21'
+  creada: '2026-12-21'
+windows-antiguo/claude/README.en.md:
+  cambiada: '2026-12-21'
+  creada: '2026-12-21'
+windows-antiguo/claude/README.md:
+  cambiada: '2026-12-21'
+  creada: '2026-12-21'
+windows-antiguo/navegadores/README.en.md:
+  cambiada: '2026-12-21'
+  creada: '2026-12-21'
+windows-antiguo/navegadores/README.md:
+  cambiada: '2026-12-21'
+  creada: '2026-12-21'
+windows-antiguo/programar/README.en.md:
+  cambiada: '2026-12-21'
+  creada: '2026-12-21'
+windows-antiguo/programar/README.md:
+  cambiada: '2026-12-21'
+  creada: '2026-12-21'
