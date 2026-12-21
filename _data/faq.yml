@@ -138,7 +138,7 @@ mac-antiguo/navegadores/README.en.md:
   a: Yes. Chrome keeps opening on the last version for your system (128 on Catalina, 138 on Big Sur, 150 on Monterey, 116 on High Sierra and Mojave), but it no longer gets security fixes. For daily browsing on an old Mac, Firefox is the safer choice.
 mac-antiguo/vscode/README.md:
 - q: ¿Cuál es la última VS Code para macOS Catalina?
-  a: La 1.97.2 Intel (darwin) o la 1.94.2 universal. Ambas declaran LSMinimumSystemVersion 10.15.
+  a: 'La 1.97.2 Intel (darwin) o la 1.94.2 universal. Ambas declaran LSMinimumSystemVersion 10.15. Si quieres la actual, la 1.151 se puede adaptar en Catalina con dylibs puente: VS Code actual en Catalina, probada con la extensión Claude Code 2.x.'
 - q: ¿Cuál es la última VS Code para Mojave o High Sierra?
   a: La 1.85. Desde la 1.86 pide macOS 10.15.
 - q: ¿Cuál es la última VS Code para Big Sur?
@@ -147,7 +147,7 @@ mac-antiguo/vscode/README.md:
   a: En Catalina, la 1.0.31 sí. Ver la guía.
 mac-antiguo/vscode/README.en.md:
 - q: What is the last VS Code for macOS Catalina?
-  a: 1.97.2 Intel (darwin) or 1.94.2 universal. Both declare LSMinimumSystemVersion 10.15.
+  a: '1.97.2 Intel (darwin) or 1.94.2 universal. Both declare LSMinimumSystemVersion 10.15. If you want the current one, VS Code 1.151 can be adapted on Catalina with bridge dylibs: current VS Code on Catalina, tested with the Claude Code 2.x extension.'
 - q: What is the last VS Code for Mojave or High Sierra?
   a: 1.85. From 1.86 on it needs macOS 10.15.
 - q: What is the last VS Code for Big Sur?
@@ -644,7 +644,7 @@ mac-antiguo/office/README.en.md:
   a: 'LibreOffice opens and saves Word, Excel and PowerPoint documents, and also has a version for each macOS: see the last LibreOffice for your Mac (25.8.7, tested on Catalina).'
 mac-antiguo/discord/README.md:
 - q: ¿Discord funciona en macOS Catalina?
-  a: Sí, con Discord 0.0.336, la última versión hecha para macOS 10.15. La actual (0.0.427) pide macOS 13 y no abre. Probamos la 0.0.336 en un MacBook Pro de 2013 con Catalina.
+  a: 'Sí, con Discord 0.0.336, la última versión hecha para macOS 10.15. La actual (0.0.427) pide macOS 13 y no abre. Probamos la 0.0.336 en un MacBook Pro de 2013 con Catalina. Si quieres el Discord actual (0.0.421), se puede adaptar en Catalina con dylibs puente: Discord actual en Catalina, también probado.'
 - q: ¿Cuál es el último Discord para Mojave o High Sierra?
   a: Discord 0.0.297 (marzo de 2024), en dl.discordapp.net/apps/osx/0.0.297/Discord.dmg. Desde la 0.0.298 pide macOS 10.15.
 - q: ¿Y para Big Sur o Monterey?
@@ -655,7 +655,7 @@ mac-antiguo/discord/README.md:
   a: Porque discord.com solo ofrece la versión actual, que pide macOS 13. Descarga la versión de tu macOS de la tabla.
 mac-antiguo/discord/README.en.md:
 - q: Does Discord work on macOS Catalina?
-  a: Yes, with Discord 0.0.336, the last version built for macOS 10.15. The current one (0.0.427) needs macOS 13 and won't open. We tested 0.0.336 on a 2013 MacBook Pro with Catalina.
+  a: 'Yes, with Discord 0.0.336, the last version built for macOS 10.15. The current one (0.0.427) needs macOS 13 and won''t open. We tested 0.0.336 on a 2013 MacBook Pro with Catalina. If you want the current Discord (0.0.421), it can be adapted on Catalina with bridge dylibs: current Discord on Catalina, also tested.'
 - q: What is the last Discord for Mojave or High Sierra?
   a: Discord 0.0.297 (March 2024), from dl.discordapp.net/apps/osx/0.0.297/Discord.dmg. From 0.0.298 on, it needs macOS 10.15.
 - q: And for Big Sur or Monterey?

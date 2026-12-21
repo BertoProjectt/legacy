@@ -58,7 +58,7 @@ Discord ha ido dejando los macOS antiguos por etapas: **10.13 y 10.14** en marzo
 ## Preguntas frecuentes
 
 **¿Discord funciona en macOS Catalina?**
-Sí, con Discord 0.0.336, la última versión hecha para macOS 10.15. La actual (0.0.427) pide macOS 13 y no abre. Probamos la 0.0.336 en un MacBook Pro de 2013 con Catalina.
+Sí, con Discord 0.0.336, la última versión hecha para macOS 10.15. La actual (0.0.427) pide macOS 13 y no abre. Probamos la 0.0.336 en un MacBook Pro de 2013 con Catalina. Si quieres el Discord actual (0.0.421), se puede adaptar en Catalina con dylibs puente: [Discord actual en Catalina](../../macos-catalina/discord-actual), también probado.
 
 **¿Cuál es el último Discord para Mojave o High Sierra?**
 Discord 0.0.297 (marzo de 2024), en dl.discordapp.net/apps/osx/0.0.297/Discord.dmg. Desde la 0.0.298 pide macOS 10.15.

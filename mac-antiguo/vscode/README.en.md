@@ -71,7 +71,7 @@ The `anthropic.claude-code` 2.x extension ships the native Claude Code binary bu
 ## FAQ
 
 **What is the last VS Code for macOS Catalina?**
-1.97.2 Intel (`darwin`) or 1.94.2 universal. Both declare `LSMinimumSystemVersion` 10.15.
+1.97.2 Intel (`darwin`) or 1.94.2 universal. Both declare `LSMinimumSystemVersion` 10.15. If you want the current one, VS Code 1.151 can be adapted on Catalina with bridge dylibs: [current VS Code on Catalina](../../macos-catalina/vscode-actual/README.en.md), tested with the Claude Code 2.x extension.
 
 **What is the last VS Code for Mojave or High Sierra?**
 1.85. From 1.86 on it needs macOS 10.15.
