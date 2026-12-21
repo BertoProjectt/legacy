@@ -48,7 +48,7 @@ Check that `claude --version` works and that auto-updates stay off.
 claude --model opus
 ```
 
-`opus` is the newest Opus your version knows: Opus 5.6 from Claude Code 2.1.354 (out December 21, not tested on Catalina yet) and Opus 5.5 before that (tested with 2.1.337).
+`opus` is the newest Opus your version knows: Opus 5.6 from Claude Code 2.1.354 (out December 21, not tested on Catalina yet) and Opus 5.5 before that (tested with 2.1.337). `sonnet` works the same way: Sonnet 5.6 from 2.1.354.
 
 If anything fails, plan B in the [Claude Code guide](macos-catalina/claude-code/README.en.md) is to change 2.1.112's version number to 2.1.280.
 
@@ -67,7 +67,7 @@ find the latest version that works, check its signature, block updates and docum
 
 | I want… | On macOS 10.15 Catalina | Guide |
 |---|---|---|
-| **Claude Code** with **Opus 5.5** | Install 2.1.112 and let it update itself to the current native build with bridge dylibs ([`actualizar-claude-code.sh`](macos-catalina/claude-code/actualizar-claude-code.sh)); plan B: 2.1.112 patched to report 2.1.280 | [claude-code](macos-catalina/claude-code/README.en.md) |
+| **Claude Code** with **Opus 5.5** (Opus 5.6 and Sonnet 5.6 untested) | Install 2.1.112 and let it update itself to the current native build with bridge dylibs ([`actualizar-claude-code.sh`](macos-catalina/claude-code/actualizar-claude-code.sh)); plan B: 2.1.112 patched to report 2.1.280 | [claude-code](macos-catalina/claude-code/README.en.md) |
 | The official **Claude Desktop** app (18.57950.1) | Rebuilt on **Electron 32.3.3** with shims and bridge dylibs | [claude-desktop](macos-catalina/claude-desktop/README.en.md) |
 | **VS Code** + Claude Code extension | VS Code **1.94.2** / 1.97.2 (Intel) + extension **1.0.31** | [vscode](macos-catalina/vscode/README.en.md) |
 | **The latest VS Code** (needs macOS 12) | Official VS Code **1.151** adapted on your Mac with bridge dylibs, with the Claude Code **2.x** extension | [vscode-actual](macos-catalina/vscode-actual/README.en.md) |

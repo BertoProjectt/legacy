@@ -17,7 +17,7 @@
 | 13 Ventura o superior | ✅ | ✅ Oficial | ✅ Oficial |
 | 12 Monterey | ✅ Firefox actual | ❔ [Port de Catalina](../claude-desktop), sin probar | ❔ [Mismo método que Catalina](../claude-code), sin probar |
 | 11 Big Sur | ✅ Firefox actual | ❔ Port de Catalina, sin probar | ❔ Mismo método, sin probar |
-| **10.15 Catalina** | ✅ Firefox actual | ✅ [Port a Electron 32](../../macos-catalina/claude-desktop) | ✅ [Binario oficial actual + dylibs puente](../../macos-catalina/claude-code), con Opus 5.5 |
+| **10.15 Catalina** | ✅ Firefox actual | ✅ [Port a Electron 32](../../macos-catalina/claude-desktop) | ✅ [Binario oficial actual + dylibs puente](../../macos-catalina/claude-code), con Opus 5.5; Opus 5.6 y Sonnet 5.6 desde la 2.1.354 (sin probar) |
 | 10.14 Mojave / 10.13 High Sierra | ✅ Firefox 115 ESR | ❌ No hay port | ❔ Difícil (falta Node 18) |
 
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
@@ -28,7 +28,7 @@
 |---|---|---|---|
 | Instalación | Nada | Un script (`setup.sh`), unos minutos de compilación | Un script (`actualizar-claude-code.sh`) |
 | Para qué sirve | Chatear, Proyectos, archivos | Lo mismo que la web, más navegador interno, pestaña Code, notificaciones y uso del ordenador | Programar: lee y edita tu código, ejecuta comandos |
-| Modelos | Todos | Todos | Todos, incluido Claude Opus 5.5 |
+| Modelos | Todos | Todos | Todos, incluidos Opus 5.6, Opus 5.5 y Sonnet 5.6 |
 | Parches de seguridad | Los del navegador (Firefox sigue al día en 10.15) | Electron 32 ya no recibe parches | La app es la oficial actual; se reenlaza en tu Mac |
 | Riesgo | Ninguno | Puede romperse con una actualización de la app; el script la vuelve a portar | Anthropic puede subir otra vez la versión mínima; el script trae la nueva |
 
@@ -47,7 +47,7 @@ Oficialmente, macOS 13 Ventura o superior para Claude Desktop y para Claude Code
 **¿Puedo usar Claude Opus 5.5 en macOS Catalina?**
 Sí: en claude.ai, en el port de Claude Desktop y en Claude Code (versión 2.1.280 o posterior; probado con la 2.1.337).
 
-**¿Y Claude Opus 5.6?**
+**¿Y Claude Opus 5.6 y Sonnet 5.6?**
 En Claude Code hace falta la 2.1.354 o posterior. El script de la [guía de Catalina](../../macos-catalina/claude-code) la instala, pero aún no la hemos ejecutado en Catalina.
 
 **¿Puedo usar Claude Code en VS Code en un Mac antiguo?**

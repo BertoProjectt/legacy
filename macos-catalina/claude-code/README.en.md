@@ -1,10 +1,10 @@
-# Claude Code with Claude Opus 5.5 on macOS 10.15 Catalina
+# Claude Code with Opus 5.6, Opus 5.5 and Sonnet 5.6 on macOS 10.15 Catalina
 
 🇪🇸 [Versión en español](README.md) · Another macOS version? See [Claude Code on Big Sur, Monterey, Mojave…](../../mac-antiguo/claude-code/README.en.md)
 
-> **Status: ✅ works.** Claude Code in the terminal and in VS Code with current models (`claude-opus-5-5`, Fable, Sonnet…) on a Mac running macOS 10.15 Catalina, **without upgrading macOS**.
+> **Status: ✅ works.** Claude Code in the terminal and in VS Code on a Mac running macOS 10.15 Catalina, **without upgrading macOS**. Tested with Opus 5.5; Opus 5.6 and Sonnet 5.6 (Claude Code 2.1.354) are covered, not tested yet.
 
-> **New on December 21, 2026: Opus 5.6 and Sonnet 5.6.** They arrive with **2.1.354**. Run [`actualizar-claude-code.sh`](actualizar-claude-code.sh) again, check that `claude --version` says 2.1.354 or later and launch `claude --model claude-opus-5-6`. We compared its binary with 2.1.337, which we did test on the Mac: it asks for no system function that Catalina lacks and the bridge dylibs don't already cover. **We haven't run it on Catalina yet**; if anything fails, go back to the tested one with `bash actualizar-claude-code.sh 2.1.337`.
+> **New on December 21, 2026: Opus 5.6 and Sonnet 5.6.** They arrive with **2.1.354**. Run [`actualizar-claude-code.sh`](actualizar-claude-code.sh) again, check that `claude --version` says 2.1.354 or later and launch `claude --model claude-opus-5-6` or `claude --model claude-sonnet-5-6`. We compared its binary with 2.1.337, which we did test on the Mac: it asks for no system function that Catalina lacks and the bridge dylibs don't already cover. **We haven't run it on Catalina yet**; if anything fails, go back to the tested one with `bash actualizar-claude-code.sh 2.1.337`.
 
 | Fact sheet | |
 |---|---|
@@ -27,12 +27,12 @@ Steps 1–4 below are **plan B**, the first route we used: 2.1.112 with its vers
 
 ## Which option should I pick?
 
-| Option | Version | Claude Opus 5.5 | Updating | When to use it |
-|---|---|---|---|---|
-| **Current native + bridge dylibs** (recommended) | The latest (tested 2.1.337) | ✅ | Run the script again | Almost always |
-| **2.1.112 as is** | 2.1.112 | ❌ (Opus 4.6 works) | No | To get started, or to run the script |
-| **2.1.112 with a patched version** (plan B) | 2.1.112 claiming to be 2.1.280 | ✅ | No, and it may stop working | If the bridge dylibs fail |
-| **claude.ai in the browser** | The web | ✅ | Automatic | If you only want to chat, no code |
+| Option | Version | Opus 5.5 | Opus 5.6 and Sonnet 5.6 | Updating | When to use it |
+|---|---|---|---|---|---|
+| **Current native + bridge dylibs** (recommended) | The latest (tested 2.1.337) | ✅ | ❔ From 2.1.354, untested | Run the script again | Almost always |
+| **2.1.112 as is** | 2.1.112 | ❌ (Opus 4.6 works) | ❌ | No | To get started, or to run the script |
+| **2.1.112 with a patched version** (plan B) | 2.1.112 claiming to be 2.1.280 | ✅ | ❔ Untested | No, and it may stop working | If the bridge dylibs fail |
+| **claude.ai in the browser** | The web | ✅ | ✅ | Automatic | If you only want to chat, no code |
 
 You don't need to upgrade macOS or use OpenCore Legacy Patcher. To choose between the web, the app and Claude Code, see [Claude on an old Mac](../../mac-antiguo/claude/README.en.md).
 
@@ -249,8 +249,8 @@ Since 2.1.114 the npm package wraps a native binary built for macOS 13 that uses
 **What does "claude_code_version_too_old" mean?**
 The server rejects old CLI versions for the newest models: 2.1.112 still runs on Catalina as pure JavaScript and works with Opus 4.6, but Opus 5.5 needs 2.1.280 or later. The quick route above installs the real current version.
 
-**Does Claude Opus 5.6 work on macOS Catalina?**
-It should, but we haven't run it yet. Opus 5.6 arrives with Claude Code 2.1.354 (December 21, 2026), and its binary asks for no system function this guide's bridge dylibs don't already cover. Run [`actualizar-claude-code.sh`](actualizar-claude-code.sh) again and launch `claude --model claude-opus-5-6`. Opus 5.5 with 2.1.337 is tested.
+**Do Claude Opus 5.6 and Sonnet 5.6 work on macOS Catalina?**
+They should, but we haven't run them yet. They arrive with Claude Code 2.1.354 (December 21, 2026), and its binary asks for no system function this guide's bridge dylibs don't already cover. Run [`actualizar-claude-code.sh`](actualizar-claude-code.sh) again and launch `claude --model claude-opus-5-6` or `claude --model claude-sonnet-5-6`. Opus 5.5 with 2.1.337 is tested.
 
 **How do I switch models in Claude Code (Opus 5.6, Opus 5.5, Fable 5.2, Sonnet 5.6, Haiku 5.5)?**
 Type `/model opus`, `/model fable`, `/model sonnet` or `/model haiku`, or launch `claude --model claude-opus-5-5`. With 2.1.112 you must use the exact ID and only older models work; with the native Claude Code from step 5 you can use every model your version knows (Opus 5.6 and Sonnet 5.6 from 2.1.354). The full list is in [step 4](#4-pick-a-model-every-current-command).

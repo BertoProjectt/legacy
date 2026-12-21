@@ -1,0 +1,21 @@
+# Guías de la sección windows-antiguo (bloque final de cada una: _includes/mas-windows.html)
+- dir: windows-antiguo
+  es: La tabla completa
+  en: The full table
+  es_txt: 18 apps en Windows 7, 8.1 y 10.
+  en_txt: 18 apps on Windows 7, 8.1 and 10.
+- dir: windows-antiguo/navegadores
+  es: Navegadores
+  en: Browsers
+  es_txt: Cuál sigue recibiendo parches.
+  en_txt: Which ones still get patches.
+- dir: windows-antiguo/claude
+  es: Claude y ChatGPT
+  en: Claude and ChatGPT
+  es_txt: Web, app y Claude Code.
+  en_txt: Web, app and Claude Code.
+- dir: windows-antiguo/programar
+  es: Programar
+  en: Coding
+  es_txt: VS Code, Node.js, Python y Git.
+  en_txt: VS Code, Node.js, Python and Git.

@@ -9,6 +9,8 @@
 {%- assign section = page.path | split: "/" | first -%}
 {%- if section == "mac-antiguo" -%}
   {%- if es -%}{%- assign sec_name = "Mac antiguo" -%}{%- assign sec_url = "/mac-antiguo/" -%}{%- else -%}{%- assign sec_name = "Old Mac" -%}{%- assign sec_url = "/mac-antiguo/README.en.html" -%}{%- endif -%}
+{%- elsif section == "windows-antiguo" -%}
+  {%- if es -%}{%- assign sec_name = "Windows antiguo" -%}{%- assign sec_url = "/windows-antiguo/" -%}{%- else -%}{%- assign sec_name = "Old Windows" -%}{%- assign sec_url = "/windows-antiguo/README.en.html" -%}{%- endif -%}
 {%- elsif section == "bugs" -%}
   {%- assign sec_name = "Bugs" -%}{%- if es -%}{%- assign sec_url = "/bugs/" -%}{%- else -%}{%- assign sec_url = "/bugs/README.en.html" -%}{%- endif -%}
 {%- elsif section == "educaandos" -%}
@@ -57,7 +59,7 @@
         "dateModified": "{{ f_mod }}",
         "mainEntityOfPage": "{{ page.url | absolute_url }}",
         "proficiencyLevel": "Expert",
-        "about": [{% if section == "mac-antiguo" %}{"@type": "SoftwareApplication", "name": "macOS 10.13 High Sierra"}, {"@type": "SoftwareApplication", "name": "macOS 10.14 Mojave"}, {"@type": "SoftwareApplication", "name": "macOS 10.15 Catalina"}, {"@type": "SoftwareApplication", "name": "macOS 11 Big Sur"}, {"@type": "SoftwareApplication", "name": "macOS 12 Monterey"}{% else %}{"@type": "SoftwareApplication", "name": "macOS 10.15 Catalina", "operatingSystem": "macOS 10.15"}{% endif %}],
+        "about": [{% if section == "mac-antiguo" %}{"@type": "SoftwareApplication", "name": "macOS 10.13 High Sierra"}, {"@type": "SoftwareApplication", "name": "macOS 10.14 Mojave"}, {"@type": "SoftwareApplication", "name": "macOS 10.15 Catalina"}, {"@type": "SoftwareApplication", "name": "macOS 11 Big Sur"}, {"@type": "SoftwareApplication", "name": "macOS 12 Monterey"}{% elsif section == "windows-antiguo" %}{"@type": "SoftwareApplication", "name": "Windows 7"}, {"@type": "SoftwareApplication", "name": "Windows 8.1"}, {"@type": "SoftwareApplication", "name": "Windows 10"}{% else %}{"@type": "SoftwareApplication", "name": "macOS 10.15 Catalina", "operatingSystem": "macOS 10.15"}{% endif %}],
         "author": {"@type": "Person", "name": "BertoProject", "url": "https://bertoproject.com"},
         "publisher": {"@type": "Organization", "name": "BertoProject", "url": "https://bertoproject.com", "logo": {"@type": "ImageObject", "url": "{{ '/assets/icon-512.png' | absolute_url }}"}},
         "isPartOf": {"@type": "WebSite", "name": {{ site.title | jsonify }}, "url": "{{ '/' | absolute_url }}"}
@@ -117,7 +119,8 @@
       <a href="https://github.com/BertoProjectt/legacy/blob/main/{{ page.path }}">{% if es %}Ver en GitHub y descargar los scripts{% else %}View on GitHub and download the scripts{% endif %}</a>
     </p>
     {%- assign aviso = false -%}
-    {%- if pair and dir contains "/" -%}{%- assign aviso = true -%}{%- endif -%}
+    {%- comment -%} El aviso habla de «este Mac»: no sale en la sección de Windows. {%- endcomment -%}
+    {%- if pair and dir contains "/" and section != "windows-antiguo" -%}{%- assign aviso = true -%}{%- endif -%}
     {%- if aviso -%}
       {%- if section == "macos-catalina" -%}{%- assign cat = true -%}{%- else -%}{%- assign cat = false -%}{%- endif -%}
       {%- capture tip %}{% include aviso-claude.html es=es cat=cat dir=dir %}{% endcapture -%}
@@ -127,8 +130,8 @@
     {%- else -%}
     {{ content }}
     {%- endif %}
-    {% if pair and dir contains "/" %}{% include mas-guias.html es=es dir=dir %}{% endif %}
-    {% include star.html es=es %}
+    {% if pair and dir contains "/" %}{% if section == "windows-antiguo" %}{% include mas-windows.html es=es dir=dir %}{% else %}{% include mas-guias.html es=es dir=dir %}{% endif %}{% endif %}
+    {% if section == "windows-antiguo" %}{% include star.html es=es win=true %}{% else %}{% include star.html es=es %}{% endif %}
     {% include pregunta.html es=es %}
   </main>
 

@@ -19,7 +19,7 @@
 | **App en Catalina (10.15)** | ✅ [App de ChatGPT 26.12 adaptada](../../macos-catalina/chatgpt-actual), sin uso del ordenador | ❌ No (tampoco en Intel con macOS 15) | ✅ [Port de Claude Desktop](../../macos-catalina/claude-desktop) |
 | **Web en Catalina** | ✅ chatgpt.com en el Firefox actual | ✅ gemini.google.com en el Firefox actual | ✅ claude.ai en el Firefox actual (probado) |
 | **Web en Mojave y High Sierra** | ❔ Firefox 115 ESR, debería | ❔ Firefox 115 ESR, debería | ❔ Firefox 115 ESR, debería |
-| **Herramienta de terminal** | ✅ [Codex CLI en Catalina](../../macos-catalina/codex) (0.175.0 con npm) | Gemini CLI: pide macOS 15 y Node 20; sin probar | ✅ [Claude Code en Catalina](../../macos-catalina/claude-code), con Opus 5.5 |
+| **Herramienta de terminal** | ✅ [Codex CLI en Catalina](../../macos-catalina/codex) (0.175.0 con npm) | Gemini CLI: pide macOS 15 y Node 20; sin probar | ✅ [Claude Code en Catalina](../../macos-catalina/claude-code), con Opus 5.5 (Opus 5.6 y Sonnet 5.6, sin probar) |
 | **Dentro de VS Code en Catalina** | Sin probar | Sin probar | ✅ [VS Code 1.97.2 + extensión 1.0.31](../../macos-catalina/vscode) o [VS Code actual 1.151 + extensión 2.x](../../macos-catalina/vscode-actual) |
 
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.

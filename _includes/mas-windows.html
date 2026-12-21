@@ -1,0 +1,10 @@
+{%- comment -%} «Más guías» de la sección windows-antiguo. Datos: _data/guias_windows.yml {%- endcomment -%}
+<nav class="more" aria-labelledby="more-t">
+  <h2 id="more-t">{% if include.es %}Más sobre Windows antiguo{% else %}More on old Windows{% endif %}</h2>
+  <ul class="more__grid">
+  {%- for g in site.data.guias_windows -%}
+    {%- if g.dir == include.dir -%}{%- continue -%}{%- endif %}
+    <li><a href="/{{ g.dir }}/{% unless include.es %}README.en.html{% endunless %}"><strong>{% if include.es %}{{ g.es }}{% else %}{{ g.en }}{% endif %}</strong><span>{% if include.es %}{{ g.es_txt }}{% else %}{{ g.en_txt }}{% endif %}</span></a></li>
+  {%- endfor %}
+  </ul>
+</nav>

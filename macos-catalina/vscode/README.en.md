@@ -24,7 +24,7 @@
 | **VS Code 1.97.2 Intel** + extension 1.0.31 (recommended) | ✅ Claude panel | Intel Macs; the one kept on the test Mac |
 | **VS Code 1.94.2 universal** + extension 1.0.31 | ✅ Claude panel | If you prefer the universal build |
 | **Current VS Code** | ❌ Won't open (needs macOS 12) | Never on Catalina |
-| **[Claude Code](../claude-code/README.en.md) in the terminal** | ✅ Current version, with Opus 5.5 | If you don't need the editor panel |
+| **[Claude Code](../claude-code/README.en.md) in the terminal** | ✅ Current version, with Opus 5.5 (Opus 5.6 and Sonnet 5.6 untested) | If you don't need the editor panel |
 | **Code tab of [Claude Desktop](../claude-desktop/README.en.md)** | ✅ Native Claude Code | If you already have the app port |
 
 ## The problem

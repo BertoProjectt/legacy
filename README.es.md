@@ -47,7 +47,7 @@ Comprueba que `claude --version` funciona y que las actualizaciones automáticas
 claude --model opus
 ```
 
-`opus` es el Opus más nuevo que conoce tu versión: Opus 5.6 desde Claude Code 2.1.354 (salió el 21 de diciembre, aún sin probar en Catalina) y Opus 5.5 antes (probado con la 2.1.337).
+`opus` es el Opus más nuevo que conoce tu versión: Opus 5.6 desde Claude Code 2.1.354 (salió el 21 de diciembre, aún sin probar en Catalina) y Opus 5.5 antes (probado con la 2.1.337). Con `sonnet` pasa igual: Sonnet 5.6 desde la 2.1.354.
 
 Si algo falla, el plan B de la [guía de Claude Code](macos-catalina/claude-code) es cambiar el número de versión de la 2.1.112 a la 2.1.280.
 
@@ -66,7 +66,7 @@ busca la última versión que funcione, comprueba su firma, bloquea las actualiz
 
 | Quiero… | En macOS 10.15 Catalina | Guía |
 |---|---|---|
-| **Claude Code** con **Opus 5.5** | Instala la 2.1.112 y que se actualice sola a la nativa actual con dylibs puente ([`actualizar-claude-code.sh`](macos-catalina/claude-code/actualizar-claude-code.sh)); plan B: 2.1.112 parcheada a 2.1.280 | [claude-code](macos-catalina/claude-code) |
+| **Claude Code** con **Opus 5.5** (Opus 5.6 y Sonnet 5.6, sin probar) | Instala la 2.1.112 y que se actualice sola a la nativa actual con dylibs puente ([`actualizar-claude-code.sh`](macos-catalina/claude-code/actualizar-claude-code.sh)); plan B: 2.1.112 parcheada a 2.1.280 | [claude-code](macos-catalina/claude-code) |
 | La app oficial **Claude Desktop** (18.57950.1) | Reconstruida sobre **Electron 32.3.3** con shims y dylibs puente | [claude-desktop](macos-catalina/claude-desktop) |
 | **VS Code** + extensión Claude Code | VS Code **1.94.2** / 1.97.2 (Intel) + extensión **1.0.31** | [vscode](macos-catalina/vscode) |
 | **El VS Code más reciente** (pide macOS 12) | VS Code **1.151** oficial adaptado en tu Mac con dylibs puente, con la extensión Claude Code **2.x** | [vscode-actual](macos-catalina/vscode-actual) |

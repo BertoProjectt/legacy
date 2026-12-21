@@ -108,17 +108,17 @@ defaults:
   - scope:
       path: "macos-catalina/claude-code/README.en.md"
     values:
-      title: "How to install Claude Code on macOS Catalina (Opus 5.5)"
+      title: "How to install Claude Code on macOS Catalina (Opus 5.6, 5.5)"
       lang: en
       locale: en_US
-      description: "Claude Code on macOS 10.15 Catalina: tested with Opus 5.5, how to get Opus 5.6, and the fix for 'dyld: Symbol not found' and 'claude_code_version_too_old'."
+      description: "Claude Code on macOS 10.15 Catalina: tested with Opus 5.5, how to get Opus 5.6 and Sonnet 5.6, and the fix for 'dyld: Symbol not found' and 'claude_code_version_too_old'."
   - scope:
       path: "macos-catalina/claude-code/README.md"
     values:
-      title: "Cómo instalar Claude Code en macOS Catalina (Opus 5.5)"
+      title: "Cómo instalar Claude Code en macOS Catalina (Opus 5.6 y 5.5)"
       lang: es
       locale: es_ES
-      description: "Claude Code en macOS 10.15 Catalina: probado con Opus 5.5, cómo tener Opus 5.6 y el arreglo de 'dyld: Symbol not found' y 'claude_code_version_too_old'."
+      description: "Claude Code en macOS 10.15 Catalina: probado con Opus 5.5, cómo tener Opus 5.6 y Sonnet 5.6, y el arreglo de 'dyld: Symbol not found' y 'claude_code_version_too_old'."
   - scope:
       path: "macos-catalina/claude-desktop/README.en.md"
     values:
@@ -905,6 +905,62 @@ defaults:
       lang: es
       locale: es_ES
       description: "Cierra la tapa del MacBook mientras Claude Code trabaja y el Mac no se duerme; vuelve a dormirse 30 minutos después de que Claude termine. Probado en Catalina."
+  - scope:
+      path: "windows-antiguo/README.en.md"
+    values:
+      title: "Last Chrome, Spotify, VS Code and more for Windows 7, 8.1, 10"
+      lang: en
+      locale: en_US
+      description: "Windows 7, 8.1 and 10: the last version of Chrome, Firefox, Spotify, Discord, VS Code, Python and Node.js for each one, from official requirements."
+  - scope:
+      path: "windows-antiguo/README.md"
+    values:
+      title: "Última versión de cada app para Windows 7, 8.1 y 10"
+      lang: es
+      locale: es_ES
+      description: "Windows 7, 8.1 y 10: la última versión de Chrome, Firefox, Spotify, Discord, VS Code, Python y Node.js para cada uno, según los requisitos oficiales."
+  - scope:
+      path: "windows-antiguo/navegadores/README.en.md"
+    values:
+      title: "Browser for Windows 7 in 2026: which one still gets patches"
+      lang: en
+      locale: en_US
+      description: "Firefox 115 ESR gets patches on Windows 7, 8 and 8.1 until March 2027. Chrome 109, Edge 109 and Opera 95 are the last versions and get none."
+  - scope:
+      path: "windows-antiguo/navegadores/README.md"
+    values:
+      title: "Navegador para Windows 7 en 2026: cuál sigue teniendo parches"
+      lang: es
+      locale: es_ES
+      description: "Firefox 115 ESR tiene parches en Windows 7, 8 y 8.1 hasta marzo de 2027. Chrome 109, Edge 109 y Opera 95 son las últimas versiones y ya no reciben."
+  - scope:
+      path: "windows-antiguo/claude/README.en.md"
+    values:
+      title: "Claude and Claude Code on Windows 10, 8.1 and 7"
+      lang: en
+      locale: en_US
+      description: "Claude Code needs Windows 10 1809 and Claude Desktop needs Windows 10. What is left on Windows 7 and 8.1, and how to use Opus 5.6 and Sonnet 5.6."
+  - scope:
+      path: "windows-antiguo/claude/README.md"
+    values:
+      title: "Claude y Claude Code en Windows 10, 8.1 y 7"
+      lang: es
+      locale: es_ES
+      description: "Claude Code pide Windows 10 1809 y Claude Desktop, Windows 10. Qué queda en Windows 7 y 8.1, y cómo usar Opus 5.6 y Sonnet 5.6."
+  - scope:
+      path: "windows-antiguo/programar/README.en.md"
+    values:
+      title: "Last VS Code, Node.js and Python for Windows 7 and 8.1"
+      lang: en
+      locale: en_US
+      description: "VS Code 1.70.3, Node.js 13.14.0 and Python 3.8.10 on Windows 7; 1.79.2, 16.20.2 and 3.12 on Windows 8.1. With official links and the last Git."
+  - scope:
+      path: "windows-antiguo/programar/README.md"
+    values:
+      title: "Último VS Code, Node.js y Python para Windows 7 y 8.1"
+      lang: es
+      locale: es_ES
+      description: "VS Code 1.70.3, Node.js 13.14.0 y Python 3.8.10 en Windows 7; 1.79.2, 16.20.2 y 3.12 en Windows 8.1. Con enlaces oficiales y el último Git."
   - scope:
       path: "AGENTS.md"
     values:
