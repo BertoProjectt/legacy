@@ -567,6 +567,8 @@ mac-antiguo/que-funciona/README.md:
   a: Firefox 115 ESR, que sigue recibiendo parches de seguridad hasta marzo de 2027. Chrome se quedó en la versión 116 en esos sistemas.
 - q: ¿Cuál es la última versión de Spotify para mi Mac antiguo?
   a: 1.1.89.862 en El Capitan y Sierra, 1.2.20.1218 en High Sierra y Mojave, 1.2.37.701 en Catalina, 1.2.66.447 en Big Sur y 1.2.98.301 en Monterey.
+- q: ¿Puedo tener el Chrome, Discord o ChatGPT actuales en macOS Catalina?
+  a: Sí. Las apps oficiales piden macOS 12 o 13, pero en Catalina hemos adaptado en el propio Mac, con dylibs puente, Chrome 159, Brave 1.101, Discord 0.0.421, la app de ChatGPT 26.12, Claude Desktop 19.39, Obsidian 1.15, Signal 8.38, Notion 7.48, Postman 12.41 y VS Code 1.151. Todas probadas en macOS 10.15.7, sin GPU. Cada una tiene su guía con los comandos en la lista de Catalina.
 - q: ¿Puedo usar Claude en un Mac antiguo?
   a: Sí. La web de Claude funciona en el navegador de casi cualquier macOS de esta lista, y en Catalina también Claude Code y la app de escritorio, con las guías de esta web. En El Capitan y Sierra, Claude Code y la app no funcionan.
 - q: ¿Por qué una app dice que necesita macOS 13 si en mi Mac funcionaba?
@@ -580,6 +582,8 @@ mac-antiguo/que-funciona/README.en.md:
   a: Firefox 115 ESR, which still gets security patches until March 2027. Chrome stopped at version 116 on those systems.
 - q: What is the last Spotify version for my old Mac?
   a: 1.1.89.862 on El Capitan and Sierra, 1.2.20.1218 on High Sierra and Mojave, 1.2.37.701 on Catalina, 1.2.66.447 on Big Sur and 1.2.98.301 on Monterey.
+- q: Can I run current Chrome, Discord or ChatGPT on macOS Catalina?
+  a: 'Yes. The official apps need macOS 12 or 13, but on Catalina we adapted them on the Mac itself with bridge dylibs: Chrome 159, Brave 1.101, Discord 0.0.421, the ChatGPT app 26.12, Claude Desktop 19.39, Obsidian 1.15, Signal 8.38, Notion 7.48, Postman 12.41 and VS Code 1.151. All tested on macOS 10.15.7, without GPU. Each one has its guide with the commands in the Catalina list.'
 - q: Can I use Claude on an old Mac?
   a: Yes. Claude on the web works in the browser of almost every macOS on this list, and on Catalina so do Claude Code and the desktop app, with this site's guides. On El Capitan and Sierra, Claude Code and the app don't work.
 - q: Why does an app say it needs macOS 13 when it used to work on my Mac?

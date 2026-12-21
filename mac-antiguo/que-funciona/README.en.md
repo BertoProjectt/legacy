@@ -281,6 +281,9 @@ Firefox 115 ESR, which still gets security patches until March 2027. Chrome stop
 **What is the last Spotify version for my old Mac?**
 1.1.89.862 on El Capitan and Sierra, 1.2.20.1218 on High Sierra and Mojave, 1.2.37.701 on Catalina, 1.2.66.447 on Big Sur and 1.2.98.301 on Monterey.
 
+**Can I run current Chrome, Discord or ChatGPT on macOS Catalina?**
+Yes. The official apps need macOS 12 or 13, but on Catalina we adapted them on the Mac itself with bridge dylibs: Chrome 159, Brave 1.101, Discord 0.0.421, the ChatGPT app 26.12, Claude Desktop 19.39, Obsidian 1.15, Signal 8.38, Notion 7.48, Postman 12.41 and VS Code 1.151. All tested on macOS 10.15.7, without GPU. Each one has its guide with the commands in the Catalina list.
+
 **Can I use Claude on an old Mac?**
 Yes. Claude on the web works in the browser of almost every macOS on this list, and on Catalina so do Claude Code and the desktop app, with this site's guides. On El Capitan and Sierra, Claude Code and the app don't work.
 

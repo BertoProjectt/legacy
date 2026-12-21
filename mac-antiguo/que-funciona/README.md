@@ -281,6 +281,9 @@ Firefox 115 ESR, que sigue recibiendo parches de seguridad hasta marzo de 2027. 
 **¿Cuál es la última versión de Spotify para mi Mac antiguo?**
 1.1.89.862 en El Capitan y Sierra, 1.2.20.1218 en High Sierra y Mojave, 1.2.37.701 en Catalina, 1.2.66.447 en Big Sur y 1.2.98.301 en Monterey.
 
+**¿Puedo tener el Chrome, Discord o ChatGPT actuales en macOS Catalina?**
+Sí. Las apps oficiales piden macOS 12 o 13, pero en Catalina hemos adaptado en el propio Mac, con dylibs puente, Chrome 159, Brave 1.101, Discord 0.0.421, la app de ChatGPT 26.12, Claude Desktop 19.39, Obsidian 1.15, Signal 8.38, Notion 7.48, Postman 12.41 y VS Code 1.151. Todas probadas en macOS 10.15.7, sin GPU. Cada una tiene su guía con los comandos en la lista de Catalina.
+
 **¿Puedo usar Claude en un Mac antiguo?**
 Sí. La web de Claude funciona en el navegador de casi cualquier macOS de esta lista, y en Catalina también Claude Code y la app de escritorio, con las guías de esta web. En El Capitan y Sierra, Claude Code y la app no funcionan.
 
