@@ -32,26 +32,26 @@ mac-antiguo/README.en.md:
   a: 'This site doesn''t use or recommend it: the goal is to leave the OS as it is and adapt the apps.'
 mac-antiguo/ia/README.md:
 - q: ¿Funciona ChatGPT en macOS Catalina?
-  a: La web chatgpt.com, sí, en un navegador actual como el Firefox actual. La app de escritorio de ChatGPT pide macOS 14 Sonoma y no abre en Catalina.
+  a: Sí. La web chatgpt.com funciona en un navegador actual como el Firefox actual, y la app de escritorio oficial (26.12), que pide un macOS más nuevo, funciona en Catalina adaptándola en tu Mac con esta guía, sin uso del ordenador.
 - q: ¿Hay app de Gemini para un Mac antiguo?
   a: No. La app de Gemini para Mac pide macOS 15 Sequoia y un Mac con Apple Silicon, así que no funciona en ningún Mac Intel. En un Mac antiguo se usa gemini.google.com en el navegador.
 - q: ¿Qué IA tiene app de escritorio que funcione en macOS Catalina?
-  a: Claude, con el port de Claude Desktop de esta web, que reconstruye la app oficial sobre Electron 32. Probado con Claude Desktop 18.57950.1 en macOS 10.15.7.
+  a: Claude y ChatGPT. Claude, con el port de Claude Desktop de esta web, que reconstruye la app oficial sobre Electron 32 (probado con Claude Desktop 18.57950.1 en macOS 10.15.7). ChatGPT, con la app oficial adaptada en tu Mac (probada con ChatGPT 26.12 en macOS 10.15.7).
 - q: ¿Puedo usar una IA para programar en un Mac antiguo?
   a: Sí. Claude Code funciona en Catalina con la versión actual y Claude Opus 5.5, en la terminal y dentro de VS Code 1.97.2.
 - q: ¿Tengo que actualizar macOS para usar ChatGPT, Gemini o Claude?
-  a: No para las webs, que funcionan en un navegador actual. Para las apps oficiales sí, salvo Claude, que funciona en Catalina con esta guía.
+  a: No. Las webs funcionan en un navegador actual, y las apps de Claude y de ChatGPT funcionan en Catalina con las guías de esta web. Solo la app de Gemini exige actualizar (macOS 15 y Apple Silicon).
 mac-antiguo/ia/README.en.md:
 - q: Does ChatGPT work on macOS Catalina?
-  a: The chatgpt.com website does, in a current browser such as current Firefox. The ChatGPT desktop app needs macOS 14 Sonoma and won't open on Catalina.
+  a: Yes. The chatgpt.com website works in a current browser such as current Firefox, and the official desktop app (26.12), which needs a newer macOS, runs on Catalina once adapted on your Mac with this guide, without computer use.
 - q: Is there a Gemini app for an old Mac?
   a: No. The Gemini Mac app needs macOS 15 Sequoia and an Apple Silicon Mac, so it doesn't run on any Intel Mac. On an old Mac, use gemini.google.com in the browser.
 - q: Which AI has a desktop app that runs on macOS Catalina?
-  a: Claude, with this site's Claude Desktop port, which rebuilds the official app on Electron 32. Tested with Claude Desktop 18.57950.1 on macOS 10.15.7.
+  a: Claude and ChatGPT. Claude with this site's Claude Desktop port, which rebuilds the official app on Electron 32 (tested with Claude Desktop 18.57950.1 on macOS 10.15.7). ChatGPT with the official app adapted on your Mac (tested with ChatGPT 26.12 on macOS 10.15.7).
 - q: Can I use an AI for coding on an old Mac?
   a: Yes. Claude Code runs on Catalina with the current version and Claude Opus 5.5, in the terminal and inside VS Code 1.97.2.
 - q: Do I have to upgrade macOS to use ChatGPT, Gemini or Claude?
-  a: Not for the websites, which work in a current browser. For the official apps, yes, except Claude, which runs on Catalina with this guide.
+  a: No. The websites work in a current browser, and the Claude and ChatGPT apps run on Catalina with this site's guides. Only the Gemini app requires upgrading (macOS 15 and Apple Silicon).
 mac-antiguo/claude/README.md:
 - q: ¿Funciona Claude en un Mac antiguo?
   a: Sí. La web claude.ai funciona en cualquier Mac con un navegador actualizado (el Firefox actual en 10.15 o superior, Firefox 115 ESR en 10.13 y 10.14). La app de escritorio y Claude Code piden macOS 13, pero en Catalina funcionan con esta guía, sin actualizar macOS.
@@ -108,7 +108,7 @@ mac-antiguo/claude-desktop/README.en.md:
   a: See Claude Code on an old Mac.
 mac-antiguo/navegadores/README.md:
 - q: ¿Cuál es la última versión de Chrome para Catalina?
-  a: Chrome 128 (128.0.6613.138). Desde la 129 pide macOS 11.
+  a: La última oficial es Chrome 128 (128.0.6613.138); desde la 129 pide macOS 11. Si quieres el Chrome actual (159), se puede adaptar en tu Mac con esta guía, probada con YouTube.
 - q: ¿Cuál es la última versión de Chrome para Mojave o High Sierra?
   a: Chrome 116.0.5845.187. Desde la 117 pide macOS 10.15.
 - q: ¿Cuál es la última versión de Chrome para Big Sur? ¿Y para Monterey?
@@ -123,7 +123,7 @@ mac-antiguo/navegadores/README.md:
   a: Sí. Chrome sigue abriendo en la última versión de tu sistema (128 en Catalina, 138 en Big Sur, 150 en Monterey, 116 en High Sierra y Mojave), pero ya no recibe parches de seguridad. Para navegar a diario en un Mac antiguo, Firefox es la opción más segura.
 mac-antiguo/navegadores/README.en.md:
 - q: What is the last Chrome version for Catalina?
-  a: Chrome 128 (128.0.6613.138). From 129 on it needs macOS 11.
+  a: The last official one is Chrome 128 (128.0.6613.138); from 129 on it needs macOS 11. If you want current Chrome (159), you can adapt it on your Mac with this guide, tested with YouTube.
 - q: What is the last Chrome version for Mojave or High Sierra?
   a: Chrome 116.0.5845.187. From 117 on it needs macOS 10.15.
 - q: What is the last Chrome version for Big Sur? And for Monterey?
@@ -562,7 +562,7 @@ mac-antiguo/xcode/README.en.md:
   a: 'No. The Command Line Tools of the same version are enough: they bring clang, git, make and Swift and take far less space.'
 mac-antiguo/que-funciona/README.md:
 - q: ¿Qué apps funcionan en macOS Catalina?
-  a: 'Muchas más de las que dicen las webs oficiales: probamos en Catalina Claude Code, Claude Desktop (port a Electron 32), Codex CLI, Chrome 128, Firefox actual, VS Code 1.97.2, Spotify 1.2.37.701, GitHub Desktop 3.4.16, Node 22, ffmpeg, Python 3.12 y DisplayLink Manager 1.4.0.'
+  a: 'Muchas más de las que dicen las webs oficiales: probamos en Catalina Claude Code, Claude Desktop (port a Electron 32 y la 19.39 actual), la app de ChatGPT 26.12, Codex CLI, Chrome 159 adaptado (o el 128 oficial), Firefox actual, VS Code 1.151 adaptado (o el 1.97.2), Discord 0.0.421, Spotify 1.2.37.701, GitHub Desktop 3.4.16, Node 22, ffmpeg, Python 3.12 y DisplayLink Manager 1.4.0.'
 - q: ¿Qué navegador uso en un Mac con High Sierra o Mojave?
   a: Firefox 115 ESR, que sigue recibiendo parches de seguridad hasta marzo de 2027. Chrome se quedó en la versión 116 en esos sistemas.
 - q: ¿Cuál es la última versión de Spotify para mi Mac antiguo?
@@ -575,7 +575,7 @@ mac-antiguo/que-funciona/README.md:
   a: No. Todo lo de esta página es para seguir con el macOS que tienes. Si una app no tiene arreglo razonable en tu sistema, lo marcamos con ❌.
 mac-antiguo/que-funciona/README.en.md:
 - q: What apps work on macOS Catalina?
-  a: 'Many more than the official sites say: on Catalina we tested Claude Code, Claude Desktop (ported to Electron 32), Codex CLI, Chrome 128, current Firefox, VS Code 1.97.2, Spotify 1.2.37.701, GitHub Desktop 3.4.16, Node 22, ffmpeg, Python 3.12 and DisplayLink Manager 1.4.0.'
+  a: 'Many more than the official sites say: on Catalina we tested Claude Code, Claude Desktop (ported to Electron 32, and the current 19.39), the ChatGPT app 26.12, Codex CLI, Chrome 159 adapted (or the official 128), current Firefox, VS Code 1.151 adapted (or 1.97.2), Discord 0.0.421, Spotify 1.2.37.701, GitHub Desktop 3.4.16, Node 22, ffmpeg, Python 3.12 and DisplayLink Manager 1.4.0.'
 - q: Which browser should I use on a Mac with High Sierra or Mojave?
   a: Firefox 115 ESR, which still gets security patches until March 2027. Chrome stopped at version 116 on those systems.
 - q: What is the last Spotify version for my old Mac?

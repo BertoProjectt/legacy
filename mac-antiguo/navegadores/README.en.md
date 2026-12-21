@@ -62,7 +62,7 @@ Claude Desktop, VS Code, Spotify, Slack, Discord and WhatsApp use Chromium/Elect
 ## FAQ
 
 **What is the last Chrome version for Catalina?**
-Chrome 128 (128.0.6613.138). From 129 on it needs macOS 11.
+The last official one is Chrome 128 (128.0.6613.138); from 129 on it needs macOS 11. If you want current Chrome (159), you can adapt it on your Mac with [this guide](../../macos-catalina/chrome-actual/README.en.md), tested with YouTube.
 
 **What is the last Chrome version for Mojave or High Sierra?**
 Chrome 116.0.5845.187. From 117 on it needs macOS 10.15.

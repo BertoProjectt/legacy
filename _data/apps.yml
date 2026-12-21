@@ -76,31 +76,33 @@ apps:
       sierra: {s: "no", es: "No: necesitaría Electron 19", en: "No: would need Electron 19"}
       high-sierra: {s: "no", es: "No: Electron 32 no arranca", en: "No: Electron 32 won't start"}
       mojave: {s: "no", es: "No: Electron 32 no arranca", en: "No: Electron 32 won't start"}
-      catalina: {s: ok, es: "Port a Electron 32.3.3", en: "Port to Electron 32.3.3"}
+      catalina: {s: ok, es: "Port a Electron 32.3.3 · o la actual (19.39) adaptada", en: "Port to Electron 32.3.3 · or the current one (19.39) adapted"}
       big-sur: {s: maybe, es: "Sin probar", en: "Untested"}
       monterey: {s: maybe, es: "Sin probar", en: "Untested"}
   - id: chatgpt-gemini
     es: ChatGPT y Gemini
     en: ChatGPT and Gemini
     ref: ia
+    guia: chatgpt-actual
     v:
       el-capitan: {s: maybe, es: "Solo web, sin probar", en: "Web only, untested"}
       sierra: {s: maybe, es: "Solo web, sin probar", en: "Web only, untested"}
       high-sierra: {s: doc, es: "Solo web (Firefox 115 ESR)", en: "Web only (Firefox 115 ESR)"}
       mojave: {s: doc, es: "Solo web (Firefox 115 ESR)", en: "Web only (Firefox 115 ESR)"}
-      catalina: {s: ok, es: "Solo web: las apps piden macOS 14 y 15", en: "Web only: the apps need macOS 14 and 15"}
+      catalina: {s: ok, es: "App de ChatGPT actual (26.12) adaptada · Gemini solo web", en: "Current ChatGPT app (26.12) adapted · Gemini web only"}
       big-sur: {s: doc, es: "Solo web", en: "Web only"}
       monterey: {s: doc, es: "Solo web", en: "Web only"}
   - id: chrome
     es: Google Chrome
     en: Google Chrome
     ref: navegadores
+    guia: chrome-actual
     v:
       el-capitan: {s: doc, t: "103"}
       sierra: {s: doc, t: "103"}
       high-sierra: {s: doc, t: "116.0.5845.187"}
       mojave: {s: doc, t: "116.0.5845.187"}
-      catalina: {s: ok, t: "128.0.6613.138"}
+      catalina: {s: ok, es: "159 adaptado (la última oficial es la 128)", en: "159 adapted (the last official one is 128)"}
       big-sur: {s: doc, t: "138"}
       monterey: {s: doc, t: "150"}
   - id: firefox
@@ -119,13 +121,13 @@ apps:
     es: VS Code
     en: VS Code
     ref: vscode
-    guia: vscode
+    guia: vscode-actual
     v:
       el-capitan: {s: doc, t: "1.77"}
       sierra: {s: doc, t: "1.77"}
       high-sierra: {s: doc, t: "1.85"}
       mojave: {s: doc, t: "1.85"}
-      catalina: {s: ok, es: "1.97.2 (Intel) · 1.94.2 (universal)", en: "1.97.2 (Intel) · 1.94.2 (universal)"}
+      catalina: {s: ok, es: "1.151 adaptado · 1.97.2 sin parches", en: "1.151 adapted · 1.97.2 unpatched"}
       big-sur: {s: doc, t: "1.106"}
       monterey: {s: doc, es: "Actual", en: "Current"}
   - id: spotify
@@ -281,12 +283,13 @@ apps:
     es: Discord
     en: Discord
     ref: discord
+    guia: discord-actual
     v:
       el-capitan: {s: none}
       sierra: {s: none}
       high-sierra: {s: doc, t: "0.0.297"}
       mojave: {s: doc, t: "0.0.297"}
-      catalina: {s: ok, t: "0.0.336"}
+      catalina: {s: ok, es: "0.0.421 adaptado (la última oficial es la 0.0.336)", en: "0.0.421 adapted (the last official one is 0.0.336)"}
       big-sur: {s: doc, t: "0.0.402"}
       monterey: {s: doc, t: "0.0.419"}
   - id: xcode

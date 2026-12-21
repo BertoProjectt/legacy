@@ -145,11 +145,11 @@ Más detalle de este sistema: [macOS 10.14 Mojave](../mojave/).
 |---|---|---|
 | [Claude (web)](../claude/) | **En Firefox actual** | ✅ Probado |
 | [Claude Code](../../macos-catalina/claude-code/) | **Versión actual, con dylibs puente** | ✅ Probado |
-| [Claude Desktop (app)](../../macos-catalina/claude-desktop/) | **Port a Electron 32.3.3** | ✅ Probado |
-| [ChatGPT y Gemini](../ia/) | **Solo web: las apps piden macOS 14 y 15** | ✅ Probado |
-| [Google Chrome](../navegadores/) | **128.0.6613.138** | ✅ Probado |
+| [Claude Desktop (app)](../../macos-catalina/claude-desktop/) | **Port a Electron 32.3.3 · o la actual (19.39) adaptada** | ✅ Probado |
+| [ChatGPT y Gemini](../../macos-catalina/chatgpt-actual/) | **App de ChatGPT actual (26.12) adaptada · Gemini solo web** | ✅ Probado |
+| [Google Chrome](../../macos-catalina/chrome-actual/) | **159 adaptado (la última oficial es la 128)** | ✅ Probado |
 | [Firefox](../navegadores/) | **Actual** | ✅ Probado |
-| [VS Code](../../macos-catalina/vscode/) | **1.97.2 (Intel) · 1.94.2 (universal)** | ✅ Probado |
+| [VS Code](../../macos-catalina/vscode-actual/) | **1.151 adaptado · 1.97.2 sin parches** | ✅ Probado |
 | [Spotify](../../macos-catalina/spotify/) | **1.2.37.701** | ✅ Probado |
 | [GitHub Desktop](../../macos-catalina/github/) | **3.4.16** | ✅ Probado |
 | [Codex CLI (OpenAI)](../../macos-catalina/codex/) | **Versión actual, tal cual** | ✅ Probado |
@@ -162,7 +162,7 @@ Más detalle de este sistema: [macOS 10.14 Mojave](../mojave/).
 | [Zoom](../zoom/) | **Actual (7.2.5)** | ✅ Probado |
 | [WhatsApp](../../macos-catalina/whatsapp/) | **WhatsApp Web en app propia (Electron 32)** | ✅ Probado |
 | [Telegram](../telegram/) | **Actual (7.5.3)** | ✅ Probado |
-| [Discord](../discord/) | **0.0.336** | ✅ Probado |
+| [Discord](../../macos-catalina/discord-actual/) | **0.0.421 adaptado (la última oficial es la 0.0.336)** | ✅ Probado |
 | [Xcode y Command Line Tools](../xcode/) | **12.4 (Command Line Tools probadas)** | ✅ Probado |
 | [Electron (para tus apps)](../electron/) | **32 (32.3.3 probado)** | ✅ Probado |
 
@@ -231,7 +231,7 @@ Más detalle de este sistema: [macOS 12 Monterey](../monterey/).
 ## Preguntas frecuentes
 
 **¿Qué apps funcionan en macOS Catalina?**
-Muchas más de las que dicen las webs oficiales: probamos en Catalina Claude Code, Claude Desktop (port a Electron 32), Codex CLI, Chrome 128, Firefox actual, VS Code 1.97.2, Spotify 1.2.37.701, GitHub Desktop 3.4.16, Node 22, ffmpeg, Python 3.12 y DisplayLink Manager 1.4.0.
+Muchas más de las que dicen las webs oficiales: probamos en Catalina Claude Code, Claude Desktop (port a Electron 32 y la 19.39 actual), la app de ChatGPT 26.12, Codex CLI, Chrome 159 adaptado (o el 128 oficial), Firefox actual, VS Code 1.151 adaptado (o el 1.97.2), Discord 0.0.421, Spotify 1.2.37.701, GitHub Desktop 3.4.16, Node 22, ffmpeg, Python 3.12 y DisplayLink Manager 1.4.0.
 
 **¿Qué navegador uso en un Mac con High Sierra o Mojave?**
 Firefox 115 ESR, que sigue recibiendo parches de seguridad hasta marzo de 2027. Chrome se quedó en la versión 116 en esos sistemas.

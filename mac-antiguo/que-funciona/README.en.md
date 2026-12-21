@@ -145,11 +145,11 @@ More on this system: [macOS 10.14 Mojave](../mojave/README.en.md).
 |---|---|---|
 | [Claude (web)](../claude/README.en.md) | **In current Firefox** | ✅ Tested |
 | [Claude Code](../../macos-catalina/claude-code/README.en.md) | **Current version, with bridge dylibs** | ✅ Tested |
-| [Claude Desktop (app)](../../macos-catalina/claude-desktop/README.en.md) | **Port to Electron 32.3.3** | ✅ Tested |
-| [ChatGPT and Gemini](../ia/README.en.md) | **Web only: the apps need macOS 14 and 15** | ✅ Tested |
-| [Google Chrome](../navegadores/README.en.md) | **128.0.6613.138** | ✅ Tested |
+| [Claude Desktop (app)](../../macos-catalina/claude-desktop/README.en.md) | **Port to Electron 32.3.3 · or the current one (19.39) adapted** | ✅ Tested |
+| [ChatGPT and Gemini](../../macos-catalina/chatgpt-actual/README.en.md) | **Current ChatGPT app (26.12) adapted · Gemini web only** | ✅ Tested |
+| [Google Chrome](../../macos-catalina/chrome-actual/README.en.md) | **159 adapted (the last official one is 128)** | ✅ Tested |
 | [Firefox](../navegadores/README.en.md) | **Current** | ✅ Tested |
-| [VS Code](../../macos-catalina/vscode/README.en.md) | **1.97.2 (Intel) · 1.94.2 (universal)** | ✅ Tested |
+| [VS Code](../../macos-catalina/vscode-actual/README.en.md) | **1.151 adapted · 1.97.2 unpatched** | ✅ Tested |
 | [Spotify](../../macos-catalina/spotify/README.en.md) | **1.2.37.701** | ✅ Tested |
 | [GitHub Desktop](../../macos-catalina/github/README.en.md) | **3.4.16** | ✅ Tested |
 | [Codex CLI (OpenAI)](../../macos-catalina/codex/README.en.md) | **Current version, as is** | ✅ Tested |
@@ -162,7 +162,7 @@ More on this system: [macOS 10.14 Mojave](../mojave/README.en.md).
 | [Zoom](../zoom/README.en.md) | **Current (7.2.5)** | ✅ Tested |
 | [WhatsApp](../../macos-catalina/whatsapp/README.en.md) | **WhatsApp Web in its own app (Electron 32)** | ✅ Tested |
 | [Telegram](../telegram/README.en.md) | **Current (7.5.3)** | ✅ Tested |
-| [Discord](../discord/README.en.md) | **0.0.336** | ✅ Tested |
+| [Discord](../../macos-catalina/discord-actual/README.en.md) | **0.0.421 adapted (the last official one is 0.0.336)** | ✅ Tested |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | **12.4 (Command Line Tools tested)** | ✅ Tested |
 | [Electron (for your apps)](../electron/README.en.md) | **32 (32.3.3 tested)** | ✅ Tested |
 
@@ -231,7 +231,7 @@ Want your AI assistant to install something from this list on your system? Use [
 ## FAQ
 
 **What apps work on macOS Catalina?**
-Many more than the official sites say: on Catalina we tested Claude Code, Claude Desktop (ported to Electron 32), Codex CLI, Chrome 128, current Firefox, VS Code 1.97.2, Spotify 1.2.37.701, GitHub Desktop 3.4.16, Node 22, ffmpeg, Python 3.12 and DisplayLink Manager 1.4.0.
+Many more than the official sites say: on Catalina we tested Claude Code, Claude Desktop (ported to Electron 32, and the current 19.39), the ChatGPT app 26.12, Codex CLI, Chrome 159 adapted (or the official 128), current Firefox, VS Code 1.151 adapted (or 1.97.2), Discord 0.0.421, Spotify 1.2.37.701, GitHub Desktop 3.4.16, Node 22, ffmpeg, Python 3.12 and DisplayLink Manager 1.4.0.
 
 **Which browser should I use on a Mac with High Sierra or Mojave?**
 Firefox 115 ESR, which still gets security patches until March 2027. Chrome stopped at version 116 on those systems.

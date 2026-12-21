@@ -36,7 +36,7 @@ T = {
         "faq_h": "## Preguntas frecuentes",
         "faq": [
             ("¿Qué apps funcionan en macOS Catalina?",
-             "Muchas más de las que dicen las webs oficiales: probamos en Catalina Claude Code, Claude Desktop (port a Electron 32), Codex CLI, Chrome 128, Firefox actual, VS Code 1.97.2, Spotify 1.2.37.701, GitHub Desktop 3.4.16, Node 22, ffmpeg, Python 3.12 y DisplayLink Manager 1.4.0."),
+             "Muchas más de las que dicen las webs oficiales: probamos en Catalina Claude Code, Claude Desktop (port a Electron 32 y la 19.39 actual), la app de ChatGPT 26.12, Codex CLI, Chrome 159 adaptado (o el 128 oficial), Firefox actual, VS Code 1.151 adaptado (o el 1.97.2), Discord 0.0.421, Spotify 1.2.37.701, GitHub Desktop 3.4.16, Node 22, ffmpeg, Python 3.12 y DisplayLink Manager 1.4.0."),
             ("¿Qué navegador uso en un Mac con High Sierra o Mojave?",
              "Firefox 115 ESR, que sigue recibiendo parches de seguridad hasta marzo de 2027. Chrome se quedó en la versión 116 en esos sistemas."),
             ("¿Cuál es la última versión de Spotify para mi Mac antiguo?",
@@ -74,7 +74,7 @@ T = {
         "faq_h": "## FAQ",
         "faq": [
             ("What apps work on macOS Catalina?",
-             "Many more than the official sites say: on Catalina we tested Claude Code, Claude Desktop (ported to Electron 32), Codex CLI, Chrome 128, current Firefox, VS Code 1.97.2, Spotify 1.2.37.701, GitHub Desktop 3.4.16, Node 22, ffmpeg, Python 3.12 and DisplayLink Manager 1.4.0."),
+             "Many more than the official sites say: on Catalina we tested Claude Code, Claude Desktop (ported to Electron 32, and the current 19.39), the ChatGPT app 26.12, Codex CLI, Chrome 159 adapted (or the official 128), current Firefox, VS Code 1.151 adapted (or 1.97.2), Discord 0.0.421, Spotify 1.2.37.701, GitHub Desktop 3.4.16, Node 22, ffmpeg, Python 3.12 and DisplayLink Manager 1.4.0."),
             ("Which browser should I use on a Mac with High Sierra or Mojave?",
              "Firefox 115 ESR, which still gets security patches until March 2027. Chrome stopped at version 116 on those systems."),
             ("What is the last Spotify version for my old Mac?",
