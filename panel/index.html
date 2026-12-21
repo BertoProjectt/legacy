@@ -387,6 +387,10 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
   <h2>Botones</h2>
   <p class="lede">Clics de cada botón en los últimos 30 días, en su sitio de la web.</p>
   <div class="mocks" id="mocks"></div>
+  <div class="cols">
+   <div><h3>Zonas más pulsadas</h3><ol class="rank" id="wzon"></ol></div>
+   <div><h3>Lo más pulsado dentro de la web</h3><ol class="rank" id="wclk"></ol></div>
+  </div>
  </section>
 
  <section class="web" id="repo">
@@ -739,6 +743,9 @@ function renderWeb(){
   $('ps-web').textContent=nf.format(T.people)+(T.people===1?' persona':' personas')+' · '+nf.format(w.views7)+' visitas en 7 días'}
   rank($('wsrc'),joinSrc(w.sources||[],codes),'Todavía no hay visitas.');
   renderMocks(w);
+  {const zn={'mas-guias':'Más guías (final de guía)',buscador:'Buscador',faq:'Preguntas frecuentes',idioma:'Cambio de idioma',copiar:'Botón Copiar',aviso:'Aviso de guías',menu:'Menú',portada:'Portada',pie:'Pie',tabla:'Tablas',guia:'Texto de las guías','donar-ventana':'Ventana de donar',otro:'Otros'};
+   rank($('wzon'),(w.clickPlaces||[]).map(([k,n])=>[zn[k]||k,n]),'Se mide desde el 21 de diciembre.');
+   rank($('wclk'),(w.clicks||[]).slice(0,10).map(([k,n])=>{const i=k.indexOf(' · ');return [k.slice(i+3),n,'en '+(zn[k.slice(0,i)]||k.slice(0,i)).toLowerCase()]}),'Se mide desde el 21 de diciembre.')}
   rank($('wout'),links(['★ Botón Estrella','Botón Donar (Ko-fi)','Botón Preguntar en GitHub','GitHub del proyecto','BertoProject','TikTok','Instagram','YouTube','Órbita Webs'],splitCta(w.outs),o=>o.cta?Object.entries(o.place).map(([k,v])=>'en '+(placeName[k]||k)+' '+v).join(', '):'inglés '+o.en+' · español '+o.es+' · '+Object.entries(o.place).map(([k,v])=>(placeName[k]||k)+' '+v).join(', ')),'');
  }
  renderRepo();
