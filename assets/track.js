@@ -1,6 +1,7 @@
 // Contador de visitas propio de /legacy_: sin cookies y sin guardar la IP.
 // Apunta la página vista, el idioma y de dónde llega la visita (?ref=, utm_source o la web anterior),
-// y los clics a enlaces que salen de la web (GitHub, redes). Las visitas del dueño del panel no cuentan.
+// los clics a enlaces que salen de la web (GitHub, redes) y, desde el 21-12-2026, los clics dentro de la web
+// (enlaces internos, botones, preguntas frecuentes) para ver qué se usa. Las visitas del dueño del panel no cuentan.
 (function () {
   try {
     if (navigator.webdriver || localStorage.getItem('legacy-panel-key')) return;
@@ -36,9 +37,39 @@
     if (a.closest('.doc, main')) return 'guia';
     return 'otro';
   }
+  // Zona de la página donde está el botón o enlace (más fina que place() para los clics internos).
+  function zone(el) {
+    if (el.dataset && el.dataset.cta) return place(el);
+    var z = [['#aviso', 'aviso'], ['.more', 'mas-guias'], ['.finder', 'buscador'], ['.faq', 'faq'], ['.lang', 'idioma'],
+             ['pre', 'copiar'], ['.kofi', 'donar-ventana'], ['header, .bar, nav', 'menu'], ['.hero', 'portada'],
+             ['footer', 'pie'], ['table', 'tabla'], ['.doc, main', 'guia']];
+    for (var i = 0; i < z.length; i++) if (el.closest(z[i][0])) return z[i][1];
+    return 'otro';
+  }
+  function label(el) { return (el.getAttribute('aria-label') || el.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 60); }
   document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('a[href]');
-    if (!a || !a.hostname || a.hostname === location.hostname) return;
-    send({ k: 'out', t: (a.hostname.replace(/^www\./, '') + a.pathname).slice(0, 200), w: place(a) });
+    if (!e.target.closest) return;
+    var a = e.target.closest('a[href]');
+    if (a && a.hostname && a.hostname !== location.hostname) {
+      send({ k: 'out', t: (a.hostname.replace(/^www\./, '') + a.pathname).slice(0, 200), w: place(a) });
+      return;
+    }
+    // Clics dentro de la web: enlaces internos, botones y preguntas frecuentes (solo al abrirlas).
+    var t = '';
+    var el = a;
+    if (a) {
+      t = (a.pathname === location.pathname && a.hash) ? a.hash : a.pathname + (a.hash || '');
+    } else {
+      el = e.target.closest('button, summary, [role="button"]');
+      if (!el) return;
+      if (el.tagName === 'SUMMARY') {
+        var d = el.parentNode;
+        if (d && d.open) return;
+        t = 'faq: ' + label(el);
+      } else {
+        t = 'btn: ' + label(el);
+      }
+    }
+    send({ k: 'click', t: t.slice(0, 200), w: zone(el) });
   }, true);
 })();
