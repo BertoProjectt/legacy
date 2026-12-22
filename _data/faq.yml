@@ -720,6 +720,72 @@ mac-antiguo/telegram/README.en.md:
   a: Because macOS is running it from a temporary read-only copy (App Translocation). Drag Telegram to Applications with Finder and open it from there.
 - q: Do I need to upgrade macOS to use Telegram?
   a: No. From High Sierra on the current version works, and for older systems Telegram keeps the last compatible version.
+mac-antiguo/photoshop/README.md:
+- q: ¿Cuál es la última versión de Photoshop para macOS Catalina?
+  a: Photoshop 2022 (23.x). Photoshop 2023 (24.x) pide macOS 11 Big Sur, según los requisitos de Adobe.
+- q: ¿Qué Photoshop funciona en Mojave o High Sierra?
+  a: En Mojave, Photoshop 2021 (22.x). En High Sierra, Photoshop 2020 (21.x).
+- q: ¿Qué Photoshop instalo en Big Sur o Monterey?
+  a: El último que Adobe listaba para los dos es Photoshop 2024 (25.x). La 26 no se instala en Big Sur, y en Monterey Adobe dejó de listarla.
+- q: ¿Puedo descargar todavía Photoshop 2022 desde Creative Cloud?
+  a: Adobe indica que solo ofrece la versión actual y la anterior. Si no lo tenías ya instalado, lo normal es que no aparezca.
+- q: ¿Por qué Creative Cloud no se instala en mi Mac?
+  a: Porque la app de Creative Cloud pide macOS 12 Monterey o posterior.
+mac-antiguo/photoshop/README.en.md:
+- q: What is the last Photoshop version for macOS Catalina?
+  a: Photoshop 2022 (23.x). Photoshop 2023 (24.x) needs macOS 11 Big Sur, per Adobe's requirements.
+- q: Which Photoshop works on Mojave or High Sierra?
+  a: On Mojave, Photoshop 2021 (22.x). On High Sierra, Photoshop 2020 (21.x).
+- q: Which Photoshop should I install on Big Sur or Monterey?
+  a: The last one Adobe listed for both is Photoshop 2024 (25.x). Version 26 can't be installed on Big Sur, and Adobe stopped listing Monterey for it.
+- q: Can I still download Photoshop 2022 from Creative Cloud?
+  a: Adobe states it only offers the current version and the one before. If you didn't already have it installed, it normally won't show up.
+- q: Why won't Creative Cloud install on my Mac?
+  a: Because the Creative Cloud app needs macOS 12 Monterey or later.
+mac-antiguo/teams/README.md:
+- q: ¿Funciona Teams en macOS Catalina?
+  a: 'La app no. En el navegador sí: Microsoft admite las tres últimas versiones de Firefox, y el Firefox actual todavía se instala en Catalina.'
+- q: ¿Funciona la app de Teams en macOS Monterey o Big Sur?
+  a: No. Microsoft solo admite las tres versiones más recientes de macOS. Usa Teams en el Firefox actual.
+- q: ¿Puedo instalar una versión antigua de Teams?
+  a: No sirve. El Teams clásico terminó el 1 de julio de 2025.
+- q: ¿Y en Mojave o High Sierra?
+  a: 'No hay forma admitida: el último Firefox allí es el 115 ESR y Microsoft pide una de las tres últimas versiones. Si la web no carga, entra a la reunión desde el móvil.'
+- q: ¿Por qué no me vale Chrome?
+  a: En Catalina se quedó en la 128, en Big Sur en la 138 y en Monterey en la 150, y Microsoft pide una de las tres últimas.
+mac-antiguo/teams/README.en.md:
+- q: Does Teams work on macOS Catalina?
+  a: 'The app doesn''t. In the browser it does: Microsoft supports the latest three versions of Firefox, and current Firefox still installs on Catalina.'
+- q: Does the Teams app work on macOS Monterey or Big Sur?
+  a: No. Microsoft only supports the three most recent versions of macOS. Use Teams in current Firefox.
+- q: Can I install an old version of Teams?
+  a: It's no use. Classic Teams ended on July 1, 2025.
+- q: What about Mojave or High Sierra?
+  a: 'There''s no supported way: the last Firefox there is 115 ESR and Microsoft asks for one of the latest three versions. If the website doesn''t load, join the meeting from your phone.'
+- q: Why won't Chrome do?
+  a: It stopped at 128 on Catalina, 138 on Big Sur and 150 on Monterey, and Microsoft asks for one of the latest three.
+mac-antiguo/minecraft/README.md:
+- q: ¿Funciona Minecraft en macOS Catalina?
+  a: 'El lanzador sí: macOS 10.15 es su mínimo. La versión actual del juego pide macOS 12; Mojang dice que en equipos por debajo debería arrancar, sin garantía. Si falla, elige una versión anterior en el lanzador.'
+- q: ¿Funciona Minecraft en Mojave o High Sierra?
+  a: El lanzador ya no recibe actualizaciones por debajo de macOS 10.15, así que no hay una forma admitida.
+- q: ¿Qué versión de Minecraft elijo en un Mac antiguo?
+  a: Prueba primero la actual. Si no arranca, una con Java 21 (desde la 1.20.5 hasta antes de la 26.1), luego la 1.20.4 y por último la 1.16.5.
+- q: ¿Tengo que instalar Java en el Mac?
+  a: No. El lanzador oficial descarga la versión de Java que necesita cada versión del juego.
+- q: ¿Y Minecraft Bedrock?
+  a: No hay versión de Bedrock para Mac. En un Mac se juega a Java Edition.
+mac-antiguo/minecraft/README.en.md:
+- q: Does Minecraft work on macOS Catalina?
+  a: 'The launcher does: macOS 10.15 is its minimum. The current game asks for macOS 12; Mojang says it should still launch on computers below that, with no guarantee. If it fails, pick an earlier version in the launcher.'
+- q: Does Minecraft work on Mojave or High Sierra?
+  a: The launcher no longer gets updates below macOS 10.15, so there is no supported way.
+- q: Which Minecraft version should I pick on an old Mac?
+  a: Try the current one first. If it won't start, one with Java 21 (from 1.20.5 up to before 26.1), then 1.20.4 and finally 1.16.5.
+- q: Do I have to install Java on the Mac?
+  a: No. The official launcher downloads the Java version each game version needs.
+- q: What about Minecraft Bedrock?
+  a: There is no Bedrock version for the Mac. On a Mac you play Java Edition.
 mac-antiguo/obs/README.md:
 - q: ¿Cuál es la última versión de OBS para macOS Catalina?
   a: OBS Studio 29.0.2, según la tabla oficial de versiones de OBS para macOS.

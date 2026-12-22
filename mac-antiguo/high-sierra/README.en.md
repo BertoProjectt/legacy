@@ -4,7 +4,7 @@
 
 > **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 10.13 High Sierra**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on High Sierra is labelled.
 
-**All 37 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1013-high-sierra).
+**All 40 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1013-high-sierra).
 
 ## Last version of each app on High Sierra
 
@@ -24,6 +24,9 @@
 | **[Discord](../discord/README.en.md)** | **0.0.297** (0.0.298 needs 10.15) |
 | **[Zoom](../zoom/README.en.md)** | 6.7.6, can no longer join meetings (use the web client) |
 | **[Telegram](../telegram/README.en.md)** | Current (needs 10.13) |
+| **[Photoshop](../photoshop/README.en.md)** | **21 (2020)** |
+| **[Microsoft Teams](../teams/README.en.md)** | ❌ No: no browser meets the minimum |
+| **[Minecraft Java](../minecraft/README.en.md)** | ❌ No: the launcher is no longer supported |
 | **[OBS Studio](../obs/README.en.md)** | **27.2.4** |
 | **[Steam](../steam/README.en.md)** | ❌ No: the client is no longer supported |
 | **[Slack](../slack/README.en.md)** | ❌ No: no browser meets the minimum |

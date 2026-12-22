@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia.** La última versión de **Chrome, Firefox, Spotify, VS Code, GitHub Desktop y Claude** que funciona en **macOS 10.12 Sierra** y **OS X 10.11 El Capitan**, los sistemas de muchos Mac de 2008 a 2010, sin actualizar. Sale de las notas oficiales y del código fuente de cada fabricante ([fuentes](#fuentes)); nada de esto está probado en Sierra ni en El Capitan, y se dice.
 
-**Las 37 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1012-sierra).
+**Las 40 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1012-sierra).
 
 ## Última versión de cada app en Sierra y El Capitan
 
@@ -22,6 +22,9 @@
 | **[Microsoft Office](../office/)** (Word, Excel, PowerPoint) | **16.30** (la 16.31 pide 10.13) | Sin datos |
 | **[Telegram](../telegram/)** | **4.9.9** (oficial, de Telegram) | **2.4.4** (oficial, de Telegram) |
 | **[Zoom](../zoom/)** | ❌ Zoom lo dejó en 2024 | ❌ |
+| **[Photoshop](../photoshop/)** | Sin datos | Sin datos |
+| **[Microsoft Teams](../teams/)** | ❌ No: ningún navegador llega al mínimo | ❌ No: ningún navegador llega al mínimo |
+| **[Minecraft Java](../minecraft/)** | ❌ No: el lanzador ya no tiene soporte | ❌ No: el lanzador ya no tiene soporte |
 | **[OBS Studio](../obs/)** | **24.0.6** | **21.1.1** |
 | **[Steam](../steam/)** | ❌ No: el cliente ya no tiene soporte | ❌ No: el cliente ya no tiene soporte |
 | **[Slack](../slack/)** | ❌ No: ningún navegador llega al mínimo | ❌ No: ningún navegador llega al mínimo |

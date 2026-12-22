@@ -4,7 +4,7 @@
 
 > **Status: 📚 reference.** The last version of **Chrome, Firefox, Spotify, VS Code, GitHub Desktop and Claude** that runs on **macOS 10.12 Sierra** and **OS X 10.11 El Capitan**, the systems of many 2008–2010 Macs, without upgrading. It comes from each vendor's official notes and source code ([sources](#sources)); nothing here is tested on Sierra or El Capitan, and it says so.
 
-**All 37 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1012-sierra).
+**All 40 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1012-sierra).
 
 ## Last version of each app on Sierra and El Capitan
 
@@ -22,6 +22,9 @@
 | **[Microsoft Office](../office/README.en.md)** (Word, Excel, PowerPoint) | **16.30** (16.31 needs 10.13) | No data |
 | **[Telegram](../telegram/README.en.md)** | **4.9.9** (official, from Telegram) | **2.4.4** (official, from Telegram) |
 | **[Zoom](../zoom/README.en.md)** | ❌ Zoom dropped it in 2024 | ❌ |
+| **[Photoshop](../photoshop/README.en.md)** | No data | No data |
+| **[Microsoft Teams](../teams/README.en.md)** | ❌ No: no browser meets the minimum | ❌ No: no browser meets the minimum |
+| **[Minecraft Java](../minecraft/README.en.md)** | ❌ No: the launcher is no longer supported | ❌ No: the launcher is no longer supported |
 | **[OBS Studio](../obs/README.en.md)** | **24.0.6** | **21.1.1** |
 | **[Steam](../steam/README.en.md)** | ❌ No: the client is no longer supported | ❌ No: the client is no longer supported |
 | **[Slack](../slack/README.en.md)** | ❌ No: no browser meets the minimum | ❌ No: no browser meets the minimum |
