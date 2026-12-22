@@ -172,6 +172,25 @@ ANTHROPIC_MODEL=claude-sonnet-5-5 claude
 
 Older models you can still request by ID: `claude-fable-5-1`, `claude-opus-5`, `claude-sonnet-5`, `claude-opus-4-8`, `claude-opus-4-7`, `claude-sonnet-4-6` and `claude-haiku-4-5`. Aliases and IDs per the [official Claude Code docs](https://code.claude.com/docs/en/model-config) (December 2026); Opus 5.6 and Sonnet 5.6 per the [2.1.354 release notes](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md).
 
+**Every model visible in `/model`** (tested with 2.1.355): the menu folds older ones under "More models". To see them all and pick with the arrow keys, add this to `~/.claude/settings.json` (make a copy first). With `replaceBuiltInOptions` the list is fixed: when a new model comes out, add it yourself or remove `modelPicker`.
+
+```json
+{
+  "model": "claude-opus-5-6",
+  "modelPicker": {
+    "replaceBuiltInOptions": true,
+    "options": [
+      { "model": "claude-opus-5-6", "label": "Opus 5.6" },
+      { "model": "claude-sonnet-5-6", "label": "Sonnet 5.6" },
+      { "model": "claude-fable-5-2", "label": "Fable 5.2" },
+      { "model": "claude-haiku-5-5", "label": "Haiku 5.5" },
+      { "model": "claude-opus-5-5", "label": "Opus 5.5" },
+      { "model": "claude-sonnet-5-5", "label": "Sonnet 5.5" }
+    ]
+  }
+}
+```
+
 **Effort** (how much it thinks before answering; Opus 5.6, Opus 5.5, Fable 5.2, Sonnet 5.6, Sonnet 5.5 and Haiku 5.5 default to `medium`):
 
 ```
@@ -228,6 +247,7 @@ alias claude-new="\"$CC\""
 | `Permission to use Bash has been denied because Claude Code is running in don't ask mode` | `defaultPermissionMode: dontAsk` | `/config` → `default` or `acceptEdits`, `claude --permission-mode default`, or `Shift+Tab` |
 | `ERROR Failed to initialize NumberFormat` at startup (e.g. `claude --continue`) | Catalina's ICU 64 does not understand the number skeletons Claude Code asks for (`integer-width/*`, ICU 67+). Not locale-related: changing `LANG`/`LC_ALL` does not help | `git pull` the repo and re-run `actualizar-claude-code.sh` (fixed 2026-12-14) |
 | `claude` opens an old version although `~/.local/bin/claude` is the new one | Another `claude` comes first in `$PATH` (nvm or `~/.npm-global/bin`), or a script of yours finds it with `command -v claude` | `type -a claude` lists them all in order. Put `export PATH="$HOME/.local/bin:$PATH"` at the **end** of `~/.profile` (after nvm) and `~/.zshrc`, use the full path `$HOME/.local/bin/claude` in your scripts and open a new terminal |
+| `/model` shows `cc-update-required-1` as a "Custom model", and it is the default | A placeholder that is not a real model was saved in `~/.claude/settings.json` | Change `"model"` to `"claude-opus-5-6"` in that file, or pick another one in `/model` |
 | Claude Code UI is in English | No official UI language setting | Answers can be in your language via `~/.claude/CLAUDE.md` |
 
 ## Revert
