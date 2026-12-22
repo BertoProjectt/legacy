@@ -24,7 +24,8 @@ if [ "$(uname -m)" != "x86_64" ]; then
 fi
 
 case "$SO" in
-  10.13*|10.14*)  VER="1.2.20.1218"; URL="$WEB/20260131133647id_/$CDN/spotify-autoupdate-1.2.20.1218.g02aff7a4-247.tbz" ;;
+  10.13*|10.14*)  VER="1.2.20.1218"; URL="$WEB/20260131133647id_/$CDN/spotify-autoupdate-1.2.20.1218.g02aff7a4-247.tbz"
+                  VER2="1.2.20.1216" ;;  # la del .dmg oficial / the one in the official .dmg
   10.15*)         VER="1.2.37.701";  URL="$WEB/20260131143352id_/$CDN/spotify-autoupdate-1.2.37.701.ge66eb7bc-1227.tbz" ;;
   11|11.*|10.16*) VER="1.2.66.447";  URL="$WEB/20260131145810id_/$CDN/spotify-autoupdate-1.2.66.447.g4e37e896-538.tbz" ;;
   10.11*|10.12*)  VER="1.1.89.862";  URL="$WEB/20230311034558id_/http://download.scdn.co/Spotify-10.11-12.dmg"

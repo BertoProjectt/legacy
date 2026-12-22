@@ -153,14 +153,14 @@ defaults:
       title: "How to install Spotify on macOS Catalina (1.2.37.701)"
       lang: en
       locale: en_US
-      description: "Last Spotify version for macOS Catalina is 1.2.37.701. Install it signed by Spotify, with the new icon, updates blocked and Alexa support."
+      description: "The last Spotify for macOS Catalina is 1.2.37.701. Download Spotify's original Spotify-10.15.dmg, signature checked, or install it with one command."
   - scope:
       path: "macos-catalina/spotify/README.md"
     values:
       title: "Cómo instalar Spotify en macOS Catalina (1.2.37.701)"
       lang: es
       locale: es_ES
-      description: "La última versión de Spotify para macOS Catalina es la 1.2.37.701. Instálala firmada por Spotify, con el icono nuevo, sin actualizaciones y con Alexa."
+      description: "El último Spotify para macOS Catalina es la 1.2.37.701. Descarga el Spotify-10.15.dmg original, con la firma comprobada, o instálalo con un comando."
   - scope:
       path: "macos-catalina/ffmpeg/README.en.md"
     values:

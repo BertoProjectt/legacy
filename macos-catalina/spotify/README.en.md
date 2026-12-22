@@ -7,7 +7,7 @@
 | Fact sheet | |
 |---|---|
 | Status | ✅ Works |
-| Difficulty | Medium · ad-hoc signature |
+| Difficulty | Easy with the `.dmg` · medium with the script (ad-hoc signature) |
 | Source | Old official release (Spotify signature verified), a copy of Spotify's CDN on the Internet Archive |
 | Security | No security updates; Spotify may block the version. Re-signed ad-hoc because of the new icon. |
 | Works | **1.2.37.701** (`LSMinimumSystemVersion` 10.15.0, Intel x86_64, signed by Spotify, team `2FNC3A47ZF`, sealed 3 May 2024) |
@@ -16,6 +16,17 @@
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |
 
 ## Quick install
+
+**Easiest, by dragging the app:** with Firefox, download [**Spotify's original `Spotify-10.15.dmg`**](https://web.archive.org/web/20240823123425id_/https://download.scdn.co/Spotify-10.15.dmg), open it and drag **Spotify** to **Applications**. Before opening Spotify, paste this in Terminal so it doesn't update to a version that no longer opens:
+
+```bash
+U="$HOME/Library/Application Support/Spotify/PersistentCache/Update"
+mkdir -p "$U" && chflags uchg "$U"
+```
+
+It's the installer Spotify had for Catalina: it contains 1.2.37.701 and keeps its full signature (team `2FNC3A47ZF`, SHA-256 `9c09ba57ea646e49a094e2982930ff02186dd54b273989e7a87b2187dc2e412b`). The Internet Archive is slow: it can take 20 minutes.
+
+**Or with the script**, which does the same and also sets the new icon and removes the out-of-date system notice:
 
 ```bash
 curl -fsSLO https://raw.githubusercontent.com/BertoProjectt/legacy/main/macos-catalina/spotify/instalar-spotify-catalina.sh
@@ -31,7 +42,7 @@ To read the script before running it, stop before the line that runs it and type
 - The current installer (`https://download.scdn.co/Spotify.dmg`, **1.3.11.2657**) requires **macOS 13.0** (`minos 13.0`, SDK 27), links `UniformTypeIdentifiers.framework` (macOS 11+) and a modern Chromium Embedded Framework — **not portable** with bridge dylibs.
 - On Catalina the installer says *"Unsupported Platform"*.
 - Old versions can no longer be downloaded: `upgrade.scdn.co` returns **403 Forbidden** for every `.tbz` (even with Spotify's User-Agent).
-- **Beware of "10.15 installers"** going around, such as a supposed `Spotify-10.15.dmg`: we found no official one. The official installer (`download.scdn.co/Spotify.dmg`) always ships the current version, which needs macOS 13. This guide uses Spotify's original file and checks its signature.
+- The official `Spotify-10.15.dmg` **is no longer on Spotify's site** (404 error), but the Internet Archive copy linked above remains. Don't trust the ones other sites offer.
 
 ## The solution
 
@@ -169,7 +180,7 @@ Yes. Spotify Connect works, so you can play on an Echo Dot from the Mac app.
 It installs and launches today. Spotify may block old versions from signing in at some point, and this guide will note it if that happens.
 
 **Is there an official Spotify-10.15.dmg?**
-We found none. The official installer always ships the current version, which needs macOS 13, and Spotify no longer serves old versions from its site. The 1.2.37.701 build in this guide comes from a copy of Spotify's original file, with its signature checked.
+Yes. Spotify had it on its server (download.scdn.co) and the Internet Archive saved a copy in August 2024, linked at the top of this guide. We downloaded and checked it: it contains 1.2.37.701, needs macOS 10.15 and keeps Spotify's full signature (team 2FNC3A47ZF).
 
 **Does the Spotify web player work on Catalina?**
 It should: Spotify supports Firefox, and the current Firefox still ships for macOS 10.15. We use the desktop app. It plays music without installing anything, but it can't download songs for offline listening.
