@@ -44,6 +44,12 @@
   <link rel="icon" type="image/png" sizes="96x96" href="{{ '/assets/icon-96.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  {%- comment -%} La línea de fechas sale en la página principal de «Mac antiguo» y de «Windows antiguo» {%- endcomment -%}
+  {%- assign linea = false -%}{%- if page.dir == "/mac-antiguo/" or page.dir == "/windows-antiguo/" -%}{%- assign linea = true -%}{%- endif -%}
+  {%- if linea %}
+  <link rel="stylesheet" href="/assets/icons.css?v={{ site.time | date: '%s' }}">
+  <link rel="stylesheet" href="/assets/piezas.css?v={{ site.time | date: '%s' }}">
+  {%- endif %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -130,6 +136,11 @@
     {%- else -%}
     {{ content }}
     {%- endif %}
+    {%- if linea %}
+    <h2 id="{% if es %}fechas{% else %}dates{% endif %}">{% if es %}Lo que ya se fue y lo que viene{% else %}What's gone, and what's next{% endif %}</h2>
+    <p>{% if es %}Cuándo deja cada app un sistema antiguo, con la fuente de cada fecha. Se revisa todas las semanas.{% else %}When each app drops an old system, with the source of every date. Reviewed every week.{% endif %}</p>
+    {% include piezas/fechas.html es=es %}
+    {%- endif %}
     {% if pair and dir contains "/" %}{% if section == "windows-antiguo" %}{% include mas-windows.html es=es dir=dir %}{% else %}{% include mas-guias.html es=es dir=dir %}{% endif %}{% endif %}
     {% if section == "windows-antiguo" %}{% include star.html es=es win=true %}{% else %}{% include star.html es=es %}{% endif %}
     {% include pregunta.html es=es %}
@@ -147,6 +158,9 @@
   {%- comment -%} Solo en la página de prueba pruebas/donar-con-widget: widget flotante oficial de Ko-fi, para comparar su velocidad. {%- endcomment %}
   <script src="https://storage.ko-fi.com/cdn/scripts/overlay-widget.js"></script>
   <script>kofiWidgetOverlay.draw('bertoproject', {'type': 'floating-chat', 'floating-chat.donateButton.text': 'Donar', 'floating-chat.donateButton.background-color': '#0a66c2', 'floating-chat.donateButton.text-color': '#fff'});</script>
+  {%- endif %}
+  {%- if linea %}
+  <script src="/assets/piezas.js?v={{ site.time | date: '%s' }}" defer></script>
   {%- endif %}
   {%- if page.dir contains "que-funciona" %}
   <script src="/assets/buscador.js" defer></script>

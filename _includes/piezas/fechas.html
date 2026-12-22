@@ -1,0 +1,38 @@
+{%- comment -%} Línea de fechas: lo que ya se fue y lo que viene. Datos: _data/linea.yml (se revisa cada semana). assets/piezas.js separa
+lo pasado de lo que falta según el día, así que no hace falta volver a compilar. Uso: include piezas/fechas.html es=true {%- endcomment -%}
+{%- if include.es -%}{%- assign meses = "ene,feb,mar,abr,may,jun,jul,ago,sep,oct,nov,dic" | split: "," -%}{%- else -%}{%- assign meses = "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec" | split: "," -%}{%- endif -%}
+{%- assign anyo = "" -%}
+<div class="linea" id="{% if include.es %}fechas{% else %}dates{% endif %}-linea">
+  <div class="linea__top">
+    <div class="linea__filtros" role="group" aria-label="{% if include.es %}Filtrar por sistema{% else %}Filter by system{% endif %}">
+      <button type="button" data-s="" aria-pressed="true">{% if include.es %}Todo{% else %}All{% endif %}</button>
+      <button type="button" data-s="high-sierra" aria-pressed="false">High Sierra</button>
+      <button type="button" data-s="mojave" aria-pressed="false">Mojave</button>
+      <button type="button" data-s="catalina" aria-pressed="false">Catalina</button>
+      <button type="button" data-s="big-sur" aria-pressed="false">Big Sur</button>
+      <button type="button" data-s="monterey" aria-pressed="false">Monterey</button>
+      <button type="button" data-s="win7" aria-pressed="false">Windows 7 {% if include.es %}y{% else %}and{% endif %} 8.1</button>
+      <button type="button" data-s="win10" aria-pressed="false">Windows 10</button>
+    </div>
+    <div class="linea__nav">
+      <button type="button" data-ir="-1" aria-label="{% if include.es %}Ver antes{% else %}Earlier{% endif %}"><i class="ph-light ph-arrow-right" aria-hidden="true"></i></button>
+      <button type="button" data-ir="0">{% if include.es %}Hoy{% else %}Today{% endif %}</button>
+      <button type="button" data-ir="1" aria-label="{% if include.es %}Ver después{% else %}Later{% endif %}"><i class="ph-light ph-arrow-right" aria-hidden="true"></i></button>
+    </div>
+  </div>
+  <ol class="linea__ol" tabindex="0" aria-label="{% if include.es %}Fechas en las que cada app deja un sistema antiguo{% else %}Dates when each app drops an old system{% endif %}">
+    {%- for x in site.data.linea -%}
+    {%- assign a = x.f | slice: 0, 4 -%}{%- assign m = x.f | slice: 5, 2 | plus: 0 | minus: 1 -%}{%- assign d = x.f | slice: 8, 2 -%}
+    <li data-f="{{ x.f }}" data-s="{{ x.sis | join: ' ' }}"{% if a != anyo %} data-a="{{ a }}"{% endif %}>
+      <time datetime="{{ x.f }}">{% if d != "" and d != nil %}{{ d | plus: 0 }} {% endif %}{{ meses[m] }} {{ a }}</time>
+      <div class="linea__c">
+        <span class="linea__l"><img src="/assets/models/logos/{{ x.logo }}.svg" alt="" width="24" height="24" loading="lazy"></span>
+        <h3>{% if include.es %}{{ x.es }}{% else %}{{ x.en }}{% endif %}</h3>
+        <p>{% if include.es %}{{ x.es_s }}{% else %}{{ x.en_s }}{% endif %}</p>
+        <p class="linea__pie"><span class="linea__q">{% if x.previsto %}{% if include.es %}previsto{% else %}planned{% endif %}{% endif %}</span>{% if x.ref %}<a href="/{{ x.ref }}/{% unless include.es %}README.en.html{% endunless %}">{% if include.es %}Guía{% else %}Guide{% endif %}</a>{% endif %}<a href="{{ x.src }}" rel="nofollow noopener">{% if include.es %}Fuente{% else %}Source{% endif %}</a></p>
+      </div>
+    </li>
+    {%- assign anyo = a -%}
+    {%- endfor %}
+  </ol>
+</div>

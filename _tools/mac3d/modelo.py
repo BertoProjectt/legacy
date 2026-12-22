@@ -1,7 +1,10 @@
 """Modela el MacBook Pro Retina de 13" (finales de 2013) de la portada y calcula sus luces con Blender.
 
     pip install bpy==4.5.18 numpy pillow     (Python 3.11)
-    python _tools/mac3d/modelo.py <carpeta de trabajo> <fuente.ttf> [muestras]
+    python _tools/mac3d/modelo.py <carpeta de trabajo> <fuente.ttf> [muestras] [liso]
+
+Con «liso» sale el portátil de «Elige tu macOS» (mac-liso.glb): sin puertos ni altavoces en los lados y sin nombre bajo la
+pantalla. Usa las mismas sombras (deck.jpg y glow.jpg), así que no las vuelve a calcular.
 
 Medidas reales en centímetros. x = derecha, y = fondo, z = arriba; la parte de delante mira a -y.
 Después: node comprimir.mjs <carpeta>/mac.glb, y portada.js se empaqueta con npm run build (los dos en esta carpeta).
@@ -20,7 +23,8 @@ from mathutils.geometry import tessellate_polygon
 from PIL import Image, ImageDraw, ImageFont
 
 OUT, FONT = sys.argv[1].rstrip("/"), sys.argv[2]
-SAMPLES = int(sys.argv[3]) if len(sys.argv) > 3 else 256
+LISO = "liso" in sys.argv[3:]
+SAMPLES = int(sys.argv[3]) if len(sys.argv) > 3 and sys.argv[3].isdigit() else 256
 
 W, D = 31.4, 21.9          # ancho y fondo
 TOP = 1.0                 # altura de la carcasa (la base)
@@ -136,6 +140,8 @@ cut(base, c)
 cut(base, loft("c", 26.2, 2.4, 0.12, [(0, 0.5), (0, TOP + 1)], "black", 3, 0, D / 2 - 1.12 + 1.2))
 LEFT = [(8.35, 1.75, 0.3), (6.25, 0.86, 0.42), (4.75, 0.86, 0.42), (2.95, 1.32, 0.42), (1.35, 0.36, 0.36), (0.65, 0.09, 0.09), (0.4, 0.09, 0.09)]
 RIGHT = [(8.1, 1.52, 0.42), (5.9, 1.32, 0.42), (2.6, 2.5, 0.22)]
+if LISO:
+    LEFT, RIGHT = [], []
 for x, ports in ((-W / 2, LEFT), (W / 2, RIGHT)):
     for y, l, h in ports:
         cut(base, pill_x("c", x, y, 0.7, l, h, "black"))
@@ -259,8 +265,10 @@ camd = bpy.data.cameras.new("top"); camd.type = "ORTHO"; camd.clip_end = 200
 top = bpy.data.objects.new("top", camd); scene.collection.objects.link(top); scene.camera = top
 ground = add("ground", [(-90, -90, -7.8), (90, -90, -7.8), (90, 90, -7.8), (-90, 90, -7.8)], [(0, 1, 2, 3)], "ground")
 MATS["ground"].node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (0.75, 0.75, 0.75, 1)
-model = [o for o in scene.objects if o.type == "MESH" and o is not ground]
 lidparts = [shell, gasket, glass, disp, chin, cam, mark]
+if LISO:
+    lidparts.remove(chin); bpy.data.objects.remove(chin)
+model = [o for o in scene.objects if o.type == "MESH" and o is not ground]
 clay = bpy.data.materials.new("clay"); clay.use_nodes = True
 cb = clay.node_tree.nodes["Principled BSDF"]
 cb.inputs["Base Color"].default_value = (0.5, 0.5, 0.5, 1); cb.inputs["Roughness"].default_value = 1; cb.inputs["Specular IOR Level"].default_value = 0
@@ -271,6 +279,8 @@ def shoot(name, w, h, px, center=(0, 0)):
     top.location = (center[0], center[1], 60)
     scene.render.resolution_x, scene.render.resolution_y = px, round(px * h / w)
     scene.render.filepath = f"{OUT}/{name}.exr"
+    if LISO:                                           # mismas sombras que el otro: no hace falta calcularlas
+        return np.ones((8, 8), np.float32)
     bpy.ops.render.render(write_still=True)
     im = bpy.data.images.load(f"{OUT}/{name}.exr")
     im.colorspace_settings.name = "Non-Color"
@@ -448,8 +458,9 @@ for part, obs in groups.items():
     obs[0].name = obs[0].data.name = part
 bpy.ops.object.select_all(action="SELECT")
 print("triángulos:", sum(len(p.vertices) - 2 for o in scene.objects for p in o.data.polygons))
-bpy.ops.wm.save_as_mainfile(filepath=f"{OUT}/mac.blend")
-bpy.ops.export_scene.gltf(filepath=f"{OUT}/mac.glb", export_format="GLB", export_yup=True, export_normals=True, export_texcoords=True,
+NAME = "mac-liso" if LISO else "mac"
+bpy.ops.wm.save_as_mainfile(filepath=f"{OUT}/{NAME}.blend")
+bpy.ops.export_scene.gltf(filepath=f"{OUT}/{NAME}.glb", export_format="GLB", export_yup=True, export_normals=True, export_texcoords=True,
                           export_vertex_color="ACTIVE", export_all_vertex_colors=False, export_materials="EXPORT", export_image_format="NONE", export_animations=False,
                           export_draco_mesh_compression_enable=True, export_draco_mesh_compression_level=7,
                           export_draco_position_quantization=14, export_draco_normal_quantization=10, export_draco_texcoord_quantization=12, export_draco_color_quantization=8)

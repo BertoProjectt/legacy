@@ -1,0 +1,27 @@
+{%- comment -%} «Antes y después»: la misma orden en Catalina, partida por la barra de /legacy_. Las salidas son reales. Lo mueve assets/piezas.js. {%- endcomment -%}
+<figure class="corte" aria-label="{% if include.es %}Antes y después: el error de macOS 13 en Catalina y la misma orden funcionando{% else %}Before and after: the macOS 13 error on Catalina, and the same command working{% endif %}">
+  <div class="corte__head"><span>MacBook Pro 2013</span><span>macOS 10.15.7</span></div>
+  <div class="corte__in">
+    <div class="corte__lado corte__lado--ya">
+      <p class="corte__marca" aria-hidden="true"><i></i><b></b></p>
+      <div class="corte__txt">
+        <p class="corte__t">{% if include.es %}Después{% else %}After{% endif %}</p>
+        <p class="cmd">claude --version</p>
+        <p class="okline">2.1.355 (Claude Code)</p>
+        <p class="cmd corte__extra">PlistBuddy -c 'Print LSMinimumSystemVersion' Spotify.app/…/Info.plist</p>
+        <p class="okline corte__extra">10.15.0</p>
+      </div>
+    </div>
+    <div class="corte__lado corte__lado--antes">
+      <div class="corte__txt">
+        <p class="corte__t">{% if include.es %}Antes{% else %}Before{% endif %}</p>
+        <p class="cmd">claude --version</p>
+        <p class="err">dyld: Symbol not found: __ZTVNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEE</p>
+        <p class="dim">Referenced from: …/claude (which was built for Mac OS X 13.0)</p>
+        <p class="dim">Expected in: /usr/lib/libc++.1.dylib</p>
+      </div>
+    </div>
+    <span class="corte__barra" aria-hidden="true"><i></i></span>
+    <input type="range" min="0" max="100" value="50" aria-label="{% if include.es %}Mueve la barra: antes y después{% else %}Drag the bar: before and after{% endif %}">
+  </div>
+</figure>

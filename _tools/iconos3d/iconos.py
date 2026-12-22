@@ -4,7 +4,8 @@
     python _tools/iconos3d/iconos.py assets/iconos3d [muestras] [objeto]
 
 Por cada objeto: <objeto>.jpg (quieto) y <objeto>-giro.jpg (los fotogramas del giro, uno al lado de otro).
-Fondo blanco (--surface) y JPG, no WebP: Safari en Catalina no abre WebP.
+Con los colores de la marca (assets/icon.svg): ficha de grafito, objetos de plata y blanco roto, y una sola pieza en el
+verde del guion bajo de /legacy_. JPG, no WebP: Safari en Catalina no abre WebP.
 """
 import math
 import os
@@ -18,7 +19,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter
 OUT = sys.argv[1].rstrip("/")
 SAMPLES = int(sys.argv[2]) if len(sys.argv) > 2 else 48
 ONLY = sys.argv[3] if len(sys.argv) > 3 else None
-SIZE, FRAMES, SWING = 320, 17, 42       # píxeles, fotogramas y grados a cada lado
+SIZE, FRAMES, SWING = 360, 17, 42       # píxeles, fotogramas y grados a cada lado
 R = math.radians
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -43,13 +44,12 @@ def material(name, color, rough=.38, metal=0, coat=.25, glass=False):
     return m
 
 
-BLUE = material("azul", "#0a66c2")
-INK = material("tinta", "#2a2a2e", .42)
-LIGHT = material("claro", "#b9bdc9", .45)
-STEEL = material("acero", "#c9cbd2", .24, 1, 0)
-GREEN = material("verde", "#2a9150")
-GLASS = material("cristal", "#9cc8f5", .05, 0, 1, True)
-WHITE = material("blanco", "#eceef3", .45)
+GREEN = material("verde", "#2ea36a", .36)
+INK = material("grafito", "#5b5b60", .34, .55)
+LIGHT = material("gris", "#8e8e93", .42)
+STEEL = material("plata", "#d9d9de", .24, 1, 0)
+GLASS = material("cristal", "#e8e8ed", .05, 0, 1, True)
+WHITE = material("blanco", "#f0f0f3", .45)
 
 
 def finish(o, mat, bevel=.06, parent=None):
@@ -128,11 +128,12 @@ def check(at, s, mat, root, t=.09):
 def mirar(root):            # lupa sobre la ventana de una app
     box((2.3, .16, 1.7), (-.12, .28, .12), WHITE, root, .1)
     box((2.3, .18, .34), (-.12, .27, .82), INK, root, .08)
-    for i, m in enumerate((LIGHT, LIGHT, BLUE)):
+    for i, m in enumerate((LIGHT, LIGHT, LIGHT)):
         cyl(.055, .06, (-1.08 + i * .2, .17, .82), m, root, (R(90), 0, 0), .01)
-    for w, z in ((1.5, .4), (1.1, .12), (1.3, -.16), (.8, -.44)):
+    for w, z in ((1.5, .4), (1.1, .12), (1.3, -.16)):
         box((w, .05, .1), (-1.05 + w / 2, .19, z), LIGHT, root, .02)
-    torus(.62, .1, (.52, -.32, -.12), BLUE, root, (R(90), 0, 0))
+    box((.62, .06, .16), (-.74, .18, -.46), GREEN, root, .03)
+    torus(.62, .1, (.52, -.32, -.12), STEEL, root, (R(90), 0, 0))
     cyl(.6, .05, (.52, -.32, -.12), GLASS, root, (R(90), 0, 0), .01)
     a = R(-45)
     tube([(.52 + math.cos(a) * d, -.32, -.12 + math.sin(a) * d) for d in (.68, .9)], .08, STEEL, root)
@@ -148,7 +149,7 @@ def buscar(root):           # caja abierta de la que sale la versión buena
         box((.1, 1.3, 1.1), (x, 0, -.5), INK, root, .04)
     box((.1, 1.2, .62), (-1.05, 0, .26), INK, root, .04, (0, R(-42), 0))
     box((.1, 1.2, .62), (1.05, 0, .26), INK, root, .04, (0, R(42), 0))
-    for x, z, m, r in ((-.42, .22, LIGHT, -9), (.42, .16, LIGHT, 8), (0, .52, BLUE, 0)):
+    for x, z, m, r in ((-.42, .22, LIGHT, -9), (.42, .16, LIGHT, 8), (0, .52, GREEN, 0)):
         y = .2 if m is LIGHT else -.12
         box((.86, .3, .86), (x, y, z), m, root, .17, (0, R(r), 0))
     check((0, -.31, .52), .5, WHITE, root, .12)
@@ -164,7 +165,7 @@ def firma(root):            # sello con la marca de comprobado
         pts.append((r * math.cos(a), r * math.sin(a)))
     for s in (-1, 1):
         plate([(-.3, -.75), (.3, -.75), (.3, .75), (0, .5), (-.3, .75)], .1, (s * .42, .14, -.98), INK, root, .03, (R(90), R(180 + s * 16), 0))
-    plate(pts, .3, (0, 0, .28), BLUE, root, .07)
+    plate(pts, .3, (0, 0, .28), STEEL, root, .07)
     cyl(.74, .12, (0, -.17, .28), WHITE, root, (R(90), 0, 0), .04)
     check((0, -.27, .28), 1.02, GREEN, root, .1)
 
@@ -172,15 +173,15 @@ def firma(root):            # sello con la marca de comprobado
 def bloquear(root):         # candado
     arc = [(-.52, 0, -.1), (-.52, 0, .5)] + [(.52 * math.cos(R(a)), 0, .5 + .52 * math.sin(R(a))) for a in range(174, 0, -6)] + [(.52, 0, .5), (.52, 0, -.1)]
     tube(arc, .13, STEEL, root)
-    box((1.75, .72, 1.4), (0, 0, -.5), BLUE, root, .2)
-    cyl(.2, .08, (0, -.37, -.38), WHITE, root, (R(90), 0, 0), .02)
-    box((.15, .08, .46), (0, -.37, -.64), WHITE, root, .03)
+    box((1.75, .72, 1.4), (0, 0, -.5), WHITE, root, .2)
+    cyl(.2, .08, (0, -.37, -.38), GREEN, root, (R(90), 0, 0), .02)
+    box((.15, .08, .46), (0, -.37, -.64), GREEN, root, .03)
 
 
 def puente(root):           # puente colgante entre dos orillas
     box((.75, 1.15, .95), (-1.22, 0, -.78), INK, root, .08)
     box((.75, 1.15, .95), (1.22, 0, -.78), INK, root, .08)
-    box((3.1, .8, .13), (0, 0, -.24), BLUE, root, .05)
+    box((3.1, .8, .13), (0, 0, -.24), GREEN, root, .05)
     for y in (-.36, .36):
         for x in (-.72, .72):
             box((.13, .13, 1.5), (x, y, .42), LIGHT, root, .04)
@@ -224,6 +225,10 @@ scene.render.use_persistent_data = True
 scene.view_settings.view_transform = "Standard"
 
 os.makedirs(OUT, exist_ok=True)
+tile = Image.new("RGB", (1, SIZE))         # el degradado del icono: #1d1d1f arriba, #3a3a3c abajo
+for y in range(SIZE):
+    k = y / (SIZE - 1)
+    tile.putpixel((0, y), tuple(round(a + (b - a) * k) for a, b in ((0x1d, 0x3a), (0x1d, 0x3a), (0x1f, 0x3c))))
 fade = Image.new("L", (SIZE, SIZE), 0)      # la sombra del suelo se apaga antes de llegar al borde
 ImageDraw.Draw(fade).ellipse((14, 14, SIZE - 14, SIZE - 14), fill=255)
 fade = fade.filter(ImageFilter.GaussianBlur(9))
@@ -233,7 +238,7 @@ for name, make in (("mirar", mirar), ("buscar", buscar), ("firma", firma), ("blo
     root = bpy.data.objects.new(name, None)
     scene.collection.objects.link(root)
     make(root)
-    strip = Image.new("RGB", (SIZE * FRAMES, SIZE), "#ffffff")
+    strip = tile.resize((SIZE * FRAMES, SIZE))
     steps = [FRAMES // 2 - 3] if os.environ.get("PRUEBA") else range(FRAMES)
     for f in steps:
         root.rotation_euler = (0, 0, R(-SWING + 2 * SWING * f / (FRAMES - 1)))
@@ -241,7 +246,7 @@ for name, make in (("mirar", mirar), ("buscar", buscar), ("firma", firma), ("blo
         bpy.ops.render.render(write_still=True)
         im = Image.open(scene.render.filepath).convert("RGBA")
         solid = im.getchannel("A").point(lambda a: 255 if a > 252 else 0)      # el objeto; lo demás es sombra
-        strip.paste(im, (f * SIZE, 0), ImageChops.lighter(solid, ImageChops.multiply(im.getchannel("A"), fade)))
+        strip.paste(im.convert("RGB"), (f * SIZE, 0), ImageChops.lighter(solid, ImageChops.multiply(im.getchannel("A"), fade)))
         if f == FRAMES // 2 - 3:      # quieto: un poco girado, para que se vea el volumen
             strip.crop((f * SIZE, 0, (f + 1) * SIZE, SIZE)).save(f"{OUT}/{name}.jpg", quality=86, optimize=True, progressive=True)
     if len(steps) > 1:
