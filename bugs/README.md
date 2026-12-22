@@ -15,6 +15,7 @@ Aquí se documentan los fallos que aparecen al usar apps modernas en sistemas an
 | 7 | [Pestaña Code: «Esta versión de macOS no es compatible» (Claude Code 2.1.337)](#7-pestaña-code-esta-versión-de-macos-no-es-compatible-claude-code-21337) | Claude Desktop · Claude Code | macOS 10.15 | Corregido (2026-12-09) |
 | 8 | [Uso del ordenador: las capturas de pantalla fallan siempre](#8-uso-del-ordenador-las-capturas-de-pantalla-fallan-siempre) | Claude Desktop | macOS 10.15 | Corregido (2026-12-16) |
 | 9 | [Uso del ordenador: los clics fallan con «restMayClickAt is not a function»](#9-uso-del-ordenador-los-clics-fallan-con-restmayclickat-is-not-a-function) | Claude Desktop 18.57 | macOS 10.15 | Corregido (2026-12-16) |
+| 10 | [Claude Desktop 19: el llavero, la pestaña Code y el ratón fallan porque claude-native no carga](#10-claude-desktop-19-el-llavero-la-pestaña-code-y-el-ratón-fallan-porque-claude-native-no-carga) | Claude Desktop 19.56 | macOS 10.15 | Corregido (2026-12-22) |
 
 ¿Has encontrado otro? Abre un [issue](https://github.com/BertoProjectt/legacy/issues/new?labels=bug) con una captura, el sistema, la versión de la app y lo que sale en el log.
 
@@ -237,3 +238,35 @@ Desde la 18.57, antes de cada acción con el puntero la app pregunta al addon na
 Comprobado en un MacBook Pro 2013 con 10.15.7: tras reconstruir la app y reiniciar Claude, Claude abre la Calculadora, ve la pantalla y pulsa el 7 (la pantalla de la Calculadora pasa de 0 a 7).
 
 Para aplicarlo hay que volver a ejecutar `setup.sh` (ver [Actualizar](../macos-catalina/claude-desktop/#actualizar)) y reiniciar Claude. Ojo: espera a que Claude se cierre del todo antes de sustituir la app; si no, sigue abriéndose la versión anterior.
+
+---
+
+## 10. Claude Desktop 19: el llavero, la pestaña Code y el ratón fallan porque claude-native no carga
+
+**App:** Claude Desktop 19.56994.1 (port sobre Electron 32) · **Sistema:** macOS 10.15.7
+
+### Cómo se ve
+
+La app abre, pero en `~/Library/Logs/Claude/main.log` sale:
+
+```
+Failed to load Claude Native Error: dlopen(…/claude-native-binding.node, 1): Library not loaded: /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+```
+
+Sin ese módulo no hay ratón ni teclado para el uso del ordenador, y las operaciones con archivos dan `ERR_SAFE_FS_ROOT`.
+
+Al enlazarlo a una dylib puente apareció un segundo fallo: `safeStorage unavailable on macOS at startup`. La app no podía leer sus claves y macOS no llegaba a pedir la contraseña del llavero.
+
+### Por qué pasa
+
+- `claude-native` enlaza desde la 19 el framework `UniformTypeIdentifiers`, que es de macOS 11. Solo usa la clase `UTType`.
+- `install_name_tool` rompe la firma del archivo que cambia, y `codesign --deep` no vuelve a firmar lo que hay en `Contents/Resources`. La app pasaba `codesign --verify --deep --strict`, pero al cargar ese módulo macOS invalidaba el proceso entero. Se ve comprobando el proceso en marcha: `codesign -v <pid>` responde `code identity has been invalidated`, y `securityd` anota `suppressing keychain prompt for invalidly signed client`.
+
+### Cómo se corrige
+
+- [`compat/uti.m`](../macos-catalina/claude-desktop/compat/uti.m) crea `UTType` sobre las funciones de CoreServices de 10.15, y añade `allowedContentTypes` a los paneles de abrir y guardar.
+- [`build.sh`](../macos-catalina/claude-desktop/build.sh) enlaza el módulo a esa dylib, **lo firma por separado** y comprueba las dos firmas al terminar.
+
+Comprobado en un MacBook Pro 2013 con 10.15.7: el proceso es válido, el llavero responde, la pestaña Code contesta con Opus 5.6 (Claude Code 2.1.355) y el uso del ordenador hace una suma en la Calculadora con clics y lee el resultado.
+
+Para aplicarlo, `git pull` y `./update.sh --force` (ver [Actualizar](../macos-catalina/claude-desktop/#actualizar)).

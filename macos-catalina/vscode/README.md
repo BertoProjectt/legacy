@@ -24,7 +24,7 @@
 | **VS Code 1.97.2 Intel** + extensión 1.0.31 (recomendada) | ✅ Panel de Claude | Mac Intel; es la que quedó en el Mac de pruebas |
 | **VS Code 1.94.2 universal** + extensión 1.0.31 | ✅ Panel de Claude | Si prefieres la universal |
 | **VS Code actual** | ❌ No abre (pide macOS 12) | Nunca en Catalina |
-| **[Claude Code](../claude-code/) en la terminal** | ✅ La versión actual, con Opus 5.5 (Opus 5.6 y Sonnet 5.6, sin probar) | Si no necesitas el panel del editor |
+| **[Claude Code](../claude-code/) en la terminal** | ✅ La versión actual, con Opus 5.6, Sonnet 5.6 y Opus 5.5 | Si no necesitas el panel del editor |
 | **Pestaña Code de [Claude Desktop](../claude-desktop/)** | ✅ Claude Code nativo | Si ya tienes el port de la app |
 
 ## El problema

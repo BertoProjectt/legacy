@@ -43,6 +43,10 @@ D=/Applications/Claude.app/Contents/Frameworks/cc-compat; F="-dynamiclib -mmacos
 clang $F compat/sys.c -o "$C/Frameworks/cc-compat/libSystemCompat.dylib" -install_name $D/libSystemCompat.dylib -Wl,-reexport_library,/usr/lib/libSystem.B.dylib
 clang $F compat/icu.c -o "$C/Frameworks/cc-compat/libicuCompat.dylib" -install_name $D/libicuCompat.dylib -Wl,-reexport_library,/usr/lib/libicucore.A.dylib
 clang++ $F -std=c++17 compat/cxx.cpp -o "$C/Frameworks/cc-compat/libcxxCompat.dylib" -install_name $D/libcxxCompat.dylib -Wl,-reexport_library,/usr/lib/libc++.1.dylib
+clang $F -fobjc-arc compat/uti.m -framework Foundation -framework CoreServices -framework Intents -framework AppKit -o "$C/Frameworks/cc-compat/libutiCompat.dylib" -install_name $D/libutiCompat.dylib
+# claude-native (19.x) enlaza UniformTypeIdentifiers (macOS 11+): sin este puente no carga y fallan ratón/teclado, archivos y la descarga de Claude Code
+NB="$C/Resources/app.asar.unpacked/node_modules/@ant/claude-native/claude-native-binding.node"; UTI=/System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+if otool -L "$NB" | grep -q "$UTI"; then chmod u+w "$NB"; install_name_tool -change "$UTI" "@loader_path/../../../../../Frameworks/cc-compat/libutiCompat.dylib" "$NB" 2>/dev/null; fi
 clang -fobjc-arc -mmacosx-version-min=10.15 -O2 -framework Cocoa -framework CoreGraphics compat/cuhelper.m -o "$C/Frameworks/cc-compat/cuhelper"
 rm -rf work/Claude.iconset
 if [ ! -f icon/Claude.icns ]; then [ -x icon/ext ] || clang -fobjc-arc -framework AppKit icon/ext.m -o icon/ext; icon/ext "$ORIG" work/Claude.iconset >/dev/null && iconutil -c icns work/Claude.iconset -o icon/Claude.icns || true; rm -rf work/Claude.iconset; fi
@@ -53,5 +57,9 @@ echo "[6/6] Firmando"
 (cd "$ORIG/Contents/Resources/app.asar.unpacked" && find . -type f -perm -u+x) | while read -r f; do chmod +x "$C/Resources/app.asar.unpacked/$f"; done
 xattr -cr "$OUT"
 SIGN_ID=$(security find-identity -p codesigning 2>/dev/null | awk '/"Claude Port Local Signing"/{print $2; exit}')
+# --deep no firma lo que hay en Resources: si claude-native se queda con la firma rota (install_name_tool), al cargarlo
+# macOS invalida el proceso entero ("code identity has been invalidated") y el llavero lo rechaza sin preguntar.
+codesign --force --sign "${SIGN_ID:--}" "$NB"
 codesign --force --deep --sign "${SIGN_ID:--}" "$OUT" 2>&1 | tail -2 || true
+codesign --verify "$NB" && codesign --verify --deep --strict "$OUT"
 echo "Listo: $OUT"

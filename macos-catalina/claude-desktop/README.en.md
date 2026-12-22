@@ -6,6 +6,8 @@
 
 > **Status: ✅ works.** The official Claude app for Mac — internal browser, Code tab, notifications, computer use and the menu-bar usage meter — rebuilt to run on macOS 10.15 Catalina **without upgrading macOS**.
 
+> **Updated on December 22, 2026 to 19.56994.1.** Checked on macOS 10.15.7 while signed in: it opens without the outdated-version notice, the Code tab answers with Opus 5.6 on Claude Code 2.1.355, and computer use opens Calculator, works out 12 + 30 with clicks and reads 42 off the screen. Accessibility and Screen Recording permissions carry over. What changed: [bug #10](../../bugs/README.en.md#10-claude-desktop-19-keychain-code-tab-and-mouse-fail-because-claude-native-doesnt-load).
+
 | Fact sheet | |
 |---|---|
 | Status | ✅ Works |
@@ -15,7 +17,7 @@
 | Official app | Requires macOS 13 (Electron 45 + Swift addon `@ant/claude-swift`) |
 | Port | Same app code on **Electron 32.3.3** (the last that runs on 10.15; [Electron for each macOS](../../mac-antiguo/electron/README.en.md)) |
 | Code | This folder: `setup.sh`, `build.sh`, `update.sh`, `inject.js`, `shims/`, `compat/`, `icon/`, `signing/`, `tools/` |
-| Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 · Claude Desktop **18.57950.1** (2026-12-09) · native Claude Code 2.1.337 in the Code tab |
+| Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 · Claude Desktop **19.56994.1** (2026-12-22; 18.57950.1 before that) · native Claude Code **2.1.355** with Opus 5.6 in the Code tab |
 
 ## Which option should I pick?
 
@@ -116,6 +118,11 @@ security delete-identity -c "Claude Port Local Signing"   # optional
 | Long dialogs and menus with a **black** body ([bug #4](../../bugs/README.en.md#4-black-dialogs-and-menus-gradient-masks)) | The GPU composites layers with a gradient `mask-image` (scroll fade) as black | `main-shim.js` removes those masks from the stylesheets; `url()` icon masks are kept |
 | In full screen the title bar covers Claude's bar ([bug #5](../../bugs/README.en.md#5-in-full-screen-the-title-bar-covers-claudes-top-bar)) | Electron makes the title bar opaque in full screen and it shows grey on 10.15 | A custom "full screen" (window filling the screen, traffic lights kept) was tried, but the green button ended up in another Space and you couldn't leave it. **Since 2026-12-09 the normal macOS full screen is used** (traffic lights like any app) |
 | Code tab: "This version of macOS isn't supported" (Claude Code 2.1.337: `dyld: Symbol not found: __ZTTNSt3__119basic_ostringstream…`) | The new binary uses `basic_ostringstream<char>` and `std::atomic::wait/notify` from macOS 11+ libc++ | `compat/cxx.cpp` adds them (explicit instantiation and a counter-based wait) |
+| 19.x: `inject.js` stops with `tray usage patch not applied` | The minified code now uses names containing `$` (`p$u`) and the patch only allowed `\w` | `inject.js` allows `[\w$]+` in that patch (2026-12-22) |
+| 19.x: `Failed to load Claude Native Error: dlopen(…claude-native-binding.node): Library not loaded: …/UniformTypeIdentifiers`, followed by `ERR_SAFE_FS_ROOT` ([bug #10](../../bugs/README.en.md#10-claude-desktop-19-keychain-code-tab-and-mouse-fail-because-claude-native-doesnt-load)) | `claude-native` now links a macOS 11 framework | `compat/uti.m` → `libutiCompat.dylib` (a `UTType` class on top of CoreServices) + `install_name_tool` in `build.sh` |
+| 19.x: `safeStorage unavailable on macOS at startup` and macOS never shows the keychain prompt (`suppressing keychain prompt for invalidly signed client` in the `securityd` log) | A `.node` that was modified and not re-signed invalidates the whole process when it loads; `codesign --verify` on the app misses it. `codesign -v <pid>` doesn't: `code identity has been invalidated` | `build.sh` signs `claude-native` on its own before the app |
+| 19.x: `getVisible is not a function`, `removeDeliveredPushes`, `isLimitedToChosenApps` | New Electron and `claude-swift` functions | Added in `main-shim.js` and `claude-swift.js` |
+| Slow right after installing | Usually another program is using the CPU (indexers, builds). The port does use the GPU for window compositing, video and WebGL; only 2D canvas runs in software (bug #1) | Sort Activity Monitor by % CPU and let the rest finish |
 | Code tab stuck on an old version: `Cannot perform %TypedArray%.prototype.set on a detached ArrayBuffer` while unpacking | The app frees (`buffer.transfer(0)`) each chunk once written and `fzstd` kept references to its input | `node-shim.js` copies each chunk before handing it to `fzstd` |
 | 18.x: `Maximum call stack size exceeded` while transpiling ([bug #2](../../bugs/README.en.md#2-claude-desktop-18-wont-transpile-maximum-call-stack-size-exceeded)) | 8 MB deeply nested files overflow esbuild-wasm's stack | `--stack-size=56000` for the child process + `ulimit -s 65520` |
 | 18.x: `RegExp.escape`, `isDestroyed`, `app.isActive`, `setSharedTextureReceiver` ([bug #3](../../bugs/README.en.md#3-claude-desktop-18-fails-on-launch-apis-missing-in-electron-32)) | Node 22–24 and Electron 39–45 APIs | Polyfills in `node-shim.js`, `main-shim.js` and `preload-shim.js` |
@@ -131,7 +138,7 @@ security delete-identity -c "Claude Port Local Signing"   # optional
 ## FAQ
 
 **Can the Claude desktop app run on macOS Catalina?**
-Not the official build, which needs macOS 13 (Electron 45 and a Swift addon). This port rebuilds the same app code on Electron 32.3.3, the last Electron that runs on 10.15, from the official app you download yourself. Tested with Claude Desktop 18.57950.1 in December 2026.
+Not the official build, which needs macOS 13 (Electron 45 and a Swift addon). This port rebuilds the same app code on Electron 32.3.3, the last Electron that runs on 10.15, from the official app you download yourself. Tested with Claude Desktop 19.56994.1 in December 2026.
 
 **What doesn't work in the Catalina port?**
 The local VM and Cowork (they need Virtualization.framework from macOS 13), the Devices list in regular chat (Secure Enclave) and page reading or screenshots while the browser pane is hidden. Everything else, including the Code tab and computer use, works.

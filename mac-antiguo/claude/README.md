@@ -8,7 +8,7 @@
 |---|---|
 | Estado | ✅ Catalina (las tres formas) · ❔ Big Sur y Monterey · Mojave y High Sierra: solo la web |
 | Requisito oficial | macOS 13+ para [Claude Desktop](https://support.claude.com/en/articles/10065433-install-claude-desktop) y [Claude Code](https://code.claude.com/docs/en/setup) |
-| Probado en | MacBook Pro 2013 · macOS 10.15.7 · Claude Code 2.1.337 con Opus 5.5 · Claude Desktop 18.57950.1 · diciembre de 2026 |
+| Probado en | MacBook Pro 2013 · macOS 10.15.7 · Claude Code 2.1.355 con Opus 5.6 · Claude Desktop 19.56994.1 · diciembre de 2026 |
 
 ## La tabla: qué funciona en cada macOS
 
@@ -17,7 +17,7 @@
 | 13 Ventura o superior | ✅ | ✅ Oficial | ✅ Oficial |
 | 12 Monterey | ✅ Firefox actual | ❔ [Port de Catalina](../claude-desktop/), sin probar | ❔ [Mismo método que Catalina](../claude-code/), sin probar |
 | 11 Big Sur | ✅ Firefox actual | ❔ Port de Catalina, sin probar | ❔ Mismo método, sin probar |
-| **10.15 Catalina** | ✅ Firefox actual | ✅ [Port a Electron 32](../../macos-catalina/claude-desktop/) | ✅ [Binario oficial actual + dylibs puente](../../macos-catalina/claude-code/), con Opus 5.5; Opus 5.6 y Sonnet 5.6 desde la 2.1.354 (sin probar) |
+| **10.15 Catalina** | ✅ Firefox actual | ✅ [Port a Electron 32](../../macos-catalina/claude-desktop/) | ✅ [Binario oficial actual + dylibs puente](../../macos-catalina/claude-code/), con Opus 5.6, Sonnet 5.6 y Opus 5.5 |
 | 10.14 Mojave / 10.13 High Sierra | ✅ Firefox 115 ESR | ❌ No hay port | ❔ Difícil (falta Node 18) |
 
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
@@ -45,10 +45,10 @@ Sí. La web claude.ai funciona en cualquier Mac con un navegador actualizado (el
 Oficialmente, macOS 13 Ventura o superior para Claude Desktop y para Claude Code. La web no tiene requisito de macOS, solo un navegador moderno.
 
 **¿Puedo usar Claude Opus 5.5 en macOS Catalina?**
-Sí: en claude.ai, en el port de Claude Desktop y en Claude Code (versión 2.1.280 o posterior; probado con la 2.1.337).
+Sí: en claude.ai, en el port de Claude Desktop y en Claude Code (versión 2.1.280 o posterior; probado con la 2.1.355).
 
 **¿Y Claude Opus 5.6 y Sonnet 5.6?**
-En Claude Code hace falta la 2.1.354 o posterior. El script de la [guía de Catalina](../../macos-catalina/claude-code/) la instala, pero aún no la hemos ejecutado en Catalina.
+En Claude Code hace falta la 2.1.354 o posterior. El script de la [guía de Catalina](../../macos-catalina/claude-code/) la instala, y los dos están probados en Catalina con la 2.1.355.
 
 **¿Puedo usar Claude Code en VS Code en un Mac antiguo?**
 Sí, con VS Code 1.94.2 o 1.97.2 y la extensión de Claude Code 1.0.31. Está en la [guía de VS Code](../vscode/).
@@ -57,6 +57,6 @@ Sí, con VS Code 1.94.2 o 1.97.2 y la extensión de Claude Code 1.0.31. Está en
 
 - [Instalar Claude Desktop (Claude Help Center)](https://support.claude.com/en/articles/10065433-install-claude-desktop): requisitos de macOS
 - [Configurar Claude Code (documentación oficial)](https://code.claude.com/docs/en/setup): requisitos de sistema
-- Probado aquí: Claude Code 2.1.337 respondiendo con Opus 5.5 (5 de diciembre de 2026) y Claude Desktop 18.57950.1 en macOS 10.15.7
+- Probado aquí: Claude Code 2.1.355 respondiendo con Opus 5.6 y Sonnet 5.6 (22 de diciembre de 2026) y Claude Desktop 19.56994.1 en macOS 10.15.7
 
 [← Apps modernas en un Mac antiguo](../)

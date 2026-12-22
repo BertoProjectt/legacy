@@ -12,8 +12,8 @@ Guías probadas en un **MacBook Pro de finales de 2013** (MacBookPro11,1: Intel 
 
 | App | Estado | Versión que funciona | Guía |
 |---|---|---|---|
-| **Claude Code** (CLI) | ✅ | 2.1.112, que se actualiza sola a la nativa actual (2.1.337) con dylibs puente · plan B: parcheada a 2.1.280 | [claude-code](claude-code/) |
-| **Claude Desktop** | ✅ | App oficial 18.57950.1 portada a Electron 32 | [claude-desktop](claude-desktop/) |
+| **Claude Code** (CLI) | ✅ | 2.1.112, que se actualiza sola a la nativa actual (2.1.355) con dylibs puente · plan B: parcheada a 2.1.280 | [claude-code](claude-code/) |
+| **Claude Desktop** | ✅ | App oficial 19.56994.1 portada a Electron 32 | [claude-desktop](claude-desktop/) |
 | **VS Code** + extensión Claude Code | ✅ | VS Code 1.94.2 / 1.97.2 Intel + extensión 1.0.31 | [vscode](vscode/) |
 | **VS Code actual** (1.151, pide macOS 12) | ✅ validada | VS Code 1.151.0 oficial adaptado en tu Mac con dylibs puente + extensión Claude Code 2.x nativa | [vscode-actual](vscode-actual/) |
 | **Google Chrome actual** (159, pide macOS 13) | ✅ | Chrome 159 oficial adaptado en tu Mac con dylibs puente y sandbox corregido; YouTube va, sin GPU | [chrome-actual](chrome-actual/) |

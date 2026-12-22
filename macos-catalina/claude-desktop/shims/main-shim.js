@@ -133,6 +133,8 @@ if (process.platform === "darwin") app.whenReady().then(() => setTimeout(() => {
   const inIso = (wc, code, ms, d) => T(wc.executeJavaScriptInIsolatedWorld(999, [{ code }]), ms, d);
   const state = new WeakMap(), shown = new WeakMap(), startup = new WeakSet();
   const isVis = v => { try { return typeof v.isVisible === "function" ? v.isVisible() : shown.get(v) !== false; } catch (e) { return true; } };
+  // 19.x: View.getVisible() no existe en Electron 32.
+  if (!View.prototype.getVisible) View.prototype.getVisible = function () { return shown.get(this) !== false; };
   const S = wc => { let s = state.get(wc); if (!s) state.set(wc, s = { stage: 0, strikes: 0, busy: false, last: 0 }); return s; };
   const frontish = w => {
     if (!w || w.isDestroyed() || !w.isVisible() || w.isMinimized()) return false;

@@ -36,7 +36,7 @@ mac-antiguo/ia/README.md:
 - q: ¿Hay app de Gemini para un Mac antiguo?
   a: No. La app de Gemini para Mac pide macOS 15 Sequoia y un Mac con Apple Silicon, así que no funciona en ningún Mac Intel. En un Mac antiguo se usa gemini.google.com en el navegador.
 - q: ¿Qué IA tiene app de escritorio que funcione en macOS Catalina?
-  a: Claude y ChatGPT. Claude, con el port de Claude Desktop de esta web, que reconstruye la app oficial sobre Electron 32 (probado con Claude Desktop 18.57950.1 en macOS 10.15.7). ChatGPT, con la app oficial adaptada en tu Mac (probada con ChatGPT 26.12 en macOS 10.15.7).
+  a: Claude y ChatGPT. Claude, con el port de Claude Desktop de esta web, que reconstruye la app oficial sobre Electron 32 (probado con Claude Desktop 19.56994.1 en macOS 10.15.7). ChatGPT, con la app oficial adaptada en tu Mac (probada con ChatGPT 26.12 en macOS 10.15.7).
 - q: ¿Puedo usar una IA para programar en un Mac antiguo?
   a: Sí. Claude Code funciona en Catalina con la versión actual y Claude Opus 5.5, en la terminal y dentro de VS Code 1.97.2.
 - q: ¿Tengo que actualizar macOS para usar ChatGPT, Gemini o Claude?
@@ -47,7 +47,7 @@ mac-antiguo/ia/README.en.md:
 - q: Is there a Gemini app for an old Mac?
   a: No. The Gemini Mac app needs macOS 15 Sequoia and an Apple Silicon Mac, so it doesn't run on any Intel Mac. On an old Mac, use gemini.google.com in the browser.
 - q: Which AI has a desktop app that runs on macOS Catalina?
-  a: Claude and ChatGPT. Claude with this site's Claude Desktop port, which rebuilds the official app on Electron 32 (tested with Claude Desktop 18.57950.1 on macOS 10.15.7). ChatGPT with the official app adapted on your Mac (tested with ChatGPT 26.12 on macOS 10.15.7).
+  a: Claude and ChatGPT. Claude with this site's Claude Desktop port, which rebuilds the official app on Electron 32 (tested with Claude Desktop 19.56994.1 on macOS 10.15.7). ChatGPT with the official app adapted on your Mac (tested with ChatGPT 26.12 on macOS 10.15.7).
 - q: Can I use an AI for coding on an old Mac?
   a: Yes. Claude Code runs on Catalina with the current version and Claude Opus 5.5, in the terminal and inside VS Code 1.97.2.
 - q: Do I have to upgrade macOS to use ChatGPT, Gemini or Claude?
@@ -58,9 +58,9 @@ mac-antiguo/claude/README.md:
 - q: ¿Qué versión de macOS necesita Claude?
   a: Oficialmente, macOS 13 Ventura o superior para Claude Desktop y para Claude Code. La web no tiene requisito de macOS, solo un navegador moderno.
 - q: ¿Puedo usar Claude Opus 5.5 en macOS Catalina?
-  a: 'Sí: en claude.ai, en el port de Claude Desktop y en Claude Code (versión 2.1.280 o posterior; probado con la 2.1.337).'
+  a: 'Sí: en claude.ai, en el port de Claude Desktop y en Claude Code (versión 2.1.280 o posterior; probado con la 2.1.355).'
 - q: ¿Y Claude Opus 5.6 y Sonnet 5.6?
-  a: En Claude Code hace falta la 2.1.354 o posterior. El script de la guía de Catalina la instala, pero aún no la hemos ejecutado en Catalina.
+  a: En Claude Code hace falta la 2.1.354 o posterior. El script de la guía de Catalina la instala, y los dos están probados en Catalina con la 2.1.355.
 - q: ¿Puedo usar Claude Code en VS Code en un Mac antiguo?
   a: Sí, con VS Code 1.94.2 o 1.97.2 y la extensión de Claude Code 1.0.31. Está en la guía de VS Code.
 mac-antiguo/claude/README.en.md:
@@ -69,18 +69,18 @@ mac-antiguo/claude/README.en.md:
 - q: Which macOS version does Claude need?
   a: Officially, macOS 13 Ventura or later for Claude Desktop and Claude Code. The website has no macOS requirement, only a modern browser.
 - q: Can I use Claude Opus 5.5 on macOS Catalina?
-  a: 'Yes: on claude.ai, in the Claude Desktop port and in Claude Code (version 2.1.280 or later; tested with 2.1.337).'
+  a: 'Yes: on claude.ai, in the Claude Desktop port and in Claude Code (version 2.1.280 or later; tested with 2.1.355).'
 - q: What about Claude Opus 5.6 and Sonnet 5.6?
-  a: Claude Code needs 2.1.354 or later for them. The script in the Catalina guide installs that version, but we haven't run it on Catalina yet.
+  a: Claude Code needs 2.1.354 or later for them. The script in the Catalina guide installs that version, and both are tested on Catalina with 2.1.355.
 - q: Can I use Claude Code in VS Code on an old Mac?
   a: Yes, with VS Code 1.94.2 or 1.97.2 and the Claude Code extension 1.0.31. See the VS Code guide.
 mac-antiguo/claude-code/README.md:
 - q: ¿Qué versión de macOS necesita Claude Code?
   a: Oficialmente macOS 13.0 o superior. En Catalina (10.15) funciona con el método de esta web; en Big Sur y Monterey debería, pero no está probado.
 - q: ¿Funciona Claude Code con Opus 5.5 en un Mac antiguo?
-  a: Sí en Catalina, con el binario nativo actual (2.1.337) enlazado a dylibs puente. La 2.1.112 sola solo sirve para modelos anteriores, porque el servidor pide la 2.1.280 o superior para los nuevos.
+  a: Sí en Catalina, con el binario nativo actual (2.1.355) enlazado a dylibs puente. La 2.1.112 sola solo sirve para modelos anteriores, porque el servidor pide la 2.1.280 o superior para los nuevos.
 - q: ¿Y Claude Opus 5.6 y Sonnet 5.6?
-  a: Llegan con Claude Code 2.1.354 (21 de diciembre de 2026). En Catalina lo instala el mismo script de la guía de Catalina, pero aún no lo hemos ejecutado allí; lo probado es la 2.1.337 con Opus 5.5.
+  a: Llegan con Claude Code 2.1.354 (21 de diciembre de 2026). En Catalina lo instala el mismo script de la guía de Catalina, y los dos están probados allí con la 2.1.355.
 - q: ¿Y la extensión de VS Code?
   a: 'Ver VS Code en un Mac antiguo: la extensión 2.x trae el mismo binario para macOS 13.'
 - q: ¿Y la app Claude Desktop?
@@ -89,9 +89,9 @@ mac-antiguo/claude-code/README.en.md:
 - q: Which macOS version does Claude Code need?
   a: Officially macOS 13.0 or later. On Catalina (10.15) it works with this site's method; on Big Sur and Monterey it should, but it's untested.
 - q: Does Claude Code work with Opus 5.5 on an old Mac?
-  a: Yes on Catalina, with the current native binary (2.1.337) linked to bridge dylibs. 2.1.112 on its own only works with older models, because the server wants 2.1.280 or later for new ones.
+  a: Yes on Catalina, with the current native binary (2.1.355) linked to bridge dylibs. 2.1.112 on its own only works with older models, because the server wants 2.1.280 or later for new ones.
 - q: What about Claude Opus 5.6 and Sonnet 5.6?
-  a: They arrive with Claude Code 2.1.354 (December 21, 2026). On Catalina the same script from the Catalina guide installs it, but we haven't run it there yet; what we tested is 2.1.337 with Opus 5.5.
+  a: They arrive with Claude Code 2.1.354 (December 21, 2026). On Catalina the same script from the Catalina guide installs it, and both are tested there with 2.1.355.
 - q: What about the VS Code extension?
   a: 'See VS Code on an old Mac: extension 2.x ships the same macOS 13 binary.'
 - q: And the Claude Desktop app?
@@ -876,19 +876,19 @@ mac-antiguo/dropbox-google-drive/README.en.md:
   a: No, files already uploaded stay in the cloud. Just check that nothing is still waiting to upload.
 macos-catalina/claude-code/README.md:
 - q: ¿Funciona Claude Code en macOS Catalina?
-  a: Sí. La versión oficial pide macOS 13, pero en macOS 10.15.7 Catalina el binario nativo oficial (probado con la 2.1.337, diciembre de 2026) funciona enlazado a tres dylibs puente que actualizar-claude-code.sh compila en tu propio Mac, y responde con Claude Opus 5.5. Sin actualizar macOS y sin tocar SIP.
+  a: Sí. La versión oficial pide macOS 13, pero en macOS 10.15.7 Catalina el binario nativo oficial (probado con la 2.1.355, diciembre de 2026) funciona enlazado a tres dylibs puente que actualizar-claude-code.sh compila en tu propio Mac, y responde con Claude Opus 5.6. Sin actualizar macOS y sin tocar SIP.
 - q: '¿Por qué Claude Code falla con "dyld: Symbol not found" en Catalina?'
   a: Desde la 2.1.114 el paquete de npm envuelve un binario nativo compilado para macOS 13 que usa símbolos del sistema y de la biblioteca de C++ que no existen en 10.15. Las dylibs puente del paso 5 los aportan.
 - q: ¿Qué significa "claude_code_version_too_old"?
   a: 'El servidor rechaza versiones antiguas del CLI para los modelos más nuevos: la 2.1.112 sigue funcionando en Catalina como JavaScript puro y sirve con Opus 4.6, pero Opus 5.5 pide la 2.1.280 o posterior. La ruta rápida de arriba instala la versión actual de verdad.'
 - q: ¿Funcionan Claude Opus 5.6 y Sonnet 5.6 en macOS Catalina?
-  a: Deberían, pero aún no los hemos ejecutado. Llegan con Claude Code 2.1.354 (21 de diciembre de 2026), y su binario no pide funciones del sistema que las dylibs puente de esta guía no cubran ya. Vuelve a ejecutar actualizar-claude-code.sh y lanza claude --model claude-opus-5-6 o claude --model claude-sonnet-5-6. Con Opus 5.5 y la 2.1.337 sí está probado.
+  a: 'Sí. Probados el 22 de diciembre de 2026 en macOS 10.15.7 con Claude Code 2.1.355; Opus 5.6 también ejecutando comandos con sus herramientas. Hace falta la 2.1.354 o posterior: vuelve a ejecutar actualizar-claude-code.sh y lanza claude --model claude-opus-5-6 o claude --model claude-sonnet-5-6.'
 - q: ¿Cómo cambio de modelo en Claude Code (Opus 5.6, Opus 5.5, Fable 5.2, Sonnet 5.6, Haiku 5.5)?
   a: Escribe /model opus, /model fable, /model sonnet o /model haiku, o lanza claude --model claude-opus-5-5. Con la 2.1.112 hay que usar el ID exacto y solo sirven modelos anteriores; con el Claude Code nativo del paso 5 valen los que conozca tu versión (Opus 5.6 y Sonnet 5.6, desde la 2.1.354). La lista completa está en el paso 4.
 - q: ¿Funciona Claude Code dentro de VS Code en Catalina?
   a: Sí, con VS Code 1.94.2 o 1.97.2 y la extensión de Claude Code 1.0.31, la última sin binario nativo. Mira la guía de VS Code.
 - q: ¿Cuál es la última versión de Claude Code que funciona en Catalina?
-  a: Con las dylibs puente de esta guía funciona el binario nativo oficial (probado con la 2.1.337 en la terminal y con la 2.1.350 dentro de VS Code, en diciembre de 2026), y el script se puede volver a ejecutar para actualizar. Sin ese arreglo, la última que arranca tal cual es la 2.1.112.
+  a: Con las dylibs puente de esta guía funciona el binario nativo oficial (probado con la 2.1.355 en la terminal y con la 2.1.350 dentro de VS Code, en diciembre de 2026), y el script se puede volver a ejecutar para actualizar. Sin ese arreglo, la última que arranca tal cual es la 2.1.112.
 - q: ¿Cómo instalo Claude Code en un Mac antiguo con Catalina?
   a: Instala la 2.1.112 con npm install -g @anthropic-ai/claude-code@2.1.112 (arranca tal cual) y ejecuta actualizar-claude-code.sh, que instala la versión actual en ~/.local/bin/claude. Necesitas Node.js 18 o superior y las Command Line Tools de Xcode.
 - q: ¿Hay que actualizar macOS para usar Claude Code?
@@ -897,19 +897,19 @@ macos-catalina/claude-code/README.md:
   a: No lo hemos probado. En Big Sur y Monterey el mismo método debería servir; en Mojave y High Sierra es más difícil porque falta Node 18. Lo que sabemos de cada sistema está en Claude Code en un Mac antiguo.
 macos-catalina/claude-code/README.en.md:
 - q: Can Claude Code run on macOS Catalina?
-  a: Yes. The official build needs macOS 13, but on macOS 10.15.7 Catalina the official native binary (tested with 2.1.337, December 2026) runs relinked to three bridge dylibs that actualizar-claude-code.sh builds on your own Mac, and it answers with Claude Opus 5.5. No macOS upgrade, no SIP changes.
+  a: Yes. The official build needs macOS 13, but on macOS 10.15.7 Catalina the official native binary (tested with 2.1.355, December 2026) runs relinked to three bridge dylibs that actualizar-claude-code.sh builds on your own Mac, and it answers with Claude Opus 5.6. No macOS upgrade, no SIP changes.
 - q: 'Why does Claude Code fail with "dyld: Symbol not found" on Catalina?'
   a: Since 2.1.114 the npm package wraps a native binary built for macOS 13 that uses system and C++ library symbols missing on 10.15. The bridge dylibs from step 5 provide them.
 - q: What does "claude_code_version_too_old" mean?
   a: 'The server rejects old CLI versions for the newest models: 2.1.112 still runs on Catalina as pure JavaScript and works with Opus 4.6, but Opus 5.5 needs 2.1.280 or later. The quick route above installs the real current version.'
 - q: Do Claude Opus 5.6 and Sonnet 5.6 work on macOS Catalina?
-  a: They should, but we haven't run them yet. They arrive with Claude Code 2.1.354 (December 21, 2026), and its binary asks for no system function this guide's bridge dylibs don't already cover. Run actualizar-claude-code.sh again and launch claude --model claude-opus-5-6 or claude --model claude-sonnet-5-6. Opus 5.5 with 2.1.337 is tested.
+  a: 'Yes. Tested on December 22, 2026 on macOS 10.15.7 with Claude Code 2.1.355; Opus 5.6 also running commands through its tools. They need 2.1.354 or later: run actualizar-claude-code.sh again and launch claude --model claude-opus-5-6 or claude --model claude-sonnet-5-6.'
 - q: How do I switch models in Claude Code (Opus 5.6, Opus 5.5, Fable 5.2, Sonnet 5.6, Haiku 5.5)?
   a: Type /model opus, /model fable, /model sonnet or /model haiku, or launch claude --model claude-opus-5-5. With 2.1.112 you must use the exact ID and only older models work; with the native Claude Code from step 5 you can use every model your version knows (Opus 5.6 and Sonnet 5.6 from 2.1.354). The full list is in step 4.
 - q: Does Claude Code work inside VS Code on Catalina?
   a: Yes, with VS Code 1.94.2 or 1.97.2 and the Claude Code extension 1.0.31, the last one without a native binary. See the VS Code guide.
 - q: What is the last Claude Code version that works on Catalina?
-  a: With this guide's bridge dylibs the official native binary runs (tested with 2.1.337 in the terminal and 2.1.350 inside VS Code, December 2026), and you can re-run the script to update. Without that fix, the last one that starts as-is is 2.1.112.
+  a: With this guide's bridge dylibs the official native binary runs (tested with 2.1.355 in the terminal and 2.1.350 inside VS Code, December 2026), and you can re-run the script to update. Without that fix, the last one that starts as-is is 2.1.112.
 - q: How do I install Claude Code on an old Mac with Catalina?
   a: Install 2.1.112 with npm install -g @anthropic-ai/claude-code@2.1.112 (it runs as is) and run actualizar-claude-code.sh, which installs the current version in ~/.local/bin/claude. You need Node.js 18 or later and the Xcode Command Line Tools.
 - q: Do I have to upgrade macOS to use Claude Code?
@@ -918,7 +918,7 @@ macos-catalina/claude-code/README.en.md:
   a: We haven't tested it. On Big Sur and Monterey the same method should work; on Mojave and High Sierra it's harder because Node 18 is missing. What we know about each system is in Claude Code on an old Mac.
 macos-catalina/claude-desktop/README.md:
 - q: ¿Funciona la app de escritorio de Claude en macOS Catalina?
-  a: 'La oficial no: pide macOS 13 (Electron 45 y un complemento en Swift). Este port reconstruye el mismo código de la app sobre Electron 32.3.3, el último Electron que funciona en 10.15, a partir de la app oficial que descargas tú. Probado con Claude Desktop 18.57950.1 en diciembre de 2026.'
+  a: 'La oficial no: pide macOS 13 (Electron 45 y un complemento en Swift). Este port reconstruye el mismo código de la app sobre Electron 32.3.3, el último Electron que funciona en 10.15, a partir de la app oficial que descargas tú. Probado con Claude Desktop 19.56994.1 en diciembre de 2026.'
 - q: ¿Qué no funciona en el port para Catalina?
   a: La máquina virtual local y Cowork (necesitan Virtualization.framework de macOS 13), la lista de Dispositivos del chat normal (Secure Enclave) y leer la página o hacer capturas con el panel del navegador oculto. Todo lo demás, incluida la pestaña Code y el uso del ordenador, funciona.
 - q: ¿Es seguro?
@@ -931,7 +931,7 @@ macos-catalina/claude-desktop/README.md:
   a: Sí. claude.ai funciona en el navegador, con los mismos modelos y Proyectos. Lo que solo da la app es el navegador interno, el uso del ordenador y la pestaña Code.
 macos-catalina/claude-desktop/README.en.md:
 - q: Can the Claude desktop app run on macOS Catalina?
-  a: Not the official build, which needs macOS 13 (Electron 45 and a Swift addon). This port rebuilds the same app code on Electron 32.3.3, the last Electron that runs on 10.15, from the official app you download yourself. Tested with Claude Desktop 18.57950.1 in December 2026.
+  a: Not the official build, which needs macOS 13 (Electron 45 and a Swift addon). This port rebuilds the same app code on Electron 32.3.3, the last Electron that runs on 10.15, from the official app you download yourself. Tested with Claude Desktop 19.56994.1 in December 2026.
 - q: What doesn't work in the Catalina port?
   a: The local VM and Cowork (they need Virtualization.framework from macOS 13), the Devices list in regular chat (Secure Enclave) and page reading or screenshots while the browser pane is hidden. Everything else, including the Code tab and computer use, works.
 - q: Is it safe?

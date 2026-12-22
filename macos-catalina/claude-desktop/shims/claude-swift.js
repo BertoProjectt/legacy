@@ -76,6 +76,8 @@ async function listInstalled() {
 function listRunning() { return runSync(["running"]) || []; }
 
 const tcc = {
+  // 19.x: macOS moderno puede limitar Accesibilidad a unas apps elegidas; en 10.15 eso no existe.
+  isLimitedToChosenApps: () => false,
   checkAccessibility: () => electron().systemPreferences.isTrustedAccessibilityClient(false),
   checkScreenRecording: () => runSync(["tcc-screen"]) === true || electron().systemPreferences.getMediaAccessStatus("screen") === "granted",
   requestAccessibility: () => electron().systemPreferences.isTrustedAccessibilityClient(true),
@@ -174,6 +176,8 @@ const notifications = {
     return { delivered: true };
   },
   async close(id) { const n = shown.get(id); if (n) { shown.delete(id); n.close(); } },
+  // 19.x: al cambiar de sesión retira los avisos push ya entregados. Este port no recibe push.
+  removeDeliveredPushes: () => {},
 };
 Object.assign(swift, {
   loadTimings: {},

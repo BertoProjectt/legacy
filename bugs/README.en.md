@@ -15,6 +15,7 @@ Bugs found while running modern apps on old systems: what they look like, why th
 | 7 | [Code tab: "This version of macOS isn't supported" (Claude Code 2.1.337)](#7-code-tab-this-version-of-macos-isnt-supported-claude-code-21337) | Claude Desktop · Claude Code | macOS 10.15 | Fixed (2026-12-09) |
 | 8 | [Computer use: screenshots always fail](#8-computer-use-screenshots-always-fail) | Claude Desktop | macOS 10.15 | Fixed (2026-12-16) |
 | 9 | [Computer use: clicks fail with "restMayClickAt is not a function"](#9-computer-use-clicks-fail-with-restmayclickat-is-not-a-function) | Claude Desktop 18.57 | macOS 10.15 | Fixed (2026-12-16) |
+| 10 | [Claude Desktop 19: keychain, Code tab and mouse fail because claude-native doesn't load](#10-claude-desktop-19-keychain-code-tab-and-mouse-fail-because-claude-native-doesnt-load) | Claude Desktop 19.56 | macOS 10.15 | Fixed (2026-12-22) |
 
 Found another one? Open an [issue](https://github.com/BertoProjectt/legacy/issues/new?labels=bug) with a screenshot, your system, the app version and what the log says.
 
@@ -237,3 +238,35 @@ Since 18.57, before every pointer action the app asks the native `@ant/claude-sw
 Verified on a 2013 MacBook Pro with 10.15.7: after rebuilding the app and restarting Claude, Claude opens Calculator, sees the screen and presses 7 (the display goes from 0 to 7).
 
 To apply it, run `setup.sh` again (see [Update](../macos-catalina/claude-desktop/README.en.md#update)) and restart Claude. Note: wait until Claude has fully quit before replacing the app, or the old version keeps opening.
+
+---
+
+## 10. Claude Desktop 19: keychain, Code tab and mouse fail because claude-native doesn't load
+
+**App:** Claude Desktop 19.56994.1 (port on Electron 32) · **System:** macOS 10.15.7
+
+### What it looks like
+
+The app opens, but `~/Library/Logs/Claude/main.log` shows:
+
+```
+Failed to load Claude Native Error: dlopen(…/claude-native-binding.node, 1): Library not loaded: /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+```
+
+Without that module, computer use has no mouse or keyboard, and file operations fail with `ERR_SAFE_FS_ROOT`.
+
+Linking it to a bridge dylib uncovered a second failure: `safeStorage unavailable on macOS at startup`. The app couldn't read its keys, and macOS never got to ask for the keychain password.
+
+### Why it happens
+
+- Since version 19, `claude-native` links the `UniformTypeIdentifiers` framework, which is macOS 11. It only uses the `UTType` class.
+- `install_name_tool` breaks the signature of the file it changes, and `codesign --deep` doesn't re-sign what's inside `Contents/Resources`. The app passed `codesign --verify --deep --strict`, but macOS invalidated the whole process when that module loaded. Checking the running process shows it: `codesign -v <pid>` answers `code identity has been invalidated`, and `securityd` logs `suppressing keychain prompt for invalidly signed client`.
+
+### How it's fixed
+
+- [`compat/uti.m`](../macos-catalina/claude-desktop/compat/uti.m) builds `UTType` on top of the CoreServices functions in 10.15, and adds `allowedContentTypes` to the open and save panels.
+- [`build.sh`](../macos-catalina/claude-desktop/build.sh) links the module to that dylib, **signs it on its own** and checks both signatures at the end.
+
+Verified on a 2013 MacBook Pro with 10.15.7: the process is valid, the keychain answers, the Code tab replies with Opus 5.6 (Claude Code 2.1.355), and computer use does a sum in Calculator with clicks and reads the result.
+
+To apply it, `git pull` and `./update.sh --force` (see [Update](../macos-catalina/claude-desktop/README.en.md#update)).

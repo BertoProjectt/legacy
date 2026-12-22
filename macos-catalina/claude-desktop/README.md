@@ -6,6 +6,8 @@
 
 > **Estado: ✅ funciona.** La app oficial de Claude para Mac, con navegador interno, pestaña Code, notificaciones, uso del ordenador y menú de uso en la barra, reconstruida para arrancar en macOS 10.15 Catalina **sin actualizar el sistema**.
 
+> **Actualizado el 22 de diciembre de 2026 a la 19.56994.1.** Comprobado en macOS 10.15.7 con sesión iniciada: abre sin el aviso de versión desactualizada, la pestaña Code responde con Opus 5.6 sobre Claude Code 2.1.355, y el uso del ordenador abre la Calculadora, hace 12 + 30 con clics y lee el 42 en la pantalla. Conserva los permisos de Accesibilidad y Grabación de pantalla. Qué cambió: [bug #10](../../bugs#10-claude-desktop-19-el-llavero-la-pestaña-code-y-el-ratón-fallan-porque-claude-native-no-carga).
+
 | Ficha | |
 |---|---|
 | Estado | ✅ Funciona |
@@ -14,7 +16,7 @@
 | Seguridad | Electron 32 ya no recibe parches de seguridad. Firma ad-hoc local. Úsala con cuentas y sitios de confianza. |
 | App oficial | Exige macOS 13 (Electron 45 + addon Swift `@ant/claude-swift`) |
 | Port | Mismo código de la app sobre **Electron 32.3.3** (el último que arranca en 10.15; [Electron para cada macOS](../../mac-antiguo/electron/)) |
-| Versión probada | Claude Desktop **18.57950.1** (2026-12-09) · Claude Code nativo 2.1.337 en la pestaña Code |
+| Versión probada | Claude Desktop **19.56994.1** (2026-12-22) · Claude Code nativo **2.1.355** con Opus 5.6 en la pestaña Code · antes, 18.57950.1 |
 | Todo el código | Esta carpeta: `setup.sh`, `build.sh`, `update.sh`, `inject.js`, `shims/`, `compat/`, `icon/`, `signing/`, `tools/` |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
 
@@ -33,7 +35,7 @@ No hace falta actualizar macOS. Comparativa completa en [Claude en un Mac antigu
 | Pieza | Problema en Catalina | Solución |
 |---|---|---|
 | Electron 45 | Exige macOS 13+ | Se monta la app sobre **Electron 32.3.3** (último compatible con 10.15) |
-| Código JS moderno | Sintaxis/APIs que Chrome 128 / Node 20 no tienen | Se transpila todo `app.asar` (999 archivos en la 18.x; `--stack-size` ampliado para esbuild) con **esbuild-wasm** (el esbuild nativo no arranca en 10.15) a `chrome128`/`node20.18` |
+| Código JS moderno | Sintaxis/APIs que Chrome 128 / Node 20 no tienen | Se transpila todo `app.asar` (999 archivos en la 18.x, 1.093 en la 19.56; `--stack-size` ampliado para esbuild) con **esbuild-wasm** (el esbuild nativo no arranca en 10.15) a `chrome128`/`node20.18` |
 | APIs de Node 22+ | `tls.getCACertificates`, `URL.parse`, zstd, `fs.glob` | Polyfills en `shims/node-shim.js` (zstd con `fzstd`) |
 | APIs de Electron 33–45 | `app.configureWebAuthn`, `session.registerPreloadScript`, `contextBridge.executeInMainWorld`, `net.WebSocket`, `clipboard.read()`/`ClipboardItem`, `View.setBorderRadius` | `shims/preload-shim.js`, `shims/main-shim.js` y parches en `inject.js` |
 | Addon `@ant/claude-swift` | Compilado para macOS 13 (AVFAudio, etc.) | Sustituido por `shims/claude-swift.js`: notificaciones con `Electron.Notification`, uso del ordenador con un helper propio (`compat/cuhelper.m`) + `claude-native` para ratón/teclado |
@@ -71,11 +73,11 @@ cd legacy/macos-catalina/claude-desktop
 
 1. Extrae `app.asar` del Claude.app oficial.
 2. Transpila `.vite/` y `node_modules/` a Chrome 128 / Node 20 (`tools/transpile.js`).
-3. Inyecta los shims y parches (`inject.js`). Debe imprimir `{ fixBinHook: 1 } { wsFix: 1 } { cuFix: 1 }`; si alguno falla, el build se para (señal de que Anthropic cambió el código y hay que ajustar el parche).
+3. Inyecta los shims y parches (`inject.js`). Debe imprimir `{ fixBinHook: 1 }`, `{ cuFix: 1 }` y `{ trayFix: 1 }` (`wsFix` es 0 desde la 18.5x); si alguno falla, el build se para (señal de que Anthropic cambió el código y hay que ajustar el parche).
 4. Reempaqueta `app.asar` respetando los ficheros *unpacked* y copia los permisos de ejecución del original (si no, `node-pty/spawn-helper` pierde el `+x`).
 5. Monta el bundle: Electron 32 renombrado a Claude (ejecutable, helpers, bundle IDs `com.anthropic.claudefordesktop*`), `Info.plist` original con `LSMinimumSystemVersion` = 10.15 y sin `SUFeedURL`, recursos y `Helpers` originales.
-6. Compila las dylibs puente y `cuhelper` en `Contents/Frameworks/cc-compat`, y pone el icono.
-7. Firma con "Claude Port Local Signing" (o ad-hoc si no existe).
+6. Compila las dylibs puente y `cuhelper` en `Contents/Frameworks/cc-compat`, enlaza `claude-native` a `libutiCompat.dylib` (19.x) y pone el icono.
+7. Firma con "Claude Port Local Signing" (o ad-hoc si no existe): primero `claude-native`, que `codesign --deep` no toca, y después la app. Al final comprueba las dos firmas.
 
 ## Primer arranque
 
@@ -151,6 +153,11 @@ security delete-identity -c "Claude Port Local Signing"   # opcional
 | Pestaña Code se queda en una versión vieja: `Cannot perform %TypedArray%.prototype.set on a detached ArrayBuffer` al descomprimir | La app libera (`buffer.transfer(0)`) cada trozo ya escrito y `fzstd` guardaba referencias a la entrada | `node-shim.js` copia cada trozo antes de pasarlo a `fzstd` |
 | 18.x: `Maximum call stack size exceeded` al transpilar ([bug #2](../../bugs/#2-claude-desktop-18-no-transpila-maximum-call-stack-size-exceeded)) | Archivos de 8 MB muy anidados desbordan la pila de esbuild-wasm | `--stack-size=56000` al proceso hijo + `ulimit -s 65520` |
 | 18.x: `RegExp.escape`, `isDestroyed`, `app.isActive`, `setSharedTextureReceiver` ([bug #3](../../bugs/#3-claude-desktop-18-falla-al-arrancar-apis-que-no-existen-en-electron-32)) | APIs de Node 22–24 y Electron 39–45 | Polyfills en `node-shim.js`, `main-shim.js` y `preload-shim.js` |
+| 19.x: `inject.js` se para con `tray usage patch not applied` | El código minificado usa ahora nombres con `$` (`p$u`) y la expresión del parche solo admitía `\w` | `inject.js` admite `[\w$]+` en ese parche (2026-12-22) |
+| 19.x: `Failed to load Claude Native Error: dlopen(…claude-native-binding.node): Library not loaded: …/UniformTypeIdentifiers` y, detrás, `ERR_SAFE_FS_ROOT` ([bug #10](../../bugs#10-claude-desktop-19-el-llavero-la-pestaña-code-y-el-ratón-fallan-porque-claude-native-no-carga)) | `claude-native` enlaza ahora un framework de macOS 11 | `compat/uti.m` → `libutiCompat.dylib` (clase `UTType` sobre CoreServices) + `install_name_tool` en `build.sh` |
+| 19.x: `safeStorage unavailable on macOS at startup` y macOS no enseña la ventana del llavero (`suppressing keychain prompt for invalidly signed client` en el registro de `securityd`) | Un `.node` modificado y sin volver a firmar invalida el proceso entero al cargarse; `codesign --verify` de la app no lo ve. `codesign -v <pid>` sí: `code identity has been invalidated` | `build.sh` firma `claude-native` por separado antes que la app |
+| 19.x: `getVisible is not a function`, `removeDeliveredPushes`, `isLimitedToChosenApps` | Funciones nuevas de Electron y de `claude-swift` | Añadidas en `main-shim.js` y `claude-swift.js` |
+| Va lento justo después de instalar | Suele ser otro programa ocupando la CPU (indexadores, compilaciones). El port sí usa la GPU para componer la ventana, el vídeo y WebGL; solo el canvas 2D va por software (bug #1) | Mira el Monitor de Actividad ordenado por % CPU y espera a que acabe lo demás |
 
 ## Qué no funciona (todavía)
 
@@ -178,7 +185,7 @@ security delete-identity -c "Claude Port Local Signing"   # opcional
 ## Preguntas frecuentes
 
 **¿Funciona la app de escritorio de Claude en macOS Catalina?**
-La oficial no: pide macOS 13 (Electron 45 y un complemento en Swift). Este port reconstruye el mismo código de la app sobre Electron 32.3.3, el último Electron que funciona en 10.15, a partir de la app oficial que descargas tú. Probado con Claude Desktop 18.57950.1 en diciembre de 2026.
+La oficial no: pide macOS 13 (Electron 45 y un complemento en Swift). Este port reconstruye el mismo código de la app sobre Electron 32.3.3, el último Electron que funciona en 10.15, a partir de la app oficial que descargas tú. Probado con Claude Desktop 19.56994.1 en diciembre de 2026.
 
 **¿Qué no funciona en el port para Catalina?**
 La máquina virtual local y Cowork (necesitan Virtualization.framework de macOS 13), la lista de Dispositivos del chat normal (Secure Enclave) y leer la página o hacer capturas con el panel del navegador oculto. Todo lo demás, incluida la pestaña Code y el uso del ordenador, funciona.

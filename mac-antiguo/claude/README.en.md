@@ -8,7 +8,7 @@
 |---|---|
 | Status | ✅ Catalina (all three) · ❔ Big Sur and Monterey · Mojave and High Sierra: web only |
 | Official requirement | macOS 13+ for [Claude Desktop](https://support.claude.com/en/articles/10065433-install-claude-desktop) and [Claude Code](https://code.claude.com/docs/en/setup) |
-| Tested on | MacBook Pro 2013 · macOS 10.15.7 · Claude Code 2.1.337 with Opus 5.5 · Claude Desktop 18.57950.1 · December 2026 |
+| Tested on | MacBook Pro 2013 · macOS 10.15.7 · Claude Code 2.1.355 with Opus 5.6 · Claude Desktop 19.56994.1 · December 2026 |
 
 ## The table: what works on each macOS
 
@@ -17,7 +17,7 @@
 | 13 Ventura or later | ✅ | ✅ Official | ✅ Official |
 | 12 Monterey | ✅ Current Firefox | ❔ [Catalina port](../claude-desktop/README.en.md), untested | ❔ [Same method as Catalina](../claude-code/README.en.md), untested |
 | 11 Big Sur | ✅ Current Firefox | ❔ Catalina port, untested | ❔ Same method, untested |
-| **10.15 Catalina** | ✅ Current Firefox | ✅ [Electron 32 port](../../macos-catalina/claude-desktop/README.en.md) | ✅ [Current official binary + bridge dylibs](../../macos-catalina/claude-code/README.en.md), with Opus 5.5; Opus 5.6 and Sonnet 5.6 from 2.1.354 (untested) |
+| **10.15 Catalina** | ✅ Current Firefox | ✅ [Electron 32 port](../../macos-catalina/claude-desktop/README.en.md) | ✅ [Current official binary + bridge dylibs](../../macos-catalina/claude-code/README.en.md), with Opus 5.6, Sonnet 5.6 and Opus 5.5 |
 | 10.14 Mojave / 10.13 High Sierra | ✅ Firefox 115 ESR | ❌ No port | ❔ Hard (no Node 18) |
 
 **What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
@@ -45,10 +45,10 @@ Yes. The claude.ai website works on any Mac with an up-to-date browser (the curr
 Officially, macOS 13 Ventura or later for Claude Desktop and Claude Code. The website has no macOS requirement, only a modern browser.
 
 **Can I use Claude Opus 5.5 on macOS Catalina?**
-Yes: on claude.ai, in the Claude Desktop port and in Claude Code (version 2.1.280 or later; tested with 2.1.337).
+Yes: on claude.ai, in the Claude Desktop port and in Claude Code (version 2.1.280 or later; tested with 2.1.355).
 
 **What about Claude Opus 5.6 and Sonnet 5.6?**
-Claude Code needs 2.1.354 or later for them. The script in the [Catalina guide](../../macos-catalina/claude-code/README.en.md) installs that version, but we haven't run it on Catalina yet.
+Claude Code needs 2.1.354 or later for them. The script in the [Catalina guide](../../macos-catalina/claude-code/README.en.md) installs that version, and both are tested on Catalina with 2.1.355.
 
 **Can I use Claude Code in VS Code on an old Mac?**
 Yes, with VS Code 1.94.2 or 1.97.2 and the Claude Code extension 1.0.31. See the [VS Code guide](../vscode/README.en.md).
@@ -57,6 +57,6 @@ Yes, with VS Code 1.94.2 or 1.97.2 and the Claude Code extension 1.0.31. See the
 
 - [Install Claude Desktop (Claude Help Center)](https://support.claude.com/en/articles/10065433-install-claude-desktop): macOS requirements
 - [Set up Claude Code (official docs)](https://code.claude.com/docs/en/setup): system requirements
-- Tested here: Claude Code 2.1.337 answering with Opus 5.5 (5 December 2026) and Claude Desktop 18.57950.1 on macOS 10.15.7
+- Tested here: Claude Code 2.1.355 answering with Opus 5.6 and Sonnet 5.6 (22 December 2026) and Claude Desktop 19.56994.1 on macOS 10.15.7
 
 [← Modern apps on an old Mac](../README.en.md)

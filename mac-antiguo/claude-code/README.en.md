@@ -32,7 +32,7 @@ On Big Sur and Monterey expect a similar `dyld: Symbol not found`, possibly with
 | **13 Ventura or later** | The official installer, nothing else | Official |
 | **12 Monterey** | 1) `npm install -g @anthropic-ai/claude-code@2.1.112` to get started · 2) try [`actualizar-claude-code.sh`](../../macos-catalina/claude-code/actualizar-claude-code.sh) to move to the current native build | ❔ Untested |
 | **11 Big Sur** | Same as Monterey | ❔ Untested |
-| **10.15 Catalina** | The [Catalina guide](../../macos-catalina/claude-code/README.en.md): 2.1.112, then let it update itself to the current native build with bridge dylibs | ✅ Tested with 2.1.337 and Opus 5.5 · ❔ Opus 5.6 and Sonnet 5.6 (2.1.354) untested |
+| **10.15 Catalina** | The [Catalina guide](../../macos-catalina/claude-code/README.en.md): 2.1.112, then let it update itself to the current native build with bridge dylibs | ✅ Tested with 2.1.355 and Opus 5.6, Sonnet 5.6 and Opus 5.5 |
 | **10.14 Mojave / 10.13 High Sierra** | 2.1.112 needs Node.js 18, and official Node 18 binaries need macOS 10.15. You'd have to build Node 18 for your system (e.g. with MacPorts), and the native build would be missing more symbols | ❔ Untested, hard |
 
 **What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
@@ -84,10 +84,10 @@ Here the problem starts earlier: Node.js. Claude Code 2.1.112 needs Node 18 or l
 Officially macOS 13.0 or later. On Catalina (10.15) it works with this site's method; on Big Sur and Monterey it should, but it's untested.
 
 **Does Claude Code work with Opus 5.5 on an old Mac?**
-Yes on Catalina, with the current native binary (2.1.337) linked to bridge dylibs. 2.1.112 on its own only works with older models, because the server wants 2.1.280 or later for new ones.
+Yes on Catalina, with the current native binary (2.1.355) linked to bridge dylibs. 2.1.112 on its own only works with older models, because the server wants 2.1.280 or later for new ones.
 
 **What about Claude Opus 5.6 and Sonnet 5.6?**
-They arrive with Claude Code 2.1.354 (December 21, 2026). On Catalina the same script from the [Catalina guide](../../macos-catalina/claude-code/README.en.md) installs it, but we haven't run it there yet; what we tested is 2.1.337 with Opus 5.5.
+They arrive with Claude Code 2.1.354 (December 21, 2026). On Catalina the same script from the [Catalina guide](../../macos-catalina/claude-code/README.en.md) installs it, and both are tested there with 2.1.355.
 
 **What about the VS Code extension?**
 See [VS Code on an old Mac](../vscode/README.en.md): extension 2.x ships the same macOS 13 binary.

@@ -19,7 +19,7 @@
 | **App on Catalina (10.15)** | ✅ [ChatGPT app 26.12, adapted](../../macos-catalina/chatgpt-actual/README.en.md), without computer use | ❌ No (not even on Intel with macOS 15) | ✅ [Claude Desktop port](../../macos-catalina/claude-desktop/README.en.md) |
 | **Web on Catalina** | ✅ chatgpt.com in current Firefox | ✅ gemini.google.com in current Firefox | ✅ claude.ai in current Firefox (tested) |
 | **Web on Mojave and High Sierra** | ❔ Firefox 115 ESR, should work | ❔ Firefox 115 ESR, should work | ❔ Firefox 115 ESR, should work |
-| **Terminal tool** | ✅ [Codex CLI on Catalina](../../macos-catalina/codex/README.en.md) (0.175.0 via npm) | Gemini CLI: needs macOS 15 and Node 20; untested | ✅ [Claude Code on Catalina](../../macos-catalina/claude-code/README.en.md), with Opus 5.5 (Opus 5.6 and Sonnet 5.6 untested) |
+| **Terminal tool** | ✅ [Codex CLI on Catalina](../../macos-catalina/codex/README.en.md) (0.175.0 via npm) | Gemini CLI: needs macOS 15 and Node 20; untested | ✅ [Claude Code on Catalina](../../macos-catalina/claude-code/README.en.md), with Opus 5.6, Sonnet 5.6 and Opus 5.5 |
 | **Inside VS Code on Catalina** | Untested | Untested | ✅ [VS Code 1.97.2 + extension 1.0.31](../../macos-catalina/vscode/README.en.md) or [current VS Code 1.151 + extension 2.x](../../macos-catalina/vscode-actual/README.en.md) |
 
 **What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
@@ -50,7 +50,7 @@ Yes. The chatgpt.com website works in a current browser such as current Firefox,
 No. The Gemini Mac app needs macOS 15 Sequoia and an Apple Silicon Mac, so it doesn't run on any Intel Mac. On an old Mac, use gemini.google.com in the browser.
 
 **Which AI has a desktop app that runs on macOS Catalina?**
-Claude and ChatGPT. Claude with this site's [Claude Desktop port](../../macos-catalina/claude-desktop/README.en.md), which rebuilds the official app on Electron 32 (tested with Claude Desktop 18.57950.1 on macOS 10.15.7). ChatGPT with [the official app adapted on your Mac](../../macos-catalina/chatgpt-actual/README.en.md) (tested with ChatGPT 26.12 on macOS 10.15.7).
+Claude and ChatGPT. Claude with this site's [Claude Desktop port](../../macos-catalina/claude-desktop/README.en.md), which rebuilds the official app on Electron 32 (tested with Claude Desktop 19.56994.1 on macOS 10.15.7). ChatGPT with [the official app adapted on your Mac](../../macos-catalina/chatgpt-actual/README.en.md) (tested with ChatGPT 26.12 on macOS 10.15.7).
 
 **Can I use an AI for coding on an old Mac?**
 Yes. [Claude Code](../../macos-catalina/claude-code/README.en.md) runs on Catalina with the current version and Claude Opus 5.5, in the terminal and inside VS Code 1.97.2.
@@ -64,6 +64,6 @@ No. The websites work in a current browser, and the Claude and ChatGPT apps run 
 - [Use the Gemini app on Mac (Google)](https://support.google.com/gemini/answer/17011627)
 - [Install Claude Desktop (Anthropic)](https://support.claude.com/en/articles/10065433-install-claude-desktop)
 - [Gemini CLI installation](https://github.com/google-gemini/gemini-cli/blob/main/docs/get-started/installation.mdx) · [Codex CLI](https://github.com/openai/codex)
-- Tested here: Claude Code 2.1.337 with Opus 5.5, Claude Desktop 18.57950.1, ChatGPT 26.12 and Codex CLI 0.175.0 on macOS 10.15.7 (December 2026)
+- Tested here: Claude Code 2.1.355 with Opus 5.6, Claude Desktop 19.56994.1, ChatGPT 26.12 and Codex CLI 0.175.0 on macOS 10.15.7 (December 2026)
 
 [← Modern apps on an old Mac](../README.en.md)
