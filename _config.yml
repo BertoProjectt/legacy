@@ -136,14 +136,14 @@ defaults:
   - scope:
       path: "macos-catalina/vscode/README.en.md"
     values:
-      title: "VS Code for macOS Catalina: last version 1.97.2, with Claude Code"
+      title: "Install VS Code on macOS Catalina 10.15, with Claude Code (tested)"
       lang: en
       locale: en_US
       description: "Last VS Code version for macOS 10.15 Catalina (1.94.2 / 1.97.2 Intel), fix 'requires macOS 12.0' and keep the Claude Code extension working."
   - scope:
       path: "macos-catalina/vscode/README.md"
     values:
-      title: "VS Code para macOS Catalina: la última es la 1.97.2, con Claude Code"
+      title: "Instalar VS Code en macOS Catalina 10.15, con Claude Code (probado)"
       lang: es
       locale: es_ES
       description: "Última versión de VS Code para macOS 10.15 Catalina (1.94.2 / 1.97.2 Intel): evita 'requiere macOS 12.0' y mantén la extensión de Claude Code."
@@ -512,6 +512,48 @@ defaults:
       locale: es_ES
       description: "El último Discord para cada Mac antiguo: 0.0.297 Mojave, 0.0.336 Catalina (o el 0.0.421 actual adaptado, probado), 0.0.402 Big Sur, 0.0.419 Monterey."
   - scope:
+      path: "mac-antiguo/photoshop/README.en.md"
+    values:
+      title: "Last Photoshop version for Mojave, Catalina, Big Sur, Monterey"
+      lang: en
+      locale: en_US
+      description: "The last Photoshop for each macOS: 2020 on High Sierra, 2021 on Mojave, 2022 on Catalina, 2024 on Big Sur and Monterey. What to do if you already have it."
+  - scope:
+      path: "mac-antiguo/photoshop/README.md"
+    values:
+      title: "Último Photoshop para Mojave, Catalina, Big Sur y Monterey"
+      lang: es
+      locale: es_ES
+      description: "Última versión de Photoshop para cada macOS: 2020 en High Sierra, 2021 en Mojave, 2022 en Catalina y 2024 en Big Sur y Monterey. Qué hacer si ya lo tienes."
+  - scope:
+      path: "mac-antiguo/teams/README.en.md"
+    values:
+      title: "Teams on an old Mac: the app won't work? What to do"
+      lang: en
+      locale: en_US
+      description: "The Teams app only supports the three latest macOS versions. How to join classes and meetings on Catalina, Big Sur and Monterey with Firefox."
+  - scope:
+      path: "mac-antiguo/teams/README.md"
+    values:
+      title: "Teams en Mac antiguo: la app ya no funciona, qué hacer"
+      lang: es
+      locale: es_ES
+      description: "La app de Teams solo admite las tres últimas versiones de macOS. Cómo entrar a clases y reuniones en Catalina, Big Sur y Monterey con Firefox."
+  - scope:
+      path: "mac-antiguo/minecraft/README.en.md"
+    values:
+      title: "Minecraft Java on an old Mac: Catalina, Big Sur, Mojave"
+      lang: en
+      locale: en_US
+      description: "Minecraft Java on Catalina, Big Sur and Monterey: what the launcher needs, what the game needs since July 2026, and which version to pick if it won't start."
+  - scope:
+      path: "mac-antiguo/minecraft/README.md"
+    values:
+      title: "Minecraft Java en Mac antiguo: Catalina, Big Sur y Mojave"
+      lang: es
+      locale: es_ES
+      description: "Minecraft Java en Catalina, Big Sur y Monterey: qué pide el lanzador, qué pide el juego desde julio de 2026 y qué versión elegir si la actual no arranca."
+  - scope:
       path: "mac-antiguo/obs/README.en.md"
     values:
       title: "OBS for macOS Catalina, Mojave, High Sierra: last version"
@@ -850,17 +892,17 @@ defaults:
   - scope:
       path: "mac-antiguo/vscode/README.en.md"
     values:
-      title: "Last VS Code for Catalina (1.97.2), Mojave (1.85), Big Sur (1.106)"
+      title: "VS Code on old macOS: last version and download for each (2026)"
       lang: en
       locale: en_US
-      description: "Last VS Code for Mojave and High Sierra (1.85), Catalina (1.97.2, or current 1.151 adapted) and Big Sur (1.106): official download and blocking updates."
+      description: "Your macOS is no longer supported? Official VS Code download for High Sierra, Mojave, Catalina and Big Sur, how to stop updates, and the current 1.151 on Catalina."
   - scope:
       path: "mac-antiguo/vscode/README.md"
     values:
-      title: "Última VS Code para Catalina (1.97.2), Mojave (1.85), Big Sur (1.106)"
+      title: "VS Code en macOS antiguos: última versión y descarga de cada uno"
       lang: es
       locale: es_ES
-      description: "Última VS Code para Mojave y High Sierra (1.85), Catalina (1.97.2, o la 1.151 actual adaptada) y Big Sur (1.106): descarga oficial, sin actualizaciones."
+      description: "¿Tu macOS ya no tiene soporte? Descarga oficial de VS Code para High Sierra, Mojave, Catalina y Big Sur, sin actualizaciones, y la 1.151 actual en Catalina."
   - scope:
       path: "mac-antiguo/adaptar/README.en.md"
     values:

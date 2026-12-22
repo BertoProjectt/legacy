@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](README.en.md)
 
-> **Estado: 📚 referencia (✅ probado en Catalina).** Elige tu sistema y verás, en una sola lista, la **última versión de Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord, ChatGPT, Obsidian, Signal, Notion, Brave, Postman, OBS, Steam, Slack, Blender, Audacity, VLC, Dropbox y más** que funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, sin actualizar macOS. Cada app enlaza a su página con descargas y fuentes oficiales.
+> **Estado: 📚 referencia (✅ probado en Catalina).** Elige tu sistema y verás, en una sola lista, la **última versión de Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord, ChatGPT, Obsidian, Signal, Notion, Brave, Postman, Photoshop, Teams, Minecraft, OBS, Steam, Slack, Blender, Audacity, VLC, Dropbox y más** que funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, sin actualizar macOS. Cada app enlaza a su página con descargas y fuentes oficiales.
 
 | Ficha | |
 |---|---|
@@ -55,6 +55,9 @@
 | [Brave](../../macos-catalina/brave-actual/) | Sin datos | — Sin datos |
 | [Postman](../../macos-catalina/postman-actual/) | Sin datos | — Sin datos |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin datos | — Sin datos |
+| [Photoshop](../photoshop/) | Sin datos | — Sin datos |
+| [Microsoft Teams](../teams/) | No: ningún navegador llega al mínimo | ❌ No funciona |
+| [Minecraft Java](../minecraft/) | No: el lanzador ya no tiene soporte | ❌ No funciona |
 | [OBS Studio](../obs/) | **21.1.1** | 📚 Según el fabricante |
 | [Steam](../steam/) | No: el cliente ya no tiene soporte | ❌ No funciona |
 | [Slack](../slack/) | No: ningún navegador llega al mínimo | ❌ No funciona |
@@ -99,6 +102,9 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [Brave](../../macos-catalina/brave-actual/) | Sin datos | — Sin datos |
 | [Postman](../../macos-catalina/postman-actual/) | Sin datos | — Sin datos |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin datos | — Sin datos |
+| [Photoshop](../photoshop/) | Sin datos | — Sin datos |
+| [Microsoft Teams](../teams/) | No: ningún navegador llega al mínimo | ❌ No funciona |
+| [Minecraft Java](../minecraft/) | No: el lanzador ya no tiene soporte | ❌ No funciona |
 | [OBS Studio](../obs/) | **24.0.6** | 📚 Según el fabricante |
 | [Steam](../steam/) | No: el cliente ya no tiene soporte | ❌ No funciona |
 | [Slack](../slack/) | No: ningún navegador llega al mínimo | ❌ No funciona |
@@ -143,6 +149,9 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [Brave](../../macos-catalina/brave-actual/) | Sin datos | — Sin datos |
 | [Postman](../../macos-catalina/postman-actual/) | Sin datos | — Sin datos |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin datos | — Sin datos |
+| [Photoshop](../photoshop/) | **21 (2020)** | 📚 Según el fabricante |
+| [Microsoft Teams](../teams/) | No: ningún navegador llega al mínimo | ❌ No funciona |
+| [Minecraft Java](../minecraft/) | No: el lanzador ya no tiene soporte | ❌ No funciona |
 | [OBS Studio](../obs/) | **27.2.4** | 📚 Según el fabricante |
 | [Steam](../steam/) | No: el cliente ya no tiene soporte | ❌ No funciona |
 | [Slack](../slack/) | No: ningún navegador llega al mínimo | ❌ No funciona |
@@ -187,6 +196,9 @@ Más detalle de este sistema: [macOS 10.13 High Sierra](../high-sierra/).
 | [Brave](../../macos-catalina/brave-actual/) | Sin datos | — Sin datos |
 | [Postman](../../macos-catalina/postman-actual/) | Sin datos | — Sin datos |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin datos | — Sin datos |
+| [Photoshop](../photoshop/) | **22 (2021)** | 📚 Según el fabricante |
+| [Microsoft Teams](../teams/) | No: ningún navegador llega al mínimo | ❌ No funciona |
+| [Minecraft Java](../minecraft/) | No: el lanzador ya no tiene soporte | ❌ No funciona |
 | [OBS Studio](../obs/) | **27.2.4** | 📚 Según el fabricante |
 | [Steam](../steam/) | No: el cliente ya no tiene soporte | ❌ No funciona |
 | [Slack](../slack/) | No: ningún navegador llega al mínimo | ❌ No funciona |
@@ -231,6 +243,9 @@ Más detalle de este sistema: [macOS 10.14 Mojave](../mojave/).
 | [Brave](../../macos-catalina/brave-actual/) | **1.101 adaptado** | ✅ Probado |
 | [Postman](../../macos-catalina/postman-actual/) | **12.41 adaptado** | ✅ Probado |
 | [DeepSeek](../../macos-catalina/deepseek/) | **Chat oficial en app propia (Electron 32)** | ✅ Probado |
+| [Photoshop](../photoshop/) | **23 (2022)** | 📚 Según el fabricante |
+| [Microsoft Teams](../teams/) | **En la web, con Firefox actual** | 📚 Según el fabricante |
+| [Minecraft Java](../minecraft/) | Lanzador ✅; el juego actual puede arrancar, sin garantía | ❔ Sin probar |
 | [OBS Studio](../obs/) | **29.0.2** | 📚 Según el fabricante |
 | [Steam](../steam/) | No: el cliente ya no tiene soporte | ❌ No funciona |
 | [Slack](../slack/) | **En la web, con Firefox actual** | 📚 Según el fabricante |
@@ -275,6 +290,9 @@ Todas las guías paso a paso de Catalina: [macOS Catalina](../../macos-catalina/
 | [Brave](../../macos-catalina/brave-actual/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
 | [Postman](../../macos-catalina/postman-actual/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
+| [Photoshop](../photoshop/) | **25 (2024)** | 📚 Según el fabricante |
+| [Microsoft Teams](../teams/) | **En la web, con Firefox actual** | 📚 Según el fabricante |
+| [Minecraft Java](../minecraft/) | Lanzador ✅; el juego actual puede arrancar, sin garantía | ❔ Sin probar |
 | [OBS Studio](../obs/) | **31.0.4** | 📚 Según el fabricante |
 | [Steam](../steam/) | No: el cliente ya no tiene soporte | ❌ No funciona |
 | [Slack](../slack/) | **En la web, con Firefox actual** | 📚 Según el fabricante |
@@ -319,6 +337,9 @@ Más detalle de este sistema: [macOS 11 Big Sur](../big-sur/).
 | [Brave](../../macos-catalina/brave-actual/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
 | [Postman](../../macos-catalina/postman-actual/) | **Actual** | 📚 Según el fabricante |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
+| [Photoshop](../photoshop/) | **25 (2024)** | 📚 Según el fabricante |
+| [Microsoft Teams](../teams/) | **En la web, con Firefox actual** | 📚 Según el fabricante |
+| [Minecraft Java](../minecraft/) | **Actual, con gráfica compatible con Vulkan 1.3** | 📚 Según el fabricante |
 | [OBS Studio](../obs/) | **32.1.2** | 📚 Según el fabricante |
 | [Steam](../steam/) | **Actual** | 📚 Según el fabricante |
 | [Slack](../slack/) | **En la web, con Firefox actual** | 📚 Según el fabricante |

@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop** que funciona en **macOS 10.13 High Sierra**, sin actualizar el sistema. Sale de las notas oficiales de cada fabricante ([fuentes](../#fuentes)); lo que no está probado en High Sierra se dice.
 
-**Las 37 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1013-high-sierra).
+**Las 40 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1013-high-sierra).
 
 ## Última versión de cada app en High Sierra
 
@@ -24,6 +24,9 @@
 | **[Discord](../discord/)** | **0.0.297** (la 0.0.298 pide 10.15) |
 | **[Zoom](../zoom/)** | 6.7.6, ya no entra en reuniones (usa el cliente web) |
 | **[Telegram](../telegram/)** | La actual (pide 10.13) |
+| **[Photoshop](../photoshop/)** | **21 (2020)** |
+| **[Microsoft Teams](../teams/)** | ❌ No: ningún navegador llega al mínimo |
+| **[Minecraft Java](../minecraft/)** | ❌ No: el lanzador ya no tiene soporte |
 | **[OBS Studio](../obs/)** | **27.2.4** |
 | **[Steam](../steam/)** | ❌ No: el cliente ya no tiene soporte |
 | **[Slack](../slack/)** | ❌ No: ningún navegador llega al mínimo |
