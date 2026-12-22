@@ -639,7 +639,10 @@ function seriesFromSnaps(snaps,f,now){const out=[];let i=0,last=null;const sn=(s
  for(let k=29;k>=0;k--){const end=new Date(Date.now()-k*864e5);end.setUTCHours(23,59,59,999);
   while(i<sn.length&&new Date(sn[i].taken_at)<=end){last=sn[i][f];i++}out.push(k===0&&now!=null?now:last)}
  return out}
-const last30=days0=>{const r=[];for(let k=29;k>=0;k--){const d=new Date(Date.now()-k*864e5).toISOString().slice(0,10);r.push((days0||{})[d]||0)}return r};
+// días: los de las webs van con la hora de España; los del repo, en UTC, como los da GitHub
+const DAY=864e5,esDay=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit'});
+const dayAgo=(k,utc)=>{const h=utc?new Date().toISOString().slice(0,10):esDay.format(new Date());return new Date(Date.parse(h+'T12:00:00Z')-k*DAY).toISOString().slice(0,10)};
+const last30=(days0,utc)=>{const r=[];for(let k=29;k>=0;k--)r.push((days0||{})[dayAgo(k,utc)]||0);return r};
 function spark(svg,vals,kind){if(!svg)return;const W=120,H=40,n=vals.length;svg.setAttribute('viewBox','0 0 '+W+' '+H);
  if(kind==='bars'){const g=1.5,bw=(W-g*(n-1))/n,mx=Math.max(1,...vals);
   svg.innerHTML=vals.map((v,i)=>{const h=v?Math.max(2,v/mx*H):1.5;return '<rect class="'+(i===n-1&&v?'now':v?'':'z')+'" x="'+(i*(bw+g)).toFixed(1)+'" y="'+(H-h).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+h.toFixed(1)+'" rx="1"/>'}).join('');return}
@@ -678,13 +681,12 @@ function splitCta(outs){const r=[];for(const o of outs||[]){if(/^ko-fi\.com/.tes
 function rank(el,rows,empty){const max=Math.max(1,...rows.map(r=>r[1]));
  el.innerHTML=rows.length?rows.map(([l,n,sub])=>'<li><span>'+esc(l)+'</span><b class="num">'+nf.format(n)+'</b><span class="bar"><i style="width:'+(n/max*100).toFixed(1)+'%"></i></span>'+(sub?'<small>'+esc(sub)+'</small>':'')+'</li>').join(''):'<li class="none">'+esc(empty)+'</li>'}
 // barras de 30 días por páginas: se desliza (dedo, ratón o trackpad) para ver los 30 días anteriores
-function dayBars(svg,days0,unit){svg._d=days0||{};svg._u=unit||'visitas';if(svg._pg==null)svg._pg=0;
+function dayBars(svg,days0,unit,utc){svg._d=days0||{};svg._utc=!!utc;svg._u=unit||'visitas';if(svg._pg==null)svg._pg=0;
  if(!svg._wired){svg._wired=1;wireSwipe(svg)}drawPage(svg,0)}
-const DAY=864e5,dkey=t=>new Date(t).toISOString().slice(0,10);
 function maxPage(svg){const ks=Object.keys(svg._d).filter(k=>svg._d[k]>0).sort();if(!ks.length)return 0;
- const span=Math.floor((Date.now()-new Date(ks[0]+'T00:00:00Z'))/DAY);return Math.max(0,Math.ceil((span-29)/30))}
+ const span=Math.round((Date.parse(dayAgo(0,svg._utc))-Date.parse(ks[0]))/DAY);return Math.max(0,Math.ceil((span-29)/30))}
 function drawPage(svg,dir){const W=svg.clientWidth||800,H=+svg.dataset.h||svg.parentNode.clientHeight||110,n=30,gap=3,bw=(W-gap*(n-1))/n,pg=svg._pg,days=[];
- for(let i=n-1;i>=0;i--){const d=dkey(Date.now()-(i+pg*30)*DAY);days.push([d,svg._d[d]||0])}
+ for(let i=n-1;i>=0;i--){const d=dayAgo(i+pg*30,svg._utc);days.push([d,svg._d[d]||0])}
  const mx=Math.max(1,...days.map(d=>d[1]));const fd=d=>new Date(d+'T12:00:00Z').toLocaleDateString('es-ES',{day:'numeric',month:'short'});
  svg.setAttribute('viewBox','0 0 '+W+' '+H);svg._days=days;
  svg.innerHTML='<g class="pg">'+days.map(([d,v],i)=>{const h=v?Math.max(3,(v/mx)*(H-22)):2;return '<rect'+(v?(pg===0&&i===n-1?' class="now"':''):' class="z"')+' x="'+(i*(bw+gap)).toFixed(1)+'" y="'+(H-16-h).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+h.toFixed(1)+'" rx="2"/>'}).join('')+'</g>'
@@ -742,8 +744,8 @@ function renderWeb(){
   dayBars($('wdays'),(data.webDays||{}).web||w.days);
   // en grande lo que va de hoy (mismo día que la última barra); el total, al lado
   {const T=tot('web')||{views:w.views,people:w.people},D=(data.webDays||{}).web||w.days||{},hoy=webToday(data);
-  $('pv-web').textContent=nf.format(hoy);chip($('pc-web'),base&&base.webDay===dkey(Date.now())&&hoy>base.webD?hoy-base.webD:0);
-  $('ps-web').textContent='Ayer '+nf.format(D[dkey(Date.now()-DAY)]||0)+' · '+nf.format(w.views7)+' visitas en 7 días';
+  $('pv-web').textContent=nf.format(hoy);chip($('pc-web'),base&&base.webDay===dayAgo(0)&&hoy>base.webD?hoy-base.webD:0);
+  $('ps-web').textContent='Ayer '+nf.format(D[dayAgo(1)]||0)+' · '+nf.format(w.views7)+' visitas en 7 días';
   $('pv-webt').textContent=nf.format(T.views);pchip($('pc-webt'),T.views,base&&base.webT);
   $('ps-webt').textContent=nf.format(T.people)+(T.people===1?' persona':' personas')+(T.since?' '+since(T):'');
   let a=T.views;spark($('sp-webt'),last30(D).reverse().map(v=>{const x=a;a-=v;return x}).reverse(),'line')}
@@ -756,7 +758,7 @@ function renderWeb(){
  }
  renderRepo();
  {const g=(data.ghDays||[]).filter(d=>d.kind==='views'),dd={};for(const d of g)dd[d.day]=d.count;const rv=repoTotals(data).v;
-  $('pv-repo').textContent=g.length?nf.format(rv):'–';pchip($('pc-repo'),rv,base&&base.ghv);spark($('sp-repo'),last30(dd),'bars')}
+  $('pv-repo').textContent=g.length?nf.format(rv):'–';pchip($('pc-repo'),rv,base&&base.ghv);spark($('sp-repo'),last30(dd,true),'bars')}
  const b=data.bio;
  if(b){const T=tot('bio')||{views:b.views,people:b.people,clicks:(b.outs||[]).reduce((a,o)=>a+o.n,0)},clicks=T.clicks;
   $('pv-bio').textContent=nf.format(T.views);chip($('pc-bio'),base&&base.bioT!=null&&T.views>base.bioT?T.views-base.bioT:0);$('pf-bio').textContent=since(T);
@@ -771,7 +773,7 @@ function renderWeb(){
  }
 }
 // visitas reales del repo (GitHub › Insights › Traffic), guardadas día a día en el servidor
-const webToday=j=>((j.webDays||{}).web||(j.web||{}).days||{})[dkey(Date.now())]||0;
+const webToday=j=>((j.webDays||{}).web||(j.web||{}).days||{})[dayAgo(0)]||0;
 function repoTotals(j){const g=j.ghDays||[];let v=0,c=0;for(const d of g){if(d.kind==='views')v+=d.count;else c+=d.count}return {v,c}}
 function renderRepo(){
  const g=data.ghDays||[];if(!g.length)return;
@@ -785,7 +787,7 @@ function renderRepo(){
   ['Visitantes únicos',tv.uniques==null?'–':nf.format(tv.uniques)+'<small>14 días</small>'],
   ['Últimos 7 días',nf.format(v7)],
   ['Clones',nf.format(c)+up(c,base&&base.ghc)]]);
- dayBars($('gdays'),days);
+ dayBars($('gdays'),days,'visitas',true);
 }
 // todos los enlaces de una web, también los que van a 0; lo que no esté en la lista se añade al final
 function links(names,outs,extra){const m=new Map(names.map(n=>[n,{n:0,last:null,parts:[]}]));
@@ -827,7 +829,7 @@ async function load(manual){
   const cur=j.current||{};const clicks={};for(const e of j.emails||[])if(e.clicks)clicks[e.code]=e.clicks.web+e.clicks.gh;
   const rt=repoTotals(j);
   const TT=(j.webDays||{}).totals||{};
-  ls.set(SEEN,JSON.stringify({at:j.now||new Date().toISOString(),webT:(TT.web||{}).views,webDay:dkey(Date.now()),webD:webToday(j),bioT:(TT.bio||{}).views,bclkT:(TT.bio||{}).clicks,ghv:rt.v,ghc:rt.c,stars:cur.stars,watchers:cur.watchers,forks:cur.forks,open_issues:cur.open_issues,commits:(cur.raw||{}).commits,clicks}));
+  ls.set(SEEN,JSON.stringify({at:j.now||new Date().toISOString(),webT:(TT.web||{}).views,webDay:dayAgo(0),webD:webToday(j),bioT:(TT.bio||{}).views,bclkT:(TT.bio||{}).clicks,ghv:rt.v,ghc:rt.c,stars:cur.stars,watchers:cur.watchers,forks:cur.forks,open_issues:cur.open_issues,commits:(cur.raw||{}).commits,clicks}));
  }catch(err){
   setStat('err',data?'Sin conexión · '+fmtTime(data.now||Date.now()):'No ha cargado');
   if(!data)done(true);
