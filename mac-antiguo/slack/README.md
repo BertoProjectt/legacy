@@ -4,15 +4,7 @@
 
 > **Estado: 📚 referencia, sin probar en un Mac.** Desde el **9 de noviembre de 2026** la app de Slack pide **macOS 14**. Aquí está cómo seguir usando Slack en **High Sierra, Mojave, Catalina, Big Sur y Monterey**: qué navegador de cada macOS cumple lo que pide Slack y en cuáles ya no hay forma.
 
-| Ficha | |
-|---|---|
-| Estado | 📚 Referencia: según el fabricante, sin probar aquí |
-| Fuente | Calendario de soporte y requisitos de Slack |
-| Mínimo de la app | macOS 14 y Slack 4.47.59 |
-| Mínimo en el navegador | Firefox 145 o Chrome 143 |
-| Revisado | Diciembre de 2026 |
-
-## La tabla
+## Slack en cada macOS
 
 | macOS | App de Slack | Slack en el navegador |
 |---|---|---|
@@ -26,6 +18,14 @@
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y mira la última versión de cada una.
 
 **En resumen:** si la app te pide actualizar y tu Mac tiene Catalina, Big Sur o Monterey, instala el **Firefox actual** y entra en [app.slack.com](https://app.slack.com). Es el mismo Slack, con los mismos canales y mensajes.
+
+| Ficha | |
+|---|---|
+| Estado | 📚 Referencia: según el fabricante, sin probar aquí |
+| Fuente | Calendario de soporte y requisitos de Slack |
+| Mínimo de la app | macOS 14 y Slack 4.47.59 |
+| Mínimo en el navegador | Firefox 145 o Chrome 143 |
+| Revisado | Diciembre de 2026 |
 
 ## Pasar de la app a Firefox
 

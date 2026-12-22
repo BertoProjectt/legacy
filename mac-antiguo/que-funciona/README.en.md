@@ -205,7 +205,7 @@ More on this system: [macOS 10.14 Mojave](../mojave/README.en.md).
 |---|---|---|
 | [Claude (web)](../claude/README.en.md) | **In current Firefox** | ✅ Tested |
 | [Claude Code](../../macos-catalina/claude-code/README.en.md) | **Current version, with bridge dylibs** | ✅ Tested |
-| [Claude Desktop (app)](../../macos-catalina/claude-desktop/README.en.md) | **Port to Electron 32.3.3 · or the current one (19.39) adapted** | ✅ Tested |
+| [Claude Desktop (app)](../../macos-catalina/claude-desktop/README.en.md) | **Port to Electron 32.3.3 (19.56) · or 19.39 with its original Electron** | ✅ Tested |
 | [ChatGPT and Gemini](../../macos-catalina/chatgpt-actual/README.en.md) | **Current ChatGPT app (26.12) adapted · Gemini web only** | ✅ Tested |
 | [Google Chrome](../../macos-catalina/chrome-actual/README.en.md) | **159 adapted (the last official one is 128)** | ✅ Tested |
 | [Firefox](../navegadores/README.en.md) | **Current** | ✅ Tested |
@@ -336,7 +336,7 @@ Want your AI assistant to install something from this list on your system? Use [
 ## FAQ
 
 **What apps work on macOS Catalina?**
-Many more than the official sites say: on Catalina we tested Claude Code, Claude Desktop (ported to Electron 32, and the current 19.39), the ChatGPT app 26.12, Codex CLI, Chrome 159 adapted (or the official 128), current Firefox, VS Code 1.151 adapted (or 1.97.2), Discord 0.0.421, Spotify 1.2.37.701, GitHub Desktop 3.4.16, Node 22, ffmpeg, Python 3.12 and DisplayLink Manager 1.4.0.
+Many more than the official sites say: on Catalina we tested Claude Code, Claude Desktop (19.56, ported to Electron 32), the ChatGPT app 26.12, Codex CLI, Chrome 159 adapted (or the official 128), current Firefox, VS Code 1.151 adapted (or 1.97.2), Discord 0.0.421, Spotify 1.2.37.701, GitHub Desktop 3.4.16, Node 22, ffmpeg, Python 3.12 and DisplayLink Manager 1.4.0.
 
 **Which browser should I use on a Mac with High Sierra or Mojave?**
 Firefox 115 ESR, which still gets security patches until March 2027. Chrome stopped at version 116 on those systems.
@@ -345,7 +345,7 @@ Firefox 115 ESR, which still gets security patches until March 2027. Chrome stop
 1.1.89.862 on El Capitan and Sierra, 1.2.20.1218 on High Sierra and Mojave, 1.2.37.701 on Catalina, 1.2.66.447 on Big Sur and 1.2.98.301 on Monterey.
 
 **Can I run current Chrome, Discord or ChatGPT on macOS Catalina?**
-Yes. The official apps need macOS 12 or 13, but on Catalina we adapted them on the Mac itself with bridge dylibs: Chrome 159, Brave 1.101, Discord 0.0.421, the ChatGPT app 26.12, Claude Desktop 19.39, Obsidian 1.15, Signal 8.38, Notion 7.48, Postman 12.41 and VS Code 1.151. All tested on macOS 10.15.7, without GPU. Each one has its guide with the commands in the Catalina list.
+Yes. The official apps need macOS 12 or 13, but on Catalina we adapted them on the Mac itself with bridge dylibs: Chrome 159, Brave 1.101, Discord 0.0.421, the ChatGPT app 26.12, Claude Desktop 19, Obsidian 1.15, Signal 8.38, Notion 7.48, Postman 12.41 and VS Code 1.151. All tested on macOS 10.15.7, without GPU. Each one has its guide with the commands in the Catalina list.
 
 **Can I use Claude on an old Mac?**
 Yes. Claude on the web works in the browser of almost every macOS on this list, and on Catalina so do Claude Code and the desktop app, with this site's guides. On El Capitan and Sierra, Claude Code and the app don't work.

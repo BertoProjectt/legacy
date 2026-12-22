@@ -8,13 +8,7 @@
 
 > **Want the current version of an app that asks for macOS 13 (Chrome, Discord, Signal, Notion, the ChatGPT app…)?** On Catalina we adapted them with bridge dylibs ([see the list](../../macos-catalina/README.en.md)). On Big Sur fewer functions are missing, and [the adaptation prompt](../adaptar/README.en.md) tells Claude Code how to do the same. Untested on Big Sur.
 
-| Fact sheet | |
-|---|---|
-| Status | 📚 Reference · tested only on Catalina, not on Big Sur |
-| System | macOS 11 Big Sur |
-| Reviewed | December 2026 |
-
-## The Big Sur table
+## Last version of each app on Big Sur
 
 | App | Last version on macOS 11 Big Sur |
 |---|---|
@@ -47,6 +41,12 @@
 | **[Xcode](../xcode/README.en.md)** (and Command Line Tools) | **13.2.1 (needs 11.3)** |
 
 Big Sur is the first macOS for Apple silicon Macs (M1). The Catalina script is Intel-only (`x86_64`): on an M1 Mac it has to be adapted to the `darwin-arm64` binary, and the [prompt](../adaptar/README.en.md) asks Claude Code to do that.
+
+| Fact sheet | |
+|---|---|
+| Status | 📚 Reference · tested only on Catalina, not on Big Sur |
+| System | macOS 11 Big Sur |
+| Reviewed | December 2026 |
 
 ## Claude on Big Sur
 

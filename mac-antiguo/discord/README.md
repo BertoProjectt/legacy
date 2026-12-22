@@ -6,15 +6,7 @@
 
 > **¿Quieres el Discord actual en Catalina?** Con dylibs puente también se puede: [Discord actual (0.0.421) en Catalina](../../macos-catalina/discord-actual/), probado.
 
-| Ficha | |
-|---|---|
-| Estado | 📚 Referencia · ✅ 0.0.336 probado en Catalina: se abre, carga y dice *Host is up to date* |
-| Fuente | Servidor de descargas oficial de Discord (`dl.discordapp.net/apps/osx/<versión>/Discord.dmg`) y el `LSMinimumSystemVersion` de cada versión |
-| Firma | Developer ID Application: Discord, Inc. (53Q6R32WPB), notarizado, universal (Intel y Apple Silicon) |
-| Seguridad | Discord ya no da soporte a estos sistemas: la app funciona, pero Discord no promete arreglos |
-| Probado en | MacBook Pro 2013 · macOS 10.15.7 · diciembre de 2026 |
-
-## La tabla
+## Última versión de Discord para cada macOS
 
 | macOS | Último Discord | Descarga oficial | Primera versión que ya no abre |
 |---|---|---|---|
@@ -27,6 +19,14 @@
 **¿Y el resto de apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y mira la última versión de cada una.
 
 **En resumen:** el botón de discord.com siempre te da el Discord actual, que pide **macOS 13**. En un Mac más antiguo, `open` falla con el error -10825 o macOS dice que la app necesita un sistema más nuevo. Descarga en su lugar la versión de tu macOS de la tabla: es el mismo Discord, del servidor del propio Discord.
+
+| Ficha | |
+|---|---|
+| Estado | 📚 Referencia · ✅ 0.0.336 probado en Catalina: se abre, carga y dice *Host is up to date* |
+| Fuente | Servidor de descargas oficial de Discord (`dl.discordapp.net/apps/osx/<versión>/Discord.dmg`) y el `LSMinimumSystemVersion` de cada versión |
+| Firma | Developer ID Application: Discord, Inc. (53Q6R32WPB), notarizado, universal (Intel y Apple Silicon) |
+| Seguridad | Discord ya no da soporte a estos sistemas: la app funciona, pero Discord no promete arreglos |
+| Probado en | MacBook Pro 2013 · macOS 10.15.7 · diciembre de 2026 |
 
 ## Por qué no abre lo que bajas de discord.com
 

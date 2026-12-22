@@ -8,13 +8,7 @@
 
 > **Want the current version of an app that asks for macOS 13 (Chrome, Discord, Signal, Notion, the ChatGPT app…)?** On Catalina we adapted them with bridge dylibs ([see the list](../../macos-catalina/README.en.md)). On Monterey fewer functions are missing, and [the adaptation prompt](../adaptar/README.en.md) tells Claude Code how to do the same. Untested on Monterey.
 
-| Fact sheet | |
-|---|---|
-| Status | 📚 Reference · tested only on Catalina, not on Monterey |
-| System | macOS 12 Monterey |
-| Reviewed | December 2026 |
-
-## The Monterey table
+## Last version of each app on Monterey
 
 | App | Last version on macOS 12 Monterey |
 |---|---|
@@ -47,6 +41,12 @@
 | **[Xcode](../xcode/README.en.md)** (and Command Line Tools) | **14.2 (needs 12.5)** |
 
 Claude Desktop needs macOS 13 for two reasons: its engine, Electron 45 (Electron 44 and later need macOS 13; [the last for Monterey is 43](../electron/README.en.md)), and the native Swift add-on (`@ant/claude-swift`). The Catalina port solves both: it moves the app to Electron 32 and replaces the add-on with JavaScript. Chrome dropped Monterey with 151 (July 2026), so more apps will follow.
+
+| Fact sheet | |
+|---|---|
+| Status | 📚 Reference · tested only on Catalina, not on Monterey |
+| System | macOS 12 Monterey |
+| Reviewed | December 2026 |
 
 ## Claude on Monterey
 

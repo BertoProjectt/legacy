@@ -27,7 +27,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple Silicon
 | **[Claude](claude/)** (web) | ✅ Firefox 115 ESR | ✅ Firefox actual | ✅ | ✅ |
 | **[ChatGPT y Gemini](ia/)** (apps: macOS 14 y 15) | ❔ Web en Firefox 115 ESR | ✅ Web en Firefox actual · ✅ app de ChatGPT 26.12 adaptada ([guía](../macos-catalina/chatgpt-actual/)) | Web · app ❌ | Web · app ❌ |
 | **Claude Code** (oficial pide macOS 13) | ❔ Sin probar ([ver](claude-code/)) | ✅ Nativo actual con dylibs puente ([guía](../macos-catalina/claude-code/)) | ❔ Sin probar, el mismo método debería servir ([ver](claude-code/)) | ❔ Sin probar ([ver](claude-code/)) |
-| **Claude Desktop** (oficial pide macOS 13) | ❌ Electron 32 no arranca: necesitaría Electron 26 | ✅ Port a Electron 32.3.3 ([guía](../macos-catalina/claude-desktop/)) · la actual 19.39 adaptada ([guía](../macos-catalina/claude-desktop-actual/)) | ❔ Sin probar ([ver](claude-desktop/)) | ❔ Sin probar ([ver](claude-desktop/)) |
+| **Claude Desktop** (oficial pide macOS 13) | ❌ Electron 32 no arranca: necesitaría Electron 26 | ✅ Port a Electron 32.3.3 ([guía](../macos-catalina/claude-desktop/)) (19.56) · la 19.39 con su Electron original ([guía](../macos-catalina/claude-desktop-actual/)) | ❔ Sin probar ([ver](claude-desktop/)) | ❔ Sin probar ([ver](claude-desktop/)) |
 | **Google Chrome** | 116.0.5845.187 | 128 oficial · ✅ 159 adaptado ([guía](../macos-catalina/chrome-actual/)) | 138 | 150 |
 | **Firefox** | 115 ESR (parches hasta marzo de 2027) | Actual (162, pide 10.15) ✅ | Actual | Actual |
 | **VS Code** | 1.85 | 1.97.2 Intel / 1.94.2 universal ✅ ([guía](../macos-catalina/vscode/)) · ✅ 1.151 adaptado ([guía](../macos-catalina/vscode-actual/)) | 1.106 | 1.151 (sin soporte de Microsoft) |

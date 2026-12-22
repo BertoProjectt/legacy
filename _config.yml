@@ -66,14 +66,14 @@ defaults:
   - scope:
       path: "macos-catalina/claude-desktop-actual/README.en.md"
     values:
-      title: "Current Claude Desktop on macOS Catalina 10.15 (19.39, original Electron)"
+      title: "Claude Desktop on macOS Catalina with its original Electron (19.39)"
       lang: en
       locale: en_US
       description: "Claude Desktop 19 needs macOS 13. Two scripts adapt the official current app on your Catalina Mac with bridge dylibs, keeping its Electron 45. Tested on 10.15.7."
   - scope:
       path: "macos-catalina/claude-desktop-actual/README.md"
     values:
-      title: "Claude Desktop actual en macOS Catalina 10.15 (19.39, Electron original)"
+      title: "Claude Desktop en macOS Catalina con su Electron original (19.39)"
       lang: es
       locale: es_ES
       description: "Claude Desktop 19 pide macOS 13. Dos scripts adaptan la app oficial actual en tu Mac con Catalina con dylibs puente, conservando su Electron 45. Probado en 10.15.7."
@@ -111,14 +111,14 @@ defaults:
       title: "How to install Claude Code on macOS Catalina (Opus 5.6, 5.5)"
       lang: en
       locale: en_US
-      description: "Claude Code on macOS 10.15 Catalina: tested with Opus 5.5, how to get Opus 5.6 and Sonnet 5.6, and the fix for 'dyld: Symbol not found' and 'claude_code_version_too_old'."
+      description: "Claude Code on macOS 10.15 Catalina: tested with Opus 5.6, Sonnet 5.6 and Haiku 5.5, plus the fix for 'dyld: Symbol not found' and 'claude_code_version_too_old'."
   - scope:
       path: "macos-catalina/claude-code/README.md"
     values:
       title: "Cómo instalar Claude Code en macOS Catalina (Opus 5.6 y 5.5)"
       lang: es
       locale: es_ES
-      description: "Claude Code en macOS 10.15 Catalina: probado con Opus 5.5, cómo tener Opus 5.6 y Sonnet 5.6, y el arreglo de 'dyld: Symbol not found' y 'claude_code_version_too_old'."
+      description: "Claude Code en macOS 10.15 Catalina: probado con Opus 5.6, Sonnet 5.6 y Haiku 5.5, y el arreglo de 'dyld: Symbol not found' y 'claude_code_version_too_old'."
   - scope:
       path: "macos-catalina/claude-desktop/README.en.md"
     values:
@@ -335,14 +335,14 @@ defaults:
       title: "Claude Code on an old Mac: how to run it on Catalina, Big Sur, Monterey"
       lang: en
       locale: en_US
-      description: "Claude Code needs macOS 13. How to run it on Catalina (tested, with Opus 5.5), Big Sur and Monterey, and why Mojave is harder. No macOS upgrade."
+      description: "Claude Code needs macOS 13. How to run it on Catalina (tested, with Opus 5.6), Big Sur and Monterey, and why Mojave is harder. No macOS upgrade."
   - scope:
       path: "mac-antiguo/claude-code/README.md"
     values:
-      title: "Claude Code en un Mac antiguo: funciona en Catalina con Opus 5.5"
+      title: "Claude Code en un Mac antiguo: funciona en Catalina con Opus 5.6"
       lang: es
       locale: es_ES
-      description: "Claude Code pide macOS 13. Cómo usarlo en Catalina (probado, con Opus 5.5), Big Sur y Monterey, y por qué Mojave es más difícil. Sin actualizar macOS."
+      description: "Claude Code pide macOS 13. Cómo usarlo en Catalina (probado, con Opus 5.6), Big Sur y Monterey, y por qué Mojave es más difícil. Sin actualizar macOS."
   - scope:
       path: "mac-antiguo/claude-desktop/README.en.md"
     values:

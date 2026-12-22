@@ -6,13 +6,7 @@
 
 **All 37 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1013-high-sierra).
 
-| Fact sheet | |
-|---|---|
-| Status | 📚 Reference · tested only on Catalina, not on High Sierra |
-| System | macOS 10.13 High Sierra |
-| Reviewed | December 2026 |
-
-## The High Sierra table
+## Last version of each app on High Sierra
 
 | App | Last version on macOS 10.13 High Sierra |
 |---|---|
@@ -45,6 +39,12 @@
 | **[Xcode](../xcode/README.en.md)** (and Command Line Tools) | **10.1 (needs 10.13.6)** |
 
 For these apps High Sierra and Mojave are in the same place: Chrome, VS Code and Electron dropped both at once, and Firefox 115 ESR is the browser that still gets patches.
+
+| Fact sheet | |
+|---|---|
+| Status | 📚 Reference · tested only on Catalina, not on High Sierra |
+| System | macOS 10.13 High Sierra |
+| Reviewed | December 2026 |
 
 ## Claude on High Sierra
 

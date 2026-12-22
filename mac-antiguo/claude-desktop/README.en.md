@@ -4,24 +4,7 @@
 
 > **Status: ✅ on Catalina · ❔ untested on Big Sur and Monterey · ❌ on Mojave and High Sierra.** The official Claude app for Mac needs **macOS 13 (Ventura) or later**. On **macOS 10.15 Catalina** we have it running, with the internal browser, Code tab, notifications and computer use, rebuilt on Electron 32 on your own Mac ([full guide](../../macos-catalina/claude-desktop/README.en.md)). Here is what to expect on each macOS version.
 
-> **Want the current version?** Claude Desktop 19.39 with its original Electron 45 also runs: [current Claude Desktop on Catalina](../../macos-catalina/claude-desktop-actual/README.en.md), tested.
-
-| Fact sheet | |
-|---|---|
-| Status | ✅ Catalina (tested) · ❔ Big Sur and Monterey (untested) · ❌ Mojave and High Sierra |
-| Official requirement | macOS 13 (Ventura) or later ([Claude Help Center](https://support.claude.com/en/articles/10065433-install-claude-desktop)) |
-| Difficulty | Rebuild · Electron 32 + polyfills, fully automated by `setup.sh` |
-| Source | The official app, downloaded by the script and rebuilt on your Mac. Nothing is redistributed. |
-| Security | Electron 32 no longer gets security patches. Local signature. Use it with trusted accounts and sites. |
-| Tested on | MacBook Pro 2013 · macOS 10.15.7 · Claude Desktop 19.56994.1 · December 2026 |
-
-## Why the official app won't open
-
-The official app is built on **Electron 45**, which needs macOS 13, plus a native Swift add-on (`@ant/claude-swift`) built for macOS 13. So on any macOS older than Ventura, macOS warns that the app needs a newer system, or the app quits right after launch.
-
-The port swaps only the engine: the **same app code** on **Electron 32.3.3**, transpiled for its Chrome 128 / Node 20, with polyfills for the missing APIs and a JavaScript stand-in for the Swift add-on.
-
-The last Electron that runs on each system is in [Electron for each macOS](../electron/README.en.md).
+> **Prefer its original Electron?** The port runs 19.56. Version 19.39 also works with its Electron 45, which still gets security patches, but without computer use: [Claude Desktop with its original Electron](../../macos-catalina/claude-desktop-actual/README.en.md), tested.
 
 ## What to expect on your macOS
 
@@ -34,6 +17,15 @@ The last Electron that runs on each system is in [Electron for each macOS](../el
 | **10.14 Mojave / 10.13 High Sierra** | Electron 32 won't start (Electron 27 and later need 10.15). It would have to be ported to Electron 26 (Chrome 116, Node 18), a much bigger code gap. Use [claude.ai](https://claude.ai) in Firefox 115 ESR | ❌ No port |
 
 **What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
+
+| Fact sheet | |
+|---|---|
+| Status | ✅ Catalina (tested) · ❔ Big Sur and Monterey (untested) · ❌ Mojave and High Sierra |
+| Official requirement | macOS 13 (Ventura) or later ([Claude Help Center](https://support.claude.com/en/articles/10065433-install-claude-desktop)) |
+| Difficulty | Rebuild · Electron 32 + polyfills, fully automated by `setup.sh` |
+| Source | The official app, downloaded by the script and rebuilt on your Mac. Nothing is redistributed. |
+| Security | Electron 32 no longer gets security patches. Local signature. Use it with trusted accounts and sites. |
+| Tested on | MacBook Pro 2013 · macOS 10.15.7 · Claude Desktop 19.56994.1 · December 2026 |
 
 ### Install the port (tested on Catalina; untested on Big Sur and Monterey)
 
@@ -53,6 +45,14 @@ We **haven't tested** it on Big Sur or Monterey. Best is to let Claude Code adap
 ### Mojave and High Sierra
 
 There is no port. Electron 32 needs macOS 10.15, and the last Electron for 10.13/10.14 is 26: the current app uses JavaScript, Node and Electron APIs that are too new for that jump. The practical option is **[claude.ai](https://claude.ai) in Firefox 115 ESR**, which gets security patches until March 2027 (see [browsers](../navegadores/README.en.md)).
+
+## Why the official app won't open
+
+The official app is built on **Electron 45**, which needs macOS 13, plus a native Swift add-on (`@ant/claude-swift`) built for macOS 13. So on any macOS older than Ventura, macOS warns that the app needs a newer system, or the app quits right after launch.
+
+The port swaps only the engine: the **same app code** on **Electron 32.3.3**, transpiled for its Chrome 128 / Node 20, with polyfills for the missing APIs and a JavaScript stand-in for the Swift add-on.
+
+The last Electron that runs on each system is in [Electron for each macOS](../electron/README.en.md).
 
 ## What works in the port (Catalina)
 

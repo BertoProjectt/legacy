@@ -6,13 +6,7 @@
 
 **Las 37 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1013-high-sierra).
 
-| Ficha | |
-|---|---|
-| Estado | 📚 Referencia · probado solo en Catalina, no en High Sierra |
-| Sistema | macOS 10.13 High Sierra |
-| Revisado | Diciembre de 2026 |
-
-## La tabla de High Sierra
+## Última versión de cada app en High Sierra
 
 | App | Última versión en macOS 10.13 High Sierra |
 |---|---|
@@ -45,6 +39,12 @@
 | **[Xcode](../xcode/)** (y Command Line Tools) | **10.1 (pide 10.13.6)** |
 
 Para estas apps, High Sierra y Mojave están en el mismo punto: Chrome, VS Code y Electron las dejaron a la vez, y Firefox 115 ESR es el navegador que sigue recibiendo parches.
+
+| Ficha | |
+|---|---|
+| Estado | 📚 Referencia · probado solo en Catalina, no en High Sierra |
+| Sistema | macOS 10.13 High Sierra |
+| Revisado | Diciembre de 2026 |
 
 ## Claude en High Sierra
 

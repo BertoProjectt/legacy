@@ -4,14 +4,7 @@
 
 > **Status: 📚 reference (✅ Zoom Workplace 7.2.5 tested on Catalina).** Which **Zoom Workplace** (the Zoom app for meetings) runs on **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, why on Mojave and earlier the app can no longer join meetings, and how to install it on Catalina from Zoom's own installer.
 
-| Fact sheet | |
-|---|---|
-| Status | 📚 Reference · ✅ 7.2.5 (90525) tested on Catalina: installs, opens and shows *Sign in / Join a meeting* |
-| Source | Zoom's official installer (`zoom.us/client/latest/Zoom.pkg`) and Zoom's release notes |
-| Signature | Developer ID Installer and Application: Zoom Communications, Inc. (BJ4HAAB9B3), notarized |
-| Tested on | MacBook Pro 2013 · macOS 10.15.7 · December 2026 |
-
-## The table
+## Last Zoom version for each macOS
 
 | macOS | Last Zoom app | Can it join meetings today? |
 |---|---|---|
@@ -24,6 +17,13 @@
 **What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
 
 **In short:** on Catalina, Big Sur and Monterey, install the normal Zoom from zoom.us: it still supports them. On Mojave or older, the app no longer gets into meetings; join from the browser with Zoom's own web client (the *Join from your browser* link in the invitation).
+
+| Fact sheet | |
+|---|---|
+| Status | 📚 Reference · ✅ 7.2.5 (90525) tested on Catalina: installs, opens and shows *Sign in / Join a meeting* |
+| Source | Zoom's official installer (`zoom.us/client/latest/Zoom.pkg`) and Zoom's release notes |
+| Signature | Developer ID Installer and Application: Zoom Communications, Inc. (BJ4HAAB9B3), notarized |
+| Tested on | MacBook Pro 2013 · macOS 10.15.7 · December 2026 |
 
 ## Why it matters which version you have
 

@@ -24,7 +24,7 @@ Guías probadas en un **MacBook Pro de finales de 2013** (MacBookPro11,1: Intel 
 | **Brave actual** (1.101, pide macOS 13) | ✅ validada | Brave oficial adaptado en tu Mac con el método de Chrome actual; perfil propio, vídeo y 60 fps, sin GPU | [brave-actual](brave-actual/) |
 | **Postman actual** (12.41, pide macOS 12) | ✅ validada | Postman oficial adaptado en tu Mac con dylibs puente; envía peticiones incluso sin cuenta | [postman-actual](postman-actual/) |
 | **ChatGPT para Mac** (26.12, pide macOS 13) | ✅ validada | La app oficial (ahora la misma que Codex) adaptada en tu Mac; sesión de Codex, sin uso del ordenador. Teams no se puede: es SwiftUI | [chatgpt-actual](chatgpt-actual/) |
-| **Claude Desktop actual** (19.39, pide macOS 13) | ✅ validada | La app con su Electron 45 original, adaptada con dylibs puente y al lado de la de siempre; sin uso del ordenador | [claude-desktop-actual](claude-desktop-actual/) |
+| **Claude Desktop con su Electron original** (19.39, pide macOS 13) | ✅ validada | La app con su Electron 45 original, adaptada con dylibs puente y al lado de la de siempre; sin uso del ordenador | [claude-desktop-actual](claude-desktop-actual/) |
 | **DeepSeek** (no hay app de Mac para chatear) | ✅ validada | El chat oficial (chat.deepseek.com) en una app propia con Electron 32 y el icono original de DeepSeek | [deepseek](deepseek/) |
 | **GitHub** (CLI `gh` y GitHub Desktop) | ✅ | `gh` 2.107.0 con puente + GitHub Desktop 3.4.16 | [github](github/) |
 | **WhatsApp** | ✅ | WhatsApp Web oficial en una app con Electron 32.3.3 (la oficial pide macOS 11) | [whatsapp](whatsapp/) |

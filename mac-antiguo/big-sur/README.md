@@ -8,13 +8,7 @@
 
 > **¿Quieres la versión actual de una app que pide macOS 13 (Chrome, Discord, Signal, Notion, la app de ChatGPT…)?** En Catalina las hemos adaptado con dylibs puente ([ver la lista](../../macos-catalina/)). En Big Sur faltan menos funciones, y [el prompt para adaptar](../adaptar/) le explica a Claude Code cómo hacer lo mismo. Sin probar en Big Sur.
 
-| Ficha | |
-|---|---|
-| Estado | 📚 Referencia · probado solo en Catalina, no en Big Sur |
-| Sistema | macOS 11 Big Sur |
-| Revisado | Diciembre de 2026 |
-
-## La tabla de Big Sur
+## Última versión de cada app en Big Sur
 
 | App | Última versión en macOS 11 Big Sur |
 |---|---|
@@ -47,6 +41,12 @@
 | **[Xcode](../xcode/)** (y Command Line Tools) | **13.2.1 (pide 11.3)** |
 
 Big Sur es el primer macOS para Mac con chip Apple (M1). El script de Catalina es solo para Intel (`x86_64`): en un Mac M1 hay que adaptarlo al binario `darwin-arm64`, y el [prompt](../adaptar/) se lo pide a Claude Code.
+
+| Ficha | |
+|---|---|
+| Estado | 📚 Referencia · probado solo en Catalina, no en Big Sur |
+| Sistema | macOS 11 Big Sur |
+| Revisado | Diciembre de 2026 |
 
 ## Claude en Big Sur
 

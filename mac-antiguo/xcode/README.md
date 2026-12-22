@@ -4,14 +4,7 @@
 
 > **Estado: 📚 referencia (✅ Command Line Tools 12.4 probadas en Catalina).** Qué **Xcode** es el último que se instala en cada macOS, de **High Sierra** a **Monterey**, según las notas oficiales de Apple. Las **Command Line Tools** (clang, git, make, Swift) de la misma versión son las que piden Homebrew, MacPorts, Node con módulos nativos o pip al compilar.
 
-| Ficha | |
-|---|---|
-| Estado | 📚 Referencia · ✅ Command Line Tools 12.4 en Catalina (las usamos en estas guías) |
-| Origen | [Notas de versión de Xcode](https://developer.apple.com/documentation/xcode-release-notes) («requires a Mac running macOS…») y [requisitos de Xcode de Apple](https://developer.apple.com/support/xcode/), leídos en diciembre de 2026 |
-| Seguridad | Descarga solo de Apple (developer.apple.com, con un Apple ID gratuito) |
-| Probado en | MacBook Pro 2013 · macOS 10.15.7 · Command Line Tools 12.4 · diciembre de 2026 |
-
-## La tabla
+## Última versión de Xcode para cada macOS
 
 | macOS | Último Xcode (y sus Command Line Tools) | Qué pide ese Xcode | El siguiente ya no |
 |---|---|---|---|
@@ -24,6 +17,13 @@
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
 
 Fíjate en la versión exacta de tu sistema: Xcode 12.4 pide **10.15.4**, así que en 10.15.0–10.15.3 hay que usar uno anterior.
+
+| Ficha | |
+|---|---|
+| Estado | 📚 Referencia · ✅ Command Line Tools 12.4 en Catalina (las usamos en estas guías) |
+| Origen | [Notas de versión de Xcode](https://developer.apple.com/documentation/xcode-release-notes) («requires a Mac running macOS…») y [requisitos de Xcode de Apple](https://developer.apple.com/support/xcode/), leídos en diciembre de 2026 |
+| Seguridad | Descarga solo de Apple (developer.apple.com, con un Apple ID gratuito) |
+| Probado en | MacBook Pro 2013 · macOS 10.15.7 · Command Line Tools 12.4 · diciembre de 2026 |
 
 ## Lo que trae Catalina con las Command Line Tools 12.4
 

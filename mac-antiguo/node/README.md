@@ -4,14 +4,7 @@
 
 > **Estado: 📚 referencia (✅ probado en Catalina).** Qué **Node.js** funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, según los requisitos oficiales de Node, y qué funciona de verdad en Catalina. Node es lo que necesitan Claude Code, Codex CLI y casi todas las herramientas de `npm`.
 
-| Ficha | |
-|---|---|
-| Estado | 📚 Referencia · ✅ Node 22 y Node 20 probados en Catalina |
-| Origen | `BUILDING.md` de cada versión de Node.js (binarios oficiales, x64) |
-| Seguridad | Las ramas que llegaron al fin de su vida ya no reciben parches: usa la más nueva que acepte tu Mac |
-| Probado en | MacBook Pro 2013 · macOS 10.15.7 · Node 22.23.4 (nvm) y `nodejs20` de MacPorts · diciembre de 2026 |
-
-## La tabla
+## Última versión de Node.js para cada macOS
 
 | macOS | Rama de Node más nueva (mínimo oficial) | En la práctica |
 |---|---|---|
@@ -25,6 +18,13 @@
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
 
 **En resumen:** en Catalina, instala **Node 22** (LTS): es el que usamos para [Claude Code](../../macos-catalina/claude-code/) y [Codex CLI](../../macos-catalina/codex/). En Big Sur y Monterey, Node 22 también es la rama correcta. Node 24 y posteriores piden macOS 13.5.
+
+| Ficha | |
+|---|---|
+| Estado | 📚 Referencia · ✅ Node 22 y Node 20 probados en Catalina |
+| Origen | `BUILDING.md` de cada versión de Node.js (binarios oficiales, x64) |
+| Seguridad | Las ramas que llegaron al fin de su vida ya no reciben parches: usa la más nueva que acepte tu Mac |
+| Probado en | MacBook Pro 2013 · macOS 10.15.7 · Node 22.23.4 (nvm) y `nodejs20` de MacPorts · diciembre de 2026 |
 
 ## Cómo instalar una rama concreta de Node
 

@@ -6,13 +6,7 @@
 
 > **Want current Chrome on Catalina?** With bridge dylibs you can run Chrome 159: [current Chrome on Catalina](../../macos-catalina/chrome-actual/README.en.md), tested with YouTube.
 
-| Fact sheet | |
-|---|---|
-| Status | 📚 Reference |
-| Tested on | MacBook Pro 2013 · macOS 10.15.7 · Chrome 128.0.6613.138 and Firefox 161 · December 2026 |
-| Reviewed | December 2026 |
-
-## The table
+## Last Chrome and Firefox for each macOS
 
 | macOS | Last Chrome | Firefox | Recommendation |
 |---|---|---|---|
@@ -30,6 +24,12 @@
 **Also for your macOS:** [OBS Studio](../obs/README.en.md) · [Steam](../steam/README.en.md) · [Slack](../slack/README.en.md) · [Blender](../blender/README.en.md) · [Audacity](../audacity/README.en.md) · [VLC and HandBrake](../vlc/README.en.md) · [Dropbox and Google Drive](../dropbox-google-drive/README.en.md).
 
 **In short: on an old Mac, use Firefox.** Mozilla still ships Firefox for macOS 10.15 or later, and for 10.12–10.14 it keeps **Firefox 115 ESR** with security patches **until March 2027**. Chrome, on the other hand, freezes at the last version that supported your macOS and stops getting patches.
+
+| Fact sheet | |
+|---|---|
+| Status | 📚 Reference |
+| Tested on | MacBook Pro 2013 · macOS 10.15.7 · Chrome 128.0.6613.138 and Firefox 161 · December 2026 |
+| Reviewed | December 2026 |
 
 ## Google Chrome
 

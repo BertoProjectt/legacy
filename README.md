@@ -2,7 +2,7 @@
 
 # legacy · Run modern apps on old systems (no OS upgrade)
 
-**Claude Code with Opus 5.5, Claude Desktop, Spotify, VS Code and more on computers that no longer get updates.** First system covered: macOS 10.15 Catalina.
+**Claude Code with Opus 5.6, Claude Desktop, Spotify, VS Code and more on computers that no longer get updates.** First system covered: macOS 10.15 Catalina.
 
 🇪🇸 **[Leer en español](README.es.md)**
 
@@ -13,7 +13,7 @@
 [![Intel Mac](https://img.shields.io/badge/Intel-x86__64-lightgrey)](macos-catalina/)
 [![Language](https://img.shields.io/badge/docs-ES%20%7C%20EN-informational)](README.es.md)
 
-Tested, step-by-step guides (with every command and script) to keep an **old, unsupported Mac** useful in 2026: run **Claude Code with Claude Opus 5.5**, the **official Claude Desktop app** (internal browser, Code tab, computer use), **Spotify**, **VS Code**, **ffmpeg**, offline subtitles and more on **macOS 10.15 Catalina** — **without upgrading macOS** and without OpenCore Legacy Patcher.
+Tested, step-by-step guides (with every command and script) to keep an **old, unsupported Mac** useful in 2026: run **Claude Code with Claude Opus 5.6**, the **official Claude Desktop app** (internal browser, Code tab, computer use), **Spotify**, **VS Code**, **ffmpeg**, offline subtitles and more on **macOS 10.15 Catalina** — **without upgrading macOS** and without OpenCore Legacy Patcher.
 
 Tested on a late-2013 **MacBook Pro (MacBookPro11,1, Intel, no T2 / no Secure Enclave)** with **macOS 10.15.7**, November–December 2026.
 
@@ -26,7 +26,7 @@ Tested on a late-2013 **MacBook Pro (MacBookPro11,1, Intel, no T2 / no Secure En
 
 The easiest way to use this repo is to let Claude Code do it for you.
 
-**1. Install a Claude Code version that runs on your system.** On Catalina that's 2.1.112, the last pure-JavaScript release. Models like **Opus 4.6** already work with it; Opus 5.5 doesn't yet, because the server requires 2.1.280 or later. You need Node.js 18 or later.
+**1. Install a Claude Code version that runs on your system.** On Catalina that's 2.1.112, the last pure-JavaScript release. Models like **Opus 4.6** already work with it; Opus 5.5 and 5.6 don't yet, because the server requires a newer version (2.1.280 for Opus 5.5, 2.1.354 for Opus 5.6). You need Node.js 18 or later.
 
 ```bash
 npm install -g @anthropic-ai/claude-code@2.1.112
@@ -191,4 +191,4 @@ Not affiliated with Anthropic, Spotify, Microsoft or any other vendor. Some step
 
 ---
 
-**Keywords:** old Mac, unsupported Mac, legacy macOS, macOS Catalina 10.15, MacBook Pro 2013, Intel Mac, Claude Code Catalina, Claude Desktop Catalina, Claude Opus 5.5 old Mac, Spotify Catalina, Spotify macOS 10.15, VS Code Catalina, last VS Code for macOS 10.15, GitHub Desktop Catalina, gh CLI macOS 10.15, ffmpeg Catalina, DisplayLink Catalina, DisplayLink driver old Mac, PhoneBox Catalina, .NET 10 macOS 10.15, GCToOSInterface, Whisper Catalina, Vosk subtitles, dylib shim, install_name_tool, Electron 32, no OpenCore, Mac antiguo, macOS sin actualizar.
+**Keywords:** old Mac, unsupported Mac, legacy macOS, macOS Catalina 10.15, MacBook Pro 2013, Intel Mac, Claude Code Catalina, Claude Desktop Catalina, Claude Opus 5.6 old Mac, Spotify Catalina, Spotify macOS 10.15, VS Code Catalina, last VS Code for macOS 10.15, GitHub Desktop Catalina, gh CLI macOS 10.15, ffmpeg Catalina, DisplayLink Catalina, DisplayLink driver old Mac, PhoneBox Catalina, .NET 10 macOS 10.15, GCToOSInterface, Whisper Catalina, Vosk subtitles, dylib shim, install_name_tool, Electron 32, no OpenCore, Mac antiguo, macOS sin actualizar.

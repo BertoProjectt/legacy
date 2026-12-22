@@ -1,7 +1,7 @@
 ---
 layout: null
 title: Modern apps on old Macs, no macOS upgrade
-description: Run Claude Code with Opus 5.5, Claude Desktop, Spotify and VS Code on old Macs (Catalina, Big Sur, Monterey, Mojave) without upgrading macOS. Every command included.
+description: Run Claude Code with Opus 5.6, Claude Desktop, Spotify and VS Code on old Macs (Catalina, Big Sur, Monterey, Mojave) without upgrading macOS. Every command included.
 lang: en
 permalink: /
 ---
@@ -32,7 +32,7 @@ permalink: /
     "mainEntity": [
       {"@type": "Question", "name": "How do I know which apps still run on my old Mac?",
        "acceptedAnswer": {"@type": "Answer", "text": "Pick your macOS in the «What runs on your Mac» finder (El Capitan to Monterey) and see the last version of Chrome, Firefox, Spotify, VS Code, Node, Xcode, Claude, Claude Code and more, marked tested, per the vendor or untested."}},
-      {"@type": "Question", "name": "Can I run Claude Code with Claude Opus 5.5 on macOS 10.15 Catalina?",
+      {"@type": "Question", "name": "Can I run Claude Code with Claude Opus 5.6 on macOS 10.15 Catalina?",
        "acceptedAnswer": {"@type": "Answer", "text": "Yes. Install 2.1.112 (the last pure-JavaScript release) and let it update itself to the current native Claude Code (2.1.355) with bridge dylibs that add the symbols Catalina is missing. Plan B: patch 2.1.112 to report 2.1.280. Opus 5.6 and Sonnet 5.6 arrive with Claude Code 2.1.354: the same script installs it, and both are tested on Catalina with 2.1.355."}},
       {"@type": "Question", "name": "What is the last Spotify version for macOS Catalina?",
        "acceptedAnswer": {"@type": "Answer", "text": "Spotify 1.2.37.701. Version 1.2.38.720 and later require macOS 11, and the current 1.3.x requires macOS 13."}},
@@ -41,7 +41,7 @@ permalink: /
       {"@type": "Question", "name": "Does the Claude Desktop app work on macOS Catalina?",
        "acceptedAnswer": {"@type": "Answer", "text": "The official app requires macOS 13, but it can be rebuilt on Electron 32.3.3 with shims for the missing APIs. Internal browser, Code tab, notifications and computer use all work."}},
       {"@type": "Question", "name": "Can I run current Chrome, Discord or ChatGPT on macOS Catalina?",
-       "acceptedAnswer": {"@type": "Answer", "text": "Yes. The official apps need macOS 12 or 13, but on Catalina they can be adapted on the Mac itself with bridge dylibs: Chrome 159, Brave 1.101, Discord 0.0.421, the ChatGPT app 26.12, Claude Desktop 19.39, Obsidian 1.15, Signal 8.38, Notion 7.48, Postman 12.41 and VS Code 1.151, all tested on 10.15.7 (without GPU)."}},
+       "acceptedAnswer": {"@type": "Answer", "text": "Yes. The official apps need macOS 12 or 13, but on Catalina they can be adapted on the Mac itself with bridge dylibs: Chrome 159, Brave 1.101, Discord 0.0.421, the ChatGPT app 26.12, Claude Desktop 19, Obsidian 1.15, Signal 8.38, Notion 7.48, Postman 12.41 and VS Code 1.151, all tested on 10.15.7 (without GPU)."}},
       {"@type": "Question", "name": "Which macOS version do Claude Code and Claude Desktop need?",
        "acceptedAnswer": {"@type": "Answer", "text": "Officially macOS 13 (Ventura) or later. On macOS 10.15 Catalina both run with this site's method (tested). On Big Sur and Monterey the same method should work but is untested; on Mojave and High Sierra there is no Claude Desktop port."}},
       {"@type": "Question", "name": "What is the last Chrome version for old macOS?",
@@ -335,8 +335,8 @@ claude --model claude-opus-4-6</code></pre>
         <h2>Frequently asked questions</h2>
         <div class="faq">
           <details class="faq__item"><summary>How do I know which apps still run on my old Mac?</summary><div class="faq__a"><p>Pick your macOS in the «What runs on your Mac» finder (El Capitan to Monterey) and see the last version of Chrome, Firefox, Spotify, VS Code, Node, Xcode, Claude, Claude Code and more, marked tested, per the vendor or untested. <a href="/mac-antiguo/que-funciona/README.en.html">Open the finder</a></p></div></details>
-          <details class="faq__item"><summary>Can I run current Chrome, Discord or ChatGPT on macOS Catalina?</summary><div class="faq__a"><p>Yes. The official apps need macOS 12 or 13, but on Catalina they can be adapted on the Mac itself with bridge dylibs: Chrome 159, Brave 1.101, Discord 0.0.421, the ChatGPT app 26.12, Claude Desktop 19.39, Obsidian 1.15, Signal 8.38, Notion 7.48, Postman 12.41 and VS Code 1.151, all tested on 10.15.7 (without GPU). <a href="/macos-catalina/README.en.html">See every Catalina guide</a></p></div></details>
-          <details class="faq__item"><summary>Can I run Claude Code with Claude Opus 5.5 on macOS 10.15 Catalina?</summary><div class="faq__a"><p>Yes. Install 2.1.112 (the last pure-JavaScript release) and let it update itself to the current native Claude Code (2.1.355) with bridge dylibs that add the symbols Catalina is missing. Plan B: patch 2.1.112 to report 2.1.280. Opus 5.6 and Sonnet 5.6 arrive with Claude Code 2.1.354: the same script installs it, and both are tested on Catalina with 2.1.355. <a href="/macos-catalina/claude-code/README.en.html">Read the guide</a></p></div></details>
+          <details class="faq__item"><summary>Can I run current Chrome, Discord or ChatGPT on macOS Catalina?</summary><div class="faq__a"><p>Yes. The official apps need macOS 12 or 13, but on Catalina they can be adapted on the Mac itself with bridge dylibs: Chrome 159, Brave 1.101, Discord 0.0.421, the ChatGPT app 26.12, Claude Desktop 19, Obsidian 1.15, Signal 8.38, Notion 7.48, Postman 12.41 and VS Code 1.151, all tested on 10.15.7 (without GPU). <a href="/macos-catalina/README.en.html">See every Catalina guide</a></p></div></details>
+          <details class="faq__item"><summary>Can I run Claude Code with Claude Opus 5.6 on macOS 10.15 Catalina?</summary><div class="faq__a"><p>Yes. Install 2.1.112 (the last pure-JavaScript release) and let it update itself to the current native Claude Code (2.1.355) with bridge dylibs that add the symbols Catalina is missing. Plan B: patch 2.1.112 to report 2.1.280. Opus 5.6 and Sonnet 5.6 arrive with Claude Code 2.1.354: the same script installs it, and both are tested on Catalina with 2.1.355. <a href="/macos-catalina/claude-code/README.en.html">Read the guide</a></p></div></details>
           <details class="faq__item"><summary>What is the last Spotify version for macOS Catalina?</summary><div class="faq__a"><p>Spotify 1.2.37.701. Version 1.2.38.720 and later require macOS 11, and the current 1.3.x requires macOS 13. <a href="/macos-catalina/spotify/README.en.html">Read the guide</a></p></div></details>
           <details class="faq__item"><summary>What is the last VS Code version for macOS 10.15?</summary><div class="faq__a"><p>VS Code 1.94.2 (universal) or 1.97.2 (Intel build). Newer versions show 'requires macOS 12.0 or later'. Set update.mode to none so it does not update itself. <a href="/macos-catalina/vscode/README.en.html">Read the guide</a></p></div></details>
           <details class="faq__item"><summary>Does the Claude Desktop app work on macOS Catalina?</summary><div class="faq__a"><p>The official app requires macOS 13, but it can be rebuilt on Electron 32.3.3 with shims for the missing APIs. Internal browser, Code tab, notifications and computer use all work. <a href="/macos-catalina/claude-desktop/README.en.html">Read the guide</a></p></div></details>

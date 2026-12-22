@@ -4,29 +4,31 @@
 
 > **Estado: 📚 referencia (✅ probado en Catalina).** Qué versión de **Spotify** funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, por qué el instalador actual no sirve y cómo instalar la versión correcta sin actualizar macOS.
 
-| Ficha | |
-|---|---|
-| Estado | 📚 Referencia · ✅ Catalina probado ([guía con script](../../macos-catalina/spotify/)) |
-| Origen | Versiones oficiales antiguas de Spotify (firmadas por Spotify), copiadas de su CDN por el Internet Archive |
-| Seguridad | Una versión antigua no recibe parches, y Spotify puede bloquear el inicio de sesión de versiones muy viejas |
-| Probado en | MacBook Pro 2013 · macOS 10.15.7 · Spotify 1.2.37.701 · diciembre de 2026 |
+## Última versión de Spotify para cada macOS
 
-## La tabla
+El archivo original es un `.tbz`, no un instalador normal: cuando lo tengas, sigue [los pasos para instalarlo a mano](#instalarla-a-mano).
 
-| macOS | Última Spotify | Estado |
-|---|---|---|
-| OS X 10.11 El Capitan / macOS 10.12 Sierra | **1.1.89.862** | Según SpotX-Bash |
-| macOS 10.13 High Sierra / 10.14 Mojave | **1.2.20.1218** | Según SpotX-Bash |
-| **macOS 10.15 Catalina** | **1.2.37.701** | ✅ Probado: [guía y script](../../macos-catalina/spotify/) |
-| macOS 11 Big Sur | **1.2.66.447** | Según SpotX-Bash. La 1.2.38.720 ya pide 11.0 (comprobado) |
-| macOS 12 Monterey | **1.2.98.301** | Según SpotX-Bash |
-| macOS 13 o posterior | La actual (1.3.x) | La 1.3.11 pide macOS 13.0 (comprobado) |
+| macOS | Última Spotify | Cómo conseguirla | Estado |
+|---|---|---|---|
+| OS X 10.11 El Capitan / macOS 10.12 Sierra | **1.1.89.862** | No conocemos ninguna copia guardada | Según SpotX-Bash |
+| macOS 10.13 High Sierra / 10.14 Mojave | **1.2.20.1218** | [Script](#instalarla-con-un-comando-high-sierra-mojave-catalina-y-big-sur) o [archivo original](https://web.archive.org/web/20260131133647id_/https://upgrade.scdn.co/upgrade/client/osx-x86_64/spotify-autoupdate-1.2.20.1218.g02aff7a4-247.tbz) | Según SpotX-Bash |
+| **macOS 10.15 Catalina** | **1.2.37.701** | [**Guía y script**](../../macos-catalina/spotify/) | ✅ Probado |
+| macOS 11 Big Sur | **1.2.66.447** | [Script](#instalarla-con-un-comando-high-sierra-mojave-catalina-y-big-sur) o [archivo original](https://web.archive.org/web/20260131145810id_/https://upgrade.scdn.co/upgrade/client/osx-x86_64/spotify-autoupdate-1.2.66.447.g4e37e896-538.tbz) | Según SpotX-Bash. La 1.2.38.720 ya pide 11.0 (comprobado) |
+| macOS 12 Monterey | **1.2.98.301** | No conocemos ninguna copia guardada | Según SpotX-Bash |
+| macOS 13 o posterior | La actual (1.3.x) | [spotify.com](https://www.spotify.com/es/download/mac/) | La 1.3.11 pide macOS 13.0 (comprobado) |
 
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
 
 **También para tu macOS:** [OBS Studio](../obs/) · [Steam](../steam/) · [Slack](../slack/) · [Blender](../blender/) · [Audacity](../audacity/) · [VLC y HandBrake](../vlc/) · [Dropbox y Google Drive](../dropbox-google-drive/).
 
 > **¿Tienes Catalina? No solo Spotify:** también funcionan las versiones **actuales** de [Chrome (159)](../../macos-catalina/chrome-actual/), [Discord](../../macos-catalina/discord-actual/), [la app de ChatGPT](../../macos-catalina/chatgpt-actual/), [Claude Desktop](../../macos-catalina/claude-desktop/), [WhatsApp](../../macos-catalina/whatsapp/) y [VS Code](../../macos-catalina/vscode-actual/), adaptadas en tu Mac sin actualizar macOS. [Ver todas](../../macos-catalina/).
+
+| Ficha | |
+|---|---|
+| Estado | 📚 Referencia · ✅ Catalina probado ([guía con script](../../macos-catalina/spotify/)) |
+| Origen | Versiones oficiales antiguas de Spotify (firmadas por Spotify), copiadas de su CDN por el Internet Archive |
+| Seguridad | Una versión antigua no recibe parches, y Spotify puede bloquear el inicio de sesión de versiones muy viejas |
+| Probado en | MacBook Pro 2013 · macOS 10.15.7 · Spotify 1.2.37.701 · diciembre de 2026 |
 
 ## Instalarla con un comando (High Sierra, Mojave, Catalina y Big Sur)
 
@@ -52,7 +54,7 @@ Si la descarga falla en Terminal, baja el `.tbz` de la tabla de abajo con Firefo
 ## Instalarla a mano
 
 1. **En Catalina**: usa la [guía de Catalina](../../macos-catalina/spotify/). Su script descarga la 1.2.37.701 original del Internet Archive, comprueba la firma de Spotify, la instala con el icono nuevo y bloquea las actualizaciones.
-2. **En otro macOS**: el método es el mismo, cambiando la versión. Estos son los nombres oficiales de los archivos de Spotify para Mac Intel (de la lista de [TBZify](https://github.com/jetfir3/TBZify)):
+2. **En High Sierra, Mojave o Big Sur**: descarga con Firefox el archivo de tu macOS. Estos son los nombres oficiales de los archivos de Spotify para Mac Intel (de la lista de [TBZify](https://github.com/jetfir3/TBZify)):
 
    | macOS | Archivo (`upgrade.scdn.co/upgrade/client/osx-x86_64/…`) | Copia en el Internet Archive (comprobado el 16-12-2026) |
    |---|---|---|
@@ -61,14 +63,27 @@ Si la descarga falla en Terminal, baja el `.tbz` de la tabla de abajo con Firefo
    | Catalina ✅ | `spotify-autoupdate-1.2.37.701.ge66eb7bc-1227.tbz` | ✅ [Descargar el original](https://web.archive.org/web/20260131143352id_/https://upgrade.scdn.co/upgrade/client/osx-x86_64/spotify-autoupdate-1.2.37.701.ge66eb7bc-1227.tbz) |
    | Big Sur | `spotify-autoupdate-1.2.66.447.g4e37e896-538.tbz` | ✅ [Descargar el original](https://web.archive.org/web/20260131145810id_/https://upgrade.scdn.co/upgrade/client/osx-x86_64/spotify-autoupdate-1.2.66.447.g4e37e896-538.tbz) |
 
-   Spotify ya no los sirve, pero el Internet Archive guardó tres (enlaces de arriba: `id_` devuelve el archivo original, sin tocar). Para comprobar uno tú mismo (el ejemplo es el de Mojave):
-   ```bash
-   curl -s 'https://archive.org/wayback/available?url=upgrade.scdn.co/upgrade/client/osx-x86_64/spotify-autoupdate-1.2.20.1218.g02aff7a4-247.tbz'
-   ```
-   Si hay copia, descárgala con `id_` detrás de la fecha (así llega el archivo original) y sigue los pasos de la guía de Catalina. Antes de abrirla, comprueba siempre la firma: `codesign -dvv Spotify.app` debe mostrar el equipo de Spotify `2FNC3A47ZF`.
-3. **Con Claude Code**: pega el [prompt para adaptar las guías](../adaptar/) y pídele que adapte la guía de Spotify a tu sistema.
+   Si ya tienes Spotify, ciérralo y arrástralo a la Papelera. Después abre **Terminal** y pega esto, con el `.tbz` en tu carpeta Descargas:
 
-Si no usas el script, **bloquea las actualizaciones** al terminar (paso 5 de la guía de Catalina). Si no, Spotify se actualiza solo a una versión que ya no abre.
+   ```bash
+   cd ~/Downloads
+   mkdir Spotify.app
+   tar -xpf spotify-autoupdate-*.tbz -C Spotify.app      # el archivo trae el interior de la app
+   codesign -dv Spotify.app 2>&1 | grep TeamIdentifier   # tiene que decir 2FNC3A47ZF (Spotify)
+   ```
+
+   Si sale `TeamIdentifier=2FNC3A47ZF`, el archivo es de Spotify. Si sale otra cosa, para y bórralo. Después instala la app y bloquea las actualizaciones:
+
+   ```bash
+   ditto Spotify.app /Applications/Spotify.app
+   codesign --force --deep --sign - /Applications/Spotify.app   # el .tbz pierde parte de la firma
+   U="$HOME/Library/Application Support/Spotify/PersistentCache/Update"
+   mkdir -p "$U" && chflags uchg "$U"                    # para deshacerlo: chflags nouchg "$U"
+   open /Applications/Spotify.app
+   ```
+
+   Si no bloqueas las actualizaciones, Spotify se actualiza solo a una versión que ya no abre. Son los mismos pasos que probamos en Catalina; en los demás sistemas están sin probar.
+3. **Con Claude Code**: pega el [prompt para adaptar las guías](../adaptar/) y pídele que adapte la guía de Spotify a tu sistema.
 
 ## Preguntas frecuentes
 

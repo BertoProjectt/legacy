@@ -2,7 +2,7 @@
 
 # legacy · Apps modernas en sistemas antiguos (sin actualizar)
 
-**Claude Code con Opus 5.5, Claude Desktop, Spotify, VS Code y más en ordenadores que ya no reciben actualizaciones.** Primer sistema documentado: macOS 10.15 Catalina.
+**Claude Code con Opus 5.6, Claude Desktop, Spotify, VS Code y más en ordenadores que ya no reciben actualizaciones.** Primer sistema documentado: macOS 10.15 Catalina.
 
 🇬🇧 **[Read in English](README.md)**
 
@@ -12,7 +12,7 @@
 [![Spotify](https://img.shields.io/badge/Spotify-1.2.37.701-1DB954?logo=spotify&logoColor=white)](macos-catalina/spotify/)
 [![Docs](https://img.shields.io/badge/docs-ES%20%7C%20EN-informational)](README.md)
 
-Guías probadas, paso a paso y con todos los comandos y scripts, para seguir usando un **Mac antiguo sin soporte** en 2026: **Claude Code con Claude Opus 5.5**, la **app oficial de Claude Desktop** (navegador interno, pestaña Code, uso del ordenador), **Spotify**, **VS Code**, **ffmpeg**, subtítulos sin conexión y más en **macOS 10.15 Catalina**, **sin actualizar macOS** y sin OpenCore Legacy Patcher.
+Guías probadas, paso a paso y con todos los comandos y scripts, para seguir usando un **Mac antiguo sin soporte** en 2026: **Claude Code con Claude Opus 5.6**, la **app oficial de Claude Desktop** (navegador interno, pestaña Code, uso del ordenador), **Spotify**, **VS Code**, **ffmpeg**, subtítulos sin conexión y más en **macOS 10.15 Catalina**, **sin actualizar macOS** y sin OpenCore Legacy Patcher.
 
 Probado en un **MacBook Pro de finales de 2013 (MacBookPro11,1, Intel, sin T2 ni Secure Enclave)** con **macOS 10.15.7**, noviembre–diciembre de 2026.
 
@@ -25,7 +25,7 @@ Probado en un **MacBook Pro de finales de 2013 (MacBookPro11,1, Intel, sin T2 ni
 
 La forma más fácil de usar este repo es que lo haga Claude Code por ti.
 
-**1. Instala una versión de Claude Code que arranque en tu sistema.** En Catalina es la 2.1.112, la última en JavaScript puro. Con ella ya funcionan modelos como **Opus 4.6**; Opus 5.5 todavía no, porque el servidor pide la 2.1.280 o superior. Necesitas Node.js 18 o superior.
+**1. Instala una versión de Claude Code que arranque en tu sistema.** En Catalina es la 2.1.112, la última en JavaScript puro. Con ella ya funcionan modelos como **Opus 4.6**; Opus 5.5 y 5.6 todavía no, porque el servidor pide una versión más nueva (la 2.1.280 para Opus 5.5 y la 2.1.354 para Opus 5.6). Necesitas Node.js 18 o superior.
 
 ```bash
 npm install -g @anthropic-ai/claude-code@2.1.112

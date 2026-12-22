@@ -6,14 +6,7 @@
 
 > **Want current VS Code on Catalina?** With bridge dylibs you can run 1.151 with the Claude Code 2.x extension: [current VS Code on Catalina](../../macos-catalina/vscode-actual/README.en.md), tested.
 
-| Fact sheet | |
-|---|---|
-| Status | 📚 Reference · ✅ Catalina tested ([guide](../../macos-catalina/vscode/README.en.md)) |
-| Source | Official old Microsoft releases (`update.code.visualstudio.com`), signed |
-| Security | An old VS Code gets no security patches: be careful with untrusted extensions and projects |
-| Tested on | MacBook Pro 2013 · macOS 10.15.7 · VS Code 1.94.2 and 1.97.2 · December 2026 |
-
-## The table
+## Last VS Code version for each macOS
 
 | macOS | Last VS Code | Source |
 |---|---|---|
@@ -35,6 +28,13 @@ You have macOS 10.15.7. The application requires macOS 12.0 or later.
 or, from Terminal, `dyld: Library not loaded: /System/Library/Frameworks/AVFAudio.framework/...`.
 
 Each VS Code ships an Electron, and each Electron stops working on some macOS: the full table is in [Electron for each macOS](../electron/README.en.md).
+
+| Fact sheet | |
+|---|---|
+| Status | 📚 Reference · ✅ Catalina tested ([guide](../../macos-catalina/vscode/README.en.md)) |
+| Source | Official old Microsoft releases (`update.code.visualstudio.com`), signed |
+| Security | An old VS Code gets no security patches: be careful with untrusted extensions and projects |
+| Tested on | MacBook Pro 2013 · macOS 10.15.7 · VS Code 1.94.2 and 1.97.2 · December 2026 |
 
 ## Download a specific version (official)
 

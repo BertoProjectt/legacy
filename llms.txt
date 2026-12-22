@@ -61,7 +61,7 @@ Key facts: official Claude Code and Claude Desktop need macOS 13. On Catalina, C
 ## macOS 10.15 Catalina guides (tested)
 
 - [Catalina overview and recurring techniques](https://legacy.bertoproject.com/macos-catalina/README.en.html)
-- [Claude Code with Opus 5.5 on Catalina](https://legacy.bertoproject.com/macos-catalina/claude-code/README.en.html)
+- [Claude Code with Opus 5.6 on Catalina](https://legacy.bertoproject.com/macos-catalina/claude-code/README.en.html)
 - [Claude Desktop on Catalina (Electron 32 port)](https://legacy.bertoproject.com/macos-catalina/claude-desktop/README.en.html)
 - [VS Code + Claude Code extension on Catalina](https://legacy.bertoproject.com/macos-catalina/vscode/README.en.html)
 - [Spotify 1.2.37.701 on Catalina](https://legacy.bertoproject.com/macos-catalina/spotify/README.en.html)

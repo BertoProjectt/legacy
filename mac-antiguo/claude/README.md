@@ -4,12 +4,6 @@
 
 > **Estado: ✅ todo funciona en Catalina · ❔ sin probar en Big Sur y Monterey.** **Claude** se puede usar en un Mac que ya no se actualiza de tres formas: la **web** (claude.ai en el navegador), la **app de escritorio Claude Desktop** y **Claude Code** en la terminal o en VS Code. Las versiones oficiales de la app y de Claude Code piden **macOS 13 Ventura**; aquí está cómo usarlas en **macOS 10.15 Catalina** (probado), **11 Big Sur**, **12 Monterey**, **10.14 Mojave** y **10.13 High Sierra** sin actualizar el sistema.
 
-| Ficha | |
-|---|---|
-| Estado | ✅ Catalina (las tres formas) · ❔ Big Sur y Monterey · Mojave y High Sierra: solo la web |
-| Requisito oficial | macOS 13+ para [Claude Desktop](https://support.claude.com/en/articles/10065433-install-claude-desktop) y [Claude Code](https://code.claude.com/docs/en/setup) |
-| Probado en | MacBook Pro 2013 · macOS 10.15.7 · Claude Code 2.1.355 con Opus 5.6 · Claude Desktop 19.56994.1 · diciembre de 2026 |
-
 ## La tabla: qué funciona en cada macOS
 
 | macOS | claude.ai (web) | Claude Desktop (app) | Claude Code |
@@ -21,6 +15,12 @@
 | 10.14 Mojave / 10.13 High Sierra | ✅ Firefox 115 ESR | ❌ No hay port | ❔ Difícil (falta Node 18) |
 
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
+
+| Ficha | |
+|---|---|
+| Estado | ✅ Catalina (las tres formas) · ❔ Big Sur y Monterey · Mojave y High Sierra: solo la web |
+| Requisito oficial | macOS 13+ para [Claude Desktop](https://support.claude.com/en/articles/10065433-install-claude-desktop) y [Claude Code](https://code.claude.com/docs/en/setup) |
+| Probado en | MacBook Pro 2013 · macOS 10.15.7 · Claude Code 2.1.355 con Opus 5.6 · Claude Desktop 19.56994.1 · diciembre de 2026 |
 
 ## ¿Qué forma elegir?
 

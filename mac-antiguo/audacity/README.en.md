@@ -4,14 +4,7 @@
 
 > **Status: 📚 reference, not tested on a Mac.** **Audacity 4** needs **macOS 13**. For **OS X 10.11 El Capitan, Sierra, High Sierra, Mojave, Catalina, Big Sur and Monterey** the last one is **Audacity 3.7.9**, and there is a catch with the download that stops it from opening for many people.
 
-| Fact sheet | |
-|---|---|
-| Status | 📚 Reference: per the vendor, not tested here |
-| Source | Audacity's macOS download page |
-| Price | Free, open source |
-| Reviewed | December 2026 |
-
-## The table
+## Last Audacity version for each macOS
 
 | macOS | Last Audacity | Which file to download |
 |---|---|---|
@@ -25,6 +18,13 @@
 **What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
 
 **In short:** Audacity 3.7.9 for any Mac on macOS 12 or older. On **Mojave or older, pick the Intel `.dmg`**: the universal one doesn't run there, and it's the most common reason Audacity "doesn't work".
+
+| Fact sheet | |
+|---|---|
+| Status | 📚 Reference: per the vendor, not tested here |
+| Source | Audacity's macOS download page |
+| Price | Free, open source |
+| Reviewed | December 2026 |
 
 ## How to install it
 

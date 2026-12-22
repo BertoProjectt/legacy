@@ -4,15 +4,7 @@
 
 > **Estado: 📚 referencia, sin probar en un Mac.** Qué pasa con las apps de **Dropbox** y **Google Drive** en **High Sierra, Mojave, Catalina, Big Sur y Monterey**: Dropbox sigue desde macOS 10.13 con una app simplificada; Google Drive para ordenador pide ya **macOS 13**.
 
-| Ficha | |
-|---|---|
-| Estado | 📚 Referencia: según el fabricante, sin probar aquí |
-| Fuente | Ayuda de Dropbox y notas de versión de Google Drive |
-| Mínimo de Dropbox | macOS 11 (app completa) · 10.13 (app simplificada) |
-| Mínimo de Google Drive | macOS 13 Ventura |
-| Revisado | Diciembre de 2026 |
-
-## La tabla
+## Dropbox y Google Drive en cada macOS
 
 | macOS | Dropbox (app) | Google Drive para ordenador (app) |
 |---|---|---|
@@ -26,6 +18,14 @@
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y mira la última versión de cada una.
 
 **En resumen:** si quieres una carpeta que se sincronice sola en un Mac con Monterey o anterior, **Dropbox es la que sigue funcionando**. Google Drive queda para el navegador.
+
+| Ficha | |
+|---|---|
+| Estado | 📚 Referencia: según el fabricante, sin probar aquí |
+| Fuente | Ayuda de Dropbox y notas de versión de Google Drive |
+| Mínimo de Dropbox | macOS 11 (app completa) · 10.13 (app simplificada) |
+| Mínimo de Google Drive | macOS 13 Ventura |
+| Revisado | Diciembre de 2026 |
 
 ## Dropbox en High Sierra, Mojave y Catalina
 

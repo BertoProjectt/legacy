@@ -4,14 +4,7 @@
 
 > **Estado: 📚 referencia, sin probar en un Mac.** Qué **OBS Studio** funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, según la tabla del propio OBS. El actual (33.0.3) pide macOS 13.
 
-| Ficha | |
-|---|---|
-| Estado | 📚 Referencia: según el fabricante, sin probar aquí |
-| Fuente | Tabla oficial de OBS «macOS Versions» y descargas del proyecto |
-| Precio | Gratis, código abierto |
-| Revisado | Diciembre de 2026 |
-
-## La tabla
+## Última versión de OBS Studio para cada macOS
 
 | macOS | Último OBS Studio | Motivo |
 |---|---|---|
@@ -27,6 +20,13 @@
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y mira la última versión de cada una.
 
 **En resumen:** en Catalina, OBS 29.0.2; en Mojave y High Sierra, OBS 27.2.4. OBS ya no da soporte a esas versiones, pero siguen siendo descargas oficiales.
+
+| Ficha | |
+|---|---|
+| Estado | 📚 Referencia: según el fabricante, sin probar aquí |
+| Fuente | Tabla oficial de OBS «macOS Versions» y descargas del proyecto |
+| Precio | Gratis, código abierto |
+| Revisado | Diciembre de 2026 |
 
 ## Cómo instalarlo
 

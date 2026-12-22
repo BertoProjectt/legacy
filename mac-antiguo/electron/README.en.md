@@ -6,14 +6,7 @@
 
 > **A current Electron app that needs macOS 12 or 13?** On Catalina we adapted the official ones with bridge dylibs: [Discord](../../macos-catalina/discord-actual/README.en.md), [Obsidian](../../macos-catalina/obsidian-actual/README.en.md), [Signal](../../macos-catalina/signal-actual/README.en.md), [Notion](../../macos-catalina/notion-actual/README.en.md), [Postman](../../macos-catalina/postman-actual/README.en.md) and [VS Code](../../macos-catalina/vscode-actual/README.en.md), all tested.
 
-| Fact sheet | |
-|---|---|
-| Status | 📚 Reference · ✅ Electron 32.3.3 tested on Catalina (it's what our [Claude Desktop port](../../macos-catalina/claude-desktop/README.en.md) uses) |
-| Source | [Electron's breaking changes](https://github.com/electron/electron/blob/main/docs/breaking-changes.md) ("Removed: macOS … support"), read in December 2026 |
-| Security | Old Electron versions no longer get security patches. Use them with trusted accounts and sites |
-| Tested on | MacBook Pro 2013 · macOS 10.15.7 · December 2026 |
-
-## The table
+## Last Electron version for each macOS
 
 | macOS | Last Electron that runs | From which version it doesn't |
 |---|---|---|
@@ -27,6 +20,13 @@
 **What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
 
 Each time Chromium drops a system, Electron drops it in its next major version. Older versions keep running on that system.
+
+| Fact sheet | |
+|---|---|
+| Status | 📚 Reference · ✅ Electron 32.3.3 tested on Catalina (it's what our [Claude Desktop port](../../macos-catalina/claude-desktop/README.en.md) uses) |
+| Source | [Electron's breaking changes](https://github.com/electron/electron/blob/main/docs/breaking-changes.md) ("Removed: macOS … support"), read in December 2026 |
+| Security | Old Electron versions no longer get security patches. Use them with trusted accounts and sites |
+| Tested on | MacBook Pro 2013 · macOS 10.15.7 · December 2026 |
 
 ## What it means for your apps
 

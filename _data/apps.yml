@@ -76,7 +76,7 @@ apps:
       sierra: {s: "no", es: "No: necesitaría Electron 19", en: "No: would need Electron 19"}
       high-sierra: {s: "no", es: "No: Electron 32 no arranca", en: "No: Electron 32 won't start"}
       mojave: {s: "no", es: "No: Electron 32 no arranca", en: "No: Electron 32 won't start"}
-      catalina: {s: ok, es: "Port a Electron 32.3.3 · o la actual (19.39) adaptada", en: "Port to Electron 32.3.3 · or the current one (19.39) adapted"}
+      catalina: {s: ok, es: "Port a Electron 32.3.3 (19.56) · o la 19.39 con su Electron original", en: "Port to Electron 32.3.3 (19.56) · or 19.39 with its original Electron"}
       big-sur: {s: maybe, es: "Sin probar", en: "Untested"}
       monterey: {s: maybe, es: "Sin probar", en: "Untested"}
   - id: chatgpt-gemini

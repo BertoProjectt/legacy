@@ -61,5 +61,6 @@ SIGN_ID=$(security find-identity -p codesigning 2>/dev/null | awk '/"Claude Port
 # macOS invalida el proceso entero ("code identity has been invalidated") y el llavero lo rechaza sin preguntar.
 codesign --force --sign "${SIGN_ID:--}" "$NB"
 codesign --force --deep --sign "${SIGN_ID:--}" "$OUT" 2>&1 | tail -2 || true
-codesign --verify "$NB" && codesign --verify --deep --strict "$OUT"
+codesign --verify "$NB"
+codesign --verify --deep --strict "$OUT"
 echo "Listo: $OUT"

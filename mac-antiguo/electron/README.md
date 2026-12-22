@@ -6,14 +6,7 @@
 
 > **¿Una app Electron actual que pide macOS 12 o 13?** En Catalina hemos adaptado las oficiales con dylibs puente: [Discord](../../macos-catalina/discord-actual/), [Obsidian](../../macos-catalina/obsidian-actual/), [Signal](../../macos-catalina/signal-actual/), [Notion](../../macos-catalina/notion-actual/), [Postman](../../macos-catalina/postman-actual/) y [VS Code](../../macos-catalina/vscode-actual/), todas probadas.
 
-| Ficha | |
-|---|---|
-| Estado | 📚 Referencia · ✅ Electron 32.3.3 probado en Catalina (es el que usa nuestro [port de Claude Desktop](../../macos-catalina/claude-desktop/)) |
-| Origen | [Cambios incompatibles de Electron](https://github.com/electron/electron/blob/main/docs/breaking-changes.md) («Removed: macOS … support»), leídos en diciembre de 2026 |
-| Seguridad | Las versiones antiguas de Electron ya no reciben parches. Úsalas con cuentas y webs de confianza |
-| Probado en | MacBook Pro 2013 · macOS 10.15.7 · diciembre de 2026 |
-
-## La tabla
+## Última versión de Electron para cada macOS
 
 | macOS | Último Electron que arranca | Desde qué versión ya no |
 |---|---|---|
@@ -27,6 +20,13 @@
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
 
 Cada vez que Chromium deja un sistema, Electron lo deja en su siguiente versión grande. Las versiones anteriores siguen funcionando en ese sistema.
+
+| Ficha | |
+|---|---|
+| Estado | 📚 Referencia · ✅ Electron 32.3.3 probado en Catalina (es el que usa nuestro [port de Claude Desktop](../../macos-catalina/claude-desktop/)) |
+| Origen | [Cambios incompatibles de Electron](https://github.com/electron/electron/blob/main/docs/breaking-changes.md) («Removed: macOS … support»), leídos en diciembre de 2026 |
+| Seguridad | Las versiones antiguas de Electron ya no reciben parches. Úsalas con cuentas y webs de confianza |
+| Probado en | MacBook Pro 2013 · macOS 10.15.7 · diciembre de 2026 |
 
 ## Qué significa para tus apps
 

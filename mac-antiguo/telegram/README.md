@@ -4,14 +4,7 @@
 
 > **Estado: 📚 referencia (✅ Telegram Desktop 7.5.3 probado en Catalina).** Qué **Telegram Desktop** funciona en cada Mac antiguo, de **OS X 10.8 Mountain Lion a macOS 12 Monterey**, con los enlaces del propio Telegram a las versiones antiguas, y cómo arreglar el mensaje *«can't start from here… App Translocation»*.
 
-| Ficha | |
-|---|---|
-| Estado | 📚 Referencia · ✅ 7.5.3 probado en Catalina: se instala, se abre y muestra *Start Messaging* |
-| Fuente | [Historial de versiones de Telegram Desktop](https://telegram.org/desktop/changelog?setln=es) (enlaces oficiales a versiones antiguas) y el `Info.plist` de la app |
-| Firma | Developer ID Application: Telegram FZ-LLC (C67CF9S4VU), notarizada, universal (Intel y Apple Silicon) |
-| Probado en | MacBook Pro 2013 · macOS 10.15.7 · diciembre de 2026 |
-
-## La tabla
+## Última versión de Telegram para cada macOS
 
 | macOS | Último Telegram Desktop | Descarga oficial |
 |---|---|---|
@@ -28,6 +21,13 @@
 **En resumen:** desde High Sierra funciona el Telegram normal de telegram.org (pide macOS 10.13, `LSMinimumSystemVersion 10.13`). En Sierra y anteriores, el propio Telegram guarda en sus servidores la última versión para tu sistema; los enlaces de arriba son los de su [historial de versiones](https://telegram.org/desktop/changelog?setln=es). Esas versiones antiguas no se actualizan; nosotros solo probamos la actual, en Catalina.
 
 **El otro cliente oficial, *Telegram para macOS*** (la app nativa de [macos.telegram.org](https://macos.telegram.org)): la versión 13.5.0 también pide macOS 10.13 (`LSMinimumSystemVersion 10.13`), firmada por TELEGRAM MESSENGER LLP (6N38VWS5BX) y notarizada. Leímos sus datos, pero probamos Telegram Desktop.
+
+| Ficha | |
+|---|---|
+| Estado | 📚 Referencia · ✅ 7.5.3 probado en Catalina: se instala, se abre y muestra *Start Messaging* |
+| Fuente | [Historial de versiones de Telegram Desktop](https://telegram.org/desktop/changelog?setln=es) (enlaces oficiales a versiones antiguas) y el `Info.plist` de la app |
+| Firma | Developer ID Application: Telegram FZ-LLC (C67CF9S4VU), notarizada, universal (Intel y Apple Silicon) |
+| Probado en | MacBook Pro 2013 · macOS 10.15.7 · diciembre de 2026 |
 
 ## Cómo instalarlo en Catalina (y en cualquier macOS 10.13 o posterior)
 

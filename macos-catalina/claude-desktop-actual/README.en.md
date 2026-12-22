@@ -1,4 +1,4 @@
-# Current Claude Desktop (19.39) on macOS 10.15 Catalina, with its original Electron
+# Claude Desktop with its original Electron (19.39) on macOS 10.15 Catalina
 
 🇪🇸 [Versión en español](README.md) · Looking for the full rebuild on Electron 32? See [Claude Desktop on Catalina](../claude-desktop/README.en.md)
 

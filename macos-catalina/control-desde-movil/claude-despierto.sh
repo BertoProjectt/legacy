@@ -12,6 +12,7 @@ CARPETA="$HOME/claude-movil"   # el Escritorio está protegido por macOS para la
 CLAUDE="$HOME/.local/bin/claude"   # el nuevo (claude-legacy), no el de npm/nvm
 RC_LOG="$HOME/Library/Logs/claude-remote-control-server.log"
 export PATH="$HOME/.local/bin:$HOME/.nvm/versions/node/v22.23.4/bin:$HOME/.npm-global/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+[ -x "$CLAUDE" ] || CLAUDE=$(command -v claude)   # si no usaste actualizar-claude-code.sh
 
 log() { echo "$(date '+%F %T') $*"; }
 claude_pid() { ps -axo pid=,args= | awk -v app="$APP" '$2==app {print $1; exit}'; }

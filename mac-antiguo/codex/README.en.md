@@ -6,14 +6,7 @@
 
 > **Looking for the desktop app?** The ChatGPT app (now the same as the Codex app) also runs on Catalina, adapted on your Mac: [ChatGPT for Mac on Catalina](../../macos-catalina/chatgpt-actual/README.en.md), tested.
 
-| Fact sheet | |
-|---|---|
-| Status | 📚 Reference · ✅ Catalina tested ([guide](../../macos-catalina/codex/README.en.md)) |
-| Source | Official package `@openai/codex` from npm (the Intel binary comes in `@openai/codex-darwin-x64`) |
-| How we know | The `minos` of every binary in 0.178.0, read from the files themselves, and the package's `engines` (`node >= 16`) |
-| Tested on | MacBook Pro 2013 · macOS 10.15.7 · codex-cli 0.175.0 · Node 22 · December 2026 |
-
-## The table
+## Last Codex CLI version for each macOS
 
 | macOS | Codex CLI | Why |
 |---|---|---|
@@ -27,6 +20,13 @@
 **What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
 
 **In short:** on Catalina, Big Sur and Monterey, install it with npm as usual. On High Sierra and Mojave, install Node 16 first ([Node for each macOS](../node/README.en.md)).
+
+| Fact sheet | |
+|---|---|
+| Status | 📚 Reference · ✅ Catalina tested ([guide](../../macos-catalina/codex/README.en.md)) |
+| Source | Official package `@openai/codex` from npm (the Intel binary comes in `@openai/codex-darwin-x64`) |
+| How we know | The `minos` of every binary in 0.178.0, read from the files themselves, and the package's `engines` (`node >= 16`) |
+| Tested on | MacBook Pro 2013 · macOS 10.15.7 · codex-cli 0.175.0 · Node 22 · December 2026 |
 
 ## Install
 

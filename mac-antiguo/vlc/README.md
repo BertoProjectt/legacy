@@ -4,14 +4,7 @@
 
 > **Estado: 📚 referencia, sin probar en un Mac.** Buenas noticias: el **VLC actual** todavía funciona desde **Mac OS X 10.7.5**, y el **HandBrake actual** desde **macOS 10.13**. Aquí está la versión de cada uno para **Snow Leopard, El Capitan, Sierra, High Sierra, Mojave, Catalina, Big Sur y Monterey**.
 
-| Ficha | |
-|---|---|
-| Estado | 📚 Referencia: según el fabricante, sin probar aquí |
-| Fuente | Páginas de VideoLAN y HandBrake |
-| Precio | Gratis, código abierto |
-| Revisado | Diciembre de 2026 |
-
-## La tabla
+## VLC y HandBrake en cada macOS
 
 | macOS | VLC (ver vídeo) | HandBrake (convertir vídeo) |
 |---|---|---|
@@ -26,6 +19,13 @@
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y mira la última versión de cada una.
 
 **En resumen:** desde High Sierra, descarga las versiones normales de los dos. HandBrake marca ya macOS 10.13 como *obsoleto*, así que una versión futura pedirá más.
+
+| Ficha | |
+|---|---|
+| Estado | 📚 Referencia: según el fabricante, sin probar aquí |
+| Fuente | Páginas de VideoLAN y HandBrake |
+| Precio | Gratis, código abierto |
+| Revisado | Diciembre de 2026 |
 
 ## Instalar VLC
 

@@ -4,14 +4,7 @@
 
 > **Estado: ✅ probado en Catalina.** En **macOS 10.15 Catalina** hemos instalado **Python 3.12** con `uv` y paquetes con **MacPorts** (ffmpeg, Node 20, Python 3.14), sin actualizar el sistema. **Homebrew ya no admite Catalina** ni sistemas anteriores, y en los Mac Intel con Big Sur o posterior solo funciona "a medias" (soporte de nivel 3). Aquí está qué usar en cada versión.
 
-| Ficha | |
-|---|---|
-| Estado | ✅ Catalina probado (uv + Python 3.12, MacPorts) · 📚 el resto, fuentes oficiales |
-| Origen | uv oficial (Astral), MacPorts oficial, documentación de Homebrew y de python.org |
-| Seguridad | Nada se parchea: son las herramientas oficiales |
-| Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
-
-## La tabla
+## Homebrew y Python en cada macOS
 
 | macOS | Homebrew | Python moderno | Paquetes (ffmpeg, Node…) |
 |---|---|---|---|
@@ -24,6 +17,13 @@
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
 
 "Nivel 3" es como Homebrew llama a los sistemas que no prueba: según su documentación, *"puede funcionar, pero con una experiencia pobre e inestable"*, y casi no publica paquetes ya compilados para ellos, así que muchos se compilan en tu Mac (lento y a veces falla). En Catalina y anteriores ni eso: no admite incidencias.
+
+| Ficha | |
+|---|---|
+| Estado | ✅ Catalina probado (uv + Python 3.12, MacPorts) · 📚 el resto, fuentes oficiales |
+| Origen | uv oficial (Astral), MacPorts oficial, documentación de Homebrew y de python.org |
+| Seguridad | Nada se parchea: son las herramientas oficiales |
+| Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
 
 ## Python moderno: uv (recomendado)
 

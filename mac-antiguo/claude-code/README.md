@@ -2,28 +2,7 @@
 
 🇬🇧 [English version](README.en.md)
 
-> **Estado: ✅ en Catalina · ❔ sin probar en el resto.** Claude Code oficial pide **macOS 13.0 o superior**. En **macOS 10.15 Catalina** lo tenemos funcionando con el binario oficial actual y Claude Opus 5.5, sin actualizar el sistema ([guía completa](../../macos-catalina/claude-code/)). Aquí está qué hacer en cada versión anterior a Ventura y qué está probado y qué no.
-
-| Ficha | |
-|---|---|
-| Estado | ✅ Catalina (probado) · ❔ Big Sur, Monterey, Mojave y High Sierra (sin probar) |
-| Requisito oficial | macOS 13.0+ ([documentación de Claude Code](https://code.claude.com/docs/en/setup)) |
-| Dificultad | Media · dylibs puente o versión antigua en JavaScript |
-| Origen | npm oficial de Anthropic (2.1.112 y binario nativo `@anthropic-ai/claude-code-darwin-x64`) |
-| Seguridad | El binario reenlazado pierde la firma de Anthropic y se firma ad-hoc en tu Mac |
-| Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
-
-## Qué error sale
-
-El instalador oficial (`curl -fsSL https://claude.ai/install.sh | bash`) y `npm install -g @anthropic-ai/claude-code` bajan un **binario nativo compilado para macOS 13**. En un macOS anterior no arranca. En Catalina el error es este:
-
-```
-dyld: Symbol not found: __ZTVNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEE
-  Referenced from: .../claude (which was built for Mac OS X 13.0)
-  Expected in: /usr/lib/libc++.1.dylib
-```
-
-En Big Sur y Monterey cabe esperar un `dyld: Symbol not found` parecido, quizá con otro símbolo (no lo hemos visto en esos sistemas). Y si usas la última versión que aún es JavaScript puro (2.1.112) con un modelo nuevo, el servidor responde `claude_code_version_too_old` (pide la 2.1.280 o superior).
+> **Estado: ✅ en Catalina · ❔ sin probar en el resto.** Claude Code oficial pide **macOS 13.0 o superior**. En **macOS 10.15 Catalina** lo tenemos funcionando con el binario oficial actual y Claude Opus 5.6, sin actualizar el sistema ([guía completa](../../macos-catalina/claude-code/)). Aquí está qué hacer en cada versión anterior a Ventura y qué está probado y qué no.
 
 ## Qué hacer según tu macOS
 
@@ -36,6 +15,15 @@ En Big Sur y Monterey cabe esperar un `dyld: Symbol not found` parecido, quizá 
 | **10.14 Mojave / 10.13 High Sierra** | La 2.1.112 pide Node.js 18, y los binarios oficiales de Node 18 piden macOS 10.15. Habría que compilar Node 18 para tu sistema (p. ej. con MacPorts) y faltarán más símbolos para el nativo | ❔ Sin probar, difícil |
 
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
+
+| Ficha | |
+|---|---|
+| Estado | ✅ Catalina (probado) · ❔ Big Sur, Monterey, Mojave y High Sierra (sin probar) |
+| Requisito oficial | macOS 13.0+ ([documentación de Claude Code](https://code.claude.com/docs/en/setup)) |
+| Dificultad | Media · dylibs puente o versión antigua en JavaScript |
+| Origen | npm oficial de Anthropic (2.1.112 y binario nativo `@anthropic-ai/claude-code-darwin-x64`) |
+| Seguridad | El binario reenlazado pierde la firma de Anthropic y se firma ad-hoc en tu Mac |
+| Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
 
 ### Big Sur y Monterey (sin probar)
 
@@ -71,6 +59,18 @@ Todo el detalle, con los 42 símbolos que faltan y el plan B, está en la [guía
 ### Mojave y High Sierra (sin probar)
 
 Aquí el problema empieza antes: Node.js. Claude Code 2.1.112 necesita Node 18 o superior, y Node 18 oficial pide macOS 10.15 ([Node.js para cada macOS](../node/)). Además Mojave tiene un `libc++` y un ICU más antiguos, así que al binario nativo le faltarían más símbolos que en Catalina. Mientras tanto, **[claude.ai](https://claude.ai) funciona en Firefox 115 ESR** (ver [navegadores](../navegadores/)).
+
+## Qué error sale
+
+El instalador oficial (`curl -fsSL https://claude.ai/install.sh | bash`) y `npm install -g @anthropic-ai/claude-code` bajan un **binario nativo compilado para macOS 13**. En un macOS anterior no arranca. En Catalina el error es este:
+
+```
+dyld: Symbol not found: __ZTVNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEE
+  Referenced from: .../claude (which was built for Mac OS X 13.0)
+  Expected in: /usr/lib/libc++.1.dylib
+```
+
+En Big Sur y Monterey cabe esperar un `dyld: Symbol not found` parecido, quizá con otro símbolo (no lo hemos visto en esos sistemas). Y si usas la última versión que aún es JavaScript puro (2.1.112) con un modelo nuevo, el servidor responde `claude_code_version_too_old` (pide la 2.1.280 o superior).
 
 ## No hagas esto
 

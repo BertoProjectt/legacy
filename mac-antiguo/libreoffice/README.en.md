@@ -4,15 +4,7 @@
 
 > **Status: 📚 reference (✅ LibreOffice 25.8.7 tested on Catalina).** Which **LibreOffice** version (Writer, Calc, Impress) is the last one that runs on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, taken from LibreOffice's official source code, and how to download it from the official archive without upgrading macOS.
 
-| Fact sheet | |
-|---|---|
-| Status | 📚 Reference · ✅ 25.8.7.3 tested on Catalina (opens, creates and exports to PDF) |
-| Source | `configure.ac` in each branch of [LibreOffice/core](https://github.com/LibreOffice/core) (the minimum macOS it is built for), read in December 2026 |
-| Download | The Document Foundation's official archive: `downloadarchive.documentfoundation.org/libreoffice/old/` |
-| Security | Old versions get no patches: be careful with documents from unknown senders |
-| Tested on | MacBook Pro 2013 · macOS 10.15.7 · December 2026 |
-
-## The table
+## Last LibreOffice version for each macOS
 
 | macOS | Last LibreOffice | First version that no longer runs |
 |---|---|---|
@@ -27,6 +19,14 @@
 **What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
 
 **Have a Microsoft Office license?** See [the last Office (Word, Excel, PowerPoint) for your macOS](../office/README.en.md).
+
+| Fact sheet | |
+|---|---|
+| Status | 📚 Reference · ✅ 25.8.7.3 tested on Catalina (opens, creates and exports to PDF) |
+| Source | `configure.ac` in each branch of [LibreOffice/core](https://github.com/LibreOffice/core) (the minimum macOS it is built for), read in December 2026 |
+| Download | The Document Foundation's official archive: `downloadarchive.documentfoundation.org/libreoffice/old/` |
+| Security | Old versions get no patches: be careful with documents from unknown senders |
+| Tested on | MacBook Pro 2013 · macOS 10.15.7 · December 2026 |
 
 ## Why the download from the website won't open
 

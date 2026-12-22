@@ -6,13 +6,7 @@
 
 **All 37 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1014-mojave).
 
-| Fact sheet | |
-|---|---|
-| Status | 📚 Reference · tested only on Catalina, not on Mojave |
-| System | macOS 10.14 Mojave |
-| Reviewed | December 2026 |
-
-## The Mojave table
+## Last version of each app on Mojave
 
 | App | Last version on macOS 10.14 Mojave |
 |---|---|
@@ -45,6 +39,12 @@
 | **[Xcode](../xcode/README.en.md)** (and Command Line Tools) | **11.3.1 (needs 10.14.4)** |
 
 Mojave is the last macOS that opens 32-bit apps; Catalina no longer does. If you rely on an old 32-bit app, that is a good reason to stay on Mojave.
+
+| Fact sheet | |
+|---|---|
+| Status | 📚 Reference · tested only on Catalina, not on Mojave |
+| System | macOS 10.14 Mojave |
+| Reviewed | December 2026 |
 
 ## Claude on Mojave
 

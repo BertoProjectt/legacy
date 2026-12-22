@@ -6,13 +6,7 @@
 
 **All 37 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1012-sierra).
 
-| Fact sheet | |
-|---|---|
-| Status | 📚 Reference · untested on Sierra and El Capitan (our tests are on Catalina) |
-| Systems | macOS 10.12 Sierra · OS X 10.11 El Capitan |
-| Reviewed | December 2026 |
-
-## The table
+## Last version of each app on Sierra and El Capitan
 
 | App | macOS 10.12 Sierra | OS X 10.11 El Capitan |
 |---|---|---|
@@ -40,6 +34,12 @@
 | **[Electron](../electron/README.en.md)** (for your own apps) | 19 (Electron 20 and later need 10.13) | 19 |
 
 **In short:** on Sierra, use **Firefox 115 ESR**, which still gets security patches. On El Capitan the newest browser is Firefox 78.15 ESR, with no patches since October 2021: use it for everyday browsing and avoid banking or entering passwords on it.
+
+| Fact sheet | |
+|---|---|
+| Status | 📚 Reference · untested on Sierra and El Capitan (our tests are on Catalina) |
+| Systems | macOS 10.12 Sierra · OS X 10.11 El Capitan |
+| Reviewed | December 2026 |
 
 ## Spotify on Sierra and El Capitan
 

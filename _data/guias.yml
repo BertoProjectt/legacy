@@ -8,8 +8,8 @@
 - dir: macos-catalina/claude-code
   es: Claude Code en Catalina
   en: Claude Code on Catalina
-  es_txt: El binario oficial con Opus 5.5, sin actualizar macOS.
-  en_txt: The official binary with Opus 5.5, no macOS upgrade.
+  es_txt: El binario oficial con Opus 5.6, sin actualizar macOS.
+  en_txt: The official binary with Opus 5.6, no macOS upgrade.
 - dir: macos-catalina/claude-desktop
   es: Claude Desktop en Catalina
   en: Claude Desktop on Catalina

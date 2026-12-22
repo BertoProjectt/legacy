@@ -19,7 +19,7 @@
 
 ## Ruta rápida (recomendada): que Claude Code se actualice solo
 
-1. **Instala la 2.1.112** (`npm install -g @anthropic-ai/claude-code@2.1.112`). Arranca tal cual en Catalina y ya funciona con modelos anteriores como **Opus 4.6** (`claude --model claude-opus-4-6`). Opus 5.5 todavía no: el servidor pide la 2.1.280 o superior.
+1. **Instala la 2.1.112** (`npm install -g @anthropic-ai/claude-code@2.1.112`). Arranca tal cual en Catalina y ya funciona con modelos anteriores como **Opus 4.6** (`claude --model claude-opus-4-6`). Opus 5.5 y 5.6 todavía no: el servidor pide la 2.1.280 para Opus 5.5 y la 2.1.354 para Opus 5.6.
 2. **Pídele que se actualice a sí mismo** con [`actualizar-claude-code.sh`](actualizar-claude-code.sh): compila las tres dylibs puente, descarga el binario nativo **oficial** de npm (`@anthropic-ai/claude-code-darwin-x64`), lo enlaza a ellas, lo firma ad-hoc y lo instala en `~/.local/bin/claude`. Es la versión real más nueva, no un número de versión cambiado, y no necesita Claude Desktop. Probado con la **2.1.355** respondiendo con Opus 5.6 el 22 de diciembre de 2026. Detalles en el [paso 5](#5-claude-code-nativo-actual-con-dylibs-puente).
 3. **Pídele lo que quieras instalar** siguiendo [AGENTS.md](../../AGENTS.md).
 
@@ -152,7 +152,7 @@ Y en `~/.claude/settings.json`:
 
 ```json
 {
-  "model": "claude-opus-5-5",
+  "model": "claude-opus-5-6",
   "env": {
     "DISABLE_AUTOUPDATER": "1",
     "CLAUDE_CODE_IDE_SKIP_AUTO_INSTALL": "1"
@@ -160,7 +160,7 @@ Y en `~/.claude/settings.json`:
 }
 ```
 
-`"model": "claude-opus-5-5"` hace que cada sesión nueva arranque ya con Opus 5.5.
+`"model": "claude-opus-5-6"` hace que cada sesión nueva arranque ya con Opus 5.6 (pide la 2.1.354 o superior; con el plan B, pon `claude-opus-5-5`).
 
 > **No ejecutes** `claude update` ni `npm install -g @anthropic-ai/claude-code` (sin versión): instalarían una versión que no arranca en Catalina.
 
@@ -265,7 +265,7 @@ Ese mismo binario funciona en la terminal, porque ya está enlazado a las dylibs
 
 ```bash
 CC=$(ls -d ~/Library/Application\ Support/Claude/claude-code/*/*/claude.app/Contents/MacOS/claude | tail -1)
-"$CC" --version          # por ejemplo, 2.1.337 (Claude Code)
+"$CC" --version          # por ejemplo, 2.1.355 (Claude Code)
 alias claude-new="\"$CC\""
 ```
 
@@ -330,7 +330,7 @@ El servidor rechaza versiones antiguas del CLI para los modelos más nuevos: la 
 Sí. Probados el 22 de diciembre de 2026 en macOS 10.15.7 con Claude Code 2.1.355; Opus 5.6 también ejecutando comandos con sus herramientas. Hace falta la 2.1.354 o posterior: vuelve a ejecutar [`actualizar-claude-code.sh`](actualizar-claude-code.sh) y lanza `claude --model claude-opus-5-6` o `claude --model claude-sonnet-5-6`.
 
 **¿Cómo cambio de modelo en Claude Code (Opus 5.6, Opus 5.5, Fable 5.2, Sonnet 5.6, Haiku 5.5)?**
-Escribe `/model opus`, `/model fable`, `/model sonnet` o `/model haiku`, o lanza `claude --model claude-opus-5-5`. Con la 2.1.112 hay que usar el ID exacto y solo sirven modelos anteriores; con el Claude Code nativo del paso 5 valen los que conozca tu versión (Opus 5.6 y Sonnet 5.6, desde la 2.1.354). La lista completa está en el [paso 4](#4-elegir-modelo-todos-los-comandos-actuales).
+Escribe `/model opus`, `/model fable`, `/model sonnet` o `/model haiku`, o lanza `claude --model claude-opus-5-6`. Con la 2.1.112 hay que usar el ID exacto y solo sirven modelos anteriores; con el Claude Code nativo del paso 5 valen los que conozca tu versión (Opus 5.6 y Sonnet 5.6, desde la 2.1.354). La lista completa está en el [paso 4](#4-elegir-modelo-todos-los-comandos-actuales).
 
 **¿Funciona Claude Code dentro de VS Code en Catalina?**
 Sí, con VS Code 1.94.2 o 1.97.2 y la extensión de Claude Code 1.0.31, la última sin binario nativo. Mira la [guía de VS Code](../vscode/README.md).

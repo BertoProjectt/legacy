@@ -4,16 +4,7 @@
 
 > **Estado: 📚 referencia (✅ instalador de Catalina comprobado).** Qué versión de **Microsoft Office** (Word, Excel, PowerPoint, Outlook y OneNote, de Microsoft 365, Office 2021 u Office 2019) es la última que se instala en **macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur, 12 Monterey y 13 Ventura**, y de dónde descargar su instalador oficial de Microsoft sin actualizar macOS.
 
-| Ficha | |
-|---|---|
-| Estado | 📚 Referencia · ✅ instalador 16.66 para Catalina descargado y comprobado en un Mac con 10.15.7 (firma de Microsoft, notarizado, pide 10.15) |
-| Origen | Página de soporte de Microsoft «Upgrade macOS to continue receiving Microsoft 365 and Office for Mac updates» e [historial de actualizaciones de Office para Mac](https://learn.microsoft.com/en-us/officeupdates/update-history-office-for-mac), leídos en diciembre de 2026 |
-| Descarga | Servidor oficial de Microsoft: `officecdn.microsoft.com` |
-| Licencia | La tuya de siempre (Microsoft 365, Office 2021 u Office 2019): el instalador no trae licencia |
-| Seguridad | Las versiones antiguas ya no reciben parches: cuidado con documentos y adjuntos de origen desconocido |
-| Probado en | MacBook Pro 2013 · macOS 10.15.7 · diciembre de 2026 |
-
-## La tabla
+## Última versión de Microsoft Office para cada macOS
 
 | macOS | Última versión de Office | Publicada | Desde qué versión ya no |
 |---|---|---|---|
@@ -28,6 +19,15 @@
 Word, Excel, PowerPoint, Outlook y OneNote llevan siempre el mismo número: Microsoft los publica juntos. Las de Sierra, High Sierra y Mojave las sacamos de Wikipedia y TidBITS, porque la página de soporte de Microsoft ya no habla de sistemas anteriores a Big Sur; sus instaladores siguen en el servidor de Microsoft, pero no los hemos probado en esos sistemas.
 
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
+
+| Ficha | |
+|---|---|
+| Estado | 📚 Referencia · ✅ instalador 16.66 para Catalina descargado y comprobado en un Mac con 10.15.7 (firma de Microsoft, notarizado, pide 10.15) |
+| Origen | Página de soporte de Microsoft «Upgrade macOS to continue receiving Microsoft 365 and Office for Mac updates» e [historial de actualizaciones de Office para Mac](https://learn.microsoft.com/en-us/officeupdates/update-history-office-for-mac), leídos en diciembre de 2026 |
+| Descarga | Servidor oficial de Microsoft: `officecdn.microsoft.com` |
+| Licencia | La tuya de siempre (Microsoft 365, Office 2021 u Office 2019): el instalador no trae licencia |
+| Seguridad | Las versiones antiguas ya no reciben parches: cuidado con documentos y adjuntos de origen desconocido |
+| Probado en | MacBook Pro 2013 · macOS 10.15.7 · diciembre de 2026 |
 
 ## Por qué la descarga de office.com no se instala
 
