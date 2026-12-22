@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia (✅ Electron 32 probado en Catalina).** Qué versión de **Electron** es la última que arranca en cada macOS, de **El Capitan** a **Monterey**, según las notas oficiales de Electron. Sirve para saber qué versión de una app hecha con Electron (VS Code, GitHub Desktop, Claude Desktop, Slack, Discord…) va en tu Mac, o qué Electron usar si haces tu propia app.
 
-> **¿Una app Electron actual que pide macOS 12 o 13?** En Catalina hemos adaptado las oficiales con dylibs puente: [Discord](../../macos-catalina/discord-actual), [Obsidian](../../macos-catalina/obsidian-actual), [Signal](../../macos-catalina/signal-actual), [Notion](../../macos-catalina/notion-actual), [Postman](../../macos-catalina/postman-actual) y [VS Code](../../macos-catalina/vscode-actual), todas probadas.
+> **¿Una app Electron actual que pide macOS 12 o 13?** En Catalina hemos adaptado las oficiales con dylibs puente: [Discord](../../macos-catalina/discord-actual/), [Obsidian](../../macos-catalina/obsidian-actual/), [Signal](../../macos-catalina/signal-actual/), [Notion](../../macos-catalina/notion-actual/), [Postman](../../macos-catalina/postman-actual/) y [VS Code](../../macos-catalina/vscode-actual/), todas probadas.
 
 | Ficha | |
 |---|---|

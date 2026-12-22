@@ -15,9 +15,9 @@
 
 | macOS | Homebrew | Python moderno | Paquetes (ffmpeg, Node…) |
 |---|---|---|---|
-| 10.11 El Capitan / 10.12 Sierra | ❌ No admitido | `uv` pide 10.12 (el `minos` de su binario); en 10.11, el instalador de Python 3.12 de python.org (10.9+). Sin probar | MacPorts tiene instalador para los dos ([ffmpeg](../ffmpeg)). Sin probar |
-| 10.13 High Sierra / 10.14 Mojave | ❌ No admitido | `uv` (sin probar en estos sistemas) | MacPorts ([ffmpeg](../ffmpeg); sin probar) |
-| **10.15 Catalina** | ❌ No admitido | ✅ `uv` + Python 3.12 ([guía](../../macos-catalina/uv-python-graphify)) | ✅ MacPorts ([ffmpeg](../../macos-catalina/ffmpeg)) |
+| 10.11 El Capitan / 10.12 Sierra | ❌ No admitido | `uv` pide 10.12 (el `minos` de su binario); en 10.11, el instalador de Python 3.12 de python.org (10.9+). Sin probar | MacPorts tiene instalador para los dos ([ffmpeg](../ffmpeg/)). Sin probar |
+| 10.13 High Sierra / 10.14 Mojave | ❌ No admitido | `uv` (sin probar en estos sistemas) | MacPorts ([ffmpeg](../ffmpeg/); sin probar) |
+| **10.15 Catalina** | ❌ No admitido | ✅ `uv` + Python 3.12 ([guía](../../macos-catalina/uv-python-graphify/)) | ✅ MacPorts ([ffmpeg](../../macos-catalina/ffmpeg/)) |
 | 11 Big Sur / 12 Monterey (Intel) | ⚠️ Nivel 3: puede funcionar, casi sin paquetes ya compilados | `uv`, o el instalador de python.org | MacPorts, o Homebrew compilando desde el código |
 | macOS 13 o posterior (Intel) | ⚠️ Nivel 3, y Homebrew dejará los Intel a partir de septiembre de 2027 | Cualquiera | Cualquiera |
 
@@ -40,7 +40,7 @@ P=$(uv python find 3.12)
 "$P" -c "import sys,ssl; print(sys.version); print(ssl.OPENSSL_VERSION)"
 ```
 
-Debe mostrar Python 3.12 y un OpenSSL moderno (con TLS 1.3). **¿Necesitas una versión concreta?** Cambia el número: `uv python install 3.11` instaló Python 3.11.18 en Catalina en 4 segundos (probado), y `uv venv --python 3.11` crea un proyecto con ella. Para herramientas de línea de comandos: `uv tool install <paquete>`; para un proyecto: `uv venv` y `uv pip install <paquete>`. Ejemplo completo, con graphify para Claude Code, en la [guía de Catalina](../../macos-catalina/uv-python-graphify).
+Debe mostrar Python 3.12 y un OpenSSL moderno (con TLS 1.3). **¿Necesitas una versión concreta?** Cambia el número: `uv python install 3.11` instaló Python 3.11.18 en Catalina en 4 segundos (probado), y `uv venv --python 3.11` crea un proyecto con ella. Para herramientas de línea de comandos: `uv tool install <paquete>`; para un proyecto: `uv venv` y `uv pip install <paquete>`. Ejemplo completo, con graphify para Claude Code, en la [guía de Catalina](../../macos-catalina/uv-python-graphify/).
 
 **El instalador de python.org** también es una opción oficial: según la [documentación de Python](https://docs.python.org/3/using/mac.html), los instaladores actuales funcionan en Intel y Apple Silicon y piden normalmente **macOS 10.15 Catalina o superior**. No lo hemos probado; nosotros usamos `uv`.
 
@@ -108,6 +108,6 @@ Las de la última versión de Xcode de tu sistema: 12.4 en Catalina (las que usa
 - [Python: uso en macOS](https://docs.python.org/3/using/mac.html): versión mínima de los instaladores de python.org
 - [MacPorts: instalación](https://www.macports.org/install.php)
 - [uv (Astral)](https://docs.astral.sh/uv/)
-- Probado aquí: [uv + Python 3.12 en Catalina](../../macos-catalina/uv-python-graphify) y [ffmpeg con MacPorts en Catalina](../../macos-catalina/ffmpeg)
+- Probado aquí: [uv + Python 3.12 en Catalina](../../macos-catalina/uv-python-graphify/) y [ffmpeg con MacPorts en Catalina](../../macos-catalina/ffmpeg/)
 
 [← Apps modernas en un Mac antiguo](../)

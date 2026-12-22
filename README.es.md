@@ -6,10 +6,10 @@
 
 🇬🇧 **[Read in English](README.md)**
 
-[![macOS 10.15 Catalina](https://img.shields.io/badge/macOS-10.15%20Catalina-blue?logo=apple)](macos-catalina)
-[![Claude Code](https://img.shields.io/badge/Claude%20Code-Opus%205.5-orange)](macos-catalina/claude-code)
-[![Claude Desktop](https://img.shields.io/badge/Claude%20Desktop-port%20Electron%2032-orange)](macos-catalina/claude-desktop)
-[![Spotify](https://img.shields.io/badge/Spotify-1.2.37.701-1DB954?logo=spotify&logoColor=white)](macos-catalina/spotify)
+[![macOS 10.15 Catalina](https://img.shields.io/badge/macOS-10.15%20Catalina-blue?logo=apple)](macos-catalina/)
+[![Claude Code](https://img.shields.io/badge/Claude%20Code-Opus%205.5-orange)](macos-catalina/claude-code/)
+[![Claude Desktop](https://img.shields.io/badge/Claude%20Desktop-port%20Electron%2032-orange)](macos-catalina/claude-desktop/)
+[![Spotify](https://img.shields.io/badge/Spotify-1.2.37.701-1DB954?logo=spotify&logoColor=white)](macos-catalina/spotify/)
 [![Docs](https://img.shields.io/badge/docs-ES%20%7C%20EN-informational)](README.md)
 
 Guías probadas, paso a paso y con todos los comandos y scripts, para seguir usando un **Mac antiguo sin soporte** en 2026: **Claude Code con Claude Opus 5.5**, la **app oficial de Claude Desktop** (navegador interno, pestaña Code, uso del ordenador), **Spotify**, **VS Code**, **ffmpeg**, subtítulos sin conexión y más en **macOS 10.15 Catalina**, **sin actualizar macOS** y sin OpenCore Legacy Patcher.
@@ -49,7 +49,7 @@ claude --model opus
 
 `opus` es el Opus más nuevo que conoce tu versión: Opus 5.6 desde Claude Code 2.1.354 (salió el 21 de diciembre, aún sin probar en Catalina) y Opus 5.5 antes (probado con la 2.1.337). Con `sonnet` pasa igual: Sonnet 5.6 desde la 2.1.354.
 
-Si algo falla, el plan B de la [guía de Claude Code](macos-catalina/claude-code) es cambiar el número de versión de la 2.1.112 a la 2.1.280.
+Si algo falla, el plan B de la [guía de Claude Code](macos-catalina/claude-code/) es cambiar el número de versión de la 2.1.112 a la 2.1.280.
 
 **3. Pídele lo que quieras.** Por ejemplo:
 
@@ -58,7 +58,7 @@ Instala <app> en este Mac sin actualizar macOS, siguiendo AGENTS.md del repo leg
 busca la última versión que funcione, comprueba su firma, bloquea las actualizaciones y documenta lo que hagas.
 ```
 
-**¿No tienes Catalina?** Las guías están probadas en macOS 10.15. En Big Sur, Monterey, Mojave u otro sistema, pega en Claude Code [el prompt que adapta las guías a tu sistema](mac-antiguo/adaptar) en vez de ejecutar los scripts tal cual.
+**¿No tienes Catalina?** Las guías están probadas en macOS 10.15. En Big Sur, Monterey, Mojave u otro sistema, pega en Claude Code [el prompt que adapta las guías a tu sistema](mac-antiguo/adaptar/) en vez de ejecutar los scripts tal cual.
 
 > **Qué se descarga y qué no.** Este repo no redistribuye ningún programa. Los scripts descargan de fuentes oficiales (npm de Anthropic, el CDN de Spotify guardado en el Internet Archive, las descargas de Microsoft…) y hacen los cambios en tu Mac. Cada guía tiene una **ficha** con el estado, la dificultad, de dónde sale cada cosa, qué riesgo tiene y cuándo se probó.
 
@@ -66,52 +66,52 @@ busca la última versión que funcione, comprueba su firma, bloquea las actualiz
 
 | Quiero… | En macOS 10.15 Catalina | Guía |
 |---|---|---|
-| **Claude Code** con **Opus 5.5** (Opus 5.6 y Sonnet 5.6, sin probar) | Instala la 2.1.112 y que se actualice sola a la nativa actual con dylibs puente ([`actualizar-claude-code.sh`](macos-catalina/claude-code/actualizar-claude-code.sh)); plan B: 2.1.112 parcheada a 2.1.280 | [claude-code](macos-catalina/claude-code) |
-| La app oficial **Claude Desktop** (18.57950.1) | Reconstruida sobre **Electron 32.3.3** con shims y dylibs puente | [claude-desktop](macos-catalina/claude-desktop) |
-| **VS Code** + extensión Claude Code | VS Code **1.94.2** / 1.97.2 (Intel) + extensión **1.0.31** | [vscode](macos-catalina/vscode) |
-| **El VS Code más reciente** (pide macOS 12) | VS Code **1.151** oficial adaptado en tu Mac con dylibs puente, con la extensión Claude Code **2.x** | [vscode-actual](macos-catalina/vscode-actual) |
-| **El Chrome más reciente** (el último oficial es el 128) | Chrome **159** oficial adaptado en tu Mac con dylibs puente; sesión, vídeo y YouTube probados, sin GPU | [chrome-actual](macos-catalina/chrome-actual) |
-| **El Discord actual** (el último oficial es el 0.0.336) | Discord **0.0.421** oficial adaptado en tu Mac con dylibs puente; voz y notificaciones cargan | [discord-actual](macos-catalina/discord-actual) |
-| **Obsidian** (pide macOS 12) | Obsidian **1.15** oficial adaptado en tu Mac con dylibs puente; sus actualizaciones internas siguen funcionando | [obsidian-actual](macos-catalina/obsidian-actual) |
-| **Signal** (pide macOS 13 y las versiones viejas caducan) | Signal **8.38** oficial adaptado en tu Mac con dylibs puente; abre su base de datos cifrada y vincula con QR | [signal-actual](macos-catalina/signal-actual) |
-| **La app de Notion** (pide macOS 13) | Notion **7.48** oficial adaptado en tu Mac con dylibs puente y un lanzador contra la ventana en blanco | [notion-actual](macos-catalina/notion-actual) |
-| **El Brave más reciente** (pide macOS 13) | Brave **1.101** (Chromium 159) oficial adaptado en tu Mac, al lado de tu Brave de siempre | [brave-actual](macos-catalina/brave-actual) |
-| **Postman** (pide macOS 12) | Postman **12.41** oficial adaptado en tu Mac con dylibs puente; envía peticiones HTTP | [postman-actual](macos-catalina/postman-actual) |
-| **La app de ChatGPT** (pide macOS 13) | ChatGPT **26.12** oficial adaptado en tu Mac, sin uso del ordenador | [chatgpt-actual](macos-catalina/chatgpt-actual) |
-| **Claude Desktop 19 con su Electron original** (pide macOS 13) | Claude **19.39** oficial adaptado en tu Mac, al lado del de siempre | [claude-desktop-actual](macos-catalina/claude-desktop-actual) |
-| **DeepSeek** (no tiene app de Mac) | El chat oficial de DeepSeek en una app propia con su icono original | [deepseek](macos-catalina/deepseek) |
-| **GitHub** (CLI `gh` y GitHub Desktop) | `gh` **2.107.0** con un puente pequeño + GitHub Desktop **3.4.16** | [github](macos-catalina/github) |
-| **WhatsApp** | WhatsApp Web oficial en su propia app con **Electron 32.3.3** (la oficial pide macOS 11) | [whatsapp](macos-catalina/whatsapp) |
-| **Spotify** | **1.2.37.701** (la última para 10.15) + icono nuevo + actualizaciones bloqueadas; Alexa con Spotify Connect | [spotify](macos-catalina/spotify) |
-| **ffmpeg** | `ffmpeg 9.0.2` de MacPorts (Homebrew ya no, los binarios estáticos piden macOS 12) | [ffmpeg](macos-catalina/ffmpeg) |
-| **Codex CLI** (OpenAI) | `npm install -g @openai/codex` (0.175.0, sin parches) | [codex](macos-catalina/codex) |
-| **Subtítulos** sin conexión (`.srt`) | Vosk (Whisper no se instala) | [subtitulos-vosk](macos-catalina/subtitulos-vosk) |
-| **Python** o **Homebrew** en un Mac antiguo | Homebrew no admite Catalina: Python 3.12 con `uv` y paquetes con MacPorts (probado) | [python-homebrew](mac-antiguo/python-homebrew) |
-| **graphify** (menos tokens en Claude Code) + **Python** moderno | graphify 0.9.127 sobre `uv` + Python 3.12, automático en cada proyecto | [uv-python-graphify](macos-catalina/uv-python-graphify) |
-| Un **Android viejo como panel** del Mac (CPU, RAM, música, sesiones de Claude Code) | **PhoneBox 0.10.20** (.NET 10) con una dylib puente para `kern.memorystatus_level` | [phonebox](macos-catalina/phonebox) |
-| Controlar el Mac **desde el móvil** | Claude Remote Control (no «Dispositivos»: sin Secure Enclave) | [control-desde-movil](macos-catalina/control-desde-movil) |
-| Seguir trabajando con la **tapa cerrada** (portátil en la mochila) mientras Claude trabaja | Hooks de Claude Code que activan y quitan `pmset disablesleep`, con protecciones de calor, batería y 10 horas | [tapa-cerrada](macos-catalina/tapa-cerrada) |
+| **Claude Code** con **Opus 5.5** (Opus 5.6 y Sonnet 5.6, sin probar) | Instala la 2.1.112 y que se actualice sola a la nativa actual con dylibs puente ([`actualizar-claude-code.sh`](macos-catalina/claude-code/actualizar-claude-code.sh)); plan B: 2.1.112 parcheada a 2.1.280 | [claude-code](macos-catalina/claude-code/) |
+| La app oficial **Claude Desktop** (18.57950.1) | Reconstruida sobre **Electron 32.3.3** con shims y dylibs puente | [claude-desktop](macos-catalina/claude-desktop/) |
+| **VS Code** + extensión Claude Code | VS Code **1.94.2** / 1.97.2 (Intel) + extensión **1.0.31** | [vscode](macos-catalina/vscode/) |
+| **El VS Code más reciente** (pide macOS 12) | VS Code **1.151** oficial adaptado en tu Mac con dylibs puente, con la extensión Claude Code **2.x** | [vscode-actual](macos-catalina/vscode-actual/) |
+| **El Chrome más reciente** (el último oficial es el 128) | Chrome **159** oficial adaptado en tu Mac con dylibs puente; sesión, vídeo y YouTube probados, sin GPU | [chrome-actual](macos-catalina/chrome-actual/) |
+| **El Discord actual** (el último oficial es el 0.0.336) | Discord **0.0.421** oficial adaptado en tu Mac con dylibs puente; voz y notificaciones cargan | [discord-actual](macos-catalina/discord-actual/) |
+| **Obsidian** (pide macOS 12) | Obsidian **1.15** oficial adaptado en tu Mac con dylibs puente; sus actualizaciones internas siguen funcionando | [obsidian-actual](macos-catalina/obsidian-actual/) |
+| **Signal** (pide macOS 13 y las versiones viejas caducan) | Signal **8.38** oficial adaptado en tu Mac con dylibs puente; abre su base de datos cifrada y vincula con QR | [signal-actual](macos-catalina/signal-actual/) |
+| **La app de Notion** (pide macOS 13) | Notion **7.48** oficial adaptado en tu Mac con dylibs puente y un lanzador contra la ventana en blanco | [notion-actual](macos-catalina/notion-actual/) |
+| **El Brave más reciente** (pide macOS 13) | Brave **1.101** (Chromium 159) oficial adaptado en tu Mac, al lado de tu Brave de siempre | [brave-actual](macos-catalina/brave-actual/) |
+| **Postman** (pide macOS 12) | Postman **12.41** oficial adaptado en tu Mac con dylibs puente; envía peticiones HTTP | [postman-actual](macos-catalina/postman-actual/) |
+| **La app de ChatGPT** (pide macOS 13) | ChatGPT **26.12** oficial adaptado en tu Mac, sin uso del ordenador | [chatgpt-actual](macos-catalina/chatgpt-actual/) |
+| **Claude Desktop 19 con su Electron original** (pide macOS 13) | Claude **19.39** oficial adaptado en tu Mac, al lado del de siempre | [claude-desktop-actual](macos-catalina/claude-desktop-actual/) |
+| **DeepSeek** (no tiene app de Mac) | El chat oficial de DeepSeek en una app propia con su icono original | [deepseek](macos-catalina/deepseek/) |
+| **GitHub** (CLI `gh` y GitHub Desktop) | `gh` **2.107.0** con un puente pequeño + GitHub Desktop **3.4.16** | [github](macos-catalina/github/) |
+| **WhatsApp** | WhatsApp Web oficial en su propia app con **Electron 32.3.3** (la oficial pide macOS 11) | [whatsapp](macos-catalina/whatsapp/) |
+| **Spotify** | **1.2.37.701** (la última para 10.15) + icono nuevo + actualizaciones bloqueadas; Alexa con Spotify Connect | [spotify](macos-catalina/spotify/) |
+| **ffmpeg** | `ffmpeg 9.0.2` de MacPorts (Homebrew ya no, los binarios estáticos piden macOS 12) | [ffmpeg](macos-catalina/ffmpeg/) |
+| **Codex CLI** (OpenAI) | `npm install -g @openai/codex` (0.175.0, sin parches) | [codex](macos-catalina/codex/) |
+| **Subtítulos** sin conexión (`.srt`) | Vosk (Whisper no se instala) | [subtitulos-vosk](macos-catalina/subtitulos-vosk/) |
+| **Python** o **Homebrew** en un Mac antiguo | Homebrew no admite Catalina: Python 3.12 con `uv` y paquetes con MacPorts (probado) | [python-homebrew](mac-antiguo/python-homebrew/) |
+| **graphify** (menos tokens en Claude Code) + **Python** moderno | graphify 0.9.127 sobre `uv` + Python 3.12, automático en cada proyecto | [uv-python-graphify](macos-catalina/uv-python-graphify/) |
+| Un **Android viejo como panel** del Mac (CPU, RAM, música, sesiones de Claude Code) | **PhoneBox 0.10.20** (.NET 10) con una dylib puente para `kern.memorystatus_level` | [phonebox](macos-catalina/phonebox/) |
+| Controlar el Mac **desde el móvil** | Claude Remote Control (no «Dispositivos»: sin Secure Enclave) | [control-desde-movil](macos-catalina/control-desde-movil/) |
+| Seguir trabajando con la **tapa cerrada** (portátil en la mochila) mientras Claude trabaja | Hooks de Claude Code que activan y quitan `pmset disablesleep`, con protecciones de calor, batería y 10 horas | [tapa-cerrada](macos-catalina/tapa-cerrada/) |
 | **¿Qué funciona en mi Mac?** Elige tu macOS | Una lista por sistema (10.11 a 12) con la última versión de cada app, marcada como probada, según el fabricante o sin probar | [que-funciona](mac-antiguo/que-funciona/) |
-| Otra versión de macOS (El Capitan, Sierra, High Sierra, Mojave, Big Sur, Monterey) | Última versión de Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop para cada una, con fuentes | [mac-antiguo](mac-antiguo) |
-| **GitHub Desktop** en cualquier macOS antiguo | La última versión oficial para cada sistema (de la 3.1.7 a la 3.6.7), firmada por GitHub | [mac-antiguo/github](mac-antiguo/github) |
-| **DisplayLink** (monitores y docks USB) en cualquier macOS antiguo | El driver oficial de cada sistema, del 10.6 al 26, con el SHA-256 de cada instalador (Manager 1.4.0 probado en Catalina) | [mac-antiguo/displaylink](mac-antiguo/displaylink) |
-| **Node.js**, **Codex CLI** o **ffmpeg** en un Mac antiguo | La rama de Node de cada macOS, Codex CLI con Node 16 o más, y ffmpeg con MacPorts | [node](mac-antiguo/node) · [codex](mac-antiguo/codex) · [ffmpeg](mac-antiguo/ffmpeg) |
-| Todo lo de Catalina | Lista completa, versiones que funcionan y técnicas | [macos-catalina](macos-catalina) |
-| Algo falla (paneles negros, cierres…) | Bugs conocidos con foto, causa y arreglo | [bugs](bugs) |
+| Otra versión de macOS (El Capitan, Sierra, High Sierra, Mojave, Big Sur, Monterey) | Última versión de Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop para cada una, con fuentes | [mac-antiguo](mac-antiguo/) |
+| **GitHub Desktop** en cualquier macOS antiguo | La última versión oficial para cada sistema (de la 3.1.7 a la 3.6.7), firmada por GitHub | [mac-antiguo/github](mac-antiguo/github/) |
+| **DisplayLink** (monitores y docks USB) en cualquier macOS antiguo | El driver oficial de cada sistema, del 10.6 al 26, con el SHA-256 de cada instalador (Manager 1.4.0 probado en Catalina) | [mac-antiguo/displaylink](mac-antiguo/displaylink/) |
+| **Node.js**, **Codex CLI** o **ffmpeg** en un Mac antiguo | La rama de Node de cada macOS, Codex CLI con Node 16 o más, y ffmpeg con MacPorts | [node](mac-antiguo/node/) · [codex](mac-antiguo/codex/) · [ffmpeg](mac-antiguo/ffmpeg/) |
+| Todo lo de Catalina | Lista completa, versiones que funcionan y técnicas | [macos-catalina](macos-catalina/) |
+| Algo falla (paneles negros, cierres…) | Bugs conocidos con foto, causa y arreglo | [bugs](bugs/) |
 
 ## Errores que resuelve este repo
 
-- `dyld: Symbol not found: __ZTVNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEE` … `(which was built for Mac OS X 13.0)` → [Claude Code](macos-catalina/claude-code)
-- `Claude Code 2.1.112 does not support this model; version 2.1.280 or newer is required` / `claude_code_version_too_old` → [Claude Code](macos-catalina/claude-code)
-- `GC: Failed to initialize GCToOSInterface` / `Failed to create CoreCLR, HRESULT: 0x80004005` (apps .NET 9/10 como PhoneBox) → [PhoneBox](macos-catalina/phonebox)
-- `dyld: Symbol not found: _SecTrustCopyCertificateChain` (gh) → [GitHub](macos-catalina/github)
-- `Claude Code process terminated by signal SIGABRT` en VS Code → [VS Code](macos-catalina/vscode)
-- «Tienes instalada la versión 10.15.7 de macOS. Esta aplicación requiere macOS 12.0 o posterior» (VS Code) → [VS Code](macos-catalina/vscode)
-- `dyld: Library not loaded: /System/Library/Frameworks/AVFAudio.framework` → [VS Code](macos-catalina/vscode)
-- Spotify «Unsupported Platform» / «esta versión es para macOS 11.0 o posterior» → [Spotify](macos-catalina/spotify)
-- Claude Desktop «requiere macOS 13» / se cierra al abrir → [Claude Desktop](macos-catalina/claude-desktop)
-- `curl: (35) … tlsv1 alert protocol version` → [Red, DNS y TLS](macos-catalina/red-y-dns)
-- `LSOpenURLsWithRole() failed with error -10825` → [Gather](macos-catalina/gather) · [VS Code](macos-catalina/vscode)
+- `dyld: Symbol not found: __ZTVNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEE` … `(which was built for Mac OS X 13.0)` → [Claude Code](macos-catalina/claude-code/)
+- `Claude Code 2.1.112 does not support this model; version 2.1.280 or newer is required` / `claude_code_version_too_old` → [Claude Code](macos-catalina/claude-code/)
+- `GC: Failed to initialize GCToOSInterface` / `Failed to create CoreCLR, HRESULT: 0x80004005` (apps .NET 9/10 como PhoneBox) → [PhoneBox](macos-catalina/phonebox/)
+- `dyld: Symbol not found: _SecTrustCopyCertificateChain` (gh) → [GitHub](macos-catalina/github/)
+- `Claude Code process terminated by signal SIGABRT` en VS Code → [VS Code](macos-catalina/vscode/)
+- «Tienes instalada la versión 10.15.7 de macOS. Esta aplicación requiere macOS 12.0 o posterior» (VS Code) → [VS Code](macos-catalina/vscode/)
+- `dyld: Library not loaded: /System/Library/Frameworks/AVFAudio.framework` → [VS Code](macos-catalina/vscode/)
+- Spotify «Unsupported Platform» / «esta versión es para macOS 11.0 o posterior» → [Spotify](macos-catalina/spotify/)
+- Claude Desktop «requiere macOS 13» / se cierra al abrir → [Claude Desktop](macos-catalina/claude-desktop/)
+- `curl: (35) … tlsv1 alert protocol version` → [Red, DNS y TLS](macos-catalina/red-y-dns/)
+- `LSOpenURLsWithRole() failed with error -10825` → [Gather](macos-catalina/gather/) · [VS Code](macos-catalina/vscode/)
 
 ## Cómo funciona (en un minuto)
 

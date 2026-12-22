@@ -42,7 +42,7 @@ Git para Windows es opcional: añade Git Bash, que Claude Code usa para sus coma
 
 ## ¿Y en Windows 7 u 8.1?
 
-La última Claude Code en JavaScript puro, la **2.1.112**, es la que usamos para empezar en [macOS Catalina](../../macos-catalina/claude-code). Pide Node.js 18. En **Windows 8.1**, Node.js 18 figura como «experimental», así que es una vía por probar. En **Windows 7** la última rama de Node.js es la 13 y no llega. Con la 2.1.112 tampoco tendrías Opus 5.6 ni Sonnet 5.6: el servidor pide versiones más nuevas.
+La última Claude Code en JavaScript puro, la **2.1.112**, es la que usamos para empezar en [macOS Catalina](../../macos-catalina/claude-code/). Pide Node.js 18. En **Windows 8.1**, Node.js 18 figura como «experimental», así que es una vía por probar. En **Windows 7** la última rama de Node.js es la 13 y no llega. Con la 2.1.112 tampoco tendrías Opus 5.6 ni Sonnet 5.6: el servidor pide versiones más nuevas.
 
 ## Preguntas frecuentes
 

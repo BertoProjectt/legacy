@@ -2,9 +2,9 @@
 
 🇬🇧 [English version](README.en.md)
 
-> **Estado: ✅ en Catalina · ❔ sin probar en Big Sur y Monterey · ❌ en Mojave y High Sierra.** La app oficial de Claude para Mac pide **macOS 13 (Ventura) o superior**. En **macOS 10.15 Catalina** la tenemos funcionando, con navegador interno, pestaña Code, notificaciones y uso del ordenador, reconstruida sobre Electron 32 en tu propio Mac ([guía completa](../../macos-catalina/claude-desktop)). Aquí está qué esperar en cada versión de macOS.
+> **Estado: ✅ en Catalina · ❔ sin probar en Big Sur y Monterey · ❌ en Mojave y High Sierra.** La app oficial de Claude para Mac pide **macOS 13 (Ventura) o superior**. En **macOS 10.15 Catalina** la tenemos funcionando, con navegador interno, pestaña Code, notificaciones y uso del ordenador, reconstruida sobre Electron 32 en tu propio Mac ([guía completa](../../macos-catalina/claude-desktop/)). Aquí está qué esperar en cada versión de macOS.
 
-> **¿Quieres la versión actual?** También funciona Claude Desktop 19.39 con su Electron 45 original: [Claude Desktop actual en Catalina](../../macos-catalina/claude-desktop-actual), probado.
+> **¿Quieres la versión actual?** También funciona Claude Desktop 19.39 con su Electron 45 original: [Claude Desktop actual en Catalina](../../macos-catalina/claude-desktop-actual/), probado.
 
 | Ficha | |
 |---|---|
@@ -30,7 +30,7 @@ El último Electron que arranca en cada sistema está en [Electron para cada mac
 | **13 Ventura o superior** | La app oficial | Oficial |
 | **12 Monterey** | El port de Catalina ([`setup.sh`](../../macos-catalina/claude-desktop/setup.sh)) debería funcionar: Electron 32 arranca en macOS 10.15 o superior | ❔ Sin probar |
 | **11 Big Sur** | Igual que Monterey | ❔ Sin probar |
-| **10.15 Catalina** | La [guía de Catalina](../../macos-catalina/claude-desktop) | ✅ Probado |
+| **10.15 Catalina** | La [guía de Catalina](../../macos-catalina/claude-desktop/) | ✅ Probado |
 | **10.14 Mojave / 10.13 High Sierra** | Electron 32 no arranca (Electron 27 en adelante pide 10.15). Habría que portarla a Electron 26 (Chrome 116, Node 18), con un salto de código mucho mayor. Usa [claude.ai](https://claude.ai) en Firefox 115 ESR | ❌ No hay port |
 
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
@@ -46,13 +46,13 @@ less setup.sh build.sh update.sh     # léelos antes
 ./setup.sh
 ```
 
-`setup.sh` descarga Electron 32.3.3 de GitHub y la última Claude Desktop **oficial**, la reconstruye y la deja en `/Applications/Claude.app` con las actualizaciones automáticas desactivadas. Para actualizarla más adelante, `./update.sh`. Todo el detalle, el primer arranque (llavero, permisos de accesibilidad y grabación de pantalla) y los problemas conocidos están en la [guía de Catalina](../../macos-catalina/claude-desktop) y en [bugs](../../bugs).
+`setup.sh` descarga Electron 32.3.3 de GitHub y la última Claude Desktop **oficial**, la reconstruye y la deja en `/Applications/Claude.app` con las actualizaciones automáticas desactivadas. Para actualizarla más adelante, `./update.sh`. Todo el detalle, el primer arranque (llavero, permisos de accesibilidad y grabación de pantalla) y los problemas conocidos están en la [guía de Catalina](../../macos-catalina/claude-desktop/) y en [bugs](../../bugs/).
 
-En Big Sur y Monterey **no lo hemos probado**. Lo mejor es que Claude Code lo adapte a tu sistema con [este prompt](../adaptar) (cambia `<app>` por `claude-desktop`). Si lo pruebas, abre un [issue](https://github.com/BertoProjectt/legacy/issues) con `sw_vers` y lo que pase, funcione o no.
+En Big Sur y Monterey **no lo hemos probado**. Lo mejor es que Claude Code lo adapte a tu sistema con [este prompt](../adaptar/) (cambia `<app>` por `claude-desktop`). Si lo pruebas, abre un [issue](https://github.com/BertoProjectt/legacy/issues) con `sw_vers` y lo que pase, funcione o no.
 
 ### Mojave y High Sierra
 
-No hay port. Electron 32 necesita macOS 10.15, y el último Electron para 10.13/10.14 es el 26: la app actual usa APIs de JavaScript, Node y Electron demasiado nuevas para ese salto. Lo práctico es **[claude.ai](https://claude.ai) en Firefox 115 ESR**, que tiene parches de seguridad hasta marzo de 2027 (ver [navegadores](../navegadores)).
+No hay port. Electron 32 necesita macOS 10.15, y el último Electron para 10.13/10.14 es el 26: la app actual usa APIs de JavaScript, Node y Electron demasiado nuevas para ese salto. Lo práctico es **[claude.ai](https://claude.ai) en Firefox 115 ESR**, que tiene parches de seguridad hasta marzo de 2027 (ver [navegadores](../navegadores/)).
 
 ## Qué funciona en el port (Catalina)
 
@@ -74,6 +74,6 @@ Sí: [claude.ai](https://claude.ai) en el navegador. En Big Sur, Chrome 138; en 
 Es el código oficial de la app, descargado por ti desde Anthropic, pero ejecutado sobre un Electron más antiguo y firmado en tu Mac. No es una versión soportada por Anthropic.
 
 **¿Y Claude Code?**
-Ver [Claude Code en un Mac antiguo](../claude-code).
+Ver [Claude Code en un Mac antiguo](../claude-code/).
 
-[← Todas las apps por versión de macOS](..)
+[← Todas las apps por versión de macOS](../)

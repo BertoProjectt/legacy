@@ -10,7 +10,7 @@
 | Dificultad | Fácil |
 | Origen | Función oficial de Claude Code (Remote Control) |
 | Seguridad | Sin riesgos añadidos: no se modifica nada. |
-| Requisitos | [Claude Desktop portado](../claude-desktop) y/o Claude Code en la terminal |
+| Requisitos | [Claude Desktop portado](../claude-desktop/) y/o Claude Code en la terminal |
 | Mantenerlo despierto | [`claude-despierto.sh`](claude-despierto.sh) + LaunchAgent [`com.usuario.claude-despierto.plist`](com.usuario.claude-despierto.plist) |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
 

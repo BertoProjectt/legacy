@@ -66,6 +66,6 @@ No. Los mensajes, canales y archivos están en los servidores de Slack y son los
 - [Slack: support lifecycle for operating systems, app versions and browsers](https://slack.com/help/articles/1500001836081-Slack-support-lifecycle-for-operating-systems-app-versions-and-browsers)
 - [Slack: system requirements](https://slack.com/help/articles/115002037526-System-requirements-for-using-Slack)
 
-Todo lo demás que funciona en tu sistema: [Sierra y El Capitan](../sierra) · [High Sierra](../high-sierra) · [Mojave](../mojave) · [Catalina](../../macos-catalina) · [Big Sur](../big-sur) · [Monterey](../monterey).
+Todo lo demás que funciona en tu sistema: [Sierra y El Capitan](../sierra/) · [High Sierra](../high-sierra/) · [Mojave](../mojave/) · [Catalina](../../macos-catalina/) · [Big Sur](../big-sur/) · [Monterey](../monterey/).
 
 [← Apps modernas en un Mac antiguo](../)

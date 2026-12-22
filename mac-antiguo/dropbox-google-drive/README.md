@@ -74,6 +74,6 @@ No, los que ya se subieron siguen en la nube. Comprueba solo que no quede nada p
 - [Google Drive for desktop: release notes](https://support.google.com/a/answer/7577057)
 - [Google Drive: system requirements](https://support.google.com/drive/answer/2375082)
 
-Todo lo demás que funciona en tu sistema: [Sierra y El Capitan](../sierra) · [High Sierra](../high-sierra) · [Mojave](../mojave) · [Catalina](../../macos-catalina) · [Big Sur](../big-sur) · [Monterey](../monterey).
+Todo lo demás que funciona en tu sistema: [Sierra y El Capitan](../sierra/) · [High Sierra](../high-sierra/) · [Mojave](../mojave/) · [Catalina](../../macos-catalina/) · [Big Sur](../big-sur/) · [Monterey](../monterey/).
 
 [← Apps modernas en un Mac antiguo](../)

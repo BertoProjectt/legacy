@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](README.en.md)
 
-> **Estado: ✅ funciona.** El Obsidian actual pide **macOS 12 Monterey** (su Electron 43 está compilado para macOS 12). Estos scripts descargan el Obsidian oficial y lo adaptan **en tu Mac** con dylibs puente, el mismo kit que [Discord actual](../discord-actual). Te queda **«Obsidian»** en Aplicaciones, que abre tus bóvedas de siempre.
+> **Estado: ✅ funciona.** El Obsidian actual pide **macOS 12 Monterey** (su Electron 43 está compilado para macOS 12). Estos scripts descargan el Obsidian oficial y lo adaptan **en tu Mac** con dylibs puente, el mismo kit que [Discord actual](../discord-actual/). Te queda **«Obsidian»** en Aplicaciones, que abre tus bóvedas de siempre.
 >
 > ✅ **Validada por el usuario en su Mac** (MacBook Pro de 2013 con macOS 10.15.7): la ha usado a mano y funciona.
 
@@ -16,7 +16,7 @@
 
 ## El problema
 
-El Obsidian que descargas hoy pide macOS 12. En Catalina, el Finder dice que la app «no es compatible con esta versión de macOS». Al Electron 43 que lleva dentro le faltan unas decenas de funciones de macOS 11–13, las mismas que a [VS Code actual](../vscode-actual).
+El Obsidian que descargas hoy pide macOS 12. En Catalina, el Finder dice que la app «no es compatible con esta versión de macOS». Al Electron 43 que lleva dentro le faltan unas decenas de funciones de macOS 11–13, las mismas que a [VS Code actual](../vscode-actual/).
 
 ## Instalación
 
@@ -64,7 +64,7 @@ Así, al abrir Obsidian trae los cambios del móvil, y cada 5 minutos guarda y s
 | Crear una nota y que se guarde en disco | ✅ |
 | Interfaz a 60 fps | ✅ |
 | Vista previa de notas en el Finder (QuickLook) | ❌ quitada |
-| Aceleración GPU | ❌ todo se dibuja por software, como en [Chrome actual](../chrome-actual) |
+| Aceleración GPU | ❌ todo se dibuja por software, como en [Chrome actual](../chrome-actual/) |
 | Sincronización (Obsidian Sync), plugins de la comunidad | ❔ sin probar |
 
 ## Desinstalar

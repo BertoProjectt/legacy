@@ -10,7 +10,7 @@
 | Dificultad | Fácil (un script, hooks de Claude Code y un LaunchAgent) |
 | Origen | Herramientas del sistema (`pmset`) + hooks oficiales de Claude Code |
 | Seguridad | Una regla de `sudo` que deja ejecutar sin contraseña **solo** `pmset -a disablesleep 0` y `pmset -a disablesleep 1`. Nada más. |
-| Requisitos | Claude Code (terminal o pestaña Code de [Claude Desktop](../claude-desktop)) |
+| Requisitos | Claude Code (terminal o pestaña Code de [Claude Desktop](../claude-desktop/)) |
 | Scripts | [`claude-tapa.sh`](claude-tapa.sh) · [`instalar.sh`](instalar.sh) · [`com.usuario.claude-tapa.plist`](com.usuario.claude-tapa.plist) · [`claude-tapa.sudoers`](claude-tapa.sudoers) |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · diciembre de 2026 |
 

@@ -12,7 +12,7 @@
 | Seguridad | Ninguno y reversible. |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
 
-Para cambiar el icono de **una app concreta por el oficial más nuevo** (como se hizo con [Spotify](../spotify) y [Claude Desktop](../claude-desktop)), lo mejor es sustituir el `.icns` dentro del paquete y volver a firmar. Esta página es para cuando **no existe** un icono oficial moderno.
+Para cambiar el icono de **una app concreta por el oficial más nuevo** (como se hizo con [Spotify](../spotify/) y [Claude Desktop](../claude-desktop/)), lo mejor es sustituir el `.icns` dentro del paquete y volver a firmar. Esta página es para cuando **no existe** un icono oficial moderno.
 
 ## Qué se puede y qué no
 

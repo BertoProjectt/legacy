@@ -39,7 +39,7 @@ Es la única función que falta: Go la usa para revisar el certificado HTTPS, y 
 |---|---|---|
 | 3.4.9 – 3.4.16 | 32.1.2 | ✅ (pide 10.15) |
 | 3.4.17 – 3.4.20 | 34.0.1 | ❌ pide macOS 11 |
-| 3.4.21 – 3.5.2 | 36.1.0 | ❌ (macOS 11, [otros sistemas](../../mac-antiguo/github)) |
+| 3.4.21 – 3.5.2 | 36.1.0 | ❌ (macOS 11, [otros sistemas](../../mac-antiguo/github/)) |
 | 4.0.0 | 44.11.2 | ❌ pide macOS 13 |
 
 ## Paso a paso
@@ -102,7 +102,7 @@ open -a "GitHub Desktop"
 
 El zip pesa 175 MB. En la app, pulsa **Sign in to GitHub.com**: se abre el navegador, pulsa **Authorize** y vuelve a la app.
 
-**Icono actual.** La 3.4.16 trae el icono antiguo. Para ponerle el de la versión 4.x (el archivo `.icns` oficial del repositorio de GitHub Desktop) ejecuta [`icono-github-desktop.sh`](icono-github-desktop.sh). Guarda el antiguo en `~/GitHubDesktop-electron.icns.bak` y vuelve a firmar la app ad-hoc (como en [Spotify](../spotify)); así deja de conservar la firma de GitHub. Si el Dock sigue mostrando el anterior, ciérrala y ábrela otra vez. La versión 4.0 también tiene un icono de capas para macOS 26 que Catalina no puede dibujar.
+**Icono actual.** La 3.4.16 trae el icono antiguo. Para ponerle el de la versión 4.x (el archivo `.icns` oficial del repositorio de GitHub Desktop) ejecuta [`icono-github-desktop.sh`](icono-github-desktop.sh). Guarda el antiguo en `~/GitHubDesktop-electron.icns.bak` y vuelve a firmar la app ad-hoc (como en [Spotify](../spotify/)); así deja de conservar la firma de GitHub. Si el Dock sigue mostrando el anterior, ciérrala y ábrela otra vez. La versión 4.0 también tiene un icono de capas para macOS 26 que Catalina no puede dibujar.
 
 **Actualizaciones:** no hay que bloquearlas. La propia app las desactiva en Catalina; en su log (`~/Library/Application Support/GitHub Desktop/logs/`) aparece:
 

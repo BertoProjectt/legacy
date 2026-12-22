@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](README.en.md)
 
-> **Estado: ✅ funciona, sin aceleración GPU.** El Brave actual pide **macOS 13 Ventura**. Estos scripts descargan el Brave oficial y lo adaptan **en tu Mac** con el mismo método que [Chrome actual](../chrome-actual): dylibs puente, dos reglas del sandbox corregidas para 10.15 y un lanzador. Te queda **«Brave Actual»** al lado de tu Brave de siempre, con perfil y clave de llavero propios y sin actualizador.
+> **Estado: ✅ funciona, sin aceleración GPU.** El Brave actual pide **macOS 13 Ventura**. Estos scripts descargan el Brave oficial y lo adaptan **en tu Mac** con el mismo método que [Chrome actual](../chrome-actual/): dylibs puente, dos reglas del sandbox corregidas para 10.15 y un lanzador. Te queda **«Brave Actual»** al lado de tu Brave de siempre, con perfil y clave de llavero propios y sin actualizador.
 >
 > ✅ **Validada por el usuario en su Mac** (MacBook Pro de 2013 con macOS 10.15.7): la ha usado a mano y funciona.
 

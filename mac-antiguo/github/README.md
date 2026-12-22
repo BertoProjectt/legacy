@@ -6,7 +6,7 @@
 
 | Ficha | |
 |---|---|
-| Estado | 📚 Referencia · ✅ Catalina probado ([guía con scripts](../../macos-catalina/github)) |
+| Estado | 📚 Referencia · ✅ Catalina probado ([guía con scripts](../../macos-catalina/github/)) |
 | Origen | Versiones oficiales de GitHub Desktop (firmadas y notarizadas por GitHub) y binarios oficiales de `gh` |
 | Cómo lo sabemos | La versión de Electron de cada GitHub Desktop (`package.json` de cada etiqueta `release-x.y.z` en [desktop/desktop](https://github.com/desktop/desktop)) y el `minos` de cada binario de `gh` |
 | Seguridad | Un GitHub Desktop antiguo no recibe arreglos. Iniciar sesión y subir cambios siguen funcionando porque usan la API normal de GitHub |
@@ -18,7 +18,7 @@
 |---|---|---|---|---|
 | OS X 10.11 El Capitan / macOS 10.12 Sierra | **3.1.7** | 19 | ❔ Sin probar | Desktop 3.1.8 pasó a Electron 22, y [desde Electron 20 pide 10.13](../electron/) |
 | macOS 10.13 High Sierra / 10.14 Mojave | **3.3.13** | 26 | ❔ Sin probar | Según el código fuente: Electron 28 (Desktop 3.3.14) ya no funciona ahí |
-| **macOS 10.15 Catalina** | **3.4.16** | 32 | **2.82.x** (la última, 2.107, con puente) | ✅ Probado: [guía y scripts](../../macos-catalina/github) |
+| **macOS 10.15 Catalina** | **3.4.16** | 32 | **2.82.x** (la última, 2.107, con puente) | ✅ Probado: [guía y scripts](../../macos-catalina/github/) |
 | macOS 11 Big Sur | **3.5.2** | 36 | **2.82.x** (`minos 11.0`) | Según el código fuente: Electron 38 (Desktop 3.5.3) dejó macOS 11 |
 | macOS 12 Monterey | **3.6.7** | 42 | **2.100.0** (`minos 12.0`) | Según el código fuente: desde la 3.6.7 la app deja de actualizarse por debajo de macOS 13 |
 | macOS 13 o posterior | La actual (4.x) | 44 | La actual | GitHub Desktop 4.0.0 pide macOS 13 |
@@ -35,7 +35,7 @@
 
 ## Cómo instalar la versión correcta
 
-1. **En Catalina**: usa la [guía de Catalina](../../macos-catalina/github). Descarga GitHub Desktop 3.4.16, comprueba la firma de GitHub e instala el último `gh` con un pequeño puente.
+1. **En Catalina**: usa la [guía de Catalina](../../macos-catalina/github/). Descarga GitHub Desktop 3.4.16, comprueba la firma de GitHub e instala el último `gh` con un pequeño puente.
 2. **En otro macOS**: los mismos pasos, otra versión. Los enlaces oficiales siguen el patrón `desktop.githubusercontent.com/releases/<versión>-<8 primeros caracteres del commit de la etiqueta>/GitHubDesktop-x64.zip`:
 
    | Versión | Enlace oficial (Intel) |
@@ -59,8 +59,8 @@
    ```
 
    Si `curl` da `404`, esa versión no está en el servidor: coge la anterior de la misma fila de Electron (por ejemplo 3.3.12 en vez de 3.3.13) y busca su commit con `git ls-remote --tags https://github.com/desktop/desktop.git release-3.3.12`.
-3. **`gh` (GitHub CLI)**: descarga `gh_<versión>_macOS_amd64.zip` de [las versiones de cli/cli](https://github.com/cli/cli/releases) en la versión de la tabla. En Catalina puedes tener la última con el [script del puente](../../macos-catalina/github).
-4. **Con Claude Code**: pega el [prompt para adaptar las guías](../adaptar) y pídele que adapte la guía de GitHub a tu sistema.
+3. **`gh` (GitHub CLI)**: descarga `gh_<versión>_macOS_amd64.zip` de [las versiones de cli/cli](https://github.com/cli/cli/releases) en la versión de la tabla. En Catalina puedes tener la última con el [script del puente](../../macos-catalina/github/).
+4. **Con Claude Code**: pega el [prompt para adaptar las guías](../adaptar/) y pídele que adapte la guía de GitHub a tu sistema.
 
 **Actualizaciones:** el propio GitHub Desktop deja de actualizarse cuando la siguiente versión no admite tu macOS (en Catalina su registro dice *"Next available update only supports macOS 11.0 and later"*), así que no se rompe solo.
 

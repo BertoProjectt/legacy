@@ -12,7 +12,7 @@
 | Seguridad | Bajo: todo funciona sin conexión. |
 | Motor | `vosk` (pip) dentro de un entorno virtual con Python 3.14 de MacPorts |
 | Modelos | `vosk-model-small-es-0.42` (58 MB), `vosk-model-small-en-us-0.15` (68 MB), `vosk-model-en-us-0.22-lgraph` (204 MB, el bueno) |
-| Audio | ffmpeg de MacPorts ([`../ffmpeg`](../ffmpeg)) |
+| Audio | ffmpeg de MacPorts ([`../ffmpeg`](../ffmpeg/)) |
 | Script | [`make_srt.py`](make_srt.py) |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
 
@@ -26,7 +26,7 @@
 | `mlx-whisper` | `ResolutionImpossible`: MLX es solo para Apple Silicon (este Mac es `x86_64`) |
 | `brew install whisper-cpp` | Homebrew no está instalado |
 
-> Alternativa no probada: crear el entorno con el Python 3.12 de `uv` ([`../uv-python-graphify`](../uv-python-graphify)), que sí tiene ruedas para más paquetes.
+> Alternativa no probada: crear el entorno con el Python 3.12 de `uv` ([`../uv-python-graphify`](../uv-python-graphify/)), que sí tiene ruedas para más paquetes.
 
 ## Paso a paso
 

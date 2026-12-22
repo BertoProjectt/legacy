@@ -1,15 +1,15 @@
 # Claude Desktop actual (19.39) en macOS 10.15 Catalina, con su Electron original
 
-🇬🇧 [English version](README.en.md) · ¿Buscas la reconstrucción completa sobre Electron 32? Ver [Claude Desktop en Catalina](../claude-desktop)
+🇬🇧 [English version](README.en.md) · ¿Buscas la reconstrucción completa sobre Electron 32? Ver [Claude Desktop en Catalina](../claude-desktop/)
 
-> **Estado: ✅ arranca y carga claude.ai, sin uso del ordenador.** Claude Desktop pide **macOS 13 Ventura**. Esta carpeta es otro camino distinto de [la guía de siempre](../claude-desktop): en vez de pasar el código de la app a Electron 32, deja la app **tal cual, con su Electron 45 (Chromium 156)**, y la adapta con dylibs puente, igual que [Chrome actual](../chrome-actual). Te queda **«Claude Actual»** al lado de tu Claude de siempre, con su propia carpeta de datos.
+> **Estado: ✅ arranca y carga claude.ai, sin uso del ordenador.** Claude Desktop pide **macOS 13 Ventura**. Esta carpeta es otro camino distinto de [la guía de siempre](../claude-desktop/): en vez de pasar el código de la app a Electron 32, deja la app **tal cual, con su Electron 45 (Chromium 156)**, y la adapta con dylibs puente, igual que [Chrome actual](../chrome-actual/). Te queda **«Claude Actual»** al lado de tu Claude de siempre, con su propia carpeta de datos.
 >
 > ✅ **Validada por el usuario en su Mac** (MacBook Pro de 2013 con macOS 10.15.7): la ha usado a mano y funciona.
 
 | Ficha | |
 |---|---|
 | Estado | ✅ Claude 19.39161.4 arranca desde Aplicaciones, abre su ventana y carga claude.ai · ❌ sin uso del ordenador ni extras nativos en Swift · ❔ sesión iniciada sin probar |
-| Diferencia con [claude-desktop](../claude-desktop) | Aquel lleva la app a Electron 32, ya sin parches de seguridad, y conserva el uso del ordenador. Este conserva el Electron 45 original, que sí recibe parches, pero pierde lo que está hecho en Swift |
+| Diferencia con [claude-desktop](../claude-desktop/) | Aquel lleva la app a Electron 32, ya sin parches de seguridad, y conserva el uso del ordenador. Este conserva el Electron 45 original, que sí recibe parches, pero pierde lo que está hecho en Swift |
 | Dificultad | Media: dos scripts. Compila dylibs puente y firma en local (necesita Command Line Tools) |
 | Origen | Zip oficial de `downloads.claude.ai`, con la firma de Anthropic (`Q6L2SF6YDW`) comprobada antes de tocarlo. No se redistribuye ningún binario |
 | Seguridad | Pierde la firma de Anthropic. Sin actualizaciones automáticas (se quita el actualizador). No toca SIP, Gatekeeper ni el sistema |
@@ -73,7 +73,7 @@ mv "$HOME/Library/Application Support/Claude Actual" ~/.Trash/   # opcional: sus
 
 ## Preguntas frecuentes
 
-**¿Cuál uso, esta o [claude-desktop](../claude-desktop)?**
+**¿Cuál uso, esta o [claude-desktop](../claude-desktop/)?**
 Si usas el uso del ordenador, la de siempre. Si prefieres el Electron original, con parches de seguridad al día, esta. Puedes tener las dos.
 
 **¿Toca mi Claude de siempre?**

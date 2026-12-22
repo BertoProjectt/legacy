@@ -1,10 +1,10 @@
 # VS Code + extensión Claude Code en macOS 10.15 Catalina
 
-🇬🇧 [English version](README.en.md) · ¿Otra versión de macOS? Ver [la última VS Code para cada macOS](../../mac-antiguo/vscode)
+🇬🇧 [English version](README.en.md) · ¿Otra versión de macOS? Ver [la última VS Code para cada macOS](../../mac-antiguo/vscode/)
 
-> **Estado: ✅ funciona.** VS Code 1.94.2 o 1.97.2 (Intel) con la extensión Claude Code 1.0.31, usando la CLI parcheada de [`../claude-code`](../claude-code).
+> **Estado: ✅ funciona.** VS Code 1.94.2 o 1.97.2 (Intel) con la extensión Claude Code 1.0.31, usando la CLI parcheada de [`../claude-code`](../claude-code/).
 
-> **¿Quieres el VS Code más reciente?** El 1.151, con la extensión Claude Code 2.x, también funciona con dylibs puente: [VS Code actual en Catalina](../vscode-actual).
+> **¿Quieres el VS Code más reciente?** El 1.151, con la extensión Claude Code 2.x, también funciona con dylibs puente: [VS Code actual en Catalina](../vscode-actual/).
 
 | Ficha | |
 |---|---|
@@ -24,8 +24,8 @@
 | **VS Code 1.97.2 Intel** + extensión 1.0.31 (recomendada) | ✅ Panel de Claude | Mac Intel; es la que quedó en el Mac de pruebas |
 | **VS Code 1.94.2 universal** + extensión 1.0.31 | ✅ Panel de Claude | Si prefieres la universal |
 | **VS Code actual** | ❌ No abre (pide macOS 12) | Nunca en Catalina |
-| **[Claude Code](../claude-code) en la terminal** | ✅ La versión actual, con Opus 5.5 (Opus 5.6 y Sonnet 5.6, sin probar) | Si no necesitas el panel del editor |
-| **Pestaña Code de [Claude Desktop](../claude-desktop)** | ✅ Claude Code nativo | Si ya tienes el port de la app |
+| **[Claude Code](../claude-code/) en la terminal** | ✅ La versión actual, con Opus 5.5 (Opus 5.6 y Sonnet 5.6, sin probar) | Si no necesitas el panel del editor |
+| **Pestaña Code de [Claude Desktop](../claude-desktop/)** | ✅ Claude Code nativo | Si ya tienes el port de la app |
 
 ## El problema
 
@@ -170,7 +170,7 @@ ln -sf "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/code" ~/
 - `Cmd + Shift + P` → `Claude Code: Run Claude` / `Claude Code: Focus`, o
 - el icono de Claude (⁕) en la barra lateral.
 
-La primera vez en una carpeta pregunta "Is this a project you created or one you trust?": pulsa Enter (opción 1). Para el modelo: `/model claude-opus-5-5` (ver [`../claude-code`](../claude-code)).
+La primera vez en una carpeta pregunta "Is this a project you created or one you trust?": pulsa Enter (opción 1). Para el modelo: `/model claude-opus-5-5` (ver [`../claude-code`](../claude-code/)).
 
 ## Problemas que nos encontramos
 
@@ -201,4 +201,4 @@ Pon **Update: Mode** en `none` e instala la extensión desde su archivo `.vsix`,
 Instala VS Code 1.97.2 (Intel) o 1.94.2 (universal) como explica el paso a paso, y bloquea las actualizaciones. No hace falta actualizar macOS.
 
 **¿Qué versión de VS Code funciona en Big Sur, Mojave o High Sierra?**
-Según las notas oficiales: la 1.85 en High Sierra y Mojave, y hasta la 1.106 en Big Sur. Sin probar en esos sistemas; el detalle está en [la última VS Code para cada macOS](../../mac-antiguo/vscode).
+Según las notas oficiales: la 1.85 en High Sierra y Mojave, y hasta la 1.106 en Big Sur. Sin probar en esos sistemas; el detalle está en [la última VS Code para cada macOS](../../mac-antiguo/vscode/).

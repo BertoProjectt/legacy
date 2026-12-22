@@ -1,6 +1,6 @@
 # VS Code actual (1.151) en macOS 10.15 Catalina
 
-🇬🇧 [English version](README.en.md) · ¿Prefieres una versión antigua sin parches? Ver [VS Code 1.94/1.97](../vscode)
+🇬🇧 [English version](README.en.md) · ¿Prefieres una versión antigua sin parches? Ver [VS Code 1.94/1.97](../vscode/)
 
 > **Estado: ✅ funciona.** El VS Code actual pide **macOS 12 Monterey** (su Electron 43 está compilado para macOS 12). Estos scripts descargan el VS Code oficial de Microsoft y lo adaptan **en tu Mac** a Catalina: le bajan la versión mínima, le añaden las funciones del sistema que le faltan (dylibs puente) y lo firman en local. Te queda **«Visual Studio Code»** en Aplicaciones, ya sin el viejo 1.97, con la **extensión Claude Code 2.x** y su binario nativo funcionando.
 >
@@ -47,7 +47,7 @@ Abre **Visual Studio Code** desde Aplicaciones. Desde la terminal también tiene
    - `stub.h`: las clases que no existen en 10.15 se crean vacías, para que el `isa` del binario no falle al cargarse.
 3. **Reenlaza** cada Mach-O de la app con `install_name_tool` para que use esas dylibs (`@loader_path/...`), y **baja el `minos`** de `LC_BUILD_VERSION` a 10.15 (`tools/setminos.py`; el `vtool` de las CLT 12 se cuelga con estos binarios).
 4. **Cambia la identidad** (`tools/product.py`): nombre «Code Actual», carpeta de datos `~/.vscode-actual`, id `com.microsoft.VSCodeActual`, protocolo `vscode-actual://` y sin `updateUrl`. Así convive con tu VS Code normal y no se actualiza solo.
-5. **Firma** cada Mach-O y luego la app, con la identidad local «Claude Port Local Signing» si la tienes (ver [Claude Desktop](../claude-desktop)) o *ad hoc*.
+5. **Firma** cada Mach-O y luego la app, con la identidad local «Claude Port Local Signing» si la tienes (ver [Claude Desktop](../claude-desktop/)) o *ad hoc*.
 
 `install.sh` copia la app a `/Applications` (si ya había otra, la manda a la Papelera) y escribe en `~/Library/Application Support/Code Actual/User/settings.json`:
 
@@ -91,7 +91,7 @@ Tu `Visual Studio Code.app` normal no se ha tocado.
 
 ## ¿Otro macOS?
 
-En macOS 11 Big Sur hacen falta menos dylibs. Sigue [la guía para adaptar](../../mac-antiguo/adaptar) y compara qué símbolos faltan con `nm -u` frente a los `.tbd` de tu SDK. En macOS 12 o posterior, el VS Code oficial 1.151 se instala tal cual, aunque Microsoft ya solo da soporte desde macOS 15.
+En macOS 11 Big Sur hacen falta menos dylibs. Sigue [la guía para adaptar](../../mac-antiguo/adaptar/) y compara qué símbolos faltan con `nm -u` frente a los `.tbd` de tu SDK. En macOS 12 o posterior, el VS Code oficial 1.151 se instala tal cual, aunque Microsoft ya solo da soporte desde macOS 15.
 
 ## Preguntas frecuentes
 

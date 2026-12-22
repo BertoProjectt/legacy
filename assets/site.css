@@ -403,6 +403,11 @@ code, pre, kbd { font-family: var(--mono); }
 .doc .copywrap { position: relative; }
 .doc .copywrap pre { padding-top: 40px; }
 .doc .copywrap .copy { position: absolute; top: 9px; right: 9px; padding: 5px 12px; font-size: 13px; }
+/* Ayuda al pulsar un enlace a un script .sh (assets/copiar.js) */
+.doc .script-ayuda { margin: 12px 0 20px; padding: 14px 16px 6px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.doc .script-ayuda p { margin: 0 0 10px; }
+.doc .script-ayuda pre { margin: 0 0 10px; }
+.doc .script-ayuda__ver { font-size: 15px; }
 main:not(.doc) > .idioma-aviso { width: min(1132px, calc(100% - 48px)); margin: 16px auto 0; }
 
 /* Navegadores muy antiguos (Safari 13-14 en High Sierra, Mojave y Catalina, Chrome <88): sin aspect-ratio ni gap en flex */

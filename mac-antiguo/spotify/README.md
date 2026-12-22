@@ -6,7 +6,7 @@
 
 | Ficha | |
 |---|---|
-| Estado | 📚 Referencia · ✅ Catalina probado ([guía con script](../../macos-catalina/spotify)) |
+| Estado | 📚 Referencia · ✅ Catalina probado ([guía con script](../../macos-catalina/spotify/)) |
 | Origen | Versiones oficiales antiguas de Spotify (firmadas por Spotify), copiadas de su CDN por el Internet Archive |
 | Seguridad | Una versión antigua no recibe parches, y Spotify puede bloquear el inicio de sesión de versiones muy viejas |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · Spotify 1.2.37.701 · diciembre de 2026 |
@@ -17,16 +17,16 @@
 |---|---|---|
 | OS X 10.11 El Capitan / macOS 10.12 Sierra | **1.1.89.862** | Según SpotX-Bash |
 | macOS 10.13 High Sierra / 10.14 Mojave | **1.2.20.1218** | Según SpotX-Bash |
-| **macOS 10.15 Catalina** | **1.2.37.701** | ✅ Probado: [guía y script](../../macos-catalina/spotify) |
+| **macOS 10.15 Catalina** | **1.2.37.701** | ✅ Probado: [guía y script](../../macos-catalina/spotify/) |
 | macOS 11 Big Sur | **1.2.66.447** | Según SpotX-Bash. La 1.2.38.720 ya pide 11.0 (comprobado) |
 | macOS 12 Monterey | **1.2.98.301** | Según SpotX-Bash |
 | macOS 13 o posterior | La actual (1.3.x) | La 1.3.11 pide macOS 13.0 (comprobado) |
 
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
 
-**También para tu macOS:** [OBS Studio](../obs) · [Steam](../steam) · [Slack](../slack) · [Blender](../blender) · [Audacity](../audacity) · [VLC y HandBrake](../vlc) · [Dropbox y Google Drive](../dropbox-google-drive).
+**También para tu macOS:** [OBS Studio](../obs/) · [Steam](../steam/) · [Slack](../slack/) · [Blender](../blender/) · [Audacity](../audacity/) · [VLC y HandBrake](../vlc/) · [Dropbox y Google Drive](../dropbox-google-drive/).
 
-> **¿Tienes Catalina? No solo Spotify:** también funcionan las versiones **actuales** de [Chrome (159)](../../macos-catalina/chrome-actual), [Discord](../../macos-catalina/discord-actual), [la app de ChatGPT](../../macos-catalina/chatgpt-actual), [Claude Desktop](../../macos-catalina/claude-desktop), [WhatsApp](../../macos-catalina/whatsapp) y [VS Code](../../macos-catalina/vscode-actual), adaptadas en tu Mac sin actualizar macOS. [Ver todas](../../macos-catalina/).
+> **¿Tienes Catalina? No solo Spotify:** también funcionan las versiones **actuales** de [Chrome (159)](../../macos-catalina/chrome-actual/), [Discord](../../macos-catalina/discord-actual/), [la app de ChatGPT](../../macos-catalina/chatgpt-actual/), [Claude Desktop](../../macos-catalina/claude-desktop/), [WhatsApp](../../macos-catalina/whatsapp/) y [VS Code](../../macos-catalina/vscode-actual/), adaptadas en tu Mac sin actualizar macOS. [Ver todas](../../macos-catalina/).
 
 ## Instalarla con un comando (High Sierra, Mojave, Catalina y Big Sur)
 
@@ -39,7 +39,7 @@ bash instalar-spotify.sh
 
 [`instalar-spotify.sh`](instalar-spotify.sh) mira qué macOS tienes, descarga el archivo original de Spotify del Internet Archive, comprueba la firma de Spotify, lo instala y bloquea las actualizaciones. Si ya tenías Spotify, lo deja en la Papelera.
 
-> ❔ **Script sin probar todavía en un Mac.** Repite los pasos del [instalador de Catalina](../../macos-catalina/spotify), que sí está probado; en Catalina usa ese. Si lo ejecutas en High Sierra, Mojave o Big Sur, [cuéntanos si ha funcionado](https://github.com/BertoProjectt/legacy/issues/new?template=pregunta.yml).
+> ❔ **Script sin probar todavía en un Mac.** Repite los pasos del [instalador de Catalina](../../macos-catalina/spotify/), que sí está probado; en Catalina usa ese. Si lo ejecutas en High Sierra, Mojave o Big Sur, [cuéntanos si ha funcionado](https://github.com/BertoProjectt/legacy/issues/new?template=pregunta.yml).
 
 Si la descarga falla en Terminal, baja el `.tbz` de la tabla de abajo con Firefox y ejecuta `bash instalar-spotify.sh ~/Downloads/archivo.tbz`. En El Capitan, Sierra y Monterey no conocemos una copia guardada, así que ahí el script solo sirve si ya tienes el archivo.
 
@@ -51,7 +51,7 @@ Si la descarga falla en Terminal, baja el `.tbz` de la tabla de abajo con Firefo
 
 ## Instalarla a mano
 
-1. **En Catalina**: usa la [guía de Catalina](../../macos-catalina/spotify). Su script descarga la 1.2.37.701 original del Internet Archive, comprueba la firma de Spotify, la instala con el icono nuevo y bloquea las actualizaciones.
+1. **En Catalina**: usa la [guía de Catalina](../../macos-catalina/spotify/). Su script descarga la 1.2.37.701 original del Internet Archive, comprueba la firma de Spotify, la instala con el icono nuevo y bloquea las actualizaciones.
 2. **En otro macOS**: el método es el mismo, cambiando la versión. Estos son los nombres oficiales de los archivos de Spotify para Mac Intel (de la lista de [TBZify](https://github.com/jetfir3/TBZify)):
 
    | macOS | Archivo (`upgrade.scdn.co/upgrade/client/osx-x86_64/…`) | Copia en el Internet Archive (comprobado el 16-12-2026) |
@@ -66,14 +66,14 @@ Si la descarga falla en Terminal, baja el `.tbz` de la tabla de abajo con Firefo
    curl -s 'https://archive.org/wayback/available?url=upgrade.scdn.co/upgrade/client/osx-x86_64/spotify-autoupdate-1.2.20.1218.g02aff7a4-247.tbz'
    ```
    Si hay copia, descárgala con `id_` detrás de la fecha (así llega el archivo original) y sigue los pasos de la guía de Catalina. Antes de abrirla, comprueba siempre la firma: `codesign -dvv Spotify.app` debe mostrar el equipo de Spotify `2FNC3A47ZF`.
-3. **Con Claude Code**: pega el [prompt para adaptar las guías](../adaptar) y pídele que adapte la guía de Spotify a tu sistema.
+3. **Con Claude Code**: pega el [prompt para adaptar las guías](../adaptar/) y pídele que adapte la guía de Spotify a tu sistema.
 
 Si no usas el script, **bloquea las actualizaciones** al terminar (paso 5 de la guía de Catalina). Si no, Spotify se actualiza solo a una versión que ya no abre.
 
 ## Preguntas frecuentes
 
 **¿Por qué Spotify dice «Tu sistema operativo está desactualizado»?**
-Spotify muestra ese aviso al abrir versiones antiguas. En Catalina, el script [`quitar-aviso-sistema-spotify.sh`](../../macos-catalina/spotify/quitar-aviso-sistema-spotify.sh) lo quita sin tocar nada más ([cómo funciona](../../macos-catalina/spotify#quitar-el-aviso-tu-sistema-operativo-está-desactualizado)). En otras versiones de Spotify el código puede ser distinto y el script no cambia nada.
+Spotify muestra ese aviso al abrir versiones antiguas. En Catalina, el script [`quitar-aviso-sistema-spotify.sh`](../../macos-catalina/spotify/quitar-aviso-sistema-spotify.sh) lo quita sin tocar nada más ([cómo funciona](../../macos-catalina/spotify/#quitar-el-aviso-tu-sistema-operativo-está-desactualizado)). En otras versiones de Spotify el código puede ser distinto y el script no cambia nada.
 
 **¿Cuál es la última versión de Spotify para mi Mac?**
 Depende de tu macOS: 1.1.89.862 en El Capitan y Sierra, 1.2.20.1218 en High Sierra y Mojave, 1.2.37.701 en Catalina, 1.2.66.447 en Big Sur y 1.2.98.301 en Monterey. Desde macOS 13 vale la versión actual.
@@ -85,7 +85,7 @@ Porque el instalador de su web siempre trae la última versión, que pide macOS 
 Con el script instalar-spotify.sh de esta página, en un Mac Intel: elige la versión de tu macOS, comprueba la firma de Spotify y bloquea las actualizaciones. Aún no lo hemos probado en esos sistemas; los mismos pasos sí funcionan en Catalina.
 
 **¿Hay un Spotify-10.15.dmg oficial?**
-No hemos encontrado ninguno. Para Catalina, la [guía con script](../../macos-catalina/spotify) instala la 1.2.37.701 original de Spotify y comprueba su firma.
+No hemos encontrado ninguno. Para Catalina, la [guía con script](../../macos-catalina/spotify/) instala la 1.2.37.701 original de Spotify y comprueba su firma.
 
 **¿Qué Spotify funciona en macOS Big Sur?**
 Spotify 1.2.66.447. La 1.2.38.720 es la primera que pide macOS 11, y desde la 1.3 pide macOS 13, así que en Big Sur quédate con la 1.2.66.447 y bloquea las actualizaciones.
@@ -115,6 +115,6 @@ No la hemos encontrado: el Internet Archive no tiene copia de la 1.1.89.862 ni d
 - [TBZify](https://github.com/jetfir3/TBZify): URLs oficiales de cada versión
 - Comprobado aquí: `LSMinimumSystemVersion` de la 1.2.37.701 (10.15.0), la 1.2.38.720 (11.0.0) y la 1.3.11.2657 (13.0)
 
-Todo lo demás que funciona en tu sistema: [Sierra y El Capitan](../sierra) · [High Sierra](../high-sierra) · [Mojave](../mojave) · [Big Sur](../big-sur) · [Monterey](../monterey).
+Todo lo demás que funciona en tu sistema: [Sierra y El Capitan](../sierra/) · [High Sierra](../high-sierra/) · [Mojave](../mojave/) · [Big Sur](../big-sur/) · [Monterey](../monterey/).
 
 [← Apps modernas en un Mac antiguo](../)

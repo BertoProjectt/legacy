@@ -1,8 +1,8 @@
 # Discord actual (0.0.421) en macOS 10.15 Catalina
 
-🇬🇧 [English version](README.en.md) · ¿Prefieres el último Discord oficial para Catalina sin parches? Es el 0.0.336: ver [Discord en Mac antiguo](../../mac-antiguo/discord)
+🇬🇧 [English version](README.en.md) · ¿Prefieres el último Discord oficial para Catalina sin parches? Es el 0.0.336: ver [Discord en Mac antiguo](../../mac-antiguo/discord/)
 
-> **Estado: ✅ funciona (probado hasta la pantalla de inicio de sesión).** Desde la 0.0.420, Discord pide **macOS 13 Ventura**. Estos scripts descargan el Discord oficial y lo adaptan **en tu Mac** con las mismas dylibs puente que [Chrome actual](../chrome-actual), y añaden un lanzador que adapta los módulos nativos que Discord se descarga después (voz, notificaciones…). Te queda **«Discord»** en Aplicaciones.
+> **Estado: ✅ funciona (probado hasta la pantalla de inicio de sesión).** Desde la 0.0.420, Discord pide **macOS 13 Ventura**. Estos scripts descargan el Discord oficial y lo adaptan **en tu Mac** con las mismas dylibs puente que [Chrome actual](../chrome-actual/), y añaden un lanzador que adapta los módulos nativos que Discord se descarga después (voz, notificaciones…). Te queda **«Discord»** en Aplicaciones.
 
 | Ficha | |
 |---|---|
@@ -35,7 +35,7 @@ Abre **Discord** desde Aplicaciones e inicia sesión con tu correo o con el cód
 ## Qué hace `build.sh`
 
 1. **Descarga** el paquete completo de la versión actual (pregunta a `discord.com/api/updates/stable?platform=osx`). Comprueba la firma de Discord, Inc. y copia solo la parte Intel.
-2. **Dylibs puente** (`compat/`): 20 librerías, las mismas que en [Chrome actual](../chrome-actual) y además `sm.m`, que añade `SMAppService` (macOS 13, elementos de inicio). `uti.m` exporta también `UTTypeContact` y carga Intents.framework, porque `discord_intents` busca esos símbolos de forma dinámica.
+2. **Dylibs puente** (`compat/`): 20 librerías, las mismas que en [Chrome actual](../chrome-actual/) y además `sm.m`, que añade `SMAppService` (macOS 13, elementos de inicio). `uti.m` exporta también `UTTypeContact` y carga Intents.framework, porque `discord_intents` busca esos símbolos de forma dinámica.
 3. **Reenlaza** cada Mach-O con `install_name_tool`, baja el `minos` a 10.15 y cambia el id a `com.hnc.Discord.actual`.
 4. **Lanzador** (`compat/launcher.sh`): en cada arranque ejecuta `fixdata.sh` y abre Discord. `fixdata.sh` recorre los módulos que Discord ha descargado:
    - Deja cada uno solo en x86_64.
@@ -79,7 +79,7 @@ mv "$HOME/Library/Application Support/discord" ~/.Trash/
 
 ## ¿Otro macOS?
 
-En macOS 11 y 12, el último Discord oficial es el 0.0.402 y el 0.0.419 (ver [Discord en Mac antiguo](../../mac-antiguo/discord)). Para tener el actual hace falta el mismo método con menos dylibs: sigue [la guía para adaptar](../../mac-antiguo/adaptar).
+En macOS 11 y 12, el último Discord oficial es el 0.0.402 y el 0.0.419 (ver [Discord en Mac antiguo](../../mac-antiguo/discord/)). Para tener el actual hace falta el mismo método con menos dylibs: sigue [la guía para adaptar](../../mac-antiguo/adaptar/).
 
 ## Preguntas frecuentes
 

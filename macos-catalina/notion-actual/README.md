@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](README.en.md)
 
-> **Estado: ✅ funciona (probado hasta el inicio de sesión).** La app de escritorio de Notion pide **macOS 13 Ventura**. Estos scripts descargan el Notion oficial y lo adaptan **en tu Mac** con dylibs puente, el mismo kit que [Signal actual](../signal-actual), y un ajuste que evita que la ventana se quede en blanco. Te queda **«Notion»** en Aplicaciones.
+> **Estado: ✅ funciona (probado hasta el inicio de sesión).** La app de escritorio de Notion pide **macOS 13 Ventura**. Estos scripts descargan el Notion oficial y lo adaptan **en tu Mac** con dylibs puente, el mismo kit que [Signal actual](../signal-actual/), y un ajuste que evita que la ventana se quede en blanco. Te queda **«Notion»** en Aplicaciones.
 >
 > ✅ **Validada por el usuario en su Mac** (MacBook Pro de 2013 con macOS 10.15.7): la ha usado a mano y funciona.
 
@@ -44,7 +44,7 @@ Abre **Notion** desde Aplicaciones y pulsa **Continuar en el navegador** para in
    - Quita las firmas; si `codesign` no puede, lo hace `tools/unsign.py`.
    - Compila 20 dylibs puente (`compat/`) y reenlaza con `install_name_tool`. Si después no queda sitio en la cabecera para la firma, `tools/relink.py` deshace el cambio y usa nombres cortos.
    - Baja el `minos` a 10.15, cambia el id a `notion.id.actual` y firma en local.
-3. **Argumentos fijos** (`PORT_FLAGS`): el puente de AppKit le añade `--disable-features=MacWebContentsOcclusion` al arrancar (`compat/args.c`), el mismo arreglo que en [Chrome actual](../chrome-actual). Antes era un lanzador, pero con él macOS no reconocía la app abierta y el enlace `notion://` con el que el navegador te devuelve a la app al iniciar sesión se perdía.
+3. **Argumentos fijos** (`PORT_FLAGS`): el puente de AppKit le añade `--disable-features=MacWebContentsOcclusion` al arrancar (`compat/args.c`), el mismo arreglo que en [Chrome actual](../chrome-actual/). Antes era un lanzador, pero con él macOS no reconocía la app abierta y el enlace `notion://` con el que el navegador te devuelve a la app al iniciar sesión se perdía.
 
 ## Qué funciona y qué no
 

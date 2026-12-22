@@ -22,8 +22,8 @@
 
 | Sistema | Qué instalar |
 |---|---|
-| macOS 11 Big Sur / 12 Monterey | Node.js 18 o superior y `npm install -g @anthropic-ai/claude-code@2.1.112` (sin probar, ver [Claude Code en un Mac antiguo](../claude-code)) |
-| macOS 10.15 Catalina | Lo mismo ✅ probado ([guía](../../macos-catalina/claude-code)) |
+| macOS 11 Big Sur / 12 Monterey | Node.js 18 o superior y `npm install -g @anthropic-ai/claude-code@2.1.112` (sin probar, ver [Claude Code en un Mac antiguo](../claude-code/)) |
+| macOS 10.15 Catalina | Lo mismo ✅ probado ([guía](../../macos-catalina/claude-code/)) |
 | macOS 10.13 / 10.14 | La 2.1.112 necesita Node.js 18, cuyos binarios oficiales piden 10.15. Hay que conseguir un Node 18 para tu sistema (por ejemplo, compilado con MacPorts). Sin probar |
 | Otro sistema (Linux, Windows antiguos) | La 2.1.112 de npm si Node.js 18 funciona en tu sistema |
 
@@ -87,7 +87,7 @@ comprueba su firma, bloquea las actualizaciones y documenta lo que hagas.
 
 ## Compartir lo que te funcione
 
-Si Claude Code lo ha conseguido en tu sistema, tendrás una carpeta con la guía en español e inglés. Súbela con un [pull request](https://github.com/BertoProjectt/legacy/pulls) o, si no sabes cómo, abre un [issue](https://github.com/BertoProjectt/legacy/issues) con tu `sw_vers`, el modelo de Mac y lo que pasó. Así la tabla de [qué funciona en cada macOS](..) deja de decir «sin probar».
+Si Claude Code lo ha conseguido en tu sistema, tendrás una carpeta con la guía en español e inglés. Súbela con un [pull request](https://github.com/BertoProjectt/legacy/pulls) o, si no sabes cómo, abre un [issue](https://github.com/BertoProjectt/legacy/issues) con tu `sw_vers`, el modelo de Mac y lo que pasó. Así la tabla de [qué funciona en cada macOS](../) deja de decir «sin probar».
 
 ## Preguntas frecuentes
 
@@ -103,4 +103,4 @@ El prompt le prohíbe actualizar el sistema, desactivar SIP o tocar archivos del
 **¿Sirve para Linux o Windows?**
 El método sí (mirar qué pide la app, buscar la última versión compatible, verificar la firma, bloquear actualizaciones). Las herramientas cambian, y AGENTS.md le indica a Claude Code cuáles usar.
 
-[← Todas las apps por versión de macOS](..)
+[← Todas las apps por versión de macOS](../)

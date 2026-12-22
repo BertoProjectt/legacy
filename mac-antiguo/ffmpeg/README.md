@@ -6,7 +6,7 @@
 
 | Ficha | |
 |---|---|
-| Estado | 📚 Referencia · ✅ Catalina probado ([guía](../../macos-catalina/ffmpeg)) |
+| Estado | 📚 Referencia · ✅ Catalina probado ([guía](../../macos-catalina/ffmpeg/)) |
 | Origen | Instalador oficial de MacPorts y su port de ffmpeg, compilado desde el código de ffmpeg |
 | Cómo lo sabemos | MacPorts 2.12.7 trae un `.pkg` por cada macOS, y los servidores de MacPorts compilaron ffmpeg 9.1 en 10.11, 10.12, 10.13, 10.14, 10.15, 11 y 12 en diciembre de 2026 |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · MacPorts 2.12.7 · ffmpeg 9.0.2 · diciembre de 2026 |
@@ -25,7 +25,7 @@
 
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
 
-**En resumen:** en cualquier Mac antiguo, instala MacPorts para tu macOS y ejecuta `sudo port install ffmpeg`. No pelees con Homebrew en estos sistemas ([por qué](../python-homebrew)).
+**En resumen:** en cualquier Mac antiguo, instala MacPorts para tu macOS y ejecuta `sudo port install ffmpeg`. No pelees con Homebrew en estos sistemas ([por qué](../python-homebrew/)).
 
 ## Instalar ffmpeg sin Homebrew
 
@@ -76,6 +76,6 @@ No hace falta Xcode entero: bastan las Command Line Tools de tu sistema (12.4 en
 - [Instaladores de MacPorts por macOS](https://www.macports.org/install.php) · [MacPorts 2.12.7 en GitHub](https://github.com/macports/macports-base/releases/tag/v2.12.7)
 - [Port de ffmpeg en MacPorts](https://ports.macports.org/port/ffmpeg/) (9.1; resultados de cada servidor de compilación, diciembre de 2026)
 - [Niveles de soporte de Homebrew](https://docs.brew.sh/Support-Tiers)
-- Probado aquí: MacPorts 2.12.7 y ffmpeg 9.0.2 en macOS 10.15.7 ([guía de Catalina](../../macos-catalina/ffmpeg))
+- Probado aquí: MacPorts 2.12.7 y ffmpeg 9.0.2 en macOS 10.15.7 ([guía de Catalina](../../macos-catalina/ffmpeg/))
 
 [← Apps modernas en un Mac antiguo](../)

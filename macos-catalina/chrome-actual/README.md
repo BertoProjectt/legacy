@@ -1,6 +1,6 @@
 # Google Chrome actual (159) en macOS 10.15 Catalina
 
-🇬🇧 [English version](README.en.md) · ¿Solo quieres el último Chrome oficial sin parches? Es el 128: ver [Chrome y Firefox en Mac antiguo](../../mac-antiguo/navegadores)
+🇬🇧 [English version](README.en.md) · ¿Solo quieres el último Chrome oficial sin parches? Es el 128: ver [Chrome y Firefox en Mac antiguo](../../mac-antiguo/navegadores/)
 
 > **Estado: ✅ funciona, sin aceleración GPU.** Google dejó de dar Chrome para Catalina en la versión 128, y el Chrome actual pide **macOS 13 Ventura**. Estos scripts descargan el Chrome oficial de Google y lo adaptan **en tu Mac**: bajan la versión mínima, añaden las funciones de macOS 11–14 que le faltan (dylibs puente), arreglan el sandbox para 10.15 y lo firman en local. Te queda **«Google Chrome Actual»** al lado de tu Chrome de siempre, con perfil propio y sin actualizador.
 
@@ -88,7 +88,7 @@ La clave «ChrAct Safe Storage» se puede borrar desde Acceso a Llaveros.
 
 ## ¿Otro macOS?
 
-En macOS 11 y 12 hacen falta menos dylibs y probablemente tampoco el cambio del sandbox. Sigue [la guía para adaptar](../../mac-antiguo/adaptar). En macOS 13 o posterior, el Chrome oficial se instala tal cual.
+En macOS 11 y 12 hacen falta menos dylibs y probablemente tampoco el cambio del sandbox. Sigue [la guía para adaptar](../../mac-antiguo/adaptar/). En macOS 13 o posterior, el Chrome oficial se instala tal cual.
 
 ## Preguntas frecuentes
 

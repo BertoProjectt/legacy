@@ -1,8 +1,8 @@
 # Claude Desktop (app oficial) en macOS 10.15 Catalina
 
-🇬🇧 [English version](README.en.md) · ¿Otra versión de macOS? Ver [Claude Desktop en Big Sur, Monterey, Mojave…](../../mac-antiguo/claude-desktop)
+🇬🇧 [English version](README.en.md) · ¿Otra versión de macOS? Ver [Claude Desktop en Big Sur, Monterey, Mojave…](../../mac-antiguo/claude-desktop/)
 
-> **¿Prefieres la versión 19 actual con su Electron original?** Ver [Claude Desktop actual](../claude-desktop-actual): arranca en 10.15 con dylibs puente, al lado de esta, sin uso del ordenador.
+> **¿Prefieres la versión 19 actual con su Electron original?** Ver [Claude Desktop actual](../claude-desktop-actual/): arranca en 10.15 con dylibs puente, al lado de esta, sin uso del ordenador.
 
 > **Estado: ✅ funciona.** La app oficial de Claude para Mac, con navegador interno, pestaña Code, notificaciones, uso del ordenador y menú de uso en la barra, reconstruida para arrancar en macOS 10.15 Catalina **sin actualizar el sistema**.
 
@@ -24,9 +24,9 @@
 |---|---|---|---|
 | **Este port** (recomendada si quieres la app) | La app de verdad: ventana propia, navegador interno, pestaña Code, uso del ordenador, notificaciones y menú de uso | `setup.sh`, unos minutos y ~3 GB. Electron 32 ya no recibe parches | Si quieres la app de escritorio |
 | **claude.ai en el Firefox actual** | Chat, Proyectos y archivos, con todos los modelos | Nada | Si solo quieres chatear; es lo más seguro |
-| **[Claude Code](../claude-code)** | Claude en la terminal y en VS Code, para programar | Un script | Si programas |
+| **[Claude Code](../claude-code/)** | Claude en la terminal y en VS Code, para programar | Un script | Si programas |
 
-No hace falta actualizar macOS. Comparativa completa en [Claude en un Mac antiguo](../../mac-antiguo/claude).
+No hace falta actualizar macOS. Comparativa completa en [Claude en un Mac antiguo](../../mac-antiguo/claude/).
 
 ## Qué hace el port
 
@@ -38,7 +38,7 @@ No hace falta actualizar macOS. Comparativa completa en [Claude en un Mac antigu
 | APIs de Electron 33–45 | `app.configureWebAuthn`, `session.registerPreloadScript`, `contextBridge.executeInMainWorld`, `net.WebSocket`, `clipboard.read()`/`ClipboardItem`, `View.setBorderRadius` | `shims/preload-shim.js`, `shims/main-shim.js` y parches en `inject.js` |
 | Addon `@ant/claude-swift` | Compilado para macOS 13 (AVFAudio, etc.) | Sustituido por `shims/claude-swift.js`: notificaciones con `Electron.Notification`, uso del ordenador con un helper propio (`compat/cuhelper.m`) + `claude-native` para ratón/teclado |
 | Uso del ordenador | La app lo bloquea por debajo de macOS 14 | Se parchea `isMacosBelowComputerUseFloor` a `false` |
-| Claude Code nativo (pestaña Code) | Binario para macOS 13: faltan símbolos de libc++, libSystem e ICU | Dylibs puente `compat/` + `install_name_tool` automático (ver [`../claude-code`](../claude-code#5-claude-code-nativo-actual-con-dylibs-puente)) |
+| Claude Code nativo (pestaña Code) | Binario para macOS 13: faltan símbolos de libc++, libSystem e ICU | Dylibs puente `compat/` + `install_name_tool` automático (ver [`../claude-code`](../claude-code/#5-claude-code-nativo-actual-con-dylibs-puente)) |
 | Firma | La firma ad-hoc cambia en cada build: pide el llavero, bloquea la red y pierde permisos | Identidad local estable **"Claude Port Local Signing"** |
 | Actualizaciones | El auto-updater instalaría la versión que no arranca | Desactivado (sin `SUFeedURL`); se actualiza con `update.sh` |
 | `node:sqlite` (Node 22) | La importación de cookies del navegador lo usa | Polyfill en `node-shim.js` sobre `/usr/bin/sqlite3` (modo `quote`, parámetros enlazados) |
@@ -89,7 +89,7 @@ cd legacy/macos-catalina/claude-desktop
 6. **Importar sesiones de Firefox/Chrome** al navegador interno: funciona. Con Chrome, macOS pedirá acceso a "Chrome Safe Storage" (pulsa Permitir). Si el aviso de importar no aparece, casi siempre es que esa sesión arrancó con la red rota por el llavero: reinicia Claude.
 7. **Icono de la barra de menús**: al pulsarlo muestra el límite de 5 horas y el semanal, con el porcentaje y cuánto falta para que se restablezcan.
 
-> **Consejo de red:** si alguna web abre en `chrome-error` en el navegador interno, comprueba si el Mac la resuelve (`curl -I https://example.com`). Ver [`../red-y-dns`](../red-y-dns).
+> **Consejo de red:** si alguna web abre en `chrome-error` en el navegador interno, comprueba si el Mac la resuelve (`curl -I https://example.com`). Ver [`../red-y-dns`](../red-y-dns/).
 
 ## Actualizar
 
@@ -133,31 +133,31 @@ security delete-identity -c "Claude Port Local Signing"   # opcional
 | Sin notificaciones | claude-swift no carga | Notificaciones con `Electron.Notification` |
 | Uso del ordenador "requiere macOS 14" | Suelo de versión en la app | Parche `isMacosBelowComputerUseFloor` → `false` |
 | Claude no aparece en Grabación de pantalla | En 10.15 solo aparece tras un intento de captura | Captura de prueba al arrancar (`desktopCapturer`) / añadir con «+» |
-| Uso del ordenador: Claude abre apps y escribe, pero **las capturas fallan** (`Command failed: …/cuhelper shot …`) ([bug #8](../../bugs#8-uso-del-ordenador-las-capturas-de-pantalla-fallan-siempre)) | `cuhelper` se colgaba al pedir primero el tamaño de la pantalla (`CGDisplayBounds`) | Pide antes la lista de ventanas, vigilante de 10 s y el shim le pasa el rectángulo (2026-12-16) |
-| Uso del ordenador: Claude ve la pantalla pero **los clics fallan** (`apps.restMayClickAt is not a function`, 18.57) ([bug #9](../../bugs#9-uso-del-ordenador-los-clics-fallan-con-restmayclickat-is-not-a-function)) | Función nueva del addon `claude-swift` (aviso de «Permanencia») | `claude-swift.js` la añade y devuelve `false` (2026-12-16) |
+| Uso del ordenador: Claude abre apps y escribe, pero **las capturas fallan** (`Command failed: …/cuhelper shot …`) ([bug #8](../../bugs/#8-uso-del-ordenador-las-capturas-de-pantalla-fallan-siempre)) | `cuhelper` se colgaba al pedir primero el tamaño de la pantalla (`CGDisplayBounds`) | Pide antes la lista de ventanas, vigilante de 10 s y el shim le pasa el rectángulo (2026-12-16) |
+| Uso del ordenador: Claude ve la pantalla pero **los clics fallan** (`apps.restMayClickAt is not a function`, 18.57) ([bug #9](../../bugs/#9-uso-del-ordenador-los-clics-fallan-con-restmayclickat-is-not-a-function)) | Función nueva del addon `claude-swift` (aviso de «Permanencia») | `claude-swift.js` la añade y devuelve `false` (2026-12-16) |
 | El panel del navegador se cierra o no se recoloca al cambiar a vista móvil o escritorio | `View.setBorderRadius` no existe en Electron 32 | Polyfill en `main-shim.js` |
 | `[ClipboardGuard] snapshot failed — Insufficient number of arguments` | `clipboard.read()` sin argumentos y `ClipboardItem` son de Electron 45 | Polyfill en `main-shim.js` |
-| `example.com` abre `chrome-error` | El DNS del operador no la resolvía | DNS 1.1.1.1 / 8.8.8.8 ([`../red-y-dns`](../red-y-dns)) |
+| `example.com` abre `chrome-error` | El DNS del operador no la resolvía | DNS 1.1.1.1 / 8.8.8.8 ([`../red-y-dns`](../red-y-dns/)) |
 | `security import`: "MAC verification failed" | OpenSSL 3 exporta PKCS#12 moderno | Exportar con `-legacy` / 3DES / SHA1 |
-| Navegador de los hilos: «Claude aún no está configurado del todo…» / «Claude no ha podido terminar de configurarse en tu ordenador»; Remote Control del móvil sin conexión ([bug #6](../../bugs#6-el-navegador-de-los-hilos-y-remote-control-dicen-que-claude-no-está-configurado)) | El registro del ordenador firma con una clave guardada en el llavero bajo un grupo que exige el *entitlement* de Anthropic (`OSStatus -34018` con la firma local) y este Mac no tiene Secure Enclave | `main-shim.js`: si `claude-native` no puede crear la clave, se usa una clave P-256 por software (fichero `0600` en `~/Library/Application Support/Claude/cc-port-device-keys/`). Se declara `isHardwareBacked: false`, igual que la app hace en PCs sin TPM: no se finge hardware |
+| Navegador de los hilos: «Claude aún no está configurado del todo…» / «Claude no ha podido terminar de configurarse en tu ordenador»; Remote Control del móvil sin conexión ([bug #6](../../bugs/#6-el-navegador-de-los-hilos-y-remote-control-dicen-que-claude-no-está-configurado)) | El registro del ordenador firma con una clave guardada en el llavero bajo un grupo que exige el *entitlement* de Anthropic (`OSStatus -34018` con la firma local) y este Mac no tiene Secure Enclave | `main-shim.js`: si `claude-native` no puede crear la clave, se usa una clave P-256 por software (fichero `0600` en `~/Library/Application Support/Claude/cc-port-device-keys/`). Se declara `isHardwareBacked: false`, igual que la app hace en PCs sin TPM: no se finge hardware |
 | «Approve Claude on this computer» vuelve a salir en bucle al pulsar Approve; en `main.log`: `oauth: /authorize not sent: the sessionKey cookie changed or went mid-flow`, `approval_needed` y `/api/account failed (net::ERR_BLOCKED_BY_CLIENT)` ([issue #4](https://github.com/BertoProjectt/legacy/issues/4)) | La app ata esas peticiones a la cookie `sessionKey` con la cabecera `x-desktop-session-pin` y las cancela si no ve esa cookie en `webRequest.onBeforeSendHeaders`. Electron 32 no enseña la cabecera `Cookie` en ese hook (la añade después la red), así que se cancelaban siempre | `main-shim.js` rellena `Cookie` con las cookies de la sesión para esas peticiones antes de pasarlas al hook de la app (2026-12-19). Actualiza con `update.sh --force` y reinicia Claude. Para no aplicarlo en un Mac: crea `~/Library/Application Support/Claude/cc-port-no-pin-fix` |
 | Terminal de la pestaña Code: "No se ha podido iniciar el shell" (`posix_spawn failed: Permission denied`) | `asar extract/pack` pierde el bit `+x` de `node-pty/spawn-helper` (y `github-mcp-server`) | `build.sh` copia los permisos de ejecución del paquete original |
 | "Cambios" de la pestaña Code vacío | La sesión no está en una carpeta con Git (el home no lo es) | Abrir la sesión en una carpeta con repositorio Git |
 | Esqueleto gris al abrir | En Electron 32 sobre 10.15 una vista web puede quedarse sin fotogramas estando en pantalla (`requestAnimationFrame` no avanza) | `main-shim.js` vigila las vistas en primer plano y, si no pintan, alterna su visibilidad → las vuelve a colgar → reinicia su renderer |
-| Navegador interno, menús o vistas previas **en negro** ([bug #1](../../bugs#1-paneles-menús-y-vistas-previas-en-negro), con fotos) | Con un menú encima, la app oculta la vista y pone una foto de la página en un `<canvas>`. El canvas 2D acelerado por GPU (Intel Iris + 10.15) a veces se compone en negro aunque su contenido esté bien | `app.commandLine.appendSwitch("disable-accelerated-2d-canvas")` en `main-shim.js`: el canvas se pinta por software |
-| Modales y menús largos con el interior **en negro** ([bug #4](../../bugs#4-modales-y-menús-con-el-interior-en-negro-máscaras-degradadas)) | La GPU compone en negro las capas con `mask-image` en degradado (difuminado de scroll) | `main-shim.js` quita esas máscaras de las hojas de estilo; las de iconos (`url()`) se respetan |
-| En pantalla completa la barra de título tapa la de Claude ([bug #5](../../bugs#5-en-pantalla-completa-la-barra-de-título-tapa-la-barra-de-claude)) | Electron hace opaca la barra de título en pantalla completa y en 10.15 se ve gris | Se probó una «pantalla completa» propia (ventana a toda pantalla con los semáforos), pero el botón verde acababa en otro Espacio y no se podía salir. **Desde el 2026-12-09 se usa la pantalla completa normal de macOS** (semáforo como cualquier app) |
+| Navegador interno, menús o vistas previas **en negro** ([bug #1](../../bugs/#1-paneles-menús-y-vistas-previas-en-negro), con fotos) | Con un menú encima, la app oculta la vista y pone una foto de la página en un `<canvas>`. El canvas 2D acelerado por GPU (Intel Iris + 10.15) a veces se compone en negro aunque su contenido esté bien | `app.commandLine.appendSwitch("disable-accelerated-2d-canvas")` en `main-shim.js`: el canvas se pinta por software |
+| Modales y menús largos con el interior **en negro** ([bug #4](../../bugs/#4-modales-y-menús-con-el-interior-en-negro-máscaras-degradadas)) | La GPU compone en negro las capas con `mask-image` en degradado (difuminado de scroll) | `main-shim.js` quita esas máscaras de las hojas de estilo; las de iconos (`url()`) se respetan |
+| En pantalla completa la barra de título tapa la de Claude ([bug #5](../../bugs/#5-en-pantalla-completa-la-barra-de-título-tapa-la-barra-de-claude)) | Electron hace opaca la barra de título en pantalla completa y en 10.15 se ve gris | Se probó una «pantalla completa» propia (ventana a toda pantalla con los semáforos), pero el botón verde acababa en otro Espacio y no se podía salir. **Desde el 2026-12-09 se usa la pantalla completa normal de macOS** (semáforo como cualquier app) |
 | Pestaña Code: «Esta versión de macOS no es compatible» (Claude Code 2.1.337: `dyld: Symbol not found: __ZTTNSt3__119basic_ostringstream…`) | El binario nuevo usa `basic_ostringstream<char>` y `std::atomic::wait/notify` de la libc++ de macOS 11+ | `compat/cxx.cpp` los añade (instanciación explícita y una espera por contador) |
 | Pestaña Code se queda en una versión vieja: `Cannot perform %TypedArray%.prototype.set on a detached ArrayBuffer` al descomprimir | La app libera (`buffer.transfer(0)`) cada trozo ya escrito y `fzstd` guardaba referencias a la entrada | `node-shim.js` copia cada trozo antes de pasarlo a `fzstd` |
-| 18.x: `Maximum call stack size exceeded` al transpilar ([bug #2](../../bugs#2-claude-desktop-18-no-transpila-maximum-call-stack-size-exceeded)) | Archivos de 8 MB muy anidados desbordan la pila de esbuild-wasm | `--stack-size=56000` al proceso hijo + `ulimit -s 65520` |
-| 18.x: `RegExp.escape`, `isDestroyed`, `app.isActive`, `setSharedTextureReceiver` ([bug #3](../../bugs#3-claude-desktop-18-falla-al-arrancar-apis-que-no-existen-en-electron-32)) | APIs de Node 22–24 y Electron 39–45 | Polyfills en `node-shim.js`, `main-shim.js` y `preload-shim.js` |
+| 18.x: `Maximum call stack size exceeded` al transpilar ([bug #2](../../bugs/#2-claude-desktop-18-no-transpila-maximum-call-stack-size-exceeded)) | Archivos de 8 MB muy anidados desbordan la pila de esbuild-wasm | `--stack-size=56000` al proceso hijo + `ulimit -s 65520` |
+| 18.x: `RegExp.escape`, `isDestroyed`, `app.isActive`, `setSharedTextureReceiver` ([bug #3](../../bugs/#3-claude-desktop-18-falla-al-arrancar-apis-que-no-existen-en-electron-32)) | APIs de Node 22–24 y Electron 39–45 | Polyfills en `node-shim.js`, `main-shim.js` y `preload-shim.js` |
 
 ## Qué no funciona (todavía)
 
 - **Dictado de acceso rápido** (el atajo global, macOS 14+). El dictado del chat sí funciona (es web).
 - **Máquina virtual / Cowork local** (requiere Virtualization.framework de macOS 13+).
-- **Lista "Dispositivos"** del chat normal: necesita Secure Enclave (ver [`../control-desde-movil`](../control-desde-movil)); con la clave por software del 2026-12-09 el ordenador ya se registra, pero esa lista no está comprobada.
-- **Navegador del hilo en negro** con un menú o aviso encima: ha vuelto a pasar en la 18.5x y se está investigando (el arreglo del [bug #1](../../bugs#1-paneles-menús-y-vistas-previas-en-negro) sigue puesto).
+- **Lista "Dispositivos"** del chat normal: necesita Secure Enclave (ver [`../control-desde-movil`](../control-desde-movil/)); con la clave por software del 2026-12-09 el ordenador ya se registra, pero esa lista no está comprobada.
+- **Navegador del hilo en negro** con un menú o aviso encima: ha vuelto a pasar en la 18.5x y se está investigando (el arreglo del [bug #1](../../bugs/#1-paneles-menús-y-vistas-previas-en-negro) sigue puesto).
 - Con el panel del navegador **oculto**, `read_page` devuelve una página vacía (viewport 0×0) y las capturas fallan ("the Browser pane is not displayed"): hay que tenerlo visible.
 - Si Anthropic cambia el código interno, algún parche de `inject.js` puede dejar de aplicarse. El build se para y lo avisa.
 
@@ -190,7 +190,7 @@ El código de la app es el de Anthropic y no se redistribuye: se reconstruye en 
 Instala las Command Line Tools de Xcode y Node.js 22.12 o superior, y ejecuta `setup.sh` de esta carpeta como explica [Instalar](#instalar): descarga la app oficial y la reconstruye en tu Mac.
 
 **¿Funciona Claude Desktop en Mojave, High Sierra, Big Sur o Monterey?**
-En Mojave y High Sierra no: Electron 32 no arranca y haría falta Electron 26. En Big Sur y Monterey no lo hemos probado. En todos ellos puedes usar claude.ai en Firefox (115 ESR en Mojave y High Sierra). Más en [Claude Desktop en un Mac antiguo](../../mac-antiguo/claude-desktop).
+En Mojave y High Sierra no: Electron 32 no arranca y haría falta Electron 26. En Big Sur y Monterey no lo hemos probado. En todos ellos puedes usar claude.ai en Firefox (115 ESR en Mojave y High Sierra). Más en [Claude Desktop en un Mac antiguo](../../mac-antiguo/claude-desktop/).
 
 **¿Puedo usar Claude en un Mac antiguo sin instalar la app?**
 Sí. claude.ai funciona en el navegador, con los mismos modelos y Proyectos. Lo que solo da la app es el navegador interno, el uso del ordenador y la pestaña Code.

@@ -1,6 +1,6 @@
 # Spotify en macOS 10.15 Catalina
 
-🇬🇧 [English version](README.en.md) · ¿Otro macOS? Mira [la última Spotify para cada macOS](../../mac-antiguo/spotify)
+🇬🇧 [English version](README.en.md) · ¿Otro macOS? Mira [la última Spotify para cada macOS](../../mac-antiguo/spotify/)
 
 > **Estado: ✅ funciona** (instalado y arrancando; el inicio de sesión depende de que Spotify no bloquee esta versión en el futuro). Spotify **1.2.37.701**, la última versión que funciona en Catalina, con el **icono nuevo** y compatible con **Alexa / Echo** vía Spotify Connect.
 
@@ -181,14 +181,14 @@ cp "$A/xpui.spa.bak" "$A/xpui.spa" && codesign --force --deep --sign - /Applicat
 
 **Si quieres la app de verdad** (descargas, teclas, ventana propia), esta guía la instala en unos minutos sin tocar el sistema. **OpenCore Legacy Patcher** instala un macOS que Apple no admite en tu Mac y modifica su arranque; en muchos modelos además parchea el sistema. Para usar una app no hace falta, y esta web no lo recomienda.
 
-> **Más apps actuales en tu Catalina:** [Chrome 159](../chrome-actual), [Discord](../discord-actual), [la app de ChatGPT](../chatgpt-actual), [WhatsApp](../whatsapp) y [todas las demás](../).
+> **Más apps actuales en tu Catalina:** [Chrome 159](../chrome-actual/), [Discord](../discord-actual/), [la app de ChatGPT](../chatgpt-actual/), [WhatsApp](../whatsapp/) y [todas las demás](../).
 
 ## Alexa / Echo Dot
 
 Hay dos formas:
 
 1. **Spotify Connect (recomendada).** Inicia sesión en Spotify. En la app **Alexa** del móvil: Ajustes → Música y pódcasts → **vincular Spotify** y ponerlo como servicio predeterminado. Desde entonces, el botón **Dispositivos** de Spotify en el Mac muestra tu Echo y puedes mandarle la música. También: "Alexa, pon … en Spotify".
-2. **Bluetooth.** Si el Echo Dot está emparejado por Bluetooth con el Mac pero el sonido sigue saliendo por el portátil: Preferencias del Sistema → Sonido → Salida → **Echo Dot** (o `Option` + clic en el icono de volumen). Ver [`../echo-dot-alexa`](../echo-dot-alexa).
+2. **Bluetooth.** Si el Echo Dot está emparejado por Bluetooth con el Mac pero el sonido sigue saliendo por el portátil: Preferencias del Sistema → Sonido → Salida → **Echo Dot** (o `Option` + clic en el icono de volumen). Ver [`../echo-dot-alexa`](../echo-dot-alexa/).
 
 ## Qué puede romperlo
 
@@ -209,7 +209,7 @@ rm -rf /Applications/Spotify.app "$HOME/Library/Application Support/Spotify" "$H
 - [TBZify `examples.txt`](https://github.com/jetfir3/TBZify): lista de URLs oficiales `upgrade.scdn.co`
 - [Comunidad de Spotify: Catalina 10.15.7](https://community.spotify.com/t5/Desktop-Mac/Cant-download-Spotify-on-Mac-OS-10-15-7/td-p/6993828)
 
-**También para tu macOS:** [OBS Studio](../../mac-antiguo/obs) · [Steam](../../mac-antiguo/steam) · [Slack](../../mac-antiguo/slack) · [Blender](../../mac-antiguo/blender) · [Audacity](../../mac-antiguo/audacity) · [VLC y HandBrake](../../mac-antiguo/vlc) · [Dropbox y Google Drive](../../mac-antiguo/dropbox-google-drive).
+**También para tu macOS:** [OBS Studio](../../mac-antiguo/obs/) · [Steam](../../mac-antiguo/steam/) · [Slack](../../mac-antiguo/slack/) · [Blender](../../mac-antiguo/blender/) · [Audacity](../../mac-antiguo/audacity/) · [VLC y HandBrake](../../mac-antiguo/vlc/) · [Dropbox y Google Drive](../../mac-antiguo/dropbox-google-drive/).
 
 ## Preguntas frecuentes
 

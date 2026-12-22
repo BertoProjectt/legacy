@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia.** La última versión de **Google Chrome** y **Firefox** que funciona en **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, y cuál conviene usar en cada uno para seguir teniendo parches de seguridad. Datos de las notas oficiales de Google y Mozilla (enlazadas abajo); Chrome 128 y Firefox actual comprobados en Catalina.
 
-> **¿Quieres el Chrome actual en Catalina?** Con dylibs puente se puede usar el Chrome 159: [Chrome actual en Catalina](../../macos-catalina/chrome-actual), probado con YouTube.
+> **¿Quieres el Chrome actual en Catalina?** Con dylibs puente se puede usar el Chrome 159: [Chrome actual en Catalina](../../macos-catalina/chrome-actual/), probado con YouTube.
 
 | Ficha | |
 |---|---|
@@ -16,7 +16,7 @@
 
 | macOS | Última Chrome | Firefox | Recomendación |
 |---|---|---|---|
-| **10.11 El Capitan** | 103 | 78.15 ESR (sin parches desde 2021) | **Firefox 78.15 ESR**, con cuidado ([ver](../sierra)) |
+| **10.11 El Capitan** | 103 | 78.15 ESR (sin parches desde 2021) | **Firefox 78.15 ESR**, con cuidado ([ver](../sierra/)) |
 | **10.12 Sierra** | 103 | 115 ESR | **Firefox 115 ESR** |
 | **10.13 High Sierra** | 116.0.5845.187 | 115 ESR | **Firefox 115 ESR** |
 | **10.14 Mojave** | 116.0.5845.187 | 115 ESR | **Firefox 115 ESR** |
@@ -27,7 +27,7 @@
 
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
 
-**También para tu macOS:** [OBS Studio](../obs) · [Steam](../steam) · [Slack](../slack) · [Blender](../blender) · [Audacity](../audacity) · [VLC y HandBrake](../vlc) · [Dropbox y Google Drive](../dropbox-google-drive).
+**También para tu macOS:** [OBS Studio](../obs/) · [Steam](../steam/) · [Slack](../slack/) · [Blender](../blender/) · [Audacity](../audacity/) · [VLC y HandBrake](../vlc/) · [Dropbox y Google Drive](../dropbox-google-drive/).
 
 **En resumen: en un Mac antiguo, Firefox.** Mozilla sigue sacando Firefox para macOS 10.15 o superior, y para 10.12–10.14 mantiene **Firefox 115 ESR** con parches de seguridad **hasta marzo de 2027**. Chrome, en cambio, se queda congelado en la última versión que admitía tu macOS y deja de recibir parches.
 
@@ -59,12 +59,12 @@ Safari va con el sistema y no se puede actualizar aparte. En Catalina la última
 
 ## ¿Y las apps hechas con Chromium?
 
-Claude Desktop, VS Code, Spotify, Slack, Discord y WhatsApp usan Chromium/Electron por dentro, así que dejan tu macOS al mismo tiempo que Chrome. Ver la [tabla de apps por versión de macOS](..), [Claude Desktop](../claude-desktop) y [VS Code](../vscode).
+Claude Desktop, VS Code, Spotify, Slack, Discord y WhatsApp usan Chromium/Electron por dentro, así que dejan tu macOS al mismo tiempo que Chrome. Ver la [tabla de apps por versión de macOS](../), [Claude Desktop](../claude-desktop/) y [VS Code](../vscode/).
 
 ## Preguntas frecuentes
 
 **¿Cuál es la última versión de Chrome para Catalina?**
-La última oficial es Chrome 128 (128.0.6613.138); desde la 129 pide macOS 11. Si quieres el Chrome actual (159), se puede adaptar en tu Mac con [esta guía](../../macos-catalina/chrome-actual), probada con YouTube.
+La última oficial es Chrome 128 (128.0.6613.138); desde la 129 pide macOS 11. Si quieres el Chrome actual (159), se puede adaptar en tu Mac con [esta guía](../../macos-catalina/chrome-actual/), probada con YouTube.
 
 **¿Cuál es la última versión de Chrome para Mojave o High Sierra?**
 Chrome 116.0.5845.187. Desde la 117 pide macOS 10.15.
@@ -76,7 +76,7 @@ Big Sur: Chrome 138. Monterey: Chrome 150.
 Firefox: el actual en 10.15 o superior, y Firefox 115 ESR (parches hasta marzo de 2027) en 10.12–10.14.
 
 **¿Funciona claude.ai en un Mac antiguo?**
-Sí, en cualquiera de estos navegadores. Para la app de escritorio, ver [Claude Desktop en un Mac antiguo](../claude-desktop).
+Sí, en cualquiera de estos navegadores. Para la app de escritorio, ver [Claude Desktop en un Mac antiguo](../claude-desktop/).
 
 **¿Puedo descargar todavía Chrome 128 para Catalina (o Chrome 138 para Big Sur)?**
 De Google no: solo ofrece el Chrome actual, que no se instala en un macOS antiguo. Si ya tienes Chrome, se queda en la última versión de tu sistema. Si no, instala el Firefox actual (Catalina, Big Sur, Monterey) o Firefox 115 ESR (de Sierra a Mojave) desde firefox.com. Evita las webs de descargas no oficiales de Chrome.
@@ -95,4 +95,4 @@ Sí. Chrome sigue abriendo en la última versión de tu sistema (128 en Catalina
 - Requisitos de Firefox (macOS 10.15 o superior) — [firefox.com](https://www.firefox.com/firefox/system-requirements)
 - Safari 15.6.1 para Catalina y Big Sur — [MacRumors](https://www.macrumors.com/2022/08/18/safari-security-update-macos-big-sur-catalina/)
 
-[← Todas las apps por versión de macOS](..)
+[← Todas las apps por versión de macOS](../)

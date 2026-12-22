@@ -14,7 +14,7 @@
 
 ## 1. Spotify Connect (la mejor para música)
 
-Con [Spotify 1.2.37.701](../spotify) instalado:
+Con [Spotify 1.2.37.701](../spotify/) instalado:
 
 1. Inicia sesión en Spotify en el Mac.
 2. App **Alexa** del móvil → Ajustes → Música y pódcasts → **vincular Spotify** → servicio predeterminado.

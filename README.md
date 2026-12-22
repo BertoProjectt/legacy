@@ -6,11 +6,11 @@
 
 🇪🇸 **[Leer en español](README.es.md)**
 
-[![macOS 10.15 Catalina](https://img.shields.io/badge/macOS-10.15%20Catalina-blue?logo=apple)](macos-catalina)
-[![Claude Code](https://img.shields.io/badge/Claude%20Code-Opus%205.5-orange)](macos-catalina/claude-code)
-[![Claude Desktop](https://img.shields.io/badge/Claude%20Desktop-Electron%2032%20port-orange)](macos-catalina/claude-desktop)
-[![Spotify](https://img.shields.io/badge/Spotify-1.2.37.701-1DB954?logo=spotify&logoColor=white)](macos-catalina/spotify)
-[![Intel Mac](https://img.shields.io/badge/Intel-x86__64-lightgrey)](macos-catalina)
+[![macOS 10.15 Catalina](https://img.shields.io/badge/macOS-10.15%20Catalina-blue?logo=apple)](macos-catalina/)
+[![Claude Code](https://img.shields.io/badge/Claude%20Code-Opus%205.5-orange)](macos-catalina/claude-code/)
+[![Claude Desktop](https://img.shields.io/badge/Claude%20Desktop-Electron%2032%20port-orange)](macos-catalina/claude-desktop/)
+[![Spotify](https://img.shields.io/badge/Spotify-1.2.37.701-1DB954?logo=spotify&logoColor=white)](macos-catalina/spotify/)
+[![Intel Mac](https://img.shields.io/badge/Intel-x86__64-lightgrey)](macos-catalina/)
 [![Language](https://img.shields.io/badge/docs-ES%20%7C%20EN-informational)](README.es.md)
 
 Tested, step-by-step guides (with every command and script) to keep an **old, unsupported Mac** useful in 2026: run **Claude Code with Claude Opus 5.5**, the **official Claude Desktop app** (internal browser, Code tab, computer use), **Spotify**, **VS Code**, **ffmpeg**, offline subtitles and more on **macOS 10.15 Catalina** — **without upgrading macOS** and without OpenCore Legacy Patcher.

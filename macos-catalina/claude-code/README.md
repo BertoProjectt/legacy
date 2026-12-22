@@ -1,6 +1,6 @@
 # Claude Code con Opus 5.6, Opus 5.5 y Sonnet 5.6 en macOS 10.15 Catalina
 
-🇬🇧 [English version](README.en.md) · ¿Otra versión de macOS? Ver [Claude Code en Big Sur, Monterey, Mojave…](../../mac-antiguo/claude-code)
+🇬🇧 [English version](README.en.md) · ¿Otra versión de macOS? Ver [Claude Code en Big Sur, Monterey, Mojave…](../../mac-antiguo/claude-code/)
 
 > **Estado: ✅ funciona.** Claude Code en la terminal y en VS Code en un Mac con macOS 10.15 Catalina, **sin actualizar el sistema**. Probado con Opus 5.5; Opus 5.6 y Sonnet 5.6 (Claude Code 2.1.354) están incluidos, aún sin probar.
 
@@ -13,8 +13,8 @@
 | Origen | npm oficial de Anthropic (2.1.112) y binario nativo oficial de npm, reenlazado a las dylibs puente en tu Mac |
 | Seguridad | El binario reenlazado pierde la firma de Anthropic y se firma ad-hoc en local. El parche de versión puede dejar de valer sin aviso. |
 | Sistema | macOS 10.15.7 Catalina, Intel x86_64 |
-| Versión que funciona | **Claude Code nativo 2.1.337** (probado el 5 de diciembre de 2026; la 2.1.350 también, [dentro de VS Code](../vscode-actual)) con dylibs puente vía [`actualizar-claude-code.sh`](actualizar-claude-code.sh) · plan B: CLI `@anthropic-ai/claude-code@2.1.112` (JS puro) con la versión parcheada a `2.1.280` |
-| Editor | VS Code 1.94.2 / 1.97.2 + extensión Claude Code **1.0.31** → ver [`../vscode`](../vscode) |
+| Versión que funciona | **Claude Code nativo 2.1.337** (probado el 5 de diciembre de 2026; la 2.1.350 también, [dentro de VS Code](../vscode-actual/)) con dylibs puente vía [`actualizar-claude-code.sh`](actualizar-claude-code.sh) · plan B: CLI `@anthropic-ai/claude-code@2.1.112` (JS puro) con la versión parcheada a `2.1.280` |
+| Editor | VS Code 1.94.2 / 1.97.2 + extensión Claude Code **1.0.31** → ver [`../vscode`](../vscode/) |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
 
 ## Ruta rápida (recomendada): que Claude Code se actualice solo
@@ -34,7 +34,7 @@ Los pasos 1–4 de abajo son el **plan B**, el primer camino que usamos: la 2.1.
 | **2.1.112 con la versión parcheada** (plan B) | 2.1.112 que dice ser 2.1.280 | ✅ | ❔ Sin probar | No, y puede dejar de valer | Si las dylibs puente fallan |
 | **claude.ai en el navegador** | La web | ✅ | ✅ | Sola | Si solo quieres chatear, sin tocar código |
 
-No hace falta actualizar macOS ni usar OpenCore Legacy Patcher. Para elegir entre la web, la app y Claude Code, mira [Claude en un Mac antiguo](../../mac-antiguo/claude).
+No hace falta actualizar macOS ni usar OpenCore Legacy Patcher. Para elegir entre la web, la app y Claude Code, mira [Claude en un Mac antiguo](../../mac-antiguo/claude/).
 
 ---
 
@@ -230,7 +230,7 @@ Deja las dylibs en `~/.local/share/claude-legacy/lib/`, el binario en `~/.local/
 
 **Con el port de Claude Desktop** (como lo montamos al principio):
 
-La pestaña **Code** del [port de Claude Desktop](../claude-desktop) descarga el Claude Code oficial actual en
+La pestaña **Code** del [port de Claude Desktop](../claude-desktop/) descarga el Claude Code oficial actual en
 `~/Library/Application Support/Claude/claude-code/<versión>/<hash>/claude.app`. Es un binario para macOS 13 que en Catalina muere con `dyld: Symbol not found`.
 
 Cómo lo hacemos arrancar:
@@ -262,7 +262,7 @@ Necesita que `/Applications/Claude.app` (el port) esté instalado. La CLI parche
 | `dyld: Symbol not found: __ZTVNSt3__115basic_stringbuf…` | Binario nativo para macOS 13 | CLI 2.1.112 (JS) o dylibs puente (paso 5) |
 | `Error: claude native binary not installed` | `npm i -g …@2.1.280` en Catalina no trae `cli.js` | No instalar ≥ 2.1.114 por npm |
 | En VS Code "texto raro" y el panel se cierra | El `$PATH` encuentra el `claude` roto de nvm | Quitarlo de nvm y poner `~/.npm-global/bin` delante (paso 3) |
-| "Anoche funcionaba y esta mañana no" (vuelve el `dyld` en VS Code) | La CLI reinstala la extensión 2.x al conectarse a VS Code | `autoInstallIdeExtension: false` + `CLAUDE_CODE_IDE_SKIP_AUTO_INSTALL=1` (ver [`../vscode`](../vscode)) |
+| "Anoche funcionaba y esta mañana no" (vuelve el `dyld` en VS Code) | La CLI reinstala la extensión 2.x al conectarse a VS Code | `autoInstallIdeExtension: false` + `CLAUDE_CODE_IDE_SKIP_AUTO_INSTALL=1` (ver [`../vscode`](../vscode/)) |
 | `Permission to use Bash has been denied because Claude Code is running in don't ask mode` | `defaultPermissionMode: dontAsk` en la configuración | `/config` → **defaultPermissionMode** = `default` o `acceptEdits`, o lanzar `claude --permission-mode default` (o `Shift+Tab` en la sesión) |
 | `You're out of extra usage · resets …` / `You've hit your limit` | Límite de uso de la cuenta | Esperar a la hora que indica |
 | `ERROR Failed to initialize NumberFormat` al arrancar (por ejemplo con `claude --continue`) | El ICU 64 de Catalina no entiende los formatos de número que pide Claude Code (`integer-width/*`, de ICU 67+). No depende del idioma: cambiar `LANG`/`LC_ALL` no lo arregla | `git pull` en el repo y volver a ejecutar `actualizar-claude-code.sh` (arreglado el 14-12-2026) |
@@ -271,7 +271,7 @@ Necesita que `/Applications/Claude.app` (el port) esté instalado. La CLI parche
 ## Qué puede romperlo
 
 - Si Anthropic empieza a validar **capacidades reales** (no solo el número de versión), el parche del paso 2 deja de funcionar. Queda el paso 5.
-- Cada vez que VS Code, la extensión o la CLI se autoactualicen vuelves al punto de partida. Mantén desactivadas las actualizaciones (pasos 3 y [`../vscode`](../vscode)).
+- Cada vez que VS Code, la extensión o la CLI se autoactualicen vuelves al punto de partida. Mantén desactivadas las actualizaciones (pasos 3 y [`../vscode`](../vscode/)).
 
 ## Revertir
 
@@ -291,7 +291,7 @@ npm install -g @anthropic-ai/claude-code@2.1.112
 2. Se volvió a la 2.1.112, que funcionaba, pero el servidor rechazaba Opus 5.5 (`claude_code_version_too_old`).
 3. `npm install -g @anthropic-ai/claude-code@2.1.280` se instaló en el Node de nvm sin `cli.js` (solo `cli-wrapper.cjs`/`install.cjs`): "native binary not installed".
 4. Se parchearon los 68 strings de versión de la 2.1.112 a 2.1.280 y Opus 5.5 funcionó.
-5. Más tarde, el [port de Claude Desktop](../claude-desktop) trajo las dylibs puente, con las que arranca el Claude Code nativo actual.
+5. Más tarde, el [port de Claude Desktop](../claude-desktop/) trajo las dylibs puente, con las que arranca el Claude Code nativo actual.
 6. Por último, [`actualizar-claude-code.sh`](actualizar-claude-code.sh) hace lo mismo sin Claude Desktop, para que el propio Claude Code 2.1.112 se pueda actualizar solo.
 
 ## Preguntas frecuentes
@@ -324,4 +324,4 @@ Instala la 2.1.112 con `npm install -g @anthropic-ai/claude-code@2.1.112` (arran
 No. Esta guía funciona en macOS 10.15.7 sin actualizar, sin OpenCore y sin desactivar SIP.
 
 **¿Funciona Claude Code en Big Sur, Monterey o Mojave?**
-No lo hemos probado. En Big Sur y Monterey el mismo método debería servir; en Mojave y High Sierra es más difícil porque falta Node 18. Lo que sabemos de cada sistema está en [Claude Code en un Mac antiguo](../../mac-antiguo/claude-code).
+No lo hemos probado. En Big Sur y Monterey el mismo método debería servir; en Mojave y High Sierra es más difícil porque falta Node 18. Lo que sabemos de cada sistema está en [Claude Code en un Mac antiguo](../../mac-antiguo/claude-code/).

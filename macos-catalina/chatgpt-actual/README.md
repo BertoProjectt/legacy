@@ -1,8 +1,8 @@
 # ChatGPT para Mac (app actual, 26.12) en macOS 10.15 Catalina
 
-🇬🇧 [English version](README.en.md) · ¿Solo quieres Codex en la terminal? Ver [Codex en Catalina](../codex)
+🇬🇧 [English version](README.en.md) · ¿Solo quieres Codex en la terminal? Ver [Codex en Catalina](../codex/)
 
-> **Estado: ✅ funciona, sin uso del ordenador.** La app de escritorio de ChatGPT (ahora la misma que Codex) pide **macOS 13 Ventura**. Estos scripts descargan la app oficial de OpenAI y la adaptan **en tu Mac** con dylibs puente, igual que [Chrome actual](../chrome-actual). Te queda **«ChatGPT»** en Aplicaciones, que abre ya con tu cuenta si usas Codex.
+> **Estado: ✅ funciona, sin uso del ordenador.** La app de escritorio de ChatGPT (ahora la misma que Codex) pide **macOS 13 Ventura**. Estos scripts descargan la app oficial de OpenAI y la adaptan **en tu Mac** con dylibs puente, igual que [Chrome actual](../chrome-actual/). Te queda **«ChatGPT»** en Aplicaciones, que abre ya con tu cuenta si usas Codex.
 >
 > ✅ **Validada por el usuario en su Mac** (MacBook Pro de 2013 con macOS 10.15.7): la ha usado a mano y funciona.
 
@@ -35,7 +35,7 @@ bash build.sh                 # unos 6 minutos -> dist/ChatGPT.app
 bash install.sh               # -> /Applications/ChatGPT.app
 ```
 
-Si ya usas [Codex en la terminal](../codex), la app aprovecha esa sesión (`~/.codex`) y entra directamente con tu cuenta.
+Si ya usas [Codex en la terminal](../codex/), la app aprovecha esa sesión (`~/.codex`) y entra directamente con tu cuenta.
 
 ## Qué hace `build.sh`
 
@@ -75,7 +75,7 @@ mv "$HOME/Library/Application Support/Codex" ~/.Trash/   # opcional: datos de la
 Sí. La app oficial pide macOS 13, pero los scripts de esta carpeta la adaptan en tu Mac. La probamos en un MacBook Pro de 2013 con macOS 10.15.7: arranca, entra con tu cuenta y va fluida. Solo pierde el uso del ordenador y dos extras nativos.
 
 **¿Y Microsoft Teams?**
-No se puede adaptar así: el Teams actual es nativo en SwiftUI y Swift 6, y le faltan unos 200 símbolos del runtime de Swift y de SwiftUI que no existen en 10.15. Úsalo en el navegador, con el [Chrome actual](../chrome-actual) o el [Brave actual](../brave-actual).
+No se puede adaptar así: el Teams actual es nativo en SwiftUI y Swift 6, y le faltan unos 200 símbolos del runtime de Swift y de SwiftUI que no existen en 10.15. Úsalo en el navegador, con el [Chrome actual](../chrome-actual/) o el [Brave actual](../brave-actual/).
 
 **¿Por qué no está el uso del ordenador?**
 Porque está hecho en SwiftUI para macOS 26 y usa Swift Concurrency, que el runtime de Swift de Catalina no tiene.

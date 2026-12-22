@@ -31,7 +31,7 @@ P=$(uv python find 3.12)
 "$P" -c "import sys,ssl,sqlite3; print(sys.version); print(ssl.OPENSSL_VERSION)"
 ```
 
-Funciona sin dylibs puente. Úsalas solo si un binario falla con `dyld: Symbol not found` (ver [`../claude-code`](../claude-code)).
+Funciona sin dylibs puente. Úsalas solo si un binario falla con `dyld: Symbol not found` (ver [`../claude-code`](../claude-code/)).
 
 ## 2. graphify
 

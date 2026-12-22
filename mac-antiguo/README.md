@@ -24,42 +24,42 @@ uname -m                  # x86_64 = Intel, arm64 = Apple Silicon
 
 | App | 10.13 High Sierra / 10.14 Mojave | 10.15 Catalina | 11 Big Sur | 12 Monterey |
 |---|---|---|---|---|
-| **[Claude](claude)** (web) | ✅ Firefox 115 ESR | ✅ Firefox actual | ✅ | ✅ |
-| **[ChatGPT y Gemini](ia)** (apps: macOS 14 y 15) | ❔ Web en Firefox 115 ESR | ✅ Web en Firefox actual · ✅ app de ChatGPT 26.12 adaptada ([guía](../macos-catalina/chatgpt-actual)) | Web · app ❌ | Web · app ❌ |
-| **Claude Code** (oficial pide macOS 13) | ❔ Sin probar ([ver](claude-code)) | ✅ Nativo actual con dylibs puente ([guía](../macos-catalina/claude-code)) | ❔ Sin probar, el mismo método debería servir ([ver](claude-code)) | ❔ Sin probar ([ver](claude-code)) |
-| **Claude Desktop** (oficial pide macOS 13) | ❌ Electron 32 no arranca: necesitaría Electron 26 | ✅ Port a Electron 32.3.3 ([guía](../macos-catalina/claude-desktop)) · la actual 19.39 adaptada ([guía](../macos-catalina/claude-desktop-actual)) | ❔ Sin probar ([ver](claude-desktop)) | ❔ Sin probar ([ver](claude-desktop)) |
-| **Google Chrome** | 116.0.5845.187 | 128 oficial · ✅ 159 adaptado ([guía](../macos-catalina/chrome-actual)) | 138 | 150 |
+| **[Claude](claude/)** (web) | ✅ Firefox 115 ESR | ✅ Firefox actual | ✅ | ✅ |
+| **[ChatGPT y Gemini](ia/)** (apps: macOS 14 y 15) | ❔ Web en Firefox 115 ESR | ✅ Web en Firefox actual · ✅ app de ChatGPT 26.12 adaptada ([guía](../macos-catalina/chatgpt-actual/)) | Web · app ❌ | Web · app ❌ |
+| **Claude Code** (oficial pide macOS 13) | ❔ Sin probar ([ver](claude-code/)) | ✅ Nativo actual con dylibs puente ([guía](../macos-catalina/claude-code/)) | ❔ Sin probar, el mismo método debería servir ([ver](claude-code/)) | ❔ Sin probar ([ver](claude-code/)) |
+| **Claude Desktop** (oficial pide macOS 13) | ❌ Electron 32 no arranca: necesitaría Electron 26 | ✅ Port a Electron 32.3.3 ([guía](../macos-catalina/claude-desktop/)) · la actual 19.39 adaptada ([guía](../macos-catalina/claude-desktop-actual/)) | ❔ Sin probar ([ver](claude-desktop/)) | ❔ Sin probar ([ver](claude-desktop/)) |
+| **Google Chrome** | 116.0.5845.187 | 128 oficial · ✅ 159 adaptado ([guía](../macos-catalina/chrome-actual/)) | 138 | 150 |
 | **Firefox** | 115 ESR (parches hasta marzo de 2027) | Actual (162, pide 10.15) ✅ | Actual | Actual |
-| **VS Code** | 1.85 | 1.97.2 Intel / 1.94.2 universal ✅ ([guía](../macos-catalina/vscode)) · ✅ 1.151 adaptado ([guía](../macos-catalina/vscode-actual)) | 1.106 | 1.151 (sin soporte de Microsoft) |
-| **[Spotify](spotify)** | 1.2.20.1218 | 1.2.37.701 ✅ ([guía](../macos-catalina/spotify)) | 1.2.66.447 | 1.2.98.301 |
-| **[Codex CLI](codex)** (OpenAI) | ❔ Con Node 16, sin probar | ✅ Tal cual ([guía](../macos-catalina/codex)) | ❔ Debería funcionar | ❔ Debería funcionar |
-| **[GitHub Desktop](github)** | 3.3.13 | 3.4.16 ✅ ([guía](../macos-catalina/github)) | 3.5.2 | 3.6.7 |
-| **[Electron](electron)** (para apps propias) | 26 | 32 | 37 | 43 |
-| **[Node.js](node)** (binarios oficiales) | 16 | 20 (22 ✅ en la práctica) | 22 | 22 |
-| **[ffmpeg](ffmpeg)** (MacPorts) | ✅ Se compila | ✅ Probado ([guía](../macos-catalina/ffmpeg)) | ✅ Se compila | ✅ Se compila |
-| **[DisplayLink](displaylink)** (monitores USB) | 4.3.1 en High Sierra · 5.2.6 en Mojave | Manager 1.4.0 ✅ ([guía](../macos-catalina/displaylink)) | Manager 1.9.0 | 1.9.0 (12.0–12.2) · 1.11.0 (desde 12.3) |
-| **[Xcode](xcode)** (y Command Line Tools) | 10.1 en High Sierra · 11.3.1 en Mojave | 12.4 ✅ (Command Line Tools probadas) | 13.2.1 | 14.2 |
-| **[LibreOffice](libreoffice)** | 7.4.7 en High Sierra · 7.5.9 en Mojave | 25.8.7 ✅ | Actual (26.8) | Actual (26.8) |
-| **[Microsoft Office](office)** (Word, Excel, PowerPoint) | 16.43 en High Sierra · 16.54 en Mojave | 16.66 (instalador comprobado) | 16.77 | 16.88 |
-| **[Discord](discord)** (el actual pide macOS 13) | 0.0.297 | 0.0.336 oficial · ✅ 0.0.421 adaptado ([guía](../macos-catalina/discord-actual)) | 0.0.402 | 0.0.419 |
-| **[Zoom](zoom)** | 6.7.6 (ya no entra en reuniones) | Actual (7.2.5) ✅ | Actual | Actual |
-| **[Telegram](telegram)** | Actual | Actual (7.5.3) ✅ | Actual | Actual |
-| **[OBS Studio](obs)** (el actual pide macOS 13) | 27.2.4 | 29.0.2 | 31.0.4 | 32.1.2 |
-| **[Steam](steam)** | ❌ | ❌ Desde febrero de 2025 | ❌ Desde octubre de 2025 | Actual |
-| **[Slack](slack)** (la app pide macOS 14) | ❌ | En Firefox | En Firefox | En Firefox o Chrome |
-| **[Blender](blender)** (Intel) | 3.4 | 3.6 LTS | 4.5 LTS | 4.5 LTS |
-| **[Audacity](audacity)** | 3.7.9 (`.dmg` de Intel) | 3.7.9 | 3.7.9 | 3.7.9 |
-| **[VLC y HandBrake](vlc)** | Actuales | Actuales | Actuales | Actuales |
-| **[Dropbox y Google Drive](dropbox-google-drive)** | Dropbox simplificado · Drive en la web | Dropbox simplificado · Drive en la web | Dropbox · Drive en la web | Dropbox · Drive en la web |
-| **[Python y Homebrew](python-homebrew)** | Homebrew ❌ · Python con `uv` | Homebrew ❌ · ✅ `uv` + Python 3.12 y MacPorts | Homebrew nivel 3 · `uv` | Homebrew nivel 3 · `uv` |
+| **VS Code** | 1.85 | 1.97.2 Intel / 1.94.2 universal ✅ ([guía](../macos-catalina/vscode/)) · ✅ 1.151 adaptado ([guía](../macos-catalina/vscode-actual/)) | 1.106 | 1.151 (sin soporte de Microsoft) |
+| **[Spotify](spotify/)** | 1.2.20.1218 | 1.2.37.701 ✅ ([guía](../macos-catalina/spotify/)) | 1.2.66.447 | 1.2.98.301 |
+| **[Codex CLI](codex/)** (OpenAI) | ❔ Con Node 16, sin probar | ✅ Tal cual ([guía](../macos-catalina/codex/)) | ❔ Debería funcionar | ❔ Debería funcionar |
+| **[GitHub Desktop](github/)** | 3.3.13 | 3.4.16 ✅ ([guía](../macos-catalina/github/)) | 3.5.2 | 3.6.7 |
+| **[Electron](electron/)** (para apps propias) | 26 | 32 | 37 | 43 |
+| **[Node.js](node/)** (binarios oficiales) | 16 | 20 (22 ✅ en la práctica) | 22 | 22 |
+| **[ffmpeg](ffmpeg/)** (MacPorts) | ✅ Se compila | ✅ Probado ([guía](../macos-catalina/ffmpeg/)) | ✅ Se compila | ✅ Se compila |
+| **[DisplayLink](displaylink/)** (monitores USB) | 4.3.1 en High Sierra · 5.2.6 en Mojave | Manager 1.4.0 ✅ ([guía](../macos-catalina/displaylink/)) | Manager 1.9.0 | 1.9.0 (12.0–12.2) · 1.11.0 (desde 12.3) |
+| **[Xcode](xcode/)** (y Command Line Tools) | 10.1 en High Sierra · 11.3.1 en Mojave | 12.4 ✅ (Command Line Tools probadas) | 13.2.1 | 14.2 |
+| **[LibreOffice](libreoffice/)** | 7.4.7 en High Sierra · 7.5.9 en Mojave | 25.8.7 ✅ | Actual (26.8) | Actual (26.8) |
+| **[Microsoft Office](office/)** (Word, Excel, PowerPoint) | 16.43 en High Sierra · 16.54 en Mojave | 16.66 (instalador comprobado) | 16.77 | 16.88 |
+| **[Discord](discord/)** (el actual pide macOS 13) | 0.0.297 | 0.0.336 oficial · ✅ 0.0.421 adaptado ([guía](../macos-catalina/discord-actual/)) | 0.0.402 | 0.0.419 |
+| **[Zoom](zoom/)** | 6.7.6 (ya no entra en reuniones) | Actual (7.2.5) ✅ | Actual | Actual |
+| **[Telegram](telegram/)** | Actual | Actual (7.5.3) ✅ | Actual | Actual |
+| **[OBS Studio](obs/)** (el actual pide macOS 13) | 27.2.4 | 29.0.2 | 31.0.4 | 32.1.2 |
+| **[Steam](steam/)** | ❌ | ❌ Desde febrero de 2025 | ❌ Desde octubre de 2025 | Actual |
+| **[Slack](slack/)** (la app pide macOS 14) | ❌ | En Firefox | En Firefox | En Firefox o Chrome |
+| **[Blender](blender/)** (Intel) | 3.4 | 3.6 LTS | 4.5 LTS | 4.5 LTS |
+| **[Audacity](audacity/)** | 3.7.9 (`.dmg` de Intel) | 3.7.9 | 3.7.9 | 3.7.9 |
+| **[VLC y HandBrake](vlc/)** | Actuales | Actuales | Actuales | Actuales |
+| **[Dropbox y Google Drive](dropbox-google-drive/)** | Dropbox simplificado · Drive en la web | Dropbox simplificado · Drive en la web | Dropbox · Drive en la web | Dropbox · Drive en la web |
+| **[Python y Homebrew](python-homebrew/)** | Homebrew ❌ · Python con `uv` | Homebrew ❌ · ✅ `uv` + Python 3.12 y MacPorts | Homebrew nivel 3 · `uv` | Homebrew nivel 3 · `uv` |
 
-**¿Tu sistema no es Catalina?** Usa [el prompt para que Claude Code adapte las guías a tu sistema](adaptar).
+**¿Tu sistema no es Catalina?** Usa [el prompt para que Claude Code adapte las guías a tu sistema](adaptar/).
 
 **Atajo:** [Qué funciona en tu Mac: elige tu macOS y mira solo lo tuyo](que-funciona/).
 
-Por sistema: [Sierra y El Capitan](sierra) · [High Sierra](high-sierra) · [Mojave](mojave) · [Big Sur](big-sur) · [Monterey](monterey) · [Catalina](../macos-catalina).
+Por sistema: [Sierra y El Capitan](sierra/) · [High Sierra](high-sierra/) · [Mojave](mojave/) · [Big Sur](big-sur/) · [Monterey](monterey/) · [Catalina](../macos-catalina/).
 
-Detalle y fuentes: [ChatGPT, Gemini y Claude](ia) · [Claude: web, app y Code, qué elegir](claude) · [navegadores (Chrome y Firefox)](navegadores) · [VS Code](vscode) · [Claude Code](claude-code) · [Claude Desktop](claude-desktop) · [Python y Homebrew](python-homebrew) · [Spotify](spotify) · [GitHub Desktop y gh](github) · [Node.js](node) · [Codex CLI](codex) · [ffmpeg sin Homebrew](ffmpeg) · [DisplayLink](displaylink) · [Electron](electron) · [Xcode](xcode) · [LibreOffice](libreoffice) · [Microsoft Office](office) · [Discord](discord) · [Zoom](zoom) · [Telegram](telegram) · [OBS Studio](obs) · [Steam](steam) · [Slack](slack) · [Blender](blender) · [Audacity](audacity) · [VLC y HandBrake](vlc) · [Dropbox y Google Drive](dropbox-google-drive).
+Detalle y fuentes: [ChatGPT, Gemini y Claude](ia/) · [Claude: web, app y Code, qué elegir](claude/) · [navegadores (Chrome y Firefox)](navegadores/) · [VS Code](vscode/) · [Claude Code](claude-code/) · [Claude Desktop](claude-desktop/) · [Python y Homebrew](python-homebrew/) · [Spotify](spotify/) · [GitHub Desktop y gh](github/) · [Node.js](node/) · [Codex CLI](codex/) · [ffmpeg sin Homebrew](ffmpeg/) · [DisplayLink](displaylink/) · [Electron](electron/) · [Xcode](xcode/) · [LibreOffice](libreoffice/) · [Microsoft Office](office/) · [Discord](discord/) · [Zoom](zoom/) · [Telegram](telegram/) · [OBS Studio](obs/) · [Steam](steam/) · [Slack](slack/) · [Blender](blender/) · [Audacity](audacity/) · [VLC y HandBrake](vlc/) · [Dropbox y Google Drive](dropbox-google-drive/).
 
 > Si tu Mac **puede** actualizar a una versión mayor de macOS, esta web no te va a decir que lo hagas: la idea es seguir con el sistema que tienes. Pero sí te dirá cuándo una app ya no tiene arreglo razonable en él.
 
@@ -88,27 +88,27 @@ Las apps que no son Electron suelen pedir un macOS nuevo porque enlazan framewor
 3. **Bloquea las actualizaciones automáticas**, o la app se "actualizará" a una versión que no abre.
 4. **Si faltan pocos símbolos, dylibs puente**; si es Electron, **el código de la app sobre un Electron antiguo**.
 
-Todo el detalle, con ejemplos reales: [técnicas que se repiten en Catalina](../macos-catalina). Y si usas un agente de IA, dale [AGENTS.md](../AGENTS.md) o directamente [este prompt](adaptar): sigue este método por ti.
+Todo el detalle, con ejemplos reales: [técnicas que se repiten en Catalina](../macos-catalina/). Y si usas un agente de IA, dale [AGENTS.md](../AGENTS.md) o directamente [este prompt](adaptar/): sigue este método por ti.
 
 ## Preguntas frecuentes
 
 **¿Puedo usar Claude en un Mac con Big Sur o Monterey?**
-La web [claude.ai](https://claude.ai) funciona en cualquier navegador reciente (Chrome 138 en Big Sur, 150 en Monterey, o Firefox actual). La app de escritorio y Claude Code oficiales piden macOS 13; en Catalina los hemos hecho funcionar sin actualizar, y en Big Sur y Monterey el mismo método debería servir, pero no está probado. Ver [Claude Code](claude-code) y [Claude Desktop](claude-desktop).
+La web [claude.ai](https://claude.ai) funciona en cualquier navegador reciente (Chrome 138 en Big Sur, 150 en Monterey, o Firefox actual). La app de escritorio y Claude Code oficiales piden macOS 13; en Catalina los hemos hecho funcionar sin actualizar, y en Big Sur y Monterey el mismo método debería servir, pero no está probado. Ver [Claude Code](claude-code/) y [Claude Desktop](claude-desktop/).
 
 **¿Qué navegador uso en un Mac con High Sierra o Mojave?**
-Firefox 115 ESR, que sigue recibiendo parches de seguridad hasta marzo de 2027. Chrome se quedó en la 116 en 2023 y ya no recibe parches. Ver [navegadores](navegadores).
+Firefox 115 ESR, que sigue recibiendo parches de seguridad hasta marzo de 2027. Chrome se quedó en la 116 en 2023 y ya no recibe parches. Ver [navegadores](navegadores/).
 
 **¿Es seguro usar versiones antiguas?**
 Una versión antigua ya no recibe parches de seguridad. Cada guía tiene una ficha con su riesgo. Úsalas con cuentas y sitios de confianza y verifica siempre la firma de lo que descargas.
 
 **¿Por qué una app hecha con Electron no abre en mi Mac antiguo?**
-Porque cada versión de Electron deja de funcionar en algún macOS: la última es la 19 en Sierra, la 26 en High Sierra y Mojave, la 32 en Catalina, la 37 en Big Sur y la 43 en Monterey. Busca una versión de la app con un Electron de tu sistema. Ver [Electron](electron).
+Porque cada versión de Electron deja de funcionar en algún macOS: la última es la 19 en Sierra, la 26 en High Sierra y Mojave, la 32 en Catalina, la 37 en Big Sur y la 43 en Monterey. Busca una versión de la app con un Electron de tu sistema. Ver [Electron](electron/).
 
 **¿Qué Xcode o Command Line Tools instalo en un Mac antiguo?**
-El último de tu sistema según Apple: 10.1 en High Sierra, 11.3.1 en Mojave, 12.4 en Catalina (probado), 13.2.1 en Big Sur y 14.2 en Monterey. Para Homebrew, MacPorts o Node bastan sus Command Line Tools. Ver [Xcode](xcode).
+El último de tu sistema según Apple: 10.1 en High Sierra, 11.3.1 en Mojave, 12.4 en Catalina (probado), 13.2.1 en Big Sur y 14.2 en Monterey. Para Homebrew, MacPorts o Node bastan sus Command Line Tools. Ver [Xcode](xcode/).
 
 **¿Qué driver de DisplayLink va en mi Mac antiguo?**
-4.3.1 en El Capitan, Sierra y High Sierra, 5.2.6 en Mojave, DisplayLink Manager 1.4.0 en Catalina (probado) y 1.9.0 en Big Sur. Ver [DisplayLink](displaylink).
+4.3.1 en El Capitan, Sierra y High Sierra, 5.2.6 en Mojave, DisplayLink Manager 1.4.0 en Catalina (probado) y 1.9.0 en Big Sur. Ver [DisplayLink](displaylink/).
 
 **¿Y OpenCore Legacy Patcher?**
 Esta web no lo usa ni lo recomienda: el objetivo es dejar el sistema como está y adaptar las apps.
@@ -122,4 +122,4 @@ Esta web no lo usa ni lo recomienda: el objetivo es dejar el sistema como está 
 - VS Code 1.85 último para 10.13/10.14 — [notas de la 1.85](https://code.visualstudio.com/updates/v1_85) · 1.106 último para Big Sur — [FAQ de VS Code](https://code.visualstudio.com/docs/supporting/faq)
 - Electron 27 deja 10.13/10.14 — [blog de Electron](https://www.electronjs.org/blog/electron-27-0) · Electron 33 deja 10.15 — [blog de Electron](https://www.electronjs.org/blog/electron-33-0)
 - Node.js 18: macOS ≥ 10.15 · Node.js 22: macOS ≥ 11 — `BUILDING.md` de [Node.js](https://github.com/nodejs/node)
-- Spotify: comprobado en la [guía de Spotify](../macos-catalina/spotify) (`LSMinimumSystemVersion` de cada versión)
+- Spotify: comprobado en la [guía de Spotify](../macos-catalina/spotify/) (`LSMinimumSystemVersion` de cada versión)

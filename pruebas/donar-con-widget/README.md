@@ -10,7 +10,7 @@ kofi_widget: true
 
 # Claude Code con Opus 5.5 en macOS 10.15 Catalina
 
-🇬🇧 [English version](README.en.md) · ¿Otra versión de macOS? Ver [Claude Code en Big Sur, Monterey, Mojave…](../../mac-antiguo/claude-code)
+🇬🇧 [English version](README.en.md) · ¿Otra versión de macOS? Ver [Claude Code en Big Sur, Monterey, Mojave…](../../mac-antiguo/claude-code/)
 
 > **Estado: ✅ funciona.** Claude Code en la terminal y en VS Code con los modelos actuales (`claude-opus-5-5`, Fable, Sonnet…) en un Mac con macOS 10.15 Catalina, **sin actualizar el sistema**.
 
@@ -42,7 +42,7 @@ Los pasos 1–4 de abajo son el **plan B**, el primer camino que usamos: la 2.1.
 | **2.1.112 con la versión parcheada** (plan B) | 2.1.112 que dice ser 2.1.280 | ✅ | No, y puede dejar de valer | Si las dylibs puente fallan |
 | **claude.ai en el navegador** | La web | ✅ | Sola | Si solo quieres chatear, sin tocar código |
 
-No hace falta actualizar macOS ni usar OpenCore Legacy Patcher. Para elegir entre la web, la app y Claude Code, mira [Claude en un Mac antiguo](../../mac-antiguo/claude).
+No hace falta actualizar macOS ni usar OpenCore Legacy Patcher. Para elegir entre la web, la app y Claude Code, mira [Claude en un Mac antiguo](../../mac-antiguo/claude/).
 
 ---
 
@@ -327,4 +327,4 @@ Instala la 2.1.112 con `npm install -g @anthropic-ai/claude-code@2.1.112` (arran
 No. Esta guía funciona en macOS 10.15.7 sin actualizar, sin OpenCore y sin desactivar SIP.
 
 **¿Funciona Claude Code en Big Sur, Monterey o Mojave?**
-No lo hemos probado. En Big Sur y Monterey el mismo método debería servir; en Mojave y High Sierra es más difícil porque falta Node 18. Lo que sabemos de cada sistema está en [Claude Code en un Mac antiguo](../../mac-antiguo/claude-code).
+No lo hemos probado. En Big Sur y Monterey el mismo método debería servir; en Mojave y High Sierra es más difícil porque falta Node 18. Lo que sabemos de cada sistema está en [Claude Code en un Mac antiguo](../../mac-antiguo/claude-code/).

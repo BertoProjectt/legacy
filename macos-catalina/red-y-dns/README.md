@@ -14,7 +14,7 @@ Problemas de red que aparecieron al usar apps modernas en Catalina y cómo se re
 
 ## 1. Webs que no cargan por el DNS del operador
 
-**Síntoma:** en el navegador interno de [Claude Desktop](../claude-desktop) `example.com` abría `chrome-error`, aunque otras webs (Wikipedia, DuckDuckGo) iban bien.
+**Síntoma:** en el navegador interno de [Claude Desktop](../claude-desktop/) `example.com` abría `chrome-error`, aunque otras webs (Wikipedia, DuckDuckGo) iban bien.
 
 **Causa:** el DNS del operador de casa (`212.166.x.x`) no resolvía ese dominio.
 
@@ -59,16 +59,16 @@ curl: (35) error:1400442E:SSL routines:CONNECT_CR_SRVR_HELLO:tlsv1 alert protoco
 
 Salidas:
 
-- Python 3.12 de `uv` ([`../uv-python-graphify`](../uv-python-graphify)) trae OpenSSL moderno.
+- Python 3.12 de `uv` ([`../uv-python-graphify`](../uv-python-graphify/)) trae OpenSSL moderno.
 - `curl` de MacPorts (`sudo port install curl`).
-- Buscar otra fuente de la descarga (ver [`../ffmpeg`](../ffmpeg)).
+- Buscar otra fuente de la descarga (ver [`../ffmpeg`](../ffmpeg/)).
 
 ## 4. Descargas oficiales que dan 403
 
 Algunos servidores bloquean clientes que no son navegador o ya no sirven versiones antiguas:
 
 - **Claude Desktop:** la URL se saca de `https://formulae.brew.sh/api/cask/claude.json`.
-- **Spotify antiguo:** `upgrade.scdn.co` da 403; copia original en el Internet Archive con `…/web/<timestamp>id_/<url>` (ver [`../spotify`](../spotify)).
+- **Spotify antiguo:** `upgrade.scdn.co` da 403; copia original en el Internet Archive con `…/web/<timestamp>id_/<url>` (ver [`../spotify`](../spotify/)).
 - Siempre que sea posible, **verifica la firma de código** (`codesign -dvv`) del archivo descargado.
 
 ¿Otro macOS? Mira [Python y Homebrew en cada macOS antiguo](../../mac-antiguo/python-homebrew/).
