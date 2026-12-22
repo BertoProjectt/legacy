@@ -17,16 +17,20 @@ const SWAP_MS = 500;     // screen logo change
 const STAGE = { width: 8.812, deckY: -2.596, w: 8.811, h: 5.689, d: 8.836, R: 7.288 };
 const LID = { tilt: 0.4398, hinge: [0, 0.86, -10.3], bottom: 0.42, w: 31.4, h: 21.3, sw: 28.65, sh: 17.9, sv: 11.45 }; // cm, as in modelo.py
 
-// Apps from the guides, shown on the screen in their own colour over a dark brand-tinted background
-// (last colour: the light the screen throws on the keyboard)
+// Every app with a guide, shown on the screen in its own colours (assets/models/logos/<name>.svg) over a dark background
+// tinted with the brand colour, which is also the light the screen throws on the keyboard. The first one is on the poster.
 const SCREENS = [
-  ['claude', '#2a1d18', '#141010', '#d97757'],
-  ['vscode', '#0d2a44', '#0a1420', '#2f8fdc'],
-  ['spotify', '#1c2a20', '#0f0f10', '#1ed760'],
-  ['ffmpeg', '#16301b', '#0c140e', '#3f9c46'],
-  ['python', '#1c2a3d', '#0e1520', '#5a8fc0'],
-  ['alexa', '#0b2c38', '#081419', '#22b8e0'],
-  ['graphify', '#1d2433', '#0e121a', '#8a9cc8']
+  ['claude', '#d97757'], ['chrome', '#4c8bf5'], ['vscode', '#2f8fdc'], ['spotify', '#1ed760'],
+  ['chatgpt', '#d8d8dc'], ['discord', '#5865f2'], ['firefox', '#ff7139'], ['office', '#eb3c00'],
+  ['whatsapp', '#25d366'], ['claude-code', '#d97757'], ['steam', '#9fb4c8'], ['blender', '#ea7600'],
+  ['github', '#d8d8dc'], ['zoom', '#0b5cff'], ['gemini', '#4c8bf5'], ['python', '#5a8fc0'],
+  ['vlc', '#ff8800'], ['telegram', '#2aabee'], ['slack', '#e01e5a'], ['obsidian', '#a78bfa'],
+  ['ffmpeg', '#3f9c46'], ['notion', '#d8d8dc'], ['brave', '#fb542b'], ['google-drive', '#ffcf48'],
+  ['codex', '#8f8cff'], ['dropbox', '#0061ff'], ['node', '#539e43'], ['signal', '#3a76f0'],
+  ['obs', '#b8bcc8'], ['postman', '#ff6c37'], ['edge', '#1fb0c9'], ['homebrew', '#fbb040'],
+  ['deepseek', '#4d6bfe'], ['libreoffice', '#18a303'], ['xcode', '#1c9cf0'], ['audacity', '#5b7cff'],
+  ['electron', '#9feaf9'], ['git', '#de4c36'], ['opera', '#ff1b2d'], ['uv', '#de5fe9'],
+  ['alexa', '#22b8e0'], ['graphify', '#8a9cc8']
 ];
 const AUTO_SPEED = 0.35; // rad/s when idle
 
@@ -127,25 +131,26 @@ async function start() {
     t.anisotropy = maxAniso; t.flipY = false; t.needsUpdate = true;
     return t;
   };
-  const [gltf, ao, glow, logos] = await Promise.all([
+  // Logos are rasterised once, when they arrive; screens whose logo is not here yet are skipped
+  const LOGO = 230, logos = [];
+  const loadLogo = async (i) => {
+    const img = await loadImg('/assets/models/logos/' + SCREENS[i][0] + '.svg');
+    if (!img) return;
+    const c = document.createElement('canvas'); c.width = c.height = LOGO;
+    c.getContext('2d').drawImage(img, 0, 0, LOGO, LOGO);
+    logos[i] = c;
+  };
+  const [gltf, ao, glow] = await Promise.all([
     loader.loadAsync('/assets/models/mac.glb'),
     loadTex('deck.jpg'), loadTex('glow.jpg'),
-    Promise.all(SCREENS.map(([n]) => loadImg('/assets/models/logos/' + n + '.svg')))
+    loadLogo(0)
   ]);
-  // One texture per screen: logo centred, all the same size, no text
-  const screenTexs = SCREENS.map(([, c1, c2], i) => {
-    const c = document.createElement('canvas'); c.width = 1024; c.height = 640;
-    const x = c.getContext('2d');
-    const g = x.createRadialGradient(512, 230, 40, 512, 320, 720);
-    g.addColorStop(0, c1); g.addColorStop(1, c2);
-    x.fillStyle = g; x.fillRect(0, 0, 1024, 640);
-    const S = 230;
-    if (logos[i]) x.drawImage(logos[i], 512 - S / 2, 320 - S / 2, S, S);
-    const t = new THREE.CanvasTexture(c);
-    t.colorSpace = THREE.SRGBColorSpace; t.flipY = false; t.anisotropy = maxAniso;
-    return t;
-  });
-  const glows = SCREENS.map((v) => new THREE.Color(v[3]));
+  // One texture for the screen, redrawn on every change: logo centred, all the same size, no text
+  const glows = SCREENS.map((v) => new THREE.Color(v[1]));
+  const sctx = Object.assign(document.createElement('canvas'), { width: 1024, height: 640 }).getContext('2d');
+  const screenTex = new THREE.CanvasTexture(sctx.canvas);
+  screenTex.colorSpace = THREE.SRGBColorSpace; screenTex.flipY = false; screenTex.anisotropy = maxAniso;
+  const tint = (hex, k) => 'rgb(' + [1, 3, 5].map((p) => Math.round(parseInt(hex.slice(p, p + 2), 16) * k + 15 * (1 - k))).join() + ')';
 
   const std = (o) => new THREE.MeshStandardMaterial(o);
   const decal = (w, h, draw, o) => {
@@ -154,7 +159,7 @@ async function start() {
     return std({ map: t, transparent: true, polygonOffset: true, polygonOffsetFactor: -2, ...o });
   };
   const lit = { aoMap: ao, emissiveMap: glow, emissive: glows[0].clone() }; // baked shadows + screen light
-  const screenMat = std({ color: 0x000000, roughness: 0.05, emissive: 0xffffff, emissiveMap: screenTexs[0], envMap: scene.environment, envMapIntensity: 0.16, toneMapped: false });
+  const screenMat = std({ color: 0x000000, roughness: 0.05, emissive: 0xffffff, emissiveMap: screenTex, envMap: scene.environment, envMapIntensity: 0.16, toneMapped: false });
   // Bead-blasted aluminium: a very fine grain that only shows up close
   const gc = document.createElement('canvas'); gc.width = gc.height = 256;
   const gx = gc.getContext('2d'), gd = gx.createImageData(256, 256);
@@ -185,7 +190,7 @@ async function start() {
     }, { roughness: 0.3 })
   };
   const v3 = () => ({ value: new THREE.Vector3() });
-  const U = { lidC: v3(), lidU: v3(), lidV: v3(), lidN: v3(), lidMap: { value: screenTexs[0] }, lidBack: { value: new THREE.Color(0.42, 0.42, 0.43) },
+  const U = { lidC: v3(), lidU: v3(), lidV: v3(), lidN: v3(), lidMap: { value: screenTex }, lidBack: { value: new THREE.Color(0.42, 0.42, 0.43) },
     lidScreen: { value: new THREE.Vector4(0, (LID.sv - LID.bottom - LID.h / 2) / (LID.h / 2), LID.sw / LID.w, LID.sh / LID.h) } };
   mirrorLid(mats.aluminium, U, 0.42, 0.62); mirrorLid(mats.trackpad, U, 0.36, 0.6); mirrorLid(mats.key, U, 0.5, 0.8); mirrorLid(mats.black, U, 0.5, 0.8);
   const model = gltf.scene;
@@ -197,8 +202,14 @@ async function start() {
   });
   const litMats = [mats.aluminium, mats.trackpad, mats.key];
   const GLOW = [0.09, 0.09, 0.006];
+  let shownScreen = 0;
   const showScreen = (i) => {
-    screenMat.emissiveMap = U.lidMap.value = screenTexs[i];
+    shownScreen = i;
+    const g = sctx.createRadialGradient(512, 230, 40, 512, 320, 720);
+    g.addColorStop(0, tint(SCREENS[i][1], 0.14)); g.addColorStop(1, tint(SCREENS[i][1], 0.03));
+    sctx.fillStyle = g; sctx.fillRect(0, 0, 1024, 640);
+    if (logos[i]) sctx.drawImage(logos[i], 512 - LOGO / 2, 320 - LOGO / 2);
+    screenTex.needsUpdate = true;
     litMats.forEach((m, k) => m.emissive.copy(glows[i]).multiplyScalar(GLOW[k]));
   };
   showScreen(0);
@@ -271,6 +282,7 @@ async function start() {
 
   // Drag to rotate (horizontal spins 360°, vertical tilts a little). Vertical page scroll still works on touch.
   let ry = fixedRy !== null ? fixedRy : -0.5, rx = 0, vy = 0, vx = 0, dragging = false, lastX = 0, lastY = 0, idleAt = performance.now();
+  let swapAt = 0;
   let t0 = 0; // set when the live canvas replaces the poster
   const el = renderer.domElement;
   el.addEventListener('pointerdown', (e) => {
@@ -315,8 +327,12 @@ async function start() {
       if (!reduce && now - idleAt > 1200) ry += AUTO_SPEED * dt * Math.min(1, (now - idleAt - 1200) / 1500);
     }
     // screen logos: hard cut every SWAP_MS
-    const si = reduce ? 0 : Math.floor(Math.max(0, now - t0) / SWAP_MS) % screenTexs.length;
-    if (screenMat.emissiveMap !== screenTexs[si]) showScreen(si);
+    if (!reduce && now >= swapAt) {
+      let i = shownScreen;
+      do i = (i + 1) % SCREENS.length; while (i && !logos[i]);
+      if (i !== shownScreen) showScreen(i);
+      swapAt = Math.max(swapAt + SWAP_MS, now);
+    }
     pivot.rotation.y = ry;
     placeCamera(rx); // vertical drag moves the camera up/down instead of tilting the laptop
     const bob = reduce ? 0 : Math.sin(Math.max(0, now - t0) / 1100) * 0.35;
@@ -331,7 +347,7 @@ async function start() {
   shadow.material.opacity = 0.9;
   pivot.rotation.y = ry;
   resize();
-  [...screenTexs, ao, glow, grainTex].forEach((t) => renderer.initTexture(t));
+  [screenTex, ao, glow, grainTex].forEach((t) => renderer.initTexture(t));
   await renderer.compileAsync(scene, camera);
   shown = true;
   draw();
@@ -340,7 +356,9 @@ async function start() {
   mount.classList.add('ready', 'live');
   new ResizeObserver(resize).observe(mount);
   t0 = last = idleAt = performance.now();
+  swapAt = t0 + SWAP_MS;
   requestAnimationFrame(frame);
+  if (!reduce) for (let i = 1; i < SCREENS.length; i++) loadLogo(i); // the other logos load once the laptop is on
   if (params.has('debug')) { window.__macFrame = (t) => { last = t - 16; forced = true; frame(t); forced = false; }; window.__macSet = (v) => { ry = v; vy = 0; }; }
 }
 

@@ -179,6 +179,8 @@ Y si te ha ahorrado horas, puedes devolver un poco. Así las guías siguen siend
 
 Modelo 3D del MacBook de la web: hecho para este proyecto con Blender (el MacBook Pro Retina de 13" de 2013 en el que se prueban las guías); se genera con [`_tools/mac3d/modelo.py`](_tools/mac3d/modelo.py).
 
+Los logos de su pantalla son marcas de sus dueños y solo identifican las apps de las guías (SVG de Iconify Logos, Simple Icons, Devicon y Lobe Icons).
+
 ## Aviso
 
 Sin relación con Anthropic, Spotify, Microsoft ni ningún otro fabricante. Algunos pasos (como cambiar la versión que declara Claude Code) esquivan comprobaciones del fabricante y pueden dejar de funcionar en cualquier momento o chocar con sus condiciones: léelas antes. Todo se usa bajo tu responsabilidad.
