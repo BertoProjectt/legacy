@@ -49,6 +49,14 @@ tail ~/Library/Logs/claude-despierto.log
 # remove: launchctl unload -w ~/Library/LaunchAgents/com.usuario.claude-despierto.plist
 ```
 
+If it doesn't connect, check the end of `~/Library/Logs/claude-remote-control-server.log` (tested on 2026-12-22 with Claude Code 2.1.355):
+
+| It says | Cause | Fix |
+|---|---|---|
+| `Error: Workspace not trusted` | Nobody has accepted the folder trust prompt | `cd ~/claude-movil && ~/.local/bin/claude`, accept and leave with `/exit` |
+| `Error: You must be logged in to use Remote Control` | Not signed in. We saw it once while signed in, just as the key was being renewed | Wait for the next try (1 minute). If it keeps happening, run `claude` and use `/login` |
+| An old version starts | The script's `PATH` found the npm or nvm `claude` first | Use the current script: it calls `~/.local/bin/claude` by its full path |
+
 On another macOS? See [Claude Code on every old macOS](../../mac-antiguo/claude-code/README.en.md).
 
 ## FAQ

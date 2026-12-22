@@ -60,7 +60,7 @@ Al lanzarlo pide una confirmación única para activar Remote Control. Cuando di
 [`claude-despierto.sh`](claude-despierto.sh), lanzado por un LaunchAgent al iniciar sesión, cada 15 s mira si Claude Desktop está abierto y, mientras lo esté:
 
 1. **Mantiene el Mac despierto** con `caffeinate -i -s -w <pid de Claude>` (la pantalla sí puede apagarse).
-2. **Mantiene el servidor `claude remote-control`** encendido (como mucho un intento cada 5 minutos si falla). Se arranca con `script -q /dev/null` y un `sleep` como entrada para que tenga una terminal.
+2. **Mantiene el servidor `claude remote-control`** encendido (como mucho un intento por minuto si falla), con el Claude Code de `~/.local/bin/claude`. Se arranca con `script -q /dev/null` y un `sleep` como entrada para que tenga una terminal.
 
 Al cerrar Claude lo para todo. Detalles de Catalina:
 
@@ -84,6 +84,14 @@ tail ~/Library/Logs/claude-despierto.log
 pmset -g assertions | grep -i caffeinate      # caffeinate impidiendo el reposo en nombre de Claude
 tail ~/Library/Logs/claude-remote-control-server.log
 ```
+
+Si no conecta, mira el final de `claude-remote-control-server.log` (probado el 2026-12-22 con Claude Code 2.1.355):
+
+| Sale | Causa | Solución |
+|---|---|---|
+| `Error: Workspace not trusted` | Nadie ha aceptado la confianza de la carpeta | `cd ~/claude-movil && ~/.local/bin/claude`, acepta y sal con `/exit` |
+| `Error: You must be logged in to use Remote Control` | No hay sesión iniciada. A nosotros nos salió una vez con la sesión bien, justo cuando se renovaba la clave | Espera al siguiente intento (1 minuto). Si se repite, ejecuta `claude` y usa `/login` |
+| Arranca una versión antigua | El `PATH` del script encontraba antes el `claude` de npm o nvm | Usa el script actual: llama a `~/.local/bin/claude` por su ruta completa |
 
 Quitarlo:
 
