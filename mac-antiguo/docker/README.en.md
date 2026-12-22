@@ -1,0 +1,74 @@
+# Docker Desktop on an old Mac: the last version for each macOS
+
+🇪🇸 [Versión en español](README.md)
+
+> **Status: 📚 reference, not tested on a Mac.** Which **Docker Desktop** installs on **macOS 10.14 Mojave, 10.15 Catalina, 11 Big Sur, 12 Monterey and 13 Ventura**, per Docker's official release notes. The current one needs macOS 14.
+
+## Last Docker Desktop version for each macOS
+
+| macOS | Last Docker Desktop | Why |
+|---|---|---|
+| macOS 10.14 Mojave | **4.11.1** | 4.12.0 raised the minimum to macOS 10.15 |
+| **macOS 10.15 Catalina** | **4.15.0** | 4.16.0 raised the minimum to macOS 11 |
+| macOS 11 Big Sur | **4.24.2** | 4.25.0 raised the minimum to macOS 12 |
+| macOS 12 Monterey | **4.41.2** | 4.42.0 raised the minimum to macOS 13.3 |
+| macOS 13 Ventura | **4.48.0** | 4.49.0 raised the minimum to macOS 14 |
+| macOS 14 or later | Current | — |
+
+**What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
+
+**In short:** on Catalina, Docker Desktop 4.15.0; on Big Sur, 4.24.2; on Monterey, 4.41.2. Docker only supports the current macOS and the two before it, so those versions no longer get patches.
+
+| Fact sheet | |
+|---|---|
+| Status | 📚 Reference: per the vendor, not tested here |
+| Source | Docker Desktop's release notes |
+| Price | Free for personal use, education and small businesses |
+| Reviewed | December 2026 |
+
+## How to install it
+
+1. Open [Docker's release notes](https://docs.docker.com/desktop/release-notes/) and find the number for your macOS.
+2. Download the Mac `.dmg`: **Intel chip** on an Intel Mac, **Apple chip** on an M1 or later.
+3. Open the `.dmg` and drag **Docker** to **Applications**.
+4. Before opening it, check its version and the macOS it needs:
+
+   ```bash
+   /usr/libexec/PlistBuddy -c 'Print CFBundleShortVersionString' -c 'Print LSMinimumSystemVersion' /Applications/Docker.app/Contents/Info.plist
+   ```
+
+5. In Docker's settings, turn off automatic updates. If you accept one, the new version won't open on your macOS.
+
+## If it fails or runs slowly
+
+- Docker Desktop creates a virtual machine with its own memory. On a Mac with 8 GB, lower its memory to 2 GB in **Settings → Resources**.
+- On an Intel Mac, check that the processor supports virtualization: `sysctl kern.hv_support` must print `1`.
+- An old version ships an old Docker engine and an old Compose. If a project needs a newer feature, there's no fix within that version.
+- Don't open ports to the internet from an unpatched version: use it only for development on your Mac.
+
+## FAQ
+
+**What is the last Docker Desktop version for macOS Catalina?**
+Docker Desktop 4.15.0, from December 2022. Version 4.16.0 already needs macOS 11, per Docker's notes.
+
+**Which Docker Desktop works on macOS Big Sur?**
+4.24.2. From 4.25.0 on you need macOS 12.
+
+**Which Docker Desktop should I install on macOS Monterey?**
+4.41.2. Version 4.42.0 needs macOS 13.3.
+
+**Does Docker Desktop work on Mojave?**
+The last one with support is 4.11.1: 4.12.0 raised the minimum to macOS 10.15.
+
+**Why does Docker say my macOS is incompatible?**
+Because the website always gives you the current version, which needs macOS 14. Download the one for your macOS from the release notes.
+
+## Sources
+
+- [Docker Desktop: release notes](https://docs.docker.com/desktop/release-notes/)
+- [Docker Desktop: Mac requirements](https://docs.docker.com/desktop/setup/install/mac-install/)
+- [Docker: end of macOS 10.14 support](https://www.docker.com/blog/what-you-need-to-know-about-macos-x-10-14-deprecation/)
+
+Everything else that runs on your system: [Sierra and El Capitan](../sierra/README.en.md) · [High Sierra](../high-sierra/README.en.md) · [Mojave](../mojave/README.en.md) · [Catalina](../../macos-catalina/README.en.md) · [Big Sur](../big-sur/README.en.md) · [Monterey](../monterey/README.en.md).
+
+[← Modern apps on an old Mac](../README.en.md)

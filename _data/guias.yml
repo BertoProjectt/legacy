@@ -100,6 +100,11 @@
   en: "Minecraft on an old Mac"
   es_txt: "Qué versión elegir si la actual no arranca."
   en_txt: "Which version to pick if the current one won't start."
+- dir: mac-antiguo/docker
+  es: "Último Docker para tu Mac"
+  en: "Last Docker for your Mac"
+  es_txt: "El de cada macOS: 4.15.0 en Catalina, 4.24.2 en Big Sur."
+  en_txt: "The one for each macOS: 4.15.0 on Catalina, 4.24.2 on Big Sur."
 - dir: mac-antiguo/obs
   es: Último OBS para tu Mac
   en: Last OBS for your Mac

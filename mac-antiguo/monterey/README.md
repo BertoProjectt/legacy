@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop** que funciona en **macOS 12 Monterey**, sin actualizar el sistema. Sale de las notas oficiales de cada fabricante ([fuentes](../#fuentes)); lo que no está probado en Monterey se dice.
 
-**Las 40 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-12-monterey).
+**Las 41 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-12-monterey).
 
 > **¿Quieres la versión actual de una app que pide macOS 13 (Chrome, Discord, Signal, Notion, la app de ChatGPT…)?** En Catalina las hemos adaptado con dylibs puente ([ver la lista](../../macos-catalina/)). En Monterey faltan menos funciones, y [el prompt para adaptar](../adaptar/) le explica a Claude Code cómo hacer lo mismo. Sin probar en Monterey.
 
@@ -29,6 +29,7 @@
 | **[Photoshop](../photoshop/)** | **25 (2024)** |
 | **[Microsoft Teams](../teams/)** | En la web, con Firefox actual |
 | **[Minecraft Java](../minecraft/)** | Actual, con gráfica compatible con Vulkan 1.3 |
+| **[Docker Desktop](../docker/)** | **4.41.2** |
 | **[OBS Studio](../obs/)** | **32.1.2** |
 | **[Steam](../steam/)** | Actual |
 | **[Slack](../slack/)** | En la web, con Firefox actual |

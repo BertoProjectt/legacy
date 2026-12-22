@@ -4,7 +4,7 @@
 
 > **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 12 Monterey**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on Monterey is labelled.
 
-**All 40 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-12-monterey).
+**All 41 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-12-monterey).
 
 > **Want the current version of an app that asks for macOS 13 (Chrome, Discord, Signal, Notion, the ChatGPT app…)?** On Catalina we adapted them with bridge dylibs ([see the list](../../macos-catalina/README.en.md)). On Monterey fewer functions are missing, and [the adaptation prompt](../adaptar/README.en.md) tells Claude Code how to do the same. Untested on Monterey.
 
@@ -29,6 +29,7 @@
 | **[Photoshop](../photoshop/README.en.md)** | **25 (2024)** |
 | **[Microsoft Teams](../teams/README.en.md)** | On the web, in current Firefox |
 | **[Minecraft Java](../minecraft/README.en.md)** | Current, with a Vulkan 1.3 graphics card |
+| **[Docker Desktop](../docker/README.en.md)** | **4.41.2** |
 | **[OBS Studio](../obs/README.en.md)** | **32.1.2** |
 | **[Steam](../steam/README.en.md)** | Current |
 | **[Slack](../slack/README.en.md)** | On the web, in current Firefox |

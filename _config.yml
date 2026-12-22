@@ -554,6 +554,20 @@ defaults:
       locale: es_ES
       description: "Minecraft Java en Catalina, Big Sur y Monterey: qué pide el lanzador, qué pide el juego desde julio de 2026 y qué versión elegir si la actual no arranca."
   - scope:
+      path: "mac-antiguo/docker/README.en.md"
+    values:
+      title: "Last Docker Desktop for Catalina, Big Sur and Monterey"
+      lang: en
+      locale: en_US
+      description: "The last Docker Desktop for each macOS: 4.15.0 on Catalina, 4.24.2 on Big Sur, 4.41.2 on Monterey, 4.11.1 on Mojave. Where to download it."
+  - scope:
+      path: "mac-antiguo/docker/README.md"
+    values:
+      title: "Último Docker Desktop para Catalina, Big Sur y Monterey"
+      lang: es
+      locale: es_ES
+      description: "La última versión de Docker Desktop para cada macOS: 4.15.0 en Catalina, 4.24.2 en Big Sur, 4.41.2 en Monterey y 4.11.1 en Mojave. De dónde bajarla."
+  - scope:
       path: "mac-antiguo/obs/README.en.md"
     values:
       title: "OBS for macOS Catalina, Mojave, High Sierra: last version"
@@ -881,14 +895,14 @@ defaults:
       title: "Last Spotify for Mojave, Catalina, Big Sur and Monterey (2026)"
       lang: en
       locale: en_US
-      description: "Last Spotify version for each old macOS: 1.2.20.1218 for High Sierra and Mojave, 1.2.37.701 for Catalina, 1.2.66.447 for Big Sur, 1.2.98.301 for Monterey."
+      description: "Last Spotify for each old macOS, with the original download: Sierra 1.1.89, High Sierra and Mojave 1.2.20, Catalina 1.2.37.701, Big Sur 1.2.66, Monterey 1.2.98."
   - scope:
       path: "mac-antiguo/spotify/README.md"
     values:
       title: "Última Spotify para Mojave, Catalina, Big Sur y Monterey (2026)"
       lang: es
       locale: es_ES
-      description: "Última versión de Spotify para cada macOS antiguo: 1.2.20.1218 en High Sierra y Mojave, 1.2.37.701 en Catalina, 1.2.66.447 en Big Sur, 1.2.98.301 en Monterey."
+      description: "Último Spotify para cada macOS, con la descarga original: Sierra 1.1.89, High Sierra y Mojave 1.2.20, Catalina 1.2.37.701, Big Sur 1.2.66 y Monterey 1.2.98."
   - scope:
       path: "mac-antiguo/vscode/README.en.md"
     values:

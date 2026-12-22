@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](README.en.md)
 
-> **Estado: 📚 referencia (✅ probado en Catalina).** Elige tu sistema y verás, en una sola lista, la **última versión de Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord, ChatGPT, Obsidian, Signal, Notion, Brave, Postman, Photoshop, Teams, Minecraft, OBS, Steam, Slack, Blender, Audacity, VLC, Dropbox y más** que funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, sin actualizar macOS. Cada app enlaza a su página con descargas y fuentes oficiales.
+> **Estado: 📚 referencia (✅ probado en Catalina).** Elige tu sistema y verás, en una sola lista, la **última versión de Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord, ChatGPT, Obsidian, Signal, Notion, Brave, Postman, Photoshop, Docker, Teams, Minecraft, OBS, Steam, Slack, Blender, Audacity, VLC, Dropbox y más** que funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, sin actualizar macOS. Cada app enlaza a su página con descargas y fuentes oficiales.
 
 | Ficha | |
 |---|---|
@@ -58,6 +58,7 @@
 | [Photoshop](../photoshop/) | Sin datos | — Sin datos |
 | [Microsoft Teams](../teams/) | No: ningún navegador llega al mínimo | ❌ No funciona |
 | [Minecraft Java](../minecraft/) | No: el lanzador ya no tiene soporte | ❌ No funciona |
+| [Docker Desktop](../docker/) | Sin datos | — Sin datos |
 | [OBS Studio](../obs/) | **21.1.1** | 📚 Según el fabricante |
 | [Steam](../steam/) | No: el cliente ya no tiene soporte | ❌ No funciona |
 | [Slack](../slack/) | No: ningún navegador llega al mínimo | ❌ No funciona |
@@ -105,6 +106,7 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [Photoshop](../photoshop/) | Sin datos | — Sin datos |
 | [Microsoft Teams](../teams/) | No: ningún navegador llega al mínimo | ❌ No funciona |
 | [Minecraft Java](../minecraft/) | No: el lanzador ya no tiene soporte | ❌ No funciona |
+| [Docker Desktop](../docker/) | Sin datos | — Sin datos |
 | [OBS Studio](../obs/) | **24.0.6** | 📚 Según el fabricante |
 | [Steam](../steam/) | No: el cliente ya no tiene soporte | ❌ No funciona |
 | [Slack](../slack/) | No: ningún navegador llega al mínimo | ❌ No funciona |
@@ -152,6 +154,7 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [Photoshop](../photoshop/) | **21 (2020)** | 📚 Según el fabricante |
 | [Microsoft Teams](../teams/) | No: ningún navegador llega al mínimo | ❌ No funciona |
 | [Minecraft Java](../minecraft/) | No: el lanzador ya no tiene soporte | ❌ No funciona |
+| [Docker Desktop](../docker/) | Sin datos | — Sin datos |
 | [OBS Studio](../obs/) | **27.2.4** | 📚 Según el fabricante |
 | [Steam](../steam/) | No: el cliente ya no tiene soporte | ❌ No funciona |
 | [Slack](../slack/) | No: ningún navegador llega al mínimo | ❌ No funciona |
@@ -199,6 +202,7 @@ Más detalle de este sistema: [macOS 10.13 High Sierra](../high-sierra/).
 | [Photoshop](../photoshop/) | **22 (2021)** | 📚 Según el fabricante |
 | [Microsoft Teams](../teams/) | No: ningún navegador llega al mínimo | ❌ No funciona |
 | [Minecraft Java](../minecraft/) | No: el lanzador ya no tiene soporte | ❌ No funciona |
+| [Docker Desktop](../docker/) | **4.11.1** | 📚 Según el fabricante |
 | [OBS Studio](../obs/) | **27.2.4** | 📚 Según el fabricante |
 | [Steam](../steam/) | No: el cliente ya no tiene soporte | ❌ No funciona |
 | [Slack](../slack/) | No: ningún navegador llega al mínimo | ❌ No funciona |
@@ -246,6 +250,7 @@ Más detalle de este sistema: [macOS 10.14 Mojave](../mojave/).
 | [Photoshop](../photoshop/) | **23 (2022)** | 📚 Según el fabricante |
 | [Microsoft Teams](../teams/) | **En la web, con Firefox actual** | 📚 Según el fabricante |
 | [Minecraft Java](../minecraft/) | Lanzador ✅; el juego actual puede arrancar, sin garantía | ❔ Sin probar |
+| [Docker Desktop](../docker/) | **4.15.0** | 📚 Según el fabricante |
 | [OBS Studio](../obs/) | **29.0.2** | 📚 Según el fabricante |
 | [Steam](../steam/) | No: el cliente ya no tiene soporte | ❌ No funciona |
 | [Slack](../slack/) | **En la web, con Firefox actual** | 📚 Según el fabricante |
@@ -293,6 +298,7 @@ Todas las guías paso a paso de Catalina: [macOS Catalina](../../macos-catalina/
 | [Photoshop](../photoshop/) | **25 (2024)** | 📚 Según el fabricante |
 | [Microsoft Teams](../teams/) | **En la web, con Firefox actual** | 📚 Según el fabricante |
 | [Minecraft Java](../minecraft/) | Lanzador ✅; el juego actual puede arrancar, sin garantía | ❔ Sin probar |
+| [Docker Desktop](../docker/) | **4.24.2** | 📚 Según el fabricante |
 | [OBS Studio](../obs/) | **31.0.4** | 📚 Según el fabricante |
 | [Steam](../steam/) | No: el cliente ya no tiene soporte | ❌ No funciona |
 | [Slack](../slack/) | **En la web, con Firefox actual** | 📚 Según el fabricante |
@@ -340,6 +346,7 @@ Más detalle de este sistema: [macOS 11 Big Sur](../big-sur/).
 | [Photoshop](../photoshop/) | **25 (2024)** | 📚 Según el fabricante |
 | [Microsoft Teams](../teams/) | **En la web, con Firefox actual** | 📚 Según el fabricante |
 | [Minecraft Java](../minecraft/) | **Actual, con gráfica compatible con Vulkan 1.3** | 📚 Según el fabricante |
+| [Docker Desktop](../docker/) | **4.41.2** | 📚 Según el fabricante |
 | [OBS Studio](../obs/) | **32.1.2** | 📚 Según el fabricante |
 | [Steam](../steam/) | **Actual** | 📚 Según el fabricante |
 | [Slack](../slack/) | **En la web, con Firefox actual** | 📚 Según el fabricante |

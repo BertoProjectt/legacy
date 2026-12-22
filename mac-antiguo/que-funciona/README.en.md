@@ -2,7 +2,7 @@
 
 🇪🇸 [Versión en español](README.md)
 
-> **Status: 📚 reference (✅ tested on Catalina).** Pick your system and see, in one list, the **last version of Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord, ChatGPT, Obsidian, Signal, Notion, Brave, Postman, Photoshop, Teams, Minecraft, OBS, Steam, Slack, Blender, Audacity, VLC, Dropbox and more** that runs on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, without upgrading macOS. Each app links to its page with downloads and official sources.
+> **Status: 📚 reference (✅ tested on Catalina).** Pick your system and see, in one list, the **last version of Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord, ChatGPT, Obsidian, Signal, Notion, Brave, Postman, Photoshop, Docker, Teams, Minecraft, OBS, Steam, Slack, Blender, Audacity, VLC, Dropbox and more** that runs on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, without upgrading macOS. Each app links to its page with downloads and official sources.
 
 | Fact sheet | |
 |---|---|
@@ -58,6 +58,7 @@ Not sure which one you have? Apple menu → **About This Mac**, or in Terminal: 
 | [Photoshop](../photoshop/README.en.md) | No data | — No data |
 | [Microsoft Teams](../teams/README.en.md) | No: no browser meets the minimum | ❌ Doesn't work |
 | [Minecraft Java](../minecraft/README.en.md) | No: the launcher is no longer supported | ❌ Doesn't work |
+| [Docker Desktop](../docker/README.en.md) | No data | — No data |
 | [OBS Studio](../obs/README.en.md) | **21.1.1** | 📚 Per the vendor |
 | [Steam](../steam/README.en.md) | No: the client is no longer supported | ❌ Doesn't work |
 | [Slack](../slack/README.en.md) | No: no browser meets the minimum | ❌ Doesn't work |
@@ -105,6 +106,7 @@ More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 | [Photoshop](../photoshop/README.en.md) | No data | — No data |
 | [Microsoft Teams](../teams/README.en.md) | No: no browser meets the minimum | ❌ Doesn't work |
 | [Minecraft Java](../minecraft/README.en.md) | No: the launcher is no longer supported | ❌ Doesn't work |
+| [Docker Desktop](../docker/README.en.md) | No data | — No data |
 | [OBS Studio](../obs/README.en.md) | **24.0.6** | 📚 Per the vendor |
 | [Steam](../steam/README.en.md) | No: the client is no longer supported | ❌ Doesn't work |
 | [Slack](../slack/README.en.md) | No: no browser meets the minimum | ❌ Doesn't work |
@@ -152,6 +154,7 @@ More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 | [Photoshop](../photoshop/README.en.md) | **21 (2020)** | 📚 Per the vendor |
 | [Microsoft Teams](../teams/README.en.md) | No: no browser meets the minimum | ❌ Doesn't work |
 | [Minecraft Java](../minecraft/README.en.md) | No: the launcher is no longer supported | ❌ Doesn't work |
+| [Docker Desktop](../docker/README.en.md) | No data | — No data |
 | [OBS Studio](../obs/README.en.md) | **27.2.4** | 📚 Per the vendor |
 | [Steam](../steam/README.en.md) | No: the client is no longer supported | ❌ Doesn't work |
 | [Slack](../slack/README.en.md) | No: no browser meets the minimum | ❌ Doesn't work |
@@ -199,6 +202,7 @@ More on this system: [macOS 10.13 High Sierra](../high-sierra/README.en.md).
 | [Photoshop](../photoshop/README.en.md) | **22 (2021)** | 📚 Per the vendor |
 | [Microsoft Teams](../teams/README.en.md) | No: no browser meets the minimum | ❌ Doesn't work |
 | [Minecraft Java](../minecraft/README.en.md) | No: the launcher is no longer supported | ❌ Doesn't work |
+| [Docker Desktop](../docker/README.en.md) | **4.11.1** | 📚 Per the vendor |
 | [OBS Studio](../obs/README.en.md) | **27.2.4** | 📚 Per the vendor |
 | [Steam](../steam/README.en.md) | No: the client is no longer supported | ❌ Doesn't work |
 | [Slack](../slack/README.en.md) | No: no browser meets the minimum | ❌ Doesn't work |
@@ -246,6 +250,7 @@ More on this system: [macOS 10.14 Mojave](../mojave/README.en.md).
 | [Photoshop](../photoshop/README.en.md) | **23 (2022)** | 📚 Per the vendor |
 | [Microsoft Teams](../teams/README.en.md) | **On the web, in current Firefox** | 📚 Per the vendor |
 | [Minecraft Java](../minecraft/README.en.md) | Launcher ✅; the current game may start, no guarantee | ❔ Untested |
+| [Docker Desktop](../docker/README.en.md) | **4.15.0** | 📚 Per the vendor |
 | [OBS Studio](../obs/README.en.md) | **29.0.2** | 📚 Per the vendor |
 | [Steam](../steam/README.en.md) | No: the client is no longer supported | ❌ Doesn't work |
 | [Slack](../slack/README.en.md) | **On the web, in current Firefox** | 📚 Per the vendor |
@@ -293,6 +298,7 @@ Every step-by-step Catalina guide: [macOS Catalina](../../macos-catalina/README.
 | [Photoshop](../photoshop/README.en.md) | **25 (2024)** | 📚 Per the vendor |
 | [Microsoft Teams](../teams/README.en.md) | **On the web, in current Firefox** | 📚 Per the vendor |
 | [Minecraft Java](../minecraft/README.en.md) | Launcher ✅; the current game may start, no guarantee | ❔ Untested |
+| [Docker Desktop](../docker/README.en.md) | **4.24.2** | 📚 Per the vendor |
 | [OBS Studio](../obs/README.en.md) | **31.0.4** | 📚 Per the vendor |
 | [Steam](../steam/README.en.md) | No: the client is no longer supported | ❌ Doesn't work |
 | [Slack](../slack/README.en.md) | **On the web, in current Firefox** | 📚 Per the vendor |
@@ -340,6 +346,7 @@ More on this system: [macOS 11 Big Sur](../big-sur/README.en.md).
 | [Photoshop](../photoshop/README.en.md) | **25 (2024)** | 📚 Per the vendor |
 | [Microsoft Teams](../teams/README.en.md) | **On the web, in current Firefox** | 📚 Per the vendor |
 | [Minecraft Java](../minecraft/README.en.md) | **Current, with a Vulkan 1.3 graphics card** | 📚 Per the vendor |
+| [Docker Desktop](../docker/README.en.md) | **4.41.2** | 📚 Per the vendor |
 | [OBS Studio](../obs/README.en.md) | **32.1.2** | 📚 Per the vendor |
 | [Steam](../steam/README.en.md) | **Current** | 📚 Per the vendor |
 | [Slack](../slack/README.en.md) | **On the web, in current Firefox** | 📚 Per the vendor |

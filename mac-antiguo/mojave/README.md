@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop** que funciona en **macOS 10.14 Mojave**, sin actualizar el sistema. Sale de las notas oficiales de cada fabricante ([fuentes](../#fuentes)); lo que no está probado en Mojave se dice.
 
-**Las 40 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1014-mojave).
+**Las 41 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1014-mojave).
 
 ## Última versión de cada app en Mojave
 
@@ -27,6 +27,7 @@
 | **[Photoshop](../photoshop/)** | **22 (2021)** |
 | **[Microsoft Teams](../teams/)** | ❌ No: ningún navegador llega al mínimo |
 | **[Minecraft Java](../minecraft/)** | ❌ No: el lanzador ya no tiene soporte |
+| **[Docker Desktop](../docker/)** | **4.11.1** |
 | **[OBS Studio](../obs/)** | **27.2.4** |
 | **[Steam](../steam/)** | ❌ No: el cliente ya no tiene soporte |
 | **[Slack](../slack/)** | ❌ No: ningún navegador llega al mínimo |

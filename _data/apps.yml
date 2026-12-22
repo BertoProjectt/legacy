@@ -430,6 +430,18 @@ apps:
       catalina: {s: "maybe", es: "Lanzador ✅; el juego actual puede arrancar, sin garantía", en: "Launcher ✅; the current game may start, no guarantee"}
       big-sur: {s: "maybe", es: "Lanzador ✅; el juego actual puede arrancar, sin garantía", en: "Launcher ✅; the current game may start, no guarantee"}
       monterey: {s: "doc", es: "Actual, con gráfica compatible con Vulkan 1.3", en: "Current, with a Vulkan 1.3 graphics card"}
+  - id: docker
+    es: Docker Desktop
+    en: Docker Desktop
+    ref: docker
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: none}
+      mojave: {s: doc, t: "4.11.1"}
+      catalina: {s: doc, t: "4.15.0"}
+      big-sur: {s: doc, t: "4.24.2"}
+      monterey: {s: doc, t: "4.41.2"}
   - id: obs
     es: OBS Studio
     en: OBS Studio

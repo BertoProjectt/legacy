@@ -169,10 +169,10 @@ mac-antiguo/spotify/README.md:
   a: 'Depende de tu macOS: 1.1.89.862 en El Capitan y Sierra, 1.2.20.1218 en High Sierra y Mojave, 1.2.37.701 en Catalina, 1.2.66.447 en Big Sur y 1.2.98.301 en Monterey. Desde macOS 13 vale la versión actual.'
 - q: ¿Por qué Spotify dice "Unsupported Platform" en mi Mac?
   a: Porque el instalador de su web siempre trae la última versión, que pide macOS 13. Hay que instalar la última versión que admite tu sistema, de la tabla de arriba.
-- q: ¿Cómo instalo Spotify en Big Sur, Mojave o High Sierra?
+- q: ¿Cómo instalo Spotify en Big Sur, Mojave, High Sierra o Sierra?
   a: 'Con el script instalar-spotify.sh de esta página, en un Mac Intel: elige la versión de tu macOS, comprueba la firma de Spotify y bloquea las actualizaciones. Aún no lo hemos probado en esos sistemas; los mismos pasos sí funcionan en Catalina.'
 - q: ¿Hay un Spotify-10.15.dmg oficial?
-  a: No hemos encontrado ninguno. Para Catalina, la guía con script instala la 1.2.37.701 original de Spotify y comprueba su firma.
+  a: No hemos encontrado ninguno. El que sí es oficial es Spotify-10.11-12.dmg, para El Capitan y Sierra. Para Catalina, la guía con script instala la 1.2.37.701 original de Spotify y comprueba su firma.
 - q: ¿Qué Spotify funciona en macOS Big Sur?
   a: Spotify 1.2.66.447. La 1.2.38.720 es la primera que pide macOS 11, y desde la 1.3 pide macOS 13, así que en Big Sur quédate con la 1.2.66.447 y bloquea las actualizaciones.
 - q: ¿Qué Spotify funciona en macOS Monterey?
@@ -186,7 +186,7 @@ mac-antiguo/spotify/README.md:
 - q: ¿Dónde descargo Spotify 1.2.20.1218 para Mojave o High Sierra?
   a: 'Spotify ya no lo sirve, pero el Internet Archive guardó el archivo original, spotify-autoupdate-1.2.20.1218.g02aff7a4-247.tbz (enlace en la tabla de arriba, comprobado el 16 de diciembre de 2026). Comprueba la firma de Spotify antes de abrirlo: codesign -dvv tiene que mostrar el equipo 2FNC3A47ZF.'
 - q: ¿Hay descarga de Spotify 1.1.89.862 para El Capitan o Sierra?
-  a: 'No la hemos encontrado: el Internet Archive no tiene copia de la 1.1.89.862 ni de otras de la 1.1.84 a la 1.1.89 que miramos. No te fíes de copias de webs desconocidas.'
+  a: 'Sí. El Internet Archive guardó en marzo de 2023 el instalador oficial de Spotify para esos sistemas, Spotify-10.11-12.dmg (enlace en la tabla de arriba). Lo hemos descargado y comprobado: trae la 1.1.89.862, pide OS X 10.11 y conserva la firma completa de Spotify (equipo 2FNC3A47ZF).'
 mac-antiguo/spotify/README.en.md:
 - q: Why does Spotify say "Your operating system is out of date"?
   a: Spotify shows that notice when you open old versions. On Catalina, the quitar-aviso-sistema-spotify.sh script removes it without touching anything else (how it works). Other Spotify versions may have different code, and then the script changes nothing.
@@ -194,10 +194,10 @@ mac-antiguo/spotify/README.en.md:
   a: 'It depends on your macOS: 1.1.89.862 on El Capitan and Sierra, 1.2.20.1218 on High Sierra and Mojave, 1.2.37.701 on Catalina, 1.2.66.447 on Big Sur and 1.2.98.301 on Monterey. From macOS 13 the current version works.'
 - q: Why does Spotify say "Unsupported Platform" on my Mac?
   a: Because the installer on its site always ships the latest version, which needs macOS 13. You need the last version your system supports, from the table above.
-- q: How do I install Spotify on Big Sur, Mojave or High Sierra?
+- q: How do I install Spotify on Big Sur, Mojave, High Sierra or Sierra?
   a: 'With the instalar-spotify.sh script on this page, on an Intel Mac: it picks the version for your macOS, checks Spotify''s signature and blocks updates. We haven''t tested it on those systems yet; the same steps do work on Catalina.'
 - q: Is there an official Spotify-10.15.dmg?
-  a: We found none. For Catalina, the guide with script installs Spotify's original 1.2.37.701 and checks its signature.
+  a: We found none. The one that is official is Spotify-10.11-12.dmg, for El Capitan and Sierra. For Catalina, the guide with script installs Spotify's original 1.2.37.701 and checks its signature.
 - q: What Spotify works on macOS Big Sur?
   a: Spotify 1.2.66.447. Version 1.2.38.720 is the first that needs macOS 11, and from 1.3 it needs macOS 13, so on Big Sur keep 1.2.66.447 and block updates.
 - q: What Spotify works on macOS Monterey?
@@ -211,7 +211,7 @@ mac-antiguo/spotify/README.en.md:
 - q: Where do I download Spotify 1.2.20.1218 for Mojave or High Sierra?
   a: 'Spotify no longer serves it, but the Internet Archive kept the original file, spotify-autoupdate-1.2.20.1218.g02aff7a4-247.tbz (link in the table above, checked December 16, 2026). Check Spotify''s signature before opening it: codesign -dvv must show team 2FNC3A47ZF.'
 - q: Is there a download of Spotify 1.1.89.862 for El Capitan or Sierra?
-  a: 'We didn''t find one: the Internet Archive has no copy of 1.1.89.862 or of the other 1.1.84–1.1.89 builds we checked. Don''t trust copies from unknown sites.'
+  a: 'Yes. In March 2023 the Internet Archive saved Spotify''s official installer for those systems, Spotify-10.11-12.dmg (link in the table above). We downloaded and checked it: it contains 1.1.89.862, needs OS X 10.11 and keeps Spotify''s full signature (team 2FNC3A47ZF).'
 mac-antiguo/python-homebrew/README.md:
 - q: ¿Funciona Homebrew en macOS Catalina?
   a: No oficialmente. Homebrew no admite macOS 10.15 Catalina ni anteriores en Mac Intel, y en Big Sur o posterior con Intel solo da soporte de nivel 3. En Catalina usa MacPorts para los paquetes y uv para Python, los dos probados.
@@ -786,6 +786,28 @@ mac-antiguo/minecraft/README.en.md:
   a: No. The official launcher downloads the Java version each game version needs.
 - q: What about Minecraft Bedrock?
   a: There is no Bedrock version for the Mac. On a Mac you play Java Edition.
+mac-antiguo/docker/README.md:
+- q: ¿Cuál es la última versión de Docker Desktop para macOS Catalina?
+  a: Docker Desktop 4.15.0, de diciembre de 2022. La 4.16.0 ya pide macOS 11, según las notas de Docker.
+- q: ¿Qué Docker Desktop funciona en macOS Big Sur?
+  a: El 4.24.2. Desde la 4.25.0 hace falta macOS 12.
+- q: ¿Qué Docker Desktop instalo en macOS Monterey?
+  a: El 4.41.2. La 4.42.0 pide macOS 13.3.
+- q: ¿Funciona Docker Desktop en Mojave?
+  a: 'La última con soporte es la 4.11.1: la 4.12.0 subió el mínimo a macOS 10.15.'
+- q: ¿Por qué Docker dice que mi macOS es incompatible?
+  a: Porque la descarga de la web es siempre la versión actual, que pide macOS 14. Descarga la de tu macOS desde las notas de versiones.
+mac-antiguo/docker/README.en.md:
+- q: What is the last Docker Desktop version for macOS Catalina?
+  a: Docker Desktop 4.15.0, from December 2022. Version 4.16.0 already needs macOS 11, per Docker's notes.
+- q: Which Docker Desktop works on macOS Big Sur?
+  a: 4.24.2. From 4.25.0 on you need macOS 12.
+- q: Which Docker Desktop should I install on macOS Monterey?
+  a: 4.41.2. Version 4.42.0 needs macOS 13.3.
+- q: Does Docker Desktop work on Mojave?
+  a: 'The last one with support is 4.11.1: 4.12.0 raised the minimum to macOS 10.15.'
+- q: Why does Docker say my macOS is incompatible?
+  a: Because the website always gives you the current version, which needs macOS 14. Download the one for your macOS from the release notes.
 mac-antiguo/obs/README.md:
 - q: ¿Cuál es la última versión de OBS para macOS Catalina?
   a: OBS Studio 29.0.2, según la tabla oficial de versiones de OBS para macOS.

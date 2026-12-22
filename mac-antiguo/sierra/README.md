@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia.** La última versión de **Chrome, Firefox, Spotify, VS Code, GitHub Desktop y Claude** que funciona en **macOS 10.12 Sierra** y **OS X 10.11 El Capitan**, los sistemas de muchos Mac de 2008 a 2010, sin actualizar. Sale de las notas oficiales y del código fuente de cada fabricante ([fuentes](#fuentes)); nada de esto está probado en Sierra ni en El Capitan, y se dice.
 
-**Las 40 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1012-sierra).
+**Las 41 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1012-sierra).
 
 ## Última versión de cada app en Sierra y El Capitan
 
@@ -25,6 +25,7 @@
 | **[Photoshop](../photoshop/)** | Sin datos | Sin datos |
 | **[Microsoft Teams](../teams/)** | ❌ No: ningún navegador llega al mínimo | ❌ No: ningún navegador llega al mínimo |
 | **[Minecraft Java](../minecraft/)** | ❌ No: el lanzador ya no tiene soporte | ❌ No: el lanzador ya no tiene soporte |
+| **[Docker Desktop](../docker/)** | Sin datos | Sin datos |
 | **[OBS Studio](../obs/)** | **24.0.6** | **21.1.1** |
 | **[Steam](../steam/)** | ❌ No: el cliente ya no tiene soporte | ❌ No: el cliente ya no tiene soporte |
 | **[Slack](../slack/)** | ❌ No: ningún navegador llega al mínimo | ❌ No: ningún navegador llega al mínimo |
@@ -46,7 +47,7 @@
 
 ## Spotify en Sierra y El Capitan
 
-El instalador de la web de Spotify siempre trae la versión actual, que pide macOS 13. La última versión para 10.11 y 10.12 es **Spotify 1.1.89.862**: la [tabla de Spotify para cada macOS](../spotify/) explica cómo conseguir el archivo original de Spotify y comprobar su firma. Es una versión antigua (2022): Spotify ya ha bloqueado el inicio de sesión de versiones muy viejas otras veces, así que si deja de entrar, usa Spotify en el navegador.
+El instalador de la web de Spotify siempre trae la versión actual, que pide macOS 13. La última versión para 10.11 y 10.12 es **Spotify 1.1.89.862**: la [tabla de Spotify para cada macOS](../spotify/) tiene la descarga del `.dmg` original de Spotify para estos sistemas, con la firma comprobada. Es una versión antigua (2022): Spotify ya ha bloqueado el inicio de sesión de versiones muy viejas otras veces, así que si deja de entrar, usa Spotify en el navegador.
 
 ## VS Code y GitHub Desktop
 
