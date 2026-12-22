@@ -1,6 +1,6 @@
 // 3D MacBook Pro in the hero. Drag to spin it on its own axis; it keeps turning slowly when left alone.
 // Model: the 13" Retina MacBook Pro (late 2013) these guides are tested on, built and lit in Blender by
-// _tools/mac3d/modelo.py. Shadows are baked; reflections come live from the photo studio built below.
+// _tools/mac3d/modelo.py. Occlusion is baked; reflections (studio, and the lid on the metal) are computed live.
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
@@ -10,9 +10,12 @@ const params = new URLSearchParams(location.search);
 const fixedRy = params.has('ry') ? parseFloat(params.get('ry')) : null; // for screenshots
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches || fixedRy !== null;
 
-const ELEV = 0.42;       // camera looks down at the laptop (rad)
-const SHRINK = 1.07;     // >1 = smaller laptop in its box
+const ELEV = 0.46;       // camera looks down at the laptop (rad)
+const SHRINK = 1.14;     // >1 = smaller laptop in its box
 const SWAP_MS = 500;     // screen logo change
+// Stage: floating laptop, camera and shadow. The new model is scaled to exactly this footprint.
+const STAGE = { width: 8.812, deckY: -2.596, w: 8.811, h: 5.689, d: 8.836, R: 7.288 };
+const LID = { tilt: 0.4398, hinge: [0, 0.86, -10.3], bottom: 0.42, w: 31.4, h: 21.3, sw: 28.65, sh: 17.9, sv: 11.45 }; // cm, as in modelo.py
 
 // Apps from the guides, shown on the screen in their own colour over a dark brand-tinted background
 // (last colour: the light the screen throws on the keyboard)
@@ -51,7 +54,37 @@ function studio() {
   panel(18, 3.5, 2, 6, -18, 2.6);    // rim light behind
   panel(12, 7, 11, 3, 16, 0.06);     // black flags
   panel(9, 6, -12, 1, 15, 0.1);
+  panel(7, 3, 6, -7, 15, 2.2);        // light bounced off the floor: soft gradient on the back of the lid
+  panel(8, 6, -8, -9, 13, 0.25);
   return room;
+}
+
+// The metal mirrors the lid: the ray reflected off the deck is tested against the lid's rectangle, whose edges and colours
+// blur with distance, so the aluminium darkens softly towards the screen and picks up its light, like the real one.
+function mirrorLid(mat, U, spread, amount) {
+  mat.onBeforeCompile = (sh) => {
+    Object.assign(sh.uniforms, U);
+    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', `#include <common>
+      uniform vec3 lidC, lidU, lidV, lidN; uniform vec4 lidScreen; uniform sampler2D lidMap; uniform vec3 lidBack;
+      vec4 lidRay(vec3 p, vec3 d) {
+        float dn = dot(d, lidN), t = dot(lidC - p, lidN) / dn;
+        if (t < 0.0) return vec4(0.0);
+        vec3 q = p + d * t - lidC;
+        vec2 uv = vec2(dot(q, lidU) / dot(lidU, lidU), dot(q, lidV) / dot(lidV, lidV)); // -1..1 inside the lid
+        float r = ${spread.toFixed(3)} * (t + 0.25);
+        vec2 b = vec2(r / length(lidU), r / length(lidV));
+        vec2 e = smoothstep(1.0 + b, 1.0 - b, abs(uv));
+        vec2 s = (uv - lidScreen.xy) / lidScreen.zw;
+        vec2 inS = smoothstep(1.0 + b, 1.0 - b, abs(s));
+        vec3 c = dn < 0.0 ? textureLod(lidMap, clamp(vec2(s.x, -s.y) * 0.5 + 0.5, 0.0, 1.0), clamp(log2(b.x * 1024.0), 3.0, 8.0)).rgb * inS.x * inS.y + 0.015 : lidBack;
+        return vec4(c, e.x * e.y);
+      }`).replace('#include <lights_fragment_maps>', `#include <lights_fragment_maps>
+      {
+        vec4 lid = lidRay(-vViewPosition, reflect(-geometryViewDir, geometryNormal));
+        radiance = mix(radiance, lid.rgb, lid.a * ${amount.toFixed(2)});
+      }`);
+  };
+  return mat;
 }
 
 async function start() {
@@ -70,7 +103,7 @@ async function start() {
     renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance',
       failIfMajorPerformanceCaveat: !params.has('debug'), preserveDrawingBuffer: params.has('debug') });
   } catch (e) { mount.classList.add('nogl'); return; }
-  let dpr = Math.min(devicePixelRatio, 2);
+  let dpr = Math.min(Math.max(devicePixelRatio, 2), 3); // at least 2: small key legends stay sharp on any screen
   renderer.setPixelRatio(dpr);
   Object.assign(renderer.domElement.style, { position: 'absolute', inset: '0', width: '100%', height: '100%', display: 'block' });
   renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -81,7 +114,7 @@ async function start() {
   const scene = new THREE.Scene();
   const pmrem = new THREE.PMREMGenerator(renderer);
   scene.environment = pmrem.fromScene(studio(), 0.015).texture;
-  const camera = new THREE.PerspectiveCamera(24, 1, 1, 400);
+  const camera = new THREE.PerspectiveCamera(28, 1, 1, 100);
 
   // Load model + screen texture
   const draco = new DRACOLoader().setDecoderPath('https://www.gstatic.com/draco/versioned/decoders/1.5.7/');
@@ -94,9 +127,9 @@ async function start() {
     t.anisotropy = maxAniso; t.flipY = false; t.needsUpdate = true;
     return t;
   };
-  const [gltf, ao, keys, glow, ground, logos] = await Promise.all([
+  const [gltf, ao, keys, glow, logos] = await Promise.all([
     loader.loadAsync('/assets/models/mac.glb'),
-    loadTex('deck.jpg'), loadTex('keys.jpg', true), loadTex('glow.jpg'), loadTex('shadow.jpg'),
+    loadTex('deck.jpg'), loadTex('keys.jpg', true), loadTex('glow.jpg'),
     Promise.all(SCREENS.map(([n]) => loadImg('/assets/models/logos/' + n + '.svg')))
   ]);
   // One texture per screen: logo centred, all the same size, no text
@@ -114,6 +147,10 @@ async function start() {
   });
   const glows = SCREENS.map((v) => new THREE.Color(v[3]));
 
+  // keys.jpg covers only the keyboard; the model's UVs cover the whole deck (32 x 22.4 cm)
+  keys.repeat.set(32 / 27.8, 22.4 / 10.8);
+  keys.offset.set(0.5 - keys.repeat.x * 0.5, 0.5 - keys.repeat.y * (0.5 - 3.2 / 22.4));
+
   const std = (o) => new THREE.MeshStandardMaterial(o);
   const decal = (w, h, draw, o) => {
     const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'));
@@ -121,7 +158,7 @@ async function start() {
     return std({ map: t, transparent: true, polygonOffset: true, polygonOffsetFactor: -2, ...o });
   };
   const lit = { aoMap: ao, emissiveMap: glow, emissive: glows[0].clone() }; // baked shadows + screen light
-  const screenMat = std({ color: 0x000000, roughness: 0.05, emissive: 0xffffff, emissiveMap: screenTexs[0], envMap: scene.environment, envMapIntensity: 0.4, toneMapped: false });
+  const screenMat = std({ color: 0x000000, roughness: 0.05, emissive: 0xffffff, emissiveMap: screenTexs[0], envMap: scene.environment, envMapIntensity: 0.16, toneMapped: false });
   // Bead-blasted aluminium: a very fine grain that only shows up close
   const gc = document.createElement('canvas'); gc.width = gc.height = 256;
   const gx = gc.getContext('2d'), gd = gx.createImageData(256, 256);
@@ -131,14 +168,14 @@ async function start() {
   grainTex.wrapS = grainTex.wrapT = THREE.RepeatWrapping; grainTex.repeat.set(14, 10); grainTex.anisotropy = maxAniso;
   const grain = { roughnessMap: grainTex };
   const mats = {
-    aluminium: std({ color: 0xd6d6d9, metalness: 1, roughness: 0.31, ...grain, ...lit }),
-    shell: std({ color: 0xd6d6d9, metalness: 1, roughness: 0.31, ...grain }),
+    aluminium: std({ color: 0xe3e3e6, metalness: 1, roughness: 0.31, envMap: scene.environment, envMapIntensity: 1.22, ...grain, ...lit }),
+    shell: std({ color: 0xe3e3e6, metalness: 1, roughness: 0.24, envMap: scene.environment, envMapIntensity: 1.15, ...grain }),
     rubber: std({ color: 0x0c0c0d, roughness: 0.6 }),
-    trackpad: std({ color: 0xcfd0d3, metalness: 0.92, roughness: 0.27, ...lit }),
+    trackpad: std({ color: 0xd9dadd, metalness: 0.95, roughness: 0.25, envMap: scene.environment, envMapIntensity: 1.18, ...lit }),
     key: std({ map: keys, roughness: 0.5, ...lit }),
     black: std({ color: 0x0c0c0d, roughness: 0.55, aoMap: ao }),
     metal: std({ color: 0x3a3a40, metalness: 0.8, roughness: 0.25 }),
-    glass: std({ color: 0x020203, roughness: 0.05, envMap: scene.environment, envMapIntensity: 0.4 }),
+    glass: std({ color: 0x020203, roughness: 0.05, envMap: scene.environment, envMapIntensity: 0.22 }),
     display: screenMat,
     // the /_ mark on the back of the lid, polished black like the apple on a real Mac
     mark: decal(320, 320, (x) => {
@@ -151,6 +188,10 @@ async function start() {
       x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('/legacy_', 256, 56);
     }, { roughness: 0.3 })
   };
+  const v3 = () => ({ value: new THREE.Vector3() });
+  const U = { lidC: v3(), lidU: v3(), lidV: v3(), lidN: v3(), lidMap: { value: screenTexs[0] }, lidBack: { value: new THREE.Color(0.42, 0.42, 0.43) },
+    lidScreen: { value: new THREE.Vector4(0, (LID.sv - LID.bottom - LID.h / 2) / (LID.h / 2), LID.sw / LID.w, LID.sh / LID.h) } };
+  mirrorLid(mats.aluminium, U, 0.42, 0.62); mirrorLid(mats.trackpad, U, 0.36, 0.6); mirrorLid(mats.key, U, 0.5, 0.8); mirrorLid(mats.black, U, 0.5, 0.8);
   const model = gltf.scene;
   model.traverse((o) => {
     if (!o.isMesh) return;
@@ -161,32 +202,61 @@ async function start() {
   const litMats = [mats.aluminium, mats.trackpad, mats.key];
   const GLOW = [0.09, 0.09, 0.006];
   const showScreen = (i) => {
-    screenMat.emissiveMap = screenTexs[i];
+    screenMat.emissiveMap = U.lidMap.value = screenTexs[i];
     litMats.forEach((m, k) => m.emissive.copy(glows[i]).multiplyScalar(GLOW[k]));
   };
   showScreen(0);
 
-  // It stands on the page with its own baked shadow, and turns around the middle of its footprint.
-  const box = new THREE.Box3().setFromObject(model);
-  const cz = (box.min.z + box.max.z) / 2;
-  const R = Math.hypot(box.max.x, box.max.z - cz);
-  const size = box.getSize(new THREE.Vector3());
-  const shadow = new THREE.Mesh(new THREE.PlaneGeometry(64, 64), new THREE.MeshBasicMaterial({ color: 0x000000, alphaMap: ground, transparent: true, depthWrite: false, toneMapped: false }));
-  shadow.geometry.attributes.uv.array.forEach((v, i, a) => { if (i % 2) a[i] = 1 - v; });
-  shadow.rotation.x = -Math.PI / 2;
+  // Same size, place and turning point as always: the deck's centre is the spin axis, so it turns in place.
+  const scale = STAGE.width / LID.w;
+  model.scale.setScalar(scale);
+  model.position.y = STAGE.deckY - scale;             // the deck is 1 cm above the model's origin
   const pivot = new THREE.Group();
-  model.position.z = shadow.position.z = -cz;
-  pivot.add(shadow, model);
-  scene.add(pivot);
+  pivot.add(model);
+  const floater = new THREE.Group();
+  floater.add(pivot);
+  scene.add(floater);
 
-  let dist = 100;
-  const target = new THREE.Vector3(0, size.y * 0.35, 0);
+  // Soft shadow on the floor, breathing with the float. Fine noise hides the banding of long gradients.
+  const sc = document.createElement('canvas'); sc.width = sc.height = 512;
+  const sx = sc.getContext('2d'), sd = sx.createImageData(512, 512);
+  for (let i = 0; i < 512 * 512; i++) {
+    const r = Math.max(0, (Math.hypot(i % 512 - 255.5, (i / 512 | 0) - 255.5) / 256 - 1 / 32) / (31 / 32));
+    const a = r < 0.55 ? 0.42 - (0.42 - 0.16) * r / 0.55 : Math.max(0, 0.16 * (1 - r) / 0.45);
+    sd.data[i * 4 + 3] = a > 0 ? a * 255 + Math.random() : 0;
+  }
+  sx.putImageData(sd, 0, 0);
+  const shadow = new THREE.Mesh(
+    new THREE.PlaneGeometry(STAGE.w * 1.25, STAGE.d * 1.05),
+    new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(sc), transparent: true, depthWrite: false, toneMapped: false })
+  );
+  shadow.rotation.x = -Math.PI / 2;
+  shadow.position.y = -STAGE.h / 2 - 2.2;
+  scene.add(shadow);
+
+  let dist = 26;
+  const target = new THREE.Vector3(0, -0.5, 0);
+  // the lid's rectangle, in the model's own space
+  const st = Math.sin(LID.tilt), ct = Math.cos(LID.tilt), mid = LID.bottom + LID.h / 2;
+  const lidAt = [new THREE.Vector3(LID.hinge[0], LID.hinge[1] + ct * mid, LID.hinge[2] - st * mid), new THREE.Vector3(LID.w / 2, 0, 0),
+    new THREE.Vector3(0, ct * LID.h / 2, -st * LID.h / 2), new THREE.Vector3(0, st, ct)];
+  const toView = new THREE.Matrix4();
+  function draw() {
+    scene.updateMatrixWorld(); camera.updateMatrixWorld();
+    toView.multiplyMatrices(camera.matrixWorldInverse, model.matrixWorld);
+    U.lidC.value.copy(lidAt[0]).applyMatrix4(toView);
+    U.lidU.value.copy(lidAt[1]).transformDirection(toView).multiplyScalar(LID.w / 2 * scale);
+    U.lidV.value.copy(lidAt[2]).transformDirection(toView).multiplyScalar(LID.h / 2 * scale);
+    U.lidN.value.copy(lidAt[3]).transformDirection(toView);
+    renderer.render(scene, camera);
+  }
   function placeCamera(extra) {
     const e = ELEV + extra;
     camera.position.set(0, target.y + dist * Math.sin(e), dist * Math.cos(e));
     camera.lookAt(target);
   }
 
+  let shown = false;
   function resize() {
     const w = mount.clientWidth, h = Math.min(mount.clientHeight, Math.round(w * 0.9));
     if (!w || !h) return;
@@ -195,18 +265,17 @@ async function start() {
     // Fit the camera so the laptop never gets clipped at any angle: the spinning footprint
     // (half-diagonal R) must fit the width, the laptop seen from above the height.
     const tanH = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
-    const zW = R / (tanH * camera.aspect);
-    const zH = (size.y * Math.cos(ELEV) + 2 * R * Math.sin(ELEV)) / 2 / tanH;
-    dist = (Math.max(zW, zH) + R * 0.35) * SHRINK;
+    const zW = (STAGE.R * 1.04) / (tanH * camera.aspect);
+    const zH = (Math.max(STAGE.h, STAGE.d * 0.75) * 0.5 + 1.6) / tanH;
+    dist = (Math.max(zW, zH) + STAGE.R * 0.35) * SHRINK;
     placeCamera(0);
     camera.updateProjectionMatrix();
+    if (shown) draw(); // resizing clears the canvas: repaint at once, no blank flash
   }
-  resize();
-  new ResizeObserver(resize).observe(mount);
 
   // Drag to rotate (horizontal spins 360°, vertical tilts a little). Vertical page scroll still works on touch.
   let ry = fixedRy !== null ? fixedRy : -0.5, rx = 0, vy = 0, vx = 0, dragging = false, lastX = 0, lastY = 0, idleAt = performance.now();
-  const t0 = performance.now(); // first frame = the poster: Claude on screen, spin eases in
+  let t0 = 0; // set when the live canvas replaces the poster
   const el = renderer.domElement;
   el.addEventListener('pointerdown', (e) => {
     dragging = true; lastX = e.clientX; lastY = e.clientY; vy = vx = 0;
@@ -217,7 +286,7 @@ async function start() {
     const dx = e.clientX - lastX, dy = e.clientY - lastY;
     lastX = e.clientX; lastY = e.clientY;
     vy = dx * 0.012; vx = dy * 0.006;
-    ry += vy; rx = THREE.MathUtils.clamp(rx + vx, -0.3, 0.5);
+    ry += vy; rx = THREE.MathUtils.clamp(rx + vx, -0.35, 0.3);
   });
   const end = () => { dragging = false; idleAt = performance.now(); mount.classList.remove('grabbing'); };
   el.addEventListener('pointerup', end);
@@ -237,7 +306,7 @@ async function start() {
     if (++frames > 20 && frames < 400) {
       slow = raw > 40 ? slow + 1 : Math.max(0, slow - 1);
       if (slow > 25) {
-        if (dpr > 1) { dpr = 1; renderer.setPixelRatio(1); resize(); }
+        if (dpr > 1) { dpr = dpr > 1.5 ? 1.5 : 1; renderer.setPixelRatio(dpr); resize(); }
         else lite = true;
         slow = 0;
       }
@@ -254,13 +323,29 @@ async function start() {
     if (screenMat.emissiveMap !== screenTexs[si]) showScreen(si);
     pivot.rotation.y = ry;
     placeCamera(rx); // vertical drag moves the camera up/down instead of tilting the laptop
-    renderer.render(scene, camera);
+    const bob = reduce ? 0 : Math.sin(Math.max(0, now - t0) / 1100) * 0.35;
+    floater.position.y = bob;
+    const s = 1 - bob * 0.12;
+    shadow.scale.set(s, s, 1);
+    shadow.material.opacity = 0.9 - bob * 0.5;
+    draw();
   }
+  // The poster is a capture of this exact first frame. Upload and compile everything behind it, draw that same frame,
+  // and only then swap one for the other in a single step: nothing blank, no jump. The turn starts from there.
+  shadow.material.opacity = 0.9;
+  pivot.rotation.y = ry;
+  resize();
+  [...screenTexs, ao, keys, glow, grainTex].forEach((t) => renderer.initTexture(t));
+  await renderer.compileAsync(scene, camera);
+  shown = true;
+  draw();
+  const nextFrame = () => new Promise(requestAnimationFrame);
+  await nextFrame(); draw(); await nextFrame();
+  mount.classList.add('ready', 'live');
+  new ResizeObserver(resize).observe(mount);
+  t0 = last = idleAt = performance.now();
   requestAnimationFrame(frame);
-  // The still poster (same first frame) shows while loading; once the live canvas has faded in, drop it
-  setTimeout(() => mount.classList.add('live'), 900);
   if (params.has('debug')) { window.__macFrame = (t) => { last = t - 16; forced = true; frame(t); forced = false; }; window.__macSet = (v) => { ry = v; vy = 0; }; }
-  mount.classList.add('ready');
 }
 
 start().catch(() => mount && mount.classList.add('nogl'));

@@ -5,7 +5,7 @@
 
 Medidas reales en centímetros. x = derecha, y = fondo, z = arriba; la parte de delante mira a -y.
 Deja en la carpeta: mac.glb (Draco), deck.jpg (sombras de la carcasa vista desde arriba), keys.jpg (color y letras de las teclas),
-glow.jpg (luz que da la pantalla sobre el teclado) y shadow.jpg (sombra en el suelo). JPG y no WebP: Safari en Catalina no abre WebP.
+glow.jpg (luz que da la pantalla sobre el teclado). JPG y no WebP: Safari en Catalina no abre WebP.
 """
 import math
 import sys
@@ -22,14 +22,14 @@ OUT, FONT = sys.argv[1].rstrip("/"), sys.argv[2]
 SAMPLES = int(sys.argv[3]) if len(sys.argv) > 3 else 256
 
 W, D = 31.4, 21.9          # ancho y fondo
-TOP = 1.18                 # altura de la carcasa (la base)
+TOP = 1.0                 # altura de la carcasa (la base)
 WELL = 0.07                # hundimiento del teclado
 U = 1.9                    # paso entre teclas
 KB_W, KB_TOP = 14.5 * U, 8.45
 FN_H = 1.0                 # alto de la fila de función
 GAP = 0.27                 # separación entre teclas
-TILT = math.radians(19)    # inclinación de la tapa hacia atrás
-HINGE = Vector((0, 10.3, 1.02))
+TILT = math.radians(25.2)    # inclinación de la tapa hacia atrás
+HINGE = Vector((0, 10.3, 0.86))
 LID_H, LID_T = 21.3, 0.52
 DECK = (32.0, 22.4)        # zona que cubre deck.jpg
 
@@ -115,8 +115,8 @@ def pill_x(name, x, y, z, length, height, material, depth=1.2):
 
 
 # ---------- base
-base = loft("base", W, D, 1.05, [(2.2, 0.13), (1.0, 0.17), (0.45, 0.27), (0.16, 0.42), (0.04, 0.58), (0, 0.72),
-                                 (0, 1.12), (0.01, 1.15), (0.03, 1.171), (0.06, TOP)], "aluminium", 14)
+base = loft("base", W, D, 1.05, [(2.2, 0.13), (1.0, 0.17), (0.45, 0.27), (0.16, 0.36), (0.04, 0.46), (0, 0.54),
+                                 (0, 0.93), (0.008, 0.958), (0.024, 0.982), (0.05, 0.995), (0.08, TOP)], "aluminium", 14)
 KB_BOT = KB_TOP - FN_H - 5 * U
 well_h = KB_TOP - KB_BOT
 cut(base, loft("c", KB_W + 0.02, well_h + 0.02, 0.32, [(0.03, TOP - WELL), (0, TOP - WELL + 0.03), (0, TOP + 1)],
@@ -132,23 +132,23 @@ for v in c.data.vertices:
     v.co = Vector((v.co.x * 0.62 + math.copysign(2.05, v.co.x) * min(1, abs(v.co.x) * 4), v.co.y * 0.42 - D / 2, v.co.z * 0.3 + TOP + 0.02))
 cut(base, c)
 # canal de la bisagra
-cut(base, loft("c", 26.2, 2.4, 0.12, [(0, 0.66), (0, TOP + 1)], "black", 3, 0, D / 2 - 1.12 + 1.2))
-LEFT = [(8.35, 1.75, 0.34), (6.25, 0.86, 0.5), (4.75, 0.86, 0.5), (2.95, 1.32, 0.5), (1.35, 0.4, 0.4), (0.65, 0.09, 0.09), (0.4, 0.09, 0.09)]
-RIGHT = [(8.1, 1.52, 0.5), (5.9, 1.32, 0.5), (2.6, 2.5, 0.24)]
+cut(base, loft("c", 26.2, 2.4, 0.12, [(0, 0.5), (0, TOP + 1)], "black", 3, 0, D / 2 - 1.12 + 1.2))
+LEFT = [(8.35, 1.75, 0.3), (6.25, 0.86, 0.42), (4.75, 0.86, 0.42), (2.95, 1.32, 0.42), (1.35, 0.36, 0.36), (0.65, 0.09, 0.09), (0.4, 0.09, 0.09)]
+RIGHT = [(8.1, 1.52, 0.42), (5.9, 1.32, 0.42), (2.6, 2.5, 0.22)]
 for x, ports in ((-W / 2, LEFT), (W / 2, RIGHT)):
     for y, l, h in ports:
-        cut(base, pill_x("c", x, y, 0.8, l, h, "black"))
+        cut(base, pill_x("c", x, y, 0.7, l, h, "black"))
 for sx, ports in ((-1, LEFT), (1, RIGHT)):
     for y, l, h in ports:
-        if h >= 0.5 and l > 0.6:                      # lengüeta de cada puerto
-            pill_x("tongue", sx * (W / 2 - 0.42), y, 0.8 + (0.08 if l > 1 else 0), l * 0.78, 0.15, "black", 0.55)
+        if h >= 0.4 and l > 0.6:                      # lengüeta de cada puerto
+            pill_x("tongue", sx * (W / 2 - 0.42), y, 0.7 + (0.07 if l > 1 else 0), l * 0.78, 0.15, "black", 0.55)
         if l == 1.75:                                 # contactos de MagSafe 2
             for i in range(5):
-                pill_x("pin", -W / 2 + 0.42, y - 0.4 + i * 0.2, 0.8, 0.09, 0.09, "metal", 0.7)
+                pill_x("pin", -W / 2 + 0.42, y - 0.4 + i * 0.2, 0.7, 0.09, 0.09, "metal", 0.7)
 pad = loft("trackpad", TP_W, TP_H, 0.33, [(0, TOP - 0.05), (0, TOP - 0.018), (0.012, TOP - 0.006), (0.03, TOP - 0.004)], "trackpad", 8, 0, TP_Y)
 for x in (-1, 1):
     for y in (-1, 1):
-        loft("foot", 1.7, 1.7, 0.85, [(0.1, 0), (0, 0.05), (0, 0.2)], "black", 10, x * 13.3, y * 8.6)
+        loft("foot", 1.7, 1.7, 0.85, [(0.1, 0), (0, 0.05), (0, 0.16)], "black", 10, x * 13.3, y * 8.6)
 
 # ---------- teclado (EE. UU.)
 KEYS = []                                             # (x0, ancho, y0, alto, leyenda, tipo)
@@ -186,7 +186,7 @@ for x0, w, y0, h, label, kind in KEYS:
         cy = y0 + (GAP / 2 + kh / 2 if label != "▲" else h - GAP / 2 - kh / 2)
     r = 0.17 if kind != "arrow" else 0.1
     loft("hole", kw + 0.075, kh + 0.075, r + 0.035, [(0, floor + 0.002)], "black", 4, cx, cy, (False, True))
-    loft("key", kw, kh, r, [(0, floor + 0.004), (0, floor + 0.082), (0.012, floor + 0.1), (0.035, floor + 0.106)], "key", 4, cx, cy, (False, True))
+    loft("key", kw, kh, r, [(0, floor + 0.004), (0, floor + 0.076), (0.008, floor + 0.092), (0.024, floor + 0.103), (0.045, floor + 0.107)], "key", 5, cx, cy, (False, True))
 
 # ---------- tapa (se modela tumbada: u = x, v = arriba, n = hacia atrás; luego se gira)
 BOT = 0.42
@@ -256,7 +256,7 @@ world.use_nodes = True
 bg = world.node_tree.nodes["Background"]
 camd = bpy.data.cameras.new("top"); camd.type = "ORTHO"; camd.clip_end = 200
 top = bpy.data.objects.new("top", camd); scene.collection.objects.link(top); scene.camera = top
-ground = add("ground", [(-90, -90, 0), (90, -90, 0), (90, 90, 0), (-90, 90, 0)], [(0, 1, 2, 3)], "ground")
+ground = add("ground", [(-90, -90, -7.8), (90, -90, -7.8), (90, 90, -7.8), (-90, 90, -7.8)], [(0, 1, 2, 3)], "ground")
 MATS["ground"].node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (0.75, 0.75, 0.75, 1)
 model = [o for o in scene.objects if o.type == "MESH" and o is not ground]
 lidparts = [shell, gasket, glass, disp, chin, cam, mark]
@@ -293,34 +293,28 @@ for m in ("aluminium", "key", "black", "trackpad", "metal"):
     MATS[m].node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (0.5, 0.5, 0.5, 1)
 glow = shoot("glow", *DECK, 512) / 0.5
 b.inputs["Emission Strength"].default_value = 0
-# sombra en el suelo
-layer.material_override = None
-bg.inputs[1].default_value = 1
-for o in model:
-    o.visible_camera = False
-SHADOW = 64
-sh = shoot("shadow", SHADOW, SHADOW, 512) / 0.75
-print("ao", ao.min(), ao.max(), "glow", glow.max(), "shadow", sh.min(), sh.max())
-
-
-def srgb(a):
-    a = np.clip(a, 0, 1)
-    return np.where(a <= 0.0031308, a * 12.92, 1.055 * a ** (1 / 2.4) - 0.055)
+print("ao", ao.min(), ao.max(), "glow", glow.max())
 
 
 # ---------- letras del teclado (keys.jpg: el color de las teclas)
-K = PX / DECK[0]
-SS = 2
-leg = Image.new("L", (PX * SS, round(PX * DECK[1] / DECK[0]) * SS), 0)
+KX, KY = 27.8, 10.8                                    # zona que cubre keys.jpg, centrada en el teclado
+KC = (KB_TOP + KB_BOT) / 2
+K = 4096 / KX
+leg = Image.new("L", (4096, round(KY * K)), 0)
 dr = ImageDraw.Draw(leg)
+SYMBOLS = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+
+
+ZOOM = [0, 0, 1]                                      # centro y escala (para los iconos)
 
 
 def P(x, y):
-    return ((x + DECK[0] / 2) * K * SS, (DECK[1] / 2 - y) * K * SS)
+    x, y = ZOOM[0] + (x - ZOOM[0]) * ZOOM[2], ZOOM[1] + (y - ZOOM[1]) * ZOOM[2]
+    return ((x + KX / 2) * K, (KC + KY / 2 - y) * K)
 
 
-def text(x, y, s, size, anchor="mm"):
-    dr.text(P(x, y), s, fill=255, font=ImageFont.truetype(FONT, round(size * K * SS)), anchor=anchor)
+def text(x, y, s, size, anchor="mm", font=None, bold=0.012):
+    dr.text(P(x, y), s, fill=255, font=ImageFont.truetype(font or FONT, round(size * K)), anchor=anchor, stroke_width=round(bold * K), stroke_fill=255)
 
 
 def tri(x, y, s, k):
@@ -331,7 +325,7 @@ def tri(x, y, s, k):
 def icon(x, y, i):
     """Dibujos sencillos de la fila de función: brillo, reproducción, volumen…"""
     r = 0.085
-    lw = max(1, round(0.028 * K * SS))
+    lw = round(0.04 * K)
     if i in (1, 2, 5, 6):
         s = r * (0.7 if i in (1, 5) else 1)
         dr.ellipse([*P(x - s * .55, y + s * .55), *P(x + s * .55, y - s * .55)], outline=255, width=lw)
@@ -357,37 +351,34 @@ def icon(x, y, i):
 
 for x0, w, y0, h, label, kind in KEYS:
     cx, cy = x0 + w / 2, y0 + h / 2
-    l, r_ = x0 + GAP / 2 + 0.16, x0 + w - GAP / 2 - 0.16
+    l, r_ = x0 + GAP / 2 + 0.15, x0 + w - GAP / 2 - 0.15
     if kind == "c":
-        text(cx, cy, label, 0.62)
+        text(cx, cy, label, 0.9)
     elif kind == "two":
-        text(cx, cy + 0.33, label[0], 0.42); text(cx, cy - 0.33, label[1], 0.42)
-    elif kind in "lr":
-        text(l if kind == "l" else r_, y0 + GAP / 2 + 0.3, label, 0.34 if len(label) < 7 else 0.29, "lm" if kind == "l" else "rm")
+        text(cx, cy + 0.37, label[0], 0.6); text(cx, cy - 0.37, label[1], 0.6)
+    elif kind in ("l", "r"):
+        if label in ("command", "option", "control"):
+            text(r_ if kind == "l" else l, y0 + h - GAP / 2 - 0.36, {"command": "⌘", "option": "⌥", "control": "⌃"}[label], 0.6, "rm" if kind == "l" else "lm", SYMBOLS, 0)
+        text(l if kind == "l" else r_, y0 + GAP / 2 + 0.32, label, min(0.5, 0.5 * (w - GAP - 0.26) / (ImageFont.truetype(FONT, 100).getlength(label) / 200)), "lm" if kind == "l" else "rm", None, 0.008)
     elif kind == "arrow":
         kh = U / 2 - 0.16
-        tri(cx, y0 + (GAP / 2 + kh / 2 if label != "▲" else h - GAP / 2 - kh / 2), 0.15, label)
+        tri(cx, y0 + (GAP / 2 + kh / 2 if label != "▲" else h - GAP / 2 - kh / 2), 0.21, label)
     elif label == "esc":
-        text(l, cy, "esc", 0.32, "lm")
+        text(l, cy, "esc", 0.5, "lm", None, 0.008)
     elif label == "power":
-        rr, lw = 0.13, round(0.035 * K * SS)
+        rr, lw = 0.2, round(0.05 * K)
         dr.arc([*P(cx - rr, cy + rr), *P(cx + rr, cy - rr)], -55, 235, fill=255, width=lw)
-        dr.line([P(cx, cy + 0.18), P(cx, cy + 0.03)], fill=255, width=lw)
+        dr.line([P(cx, cy + 0.27), P(cx, cy + 0.03)], fill=255, width=lw)
     else:
         i = int(label[1:])
-        icon(cx, cy + 0.12, i); text(cx, cy - 0.2, label, 0.2)
-legend = np.asarray(leg.resize((PX, ao.shape[0]), Image.LANCZOS), np.float32) / 255
+        ZOOM[:] = [cx - 0.36, cy, 1.5]; icon(cx - 0.36, cy, i); ZOOM[:] = [0, 0, 1]
+        text(cx + 0.32, cy, label, 0.42, "mm", None, 0.006)
+legend = np.asarray(leg, np.float32) / 255
 Image.fromarray((np.clip(ao, 0, 1) * 255 + .5).astype(np.uint8)).save(f"{OUT}/deck.jpg", quality=84, optimize=True, progressive=True)
-Image.fromarray((16 + legend * 222 + .5).astype(np.uint8)).save(f"{OUT}/keys.jpg", quality=84, optimize=True, progressive=True)
+Image.fromarray((15 + legend * 232 + .5).astype(np.uint8)).save(f"{OUT}/keys.jpg", quality=84, optimize=True, progressive=True)
 g = glow / glow.max()
 Image.fromarray((np.clip(g, 0, 1) * 255 + .5).astype(np.uint8)).save(f"{OUT}/glow.jpg", quality=88, optimize=True)
 print("escala del brillo:", glow.max())
-a = 1 - np.clip(sh, 0, 1)                             # sombra -> transparencia, a cero en el borde
-yy, xx = (np.mgrid[0:a.shape[0], 0:a.shape[1]] / (a.shape[0] - 1) - .5) * SHADOW
-rad = np.hypot(xx, yy + 3.2)                          # centro de giro en la web: 3,2 cm detrás del centro
-fade = np.clip((25 - rad) / 9, 0, 1)
-a = np.clip(a * fade * fade * (3 - 2 * fade), 0, 1)
-Image.fromarray((a * 255 + .5).astype(np.uint8)).save(f"{OUT}/shadow.jpg", quality=92, optimize=True)
 
 # ---------- sombra por vértice en lo que no se ve desde arriba (laterales y tapa)
 bpy.data.objects.remove(top)
@@ -412,7 +403,7 @@ def openness(p, n):
         if hit[0] is None:
             s += 1
         elif hit[2] in GROUND:
-            s += 0.6
+            s += 0.85
     return s / len(DIRS)
 
 

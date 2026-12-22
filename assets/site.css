@@ -226,9 +226,9 @@ code, pre, kbd { font-family: var(--mono); }
 /* Draggable 3D MacBook in the hero */
 .mac { position: relative; width: 100%; aspect-ratio: 1 / 0.86; cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
 .mac.grabbing { cursor: grabbing; }
-.mac canvas { -webkit-mask-image: linear-gradient(#000 95%, transparent); mask-image: linear-gradient(#000 95%, transparent); position: absolute; inset: 0; display: block; width: 100% !important; height: 100% !important; opacity: 0; transition: opacity .4s var(--ease); touch-action: pan-y; }
+.mac canvas { position: absolute; inset: 0; display: block; width: 100% !important; height: 100% !important; opacity: 0; touch-action: pan-y; }
 .mac.ready canvas { opacity: 1; }
-/* the still first frame shows instantly; the live canvas fades in on top and then replaces it */
+/* the still first frame shows instantly; the live canvas, drawn with that same frame, replaces it in one step */
 .mac { background: url(/assets/models/poster.jpg) center / contain no-repeat; }
 .mac.live { background: none; }
 .mac.nogl { background: url(/assets/models/poster.jpg) center / contain no-repeat; cursor: default; }
