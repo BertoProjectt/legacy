@@ -47,6 +47,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple Silicon
 | **[Photoshop](photoshop/)** (el actual pide macOS 14) | 21 (2020) en High Sierra · 22 (2021) en Mojave | 23 (2022) | 25 (2024) | 25 (2024) |
 | **[Microsoft Teams](teams/)** (la app pide un macOS reciente) | ❌ | En Firefox | En Firefox | En Firefox |
 | **[Minecraft Java](minecraft/)** (el actual pide macOS 12) | ❌ | ❔ Lanzador sí; el juego, sin garantía | ❔ Lanzador sí; el juego, sin garantía | Actual, con Vulkan 1.3 |
+| **[Docker Desktop](docker/)** (el actual pide macOS 14) | 4.11.1 en Mojave | 4.15.0 | 4.24.2 | 4.41.2 |
 | **[OBS Studio](obs/)** (el actual pide macOS 13) | 27.2.4 | 29.0.2 | 31.0.4 | 32.1.2 |
 | **[Steam](steam/)** | ❌ | ❌ Desde febrero de 2025 | ❌ Desde octubre de 2025 | Actual |
 | **[Slack](slack/)** (la app pide macOS 14) | ❌ | En Firefox | En Firefox | En Firefox o Chrome |
@@ -62,7 +63,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple Silicon
 
 Por sistema: [Sierra y El Capitan](sierra/) · [High Sierra](high-sierra/) · [Mojave](mojave/) · [Big Sur](big-sur/) · [Monterey](monterey/) · [Catalina](../macos-catalina/).
 
-Detalle y fuentes: [ChatGPT, Gemini y Claude](ia/) · [Claude: web, app y Code, qué elegir](claude/) · [navegadores (Chrome y Firefox)](navegadores/) · [VS Code](vscode/) · [Claude Code](claude-code/) · [Claude Desktop](claude-desktop/) · [Python y Homebrew](python-homebrew/) · [Spotify](spotify/) · [GitHub Desktop y gh](github/) · [Node.js](node/) · [Codex CLI](codex/) · [ffmpeg sin Homebrew](ffmpeg/) · [DisplayLink](displaylink/) · [Electron](electron/) · [Xcode](xcode/) · [LibreOffice](libreoffice/) · [Microsoft Office](office/) · [Discord](discord/) · [Zoom](zoom/) · [Telegram](telegram/) · [Photoshop](photoshop/) · [Microsoft Teams](teams/) · [Minecraft Java](minecraft/) · [OBS Studio](obs/) · [Steam](steam/) · [Slack](slack/) · [Blender](blender/) · [Audacity](audacity/) · [VLC y HandBrake](vlc/) · [Dropbox y Google Drive](dropbox-google-drive/).
+Detalle y fuentes: [ChatGPT, Gemini y Claude](ia/) · [Claude: web, app y Code, qué elegir](claude/) · [navegadores (Chrome y Firefox)](navegadores/) · [VS Code](vscode/) · [Claude Code](claude-code/) · [Claude Desktop](claude-desktop/) · [Python y Homebrew](python-homebrew/) · [Spotify](spotify/) · [GitHub Desktop y gh](github/) · [Node.js](node/) · [Codex CLI](codex/) · [ffmpeg sin Homebrew](ffmpeg/) · [DisplayLink](displaylink/) · [Electron](electron/) · [Xcode](xcode/) · [LibreOffice](libreoffice/) · [Microsoft Office](office/) · [Discord](discord/) · [Zoom](zoom/) · [Telegram](telegram/) · [Photoshop](photoshop/) · [Microsoft Teams](teams/) · [Minecraft Java](minecraft/) · [Docker Desktop](docker/) · [OBS Studio](obs/) · [Steam](steam/) · [Slack](slack/) · [Blender](blender/) · [Audacity](audacity/) · [VLC y HandBrake](vlc/) · [Dropbox y Google Drive](dropbox-google-drive/).
 
 > Si tu Mac **puede** actualizar a una versión mayor de macOS, esta web no te va a decir que lo hagas: la idea es seguir con el sistema que tienes. Pero sí te dirá cuándo una app ya no tiene arreglo razonable en él.
 
