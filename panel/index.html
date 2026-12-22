@@ -91,14 +91,17 @@ font-weight:700;font-size:clamp(18px,2.6vw,28px);line-height:1.2;animation:chipI
 .slab .days rect{fill:#8ec5ff}.slab .days rect.z{fill:#3a3a3c}.slab .days rect.now{fill:var(--cursor)}.slab .days text{fill:#8e8e93}
 .slab .dtip{background:#f5f5f7;color:#1d1d1f}
 .side{list-style:none;margin:0;padding:0;border-top:1px solid rgb(245 245 247/.14)}
-.side li{display:grid;grid-template-columns:minmax(0,1fr) 120px;align-items:end;gap:16px;padding:16px 0;border-bottom:1px solid rgb(245 245 247/.14)}
-.side li:has(> div:only-child){grid-template-columns:1fr}
-.side li.two{grid-template-columns:repeat(2,minmax(0,1fr))}
-.side .two .spark{display:block;max-width:100%;margin-top:10px}
+.side li{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid rgb(245 245 247/.14)}
+.side li>div{min-width:0}
+.side li.two{gap:24px;align-items:stretch}
+.side .two>div{flex:1 1 0;display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.side .two>div>div{flex:none}
+.side .two .prow{flex-wrap:nowrap;gap:6px}
+.side .two .spark{flex:0 1 56px;width:56px;min-width:0}
 .side b{font-size:clamp(34px,4vw,44px);font-weight:700;letter-spacing:-.03em;line-height:1.05;margin-top:4px}
 .side .psub{margin-top:4px;min-height:0}
 .pchip{font-size:14px;font-weight:700;color:#0d2a1b;background:var(--cursor);border-radius:5px;padding:1px 7px;margin-top:6px;animation:chipIn .9s var(--ease) both;animation-delay:.3s}
-.spark{width:120px;height:40px;overflow:visible}
+.spark{flex:none;width:120px;height:40px;margin-bottom:4px;overflow:visible}
 .spark rect{fill:#8ec5ff}.spark rect.z{fill:#3a3a3c}.spark rect.now{fill:var(--cursor)}
 .spark path{fill:none;stroke:#f5f5f7;stroke-width:2;stroke-linejoin:round}.spark circle{fill:var(--cursor)}
 @media(max-width:820px){.pulse{grid-template-columns:1fr;gap:28px}}
@@ -225,6 +228,14 @@ h3{font-size:17px;margin:0 0 10px;letter-spacing:-.01em}
 .dtip{position:absolute;left:0;top:0;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.3;padding:6px 10px;border-radius:8px;white-space:nowrap;opacity:0;transform:translate(-50%,calc(-100% - 8px));transition:opacity .12s var(--ease);font-variant-numeric:tabular-nums;z-index:2}.dtip b{font-weight:700}.dtip.on{opacity:1}
 @media(prefers-reduced-motion:reduce){.dtip,.days rect{transition:none}}.days text{font-size:11px;fill:var(--muted)}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px 48px;margin-bottom:36px}
+.cols{align-items:start}
+.fold summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;margin-top:-8px;cursor:pointer;list-style:none;border-bottom:1px solid var(--line)}
+.fold summary::-webkit-details-marker{display:none}
+.fold summary h3{margin:0}
+.fold summary::after{content:"";flex:none;width:8px;height:8px;margin:0 4px 4px 0;border:solid var(--muted);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s var(--ease)}
+.fold[open] summary::after{transform:translateY(4px) rotate(225deg)}
+.fold summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+@media(prefers-reduced-motion:reduce){.fold summary::after{transition:none}}
 .rank{list-style:none;margin:0;padding:0}
 .rank li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
 .rank .bar{grid-column:1/-1;height:4px;border-radius:2px;background:var(--line);overflow:hidden}
@@ -249,10 +260,18 @@ h3{font-size:17px;margin:0 0 10px;letter-spacing:-.01em}
 :root{--sk1:light-dark(#e8e8ed,#1c1c1e);--sk2:light-dark(#f5f5f7,#2c2c2e)}
 .slab{--sk1:#2c2c2e;--sk2:#3a3a3c}
 @keyframes sk{from{background-position:150% 0}to{background-position:-50% 0}}
-.sk,body.loading :is(.pval,.side b,.lead .psub,.metric .val,.metric .sub,#ptitle,#plede,#funnel,#legend,.days,#hfig){background:linear-gradient(90deg,var(--sk1) 30%,var(--sk2) 50%,var(--sk1) 70%) 0 0/200% 100%;animation:sk 1.4s ease-in-out infinite;color:transparent!important;border-radius:8px}
+.sk,body.loading :is(.pval,.side b,.side .psub,.spark,.lead .psub,.metric .val,.metric .sub,#ptitle,#plede,#funnel,#legend,.days,#hfig){background:linear-gradient(90deg,var(--sk1) 30%,var(--sk2) 50%,var(--sk1) 70%) 0 0/200% 100%;animation:sk 1.4s ease-in-out infinite;color:transparent!important;border-radius:8px}
 .sk{display:block;max-width:100%}
 body.loading :is(.pval,.side b){display:inline-block;min-width:1.2em;border-radius:10px}
-body.loading .lead .psub{width:min(70%,320px)}
+body.loading .pval{min-width:1.75em}
+body.loading :is(#pv-webt,#pv-repo,#pv-bpeople){min-width:1.75em}
+body.loading :is(#pv-stars,#pv-watchers){min-width:.65em}
+body.loading .lead .psub{width:min(60%,240px);min-height:22px}
+body.loading .side .psub{width:180px;max-width:100%;min-height:22px}
+body.loading .spark{border-radius:6px}
+body.loading .strip dt{padding:2px 0}body.loading .strip dd{padding-bottom:1px}
+body.loading .kpis dt{padding:4px 0}body.loading .kpis dd{padding-bottom:1px}
+@media(max-width:600px){body.loading .strip dt{flex:0 0 42%;padding:6px 0}body.loading .strip dd{flex:0 0 22%;padding:0}body.loading .strip dd .sk{width:100%!important;height:16px!important;margin:0!important}}
 body.loading .metric .val{display:inline-block;min-width:1em;height:.74em;margin-top:.18em;margin-bottom:.08em;border-radius:12px;overflow:hidden}
 body.loading .metric .sub{width:min(80%,300px);min-height:1.3em}
 body.loading #ptitle{width:min(60%,460px)}
@@ -265,7 +284,7 @@ body.loading .metric .lab{opacity:.6}
 [hidden]{display:none!important}
 body:not(.loading) :is(.funnel:empty,.kpis:empty,.days:has(svg:empty)){display:none}
 @media(max-width:600px){.stack td[colspan]{padding-inline-start:0}}
-@media(prefers-reduced-motion:reduce){.sk,body.loading :is(.pval,.side b,.lead .psub,.metric .val,.metric .sub,#ptitle,#plede,#funnel,#legend,.days,#hfig){animation:none}}
+@media(prefers-reduced-motion:reduce){.sk,body.loading :is(.pval,.side b,.side .psub,.spark,.lead .psub,.metric .val,.metric .sub,#ptitle,#plede,#funnel,#legend,.days,#hfig){animation:none}}
 
 @media(max-width:820px){.top{grid-template-columns:1fr auto;grid-template-areas:'brand reload' 'switch stat';gap:14px 12px}.top .switch{justify-self:start}#stat{white-space:normal}}
 @media(max-width:380px){.brand{font-size:27px!important}#stat{min-width:0;font-size:13px}.switch button{padding:0 12px}.btn{padding:0 12px}}
@@ -347,7 +366,7 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
   <ul class="side">
    <li><div><div class="plab">Visitas totales</div><div class="prow"><b class="num" id="pv-webt">–</b><span id="pc-webt"></span></div><div class="psub" id="ps-webt"></div></div><svg class="spark" id="sp-webt" aria-hidden="true"></svg></li>
    <li><div><div class="plab">Visitas al repo</div><div class="prow"><b class="num" id="pv-repo">–</b><span id="pc-repo"></span></div></div><svg class="spark" id="sp-repo" aria-hidden="true"></svg></li>
-   <li class="two"><div><div class="plab">Estrellas</div><div class="prow"><b class="num" id="pv-stars">–</b><span id="pc-stars"></span></div><svg class="spark" id="sp-stars" aria-hidden="true"></svg></div><div><div class="plab">Watchers</div><div class="prow"><b class="num" id="pv-watchers">–</b><span id="pc-watchers"></span></div><svg class="spark" id="sp-watchers" aria-hidden="true"></svg></div></li>
+   <li class="two"><div><div><div class="plab">Estrellas</div><div class="prow"><b class="num" id="pv-stars">–</b><span id="pc-stars"></span></div></div><svg class="spark" id="sp-stars" data-w="56" aria-hidden="true"></svg></div><div><div><div class="plab">Watchers</div><div class="prow"><b class="num" id="pv-watchers">–</b><span id="pc-watchers"></span></div></div><svg class="spark" id="sp-watchers" data-w="56" aria-hidden="true"></svg></div></li>
   </ul>
  </div>
  <dl class="strip" id="strip" data-sk><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div></dl>
@@ -381,17 +400,17 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
   <dl class="kpis" id="wkpi" data-sk><div><dt><i class="sk" style="width:50%;height:12px"></i></dt><dd><i class="sk" style="width:40%;height:30px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:50%;height:12px"></i></dt><dd><i class="sk" style="width:40%;height:30px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:50%;height:12px"></i></dt><dd><i class="sk" style="width:40%;height:30px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:50%;height:12px"></i></dt><dd><i class="sk" style="width:40%;height:30px;margin-top:6px"></i></dd></div></dl>
   <div class="cols">
    <div><h3>De dónde llegan a legacy</h3><ol class="rank" id="wsrc" data-sk><li><span><i class="sk" style="width:46%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:34%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:52%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:28%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li></ol></div>
-   <div><h3>Clics en cada enlace de legacy</h3><ol class="rank" id="wout" data-sk><li><span><i class="sk" style="width:46%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:34%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:52%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:28%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li></ol></div>
+   <details class="fold"><summary><h3>Clics en cada enlace de legacy</h3></summary><ol class="rank" id="wout" data-sk><li><span><i class="sk" style="width:46%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:34%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:52%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:28%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li></ol></details>
   </div>
  </section>
 
  <section class="web" id="botones">
   <h2>Botones</h2>
   <p class="lede">Clics de cada botón en los últimos 30 días, en su sitio de la web.</p>
-  <div class="mocks" id="mocks"></div>
+  <div class="mocks" id="mocks" data-sk><figure class="mock" style="margin:0"><div class="mk"><i class="sk" style="flex:none;height:calc(100% + 14px);border-radius:0"></i></div><figcaption><i class="sk" style="width:55%;height:14px;margin:3px 0"></i></figcaption></figure><figure class="mock" style="margin:0"><div class="mk"><i class="sk" style="flex:none;height:calc(100% + 14px);border-radius:0"></i></div><figcaption><i class="sk" style="width:55%;height:14px;margin:3px 0"></i></figcaption></figure><figure class="mock" style="margin:0"><div class="mk"><i class="sk" style="flex:none;height:calc(100% + 14px);border-radius:0"></i></div><figcaption><i class="sk" style="width:55%;height:14px;margin:3px 0"></i></figcaption></figure><figure class="mock" style="margin:0"><div class="mk"><i class="sk" style="flex:none;height:calc(100% + 14px);border-radius:0"></i></div><figcaption><i class="sk" style="width:55%;height:14px;margin:3px 0"></i></figcaption></figure><figure class="mock" style="margin:0"><div class="mk"><i class="sk" style="flex:none;height:calc(100% + 14px);border-radius:0"></i></div><figcaption><i class="sk" style="width:55%;height:14px;margin:3px 0"></i></figcaption></figure></div>
   <div class="cols">
-   <div><h3>Zonas más pulsadas</h3><ol class="rank" id="wzon"></ol></div>
-   <div><h3>Lo más pulsado dentro de la web</h3><ol class="rank" id="wclk"></ol></div>
+   <details class="fold"><summary><h3>Zonas más pulsadas</h3></summary><ol class="rank" id="wzon"></ol></details>
+   <details class="fold"><summary><h3>Lo más pulsado dentro de la web</h3></summary><ol class="rank" id="wclk"></ol></details>
   </div>
  </section>
 
@@ -458,7 +477,7 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
   <p class="lede">Día a día, en los últimos 30 días. Las tuyas no cuentan.</p>
   <div class="cols">
    <div><h3>De dónde llegan a bertoproject.com</h3><ol class="rank" id="bsrc" data-sk><li><span><i class="sk" style="width:46%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:34%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:52%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:28%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li></ol></div>
-   <div><h3>Clics en cada enlace de bertoproject.com</h3><ol class="rank" id="bout" data-sk><li><span><i class="sk" style="width:46%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:34%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:52%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:28%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li></ol></div>
+   <details class="fold"><summary><h3>Clics en cada enlace de bertoproject.com</h3></summary><ol class="rank" id="bout" data-sk><li><span><i class="sk" style="width:46%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:34%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:52%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:28%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li></ol></details>
   </div>
  </section>
  </div>
@@ -643,7 +662,7 @@ function seriesFromSnaps(snaps,f,now){const out=[];let i=0,last=null;const sn=(s
 const DAY=864e5,esDay=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit'});
 const dayAgo=(k,utc)=>{const h=utc?new Date().toISOString().slice(0,10):esDay.format(new Date());return new Date(Date.parse(h+'T12:00:00Z')-k*DAY).toISOString().slice(0,10)};
 const last30=(days0,utc)=>{const r=[];for(let k=29;k>=0;k--)r.push((days0||{})[dayAgo(k,utc)]||0);return r};
-function spark(svg,vals,kind){if(!svg)return;const W=120,H=40,n=vals.length;svg.setAttribute('viewBox','0 0 '+W+' '+H);
+function spark(svg,vals,kind){if(!svg)return;const f=vals.findIndex(kind==='bars'?v=>v>0:v=>v!=null);if(f>0)vals=vals.slice(Math.min(f,vals.length-10));const W=+svg.dataset.w||120,H=40,n=vals.length;svg.setAttribute('viewBox','0 0 '+W+' '+H);
  if(kind==='bars'){const g=1.5,bw=(W-g*(n-1))/n,mx=Math.max(1,...vals);
   svg.innerHTML=vals.map((v,i)=>{const h=v?Math.max(2,v/mx*H):1.5;return '<rect class="'+(i===n-1&&v?'now':v?'':'z')+'" x="'+(i*(bw+g)).toFixed(1)+'" y="'+(H-h).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+h.toFixed(1)+'" rx="1"/>'}).join('');return}
  const pts=vals.map((v,i)=>[i,v]).filter(p=>p[1]!=null);if(!pts.length){svg.innerHTML='';return}
@@ -685,25 +704,27 @@ function dayBars(svg,days0,unit,utc){svg._d=days0||{};svg._utc=!!utc;svg._u=unit
  if(!svg._wired){svg._wired=1;wireSwipe(svg)}drawPage(svg,0)}
 function maxPage(svg){const ks=Object.keys(svg._d).filter(k=>svg._d[k]>0).sort();if(!ks.length)return 0;
  const span=Math.round((Date.parse(dayAgo(0,svg._utc))-Date.parse(ks[0]))/DAY);return Math.max(0,Math.ceil((span-29)/30))}
-function drawPage(svg,dir){const W=svg.clientWidth||800,H=+svg.dataset.h||svg.parentNode.clientHeight||110,n=30,gap=3,bw=(W-gap*(n-1))/n,pg=svg._pg,days=[];
- for(let i=n-1;i>=0;i--){const d=dayAgo(i+pg*30,svg._utc);days.push([d,svg._d[d]||0])}
+function drawPage(svg,dir){const W=svg.clientWidth||800,H=+svg.dataset.h||svg.parentNode.clientHeight||110,gap=3,pg=svg._pg,first=Object.keys(svg._d).filter(k=>svg._d[k]>0).sort()[0]||'',days=[];
+ for(let i=29;i>=0;i--){const d=dayAgo(i+pg*30,svg._utc);if(d>=first)days.push([d,svg._d[d]||0])}
+ // la primera página se estira a lo ancho; en las antiguas los días que faltan quedan vacíos
+ const m=days.length,n=pg===0?Math.max(10,m):30,off=n-m,bw=(W-gap*(n-1))/n;svg._n=n;
  const mx=Math.max(1,...days.map(d=>d[1]));const fd=d=>new Date(d+'T12:00:00Z').toLocaleDateString('es-ES',{day:'numeric',month:'short'});
  svg.setAttribute('viewBox','0 0 '+W+' '+H);svg._days=days;
- svg.innerHTML='<g class="pg">'+days.map(([d,v],i)=>{const h=v?Math.max(3,(v/mx)*(H-22)):2;return '<rect'+(v?(pg===0&&i===n-1?' class="now"':''):' class="z"')+' x="'+(i*(bw+gap)).toFixed(1)+'" y="'+(H-16-h).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+h.toFixed(1)+'" rx="2"/>'}).join('')+'</g>'
-  +'<text x="0" y="'+H+'">'+esc(fd(days[0][0]))+'</text><text x="'+W+'" y="'+H+'" text-anchor="end">'+(pg===0?'hoy':esc(fd(days[n-1][0])))+'</text>'
+ svg.innerHTML='<g class="pg">'+days.map(([d,v],i)=>{const h=v?Math.max(3,(v/mx)*(H-22)):2;return '<rect'+(v?(pg===0&&i===m-1?' class="now"':''):' class="z"')+' x="'+((i+off)*(bw+gap)).toFixed(1)+'" y="'+(H-16-h).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+h.toFixed(1)+'" rx="2"/>'}).join('')+'</g>'
+  +(m*(bw+gap)>90?'<text x="'+(off*(bw+gap)).toFixed(1)+'" y="'+H+'">'+esc(fd(days[0][0]))+'</text>':'')+'<text x="'+W+'" y="'+H+'" text-anchor="end">'+(pg===0?'hoy':esc(fd(days[m-1][0])))+'</text>'
   +(maxPage(svg)>0?'<text class="pgh" x="'+W/2+'" y="'+H+'" text-anchor="middle"><tspan data-s="1"'+(pg<maxPage(svg)?'':' class="off"')+'>‹</tspan><tspan dx="18" data-s="-1"'+(pg>0?'':' class="off"')+'>›</tspan></text>':'');
  if(dir&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const g=svg.querySelector('.pg');
   g.animate([{transform:'translateX('+(dir*-48)+'px)',opacity:0},{transform:'none',opacity:1}],{duration:420,easing:'cubic-bezier(.16,1,.3,1)'})}
- svg.setAttribute('aria-label',svg.getAttribute('aria-label').replace(/ \(.*\)$/,'')+' ('+fd(days[0][0])+' – '+fd(days[n-1][0])+')')}
+ svg.setAttribute('aria-label',svg.getAttribute('aria-label').replace(/ \(.*\)$/,'')+' ('+fd(days[0][0])+' – '+fd(days[m-1][0])+')')}
 function turn(svg,step){const np=Math.min(maxPage(svg),Math.max(0,svg._pg+step));if(np===svg._pg)return false;svg._pg=np;hideTip(svg);drawPage(svg,step);return true}
 function hideTip(svg){const t=svg.parentNode.querySelector('.dtip');if(t)t.classList.remove('on');svg.classList.remove('hov');for(const r of svg.querySelectorAll('rect.on'))r.classList.remove('on')}
 function wireSwipe(svg){const box=svg.parentNode;let tip=box.querySelector('.dtip');if(!tip){tip=document.createElement('div');tip.className='dtip';tip.setAttribute('aria-hidden','true');box.appendChild(tip)}
  svg.tabIndex=0;
- const show=ev=>{const r=svg.getBoundingClientRect(),n=30,days=svg._days||[];if(!days.length)return;const i=Math.min(n-1,Math.max(0,Math.floor((ev.clientX-r.left)/r.width*n)));
+ const show=ev=>{const r=svg.getBoundingClientRect(),days=svg._days||[],m=days.length,n=svg._n||30;if(!m)return;const i=Math.min(m-1,Math.floor((ev.clientX-r.left)/r.width*n)-(n-m));if(i<0)return hideTip(svg);
   const [d,v]=days[i];const rects=svg.querySelectorAll('rect');rects.forEach((x,k)=>x.classList.toggle('on',k===i));svg.classList.add('hov');
   const u=svg._u,fd=new Date(d+'T12:00:00Z').toLocaleDateString('es-ES',{day:'numeric',month:'short'});
-  tip.innerHTML=esc(svg._pg===0&&i===n-1?'Hoy':fd)+' · <b>'+nf.format(v)+'</b> '+esc(v===1?u.replace(/s$/,''):u);
-  const cx=(i+.5)/n*r.width,tw=tip.offsetWidth/2;tip.style.left=Math.min(Math.max(cx,tw),r.width-tw)+'px';
+  tip.innerHTML=esc(svg._pg===0&&i===m-1?'Hoy':fd)+' · <b>'+nf.format(v)+'</b> '+esc(v===1?u.replace(/s$/,''):u);
+  const cx=(i+n-m+.5)/n*r.width,tw=tip.offsetWidth/2;tip.style.left=Math.min(Math.max(cx,tw),r.width-tw)+'px';
   const H=+svg.getAttribute('viewBox').split(' ')[3];tip.style.top=Math.min(+rects[i].getAttribute('y')*r.height/H,r.height-18)+'px';tip.classList.add('on')};
  let x0=null,moved=false;
  svg.addEventListener('click',ev=>{const st=ev.target.closest&&ev.target.closest('tspan[data-s]');if(st)turn(svg,+st.dataset.s)});
@@ -748,7 +769,7 @@ function renderWeb(){
   $('ps-web').textContent='Ayer '+nf.format(D[dayAgo(1)]||0)+' · '+nf.format(w.views7)+' visitas en 7 días';
   $('pv-webt').textContent=nf.format(T.views);pchip($('pc-webt'),T.views,base&&base.webT);
   $('ps-webt').textContent=nf.format(T.people)+(T.people===1?' persona':' personas')+(T.since?' '+since(T):'');
-  let a=T.views;spark($('sp-webt'),last30(D).reverse().map(v=>{const x=a;a-=v;return x}).reverse(),'line')}
+  let a=T.views;spark($('sp-webt'),last30(D).reverse().map(v=>{const x=a;a-=v;return x>0?x:null}).reverse(),'line')}
   rank($('wsrc'),joinSrc(w.sources||[],codes),'Todavía no hay visitas.');
   renderMocks(w);
   {const zn={'mas-guias':'Más guías (final de guía)',buscador:'Buscador',faq:'Preguntas frecuentes',idioma:'Cambio de idioma',copiar:'Botón Copiar',aviso:'Aviso de guías','aviso-idioma':'Aviso de idioma',menu:'Menú',portada:'Portada',pie:'Pie',tabla:'Tablas',guia:'Texto de las guías','donar-ventana':'Ventana de donar',otro:'Otros'};
