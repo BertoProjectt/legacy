@@ -93,6 +93,8 @@ font-weight:700;font-size:clamp(18px,2.6vw,28px);line-height:1.2;animation:chipI
 .side{list-style:none;margin:0;padding:0;border-top:1px solid rgb(245 245 247/.14)}
 .side li{display:grid;grid-template-columns:minmax(0,1fr) 120px;align-items:end;gap:16px;padding:16px 0;border-bottom:1px solid rgb(245 245 247/.14)}
 .side li:has(> div:only-child){grid-template-columns:1fr}
+.side li.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.side .two .spark{display:block;max-width:100%;margin-top:10px}
 .side b{font-size:clamp(34px,4vw,44px);font-weight:700;letter-spacing:-.03em;line-height:1.05;margin-top:4px}
 .side .psub{margin-top:4px;min-height:0}
 .pchip{font-size:14px;font-weight:700;color:#0d2a1b;background:var(--cursor);border-radius:5px;padding:1px 7px;margin-top:6px;animation:chipIn .9s var(--ease) both;animation-delay:.3s}
@@ -337,15 +339,15 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
 <div data-tab="legacy">
  <div class="pulse">
   <div class="lead">
-   <div class="plab">Visitas a legacy<span id="pf-web"></span></div>
+   <div class="plab">Visitas de hoy</div>
    <div class="prow"><span class="pval num" id="pv-web">–</span><span id="pc-web"></span></div>
    <div class="psub" id="ps-web"></div>
    <div class="days"><svg id="wdays" role="img" aria-label="Visitas por día a legacy"></svg></div>
   </div>
   <ul class="side">
+   <li><div><div class="plab">Visitas totales</div><div class="prow"><b class="num" id="pv-webt">–</b><span id="pc-webt"></span></div><div class="psub" id="ps-webt"></div></div><svg class="spark" id="sp-webt" aria-hidden="true"></svg></li>
    <li><div><div class="plab">Visitas al repo</div><div class="prow"><b class="num" id="pv-repo">–</b><span id="pc-repo"></span></div></div><svg class="spark" id="sp-repo" aria-hidden="true"></svg></li>
-   <li><div><div class="plab">Estrellas</div><div class="prow"><b class="num" id="pv-stars">–</b><span id="pc-stars"></span></div></div><svg class="spark" id="sp-stars" aria-hidden="true"></svg></li>
-   <li><div><div class="plab">Watchers</div><div class="prow"><b class="num" id="pv-watchers">–</b><span id="pc-watchers"></span></div></div><svg class="spark" id="sp-watchers" aria-hidden="true"></svg></li>
+   <li class="two"><div><div class="plab">Estrellas</div><div class="prow"><b class="num" id="pv-stars">–</b><span id="pc-stars"></span></div><svg class="spark" id="sp-stars" aria-hidden="true"></svg></div><div><div class="plab">Watchers</div><div class="prow"><b class="num" id="pv-watchers">–</b><span id="pc-watchers"></span></div><svg class="spark" id="sp-watchers" aria-hidden="true"></svg></div></li>
   </ul>
  </div>
  <dl class="strip" id="strip" data-sk><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:55%;height:12px"></i></dt><dd><i class="sk" style="width:45%;height:24px;margin-top:6px"></i></dd></div></dl>
@@ -738,9 +740,13 @@ function renderWeb(){
  if(w){const L=w.lang||{};
   kpis($('wkpi'),[['Visitas',nf.format(w.views)],['Personas',nf.format(w.people)],['Últimos 7 días',nf.format(w.views7)+'<small>'+nf.format(w.people7)+' pers.</small>'],['Inglés / español',nf.format(L.en||0)+' / '+nf.format(L.es||0)]]);
   dayBars($('wdays'),(data.webDays||{}).web||w.days);
-  {const T=tot('web')||{views:w.views,people:w.people};
-  $('pv-web').textContent=nf.format(T.views);chip($('pc-web'),base&&base.webT!=null&&T.views>base.webT?T.views-base.webT:0);$('pf-web').textContent=since(T);
-  $('ps-web').textContent=nf.format(T.people)+(T.people===1?' persona':' personas')+' · '+nf.format(w.views7)+' visitas en 7 días'}
+  // en grande lo que va de hoy (mismo día que la última barra); el total, al lado
+  {const T=tot('web')||{views:w.views,people:w.people},D=(data.webDays||{}).web||w.days||{},hoy=webToday(data);
+  $('pv-web').textContent=nf.format(hoy);chip($('pc-web'),base&&base.webDay===dkey(Date.now())&&hoy>base.webD?hoy-base.webD:0);
+  $('ps-web').textContent='Ayer '+nf.format(D[dkey(Date.now()-DAY)]||0)+' · '+nf.format(w.views7)+' visitas en 7 días';
+  $('pv-webt').textContent=nf.format(T.views);pchip($('pc-webt'),T.views,base&&base.webT);
+  $('ps-webt').textContent=nf.format(T.people)+(T.people===1?' persona':' personas')+(T.since?' '+since(T):'');
+  let a=T.views;spark($('sp-webt'),last30(D).reverse().map(v=>{const x=a;a-=v;return x}).reverse(),'line')}
   rank($('wsrc'),joinSrc(w.sources||[],codes),'Todavía no hay visitas.');
   renderMocks(w);
   {const zn={'mas-guias':'Más guías (final de guía)',buscador:'Buscador',faq:'Preguntas frecuentes',idioma:'Cambio de idioma',copiar:'Botón Copiar',aviso:'Aviso de guías','aviso-idioma':'Aviso de idioma',menu:'Menú',portada:'Portada',pie:'Pie',tabla:'Tablas',guia:'Texto de las guías','donar-ventana':'Ventana de donar',otro:'Otros'};
@@ -765,6 +771,7 @@ function renderWeb(){
  }
 }
 // visitas reales del repo (GitHub › Insights › Traffic), guardadas día a día en el servidor
+const webToday=j=>((j.webDays||{}).web||(j.web||{}).days||{})[dkey(Date.now())]||0;
 function repoTotals(j){const g=j.ghDays||[];let v=0,c=0;for(const d of g){if(d.kind==='views')v+=d.count;else c+=d.count}return {v,c}}
 function renderRepo(){
  const g=data.ghDays||[];if(!g.length)return;
@@ -820,7 +827,7 @@ async function load(manual){
   const cur=j.current||{};const clicks={};for(const e of j.emails||[])if(e.clicks)clicks[e.code]=e.clicks.web+e.clicks.gh;
   const rt=repoTotals(j);
   const TT=(j.webDays||{}).totals||{};
-  ls.set(SEEN,JSON.stringify({at:j.now||new Date().toISOString(),webT:(TT.web||{}).views,bioT:(TT.bio||{}).views,bclkT:(TT.bio||{}).clicks,ghv:rt.v,ghc:rt.c,stars:cur.stars,watchers:cur.watchers,forks:cur.forks,open_issues:cur.open_issues,commits:(cur.raw||{}).commits,clicks}));
+  ls.set(SEEN,JSON.stringify({at:j.now||new Date().toISOString(),webT:(TT.web||{}).views,webDay:dkey(Date.now()),webD:webToday(j),bioT:(TT.bio||{}).views,bclkT:(TT.bio||{}).clicks,ghv:rt.v,ghc:rt.c,stars:cur.stars,watchers:cur.watchers,forks:cur.forks,open_issues:cur.open_issues,commits:(cur.raw||{}).commits,clicks}));
  }catch(err){
   setStat('err',data?'Sin conexión · '+fmtTime(data.now||Date.now()):'No ha cargado');
   if(!data)done(true);
