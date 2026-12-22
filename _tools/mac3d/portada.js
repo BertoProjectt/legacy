@@ -31,7 +31,8 @@ const SCREENS = [
   ['obs', '#b8bcc8'], ['postman', '#ff6c37'], ['edge', '#1fb0c9'], ['homebrew', '#fbb040'],
   ['deepseek', '#4d6bfe'], ['libreoffice', '#18a303'], ['xcode', '#1c9cf0'], ['audacity', '#5b7cff'],
   ['electron', '#9feaf9'], ['git', '#de4c36'], ['opera', '#ff1b2d'], ['uv', '#de5fe9'],
-  ['alexa', '#22b8e0'], ['graphify', '#8a9cc8']
+  ['alexa', '#22b8e0'], ['graphify', '#8a9cc8'], ['photoshop', '#31a8ff'], ['teams', '#7b83eb'],
+  ['minecraft', '#54a732'], ['docker', '#2396ed']
 ];
 const AUTO_SPEED = 0.35; // rad/s when idle
 

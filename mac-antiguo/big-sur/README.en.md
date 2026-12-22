@@ -4,7 +4,7 @@
 
 > **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 11 Big Sur**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on Big Sur is labelled.
 
-**All 37 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-11-big-sur).
+**All 40 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-11-big-sur).
 
 > **Want the current version of an app that asks for macOS 13 (Chrome, Discord, Signal, Notion, the ChatGPT app…)?** On Catalina we adapted them with bridge dylibs ([see the list](../../macos-catalina/README.en.md)). On Big Sur fewer functions are missing, and [the adaptation prompt](../adaptar/README.en.md) tells Claude Code how to do the same. Untested on Big Sur.
 
@@ -26,6 +26,9 @@
 | **[Discord](../discord/README.en.md)** | **0.0.402** (0.0.403 needs macOS 12) |
 | **[Zoom](../zoom/README.en.md)** | Current |
 | **[Telegram](../telegram/README.en.md)** | Current |
+| **[Photoshop](../photoshop/README.en.md)** | **25 (2024)** |
+| **[Microsoft Teams](../teams/README.en.md)** | On the web, in current Firefox |
+| **[Minecraft Java](../minecraft/README.en.md)** | ❔ Launcher ✅; the current game may start, no guarantee |
 | **[OBS Studio](../obs/README.en.md)** | **31.0.4** |
 | **[Steam](../steam/README.en.md)** | ❌ No: the client is no longer supported |
 | **[Slack](../slack/README.en.md)** | On the web, in current Firefox |

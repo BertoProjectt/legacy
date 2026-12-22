@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop** que funciona en **macOS 11 Big Sur**, sin actualizar el sistema. Sale de las notas oficiales de cada fabricante ([fuentes](../#fuentes)); lo que no está probado en Big Sur se dice.
 
-**Las 37 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-11-big-sur).
+**Las 40 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-11-big-sur).
 
 > **¿Quieres la versión actual de una app que pide macOS 13 (Chrome, Discord, Signal, Notion, la app de ChatGPT…)?** En Catalina las hemos adaptado con dylibs puente ([ver la lista](../../macos-catalina/)). En Big Sur faltan menos funciones, y [el prompt para adaptar](../adaptar/) le explica a Claude Code cómo hacer lo mismo. Sin probar en Big Sur.
 
@@ -26,6 +26,9 @@
 | **[Discord](../discord/)** | **0.0.402** (la 0.0.403 pide macOS 12) |
 | **[Zoom](../zoom/)** | La actual |
 | **[Telegram](../telegram/)** | La actual |
+| **[Photoshop](../photoshop/)** | **25 (2024)** |
+| **[Microsoft Teams](../teams/)** | En la web, con Firefox actual |
+| **[Minecraft Java](../minecraft/)** | ❔ Lanzador ✅; el juego actual puede arrancar, sin garantía |
 | **[OBS Studio](../obs/)** | **31.0.4** |
 | **[Steam](../steam/)** | ❌ No: el cliente ya no tiene soporte |
 | **[Slack](../slack/)** | En la web, con Firefox actual |

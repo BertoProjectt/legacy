@@ -19,7 +19,7 @@ The original file is a `.tbz`, not a normal installer: after downloading it, fol
 
 **What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
 
-**Also for your macOS:** [OBS Studio](../obs/README.en.md) · [Steam](../steam/README.en.md) · [Slack](../slack/README.en.md) · [Blender](../blender/README.en.md) · [Audacity](../audacity/README.en.md) · [VLC and HandBrake](../vlc/README.en.md) · [Dropbox and Google Drive](../dropbox-google-drive/README.en.md).
+**Also for your macOS:** [Photoshop](../photoshop/README.en.md) · [Microsoft Teams](../teams/README.en.md) · [Minecraft Java](../minecraft/README.en.md) · [OBS Studio](../obs/README.en.md) · [Steam](../steam/README.en.md) · [Slack](../slack/README.en.md) · [Blender](../blender/README.en.md) · [Audacity](../audacity/README.en.md) · [VLC and HandBrake](../vlc/README.en.md) · [Dropbox and Google Drive](../dropbox-google-drive/README.en.md).
 
 > **On Catalina? Not just Spotify:** the **current** versions of [Chrome (159)](../../macos-catalina/chrome-actual/README.en.md), [Discord](../../macos-catalina/discord-actual/README.en.md), [the ChatGPT app](../../macos-catalina/chatgpt-actual/README.en.md), [Claude Desktop](../../macos-catalina/claude-desktop/README.en.md), [WhatsApp](../../macos-catalina/whatsapp/README.en.md) and [VS Code](../../macos-catalina/vscode-actual/README.en.md) also run, adapted on your Mac without upgrading macOS. [See them all](../../macos-catalina/README.en.md).
 

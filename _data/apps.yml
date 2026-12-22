@@ -394,6 +394,42 @@ apps:
       catalina: {s: ok, es: "Chat oficial en app propia (Electron 32)", en: "Official chat in its own app (Electron 32)"}
       big-sur: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
       monterey: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
+  - id: photoshop
+    es: Photoshop
+    en: Photoshop
+    ref: photoshop
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: doc, t: "21 (2020)"}
+      mojave: {s: doc, t: "22 (2021)"}
+      catalina: {s: doc, t: "23 (2022)"}
+      big-sur: {s: doc, t: "25 (2024)"}
+      monterey: {s: doc, t: "25 (2024)"}
+  - id: teams
+    es: Microsoft Teams
+    en: Microsoft Teams
+    ref: teams
+    v:
+      el-capitan: {s: "no", es: "No: ningún navegador llega al mínimo", en: "No: no browser meets the minimum"}
+      sierra: {s: "no", es: "No: ningún navegador llega al mínimo", en: "No: no browser meets the minimum"}
+      high-sierra: {s: "no", es: "No: ningún navegador llega al mínimo", en: "No: no browser meets the minimum"}
+      mojave: {s: "no", es: "No: ningún navegador llega al mínimo", en: "No: no browser meets the minimum"}
+      catalina: {s: "doc", es: "En la web, con Firefox actual", en: "On the web, in current Firefox"}
+      big-sur: {s: "doc", es: "En la web, con Firefox actual", en: "On the web, in current Firefox"}
+      monterey: {s: "doc", es: "En la web, con Firefox actual", en: "On the web, in current Firefox"}
+  - id: minecraft
+    es: Minecraft Java
+    en: Minecraft Java
+    ref: minecraft
+    v:
+      el-capitan: {s: "no", es: "No: el lanzador ya no tiene soporte", en: "No: the launcher is no longer supported"}
+      sierra: {s: "no", es: "No: el lanzador ya no tiene soporte", en: "No: the launcher is no longer supported"}
+      high-sierra: {s: "no", es: "No: el lanzador ya no tiene soporte", en: "No: the launcher is no longer supported"}
+      mojave: {s: "no", es: "No: el lanzador ya no tiene soporte", en: "No: the launcher is no longer supported"}
+      catalina: {s: "maybe", es: "Lanzador ✅; el juego actual puede arrancar, sin garantía", en: "Launcher ✅; the current game may start, no guarantee"}
+      big-sur: {s: "maybe", es: "Lanzador ✅; el juego actual puede arrancar, sin garantía", en: "Launcher ✅; the current game may start, no guarantee"}
+      monterey: {s: "doc", es: "Actual, con gráfica compatible con Vulkan 1.3", en: "Current, with a Vulkan 1.3 graphics card"}
   - id: obs
     es: OBS Studio
     en: OBS Studio
