@@ -1422,6 +1422,28 @@ macos-catalina/deepseek/README.en.md:
   a: The window loads DeepSeek's official website and nothing else. The app's own code is about 100 lines (app/main.js) that you can read, and Electron is downloaded from its official GitHub with the SHA-256 checked.
 - q: Can I sign in with Google?
   a: The app lets Google's window open inside, which is what's needed. We tested it up to the sign-in screen, not with an account.
+macos-catalina/README.md:
+- q: ¿Se puede seguir usando macOS Catalina en 2026?
+  a: 'Sí. Apple ya no publica parches de seguridad para Catalina, pero muchas apps siguen funcionando: Firefox, Zoom, Telegram y LibreOffice abren tal cual, y otras (Claude Code, Claude Desktop, VS Code, Chrome, Discord) funcionan adaptándolas. Usa un navegador que todavía reciba parches: ver navegadores en un Mac antiguo.'
+- q: ¿Qué apps funcionan en macOS 10.15.7?
+  a: Las de las tablas de arriba, probadas en un MacBook Pro de 2013. Sin tocar nada van, por ejemplo, Zoom 7.2.5, Telegram 7.5.3 y LibreOffice 25.8.7. Spotify funciona con la 1.2.37.701, VS Code con la 1.97.2 y Discord con la 0.0.336.
+- q: ¿Qué hago si una app dice que necesita macOS 11, 12 o 13?
+  a: 'Hay dos caminos: instalar la última versión que admite Catalina o adaptar la actual en tu propio Mac. Los dos están en las guías de esta página, con los comandos exactos. En la tabla de apps por macOS ves la última versión de cada una.'
+- q: ¿Por qué Homebrew falla en Catalina?
+  a: 'Homebrew ya no da soporte a Catalina y muchas veces tiene que compilar los paquetes, y falla. En este Mac usamos MacPorts para herramientas como ffmpeg y uv para Python 3.12: ver ffmpeg sin Homebrew y Python con uv.'
+- q: ¿Hace falta cambiar algo de la seguridad del Mac?
+  a: No. Ninguna guía desactiva SIP ni Gatekeeper. Las apps adaptadas se firman en tu propio Mac y los scripts que las adaptan comprueban antes la firma o la huella de la app original.
+macos-catalina/README.en.md:
+- q: Can I still use macOS Catalina in 2026?
+  a: 'Yes. Apple no longer ships security patches for Catalina, but many apps still work: Firefox, Zoom, Telegram and LibreOffice open as they are, and others (Claude Code, Claude Desktop, VS Code, Chrome, Discord) work once adapted. Use a browser that still gets patches: see browsers on an old Mac.'
+- q: Which apps work on macOS 10.15.7?
+  a: The ones in the tables above, tested on a 2013 MacBook Pro. With no changes at all, for example, Zoom 7.2.5, Telegram 7.5.3 and LibreOffice 25.8.7. Spotify works with 1.2.37.701, VS Code with 1.97.2 and Discord with 0.0.336.
+- q: What do I do if an app says it needs macOS 11, 12 or 13?
+  a: 'There are two ways: install the last version that supports Catalina, or adapt the current one on your own Mac. Both are in the guides on this page, with the exact commands. The table of apps per macOS shows the last version of each one.'
+- q: Why does Homebrew fail on Catalina?
+  a: 'Homebrew no longer supports Catalina and often has to compile packages from source, which fails. On this Mac we use MacPorts for tools such as ffmpeg and uv for Python 3.12: see ffmpeg without Homebrew and Python with uv.'
+- q: Do I have to change the Mac's security settings?
+  a: No. No guide disables SIP or Gatekeeper. Adapted apps are signed on your own Mac, and the scripts that adapt them first check the signature or checksum of the original app.
 windows-antiguo/README.md:
 - q: ¿Qué navegador puedo usar en Windows 7 en 2026?
   a: Firefox 115 ESR. Mozilla mantiene sus parches de seguridad para Windows 7, 8 y 8.1 hasta marzo de 2027. Chrome y Edge se quedaron en la 109 y no reciben parches.

@@ -76,7 +76,7 @@ AGENTS.md                         universal agent instructions (this file); AGEN
                                    Codex version, CLAUDE.md (Claude Code) and GEMINI.md (Gemini CLI) point here
 CONTRIBUTING.md                   app template and rules
 _tools/                           genfaq.py (FAQ JSON-LD from each page's FAQ section) and genfechas.py
-                                   (page dates from git). Run both after editing guides. revisar.py checks the built site
+                                   (page dates from git). Run both after editing guides. og.mjs makes the share images in assets/og (run it for new pages). revisar.py checks the built site
                                    and the scripts (broken links, SEO, syntax); GitHub runs it on every push.
 ```
 

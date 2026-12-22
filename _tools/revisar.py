@@ -125,6 +125,9 @@ def check_site(site):
             errors.append(f"{name}: falta en sitemap.xml")
         if not p.title or not desc or p.h1 != 1:
             errors.append(f"{name}: title, descripción o H1 (hay {p.h1}) mal")
+        og = p.meta.get("og:image", "")
+        if not og.startswith(BASE) or not find(og):
+            errors.append(f"{name}: sin og:image o no existe ({og})")
         seen[p.title].append(name)
         seen[desc].append(name)
         if len(p.title) > 75:

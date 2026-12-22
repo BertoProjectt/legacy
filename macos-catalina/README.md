@@ -92,3 +92,20 @@ Para ver el mínimo de cualquier app:
 xcode-select --install          # clang, swift, git 2.24
 sw_vers; uname -m               # 10.15.7, x86_64
 ```
+
+## Preguntas frecuentes
+
+**¿Se puede seguir usando macOS Catalina en 2026?**
+Sí. Apple ya no publica parches de seguridad para Catalina, pero muchas apps siguen funcionando: Firefox, Zoom, Telegram y LibreOffice abren tal cual, y otras (Claude Code, Claude Desktop, VS Code, Chrome, Discord) funcionan adaptándolas. Usa un navegador que todavía reciba parches: ver [navegadores en un Mac antiguo](../mac-antiguo/navegadores/).
+
+**¿Qué apps funcionan en macOS 10.15.7?**
+Las de las tablas de arriba, probadas en un MacBook Pro de 2013. Sin tocar nada van, por ejemplo, Zoom 7.2.5, Telegram 7.5.3 y LibreOffice 25.8.7. Spotify funciona con la 1.2.37.701, VS Code con la 1.97.2 y Discord con la 0.0.336.
+
+**¿Qué hago si una app dice que necesita macOS 11, 12 o 13?**
+Hay dos caminos: instalar la última versión que admite Catalina o adaptar la actual en tu propio Mac. Los dos están en las guías de esta página, con los comandos exactos. En la [tabla de apps por macOS](../mac-antiguo/que-funciona/) ves la última versión de cada una.
+
+**¿Por qué Homebrew falla en Catalina?**
+Homebrew ya no da soporte a Catalina y muchas veces tiene que compilar los paquetes, y falla. En este Mac usamos MacPorts para herramientas como ffmpeg y uv para Python 3.12: ver [ffmpeg sin Homebrew](ffmpeg/) y [Python con uv](uv-python-graphify/).
+
+**¿Hace falta cambiar algo de la seguridad del Mac?**
+No. Ninguna guía desactiva SIP ni Gatekeeper. Las apps adaptadas se firman en tu propio Mac y los scripts que las adaptan comprueban antes la firma o la huella de la app original.
