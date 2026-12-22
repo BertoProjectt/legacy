@@ -31,10 +31,11 @@ Necesitas las Command Line Tools (`xcode-select --install`) y unos 2 GB libres.
 ```bash
 git clone --depth 1 https://github.com/BertoProjectt/legacy.git
 cd legacy/macos-catalina/claude-desktop-actual
-less build.sh install.sh      # léelos antes de ejecutarlos
 bash build.sh                 # unos 5 minutos -> dist/Claude Actual.app
 bash install.sh               # -> /Applications/Claude Actual.app (no toca Claude.app)
 ```
+
+Si quieres leer los scripts antes de ejecutarlos, para antes de la línea que los ejecuta y escribe `less build.sh install.sh` (sales con `q`).
 
 Abre **Claude Actual** e inicia sesión. Si ya usas el Claude de siempre, puede que macOS te pregunte una vez si «Claude Actual» puede usar la clave «Claude Safe Storage» del llavero: es la clave de tu Claude, y eres tú quien decide.
 

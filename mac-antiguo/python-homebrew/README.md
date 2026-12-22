@@ -31,7 +31,6 @@ El `python3` que trae Catalina es el **3.8.2** de las Command Line Tools, con Li
 
 ```bash
 curl -LsSf https://astral.sh/uv/install.sh -o "$TMPDIR/uv-install.sh"
-less "$TMPDIR/uv-install.sh"                 # léelo antes de ejecutarlo
 sh "$TMPDIR/uv-install.sh"
 
 export PATH="$HOME/.local/bin:$PATH"
@@ -39,6 +38,8 @@ uv python install 3.12
 P=$(uv python find 3.12)
 "$P" -c "import sys,ssl; print(sys.version); print(ssl.OPENSSL_VERSION)"
 ```
+
+Si quieres leer el script antes de ejecutarlo, para antes de la línea que lo ejecuta y escribe `less "$TMPDIR/uv-install.sh"` (sales con `q`).
 
 Debe mostrar Python 3.12 y un OpenSSL moderno (con TLS 1.3). **¿Necesitas una versión concreta?** Cambia el número: `uv python install 3.11` instaló Python 3.11.18 en Catalina en 4 segundos (probado), y `uv venv --python 3.11` crea un proyecto con ella. Para herramientas de línea de comandos: `uv tool install <paquete>`; para un proyecto: `uv venv` y `uv pip install <paquete>`. Ejemplo completo, con graphify para Claude Code, en la [guía de Catalina](../../macos-catalina/uv-python-graphify/).
 

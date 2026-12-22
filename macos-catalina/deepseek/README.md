@@ -29,9 +29,10 @@ Necesitas las Command Line Tools (para `git` y `clang`): si no las tienes, `xcod
 ```bash
 git clone --depth 1 https://github.com/BertoProjectt/legacy.git
 cd legacy/macos-catalina/deepseek
-less build.sh app/main.js tools/redondea.m   # léelos antes de ejecutarlos
 ./build.sh
 ```
+
+Si quieres leer los scripts antes de ejecutarlos, para antes de la línea que los ejecuta y escribe `less build.sh app/main.js tools/redondea.m` (sales con `q`).
 
 `build.sh` hace esto:
 

@@ -6,9 +6,55 @@
   var es = (document.documentElement.lang || '').indexOf('es') === 0;
   var txt = es ? 'Copiar' : 'Copy', done = es ? 'Copiado' : 'Copied';
 
+  // Zsh (la Terminal de Catalina en adelante) no admite comentarios al pegar: «bash build.sh  # tarda 5 min -> dist»
+  // falla, y un apóstrofo dentro de un comentario deja la terminal esperando. Aquí los comentarios se marcan para
+  // verse, pero ni el botón ni la selección con el ratón los copian.
+  // Devuelve trozos [texto, esComentario]; null si no hay ninguno o el bloque es un script entero (empieza por #!).
+  function partes(t) {
+    if (/^\s*#!/.test(t)) return null;
+    var out = [], q = '', hd = '', hay = false;
+    t.split('\n').forEach(function (l, n) {
+      if (n) out.push(['\n', false]);
+      if (hd) { if (l.trim() === hd) hd = ''; out.push([l, false]); return; }
+      var corte = -1;
+      for (var i = 0; i < l.length; i++) {
+        var c = l.charAt(i);
+        if (q === "'") { if (c === "'") q = ''; }
+        else if (c === '\\') i++;
+        else if (q === '"') { if (c === '"') q = ''; }
+        else if (c === '"' || c === "'") q = c;
+        else if (c === '#' && (i === 0 || /\s/.test(l.charAt(i - 1)))) { corte = i; break; }
+      }
+      var m = !q && /<<-?\s*['"]?(\w+)['"]?/.exec(corte < 0 ? l : l.slice(0, corte));
+      if (m) hd = m[1];
+      if (corte < 0) { out.push([l, false]); return; }
+      hay = true;
+      out.push([l.slice(0, corte), false], [l.slice(corte), true]);
+    });
+    return hay ? out : null;
+  }
+  function limpio(ps) {
+    var t = ps.map(function (p) { return p[1] ? '' : p[0]; }).join('');
+    return t.replace(/[ \t]+$/gm, '').replace(/\n{2,}/g, '\n').replace(/^\n+|\n+$/g, '');
+  }
+
   function addCopy(pre) {
     var code = pre.querySelector('code') || pre;
     if (!code.textContent.trim()) return;
+    var sin = '';
+    if (/language-(bash|sh|zsh)/.test(code.className) && !code.children.length) {
+      var ps = partes(code.textContent);
+      if (ps) sin = limpio(ps);
+      if (sin) {
+        code.textContent = '';
+        ps.forEach(function (p) {
+          if (!p[1]) { code.appendChild(document.createTextNode(p[0])); return; }
+          var s = document.createElement('span');
+          s.className = 'com'; s.textContent = p[0];
+          code.appendChild(s);
+        });
+      }
+    }
     var wrap = document.createElement('div');
     wrap.className = 'copywrap';
     pre.parentNode.insertBefore(wrap, pre);
@@ -16,7 +62,7 @@
     var b = document.createElement('button');
     b.type = 'button'; b.className = 'copy'; b.textContent = txt;
     b.addEventListener('click', function () {
-      var t = code.textContent.replace(/\n$/, '');
+      var t = sin || code.textContent.replace(/\n$/, '');
       var ok = function () { b.textContent = done; setTimeout(function () { b.textContent = txt; }, 1600); };
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(ok, function () {});
       else {

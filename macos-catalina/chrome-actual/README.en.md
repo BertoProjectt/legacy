@@ -26,10 +26,11 @@ You need the Command Line Tools (`xcode-select --install`) and about 3 GB free.
 ```bash
 git clone --depth 1 https://github.com/BertoProjectt/legacy.git
 cd legacy/macos-catalina/chrome-actual
-less build.sh install.sh      # read them before running them
 bash build.sh                 # about 5 minutes -> dist/Google Chrome Actual.app
 bash install.sh               # -> /Applications/Google Chrome Actual.app
 ```
+
+To read the scripts before running them, stop before the line that runs them and type `less build.sh install.sh` (press `q` to quit).
 
 Open **Google Chrome Actual** from Applications. The first time, macOS may ask whether it can store the "ChrAct Safe Storage" key in the keychain: that's the key Chrome uses to encrypt its passwords and cookies. Click **Always Allow**.
 

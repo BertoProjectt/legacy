@@ -30,10 +30,11 @@ Necesitas las Command Line Tools (`xcode-select --install`) y unos 2 GB libres.
 ```bash
 git clone --depth 1 https://github.com/BertoProjectt/legacy.git
 cd legacy/macos-catalina/signal-actual
-less build.sh install.sh tools/port.sh tools/asarpatch.py   # léelos antes de ejecutarlos
 bash build.sh                 # unos 4 minutos -> dist/Signal.app
 bash install.sh               # -> /Applications/Signal.app
 ```
+
+Si quieres leer los scripts antes de ejecutarlos, para antes de la línea que los ejecuta y escribe `less build.sh install.sh tools/port.sh tools/asarpatch.py` (sales con `q`).
 
 Abre **Signal** desde Aplicaciones. En el móvil ve a **Ajustes → Dispositivos vinculados → Vincular un nuevo dispositivo** y escanea el QR.
 

@@ -25,10 +25,11 @@ You need the Command Line Tools (`xcode-select --install`) and about 2 GB free.
 ```bash
 git clone --depth 1 https://github.com/BertoProjectt/legacy.git
 cd legacy/macos-catalina/obsidian-actual
-less build.sh install.sh tools/port.sh   # read them before running them
 bash build.sh                 # about 3 minutes -> dist/Obsidian.app
 bash install.sh               # -> /Applications/Obsidian.app
 ```
+
+To read the scripts before running them, stop before the line that runs them and type `less build.sh install.sh tools/port.sh` (press `q` to quit).
 
 Open **Obsidian** from Applications and pick your vault. If you already used Obsidian on another Mac, your vault is a normal folder: open it with "Open folder as vault".
 

@@ -20,9 +20,10 @@
 
 ```bash
 curl -fsSLO https://raw.githubusercontent.com/BertoProjectt/legacy/main/macos-catalina/spotify/instalar-spotify-catalina.sh
-less instalar-spotify-catalina.sh     # léelo antes de ejecutarlo
 bash instalar-spotify-catalina.sh
 ```
+
+Si quieres leer el script antes de ejecutarlo, para antes de la línea que lo ejecuta y escribe `less instalar-spotify-catalina.sh` (sales con `q`).
 
 **Comprobación:** abre Spotify y ve a Spotify → Acerca de Spotify: debe decir **1.2.37.701**. Si tenías otra versión instalada, el script la mueve a la Papelera antes de instalar. Para empezar de cero (por ejemplo, tras probar otros instaladores), ejecuta antes los comandos de [Revertir](#revertir).
 

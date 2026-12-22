@@ -30,10 +30,11 @@ You need the Command Line Tools (`xcode-select --install`) and about 3 GB free.
 ```bash
 git clone --depth 1 https://github.com/BertoProjectt/legacy.git
 cd legacy/macos-catalina/chatgpt-actual
-less build.sh install.sh      # read them before running them
 bash build.sh                 # about 6 minutes -> dist/ChatGPT.app
 bash install.sh               # -> /Applications/ChatGPT.app
 ```
+
+To read the scripts before running them, stop before the line that runs them and type `less build.sh install.sh` (press `q` to quit).
 
 If you already use [Codex in the terminal](../codex/README.en.md), the app reuses that session (`~/.codex`) and opens signed in.
 

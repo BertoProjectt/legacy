@@ -29,10 +29,11 @@ Necesitas las Command Line Tools (`xcode-select --install`) y unos 2 GB libres.
 ```bash
 git clone --depth 1 https://github.com/BertoProjectt/legacy.git
 cd legacy/macos-catalina/notion-actual
-less build.sh install.sh tools/port.sh   # léelos antes de ejecutarlos
 bash build.sh                 # unos 4 minutos -> dist/Notion.app
 bash install.sh               # -> /Applications/Notion.app
 ```
+
+Si quieres leer los scripts antes de ejecutarlos, para antes de la línea que los ejecuta y escribe `less build.sh install.sh tools/port.sh` (sales con `q`).
 
 Abre **Notion** desde Aplicaciones y pulsa **Continuar en el navegador** para iniciar sesión. El navegador te devuelve a la app al terminar.
 

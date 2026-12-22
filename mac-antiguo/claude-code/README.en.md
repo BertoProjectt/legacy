@@ -30,17 +30,21 @@
 They already have **more** of what Catalina lacks, so the same path should work with less effort:
 
 ```bash
-# 1. Node.js 18 or later (e.g. with nvm) and the last pure-JavaScript Claude Code
+# Node.js 18 or later (e.g. with nvm) and the last pure-JavaScript Claude Code
 npm install -g @anthropic-ai/claude-code@2.1.112
 export DISABLE_AUTOUPDATER=1
 claude --model claude-opus-4-6      # older models work with 2.1.112
+```
 
-# 2. Move to the current native Claude Code with bridge dylibs (written for 10.15)
+Then, to move to the current native Claude Code with bridge dylibs (written for 10.15), in another Terminal window:
+
+```bash
 git clone https://github.com/BertoProjectt/legacy.git
-less legacy/macos-catalina/claude-code/actualizar-claude-code.sh   # read it first
 bash legacy/macos-catalina/claude-code/actualizar-claude-code.sh
 ~/.local/bin/claude --version
 ```
+
+To read the script before running it, stop before the line that runs it and type `less legacy/macos-catalina/claude-code/actualizar-claude-code.sh` (press `q` to quit).
 
 The script builds the dylibs with `-mmacosx-version-min=10.15`, downloads the **official** binary from npm, links it to them and signs it ad-hoc. It doesn't touch the system and is undone with `rm -rf ~/.local/share/claude-legacy ~/.local/bin/claude`. **We haven't tested it on Big Sur or Monterey**: if it works for you, or you get another `Symbol not found`, open an [issue](https://github.com/BertoProjectt/legacy/issues) with `sw_vers` and the exact error and we'll add it.
 

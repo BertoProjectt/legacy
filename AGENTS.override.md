@@ -85,6 +85,7 @@ _tools/                           genfaq.py (FAQ JSON-LD from each page's FAQ se
 - One app = one folder, using the template in [CONTRIBUTING.md](https://github.com/BertoProjectt/legacy/blob/main/CONTRIBUTING.md). Update both `README.md` (ES) and `README.en.md` (EN), plus the app tables in the system README and in the root READMEs.
 - Document **everything**: failed attempts, exact error messages (they are what people search for), versions, URLs, and the exact commands. Do not invent results; mark untested steps as untested.
 - **No personal data**: replace usernames, hostnames, emails and device names with `$HOME`, `TU_USUARIO`, `Mi MacBook`, etc.
+- Command blocks get pasted into Zsh, which runs `#` comments as part of the command. The website's Copy button strips them (`assets/copiar.js`), GitHub's doesn't: put explanations outside the block when you can, and never put an interactive program (`less`, `claude`) before other commands in the same block.
 - Scripts must use generic paths (`$HOME`, `mktemp -d`), stop on errors (`set -euo pipefail`) and verify signatures/checksums where possible. Check syntax with `bash -n` / `python3 -m py_compile`.
 - Agent instruction files: `AGENTS.md` (universal), `AGENTS.override.md` (this file, Codex), `CLAUDE.md` (Claude Code) and `GEMINI.md` (Gemini CLI). When you change a rule here, make the same change in `AGENTS.md` and in the summary in `CLAUDE.md`, and keep this file under 32 KiB.
 - Commit messages in Spanish, imperative, describing the change.

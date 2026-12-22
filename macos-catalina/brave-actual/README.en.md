@@ -29,10 +29,11 @@ You need the Command Line Tools (`xcode-select --install`) and about 3 GB free.
 ```bash
 git clone --depth 1 https://github.com/BertoProjectt/legacy.git
 cd legacy/macos-catalina/brave-actual
-less build.sh install.sh compat/launcher.c   # read them before running them
 bash build.sh                 # about 5 minutes -> dist/Brave Actual.app
 bash install.sh               # -> /Applications/Brave Actual.app
 ```
+
+To read the scripts before running them, stop before the line that runs them and type `less build.sh install.sh compat/launcher.c` (press `q` to quit).
 
 ## What `build.sh` does
 

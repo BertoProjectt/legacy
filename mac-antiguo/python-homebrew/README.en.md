@@ -31,7 +31,6 @@ The `python3` that comes with Catalina is **3.8.2** from the Command Line Tools,
 
 ```bash
 curl -LsSf https://astral.sh/uv/install.sh -o "$TMPDIR/uv-install.sh"
-less "$TMPDIR/uv-install.sh"                 # read it before running it
 sh "$TMPDIR/uv-install.sh"
 
 export PATH="$HOME/.local/bin:$PATH"
@@ -39,6 +38,8 @@ uv python install 3.12
 P=$(uv python find 3.12)
 "$P" -c "import sys,ssl; print(sys.version); print(ssl.OPENSSL_VERSION)"
 ```
+
+To read the script before running it, stop before the line that runs it and type `less "$TMPDIR/uv-install.sh"` (press `q` to quit).
 
 It should print Python 3.12 and a modern OpenSSL (with TLS 1.3). **Need a specific version?** Change the number: `uv python install 3.11` installed Python 3.11.18 on Catalina in 4 seconds (tested), and `uv venv --python 3.11` creates a project with it. For command-line tools: `uv tool install <package>`; for a project: `uv venv` and `uv pip install <package>`. Full example, with graphify for Claude Code, in the [Catalina guide](../../macos-catalina/uv-python-graphify/README.en.md).
 

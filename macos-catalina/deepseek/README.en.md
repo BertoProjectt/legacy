@@ -29,9 +29,10 @@ You need the Command Line Tools (for `git` and `clang`): if you don't have them,
 ```bash
 git clone --depth 1 https://github.com/BertoProjectt/legacy.git
 cd legacy/macos-catalina/deepseek
-less build.sh app/main.js tools/redondea.m   # read them before running them
 ./build.sh
 ```
+
+To read the scripts before running them, stop before the line that runs them and type `less build.sh app/main.js tools/redondea.m` (press `q` to quit).
 
 `build.sh` does this:
 

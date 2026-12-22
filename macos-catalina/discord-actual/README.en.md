@@ -25,10 +25,11 @@ You need the Command Line Tools (`xcode-select --install`) and about 2 GB free.
 ```bash
 git clone --depth 1 https://github.com/BertoProjectt/legacy.git
 cd legacy/macos-catalina/discord-actual
-less build.sh install.sh compat/fixdata.sh   # read them before running them
 bash build.sh                 # about 3 minutes -> dist/Discord.app
 bash install.sh               # -> /Applications/Discord.app
 ```
+
+To read the scripts before running them, stop before the line that runs them and type `less build.sh install.sh compat/fixdata.sh` (press `q` to quit).
 
 Open **Discord** from Applications and sign in with your email, or with the QR code from the mobile app.
 

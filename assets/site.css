@@ -401,6 +401,8 @@ code, pre, kbd { font-family: var(--mono); }
 
 /* Botón Copiar en los bloques de comandos de las guías (assets/copiar.js) */
 .doc .copywrap { position: relative; }
+/* Comentarios de los comandos: se leen, pero no se copian (Zsh los tomaría como parte de la orden). */
+.doc pre .com { color: #a1a1a6; -webkit-user-select: none; -moz-user-select: none; user-select: none; }
 .doc .copywrap pre { padding-top: 40px; }
 .doc .copywrap .copy { position: absolute; top: 9px; right: 9px; padding: 5px 12px; font-size: 13px; }
 /* Ayuda al pulsar un enlace a un script .sh (assets/copiar.js) */

@@ -28,10 +28,11 @@ Necesitas las Command Line Tools (`xcode-select --install`) y unos 2 GB libres.
 ```bash
 git clone --depth 1 https://github.com/BertoProjectt/legacy.git
 cd legacy/macos-catalina/postman-actual
-less build.sh install.sh tools/port.sh   # léelos antes de ejecutarlos
 bash build.sh                 # unos 4 minutos -> dist/Postman.app
 bash install.sh               # -> /Applications/Postman.app
 ```
+
+Si quieres leer los scripts antes de ejecutarlos, para antes de la línea que los ejecuta y escribe `less build.sh install.sh tools/port.sh` (sales con `q`).
 
 Abre **Postman** desde Aplicaciones. Inicia sesión o pulsa **Continue without an account → Open Lightweight API Client** para usarlo sin cuenta.
 

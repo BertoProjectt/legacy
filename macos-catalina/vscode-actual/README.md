@@ -27,10 +27,11 @@ Necesitas las Command Line Tools (`xcode-select --install`) y unos 2 GB libres.
 ```bash
 git clone --depth 1 https://github.com/BertoProjectt/legacy.git
 cd legacy/macos-catalina/vscode-actual
-less build.sh install.sh      # léelos antes de ejecutarlos
 bash build.sh                 # unos 2 minutos -> dist/Visual Studio Code.app
 bash install.sh               # -> /Applications/Visual Studio Code.app
 ```
+
+Si quieres leer los scripts antes de ejecutarlos, para antes de la línea que los ejecuta y escribe `less build.sh install.sh` (sales con `q`).
 
 `build.sh` descarga la última versión estable de VS Code. Si quieres repetir exactamente la versión probada, descarga antes el zip de la 1.151.0 y pásaselo: `bash build.sh VSCode-darwin.zip`.
 

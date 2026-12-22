@@ -28,9 +28,10 @@ You need the Command Line Tools (for `git`): if you don't have them, `xcode-sele
 ```bash
 git clone --depth 1 https://github.com/BertoProjectt/legacy.git
 cd legacy/macos-catalina/whatsapp
-less build.sh app/main.js     # read them before running them
 ./build.sh
 ```
+
+To read the scripts before running them, stop before the line that runs them and type `less build.sh app/main.js` (press `q` to quit).
 
 `build.sh` does this:
 

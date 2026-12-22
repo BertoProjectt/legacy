@@ -34,9 +34,10 @@ Necesitas las Command Line Tools de Xcode (`xcode-select --install`), Node.js 18
 ```bash
 git clone https://github.com/BertoProjectt/legacy.git
 cd legacy/macos-catalina/claude-desktop
-less setup.sh build.sh update.sh     # léelos antes
 ./setup.sh
 ```
+
+Si quieres leer los scripts antes de ejecutarlos, para antes de la línea que los ejecuta y escribe `less setup.sh build.sh update.sh` (sales con `q`).
 
 `setup.sh` descarga Electron 32.3.3 de GitHub y la última Claude Desktop **oficial**, la reconstruye y la deja en `/Applications/Claude.app` con las actualizaciones automáticas desactivadas. Para actualizarla más adelante, `./update.sh`. Todo el detalle, el primer arranque (llavero, permisos de accesibilidad y grabación de pantalla) y los problemas conocidos están en la [guía de Catalina](../../macos-catalina/claude-desktop/) y en [bugs](../../bugs/).
 
