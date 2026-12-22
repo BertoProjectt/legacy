@@ -37,7 +37,9 @@
     const hay = (a) => a.v[elegido] === 'ok' || a.v[elegido] === 'do';
 
     // cada logo, una vez encendido y otra apagado
-    const S = 68, dibujo = (img, apagado) => {
+    // la cuadrícula se ajusta sola cuando se añade una app
+    const COL = Math.ceil(Math.sqrt(vistas.length * 1.6)), FIL = Math.ceil(vistas.length / COL), DX = 944 / COL, DY = 495 / FIL;
+    const S = Math.min(68, DX * .7, DY * .7), dibujo = (img, apagado) => {
       const k = document.createElement('canvas'), y = k.getContext('2d');
       k.width = k.height = S * 2; y.drawImage(img, 0, 0, S * 2, S * 2);
       if (apagado) { y.globalCompositeOperation = 'source-atop'; y.fillStyle = 'rgba(44,44,47,.9)'; y.fillRect(0, 0, S * 2, S * 2); }
@@ -58,7 +60,7 @@
       x.fillText(n + '/' + apps.length, 972, 80);
       vistas.forEach((a, i) => {
         if (!imgs[i]) return;
-        const cx = 512 + (i % 8 - 3.5) * 118, cy = 166 + Math.floor(i / 8) * 99, k = on[i], s = S * (.9 + .1 * k);
+        const cx = 512 + (i % COL - (COL - 1) / 2) * DX, cy = 116 + (Math.floor(i / COL) + .5) * DY, k = on[i], s = S * (.9 + .1 * k);
         if (k < 1) { x.globalAlpha = 1 - k; x.drawImage(imgs[i][1], cx - s / 2, cy - s / 2, s, s); }
         if (k > 0) { x.globalAlpha = k; x.drawImage(imgs[i][0], cx - s / 2, cy - s / 2, s, s); }
         x.globalAlpha = 1;
