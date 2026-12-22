@@ -1,0 +1,47 @@
+# Datos de las piezas visuales (assets/visual.js). Las versiones por macOS salen de apps.yml; aquí va lo demás.
+# Cada dato está en la guía que se indica: si cambia allí, se cambia aquí.
+
+# App actual adaptada a Catalina: qué macOS pide la oficial y minutos que tarda build.sh en el Mac de 2013.
+# (macos-catalina/<guia>/README.md, «El problema» e «Instalación»)
+actuales:
+  - {guia: chrome-actual, logo: chrome, n: Chrome, v: "159", pide: 13, min: 5, gb: 3}
+  - {guia: vscode-actual, logo: vscode, n: VS Code, v: "1.151", pide: 12, min: 2, gb: 2}
+  - {guia: chatgpt-actual, logo: chatgpt, n: ChatGPT, v: "26.12", pide: 13, min: 6, gb: 3}
+  - {guia: claude-desktop-actual, logo: claude, n: Claude, v: "19.39", pide: 13, min: 5, gb: 2}
+  - {guia: discord-actual, logo: discord, n: Discord, v: "0.0.421", pide: 13, min: 3, gb: 2}
+  - {guia: notion-actual, logo: notion, n: Notion, v: "7.48", pide: 13, min: 4, gb: 2}
+  - {guia: signal-actual, logo: signal, n: Signal, v: "8.38", pide: 13, min: 4, gb: 2}
+  - {guia: brave-actual, logo: brave, n: Brave, v: "1.101", pide: 13, min: 5, gb: 3}
+  - {guia: obsidian-actual, logo: obsidian, n: Obsidian, v: "1.15", pide: 12, min: 3, gb: 2}
+  - {guia: postman-actual, logo: postman, n: Postman, v: "12.41", pide: 12, min: 4, gb: 2}
+
+# Última versión por macOS, como número, para la escalera. En el orden de systems de apps.yml.
+# puente = la actual adaptada en Catalina.
+escalera:
+  - {id: chrome, n: Chrome, pre: "", v: [103, 103, 116, 116, 128, 138, 150], puente: 159}
+  - {id: vscode, n: VS Code, pre: "1.", v: [77, 77, 85, 85, 97, 106, 151], puente: 151}
+  - {id: electron, n: Electron, pre: "", v: [19, 19, 26, 26, 32, 37, 43]}
+  - {id: node, n: Node.js, pre: "", v: [14, 14, 16, 16, 20, 22, 22]}
+
+# Cuándo deja (o dejó) cada app un sistema. f = año-mes.
+# (mac-antiguo/navegadores, sierra, discord, python-homebrew; windows-antiguo)
+fechas:
+  - {f: "2021-10", logo: firefox, es: "Firefox 78 ESR se queda sin parches", en: "Firefox 78 ESR stops getting patches", es_s: "El Capitan", en_s: "El Capitan"}
+  - {f: "2023-09", logo: chrome, es: "Última versión de Chrome 116", en: "Last Chrome 116 release", es_s: "High Sierra y Mojave", en_s: "High Sierra and Mojave"}
+  - {f: "2024-03", logo: discord, es: "Discord deja 10.13 y 10.14", en: "Discord drops 10.13 and 10.14", es_s: "High Sierra y Mojave", en_s: "High Sierra and Mojave"}
+  - {f: "2025-01", logo: discord, es: "Discord deja Catalina", en: "Discord drops Catalina", es_s: "Catalina", en_s: "Catalina"}
+  - {f: "2026-06", logo: discord, es: "Discord deja Big Sur", en: "Discord drops Big Sur", es_s: "Big Sur", en_s: "Big Sur"}
+  - {f: "2026-07", logo: chrome, es: "Chrome 151 ya no admite Monterey", en: "Chrome 151 no longer supports Monterey", es_s: "Monterey", en_s: "Monterey"}
+  - {f: "2026-09", logo: discord, es: "Discord deja Monterey", en: "Discord drops Monterey", es_s: "Monterey", en_s: "Monterey"}
+  - {f: "2027-03", logo: firefox, es: "Fin previsto de los parches de Firefox 115 ESR", en: "Planned end of Firefox 115 ESR patches", es_s: "Sierra a Mojave, Windows 7 y 8.1", en_s: "Sierra to Mojave, Windows 7 and 8.1"}
+  - {f: "2027-09", logo: homebrew, es: "Homebrew empieza a dejar los Mac Intel", en: "Homebrew starts dropping Intel Macs", es_s: "Mac Intel", en_s: "Intel Macs"}
+  - {f: "2027-10", logo: "", es: "Fin de los parches ampliados de Windows 10", en: "End of Windows 10 extended patches", es_s: "Windows 10", en_s: "Windows 10"}
+
+# Errores reales y su arreglo (tablas de problemas de cada guía)
+errores:
+  - {guia: claude-code, n: Claude Code, e: "dyld: Symbol not found: __ZTVNSt3__115basic_stringbuf…", es: "El programa está hecho para macOS 13 y busca una pieza que Catalina no tiene.", en: "The binary is built for macOS 13 and looks for a piece Catalina doesn't have.", es_a: "Se añade con dylibs puente", en_a: "Added with bridge dylibs"}
+  - {guia: vscode, n: VS Code, e: "Esta aplicación requiere macOS 12.0 o posterior", e_en: "This application requires macOS 12.0 or later", es: "Las versiones nuevas ya no abren en Catalina.", en: "New versions no longer open on Catalina.", es_a: "1.97.2 tal cual, o la 1.151 adaptada", en_a: "1.97.2 as is, or 1.151 adapted"}
+  - {guia: spotify, n: Spotify, e: "Unsupported Platform: this version of Spotify is for macOS 11.0 or later", es: "Has bajado una versión posterior a la última de Catalina.", en: "You downloaded a version newer than Catalina's last one.", es_a: "Instala la 1.2.37.701", en_a: "Install 1.2.37.701"}
+  - {guia: github, n: GitHub CLI, e: "dyld: Symbol not found: _SecTrustCopyCertificateChain", es: "gh 2.83 o posterior usa una función de macOS 12.", en: "gh 2.83 or later uses a macOS 12 function.", es_a: "instalar-gh.sh pone el puente", en_a: "instalar-gh.sh adds the bridge"}
+  - {guia: claude-code, n: Claude Code, e: "Claude Code 2.1.112 does not support this model; version 2.1.280 or newer is required", es: "El modelo pide un Claude Code más nuevo que el que arranca de serie.", en: "The model needs a newer Claude Code than the one that starts out of the box.", es_a: "actualizar-claude-code.sh", en_a: "actualizar-claude-code.sh"}
+  - {guia: red-y-dns, n: "Red y TLS", n_en: "Network and TLS", e: "curl: (35) error:1400442E … tlsv1 alert protocol version", es: "El curl de Catalina no habla TLS 1.3.", en: "Catalina's curl doesn't speak TLS 1.3.", es_a: "Usa el curl de MacPorts", en_a: "Use curl from MacPorts"}
