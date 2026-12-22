@@ -1,6 +1,7 @@
 # Prueba A/B del aviso que sale bajo la ficha de cada guía (desde 15-12-2026).
 # assets/aviso.js elige una variante al azar por visita (nunca la de la propia guía) y la mide en Supabase (tabla promo_events).
 # dir = guía de destino (para no anunciar la página en la que ya estás). cat/old = enlace en guías de Catalina / de otros macOS.
+# 22-12-2026: quitadas vscode, spotify, navegadores y python (0 clics de 86 personas en la 1.ª semana). Para volver atrás: git revert de este cambio.
 - id: claude
   dir: macos-catalina/claude-code macos-catalina/claude-desktop mac-antiguo/claude-code mac-antiguo/claude-desktop mac-antiguo/claude
   es_t: "¿Sabías que Claude también funciona en este Mac?"
@@ -45,16 +46,6 @@
   en_b: "Install Codex CLI"
   cat: /macos-catalina/codex/
   old: /macos-catalina/codex/
-- id: vscode
-  dir: macos-catalina/vscode mac-antiguo/vscode
-  es_t: "¿VS Code dice «requiere macOS 12.0»?"
-  es_p: "Te decimos la última versión que abre en tu macOS, cómo bajarla de Microsoft y cómo evitar que se actualice sola."
-  en_t: "VS Code says \"requires macOS 12.0\"?"
-  en_p: "Here's the last version that opens on your macOS, how to get it from Microsoft and how to stop it from updating itself."
-  es_b: "Ver la guía de VS Code"
-  en_b: "See the VS Code guide"
-  cat: /macos-catalina/vscode/
-  old: /mac-antiguo/vscode/
 - id: github
   dir: macos-catalina/github
   es_t: "GitHub CLI y GitHub Desktop en Catalina"
@@ -65,36 +56,6 @@
   en_b: "See the GitHub guide"
   cat: /macos-catalina/github/
   old: /macos-catalina/github/
-- id: spotify
-  dir: macos-catalina/spotify mac-antiguo/spotify
-  es_t: "Spotify en tu Mac antiguo, sin actualizar macOS"
-  es_p: "La última versión que abre en cada macOS, firmada por Spotify y sin que se actualice sola a una que ya no funciona."
-  en_t: "Spotify on your old Mac, without upgrading macOS"
-  en_p: "The last version that opens on each macOS, signed by Spotify, and kept from updating itself into one that won't open."
-  es_b: "Instalar Spotify"
-  en_b: "Install Spotify"
-  cat: /macos-catalina/spotify/
-  old: /mac-antiguo/spotify/
-- id: navegadores
-  dir: mac-antiguo/navegadores
-  es_t: "¿Qué navegador sigue recibiendo parches en tu Mac?"
-  es_p: "La última versión de Chrome y Firefox para cada macOS, y cuál conviene usar para seguir seguro."
-  en_t: "Which browser still gets security patches on your Mac?"
-  en_p: "The last Chrome and Firefox version for each macOS, and which one to use to stay safe."
-  es_b: "Ver navegadores"
-  en_b: "See browsers"
-  cat: /mac-antiguo/navegadores/
-  old: /mac-antiguo/navegadores/
-- id: python
-  dir: mac-antiguo/python-homebrew
-  es_t: "Python 3.12 en un Mac antiguo, sin pelearte con Homebrew"
-  es_p: "Python moderno con uv y paquetes con MacPorts, probado en Catalina."
-  en_t: "Python 3.12 on an old Mac, without fighting Homebrew"
-  en_p: "Modern Python with uv and packages with MacPorts, tested on Catalina."
-  es_b: "Ver la guía de Python"
-  en_b: "See the Python guide"
-  cat: /mac-antiguo/python-homebrew/
-  old: /mac-antiguo/python-homebrew/
 - id: tapa-cerrada
   dir: macos-catalina/tapa-cerrada
   es_t: "Cierra la tapa y deja a Claude trabajando"
