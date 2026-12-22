@@ -177,7 +177,7 @@ Y si te ha ahorrado horas, puedes devolver un poco. Así las guías siguen siend
 
 [MIT](LICENSE) © 2026 BertoProject.
 
-Modelo 3D del MacBook de la web: hecho para este proyecto con Blender (el MacBook Pro Retina de 13" de 2013 en el que se prueban las guías); se genera con [`_tools/mac3d/modelo.py`](_tools/mac3d/modelo.py). Letra de las teclas: Varela Round (OFL).
+Modelo 3D del MacBook de la web: hecho para este proyecto con Blender (el MacBook Pro Retina de 13" de 2013 en el que se prueban las guías); se genera con [`_tools/mac3d/modelo.py`](_tools/mac3d/modelo.py).
 
 ## Aviso
 

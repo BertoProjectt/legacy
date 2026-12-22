@@ -127,9 +127,9 @@ async function start() {
     t.anisotropy = maxAniso; t.flipY = false; t.needsUpdate = true;
     return t;
   };
-  const [gltf, ao, keys, glow, logos] = await Promise.all([
+  const [gltf, ao, glow, logos] = await Promise.all([
     loader.loadAsync('/assets/models/mac.glb'),
-    loadTex('deck.jpg'), loadTex('keys.jpg', true), loadTex('glow.jpg'),
+    loadTex('deck.jpg'), loadTex('glow.jpg'),
     Promise.all(SCREENS.map(([n]) => loadImg('/assets/models/logos/' + n + '.svg')))
   ]);
   // One texture per screen: logo centred, all the same size, no text
@@ -146,10 +146,6 @@ async function start() {
     return t;
   });
   const glows = SCREENS.map((v) => new THREE.Color(v[3]));
-
-  // keys.jpg covers only the keyboard; the model's UVs cover the whole deck (32 x 22.4 cm)
-  keys.repeat.set(32 / 27.8, 22.4 / 10.8);
-  keys.offset.set(0.5 - keys.repeat.x * 0.5, 0.5 - keys.repeat.y * (0.5 - 3.2 / 22.4));
 
   const std = (o) => new THREE.MeshStandardMaterial(o);
   const decal = (w, h, draw, o) => {
@@ -172,7 +168,7 @@ async function start() {
     shell: std({ color: 0xe3e3e6, metalness: 1, roughness: 0.24, envMap: scene.environment, envMapIntensity: 1.15, ...grain }),
     rubber: std({ color: 0x0c0c0d, roughness: 0.6 }),
     trackpad: std({ color: 0xd9dadd, metalness: 0.95, roughness: 0.25, envMap: scene.environment, envMapIntensity: 1.18, ...lit }),
-    key: std({ map: keys, roughness: 0.5, ...lit }),
+    key: std({ color: 0x141416, roughness: 0.44, ...lit }), // plain, no legends
     black: std({ color: 0x0c0c0d, roughness: 0.55, aoMap: ao }),
     metal: std({ color: 0x3a3a40, metalness: 0.8, roughness: 0.25 }),
     glass: std({ color: 0x020203, roughness: 0.05, envMap: scene.environment, envMapIntensity: 0.22 }),
@@ -335,7 +331,7 @@ async function start() {
   shadow.material.opacity = 0.9;
   pivot.rotation.y = ry;
   resize();
-  [...screenTexs, ao, keys, glow, grainTex].forEach((t) => renderer.initTexture(t));
+  [...screenTexs, ao, glow, grainTex].forEach((t) => renderer.initTexture(t));
   await renderer.compileAsync(scene, camera);
   shown = true;
   draw();

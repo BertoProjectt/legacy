@@ -296,7 +296,7 @@ b.inputs["Emission Strength"].default_value = 0
 print("ao", ao.min(), ao.max(), "glow", glow.max())
 
 
-# ---------- letras del teclado (keys.jpg: el color de las teclas)
+# ---------- letras del teclado (keys.jpg: el color de las teclas; la portada usa ahora teclas lisas y no lo carga)
 KX, KY = 27.8, 10.8                                    # zona que cubre keys.jpg, centrada en el teclado
 KC = (KB_TOP + KB_BOT) / 2
 K = 4096 / KX
