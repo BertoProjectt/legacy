@@ -4,6 +4,7 @@
     python _tools/mac3d/modelo.py <carpeta de trabajo> <fuente.ttf> [muestras]
 
 Medidas reales en centímetros. x = derecha, y = fondo, z = arriba; la parte de delante mira a -y.
+Después: node comprimir.mjs <carpeta>/mac.glb, y portada.js se empaqueta con npm run build (los dos en esta carpeta).
 Deja en la carpeta: mac.glb (Draco), deck.jpg (sombras de la carcasa vista desde arriba), keys.jpg (color y letras de las teclas),
 glow.jpg (luz que da la pantalla sobre el teclado). JPG y no WebP: Safari en Catalina no abre WebP.
 """

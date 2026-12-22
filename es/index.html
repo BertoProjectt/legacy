@@ -18,16 +18,8 @@ permalink: /es/
   <link rel="alternate" hreflang="es" href="https://legacy.bertoproject.com/es/">
   <link rel="alternate" hreflang="x-default" href="https://legacy.bertoproject.com/">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-  <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
   <link rel="preload" as="image" href="/assets/models/poster.jpg" fetchpriority="high">
-  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
-  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js">
-  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/GLTFLoader.js">
-  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/DRACOLoader.js">
-  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/utils/BufferGeometryUtils.js">
-  <link rel="modulepreload" href="/assets/macbook.js">
-  <script type="module" src="/assets/macbook.js"></script>
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/icon-96.png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -73,6 +65,30 @@ permalink: /es/
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
   <script defer src="/assets/site.js"></script>
+  <script>
+    // The 3D laptop loads last, once the page is ready and the laptop is near the screen. Until then its first frame shows as an image.
+    addEventListener('load', function () {
+      var mac = document.getElementById('macbook'), done;
+      function add(tag, props) { var e = document.createElement(tag); for (var k in props) e[k] = props[k]; document.head.appendChild(e); }
+      function go() {
+        if (done) return; done = true;
+        // Without a graphics card (WebGL by software) it would crawl: keep the image and download nothing
+        var debug = location.search.indexOf('debug') > 0;
+        var gl = document.createElement('canvas').getContext('webgl2', { failIfMajorPerformanceCaveat: !debug });
+        var info = gl && gl.getExtension('WEBGL_debug_renderer_info'), free = gl && gl.getExtension('WEBGL_lose_context');
+        var soft = info && /swiftshader|llvmpipe|software|basic render/i.test(gl.getParameter(info.UNMASKED_RENDERER_WEBGL));
+        if (free) free.loseContext();
+        if (!gl || (soft && !debug)) { mac.classList.add('nogl'); return; }
+        add('link', { rel: 'preload', as: 'fetch', crossOrigin: 'anonymous', href: '/assets/models/mac.glb' });
+        add('link', { rel: 'preload', as: 'image', href: '/assets/models/deck.jpg' });
+        add('link', { rel: 'preload', as: 'image', href: '/assets/models/glow.jpg' });
+        add('script', { src: '/assets/macbook.js?v={{ site.time | date: '%s' }}', async: true });
+      }
+      if (!('IntersectionObserver' in window)) return go();
+      var io = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { io.disconnect(); setTimeout(go, 50); } }, { rootMargin: '300px' });
+      io.observe(mac);
+    });
+  </script>
   <script defer src="/assets/track.js"></script>
   <script defer src="/assets/donar.js"></script>
   <script defer src="/assets/idioma.js"></script>

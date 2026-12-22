@@ -11,6 +11,7 @@ Avisos (no fallan): títulos y descripciones que Google cortaría.
 Lo ejecuta GitHub en cada push (.github/workflows/revisar.yml). Solo usa la biblioteca estándar.
 """
 import ast
+import hashlib
 import collections
 import html
 import json
@@ -169,6 +170,9 @@ def check_repo():
     for bad in ("color-mix(", ":has("):
         if bad in css:
             errors.append(f"assets/site.css usa {bad}…): los navegadores de los Mac antiguos no lo entienden")
+    source = hashlib.sha256((ROOT / "_tools/mac3d/portada.js").read_bytes()).hexdigest()[:16]
+    if source not in (ROOT / "assets/macbook.js").read_text(encoding="utf-8")[:400]:
+        errors.append("assets/macbook.js no corresponde a _tools/mac3d/portada.js: ejecuta npm run build en _tools/mac3d")
 
 
 if __name__ == "__main__":
