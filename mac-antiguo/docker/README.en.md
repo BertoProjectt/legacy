@@ -6,30 +6,30 @@
 
 ## Last Docker Desktop version for each macOS
 
-| macOS | Last Docker Desktop | Why |
-|---|---|---|
-| macOS 10.14 Mojave | **4.11.1** | 4.12.0 raised the minimum to macOS 10.15 |
-| **macOS 10.15 Catalina** | **4.15.0** | 4.16.0 raised the minimum to macOS 11 |
-| macOS 11 Big Sur | **4.24.2** | 4.25.0 raised the minimum to macOS 12 |
-| macOS 12 Monterey | **4.41.2** | 4.42.0 raised the minimum to macOS 13.3 |
-| macOS 13 Ventura | **4.48.0** | 4.49.0 raised the minimum to macOS 14 |
-| macOS 14 or later | Current | — |
+| macOS | Last Docker Desktop | Official download (Intel) | Why |
+|---|---|---|---|
+| macOS 10.14 Mojave | **4.11.1** | [Download](https://desktop.docker.com/mac/main/amd64/84025/Docker.dmg) | 4.12.0 raised the minimum to macOS 10.15 |
+| **macOS 10.15 Catalina** | **4.15.0** | [Download](https://desktop.docker.com/mac/main/amd64/93002/Docker.dmg) | 4.16.0 raised the minimum to macOS 11 |
+| macOS 11 Big Sur | **4.24.2** | [Download](https://desktop.docker.com/mac/main/amd64/124339/Docker.dmg) | 4.25.0 raised the minimum to macOS 12 |
+| macOS 12 Monterey | **4.41.2** | [Download](https://desktop.docker.com/mac/main/amd64/191736/Docker.dmg) | 4.42.0 raised the minimum to macOS 13.3 |
+| macOS 13 Ventura | **4.48.0** | [Download](https://desktop.docker.com/mac/main/amd64/207573/Docker.dmg) | 4.49.0 raised the minimum to macOS 14 |
+| macOS 14 or later | Current | [docker.com](https://www.docker.com/products/docker-desktop/) | — |
 
 **What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
 
-**In short:** on Catalina, Docker Desktop 4.15.0; on Big Sur, 4.24.2; on Monterey, 4.41.2. Docker only supports the current macOS and the two before it, so those versions no longer get patches.
+**In short:** on Catalina, Docker Desktop 4.15.0; on Big Sur, 4.24.2; on Monterey, 4.41.2. Docker only supports the current macOS and the two before it, so those versions no longer get patches. It also warns that downloads older than 6 months aren't guaranteed: keep the `.dmg`.
 
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference: per the vendor, not tested here |
-| Source | Docker Desktop's release notes |
+| Source | Docker Desktop's release notes. Downloads and signature checked on December 22, 2026, without opening the app |
 | Price | Free for personal use, education and small businesses |
 | Reviewed | December 2026 |
 
 ## How to install it
 
-1. Open [Docker's release notes](https://docs.docker.com/desktop/release-notes/) and find the number for your macOS.
-2. Download the Mac `.dmg`: **Intel chip** on an Intel Mac, **Apple chip** on an M1 or later.
+1. Download the `.dmg` for your macOS from the table. It's Docker's official download for Intel Macs; on an M1 or later, look it up in the [release notes](https://docs.docker.com/desktop/release-notes/).
+2. Check that Docker signed it: with the `.dmg` open, `codesign -dv /Volumes/Docker/Docker.app` must show `TeamIdentifier=9BNSXJN65R`.
 3. Open the `.dmg` and drag **Docker** to **Applications**.
 4. Before opening it, check its version and the macOS it needs:
 
@@ -61,7 +61,7 @@ Docker Desktop 4.15.0, from December 2022. Version 4.16.0 already needs macOS 11
 The last one with support is 4.11.1: 4.12.0 raised the minimum to macOS 10.15.
 
 **Why does Docker say my macOS is incompatible?**
-Because the website always gives you the current version, which needs macOS 14. Download the one for your macOS from the release notes.
+Because the website always gives you the current version, which needs macOS 14. Download the one for your macOS from the links in the table.
 
 ## Sources
 

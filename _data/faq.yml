@@ -169,14 +169,14 @@ mac-antiguo/spotify/README.md:
   a: 'Depende de tu macOS: 1.1.89.862 en El Capitan y Sierra, 1.2.20.1218 en High Sierra y Mojave, 1.2.37.701 en Catalina, 1.2.66.447 en Big Sur y 1.2.98.301 en Monterey. Desde macOS 13 vale la versión actual.'
 - q: ¿Por qué Spotify dice "Unsupported Platform" en mi Mac?
   a: Porque el instalador de su web siempre trae la última versión, que pide macOS 13. Hay que instalar la última versión que admite tu sistema, de la tabla de arriba.
-- q: ¿Cómo instalo Spotify en Big Sur, Mojave, High Sierra o Sierra?
-  a: 'Con el script instalar-spotify.sh de esta página, en un Mac Intel: elige la versión de tu macOS, comprueba la firma de Spotify y bloquea las actualizaciones. Aún no lo hemos probado en esos sistemas; los mismos pasos sí funcionan en Catalina.'
+- q: ¿Cómo instalo Spotify en Monterey, Big Sur, Mojave, High Sierra o Sierra?
+  a: 'Con el script instalar-spotify.sh de esta página, en un Mac Intel: elige la versión de tu macOS, comprueba la firma de Spotify y bloquea las actualizaciones. Lo hemos probado en Catalina; en los demás sistemas, todavía no.'
 - q: ¿Hay un Spotify-10.15.dmg oficial?
   a: No hemos encontrado ninguno. El que sí es oficial es Spotify-10.11-12.dmg, para El Capitan y Sierra. Para Catalina, la guía con script instala la 1.2.37.701 original de Spotify y comprueba su firma.
 - q: ¿Qué Spotify funciona en macOS Big Sur?
   a: Spotify 1.2.66.447. La 1.2.38.720 es la primera que pide macOS 11, y desde la 1.3 pide macOS 13, así que en Big Sur quédate con la 1.2.66.447 y bloquea las actualizaciones.
 - q: ¿Qué Spotify funciona en macOS Monterey?
-  a: Spotify 1.2.98.301, según la lista de SpotX-Bash. Las 1.3 piden macOS 13 (comprobado con la 1.3.11).
+  a: La última es la 1.2.98.301, según la lista de SpotX-Bash, pero no hay copia guardada. La más nueva que se puede descargar es la 1.2.83.461 para Mac Intel (1.2.82.428 para M1 o posterior), original de Spotify; los enlaces están en la tabla de arriba. Las 1.3 piden macOS 13.
 - q: ¿Qué Spotify funciona en Mojave o High Sierra?
   a: Spotify 1.2.20.1218, según la lista de SpotX-Bash. La 1.2.37.701 de Catalina ya pide 10.15 (comprobado).
 - q: ¿Seguirá funcionando?
@@ -194,14 +194,14 @@ mac-antiguo/spotify/README.en.md:
   a: 'It depends on your macOS: 1.1.89.862 on El Capitan and Sierra, 1.2.20.1218 on High Sierra and Mojave, 1.2.37.701 on Catalina, 1.2.66.447 on Big Sur and 1.2.98.301 on Monterey. From macOS 13 the current version works.'
 - q: Why does Spotify say "Unsupported Platform" on my Mac?
   a: Because the installer on its site always ships the latest version, which needs macOS 13. You need the last version your system supports, from the table above.
-- q: How do I install Spotify on Big Sur, Mojave, High Sierra or Sierra?
-  a: 'With the instalar-spotify.sh script on this page, on an Intel Mac: it picks the version for your macOS, checks Spotify''s signature and blocks updates. We haven''t tested it on those systems yet; the same steps do work on Catalina.'
+- q: How do I install Spotify on Monterey, Big Sur, Mojave, High Sierra or Sierra?
+  a: 'With the instalar-spotify.sh script on this page, on an Intel Mac: it picks the version for your macOS, checks Spotify''s signature and blocks updates. We tested it on Catalina, not yet on the other systems.'
 - q: Is there an official Spotify-10.15.dmg?
   a: We found none. The one that is official is Spotify-10.11-12.dmg, for El Capitan and Sierra. For Catalina, the guide with script installs Spotify's original 1.2.37.701 and checks its signature.
 - q: What Spotify works on macOS Big Sur?
   a: Spotify 1.2.66.447. Version 1.2.38.720 is the first that needs macOS 11, and from 1.3 it needs macOS 13, so on Big Sur keep 1.2.66.447 and block updates.
 - q: What Spotify works on macOS Monterey?
-  a: Spotify 1.2.98.301, according to SpotX-Bash's list. The 1.3 versions need macOS 13 (checked with 1.3.11).
+  a: The last one is 1.2.98.301, according to SpotX-Bash's list, but there is no archived copy. The newest you can download is 1.2.83.461 for Intel Macs (1.2.82.428 for M1 or later), Spotify's original; the links are in the table above. The 1.3 versions need macOS 13.
 - q: What Spotify works on Mojave or High Sierra?
   a: Spotify 1.2.20.1218, according to SpotX-Bash's list. Catalina's 1.2.37.701 already asks for 10.15 (checked).
 - q: Will it keep working?
@@ -796,7 +796,7 @@ mac-antiguo/docker/README.md:
 - q: ¿Funciona Docker Desktop en Mojave?
   a: 'La última con soporte es la 4.11.1: la 4.12.0 subió el mínimo a macOS 10.15.'
 - q: ¿Por qué Docker dice que mi macOS es incompatible?
-  a: Porque la descarga de la web es siempre la versión actual, que pide macOS 14. Descarga la de tu macOS desde las notas de versiones.
+  a: Porque la descarga de la web es siempre la versión actual, que pide macOS 14. Descarga la de tu macOS con los enlaces de la tabla.
 mac-antiguo/docker/README.en.md:
 - q: What is the last Docker Desktop version for macOS Catalina?
   a: Docker Desktop 4.15.0, from December 2022. Version 4.16.0 already needs macOS 11, per Docker's notes.
@@ -807,7 +807,7 @@ mac-antiguo/docker/README.en.md:
 - q: Does Docker Desktop work on Mojave?
   a: 'The last one with support is 4.11.1: 4.12.0 raised the minimum to macOS 10.15.'
 - q: Why does Docker say my macOS is incompatible?
-  a: Because the website always gives you the current version, which needs macOS 14. Download the one for your macOS from the release notes.
+  a: Because the website always gives you the current version, which needs macOS 14. Download the one for your macOS from the links in the table.
 mac-antiguo/obs/README.md:
 - q: ¿Cuál es la última versión de OBS para macOS Catalina?
   a: OBS Studio 29.0.2, según la tabla oficial de versiones de OBS para macOS.

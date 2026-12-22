@@ -1,14 +1,13 @@
 #!/bin/bash
-# Instala la última versión de Spotify para tu macOS (de El Capitan a Big Sur, Intel):
+# Instala la última versión de Spotify para tu macOS (de El Capitan a Monterey, Intel):
 # el archivo original de Spotify guardado en el Internet Archive, con las actualizaciones bloqueadas.
-# Installs the last Spotify for your macOS (El Capitan to Big Sur, Intel).
+# Installs the last Spotify for your macOS (El Capitan to Monterey, Intel).
 #
 # Uso / Usage:  bash instalar-spotify.sh                 descarga e instala / downloads and installs
 #               bash instalar-spotify.sh archivo         usa un .tbz o .dmg ya descargado / uses a .tbz or .dmg you already have
 #
-# Sigue los pasos de macos-catalina/spotify/instalar-spotify-catalina.sh, que sí está probado en Catalina.
-# Este script NO se ha ejecutado aún en un Mac: la app anterior se guarda en la Papelera por si acaso.
-# This script has NOT been run on a Mac yet: your previous app is kept in the Trash just in case.
+# Probado en un Mac con Catalina (22-12-2026); en los demás macOS, no: la app anterior se guarda en la Papelera por si acaso.
+# Tested on a Mac with Catalina (Dec 22, 2026), not on the other macOS versions: your previous app is kept in the Trash just in case.
 set -euo pipefail
 
 TEAM_SPOTIFY="2FNC3A47ZF"
@@ -17,6 +16,7 @@ WEB="https://web.archive.org/web"
 APP="/Applications/Spotify.app"
 TBZ="${1:-}"
 SHA=""
+VER2=""
 
 SO="$(sw_vers -productVersion)"
 if [ "$(uname -m)" != "x86_64" ]; then
@@ -29,16 +29,12 @@ case "$SO" in
   11|11.*|10.16*) VER="1.2.66.447";  URL="$WEB/20260131145810id_/$CDN/spotify-autoupdate-1.2.66.447.g4e37e896-538.tbz" ;;
   10.11*|10.12*)  VER="1.1.89.862";  URL="$WEB/20230311034558id_/http://download.scdn.co/Spotify-10.11-12.dmg"
                   SHA="31a71c3da86d819955a12903f6404a47448a1ee711e7e42974a67eff6fb6b928" ;;
-  12|12.*)        VER="1.2.98.301";  URL="" ;;
+  12|12.*)        VER="1.2.83.461";  URL="$WEB/20260228112455id_/$CDN/spotify-autoupdate-1.2.83.461.g4d9c3dae-802.tbz"  # la más nueva guardada / newest archived
+                  VER2="1.2.98.301"  # la última que admite, si tienes el .tbz / last supported, if you have the .tbz
+                  SHA="4ffe1c369769557867432e1a2e8cb0497f7af39396bd7715a642524dd7d4d859" ;;
   *) echo "macOS $SO: la versión actual de spotify.com pide macOS 13 o posterior. / The current version needs macOS 13 or later."; exit 1 ;;
 esac
 echo "macOS $SO → Spotify $VER"
-
-if [ -z "$TBZ" ] && [ -z "$URL" ]; then
-  echo "No conocemos una copia archivada de esa versión. Si tienes el .tbz original, pásalo como argumento."
-  echo "We don't know of an archived copy of that version. If you have the original .tbz, pass it as an argument."
-  exit 1
-fi
 
 W="$(mktemp -d)"
 trap 'hdiutil detach "$W/dmg" -quiet >/dev/null 2>&1 || true; rm -rf "$W"' EXIT
@@ -55,13 +51,13 @@ if [ -z "$TBZ" ]; then
 else
   echo "1/5 Usando / Using $TBZ"
 fi
+if [ -n "$SHA" ] && { [ -z "${1:-}" ] || [ "$(basename "$TBZ")" = "$(basename "$URL")" ]; } && [ "$(shasum -a 256 "$TBZ" | cut -d' ' -f1)" != "$SHA" ]; then
+  echo "El archivo no es el original (o está a medias). Paro. / Not the original file (or incomplete). Stopping."; exit 1
+fi
 case "$TBZ" in
   *.dmg)
     # El .dmg oficial trae la app entera, con su firma completa. / The official .dmg has the whole app, fully signed.
     ENTERA=1
-    if [ -n "$SHA" ] && [ "$(shasum -a 256 "$TBZ" | cut -d' ' -f1)" != "$SHA" ]; then
-      echo "El archivo no es el original (o está a medias). Paro. / Not the original file (or incomplete). Stopping."; exit 1
-    fi
     mkdir -p "$W/dmg"
     hdiutil attach "$TBZ" -nobrowse -readonly -quiet -mountpoint "$W/dmg"
     ditto "$W/dmg/Spotify.app" "$W/Spotify.app"
@@ -81,6 +77,7 @@ echo "    Spotify $V · macOS mínimo / minimum $M · equipo / team $T"
 [ "$T" = "$TEAM_SPOTIFY" ] || { echo "La firma no es de Spotify. Paro. / Not signed by Spotify. Stopping."; exit 1; }
 case "$V" in
   "$VER"*) ;;
+  "${VER2:-$VER}"*) ;;
   *) echo "Esperaba la $VER y es la $V. Paro. / Expected $VER but got $V. Stopping."; exit 1 ;;
 esac
 if [ "$ENTERA" = 1 ]; then

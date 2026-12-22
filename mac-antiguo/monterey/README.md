@@ -17,7 +17,7 @@
 | **Google Chrome** | 150 ([ver](../navegadores/)) |
 | **Firefox** | Actual |
 | **VS Code** | 1.151: aún declara macOS 12.0, pero sin soporte de Microsoft ([ver](../vscode/)) |
-| **Spotify** | **1.2.98.301** ([ver](../spotify/)) |
+| **Spotify** | **1.2.98.301** ([ver](../spotify/)); con descarga, 1.2.83.461 |
 | **GitHub Desktop** | **3.6.7** ([ver](../github/)) |
 | **GitHub CLI (`gh`)** | 2.100.0 (`minos 12.0`) |
 | **[Codex CLI](../codex/)** (OpenAI) | ❔ Sin probar, debería funcionar (el binario pide 10.12) |

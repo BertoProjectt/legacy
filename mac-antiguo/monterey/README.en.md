@@ -17,7 +17,7 @@
 | **Google Chrome** | 150 ([see](../navegadores/README.en.md)) |
 | **Firefox** | Current |
 | **VS Code** | 1.151: still declares macOS 12.0, but unsupported by Microsoft ([see](../vscode/README.en.md)) |
-| **Spotify** | **1.2.98.301** ([see](../spotify/README.en.md)) |
+| **Spotify** | **1.2.98.301** ([see](../spotify/README.en.md)); with a download, 1.2.83.461 |
 | **GitHub Desktop** | **3.6.7** ([see](../github/README.en.md)) |
 | **GitHub CLI (`gh`)** | 2.100.0 (`minos 12.0`) |
 | **[Codex CLI](../codex/README.en.md)** (OpenAI) | ❔ Untested, should work (binary asks for 10.12) |
