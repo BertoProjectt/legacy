@@ -1,4 +1,4 @@
-// Las piezas visuales que se mueven: «Elige tu macOS» (.luz) y la línea de fechas (.linea). El HTML está en _includes/piezas y se lee sin JavaScript; aquí solo se mueve. Sin librerías ni sintaxis
+// Las piezas visuales que se mueven: el esquema del puente (.esq), «Elige tu macOS» (.luz) y la línea de fechas (.linea). El HTML está en _includes/piezas y se lee sin JavaScript; aquí solo se mueve. Sin librerías ni sintaxis
 // nueva (?. ??): también funciona en los navegadores de los macOS antiguos.
 (function () {
   const ES = (document.documentElement.lang || '').indexOf('es') === 0, t = (es, en) => (ES ? es : en);
@@ -9,6 +9,33 @@
     const io = new IntersectionObserver((e) => { if (e.some((x) => x.isIntersecting)) { io.disconnect(); cb(); } }, { rootMargin: margin });
     io.observe(el);
   };
+
+  /* ---- El puente: al tocar una app, su logo recorre el esquema. La primera vez va solo, al llegar a la vista ---- */
+  $('.esq').forEach((el) => {
+    const botones = $('.esq__logos button', el), fotos = $('.esq__fle img, .esq__lap img', el), flechas = $('.esq__fle i', el), tareas = $('.esq__caja li', el);
+    let relojes = [];
+    const luego = (ms, cb) => relojes.push(setTimeout(cb, ms));
+    const viaja = () => {
+      relojes.forEach(clearTimeout); relojes = [];
+      if (reduce) return;
+      flechas.concat(tareas).forEach((n) => n.classList.remove('va', 'on'));
+      el.classList.remove('abre'); el.classList.add('viaja');
+      void el.offsetWidth;                       // reinicia la animación si se toca otra app a medio viaje
+      flechas[0].classList.add('va');
+      tareas.forEach((n, i) => luego(620 + i * 260, () => n.classList.add('on')));
+      luego(1330, () => flechas[1].classList.add('va'));
+      luego(1950, () => el.classList.add('abre'));
+    };
+    flechas.forEach((f) => f.addEventListener('animationend', () => f.classList.remove('va')));
+    botones.forEach((b) => b.addEventListener('click', () => {
+      botones.forEach((o) => o.setAttribute('aria-pressed', o === b));
+      el.querySelector('.esq__app').textContent = b.getAttribute('aria-label');
+      el.querySelector('.esq__pide').textContent = b.getAttribute('data-pide');
+      fotos.forEach((f) => { f.src = b.querySelector('img').src; });
+      viaja();
+    }));
+    near(el.querySelector('.esq__cajas'), '-30% 0px', viaja);
+  });
 
   /* ---- Elige tu macOS: el portátil es una foto quieta y su pantalla, un lienzo pintado encima ---- */
   const SIN_LOGO = { displaylink: 1, handbrake: 1 }, LOGO = { 'chatgpt-gemini': 'chatgpt', 'claude-desktop': 'claude' };

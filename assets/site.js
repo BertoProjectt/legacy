@@ -24,7 +24,7 @@
   var strike = document.querySelector('.shell .strike');
 
   if (reduce || !hasGsap) {
-    if (strike) strike.style.transform = 'scaleX(1)';
+    if (strike) strike.style.backgroundSize = '100% 1.5px';
     return;
   }
 
@@ -50,8 +50,8 @@
     gsap.registerPlugin(window.ScrollTrigger);
     var st = gsap.timeline({ defaults: { ease: 'power3.out' }, scrollTrigger: { trigger: '.shell', start: 'top 80%', once: true } });
     st.from('.shell', { y: 30, autoAlpha: 0, duration: 0.8 })
-      .to('.shell .strike', { scaleX: 1, duration: 0.6, ease: 'power2.inOut' }, '+=0.3')
-      .to('.shell .err-block', { opacity: 0.45, duration: 0.4 }, '<0.2');
+      .to('.shell .strike', { backgroundSize: '100% 1.5px', duration: 0.7, ease: 'power2.inOut' }, '+=0.3')
+      .to('.shell .err-block', { opacity: 0.55, duration: 0.4 }, '<0.2');
     if (fix) st.from(fix.children, { autoAlpha: 0, y: 8, duration: 0.45, stagger: 0.18 }, '+=0.1');
   }
 

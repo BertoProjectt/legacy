@@ -40,19 +40,29 @@
 .esq__caja { flex: 1 1 0; min-width: 0; padding: 24px 22px; border-radius: 22px; background: var(--surface); border: 1.5px solid var(--line); }
 .esq__caja strong { display: block; font-size: 19px; line-height: 1.25; letter-spacing: -.015em; }
 .esq__caja span { display: block; margin-top: 3px; font-size: 15px; line-height: 1.4; color: var(--muted); }
-.esq__logos { display: flex; }
-.esq .esq__logos { margin-bottom: 16px; }
-.esq__logos img { width: 28px; height: 28px; margin-right: 11px; }
-.esq__caja > i { display: block; font-size: 34px; margin: -2px 0 12px; color: var(--ink); }
-.esq__caja--nuestra { flex-grow: 1.25; padding: 28px 26px; background: linear-gradient(to top, var(--grafito-2), var(--grafito)); border-color: var(--grafito); color: var(--claro); }
+.esq__caja--app { flex-grow: 1.12; }
+.esq__logos { display: flex; margin: -4px 0 14px -7px; }
+.esq__logos button { flex: none; display: flex; align-items: center; justify-content: center; width: 42px; height: 42px; margin: 0 2px 0 0; padding: 0; border: 1.5px solid transparent; border-radius: 12px; background: none; cursor: pointer; transition: background-color .25s var(--ease), border-color .25s var(--ease); }
+.esq__logos button:hover { background: var(--bg); }
+.esq__logos button[aria-pressed="true"] { background: var(--bg); border-color: #a1a1a6; }
+.esq__logos img { display: block; width: 26px; height: 26px; }
+.esq__app { white-space: nowrap; }
+.esq__pide { font-weight: inherit; }
+.esq__caja--mac { text-align: center; }
+/* el portátil: pantalla y base */
+.esq__lap { position: relative; width: 108px; height: 70px; margin: 0 auto 26px; border-radius: 9px 9px 3px 3px; background: linear-gradient(to top, #2b2b2e, #131314); border: 3px solid var(--grafito); display: flex; align-items: center; justify-content: center; }
+.esq__lap::after { content: ""; position: absolute; left: -17px; right: -17px; bottom: -12px; height: 8px; border-radius: 2px 2px 9px 9px; background: linear-gradient(to top, #a1a1a6, #d2d2d7); }
+.esq__lap img { width: 34px; height: 34px; }
+.esq__caja--nuestra { flex-grow: 1.2; padding: 28px 26px; background: linear-gradient(to top, var(--grafito-2), var(--grafito)); border-color: var(--grafito); color: var(--claro); }
 .esq__caja--nuestra span { color: #c7c7cc; }
 .esq__caja .esq__marca { font-size: 32px; line-height: 1; letter-spacing: -.04em; margin-bottom: 8px; }
 .esq__marca b { display: inline-block; width: .5em; height: .14em; margin-left: .06em; border-radius: 2px; background: var(--verde); }
 .esq__caja ul { list-style: none; margin: 18px 0 0; padding: 0; font-size: 15.5px; line-height: 1.35; }
 .esq__caja li { position: relative; margin: 9px 0 0; padding-left: 20px; }
-.esq__caja li::before { content: ""; position: absolute; left: 0; top: .62em; width: 10px; height: 3px; border-radius: 1px; background: var(--verde); }
+.esq__caja li { padding-left: 26px; }
+.esq__caja li::before { content: ""; position: absolute; left: 3px; top: .22em; width: 6px; height: 11px; border: solid var(--verde-luz); border-width: 0 2px 2px 0; transform: rotate(42deg); }
 .esq__fle { position: relative; flex: none; width: 122px; height: 60px; }
-.esq__fle span { position: absolute; left: 0; right: 8px; bottom: 37px; text-align: center; font-size: 13.5px; line-height: 1.2; color: var(--muted); }
+.esq__fle span { position: absolute; left: 0; right: 8px; bottom: 52px; text-align: center; font-size: 13.5px; line-height: 1.2; color: var(--muted); }
 .esq__fle::before { content: ""; position: absolute; left: 6px; right: 14px; top: 29px; height: 2px; background: #8e8e93; }
 .esq__fle::after { content: ""; position: absolute; right: 6px; top: 24px; border: 6px solid transparent; border-left: 10px solid #8e8e93; border-right: 0; }
 .esq__caja--nuestra + .esq__fle::before { background: var(--verde); }
@@ -63,6 +73,18 @@
 .esq__no i { display: block; font-size: 44px; margin: 0 auto 6px; }
 .esq__no strong { display: block; color: var(--ink); }
 
+/* el viaje de la app: el logo recorre la flecha, /legacy_ marca sus tres tareas y la pantalla se enciende */
+.esq__fle i { position: absolute; left: 0; top: 12px; width: 100%; height: 36px; opacity: 0; pointer-events: none; }
+.esq__fle i img { display: block; width: 36px; height: 36px; padding: 6px; border-radius: 11px; background: var(--surface); box-shadow: 0 1px 0 var(--line), 0 6px 16px -6px rgba(29, 29, 31, .5); }
+.esq__caja li, .esq__lap img { transition: opacity .35s var(--ease), transform .5s var(--ease); }
+.esq__caja li::before { transition: opacity .3s var(--ease); }
+.esq.viaja .esq__caja li:not(.on) { opacity: .45; }
+.esq.viaja .esq__caja li:not(.on)::before { opacity: 0; }
+.esq.viaja:not(.abre) .esq__lap img { opacity: 0; transform: scale(.6); }
+.esq.viaja .esq__fle i.va { animation: viaje .75s cubic-bezier(.45, 0, .3, 1) both; }
+@keyframes viaje { 0% { opacity: 0; transform: translateX(-6%); } 18%, 78% { opacity: 1; } 100% { opacity: 0; transform: translateX(72%); } }
+@keyframes viaje-abajo { 0% { opacity: 0; transform: translateY(-14px); } 18%, 78% { opacity: 1; } 100% { opacity: 0; transform: translateY(26px); } }
+
 /* Las tres formas de abrir una app, y lo que nunca se hace */
 .formas { list-style: none; display: grid; grid-template-columns: 1fr 1fr; grid-gap: 16px; margin: 28px 0 0; padding: 0; }
 .formas li { display: flex; align-items: flex-start; padding: 28px; border-radius: 22px; background: var(--surface); box-shadow: 0 1px 0 var(--line); }
@@ -70,9 +92,13 @@
 .formas .redondo { margin-right: 24px; }
 .formas h3 { margin: 0 0 8px; font-size: 19px; line-height: 1.25; letter-spacing: -.015em; }
 .formas dl, .formas dd { margin: 0; }
-.formas dl div { display: flex; margin-top: 4px; font-size: 15.5px; line-height: 1.4; }
+.formas dl div { display: flex; margin-top: 5px; font-size: 15.5px; line-height: 1.4; }
 .formas dt { flex: none; width: 80px; font-weight: 600; color: var(--ok); }
 .formas dd { color: #4d4d4f; }
+.formas .fichas { display: flex; flex-wrap: wrap; margin: 2px 0 -6px -2px; }
+.ficha { display: inline-flex; align-items: center; margin: 0 6px 6px 0; padding: 4px 12px 4px 7px; border-radius: 999px; background: var(--bg); color: var(--ink); font-size: 14.5px; font-weight: 500; text-decoration: none; white-space: nowrap; box-shadow: inset 0 0 0 1px var(--line); transition: box-shadow .25s var(--ease), background-color .25s var(--ease); }
+.ficha:hover { background: var(--surface); box-shadow: inset 0 0 0 1.5px var(--ink); }
+.ficha img { display: block; width: 18px; height: 18px; margin-right: 7px; }
 .formas .nunca dt { color: var(--bad); }
 
 /* Los cinco pasos: iconos de línea unidos por una flecha */
@@ -102,14 +128,20 @@
 @media (max-width: 900px) {
   .formas { grid-template-columns: minmax(0, 1fr); }
 }
-@media (max-width: 760px) {
-  .esq__mac { padding: 20px 18px 22px; border-radius: 24px; }
+@media (max-width: 900px) {
   .esq__cajas { display: block; }
   .esq__fle { width: auto; height: 58px; }
-  .esq__fle span { left: 54px; right: 0; bottom: 20px; text-align: left; }
+  .esq__caja--mac { text-align: left; }
+  .esq__lap { margin-left: 17px; }
+  .esq__fle i { left: 19px; width: 36px; top: 10px; }
+  .esq.viaja .esq__fle i.va { animation-name: viaje-abajo; }
+  .esq__fle span { left: 66px; right: 0; bottom: 20px; text-align: left; }
   .esq__fle::before { left: 36px; right: auto; top: 6px; bottom: 14px; width: 2px; height: auto; }
   .esq__fle::after { left: 31px; right: auto; top: auto; bottom: 6px; border: 6px solid transparent; border-top: 10px solid #8e8e93; border-bottom: 0; }
   .esq__caja--nuestra + .esq__fle::after { border-left-color: transparent; border-top-color: var(--verde); }
+}
+@media (max-width: 760px) {
+  .esq__mac { padding: 20px 18px 22px; border-radius: 24px; }
   .formas li { padding: 22px 18px; }
   .redondo { width: 56px; height: 56px; font-size: 26px; }
   .formas .redondo { margin-right: 16px; }
@@ -177,4 +209,4 @@
   .linea__filtros::-webkit-scrollbar { display: none; }
   .linea__nav { margin: 6px 0 0; }
 }
-@media (prefers-reduced-motion: reduce) { .luz__sis b, .linea__hoy strong::after { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .esq.viaja .esq__fle i.va { animation: none; } .luz__sis b, .linea__hoy strong::after { animation: none; } }

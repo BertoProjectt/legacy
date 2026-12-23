@@ -69,7 +69,7 @@ def logo(name, x, y, s, n):
 
 def arrow(x1, x2, y, label, color, tcolor=None, w=400):
     return (f'<path d="M{x1} {y}H{x2 - 9}" stroke="{color}" stroke-width="2"/><path d="M{x2 - 10} {y - 6}L{x2} {y}L{x2 - 10} {y + 6}Z" fill="{color}"/>'
-            + txt((x1 + x2) / 2, y - 12, label, 14, tcolor or MUTED, w, "middle"))
+            + txt((x1 + x2) / 2, y - 26, label, 14, tcolor or MUTED, w, "middle"))
 
 
 def svg(name, lang, h, title, body):
@@ -87,18 +87,28 @@ def puente(lang):
     b += f'<rect x="34" y="66" width="872" height="330" rx="28" fill="none" stroke="#a1a1a6" stroke-width="2" stroke-dasharray="7 6"/>'
     b += txt(60, 104, t("Tu Mac antiguo", "Your old Mac"), 20, w=700)
     b += box(60, 172, 206, 140)
-    b += "".join(logo(n, 82 + i * 39, 194, 28, n) for i, n in enumerate(["chrome", "vscode", "discord", "claude"]))
-    b += txt(82, 256, t("La app de hoy", "Today's app"), 19, w=700) + txt(82, 280, t("pide macOS 12 o 13", "needs macOS 12 or 13"), 15, MUTED)
+    b += box(74, 186, 42, 42, 12, "#f5f5f7", "#a1a1a6") + "".join(logo(n, 82 + i * 45, 194, 26, n) for i, n in enumerate(["chrome", "vscode", "discord", "claude-code"]))
+    b += txt(82, 258, t("La app de hoy", "Today's app"), 19, w=700) + txt(82, 282, t("pide macOS 12 o 13", "needs macOS 12 or 13"), 15, MUTED)
     b += arrow(274, 382, 242, t("le faltan piezas", "parts missing"), "#8e8e93")
     b += box(390, 122, 264, 240, fill="url(#g)", stroke=DARK)
     # la marca, dibujada: la barra y el guion bajo verde no dependen de la letra
     b += txt(416, 178, "/legacy", 32, "#f5f5f7", 700, extra=' textLength="116" lengthAdjust="spacingAndGlyphs"') + f'<rect x="536" y="174" width="17" height="5" rx="1.5" fill="{GREEN}"/>'
     b += txt(416, 206, t("hace de puente", "bridges the gap"), 15, "#c7c7cc")
-    for i, s in enumerate([t("comprueba la firma", "checks the signature"), t("pone lo que falta", "adds the missing parts"), t("bloquea actualizaciones", "blocks auto-updates")]):
-        b += f'<rect x="416" y="{248 + i * 34}" width="10" height="3" rx="1" fill="{GREEN}"/>' + txt(437, 254 + i * 34, s, 16, "#f5f5f7")
+    for i, s in enumerate([t("comprueba la firma", "checks the signature"), t("pone lo que falta", "adds the missing parts"), t("fija la versión", "locks the version")]):
+        b += f'<path class="t{i}" d="M417 {249 + i * 34}l4 4.5l8 -10" fill="none" stroke="#7be0ab" stroke-width="2.2"/>' + txt(442, 254 + i * 34, s, 16, "#f5f5f7")
     b += arrow(662, 766, 242, t("ya abre", "now it opens"), GREEN, OK, 600)
-    b += box(774, 172, 112, 140) + icon("laptop", 810, 190, 40)
-    b += txt(830, 258, "Catalina", 19, w=700, anchor="middle") + txt(830, 282, t("sin tocar", "untouched"), 15, MUTED, anchor="middle")
+    b += box(774, 152, 112, 180) + '<rect x="791" y="172" width="78" height="52" rx="6" fill="#131314" stroke="#3a3a3c" stroke-width="2"/><path d="M780 226H880C880 231 877 233 873 233H787C783 233 780 231 780 226Z" fill="#b9b9bf"/>'
+    b += '<g class="ab">' + logo("chrome", 817, 185, 26, "abre") + "</g>"
+    b += txt(830, 270, "Catalina", 19, w=700, anchor="middle") + txt(830, 294, t("sin tocar", "untouched"), 15, MUTED, anchor="middle")
+    # el viaje: el logo recorre las flechas y las tareas se marcan. Sin animación se ve el dibujo terminado
+    for c, x in (("v1", 280), ("v2", 668)):
+        b += f'<g class="{c}" opacity="0"><rect x="{x}" y="224" width="36" height="36" rx="11" fill="#fff" stroke="{LINE}" stroke-width="1.5"/>' + logo("chrome", x + 6, 230, 24, c) + "</g>"
+    b += """<style>@media (prefers-reduced-motion:no-preference){.v1,.v2,.t0,.t1,.t2,.ab{animation:v1 9s cubic-bezier(.45,0,.3,1) infinite}.v2{animation-name:v2}
+.t0{animation-name:t0}.t1{animation-name:t1}.t2{animation-name:t2}.ab{animation-name:ab}}
+@keyframes v1{0%,4%{opacity:0;transform:none}7%,12%{opacity:1}15%,100%{opacity:0;transform:translateX(72px)}}
+@keyframes v2{0%,27%{opacity:0;transform:none}30%,35%{opacity:1}38%,100%{opacity:0;transform:translateX(68px)}}
+@keyframes t0{0%,15%{opacity:0}17%,97%{opacity:1}100%{opacity:0}}@keyframes t1{0%,19%{opacity:0}21%,97%{opacity:1}100%{opacity:0}}
+@keyframes t2{0%,23%{opacity:0}25%,97%{opacity:1}100%{opacity:0}}@keyframes ab{0%,37%{opacity:0}41%,97%{opacity:1}100%{opacity:0}}</style>"""
     b += f'<path d="M906 214H962" stroke="{BAD}" stroke-width="2" stroke-dasharray="6 5"/>' + icon("prohibit", 978, 191, 46, BAD)
     b += txt(1001, 262, t("Actualizar macOS", "Upgrading macOS"), 15, w=700, anchor="middle") + txt(1001, 283, t("no hace falta", "not needed"), 15, BAD, anchor="middle")
     svg("puente", lang, 424, t("La app de hoy, el puente de /legacy_ y tu macOS sin tocar", "Today's app, the /legacy_ bridge and your untouched macOS"), b)
@@ -107,9 +117,9 @@ def puente(lang):
 def formas(lang):
     es = lang == "es"
     q, e, n = ("Qué es", "Ejemplo", "Nunca") if es else ("What", "Example", "Never")
-    C = [("clock-counter-clockwise", "La última que abre" if es else "The last one that opens", [(q, "la versión más nueva que aún va en tu macOS" if es else "the newest version that still runs on your macOS"), (e, "Spotify")]),
-         ("puzzle-piece", "La de hoy, con puente" if es else "Today's, with a bridge", [(q, "la versión actual más las piezas que le faltan" if es else "the current version plus the parts it misses"), (e, "Chrome, VS Code, Claude Code")]),
-         ("engine", "La de hoy, con otro motor" if es else "Today's, on another engine", [(q, "la misma app sobre un Electron que sí arranca" if es else "the same app on an Electron that does start"), (e, "Claude Desktop")]),
+    C = [("clock-counter-clockwise", "La última que abre" if es else "The last one that opens", [(q, "la versión más nueva que aún va en tu macOS" if es else "the newest version that still runs on your macOS"), (e, ["spotify:Spotify"])]),
+         ("puzzle-piece", "La de hoy, con puente" if es else "Today's, with a bridge", [(q, "la versión actual más las piezas que le faltan" if es else "the current version plus the parts it misses"), (e, ["chrome:Chrome", "vscode:VS Code", "claude-code:Claude Code"])]),
+         ("engine", "La de hoy, con otro motor" if es else "Today's, on another engine", [(q, "la misma app sobre un Electron que sí arranca" if es else "the same app on an Electron that does start"), (e, ["claude:Claude Desktop"])]),
          ("shield-check", "Lo que nunca hacemos" if es else "What we never do", [(n, "actualizar tu macOS" if es else "upgrade your macOS"), (n, "apagar una protección del Mac" if es else "turn off a Mac protection")])]
     b = ""
     for i, (ic, h, rows) in enumerate(C):
@@ -118,9 +128,17 @@ def formas(lang):
         yy = y + 74
         for k, v in rows:
             b += txt(x + 124, yy, k, 15.5, BAD if k == n else OK, 600)
+            if isinstance(v, list):
+                cx = x + 194
+                for p in v:
+                    lg, name = p.split(":")
+                    w = {"Chrome": 91, "VS Code": 97, "Claude Code": 122, "Spotify": 88}.get(name, 142)
+                    b += box(cx, yy - 19, w, 28, 14, "#f5f5f7") + logo(lg, cx + 8, yy - 14, 18, f"c{lg}") + txt(cx + 31, yy - .5, name, 13, w=500)
+                    cx += w + 6
+                continue
             s, yy = lines(x + 204, yy, v, 36, 15.5, fill="#4d4d4f")
             b += s
-            yy += 5
+            yy += 8
     svg("formas", lang, 376, "Tres formas de abrir una app, y lo que nunca hacemos" if es else "Three ways to get an app running, and what we never do", b)
 
 
