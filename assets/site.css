@@ -95,11 +95,8 @@ code, pre, kbd { font-family: var(--mono); }
 .sec h2 { font-size: clamp(1.9rem, 3.4vw, 2.75rem); line-height: 1.08; letter-spacing: -0.03em; margin: 0 0 14px; max-width: 22ch; text-wrap: balance; }
 .sec__lead { color: var(--muted); font-size: 1.15rem; max-width: 60ch; margin: 0 0 48px; }
 
-/* Apps: two groups, real rows */
-.apps { display: grid; grid-template-columns: 1.6fr 1fr; gap: 28px; align-items: start; }
+/* Apps */
 .group { background: var(--surface); border-radius: var(--radius-lg); padding: 8px; box-shadow: 0 1px 0 var(--line); }
-.group--wide { grid-column: 1 / -1; }
-.group__title { font-size: 15px; font-weight: 600; color: var(--muted); margin: 14px 18px 6px; }
 .app { display: grid; grid-template-columns: 34px 1fr; gap: 14px; align-items: center; padding: 14px 18px; border-radius: var(--radius); color: var(--ink); text-decoration: none; transition: background-color .25s var(--ease); }
 .app:hover { background: rgba(10, 102, 194, 0.07); }
 .app i { font-size: 24px; color: var(--muted); }
@@ -110,7 +107,9 @@ code, pre, kbd { font-family: var(--mono); }
 .st-warn { color: var(--warn); background: rgba(154, 91, 0, 0.14); }
 .st-bad { color: var(--bad); background: rgba(179, 38, 30, 0.12); }
 .apps__grid { display: grid; grid-template-columns: 1fr 1fr; }
-.side { display: grid; gap: 28px; }
+.apps__grid--top { grid-template-columns: repeat(4, 1fr); }
+.apps__all { margin: 24px 0 0; }
+.apps__all .btn { justify-content: space-between; }
 
 /* Errors people search for */
 .errs { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
@@ -174,7 +173,8 @@ code, pre, kbd { font-family: var(--mono); }
   .hero__sub { margin-inline: auto; }
   .hero__cta { justify-content: center; }
   .hero > * { min-width: 0; max-width: 100%; }
-  .apps, .band { grid-template-columns: 1fr; }
+  .band { grid-template-columns: 1fr; }
+  .apps__grid--top { grid-template-columns: 1fr 1fr; }
   .steps { grid-template-columns: 1fr; gap: 28px; }
   .foot__in { grid-template-columns: 1fr; }
 }
@@ -187,6 +187,9 @@ code, pre, kbd { font-family: var(--mono); }
   .sec { padding: 72px 0; }
   .sec h2, .sec__lead { text-wrap: pretty; }
   .apps__grid { grid-template-columns: 1fr; }
+  .apps__grid--top { grid-template-columns: 1fr 1fr; }
+  .apps__grid--top .app { grid-template-columns: 24px 1fr; gap: 10px; padding: 16px 10px; }
+  .apps__grid--top .app strong { font-size: 16px; }
   .errs a { grid-template-columns: 1fr; gap: 6px; }
   .band > div { padding: 28px; }
 }
