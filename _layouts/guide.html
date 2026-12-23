@@ -127,14 +127,26 @@
     {%- assign aviso = false -%}
     {%- comment -%} El aviso habla de «este Mac»: no sale en la sección de Windows. {%- endcomment -%}
     {%- if pair and dir contains "/" and section != "windows-antiguo" -%}{%- assign aviso = true -%}{%- endif -%}
+    {%- comment -%} Botón «Donar» justo antes de un título concreto (page.donar_antes, en _config.yml): tras el paso de descarga de las guías más vistas. Se mide como cafe-paso. {%- endcomment -%}
+    {%- assign cuerpo = content -%}
+    {%- if page.donar_antes -%}
+      {%- assign partes = content | split: page.donar_antes -%}
+      {%- if partes.size == 2 -%}
+        {%- assign trozos_h2 = partes[0] | split: "<h2" -%}
+        {%- assign ultimo_h2 = trozos_h2 | last -%}
+        {%- assign antes_h2 = trozos_h2 | pop | join: "<h2" -%}
+        {%- capture boton_paso %}{% include donar-paso.html es=es %}{% endcapture -%}
+        {%- capture cuerpo -%}{{ antes_h2 }}{{ boton_paso }}<h2{{ ultimo_h2 }}{{ page.donar_antes }}{{ partes[1] }}{%- endcapture -%}
+      {%- endif -%}
+    {%- endif -%}
     {%- if aviso -%}
       {%- if section == "macos-catalina" -%}{%- assign cat = true -%}{%- else -%}{%- assign cat = false -%}{%- endif -%}
       {%- capture tip %}{% include aviso-claude.html es=es cat=cat dir=dir %}{% endcapture -%}
-      {%- assign trozos = content | split: "</table>" -%}
+      {%- assign trozos = cuerpo | split: "</table>" -%}
       {%- assign tras_tabla = tip | prepend: "</table>" -%}
-      {%- if trozos.size > 1 -%}{{ content | replace_first: "</table>", tras_tabla }}{%- else -%}{{ tip }}{{ content }}{%- endif -%}
+      {%- if trozos.size > 1 -%}{{ cuerpo | replace_first: "</table>", tras_tabla }}{%- else -%}{{ tip }}{{ cuerpo }}{%- endif -%}
     {%- else -%}
-    {{ content }}
+    {{ cuerpo }}
     {%- endif %}
     {%- if linea %}
     <h2 id="{% if es %}fechas{% else %}dates{% endif %}">{% if es %}Lo que ya se fue y lo que viene{% else %}What's gone, and what's next{% endif %}</h2>

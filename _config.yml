@@ -1121,6 +1121,24 @@ defaults:
       title: "AGENTS.md: instructions for any AI agent"
       description: "Universal instructions for any AI agent (Codex, Claude Code, Gemini CLI, Copilot, Cursor or a chat assistant) that installs modern apps on old systems: rules and method."
 
+# --- Botón «Donar» tras el paso de descarga (layout guide.html, donar_antes = inicio del título que va justo después) ---
+  - scope: {path: "mac-antiguo/spotify/README.en.md"}
+    values: {donar_antes: ">Why the Spotify installer fails"}
+  - scope: {path: "mac-antiguo/spotify/README.md"}
+    values: {donar_antes: ">Por qué el instalador de Spotify"}
+  - scope: {path: "macos-catalina/spotify/README.en.md"}
+    values: {donar_antes: ">The problem</h2>"}
+  - scope: {path: "macos-catalina/spotify/README.md"}
+    values: {donar_antes: ">El problema</h2>"}
+  - scope: {path: "macos-catalina/claude-code/README.en.md"}
+    values: {donar_antes: ">Which option should I pick?"}
+  - scope: {path: "macos-catalina/claude-code/README.md"}
+    values: {donar_antes: ">¿Qué opción elegir?"}
+  - scope: {path: "mac-antiguo/claude-desktop/README.en.md"}
+    values: {donar_antes: ">Why the official app won"}
+  - scope: {path: "mac-antiguo/claude-desktop/README.md"}
+    values: {donar_antes: ">Por qué no abre la app oficial"}
+
 exclude:
   - pruebas/   # comparación del widget de Ko-fi (terminada): se queda en el repo, no en la web
   - CLAUDE.md
