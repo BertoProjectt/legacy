@@ -1,6 +1,6 @@
 {%- comment -%} «Cómo funciona»: el esquema del puente. Se toca una app y se ve su viaje: no abre, /legacy_ la prepara y abre en el
 portátil. Las apps son las 4 más visitadas, de _data/top.yml. Sin JavaScript queda dibujado con la primera. Estilo en
-assets/piezas.css, viaje en assets/piezas.js (.esq). Uso: include piezas/puente.html es=true {%- endcomment -%}
+_includes/css/piezas.css, viaje en assets/piezas.js (.esq). Uso: include piezas/puente.html es=true {%- endcomment -%}
 {%- assign una = site.data.top[0] -%}
 <figure class="esq" aria-label="{% if include.es %}Esquema: la app de hoy, el puente de /legacy_ y tu macOS sin tocar{% else %}Diagram: today's app, the /legacy_ bridge and your untouched macOS{% endif %}">
   <ul class="esq__ley">

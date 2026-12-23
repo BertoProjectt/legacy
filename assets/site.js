@@ -1,5 +1,5 @@
-// One orchestrated moment (the error is struck through and the working version appears)
-// plus a light reveal for the lists. Everything collapses to the final state with reduced motion.
+// Entrance of the lists and the before/after terminal, copy buttons and smooth scroll. No libraries except Lenis,
+// which loads after the page. Everything collapses to the final state with reduced motion or in an old browser.
 (function () {
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -19,51 +19,83 @@
     pre.classList.add('cmd--copy');
   });
 
-  var hasGsap = typeof window.gsap !== 'undefined';
-  var fix = document.querySelector('.shell .fix');
-  var strike = document.querySelector('.shell .strike');
+  var shell = document.querySelector('.shell');
+  var strike = shell && shell.querySelector('.strike'), before = shell && shell.querySelector('.err-block');
+  function struck() { if (strike) strike.style.backgroundSize = '100% 1.5px'; }
+  if (reduce || !('IntersectionObserver' in window) || !document.body.animate) { struck(); return; }
 
-  if (reduce || !hasGsap) {
-    if (strike) strike.style.backgroundSize = '100% 1.5px';
-    return;
+  var OUT = 'cubic-bezier(0.165, 0.84, 0.44, 1)', INOUT = 'cubic-bezier(0.645, 0.045, 0.355, 1)';
+  function rise(el, y, ms, wait) {
+    el.animate([{ opacity: 0, transform: 'translateY(' + y + 'px)' }, { opacity: 1, transform: 'none' }], { duration: ms, delay: wait, easing: OUT, fill: 'backwards' });
+  }
+  // Calls show(els) once, when they come up past that line of the screen (or are already above it). What is on screen
+  // when the page opens stays as it is; the rest waits hidden (.wait in site.css).
+  function arrive(els, bottom, show) {
+    var seen = [];
+    var io = new IntersectionObserver(function (entries) {
+      var now = [];
+      entries.forEach(function (e) {
+        var first = seen.indexOf(e.target) < 0;
+        if (first) seen.push(e.target);
+        if (!e.isIntersecting) { if (first) e.target.classList.add('wait'); return; }
+        io.unobserve(e.target);
+        e.target.classList.remove('wait');
+        now.push(e.target);
+      });
+      if (now.length) show(now);
+    }, { rootMargin: '100000px 0px -' + bottom + '% 0px' });
+    Array.prototype.forEach.call(els, function (el) { io.observe(el); });
   }
 
-  // Smooth scroll (Lenis) driven by GSAP's ticker so ScrollTrigger stays in sync
-  if (typeof window.Lenis !== 'undefined') {
-    var lenis = new window.Lenis({ lerp: 0.12, anchors: true });
-    if (window.ScrollTrigger) lenis.on('scroll', window.ScrollTrigger.update);
-    gsap.ticker.add(function (t) { lenis.raf(t * 1000); });
-    gsap.ticker.lagSmoothing(0);
-  }
-
-  if (window.ScrollTrigger) gsap.registerPlugin(window.ScrollTrigger);
-
-  // Hero: headline in
-  var tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
-  tl.from('.hero h1, .hero__sub, .hero__cta', { y: 24, autoAlpha: 0, duration: 0.9, stagger: 0.08 })
-    .from('.mac', { autoAlpha: 0, duration: 0.5 }, 0);
-  // Safety net: if the page is busy (slow machine), never leave the headline hidden
-  setTimeout(function () { if (tl.progress() < 1) tl.progress(1); }, 2500);
+  var opened = false;
+  setTimeout(function () { opened = true; }, 600);
+  arrive(document.querySelectorAll('.app, .errs li, .steps li, .start li'), 10, function (els) {
+    if (opened) els.forEach(function (el, i) { rise(el, 18, 700, i * 50); });
+  });
 
   // Before/after terminal: plays when it scrolls into view
-  if (document.querySelector('.shell') && window.ScrollTrigger) {
-    gsap.registerPlugin(window.ScrollTrigger);
-    var st = gsap.timeline({ defaults: { ease: 'power3.out' }, scrollTrigger: { trigger: '.shell', start: 'top 80%', once: true } });
-    st.from('.shell', { y: 30, autoAlpha: 0, duration: 0.8 })
-      .to('.shell .strike', { backgroundSize: '100% 1.5px', duration: 0.7, ease: 'power2.inOut' }, '+=0.3')
-      .to('.shell .err-block', { opacity: 0.55, duration: 0.4 }, '<0.2');
-    if (fix) st.from(fix.children, { autoAlpha: 0, y: 8, duration: 0.45, stagger: 0.18 }, '+=0.1');
-  }
+  if (shell) arrive([shell], 20, function () {
+    rise(shell, 30, 800, 0);
+    struck();
+    if (strike) strike.animate([{ backgroundSize: '0% 1.5px' }, { backgroundSize: '100% 1.5px' }], { duration: 700, delay: 1100, easing: INOUT, fill: 'backwards' });
+    if (before) before.style.opacity = 0.55;
+    if (before) before.animate([{ opacity: 1 }, { opacity: 0.55 }], { duration: 400, delay: 1300, easing: OUT, fill: 'backwards' });
+    var fix = shell.querySelector('.fix');
+    if (fix) Array.prototype.forEach.call(fix.children, function (el, i) { rise(el, 8, 450, 1900 + i * 180); });
+  });
 
-  // Lists: reveal rows as they enter (one batch per screenful)
-  if (window.ScrollTrigger) {
-    gsap.set('.app, .errs li, .steps li, .start li', { autoAlpha: 0, y: 18 });
-    // Safety net: if animation frames are not running (busy machine, background tab), show everything
-    setTimeout(function () { if (gsap.ticker.frame < 10) gsap.set('.app, .errs li, .steps li, .start li', { autoAlpha: 1, y: 0 }); }, 3000);
-    ScrollTrigger.batch('.app, .errs li, .steps li, .start li', {
-      start: 'top 90%',
-      once: true,
-      onEnter: function (els) { gsap.to(els, { autoAlpha: 1, y: 0, duration: 0.7, stagger: 0.05, ease: 'power3.out', overwrite: true }); }
-    });
-  }
+  // Smooth scroll with Lenis, once everything else has loaded. It only uses frames while the page is moving.
+  addEventListener('load', function () {
+    var s = document.createElement('script');
+    s.src = '/assets/lenis.js';
+    s.onload = function () {
+      if (typeof window.Lenis === 'undefined') return;
+      var lenis = new window.Lenis({ lerp: 0.12 }), frame = 0, last = 0, fresh = false;
+      function tick(t) {
+        if (fresh) { lenis.time = t - 16; fresh = false; }
+        lenis.raf(t);
+        frame = lenis.isScrolling || performance.now() - last < 300 ? requestAnimationFrame(tick) : 0;
+      }
+      function wake() {
+        last = performance.now();
+        if (!frame) { fresh = true; frame = requestAnimationFrame(tick); }
+      }
+      addEventListener('wheel', wake, { passive: true });
+      addEventListener('touchmove', wake, { passive: true });
+      // Links to a section of this page. Not Lenis's own `anchors`: from the middle of the page it landed 400 px too low.
+      // With the keyboard (detail 0) the browser jumps by itself, so the focus moves to the section too.
+      addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href^="#"]');
+        if (!a || !e.detail || e.button || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        var to = document.getElementById(a.getAttribute('href').slice(1));
+        if (!to) return;
+        e.preventDefault();
+        history.pushState(null, '', a.getAttribute('href'));
+        lenis.reset();
+        wake();
+        lenis.scrollTo(Math.round(to.getBoundingClientRect().top + window.scrollY));
+      });
+    };
+    document.head.appendChild(s);
+  });
 })();

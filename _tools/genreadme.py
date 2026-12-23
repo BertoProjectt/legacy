@@ -13,7 +13,7 @@ import yaml
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets/readme"
-ICONS = dict(re.findall(r"\.ph-([\w-]+) \{.*?d='([^']+)'", (ROOT / "assets/icons.css").read_text(encoding="utf-8")))
+ICONS = dict(re.findall(r"\.ph-([\w-]+) \{.*?d='([^']+)'", (ROOT / "_includes/css/icons.css").read_text(encoding="utf-8")))
 W = 1120
 SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif"
 INK, MUTED, LINE, DARK, GREEN, OK, BAD, BLUE = "#1d1d1f", "#6e6e73", "#d2d2d7", "#1d1d1f", "#2ea36a", "#1f7a3d", "#b3261e", "#0a66c2"

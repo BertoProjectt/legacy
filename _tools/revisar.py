@@ -173,10 +173,15 @@ def check_repo():
                 json.loads(f.read_text(encoding="utf-8"))
             except ValueError as e:
                 errors.append(f"{name}: {e}")
-    css = re.sub(r"/\*.*?\*/", "", (ROOT / "assets/site.css").read_text(encoding="utf-8"), flags=re.S)
-    for bad in ("color-mix(", ":has("):
-        if bad in css:
-            errors.append(f"assets/site.css usa {bad}…): los navegadores de los Mac antiguos no lo entienden")
+    for f in sorted((ROOT / "_includes/css").glob("*.css")):
+        css = re.sub(r"/\*.*?\*/", "", f.read_text(encoding="utf-8"), flags=re.S)
+        for bad in ("color-mix(", ":has("):
+            if bad in css:
+                errors.append(f"_includes/css/{f.name} usa {bad}…): los navegadores de los Mac antiguos no lo entienden")
+    # Los scripts pasan por Liquid al juntarlos (assets/guia.js, assets/inicio.js y _includes/js)
+    for f in sorted([*(ROOT / "assets").glob("*.js"), *(ROOT / "_includes/js").glob("*.js")]):
+        if f.name not in ("guia.js", "inicio.js", "macbook.js", "lenis.js") and re.search(r"\{\{|\{%", f.read_text(encoding="utf-8")):
+            errors.append(f"{f.name}: tiene {{{{ o {{% y se estropearía al juntarlo; escríbelo de otra forma")
     source = hashlib.sha256((ROOT / "_tools/mac3d/portada.js").read_bytes()).hexdigest()[:16]
     if source not in (ROOT / "assets/macbook.js").read_text(encoding="utf-8")[:400]:
         errors.append("assets/macbook.js no corresponde a _tools/mac3d/portada.js: ejecuta npm run build en _tools/mac3d")

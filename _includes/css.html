@@ -1,0 +1,6 @@
+{%- comment -%} CSS de _includes/css dentro de la página, sin comentarios ni espacios de más: se pinta sin esperar a otro archivo.
+Uso: include css.html hoja=(contenido capturado con include css/site.css) {%- endcomment -%}
+{%- assign css_trozos = include.hoja | split: "/*" -%}
+{%- capture css_limpio -%}{%- for t in css_trozos -%}{%- if forloop.first -%}{{ t }}{%- else -%}{%- assign css_par = t | split: "*/" -%}{{ css_par[1] }}{%- endif -%}{%- endfor -%}{%- endcapture -%}
+{%- assign css_limpio = css_limpio | strip_newlines | replace: "    ", " " | replace: "  ", " " | replace: "  ", " " | replace: " {", "{" | replace: "{ ", "{" | replace: "; ", ";" | replace: " }", "}" | replace: ";}", "}" | replace: "} ", "}" | replace: ": ", ":" | strip -%}
+{{ css_limpio }}

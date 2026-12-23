@@ -208,7 +208,8 @@
       e.preventDefault(); e.stopPropagation();  // tampoco lo ve el scroll suave de la portada
       ol.scrollLeft += e.deltaX * (e.deltaMode === 1 ? 16 : 1);
     }, { passive: false });
-    ancho(); anyos(); centra();
-    addEventListener('load', () => { ancho(); centra(); });
+    anyos();
+    // Se mide al acercarse: hacerlo al abrir la página obligaba a colocarla entera antes de tiempo
+    near(el, '1500px', () => { ancho(); centra(); if (document.readyState !== 'complete') addEventListener('load', () => { ancho(); centra(); }); });
   });
 })();

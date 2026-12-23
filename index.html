@@ -18,55 +18,11 @@ permalink: /
   <link rel="alternate" hreflang="es" href="https://legacy.bertoproject.com/es/">
   <link rel="alternate" hreflang="x-default" href="https://legacy.bertoproject.com/">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
-  <link rel="preconnect" href="https://cdn.jsdelivr.net">
   <link rel="preload" as="image" href="/assets/models/poster.jpg" fetchpriority="high">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/icon-96.png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/site.css?v={{ site.time | date: '%s' }}">
-  <link rel="stylesheet" href="/assets/icons.css?v={{ site.time | date: '%s' }}">
-  <link rel="stylesheet" href="/assets/piezas.css?v={{ site.time | date: '%s' }}">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {"@type": "Question", "name": "How do I know which apps still run on my old Mac?",
-       "acceptedAnswer": {"@type": "Answer", "text": "Pick your macOS in the «What runs on your Mac» finder (El Capitan to Monterey) and see the last version of Chrome, Firefox, Spotify, VS Code, Node, Xcode, Claude, Claude Code and more, marked tested, per the vendor or untested."}},
-      {"@type": "Question", "name": "Can I run Claude Code with Claude Opus 5.6 on macOS 10.15 Catalina?",
-       "acceptedAnswer": {"@type": "Answer", "text": "Yes. Install 2.1.112 (the last pure-JavaScript release) and let it update itself to the current native Claude Code (2.1.355) with bridge dylibs that add the symbols Catalina is missing. Plan B: patch 2.1.112 to report 2.1.280. Opus 5.6 and Sonnet 5.6 arrive with Claude Code 2.1.354: the same script installs it, and both are tested on Catalina with 2.1.355."}},
-      {"@type": "Question", "name": "What is the last Spotify version for macOS Catalina?",
-       "acceptedAnswer": {"@type": "Answer", "text": "Spotify 1.2.37.701. Version 1.2.38.720 and later require macOS 11, and the current 1.3.x requires macOS 13. Spotify's original Spotify-10.15.dmg is no longer on its site; the guide links an archived copy with its signature checked."}},
-      {"@type": "Question", "name": "What is the last VS Code version for macOS 10.15?",
-       "acceptedAnswer": {"@type": "Answer", "text": "VS Code 1.94.2 (universal) or 1.97.2 (Intel build). Newer versions show 'requires macOS 12.0 or later'. Set update.mode to none so it does not update itself."}},
-      {"@type": "Question", "name": "Does the Claude Desktop app work on macOS Catalina?",
-       "acceptedAnswer": {"@type": "Answer", "text": "The official app requires macOS 13, but it can be rebuilt on Electron 32.3.3 with shims for the missing APIs. Internal browser, Code tab, notifications and computer use all work."}},
-      {"@type": "Question", "name": "Can I run current Chrome, Discord or ChatGPT on macOS Catalina?",
-       "acceptedAnswer": {"@type": "Answer", "text": "Yes. The official apps need macOS 12 or 13, but on Catalina they can be adapted on the Mac itself with bridge dylibs: Chrome 159, Brave 1.101, Discord 0.0.421, the ChatGPT app 26.12, Claude Desktop 19, Obsidian 1.15, Signal 8.38, Notion 7.48, Postman 12.41 and VS Code 1.151, all tested on 10.15.7 (without GPU)."}},
-      {"@type": "Question", "name": "Which macOS version do Claude Code and Claude Desktop need?",
-       "acceptedAnswer": {"@type": "Answer", "text": "Officially macOS 13 (Ventura) or later. On macOS 10.15 Catalina both run with this site's method (tested). On Big Sur and Monterey the same method should work but is untested; on Mojave and High Sierra there is no Claude Desktop port."}},
-      {"@type": "Question", "name": "What is the last Chrome version for old macOS?",
-       "acceptedAnswer": {"@type": "Answer", "text": "Chrome 116 for macOS 10.13 and 10.14, Chrome 128 for 10.15 Catalina (or current Chrome 159 adapted with our guide), Chrome 138 for 11 Big Sur and Chrome 150 for 12 Monterey. Firefox still supports 10.15 and later, and Firefox 115 ESR gets security patches on 10.12 to 10.14 until March 2027."}},
-      {"@type": "Question", "name": "What is the last Spotify version for each old macOS?",
-       "acceptedAnswer": {"@type": "Answer", "text": "Spotify 1.1.89.862 for El Capitan and Sierra, 1.2.20.1218 for High Sierra and Mojave, 1.2.37.701 for Catalina, 1.2.66.447 for Big Sur and 1.2.98.301 for Monterey. The current 1.3.x needs macOS 13."}},
-      {"@type": "Question", "name": "What is the last GitHub Desktop for an old Mac?",
-       "acceptedAnswer": {"@type": "Answer", "text": "GitHub Desktop 3.1.7 for El Capitan and Sierra, 3.3.13 for High Sierra and Mojave, 3.4.16 for Catalina, 3.5.2 for Big Sur and 3.6.7 for Monterey. They are GitHub's original builds, signed and notarized."}},
-      {"@type": "Question", "name": "How do I install ffmpeg on an old Mac without Homebrew?",
-       "acceptedAnswer": {"@type": "Answer", "text": "With MacPorts: install the MacPorts package for your macOS and run sudo port install ffmpeg. It works from OS X 10.11 El Capitan to Monterey (tested on Catalina)."}},
-      {"@type": "Question", "name": "Which DisplayLink driver works on an old Mac?",
-       "acceptedAnswer": {"@type": "Answer", "text": "DisplayLink 4.3.1 for El Capitan, Sierra and High Sierra, 5.2.6 for Mojave, DisplayLink Manager 1.4.0 for Catalina (tested) and 1.9.0 for Big Sur. The current installer needs macOS 12.3."}},
-      {"@type": "Question", "name": "What is the last Xcode for an old Mac?",
-       "acceptedAnswer": {"@type": "Answer", "text": "Xcode 10.1 for High Sierra, 11.3.1 for Mojave, 12.4 for Catalina, 13.2.1 for Big Sur and 14.2 for Monterey, according to Apple. For Homebrew, MacPorts or Node, their Command Line Tools are enough (12.4 tested on Catalina)."}},
-      {"@type": "Question", "name": "Which Electron version runs on an old Mac?",
-       "acceptedAnswer": {"@type": "Answer", "text": "Electron 19 on Sierra and El Capitan, 26 on High Sierra and Mojave, 32 on Catalina (tested), 37 on Big Sur and 43 on Monterey. An Electron app runs if its version uses one of those or older."}}
-    ]
-  }
-  </script>
-  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
-  <script defer src="/assets/site.js?v={{ site.time | date: '%s' }}"></script>
-  <script defer src="/assets/piezas.js?v={{ site.time | date: '%s' }}"></script>
+  {% capture hoja %}{% include css/site.css %}{% include css/icons.css %}{% include css/piezas.css %}{% endcapture %}<style>{% include css.html hoja=hoja %}</style>
   <script>
     // The 3D laptop loads last, once the page is ready and the laptop is near the screen. Until then its first frame shows as an image.
     addEventListener('load', function () {
@@ -91,12 +47,6 @@ permalink: /
       io.observe(mac);
     });
   </script>
-  <script defer src="/assets/track.js"></script>
-  <script defer src="/assets/donar.js"></script>
-  <script defer src="/assets/idioma.js"></script>
-  <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "legacy", "alternateName": "legacy · BertoProject", "description": "Guides, scripts and an AGENTS.md so Claude Code can install modern apps (Spotify, Chrome, Claude Desktop, Claude Code, ffmpeg) on old Macs without upgrading macOS.", "codeRepository": "https://github.com/BertoProjectt/legacy", "url": "https://legacy.bertoproject.com/", "inLanguage": "en", "license": "https://opensource.org/licenses/MIT", "programmingLanguage": ["Shell", "JavaScript", "Python", "C"], "runtimePlatform": "macOS 10.15 Catalina", "image": "https://legacy.bertoproject.com/assets/og.png", "author": {"@type": "Person", "name": "BertoProject", "url": "https://bertoproject.com", "sameAs": ["https://www.tiktok.com/@berto.project", "https://www.instagram.com/berto.project", "https://www.youtube.com/@bertoprojectt", "https://github.com/BertoProjectt"]}}
-  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -117,6 +67,7 @@ permalink: /
   </header>
 
   <main id="main">
+    {% capture idioma_js %}{% include js/idioma.js %}{% endcapture %}<script>{% include js.html codigo=idioma_js %}</script>
     <section class="wrap hero">
       <div>
         <h1>Your old computer can still run today's apps.</h1>
@@ -314,7 +265,46 @@ claude --model claude-opus-4-6</code></pre>
   </main>
 
   {% include footer.html es=false %}
-  <script src="/assets/links.js"></script>
-  <script src="/assets/faq.js" defer></script>
+  <script src="/assets/inicio.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type": "Question", "name": "How do I know which apps still run on my old Mac?",
+       "acceptedAnswer": {"@type": "Answer", "text": "Pick your macOS in the «What runs on your Mac» finder (El Capitan to Monterey) and see the last version of Chrome, Firefox, Spotify, VS Code, Node, Xcode, Claude, Claude Code and more, marked tested, per the vendor or untested."}},
+      {"@type": "Question", "name": "Can I run Claude Code with Claude Opus 5.6 on macOS 10.15 Catalina?",
+       "acceptedAnswer": {"@type": "Answer", "text": "Yes. Install 2.1.112 (the last pure-JavaScript release) and let it update itself to the current native Claude Code (2.1.355) with bridge dylibs that add the symbols Catalina is missing. Plan B: patch 2.1.112 to report 2.1.280. Opus 5.6 and Sonnet 5.6 arrive with Claude Code 2.1.354: the same script installs it, and both are tested on Catalina with 2.1.355."}},
+      {"@type": "Question", "name": "What is the last Spotify version for macOS Catalina?",
+       "acceptedAnswer": {"@type": "Answer", "text": "Spotify 1.2.37.701. Version 1.2.38.720 and later require macOS 11, and the current 1.3.x requires macOS 13. Spotify's original Spotify-10.15.dmg is no longer on its site; the guide links an archived copy with its signature checked."}},
+      {"@type": "Question", "name": "What is the last VS Code version for macOS 10.15?",
+       "acceptedAnswer": {"@type": "Answer", "text": "VS Code 1.94.2 (universal) or 1.97.2 (Intel build). Newer versions show 'requires macOS 12.0 or later'. Set update.mode to none so it does not update itself."}},
+      {"@type": "Question", "name": "Does the Claude Desktop app work on macOS Catalina?",
+       "acceptedAnswer": {"@type": "Answer", "text": "The official app requires macOS 13, but it can be rebuilt on Electron 32.3.3 with shims for the missing APIs. Internal browser, Code tab, notifications and computer use all work."}},
+      {"@type": "Question", "name": "Can I run current Chrome, Discord or ChatGPT on macOS Catalina?",
+       "acceptedAnswer": {"@type": "Answer", "text": "Yes. The official apps need macOS 12 or 13, but on Catalina they can be adapted on the Mac itself with bridge dylibs: Chrome 159, Brave 1.101, Discord 0.0.421, the ChatGPT app 26.12, Claude Desktop 19, Obsidian 1.15, Signal 8.38, Notion 7.48, Postman 12.41 and VS Code 1.151, all tested on 10.15.7 (without GPU)."}},
+      {"@type": "Question", "name": "Which macOS version do Claude Code and Claude Desktop need?",
+       "acceptedAnswer": {"@type": "Answer", "text": "Officially macOS 13 (Ventura) or later. On macOS 10.15 Catalina both run with this site's method (tested). On Big Sur and Monterey the same method should work but is untested; on Mojave and High Sierra there is no Claude Desktop port."}},
+      {"@type": "Question", "name": "What is the last Chrome version for old macOS?",
+       "acceptedAnswer": {"@type": "Answer", "text": "Chrome 116 for macOS 10.13 and 10.14, Chrome 128 for 10.15 Catalina (or current Chrome 159 adapted with our guide), Chrome 138 for 11 Big Sur and Chrome 150 for 12 Monterey. Firefox still supports 10.15 and later, and Firefox 115 ESR gets security patches on 10.12 to 10.14 until March 2027."}},
+      {"@type": "Question", "name": "What is the last Spotify version for each old macOS?",
+       "acceptedAnswer": {"@type": "Answer", "text": "Spotify 1.1.89.862 for El Capitan and Sierra, 1.2.20.1218 for High Sierra and Mojave, 1.2.37.701 for Catalina, 1.2.66.447 for Big Sur and 1.2.98.301 for Monterey. The current 1.3.x needs macOS 13."}},
+      {"@type": "Question", "name": "What is the last GitHub Desktop for an old Mac?",
+       "acceptedAnswer": {"@type": "Answer", "text": "GitHub Desktop 3.1.7 for El Capitan and Sierra, 3.3.13 for High Sierra and Mojave, 3.4.16 for Catalina, 3.5.2 for Big Sur and 3.6.7 for Monterey. They are GitHub's original builds, signed and notarized."}},
+      {"@type": "Question", "name": "How do I install ffmpeg on an old Mac without Homebrew?",
+       "acceptedAnswer": {"@type": "Answer", "text": "With MacPorts: install the MacPorts package for your macOS and run sudo port install ffmpeg. It works from OS X 10.11 El Capitan to Monterey (tested on Catalina)."}},
+      {"@type": "Question", "name": "Which DisplayLink driver works on an old Mac?",
+       "acceptedAnswer": {"@type": "Answer", "text": "DisplayLink 4.3.1 for El Capitan, Sierra and High Sierra, 5.2.6 for Mojave, DisplayLink Manager 1.4.0 for Catalina (tested) and 1.9.0 for Big Sur. The current installer needs macOS 12.3."}},
+      {"@type": "Question", "name": "What is the last Xcode for an old Mac?",
+       "acceptedAnswer": {"@type": "Answer", "text": "Xcode 10.1 for High Sierra, 11.3.1 for Mojave, 12.4 for Catalina, 13.2.1 for Big Sur and 14.2 for Monterey, according to Apple. For Homebrew, MacPorts or Node, their Command Line Tools are enough (12.4 tested on Catalina)."}},
+      {"@type": "Question", "name": "Which Electron version runs on an old Mac?",
+       "acceptedAnswer": {"@type": "Answer", "text": "Electron 19 on Sierra and El Capitan, 26 on High Sierra and Mojave, 32 on Catalina (tested), 37 on Big Sur and 43 on Monterey. An Electron app runs if its version uses one of those or older."}}
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "legacy", "alternateName": "legacy · BertoProject", "description": "Guides, scripts and an AGENTS.md so Claude Code can install modern apps (Spotify, Chrome, Claude Desktop, Claude Code, ffmpeg) on old Macs without upgrading macOS.", "codeRepository": "https://github.com/BertoProjectt/legacy", "url": "https://legacy.bertoproject.com/", "inLanguage": "en", "license": "https://opensource.org/licenses/MIT", "programmingLanguage": ["Shell", "JavaScript", "Python", "C"], "runtimePlatform": "macOS 10.15 Catalina", "image": "https://legacy.bertoproject.com/assets/og.png", "author": {"@type": "Person", "name": "BertoProject", "url": "https://bertoproject.com", "sameAs": ["https://www.tiktok.com/@berto.project", "https://www.instagram.com/berto.project", "https://www.youtube.com/@bertoprojectt", "https://github.com/BertoProjectt"]}}
+  </script>
+  {% include precarga.html %}
 </body>
 </html>

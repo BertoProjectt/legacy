@@ -1,0 +1,2 @@
+{%- comment -%} Al ir a pulsar un enlace interno, el navegador ya descarga esa página (Chrome 121+; el resto lo ignora). Solo descarga: no ejecuta nada ni cuenta visitas. {%- endcomment -%}
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/panel/*"}},{"not":{"href_matches":"/cafe/*"}},{"not":{"href_matches":"/*.sh"}},{"not":{"href_matches":"/assets/*"}}]},"eagerness":"moderate"}]}</script>

@@ -57,10 +57,16 @@
 
   // La estrella brilla una vez al entrar en pantalla
   var star = document.querySelector('.star');
-  if (star && !reduce && 'IntersectionObserver' in window && star.getBoundingClientRect().top > innerHeight) {
-    star.classList.add('star--armed');
+  if (star && !reduce && 'IntersectionObserver' in window) {
+    // El propio observador dice si empieza por debajo de la pantalla: medirla aquí obligaba a recolocar toda la página
+    var visto = false;
     var io = new IntersectionObserver(function (es) {
-      if (es[0].isIntersecting) { star.classList.add('is-in'); io.disconnect(); }
+      var e = es[es.length - 1];
+      if (!visto) {
+        visto = true;
+        if (e.isIntersecting || e.boundingClientRect.top <= innerHeight) { io.disconnect(); return; }
+        star.classList.add('star--armed');
+      } else if (e.isIntersecting && e.intersectionRatio >= 0.6) { star.classList.add('is-in'); io.disconnect(); }
     }, { threshold: 0.6 });
     io.observe(star);
   }

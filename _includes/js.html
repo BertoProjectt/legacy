@@ -1,0 +1,5 @@
+{%- comment -%} JavaScript sin las líneas de comentario ni la sangría. Uso: include js.html codigo=(contenido capturado) {%- endcomment -%}
+{%- capture js_nl %}
+{% endcapture -%}
+{%- assign js_lineas = include.codigo | split: js_nl -%}
+{%- for l in js_lineas -%}{%- assign js_l = l | strip -%}{%- assign js_dos = js_l | slice: 0, 2 -%}{%- if js_l != "" and js_dos != "//" -%}{{ js_l }}{{ js_nl }}{%- endif -%}{%- endfor -%}
