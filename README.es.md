@@ -2,7 +2,7 @@
 
 # legacy · Apps modernas en sistemas antiguos (sin actualizar)
 
-**Claude Code con Opus 5.6, Claude Desktop, Spotify, VS Code y más en ordenadores que ya no reciben actualizaciones.** Primer sistema documentado: macOS 10.15 Catalina.
+**Spotify, Chrome, Claude Desktop, Claude Code con Opus 5.6 y más en ordenadores que ya no reciben actualizaciones.** Primer sistema documentado: macOS 10.15 Catalina.
 
 **[Read in English](README.md)**
 
@@ -12,13 +12,13 @@
 [![Spotify](https://img.shields.io/badge/Spotify-1.2.37.701-1DB954?logo=spotify&logoColor=white)](macos-catalina/spotify/)
 [![Docs](https://img.shields.io/badge/docs-ES%20%7C%20EN-informational)](README.md)
 
-Guías probadas, paso a paso y con todos los comandos y scripts, para seguir usando un **Mac antiguo sin soporte** en 2026: **Claude Code con Claude Opus 5.6**, la **app oficial de Claude Desktop** (navegador interno, pestaña Code, uso del ordenador), **Spotify**, **VS Code**, **ffmpeg**, subtítulos sin conexión y más en **macOS 10.15 Catalina**, **sin actualizar macOS** y sin OpenCore Legacy Patcher.
+Guías probadas, paso a paso y con todos los comandos y scripts, para seguir usando un **Mac antiguo sin soporte** en 2026: **Claude Code con Claude Opus 5.6**, la **app oficial de Claude Desktop** (navegador interno, pestaña Code, uso del ordenador), **Spotify**, **Chrome**, **ffmpeg**, subtítulos sin conexión y más en **macOS 10.15 Catalina**, **sin actualizar macOS** y sin OpenCore Legacy Patcher.
 
 Probado en un **MacBook Pro de finales de 2013 (MacBookPro11,1, Intel, sin T2 ni Secure Enclave)** con **macOS 10.15.7**, noviembre–diciembre de 2026.
 
 > **Hecho desde ese mismo Mac.** Todas las guías, los scripts, el port de Claude Desktop y la [web](https://legacy.bertoproject.com) se han hecho en este MacBook Pro de 2013 con Catalina, usando el Claude Code y el Claude Desktop que explican las guías.
 
-<p align="center"><img src="assets/readme/puente-es.svg" alt="La app de hoy pide macOS 12 o 13. /legacy_ comprueba su firma, pone las piezas que faltan y bloquea sus actualizaciones. Tu macOS se queda sin tocar." width="100%"></p>
+<p align="center"><img src="assets/readme/puente-es.svg" alt="Spotify, Chrome, Claude Desktop y Claude Code piden hoy macOS 13. /legacy_ mira qué pide cada una, la adapta o trae la última que sí abre y fija la versión. Tu macOS se queda sin tocar." width="100%"></p>
 
 <p align="center"><a href="https://legacy.bertoproject.com/cafe/?ref=readme-es-top"><img src="assets/readme/donar-es.svg" alt="Donar para que sigan siendo gratis" width="400" height="64"></a></p>
 <p align="center"><sub>Todas las guías son gratis y están probadas a mano en un Mac de 2013 de verdad, para que tú no tengas que hacerlo. Si alguna te ahorra una tarde, una pequeña donación hace posible la siguiente. Cualquier cantidad ayuda.</sub></p>

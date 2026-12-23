@@ -1,7 +1,7 @@
-{%- comment -%} «Cómo funciona»: el esquema del puente. Se toca una app y se ve su viaje: le faltan piezas, /legacy_ las pone y abre en el
-portátil. Sin JavaScript queda dibujado con Chrome. Estilo en assets/piezas.css, viaje en assets/piezas.js (.esq). La versión y el
-macOS que pide cada app salen de su guía: si cambian allí, cambiarlos aquí y en _tools/genreadme.py. Uso: include piezas/puente.html es=true {%- endcomment -%}
-{%- assign apps = "chrome|Chrome 159|13;vscode|VS Code 1.151|12;discord|Discord 0.0.421|13;claude-code|Claude Code 2.1|13" | split: ";" -%}
+{%- comment -%} «Cómo funciona»: el esquema del puente. Se toca una app y se ve su viaje: no abre, /legacy_ la prepara y abre en el
+portátil. Las apps son las 4 más visitadas, de _data/top.yml. Sin JavaScript queda dibujado con la primera. Estilo en
+assets/piezas.css, viaje en assets/piezas.js (.esq). Uso: include piezas/puente.html es=true {%- endcomment -%}
+{%- assign una = site.data.top[0] -%}
 <figure class="esq" aria-label="{% if include.es %}Esquema: la app de hoy, el puente de /legacy_ y tu macOS sin tocar{% else %}Diagram: today's app, the /legacy_ bridge and your untouched macOS{% endif %}">
   <ul class="esq__ley">
     <li><i></i>{% if include.es %}Lo que ya existe{% else %}What already exists{% endif %}</li>
@@ -13,28 +13,28 @@ macOS que pide cada app salen de su guía: si cambian allí, cambiarlos aquí y 
       <div class="esq__cajas">
         <div class="esq__caja esq__caja--app">
           <div class="esq__logos" role="group" aria-label="{% if include.es %}Elige una app{% else %}Pick an app{% endif %}">
-            {%- for a in apps %}{% assign p = a | split: "|" %}
-            <button type="button" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}" aria-label="{{ p[1] }}" data-pide="{{ p[2] }}"><img src="/assets/models/logos/{{ p[0] }}.svg" alt="" width="26" height="26" loading="lazy"></button>
+            {%- for a in site.data.top %}
+            <button type="button" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}" aria-label="{{ a.nombre }} {{ a.hoy }}" data-pide="{{ a.pide }}" data-abre="{{ a.abre }}" data-paso="{% if include.es %}{{ a.es }}{% else %}{{ a.en }}{% endif %}"><img src="/assets/models/logos/{{ a.logo }}.svg" alt="" width="26" height="26" loading="lazy"></button>
             {%- endfor %}
           </div>
-          <strong class="esq__app">Chrome 159</strong>
-          <span>{% if include.es %}pide{% else %}needs{% endif %} macOS <b class="esq__pide">13</b></span>
+          <strong class="esq__app">{{ una.nombre }} {{ una.hoy }}</strong>
+          <span>{% if include.es %}pide{% else %}needs{% endif %} macOS <b class="esq__pide">{{ una.pide }}</b></span>
         </div>
-        <p class="esq__fle"><span>{% if include.es %}le faltan piezas{% else %}parts missing{% endif %}</span><i aria-hidden="true"><img src="/assets/models/logos/chrome.svg" alt="" width="22" height="22" loading="lazy"></i></p>
+        <p class="esq__fle"><span>{% if include.es %}no abre{% else %}won't open{% endif %}</span><i aria-hidden="true"><img src="/assets/models/logos/{{ una.logo }}.svg" alt="" width="22" height="22" loading="lazy"></i></p>
         <div class="esq__caja esq__caja--nuestra">
           <strong class="esq__marca">/legacy<b></b></strong>
           <span>{% if include.es %}hace de puente{% else %}bridges the gap{% endif %}</span>
           <ul>
-            <li>{% if include.es %}comprueba la firma{% else %}checks the signature{% endif %}</li>
-            <li>{% if include.es %}pone lo que falta{% else %}adds the missing parts{% endif %}</li>
+            <li>{% if include.es %}mira qué pide{% else %}checks what it needs{% endif %}</li>
+            <li class="esq__paso">{% if include.es %}{{ una.es }}{% else %}{{ una.en }}{% endif %}</li>
             <li>{% if include.es %}fija la versión{% else %}locks the version{% endif %}</li>
           </ul>
         </div>
-        <p class="esq__fle"><span>{% if include.es %}ya abre{% else %}now it opens{% endif %}</span><i aria-hidden="true"><img src="/assets/models/logos/chrome.svg" alt="" width="22" height="22" loading="lazy"></i></p>
+        <p class="esq__fle"><span>{% if include.es %}ya abre{% else %}now it opens{% endif %}</span><i aria-hidden="true"><img src="/assets/models/logos/{{ una.logo }}.svg" alt="" width="22" height="22" loading="lazy"></i></p>
         <div class="esq__caja esq__caja--mac">
-          <div class="esq__lap" aria-hidden="true"><img src="/assets/models/logos/chrome.svg" alt="" width="34" height="34" loading="lazy"></div>
+          <div class="esq__lap" aria-hidden="true"><img src="/assets/models/logos/{{ una.logo }}.svg" alt="" width="34" height="34" loading="lazy"></div>
           <strong>macOS Catalina</strong>
-          <span>{% if include.es %}sin tocar{% else %}untouched{% endif %}</span>
+          <span>{% if include.es %}abre la{% else %}opens{% endif %} <b class="esq__abre">{{ una.abre }}</b></span>
         </div>
       </div>
     </div>

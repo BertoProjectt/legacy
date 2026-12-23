@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Dibuja en SVG las piezas visuales de los README de GitHub (assets/readme/*-es.svg y *-en.svg): el esquema del puente, las
 tres formas de abrir una app, los cinco pasos, cuántas apps hay para cada macOS (_data/apps.yml) y las próximas fechas
-(_data/linea.yml). Son las mismas piezas de la web (_includes/piezas). Ejecutar tras cambiar esos datos:
+(_data/linea.yml). Las apps de ejemplo salen de _data/top.yml. Son las mismas piezas de la web (_includes/piezas). Ejecutar tras cambiar esos datos:
 
     python3 _tools/genreadme.py
 """
@@ -81,44 +81,50 @@ def svg(name, lang, h, title, body):
 
 
 def puente(lang):
+    """Las tres cajas miden lo mismo. Pasan una a una las 4 apps de _data/top.yml, 5 s cada una; sin animación se ve la primera."""
     t = (lambda es, en: es if lang == "es" else en)
+    top = yaml.safe_load((ROOT / "_data/top.yml").read_text(encoding="utf-8"))
+    A, B, C, Y, BW, BH = 60, 371, 682, 124, 204, 214
     b = box(34, 28, 20, 20, 6, stroke="#b9b9bf") + txt(63, 44, t("Lo que ya existe", "What already exists"), 15, MUTED)
     b += box(230, 28, 20, 20, 6, DARK, DARK) + f'<rect x="234" y="41" width="12" height="3" fill="{GREEN}"/>' + txt(259, 44, t("Lo que añade /legacy_", "What /legacy_ adds"), 15, MUTED)
-    b += f'<rect x="34" y="66" width="872" height="330" rx="28" fill="none" stroke="#a1a1a6" stroke-width="2" stroke-dasharray="7 6"/>'
+    b += '<rect x="34" y="66" width="878" height="300" rx="28" fill="none" stroke="#a1a1a6" stroke-width="2" stroke-dasharray="7 6"/>'
     b += txt(60, 104, t("Tu Mac antiguo", "Your old Mac"), 20, w=700)
-    b += box(60, 172, 206, 140)
-    b += box(74, 186, 42, 42, 12, "#f5f5f7", "#a1a1a6") + "".join(logo(n, 82 + i * 45, 194, 26, n) for i, n in enumerate(["chrome", "vscode", "discord", "claude-code"]))
-    b += txt(82, 258, t("La app de hoy", "Today's app"), 19, w=700) + txt(82, 282, t("pide macOS 12 o 13", "needs macOS 12 or 13"), 15, MUTED)
-    b += arrow(274, 382, 242, t("le faltan piezas", "parts missing"), "#8e8e93")
-    b += box(390, 122, 264, 240, fill="url(#g)", stroke=DARK)
+    b += box(A, Y, BW, BH) + box(B, Y, BW, BH, fill="url(#g)", stroke=DARK) + box(C, Y, BW, BH)
+    b += arrow(A + BW + 8, B - 8, 231, t("no abre", "won't open"), "#8e8e93") + arrow(B + BW + 8, C - 8, 231, t("ya abre", "now it opens"), GREEN, OK, 600)
     # la marca, dibujada: la barra y el guion bajo verde no dependen de la letra
-    b += txt(416, 178, "/legacy", 32, "#f5f5f7", 700, extra=' textLength="116" lengthAdjust="spacingAndGlyphs"') + f'<rect x="536" y="174" width="17" height="5" rx="1.5" fill="{GREEN}"/>'
-    b += txt(416, 206, t("hace de puente", "bridges the gap"), 15, "#c7c7cc")
-    for i, s in enumerate([t("comprueba la firma", "checks the signature"), t("pone lo que falta", "adds the missing parts"), t("fija la versión", "locks the version")]):
-        b += f'<path class="t{i}" d="M417 {249 + i * 34}l4 4.5l8 -10" fill="none" stroke="#7be0ab" stroke-width="2.2"/>' + txt(442, 254 + i * 34, s, 16, "#f5f5f7")
-    b += arrow(662, 766, 242, t("ya abre", "now it opens"), GREEN, OK, 600)
-    b += box(774, 152, 112, 180) + '<rect x="791" y="172" width="78" height="52" rx="6" fill="#131314" stroke="#3a3a3c" stroke-width="2"/><path d="M780 226H880C880 231 877 233 873 233H787C783 233 780 231 780 226Z" fill="#b9b9bf"/>'
-    b += '<g class="ab">' + logo("chrome", 817, 185, 26, "abre") + "</g>"
-    b += txt(830, 270, "Catalina", 19, w=700, anchor="middle") + txt(830, 294, t("sin tocar", "untouched"), 15, MUTED, anchor="middle")
-    # el viaje: el logo recorre las flechas y las tareas se marcan. Sin animación se ve el dibujo terminado
-    for c, x in (("v1", 280), ("v2", 668)):
-        b += f'<g class="{c}" opacity="0"><rect x="{x}" y="224" width="36" height="36" rx="11" fill="#fff" stroke="{LINE}" stroke-width="1.5"/>' + logo("chrome", x + 6, 230, 24, c) + "</g>"
-    b += """<style>@media (prefers-reduced-motion:no-preference){.v1,.v2,.t0,.t1,.t2,.ab{animation:v1 9s cubic-bezier(.45,0,.3,1) infinite}.v2{animation-name:v2}
+    b += txt(B + 24, 176, "/legacy", 32, "#f5f5f7", 700, extra=' textLength="116" lengthAdjust="spacingAndGlyphs"') + f'<rect x="{B + 144}" y="172" width="17" height="5" rx="1.5" fill="{GREEN}"/>'
+    b += txt(B + 24, 203, t("hace de puente", "bridges the gap"), 15, "#c7c7cc")
+    for i, s in enumerate([t("mira qué pide", "checks what it needs"), "", t("fija la versión", "locks the version")]):
+        y = 242 + i * 32
+        b += f'<path class="t{i}" d="M{B + 24} {y - 5}l4 4.5l8 -10" fill="none" stroke="#7be0ab" stroke-width="2.2"/>' + (txt(B + 44, y, s, 15, "#f5f5f7") if s else "")
+    b += f'<rect x="{C + 58}" y="162" width="88" height="58" rx="7" fill="#131314" stroke="#3a3a3c" stroke-width="2"/><path d="M{C + 45} 223H{C + 159}C{C + 159} 228 {C + 156} 230 {C + 152} 230H{C + 52}C{C + 48} 230 {C + 45} 228 {C + 45} 223Z" fill="#b9b9bf"/>'
+    b += txt(C + 102, 272, "macOS Catalina", 19, w=700, anchor="middle")
+    for i, a in enumerate(top):
+        b += f'<g class="ap" style="animation-delay:{i * 5}s"{"" if i == 0 else " opacity=\"0\""}>' + box(A + 16 + i * 44, 172, 42, 42, 12, "#f5f5f7", "#a1a1a6")
+        b += txt(A + 102, 254, f"{a['nombre']} {a['hoy']}", 19, w=700, anchor="middle") + txt(A + 102, 278, t("pide", "needs") + f" macOS {a['pide']}", 15, MUTED, anchor="middle")
+        b += txt(B + 44, 274, a[lang], 15, "#f5f5f7") + '<g class="ab">' + logo(a["logo"], C + 88, 177, 28, f"l{i}") + "</g>"
+        b += txt(C + 102, 296, t("abre la", "opens") + f" {a['abre']}", 15, MUTED, anchor="middle")
+        for c, x in (("v1", A + BW + 8), ("v2", B + BW + 8)):
+            b += f'<g class="{c}" opacity="0"><rect x="{x}" y="213" width="36" height="36" rx="11" fill="#fff" stroke="{LINE}" stroke-width="1.5"/>' + logo(a["logo"], x + 6, 219, 24, f"{c}{i}") + "</g>"
+        b += "</g>"
+    b += "".join(logo(a["logo"], A + 24 + i * 44, 180, 26, f"s{i}") for i, a in enumerate(top))
+    b += """<style>@media (prefers-reduced-motion:no-preference){.ap{animation:ap 20s linear infinite}.v1,.v2,.t0,.t1,.t2,.ab{animation:v 5s cubic-bezier(.45,0,.3,1) infinite}.v2{animation-name:w}
 .t0{animation-name:t0}.t1{animation-name:t1}.t2{animation-name:t2}.ab{animation-name:ab}}
-@keyframes v1{0%,4%{opacity:0;transform:none}7%,12%{opacity:1}15%,100%{opacity:0;transform:translateX(72px)}}
-@keyframes v2{0%,27%{opacity:0;transform:none}30%,35%{opacity:1}38%,100%{opacity:0;transform:translateX(68px)}}
-@keyframes t0{0%,15%{opacity:0}17%,97%{opacity:1}100%{opacity:0}}@keyframes t1{0%,19%{opacity:0}21%,97%{opacity:1}100%{opacity:0}}
-@keyframes t2{0%,23%{opacity:0}25%,97%{opacity:1}100%{opacity:0}}@keyframes ab{0%,37%{opacity:0}41%,97%{opacity:1}100%{opacity:0}}</style>"""
-    b += f'<path d="M906 214H962" stroke="{BAD}" stroke-width="2" stroke-dasharray="6 5"/>' + icon("prohibit", 978, 191, 46, BAD)
-    b += txt(1001, 262, t("Actualizar macOS", "Upgrading macOS"), 15, w=700, anchor="middle") + txt(1001, 283, t("no hace falta", "not needed"), 15, BAD, anchor="middle")
-    svg("puente", lang, 424, t("La app de hoy, el puente de /legacy_ y tu macOS sin tocar", "Today's app, the /legacy_ bridge and your untouched macOS"), b)
+@keyframes ap{0%,24.9%{opacity:1}25%,99.9%{opacity:0}100%{opacity:1}}
+@keyframes v{0%,4%{opacity:0;transform:none}8%,15%{opacity:1}19%,100%{opacity:0;transform:translateX(56px)}}
+@keyframes w{0%,38%{opacity:0;transform:none}42%,49%{opacity:1}53%,100%{opacity:0;transform:translateX(56px)}}
+@keyframes t0{0%,19%{opacity:0}22%,97%{opacity:1}100%{opacity:0}}@keyframes t1{0%,26%{opacity:0}29%,97%{opacity:1}100%{opacity:0}}
+@keyframes t2{0%,33%{opacity:0}36%,97%{opacity:1}100%{opacity:0}}@keyframes ab{0%,52%{opacity:0}57%,97%{opacity:1}100%{opacity:0}}</style>"""
+    b += f'<path d="M912 214H966" stroke="{BAD}" stroke-width="2" stroke-dasharray="6 5"/>' + icon("prohibit", 981, 191, 46, BAD)
+    b += txt(1004, 262, t("Actualizar macOS", "Upgrading macOS"), 15, w=700, anchor="middle") + txt(1004, 283, t("no hace falta", "not needed"), 15, BAD, anchor="middle")
+    svg("puente", lang, 396, t("La app de hoy, el puente de /legacy_ y tu macOS sin tocar", "Today's app, the /legacy_ bridge and your untouched macOS"), b)
 
 
 def formas(lang):
     es = lang == "es"
     q, e, n = ("Qué es", "Ejemplo", "Nunca") if es else ("What", "Example", "Never")
     C = [("clock-counter-clockwise", "La última que abre" if es else "The last one that opens", [(q, "la versión más nueva que aún va en tu macOS" if es else "the newest version that still runs on your macOS"), (e, ["spotify:Spotify"])]),
-         ("puzzle-piece", "La de hoy, con puente" if es else "Today's, with a bridge", [(q, "la versión actual más las piezas que le faltan" if es else "the current version plus the parts it misses"), (e, ["chrome:Chrome", "vscode:VS Code", "claude-code:Claude Code"])]),
+         ("puzzle-piece", "La de hoy, con puente" if es else "Today's, with a bridge", [(q, "la versión actual más las piezas que le faltan" if es else "the current version plus the parts it misses"), (e, ["chrome:Chrome", "claude-code:Claude Code"])]),
          ("engine", "La de hoy, con otro motor" if es else "Today's, on another engine", [(q, "la misma app sobre un Electron que sí arranca" if es else "the same app on an Electron that does start"), (e, ["claude:Claude Desktop"])]),
          ("shield-check", "Lo que nunca hacemos" if es else "What we never do", [(n, "actualizar tu macOS" if es else "upgrade your macOS"), (n, "apagar una protección del Mac" if es else "turn off a Mac protection")])]
     b = ""
@@ -132,7 +138,7 @@ def formas(lang):
                 cx = x + 194
                 for p in v:
                     lg, name = p.split(":")
-                    w = {"Chrome": 91, "VS Code": 97, "Claude Code": 122, "Spotify": 88}.get(name, 142)
+                    w = {"Chrome": 91, "Claude Code": 122, "Spotify": 88}.get(name, 142)
                     b += box(cx, yy - 19, w, 28, 14, "#f5f5f7") + logo(lg, cx + 8, yy - 14, 18, f"c{lg}") + txt(cx + 31, yy - .5, name, 13, w=500)
                     cx += w + 6
                 continue

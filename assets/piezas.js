@@ -30,7 +30,7 @@
     botones.forEach((b) => b.addEventListener('click', () => {
       botones.forEach((o) => o.setAttribute('aria-pressed', o === b));
       el.querySelector('.esq__app').textContent = b.getAttribute('aria-label');
-      el.querySelector('.esq__pide').textContent = b.getAttribute('data-pide');
+      ['pide', 'abre', 'paso'].forEach((d) => { el.querySelector('.esq__' + d).textContent = b.getAttribute('data-' + d); });
       fotos.forEach((f) => { f.src = b.querySelector('img').src; });
       viaja();
     }));
