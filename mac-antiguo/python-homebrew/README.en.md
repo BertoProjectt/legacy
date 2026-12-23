@@ -1,6 +1,6 @@
 # Python and Homebrew on an old Mac: what works on each macOS
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: ✅ tested on Catalina.** On **macOS 10.15 Catalina** we installed **Python 3.12** with `uv` and packages with **MacPorts** (ffmpeg, Node 20, Python 3.14), without upgrading the system. **Homebrew no longer supports Catalina** or older systems, and on Intel Macs with Big Sur or later it only works "sort of" (tier 3 support). Here is what to use on each version.
 

@@ -1,6 +1,6 @@
 # Coding on Windows 7, 8.1 and 10: last VS Code, Node.js, Python and Git
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: 📚 reference, not tested by us.** On **Windows 7**: VS Code 1.70.3, Node.js 13.14.0, Python 3.8.10 and Git 2.46.2. On **Windows 8.1**: VS Code 1.79.2, Node.js 16.20.2, Python 3.12 and Git 2.55.0(5). On **Windows 10** almost everything is still current.
 

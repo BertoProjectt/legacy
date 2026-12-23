@@ -1,6 +1,6 @@
 # Electron on an old Mac: the last version for each macOS
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: 📚 reference (✅ Electron 32 tested on Catalina).** Which **Electron** version is the last that runs on each macOS, from **El Capitan** to **Monterey**, according to Electron's official notes. Use it to know which version of an Electron app (VS Code, GitHub Desktop, Claude Desktop, Slack, Discord…) runs on your Mac, or which Electron to use for your own app.
 

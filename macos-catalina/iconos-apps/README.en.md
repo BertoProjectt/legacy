@@ -1,6 +1,6 @@
 # Big Sur-style app icons on macOS Catalina
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: ✅ works, but was reverted** (the originals were preferred). Gives third-party apps a Big Sur "squircle" icon without modifying the app.
 

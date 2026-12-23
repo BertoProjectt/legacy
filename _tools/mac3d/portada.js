@@ -6,10 +6,7 @@ import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
 
-// The same file mounts the laptop of «Elige tu macOS» (_includes/piezas/mac.html): mac-liso.glb, the hero's laptop with
-// plain sides and no name under the screen. assets/piezas.js draws its screen on a canvas and says how bright it is.
-const hero = document.getElementById('macbook');
-const picker = document.querySelector('.luz__mac');
+const mount = document.getElementById('macbook');
 const params = new URLSearchParams(location.search);
 const fixedRy = params.has('ry') ? parseFloat(params.get('ry')) : null; // for screenshots
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches || fixedRy !== null;
@@ -38,7 +35,6 @@ const SCREENS = [
   ['minecraft', '#54a732'], ['docker', '#2396ed']
 ];
 const AUTO_SPEED = 0.35; // rad/s when idle
-const PIECE = { ry: -0.3, sway: 0.22, shrink: 0.95 }; // the picker's laptop faces the reader: it sways instead of spinning
 
 function hasWebGL() {
   const c = document.createElement('canvas');
@@ -100,14 +96,13 @@ function mirrorLid(mat, U, spread, amount) {
 // Lets the browser answer taps and scrolls between the heavy steps
 const breathe = () => new Promise((ok) => setTimeout(ok));
 
-// piece: null for the hero; for the picker { canvas, light (0..1), dirty }, kept up to date by assets/piezas.js
-async function start(mount, piece) {
+async function start() {
   if (!mount || !hasWebGL()) { mount && mount.classList.add('nogl'); return; }
 
   // Layout guard: the box keeps its own size even if an old cached stylesheet is in use,
   // so the canvas can never push its container taller (and loop).
   if (getComputedStyle(mount).position === 'static') mount.style.position = 'relative';
-  if (!piece) mount.style.aspectRatio = '1 / 0.86';
+  mount.style.aspectRatio = '1 / 0.86';
   mount.style.overflow = 'hidden';
 
 
@@ -153,13 +148,13 @@ async function start(mount, piece) {
     logos[i] = c;
   };
   const [gltf, ao, glow] = await Promise.all([
-    loader.loadAsync('/assets/models/' + (piece ? 'mac-liso.glb' : 'mac.glb')),
+    loader.loadAsync('/assets/models/mac.glb'),
     loadTex('deck.jpg'), loadTex('glow.jpg'),
-    piece ? null : loadLogo(0)
+    loadLogo(0)
   ]);
   // One texture for the screen, redrawn on every change: logo centred, all the same size, no text
   const glows = SCREENS.map((v) => new THREE.Color(v[1]));
-  const sctx = (piece ? piece.canvas : Object.assign(document.createElement('canvas'), { width: 1024, height: 640 })).getContext('2d');
+  const sctx = Object.assign(document.createElement('canvas'), { width: 1024, height: 640 }).getContext('2d');
   const screenTex = new THREE.CanvasTexture(sctx.canvas);
   screenTex.colorSpace = THREE.SRGBColorSpace; screenTex.flipY = false; screenTex.anisotropy = maxAniso;
   const tint = (hex, k) => 'rgb(' + [1, 3, 5].map((p) => Math.round(parseInt(hex.slice(p, p + 2), 16) * k + 15 * (1 - k))).join() + ')';
@@ -215,13 +210,7 @@ async function start(mount, piece) {
   const litMats = [mats.aluminium, mats.trackpad, mats.key];
   const GLOW = [0.09, 0.09, 0.006];
   let shownScreen = 0;
-  const WHITE = new THREE.Color(0xe8f0ff);
   const showScreen = (i) => {
-    if (piece) {
-      piece.dirty = false; screenTex.needsUpdate = true;
-      litMats.forEach((m, k) => m.emissive.copy(WHITE).multiplyScalar(GLOW[k] * piece.light));
-      return;
-    }
     shownScreen = i;
     const g = sctx.createRadialGradient(512, 230, 40, 512, 320, 720);
     g.addColorStop(0, tint(SCREENS[i][1], 0.14)); g.addColorStop(1, tint(SCREENS[i][1], 0.03));
@@ -292,14 +281,14 @@ async function start(mount, piece) {
     const tanH = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
     const zW = (STAGE.R * 1.04) / (tanH * camera.aspect);
     const zH = (Math.max(STAGE.h, STAGE.d * 0.75) * 0.5 + 1.6) / tanH;
-    dist = (Math.max(zW, zH) + STAGE.R * 0.35) * (piece ? PIECE.shrink : SHRINK);
+    dist = (Math.max(zW, zH) + STAGE.R * 0.35) * SHRINK;
     placeCamera(0);
     camera.updateProjectionMatrix();
     if (shown) draw(); // resizing clears the canvas: repaint at once, no blank flash
   }
 
   // Drag to rotate (horizontal spins 360°, vertical tilts a little). Vertical page scroll still works on touch.
-  let ry = fixedRy !== null ? fixedRy : piece ? PIECE.ry : -0.5, rx = 0, vy = 0, vx = 0, dragging = false, lastX = 0, lastY = 0, idleAt = performance.now();
+  let ry = fixedRy !== null ? fixedRy : -0.5, rx = 0, vy = 0, vx = 0, dragging = false, lastX = 0, lastY = 0, idleAt = performance.now();
   let swapAt = 0;
   const queueLogos = () => { for (let k = 1; k <= 6; k++) loadLogo((shownScreen + k) % SCREENS.length); };
   let t0 = 0; // set when the live canvas replaces the poster
@@ -329,7 +318,7 @@ async function start(mount, piece) {
     const raw = now - last;
     const dt = Math.min(0.05, raw / 1000); last = now;
     if ((!visible || document.hidden) && !forced) return;
-    if (lite && !dragging && Math.abs(vy) < 0.0005 && !(piece && piece.dirty)) return;
+    if (lite && !dragging && Math.abs(vy) < 0.0005) return;
     if (++frames > 20 && frames < 400) {
       slow = raw > 40 ? slow + 1 : Math.max(0, slow - 1);
       if (slow > 25) {
@@ -343,15 +332,10 @@ async function start(mount, piece) {
       vy *= 0.94; vx *= 0.9;
       ry += vy;
       rx += (0 - rx) * 0.04;
-      if (piece) {
-        // back to the front by the shortest way, then a slow sway that starts from the resting pose
-        const turn = Math.round((ry - PIECE.ry) / (2 * Math.PI)) * 2 * Math.PI, rest = now - idleAt - 1200;
-        if (!reduce && rest > 0) ry += (turn + PIECE.ry + PIECE.sway * Math.sin(rest / 2400) - ry) * Math.min(1, rest / 1500) * 0.06;
-      } else if (!reduce && now - idleAt > 1200) ry += AUTO_SPEED * dt * Math.min(1, (now - idleAt - 1200) / 1500);
+      if (!reduce && now - idleAt > 1200) ry += AUTO_SPEED * dt * Math.min(1, (now - idleAt - 1200) / 1500);
     }
     // screen logos: hard cut every SWAP_MS
-    if (piece) { if (piece.dirty) showScreen(); }
-    else if (!reduce && now >= swapAt) {
+    if (!reduce && now >= swapAt) {
       let i = shownScreen;
       do i = (i + 1) % SCREENS.length; while (logos[i] === null);
       if (logos[i]) { showScreen(i); queueLogos(); swapAt = Math.max(swapAt + SWAP_MS, now); }
@@ -381,24 +365,8 @@ async function start(mount, piece) {
   t0 = last = idleAt = performance.now();
   swapAt = t0 + SWAP_MS;
   requestAnimationFrame(frame);
-  if (!reduce && !piece) queueLogos(); // the other logos load once the laptop is on
-  if (params.has('debug') && piece) {
-    // Where the screen's corners fall (0..1 of the box): piezas.js lays the flat screen there while the 3D is off
-    window.__luzCorners = [[-1, 1], [1, 1], [1, -1], [-1, -1]].map(([u, v]) => {
-      const y = LID.sv - LID.bottom - LID.h / 2 + v * LID.sh / 2;
-      const p = lidAt[0].clone().addScaledVector(lidAt[2], y / (LID.h / 2)).add(new THREE.Vector3(u * LID.sw / 2, 0, 0)).addScaledVector(lidAt[3], 0.02);
-      p.applyMatrix4(model.matrixWorld).project(camera);
-      return [(p.x + 1) / 2, (1 - p.y) / 2];
-    });
-  } else if (params.has('debug')) { window.__macFrame = (t) => { last = t - 16; forced = true; frame(t); forced = false; }; window.__macSet = (v) => { ry = v; vy = 0; }; }
+  if (!reduce) queueLogos(); // the other logos load once the laptop is on
+  if (params.has('debug')) { window.__macFrame = (t) => { last = t - 16; forced = true; frame(t); forced = false; }; window.__macSet = (v) => { ry = v; vy = 0; }; }
 }
 
-start(hero, null).catch(() => hero && hero.classList.add('nogl'));
-if (picker && picker.piece) {
-  const go = () => start(picker, picker.piece).catch(() => {}); // its own still image stays
-  if (!('IntersectionObserver' in window)) go();
-  else {
-    const io = new IntersectionObserver((e) => { if (e.some((x) => x.isIntersecting)) { io.disconnect(); go(); } }, { rootMargin: '400px' });
-    io.observe(picker);
-  }
-}
+start().catch(() => mount && mount.classList.add('nogl'));

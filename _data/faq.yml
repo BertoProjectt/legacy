@@ -586,7 +586,7 @@ mac-antiguo/que-funciona/README.md:
 - q: ¿Por qué una app dice que necesita macOS 13 si en mi Mac funcionaba?
   a: 'Porque casi todas las apps modernas van sobre Chromium o Electron, y cada versión nueva deja de dar soporte a los macOS más antiguos. La versión anterior sigue funcionando: esta página te dice cuál es la última para tu sistema.'
 - q: ¿Tengo que actualizar macOS para usar estas apps?
-  a: No. Todo lo de esta página es para seguir con el macOS que tienes. Si una app no tiene arreglo razonable en tu sistema, lo marcamos con ❌.
+  a: No. Todo lo de esta página es para seguir con el macOS que tienes. Si una app no tiene arreglo razonable en tu sistema, lo marcamos como «No funciona».
 mac-antiguo/que-funciona/README.en.md:
 - q: What apps work on macOS Catalina?
   a: 'Many more than the official sites say: on Catalina we tested Claude Code, Claude Desktop (19.56, ported to Electron 32), the ChatGPT app 26.12, Codex CLI, Chrome 159 adapted (or the official 128), current Firefox, VS Code 1.151 adapted (or 1.97.2), Discord 0.0.421, Spotify 1.2.37.701, GitHub Desktop 3.4.16, Node 22, ffmpeg, Python 3.12 and DisplayLink Manager 1.4.0.'
@@ -601,7 +601,7 @@ mac-antiguo/que-funciona/README.en.md:
 - q: Why does an app say it needs macOS 13 when it used to work on my Mac?
   a: 'Because almost every modern app runs on Chromium or Electron, and each new version drops the oldest macOS releases. The previous version still works: this page tells you the last one for your system.'
 - q: Do I have to upgrade macOS to use these apps?
-  a: No. Everything on this page is about staying on the macOS you have. When an app has no reasonable fix on your system, we mark it ❌.
+  a: No. Everything on this page is about staying on the macOS you have. When an app has no reasonable fix on your system, we mark it as not working.
 mac-antiguo/libreoffice/README.md:
 - q: ¿Cuál es la última versión de LibreOffice para Catalina?
   a: La 25.8.7 (25.8.7.3). Desde la 26.2, LibreOffice pide macOS 11 Big Sur. La probamos en un MacBook Pro de 2013 con macOS 10.15.7.

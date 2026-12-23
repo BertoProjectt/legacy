@@ -1,6 +1,6 @@
 # Steam on an old Mac: which macOS still works and what to do if yours doesn't
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: 📚 reference, not tested on a Mac.** Which macOS still runs **Steam** (High Sierra, Mojave, Catalina, Big Sur and Monterey), when it stopped working on each one, and what you can do with the games you already downloaded. Today Steam needs **macOS 12 Monterey**.
 

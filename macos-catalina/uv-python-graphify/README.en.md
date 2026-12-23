@@ -1,6 +1,6 @@
 # uv + Python 3.12 + graphify on macOS 10.15 Catalina
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: ✅ works without patches.** `uv` installs a modern Python on Catalina, and with it **graphify** (a code graph so Claude Code uses fewer tokens), set up globally and automatically.
 

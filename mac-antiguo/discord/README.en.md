@@ -1,6 +1,6 @@
 # Discord on an old Mac: the last version for each macOS
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: 📚 reference (✅ Discord 0.0.336 tested on Catalina).** Why the Discord you download today won't open on **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur or 12 Monterey**, which is the last version for each one, and Discord's own download link for it, signed and notarized.
 

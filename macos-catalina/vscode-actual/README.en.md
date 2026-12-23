@@ -1,6 +1,6 @@
 # Current VS Code (1.151) on macOS 10.15 Catalina
 
-🇪🇸 [Versión en español](README.md) · Prefer an old, unpatched version? See [VS Code 1.94/1.97](../vscode/README.en.md)
+[Versión en español](README.md) · Prefer an old, unpatched version? See [VS Code 1.94/1.97](../vscode/README.en.md)
 
 > **Status: ✅ works.** Current VS Code needs **macOS 12 Monterey**, because its Electron 43 is built for macOS 12. These scripts download the official VS Code from Microsoft and adapt it to Catalina **on your Mac**: they lower its minimum version, add the system functions it is missing (bridge dylibs) and sign it locally. You get **"Visual Studio Code"** in Applications, replacing the old 1.97, with the **Claude Code 2.x extension** and its native binary working.
 >

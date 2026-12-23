@@ -1,6 +1,6 @@
 # Node.js en un Mac antiguo: la última versión para cada macOS
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: 📚 referencia (✅ probado en Catalina).** Qué **Node.js** funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, según los requisitos oficiales de Node, y qué funciona de verdad en Catalina. Node es lo que necesitan Claude Code, Codex CLI y casi todas las herramientas de `npm`.
 

@@ -1,6 +1,6 @@
 # Photoshop en un Mac antiguo: la última versión para cada macOS
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: 📚 referencia, sin probar en un Mac.** Qué **Adobe Photoshop** admite **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, según los requisitos que publicó Adobe con cada versión. El actual (28) pide macOS 14.
 

@@ -1,6 +1,6 @@
 # Gather (Gather Town) en macOS 10.15 Catalina
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: ❌ no se pudo.** Las versiones de escritorio que abren en Catalina no sirven para las salas **Gather 2.0**. Alternativa que sí funciona: **app.gather.town en el navegador** (Chrome 128 / Firefox actualizados). Se dejó todo como estaba.
 

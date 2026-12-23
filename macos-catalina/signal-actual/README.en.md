@@ -1,6 +1,6 @@
 # Current Signal (8.38) on macOS 10.15 Catalina
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: ✅ works (tested up to linking with the phone).** Current Signal Desktop needs **macOS 13 Ventura**. These scripts download the official Signal and adapt it **on your Mac** with bridge dylibs, the same kit as [current Obsidian](../obsidian-actual/README.en.md), plus a one-line patch so the window doesn't hang on the logo. You get **"Signal"** in Applications.
 >

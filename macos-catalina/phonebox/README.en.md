@@ -1,6 +1,6 @@
 # PhoneBox on macOS 10.15 Catalina
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: ✅ works.** The official [PhoneBox](https://github.com/ersinkoc/phonebox) agent (.NET 10, requires macOS 12) starts on Catalina with a 60-line bridge dylib that provides the `kern.memorystatus_level` sysctl. An old Android phone becomes a desk panel for the Mac: CPU, RAM, network, music, Claude Code sessions and quotas, keyboard shortcuts and more, over Wi-Fi or USB.
 

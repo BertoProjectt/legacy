@@ -139,6 +139,7 @@
         {%- capture cuerpo -%}{{ antes_h2 }}{{ boton_paso }}<h2{{ ultimo_h2 }}{{ page.donar_antes }}{{ partes[1] }}{%- endcapture -%}
       {%- endif -%}
     {%- endif -%}
+    {%- capture salida -%}
     {%- if aviso -%}
       {%- if section == "macos-catalina" -%}{%- assign cat = true -%}{%- else -%}{%- assign cat = false -%}{%- endif -%}
       {%- capture tip %}{% include aviso-claude.html es=es cat=cat dir=dir %}{% endcapture -%}
@@ -148,6 +149,19 @@
     {%- else -%}
     {{ cuerpo }}
     {%- endif %}
+    {%- endcapture -%}
+    {%- comment -%} En la web no hay emojis: los del Markdown salen como iconos (.e en site.css).
+    Una celda que solo tiene la marca lleva también la palabra. revisar.py avisa si se cuela alguno. {%- endcomment -%}
+    {%- if es -%}{%- assign pal = "Funciona,No funciona,Según el fabricante,Sin probar,Aviso,No" | split: "," -%}{%- else -%}{%- assign pal = "Works,Doesn't work,Per the vendor,Untested,Warning,No" | split: "," -%}{%- endif -%}
+    {%- assign marcas = "✅,❌,📚,❔,⚠️,🚫" | split: "," -%}{%- assign tipos = "ok,no,doc,maybe,warn,ban" | split: "," -%}
+    {%- for m in marcas -%}
+      {%- capture mudo %}<span class="e e--{{ tipos[forloop.index0] }}" aria-hidden="true"></span>{% endcapture -%}
+      {%- capture solo %}<td>{{ mudo }} {{ pal[forloop.index0] }}</td>{% endcapture -%}
+      {%- capture icono %}<span class="e e--{{ tipos[forloop.index0] }}" role="img" aria-label="{{ pal[forloop.index0] }}"></span>{% endcapture -%}
+      {%- capture celda %}<td>{{ m }}</td>{% endcapture -%}
+      {%- assign salida = salida | replace: celda, solo | replace: m, icono -%}
+    {%- endfor %}
+    {{ salida }}
     {%- if linea %}
     <h2 id="{% if es %}fechas{% else %}dates{% endif %}">{% if es %}Lo que ya se fue y lo que viene{% else %}What's gone, and what's next{% endif %}</h2>
     <p>{% if es %}Cuándo deja cada app un sistema antiguo, con la fuente de cada fecha. Se revisa todas las semanas.{% else %}When each app drops an old system, with the source of every date. Reviewed every week.{% endif %}</p>

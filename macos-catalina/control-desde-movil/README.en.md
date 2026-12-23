@@ -1,6 +1,6 @@
 # Control a Catalina Mac from your phone (Claude Remote Control)
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: ⚠️ partial.** From the Claude phone app (**Code** section) or claude.ai/code you can use this Mac: open new sessions on it and follow open ones. It does **not** appear in the regular chat's **"Devices"** list, because a 2013 Mac has no Secure Enclave.
 

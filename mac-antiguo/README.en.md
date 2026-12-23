@@ -1,6 +1,6 @@
 # Modern apps on an old Mac: what works on each macOS version
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: 📚 reference.** Which version of each app runs on **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, without upgrading the OS. Items marked ✅ are tested on a real Mac; the rest comes from each vendor's official notes (linked), and anything untested is labelled as such.
 

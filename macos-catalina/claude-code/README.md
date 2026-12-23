@@ -1,6 +1,6 @@
 # Claude Code con Opus 5.6, Opus 5.5 y Sonnet 5.6 en macOS 10.15 Catalina
 
-🇬🇧 [English version](README.en.md) · ¿Otra versión de macOS? Ver [Claude Code en Big Sur, Monterey, Mojave…](../../mac-antiguo/claude-code/)
+[English version](README.en.md) · ¿Otra versión de macOS? Ver [Claude Code en Big Sur, Monterey, Mojave…](../../mac-antiguo/claude-code/)
 
 > **Estado: ✅ funciona.** Claude Code en la terminal y en VS Code en un Mac con macOS 10.15 Catalina, **sin actualizar el sistema**. Probado con **Opus 5.6**, Sonnet 5.6, Haiku 5.5 y Opus 5.5 en Claude Code **2.1.355**.
 

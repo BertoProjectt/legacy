@@ -4,7 +4,7 @@
 
 **Claude Code con Opus 5.6, Claude Desktop, Spotify, VS Code y más en ordenadores que ya no reciben actualizaciones.** Primer sistema documentado: macOS 10.15 Catalina.
 
-🇬🇧 **[Read in English](README.md)**
+**[Read in English](README.md)**
 
 [![macOS 10.15 Catalina](https://img.shields.io/badge/macOS-10.15%20Catalina-blue?logo=apple)](macos-catalina/)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Opus%205.5-orange)](macos-catalina/claude-code/)
@@ -17,6 +17,8 @@ Guías probadas, paso a paso y con todos los comandos y scripts, para seguir usa
 Probado en un **MacBook Pro de finales de 2013 (MacBookPro11,1, Intel, sin T2 ni Secure Enclave)** con **macOS 10.15.7**, noviembre–diciembre de 2026.
 
 > **Hecho desde ese mismo Mac.** Todas las guías, los scripts, el port de Claude Desktop y la [web](https://legacy.bertoproject.com) se han hecho en este MacBook Pro de 2013 con Catalina, usando el Claude Code y el Claude Desktop que explican las guías.
+
+<p align="center"><img src="assets/readme/puente-es.svg" alt="La app de hoy pide macOS 12 o 13. /legacy_ comprueba su firma, pone las piezas que faltan y bloquea sus actualizaciones. Tu macOS se queda sin tocar." width="100%"></p>
 
 <p align="center"><a href="https://legacy.bertoproject.com/cafe/?ref=readme-es-top"><img src="assets/readme/donar-es.svg" alt="Donar para que sigan siendo gratis" width="400" height="64"></a></p>
 <p align="center"><sub>Todas las guías son gratis y están probadas a mano en un Mac de 2013 de verdad, para que tú no tengas que hacerlo. Si alguna te ahorra una tarde, una pequeña donación hace posible la siguiente. Cualquier cantidad ayuda.</sub></p>
@@ -99,6 +101,14 @@ busca la última versión que funcione, comprueba su firma, bloquea las actualiz
 | Todo lo de Catalina | Lista completa, versiones que funcionan y técnicas | [macos-catalina](macos-catalina/) |
 | Algo falla (paneles negros, cierres…) | Bugs conocidos con foto, causa y arreglo | [bugs](bugs/) |
 
+**¿Cuántas apps hay para tu macOS?** Pulsa la imagen para ver la versión de cada una.
+
+<p align="center"><a href="https://legacy.bertoproject.com/mac-antiguo/que-funciona/"><img src="assets/readme/macos-es.svg" alt="Cuántas apps tienen versión para cada macOS, de El Capitan a Monterey." width="100%"></a></p>
+
+**Lo que viene.** [Todas las fechas, con su fuente](https://legacy.bertoproject.com/es/#fechas).
+
+<p align="center"><a href="https://legacy.bertoproject.com/es/#fechas"><img src="assets/readme/fechas-es.svg" alt="Las próximas fechas en las que una app deja un sistema antiguo." width="100%"></a></p>
+
 ## Errores que resuelve este repo
 
 - `dyld: Symbol not found: __ZTVNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEE` … `(which was built for Mac OS X 13.0)` → [Claude Code](macos-catalina/claude-code/)
@@ -115,11 +125,15 @@ busca la última versión que funcione, comprueba su firma, bloquea las actualiz
 
 ## Cómo funciona (en un minuto)
 
+<p align="center"><img src="assets/readme/pasos-es.svg" alt="Los cinco pasos: mirar qué pide, buscar la última versión, verificar la firma, fijar la versión y poner el puente." width="100%"></p>
+
 1. **Mira qué pide de verdad la app**: `LSMinimumSystemVersion`, `otool -l` (`minos`) y `otool -L` (frameworks que enlaza).
 2. **Usa la última versión compatible** (releases de GitHub, URLs de actualización del fabricante, API de Homebrew, Internet Archive) y **verifica su firma**.
 3. **Bloquea las actualizaciones automáticas**, o la app se "actualizará" a una versión que no abre.
 4. **Dylibs puente**: si solo faltan unos pocos símbolos, una dylib que reexporta la del sistema y los añade, más `install_name_tool`.
 5. **Apps Electron**: el código de la app sobre un Electron antiguo, transpilado con `esbuild-wasm` y con polyfills para las APIs nuevas.
+
+<p align="center"><img src="assets/readme/formas-es.svg" alt="Tres formas de abrir una app: la última versión que abre, la de hoy con un puente, o la de hoy con otro motor. Nunca se actualiza macOS ni se apaga una protección." width="100%"></p>
 
 ## Estructura del repositorio
 
@@ -167,7 +181,7 @@ Hecho por **[BertoProject](https://bertoproject.com)**: emprendimiento, tecnolog
 [![YouTube](https://img.shields.io/badge/YouTube-@BertoProjectt-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@bertoprojectt)
 [![Órbita Webs](https://img.shields.io/badge/Órbita%20Webs-orbitawebs.com-5b5bd6)](https://orbitawebs.com)
 
-Si te ha salvado el Mac, **dale una ⭐ al repo** y compártelo: así lo encuentra más gente atascada en Catalina.
+Si te ha salvado el Mac, **dale una estrella al repo** y compártelo: así lo encuentra más gente atascada en Catalina.
 
 Y si te ha ahorrado horas, puedes devolver un poco. Así las guías siguen siendo gratis y al día:
 
@@ -177,10 +191,8 @@ Y si te ha ahorrado horas, puedes devolver un poco. Así las guías siguen siend
 
 [MIT](LICENSE) © 2026 BertoProject.
 
-Modelo 3D del MacBook de la web: hecho para este proyecto con Blender (el MacBook Pro Retina de 13" de 2013 en el que se prueban las guías); se genera con [`_tools/mac3d/modelo.py`](_tools/mac3d/modelo.py).
-
-Los logos de su pantalla son marcas de sus dueños y solo identifican las apps de las guías (SVG de Iconify Logos, Simple Icons, Devicon y Lobe Icons).
+Los logos de las apps que salen en la web son marcas de sus dueños y solo identifican las apps de las guías (SVG de Iconify Logos, Simple Icons, Devicon y Lobe Icons).
 
 ## Aviso
 
-Sin relación con Anthropic, Spotify, Microsoft ni ningún otro fabricante. Algunos pasos (como cambiar la versión que declara Claude Code) esquivan comprobaciones del fabricante y pueden dejar de funcionar en cualquier momento o chocar con sus condiciones: léelas antes. Todo se usa bajo tu responsabilidad.
+Algunos pasos (como cambiar la versión que declara Claude Code) esquivan comprobaciones del fabricante y pueden dejar de funcionar en cualquier momento o chocar con sus condiciones: léelas antes. Todo se usa bajo tu responsabilidad.

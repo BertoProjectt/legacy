@@ -1,6 +1,6 @@
 # Installing a Claude Code skills pack (built on Windows) on macOS Catalina
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: ✅ works.** 53 web-design skills installed globally in `~/.claude/skills/`.
 

@@ -1,6 +1,6 @@
 # Telegram on an old Mac: the last version for each macOS
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: 📚 reference (✅ Telegram Desktop 7.5.3 tested on Catalina).** Which **Telegram Desktop** runs on every old Mac, from **OS X 10.8 Mountain Lion to macOS 12 Monterey**, with Telegram's own download links for old versions, and how to fix the *"can't start from here… App Translocation"* message.
 

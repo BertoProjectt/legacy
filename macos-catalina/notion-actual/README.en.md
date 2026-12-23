@@ -1,6 +1,6 @@
 # Current Notion (7.48) on macOS 10.15 Catalina
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: ✅ works (tested up to sign-in).** The Notion desktop app needs **macOS 13 Ventura**. These scripts download the official Notion and adapt it **on your Mac** with bridge dylibs, the same kit as [current Signal](../signal-actual/README.en.md), plus a setting that keeps the window from staying blank. You get **"Notion"** in Applications.
 >

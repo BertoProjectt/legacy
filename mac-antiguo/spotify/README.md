@@ -1,6 +1,6 @@
 # Spotify en un Mac antiguo: la última versión para cada macOS
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: 📚 referencia (✅ probado en Catalina).** Qué versión de **Spotify** funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, por qué el instalador actual no sirve y cómo instalar la versión correcta sin actualizar macOS.
 

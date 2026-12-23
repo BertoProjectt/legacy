@@ -6,6 +6,7 @@
 #   es_s, en_s: los sistemas, como se leen en la tarjeta. src: dónde se comprobó la fecha. ref: la guía de esta web (opcional)
 #   previsto: true si es un plan que el fabricante aún puede mover
 # Nunca recomendar aquí actualizar el sistema.
+# Después de cambiarla (o en la revisión semanal): python3 _tools/genreadme.py, que rehace el dibujo de los README de GitHub.
 - {f: "2021-10", logo: firefox, sis: [el-capitan], es: "Firefox 78 ESR se queda sin parches", en: "Firefox 78 ESR stops getting patches", es_s: "El Capitan", en_s: "El Capitan", ref: mac-antiguo/sierra, src: "https://support.mozilla.org/kb/firefox-mac-osx-users-esr"}
 - {f: "2022-10", logo: office, sis: [catalina], es: "Office 16.66, la última para Catalina", en: "Office 16.66, the last one for Catalina", es_s: "Catalina", en_s: "Catalina", ref: mac-antiguo/office, src: "https://learn.microsoft.com/en-us/officeupdates/update-history-office-for-mac"}
 - {f: "2022-10-17", logo: dropbox, sis: [el-capitan], es: "Dropbox deja El Capitan", en: "Dropbox drops El Capitan", es_s: "El Capitan", en_s: "El Capitan", ref: mac-antiguo/dropbox-google-drive, src: "https://help.dropbox.com/installs/computer-os-not-supported"}

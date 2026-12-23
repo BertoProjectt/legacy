@@ -1,6 +1,6 @@
 # Codex CLI en un Mac antiguo: en qué macOS funciona
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: 📚 referencia (✅ probado en Catalina).** Si la **Codex CLI** de OpenAI funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**. A diferencia de Claude Code, su binario para Intel pide **macOS 10.12**, así que en Catalina no necesita parches; en sistemas más antiguos el límite es Node.js.
 

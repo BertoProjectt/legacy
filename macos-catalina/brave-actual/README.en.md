@@ -1,6 +1,6 @@
 # Current Brave (1.101) on macOS 10.15 Catalina
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: ✅ works, without GPU acceleration.** Current Brave needs **macOS 13 Ventura**. These scripts download the official Brave and adapt it **on your Mac** with the same method as [current Chrome](../chrome-actual/README.en.md): bridge dylibs, two sandbox rules fixed for 10.15, and a launcher. You get **"Brave Actual"** next to your usual Brave, with its own profile and keychain key, and no updater.
 >

@@ -1,6 +1,6 @@
 # Slack en un Mac antiguo: qué hacer si la app ya no te deja entrar
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: 📚 referencia, sin probar en un Mac.** Desde el **9 de noviembre de 2026** la app de Slack pide **macOS 14**. Aquí está cómo seguir usando Slack en **High Sierra, Mojave, Catalina, Big Sur y Monterey**: qué navegador de cada macOS cumple lo que pide Slack y en cuáles ya no hay forma.
 

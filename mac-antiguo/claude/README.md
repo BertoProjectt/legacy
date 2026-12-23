@@ -1,6 +1,6 @@
 # Claude en un Mac antiguo: web, app de escritorio y Claude Code
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: ✅ todo funciona en Catalina · ❔ sin probar en Big Sur y Monterey.** **Claude** se puede usar en un Mac que ya no se actualiza de tres formas: la **web** (claude.ai en el navegador), la **app de escritorio Claude Desktop** y **Claude Code** en la terminal o en VS Code. Las versiones oficiales de la app y de Claude Code piden **macOS 13 Ventura**; aquí está cómo usarlas en **macOS 10.15 Catalina** (probado), **11 Big Sur**, **12 Monterey**, **10.14 Mojave** y **10.13 High Sierra** sin actualizar el sistema.
 

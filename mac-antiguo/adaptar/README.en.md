@@ -1,6 +1,6 @@
 # Adapt the guides to your Mac with Claude Code: the prompt
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: 📚 method.** The guides on this site are tested on **macOS 10.15 Catalina**. If your Mac runs **Big Sur, Monterey, Mojave, High Sierra** (or your computer is another old system), don't copy the steps as they are: let **Claude Code adapt them to your system**. Here are the prompts to paste.
 

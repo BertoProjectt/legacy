@@ -1,6 +1,6 @@
 # Last VS Code version for each old macOS (with Claude Code)
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: 📚 reference (✅ tested on Catalina).** The last **Visual Studio Code** that opens on **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, how to download it from Microsoft, how to block updates and which **Claude Code** extension to use.
 

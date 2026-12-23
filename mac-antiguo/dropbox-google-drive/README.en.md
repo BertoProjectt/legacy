@@ -1,6 +1,6 @@
 # Dropbox and Google Drive on an old Mac: what works on each macOS
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: 📚 reference, not tested on a Mac.** What happens with the **Dropbox** and **Google Drive** apps on **High Sierra, Mojave, Catalina, Big Sur and Monterey**: Dropbox carries on from macOS 10.13 with a simplified app; Google Drive for desktop now needs **macOS 13**.
 

@@ -689,7 +689,7 @@ const srcName=(k,codes)=>{const t=k.split(':')[0],raw=k.slice(k.indexOf(':')+1);
 // une las filas que acaban con el mismo nombre (p. ej. chatgpt.com por enlace y por referencia)
 const joinSrc=(rows,codes)=>{const m={};for(const[k,n]of rows)if(k!=='ref:test'){const l=srcName(k,codes);m[l]=(m[l]||0)+n}return Object.entries(m).sort((a,b)=>b[1]-a[1])};
 const outName=t=>({github:'GitHub del proyecto','github.com':'GitHub (otros repos)','tiktok.com':'TikTok','instagram.com':'Instagram','youtube.com':'YouTube','bertoproject.com':'BertoProject','orbitawebs.com':'Órbita Webs',
- '/tiktok':'TikTok','/tk':'TikTok','/ig':'Instagram','/yt':'YouTube','/orbita':'Órbita Webs','/legacy':'/legacy_','cta-estrella':'★ Botón Estrella','cta-seguir':'Botón Seguir novedades','cta-pregunta':'Botón Preguntar en GitHub','ko-fi.com':'Botón Donar (Ko-fi)','ko-fi.com/bertoproject':'Botón Donar (Ko-fi)'})[t]||t;
+ '/tiktok':'TikTok','/tk':'TikTok','/ig':'Instagram','/yt':'YouTube','/orbita':'Órbita Webs','/legacy':'/legacy_','cta-estrella':'Botón Estrella','cta-seguir':'Botón Seguir novedades','cta-pregunta':'Botón Preguntar en GitHub','ko-fi.com':'Botón Donar (Ko-fi)','ko-fi.com/bertoproject':'Botón Donar (Ko-fi)'})[t]||t;
 const placeName={menu:'menú',portada:'portada',pie:'pie',guia:'guías',otro:'otros',
  'caja-guia':'caja de las guías','caja-portada':'caja de la portada','menu-guia':'menú de las guías','menu-portada':'menú de la portada','readme-es':'README español (abajo)','readme-en':'README inglés (abajo)','readme-es-top':'README español (arriba)','hero-portada':'botón de arriba de la portada','paso-guia':'tras la descarga (guías)','ventana-guia':'ventana (abrir aparte) en guías','ventana-portada':'ventana (abrir aparte) en portada','readme-en-top':'README inglés (arriba)',sponsor:'botón Sponsor de GitHub'};
 // Botones de estrella y seguir (data-cta en la web): salen como filas propias, con dónde se pulsaron
@@ -776,7 +776,7 @@ function renderWeb(){
   {const zn={'mas-guias':'Más guías (final de guía)',buscador:'Buscador',faq:'Preguntas frecuentes',idioma:'Cambio de idioma',copiar:'Botón Copiar',aviso:'Aviso de guías','aviso-idioma':'Aviso de idioma',menu:'Menú',portada:'Portada',pie:'Pie',tabla:'Tablas',guia:'Texto de las guías','donar-ventana':'Ventana de donar',otro:'Otros'};
    rank($('wzon'),(w.clickPlaces||[]).map(([k,n])=>[zn[k]||k,n]),'Se mide desde el 21 de diciembre.');
    rank($('wclk'),(w.clicks||[]).slice(0,10).map(([k,n])=>{const i=k.indexOf(' · ');return [k.slice(i+3),n,'en '+(zn[k.slice(0,i)]||k.slice(0,i)).toLowerCase()]}),'Se mide desde el 21 de diciembre.')}
-  rank($('wout'),links(['★ Botón Estrella','Botón Donar (Ko-fi)','Botón Preguntar en GitHub','GitHub del proyecto','BertoProject','TikTok','Instagram','YouTube','Órbita Webs'],splitCta(w.outs),o=>o.cta?Object.entries(o.place).map(([k,v])=>'en '+(placeName[k]||k)+' '+v).join(', '):'inglés '+o.en+' · español '+o.es+' · '+Object.entries(o.place).map(([k,v])=>(placeName[k]||k)+' '+v).join(', ')),'');
+  rank($('wout'),links(['Botón Estrella','Botón Donar (Ko-fi)','Botón Preguntar en GitHub','GitHub del proyecto','BertoProject','TikTok','Instagram','YouTube','Órbita Webs'],splitCta(w.outs),o=>o.cta?Object.entries(o.place).map(([k,v])=>'en '+(placeName[k]||k)+' '+v).join(', '):'inglés '+o.en+' · español '+o.es+' · '+Object.entries(o.place).map(([k,v])=>(placeName[k]||k)+' '+v).join(', ')),'');
  }
  renderRepo();
  {const g=(data.ghDays||[]).filter(d=>d.kind==='views'),dd={};for(const d of g)dd[d.day]=d.count;const rv=repoTotals(data).v;

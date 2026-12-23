@@ -1,6 +1,6 @@
 # Claude and ChatGPT on Windows 7, 8.1 and 10
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: 📚 reference, not tested by us.** **Claude Code** needs **Windows 10 1809** and **Claude Desktop** needs **Windows 10**. Neither installs on **Windows 7 or 8.1**: there you have the website, claude.ai, in Firefox 115 ESR. On Windows 10 you can use the current models, **Opus 5.6** and **Sonnet 5.6** included.
 

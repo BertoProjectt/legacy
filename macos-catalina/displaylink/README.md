@@ -1,6 +1,6 @@
 # Monitor DisplayLink (USB) en macOS 10.15 Catalina
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: ⚠️ funciona, con tirones.** Monitor ASUS MB169B+ (portátil de 15,6") por USB 3 con DisplayLink Manager 1.4.0: va a 1920×1080 a 60 Hz, pero el ratón y el movimiento se notan "a 24 fps" cuando la CPU está ocupada.
 

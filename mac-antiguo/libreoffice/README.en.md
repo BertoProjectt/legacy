@@ -1,6 +1,6 @@
 # LibreOffice on an old Mac: the last version for each macOS
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: 📚 reference (✅ LibreOffice 25.8.7 tested on Catalina).** Which **LibreOffice** version (Writer, Calc, Impress) is the last one that runs on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, taken from LibreOffice's official source code, and how to download it from the official archive without upgrading macOS.
 

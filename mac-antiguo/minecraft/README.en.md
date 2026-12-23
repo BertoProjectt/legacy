@@ -1,6 +1,6 @@
 # Minecraft Java on an old Mac: which version to pick on each macOS
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: 📚 reference, not tested on a Mac.** Whether you can play **Minecraft: Java Edition** on **High Sierra, Mojave, Catalina, Big Sur and Monterey**, what the launcher needs, what the game needs, and which version to pick if the current one won't start. Data from Mojang.
 

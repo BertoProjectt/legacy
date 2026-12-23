@@ -1,6 +1,6 @@
 # Claude Code on an old Mac (Big Sur, Monterey, Catalina, Mojave, High Sierra)
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: ✅ on Catalina · ❔ untested elsewhere.** Official Claude Code needs **macOS 13.0 or later**. On **macOS 10.15 Catalina** we have it running with the current official binary and Claude Opus 5.6, without upgrading the OS ([full guide](../../macos-catalina/claude-code/README.en.md)). This page covers what to do on each version older than Ventura, and what is tested and what isn't.
 

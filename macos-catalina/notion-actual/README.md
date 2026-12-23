@@ -1,6 +1,6 @@
 # Notion actual (7.48) en macOS 10.15 Catalina
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: ✅ funciona (probado hasta el inicio de sesión).** La app de escritorio de Notion pide **macOS 13 Ventura**. Estos scripts descargan el Notion oficial y lo adaptan **en tu Mac** con dylibs puente, el mismo kit que [Signal actual](../signal-actual/), y un ajuste que evita que la ventana se quede en blanco. Te queda **«Notion»** en Aplicaciones.
 >

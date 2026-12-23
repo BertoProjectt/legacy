@@ -1,6 +1,6 @@
 # Discord actual (0.0.421) en macOS 10.15 Catalina
 
-🇬🇧 [English version](README.en.md) · ¿Prefieres el último Discord oficial para Catalina sin parches? Es el 0.0.336: ver [Discord en Mac antiguo](../../mac-antiguo/discord/)
+[English version](README.en.md) · ¿Prefieres el último Discord oficial para Catalina sin parches? Es el 0.0.336: ver [Discord en Mac antiguo](../../mac-antiguo/discord/)
 
 > **Estado: ✅ funciona (probado hasta la pantalla de inicio de sesión).** Desde la 0.0.420, Discord pide **macOS 13 Ventura**. Estos scripts descargan el Discord oficial y lo adaptan **en tu Mac** con las mismas dylibs puente que [Chrome actual](../chrome-actual/), y añaden un lanzador que adapta los módulos nativos que Discord se descarga después (voz, notificaciones…). Te queda **«Discord»** en Aplicaciones.
 

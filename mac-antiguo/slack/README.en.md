@@ -1,6 +1,6 @@
 # Slack on an old Mac: what to do when the app won't let you in
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: 📚 reference, not tested on a Mac.** Since **November 9, 2026** the Slack app needs **macOS 14**. Here is how to keep using Slack on **High Sierra, Mojave, Catalina, Big Sur and Monterey**: which browser on each macOS meets Slack's minimum, and where there is no way left.
 

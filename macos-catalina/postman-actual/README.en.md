@@ -1,6 +1,6 @@
 # Current Postman (12.41) on macOS 10.15 Catalina
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: ✅ works.** Current Postman needs **macOS 12 Monterey**. These scripts download the official Postman and adapt it **on your Mac** with bridge dylibs, the same kit as [current Notion](../notion-actual/README.en.md). You get **"Postman"** in Applications, and you can send requests with it even without an account.
 >

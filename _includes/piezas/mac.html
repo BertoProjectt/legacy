@@ -1,5 +1,6 @@
 {%- comment -%} «Elige tu macOS»: el portátil de la portada (modelo liso) enciende las apps que tienen versión para ese sistema.
-Datos: _data/apps.yml. Lo mueve assets/piezas.js; el 3D es assets/macbook.js. Uso: include piezas/mac.html es=true {%- endcomment -%}
+Datos: _data/apps.yml. Lo mueve assets/piezas.js. El portátil es una foto quieta (poster-liso.png), sin WebGL, para que cargue
+rápido; se hizo con el código del commit 34b6123. Uso: include piezas/mac.html es=true {%- endcomment -%}
 {%- assign sistemas = site.data.apps.systems -%}
 <div class="luz" id="luz">
   <div class="luz__txt">
@@ -13,7 +14,7 @@ Datos: _data/apps.yml. Lo mueve assets/piezas.js; el 3D es assets/macbook.js. Us
     </div>
     <a class="btn btn--light" data-cta="buscador" href="/mac-antiguo/que-funciona/{% unless include.es %}README.en.html{% endunless %}">{% if include.es %}Ver la versión de cada app{% else %}See each app's version{% endif %}<span class="btn__ico"><i class="ph-light ph-arrow-right" aria-hidden="true"></i></span></a>
   </div>
-  <div class="luz__mac" role="img" aria-label="{% if include.es %}MacBook Pro en 3D con los logos de las apps encendidos según el macOS elegido{% else %}3D MacBook Pro whose app logos light up for the chosen macOS{% endif %}"
+  <div class="luz__mac" role="img" aria-label="{% if include.es %}MacBook Pro con los logos de las apps encendidos según el macOS elegido{% else %}MacBook Pro whose app logos light up for the chosen macOS{% endif %}"
     data-apps="{% for a in site.data.apps.apps %}{{ a.id }}:{% for s in sistemas %}{{ a.v[s.id].s | slice: 0, 2 }}{% unless forloop.last %},{% endunless %}{% endfor %}{% unless forloop.last %};{% endunless %}{% endfor %}">
     <img src="/assets/models/poster-liso.png" alt="" width="1258" height="1082" loading="lazy">
   </div>

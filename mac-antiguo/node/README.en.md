@@ -1,6 +1,6 @@
 # Node.js on an old Mac: the last version for each macOS
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: 📚 reference (✅ tested on Catalina).** Which **Node.js** runs on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, from Node's official build requirements, and what actually runs on Catalina. Node is what Claude Code, Codex CLI and most `npm` tools need.
 

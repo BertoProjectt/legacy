@@ -1,6 +1,6 @@
 # Browsers for Windows 7, 8.1 and 10: which ones still get patches
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: 📚 reference, not tested by us.** On **Windows 7, 8 and 8.1** the browser that still gets security patches is **Firefox 115 ESR**, until March 2027. **Chrome 109**, **Edge 109** and **Opera 95** are the last of their kind and get none. On **Windows 10** they are all current.
 

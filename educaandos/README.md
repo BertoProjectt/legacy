@@ -1,6 +1,6 @@
 # EducaandOS (Linux educativo) · apps modernas en equipos de instituto
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **En preparación.** Aquí irá todo lo instalado en el EducaandOS de un instituto: Claude Code y demás apps, con el mismo formato que [macOS Catalina](../macos-catalina/). Si tú también lo has hecho, ¡se aceptan contribuciones! (ver [CONTRIBUTING.md](https://github.com/BertoProjectt/legacy/blob/main/CONTRIBUTING.md)).
 

@@ -1,6 +1,6 @@
 # Echo Dot / Alexa with a Catalina Mac
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: ✅ works.**
 

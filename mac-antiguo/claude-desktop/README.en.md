@@ -1,6 +1,6 @@
 # Claude Desktop on an old Mac (Big Sur, Monterey, Catalina, Mojave)
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: ✅ on Catalina · ❔ untested on Big Sur and Monterey · ❌ on Mojave and High Sierra.** The official Claude app for Mac needs **macOS 13 (Ventura) or later**. On **macOS 10.15 Catalina** we have it running, with the internal browser, Code tab, notifications and computer use, rebuilt on Electron 32 on your own Mac ([full guide](../../macos-catalina/claude-desktop/README.en.md)). Here is what to expect on each macOS version.
 

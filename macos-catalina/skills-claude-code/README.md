@@ -1,6 +1,6 @@
 # Instalar un paquete de skills en Claude Code (macOS Catalina)
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: ✅ funciona.** 53 skills de diseño web instaladas de forma global en `~/.claude/skills/`, a partir de un paquete preparado en Windows.
 

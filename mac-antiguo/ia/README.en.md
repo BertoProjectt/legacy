@@ -1,6 +1,6 @@
 # ChatGPT, Gemini and Claude on an old Mac: what works on each macOS
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: 📚 reference, with Claude and ChatGPT tested on Catalina.** The desktop apps of all three AIs need a recent macOS: **ChatGPT** macOS 14, **Gemini** macOS 15 with Apple Silicon, and **Claude** macOS 13. On a Mac with **macOS 10.15 Catalina, 11 Big Sur, 12 Monterey, 10.14 Mojave or 10.13 High Sierra** you can use all three in the browser, and on Catalina the **Claude** and **ChatGPT** desktop apps (adapted on your Mac) and the Claude Code and Codex CLI terminal tools all run, with this site's guides. No macOS upgrade.
 

@@ -1,6 +1,6 @@
 # Apps para macOS 10.12 Sierra y OS X 10.11 El Capitan: qué versión funciona en 2026
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: 📚 referencia.** La última versión de **Chrome, Firefox, Spotify, VS Code, GitHub Desktop y Claude** que funciona en **macOS 10.12 Sierra** y **OS X 10.11 El Capitan**, los sistemas de muchos Mac de 2008 a 2010, sin actualizar. Sale de las notas oficiales y del código fuente de cada fabricante ([fuentes](#fuentes)); nada de esto está probado en Sierra ni en El Capitan, y se dice.
 

@@ -1,6 +1,6 @@
 # Gather (Gather Town) desktop app on macOS 10.15 Catalina
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: ❌ not possible.** Desktop versions that open on Catalina can't join **Gather 2.0** spaces. What works: **app.gather.town in the browser** (Chrome 128 / Firefox).
 

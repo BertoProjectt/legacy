@@ -1,6 +1,6 @@
 # Blender en un Mac antiguo: la última versión para cada macOS e Intel
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: 📚 referencia, sin probar en un Mac.** Qué **Blender** funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, y por qué **Blender 4.5 LTS es el último para cualquier Mac Intel**.
 

@@ -1,6 +1,6 @@
 # GitHub Desktop y `gh` en un Mac antiguo: la última versión para cada macOS
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: 📚 referencia (✅ probado en Catalina).** Qué **GitHub Desktop** y qué **GitHub CLI (`gh`)** funcionan en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, por qué la descarga de la web de GitHub dice que necesita macOS 13 y cómo instalar la versión correcta sin actualizar macOS.
 

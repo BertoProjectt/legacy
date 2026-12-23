@@ -1,6 +1,6 @@
 # Network, DNS and TLS on macOS 10.15 Catalina
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 ## 1. Sites that won't load because of the ISP's DNS
 

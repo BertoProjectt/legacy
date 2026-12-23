@@ -1,6 +1,6 @@
 # Chrome para Catalina, Mojave y otros Mac antiguos: última versión en cada macOS
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: 📚 referencia.** La última versión de **Google Chrome** y **Firefox** que funciona en **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, y cuál conviene usar en cada uno para seguir teniendo parches de seguridad. Datos de las notas oficiales de Google y Mozilla (enlazadas abajo); Chrome 128 y Firefox actual comprobados en Catalina.
 

@@ -1,6 +1,6 @@
 # ffmpeg en un Mac antiguo sin Homebrew: todos los macOS de El Capitan a Monterey
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: 📚 referencia (✅ probado en Catalina).** Cómo instalar **ffmpeg** en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey** cuando `brew install ffmpeg` no funciona. La respuesta es la misma en todos: **MacPorts**, que sigue teniendo un instalador para cada sistema y compila ffmpeg para cada uno.
 

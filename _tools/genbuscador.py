@@ -16,7 +16,7 @@ OUT = ROOT / "mac-antiguo/que-funciona"
 T = {
     "es": {
         "file": "README.md",
-        "other": "🇬🇧 [English version](README.en.md)",
+        "other": "[English version](README.en.md)",
         "title": "Qué funciona en tu Mac antiguo: la última versión de cada app para tu macOS",
         "lead": "> **Estado: 📚 referencia (✅ probado en Catalina).** Elige tu sistema y verás, en una sola lista, la **última versión de Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord, ChatGPT, Obsidian, Signal, Notion, Brave, Postman, Photoshop, Docker, Teams, Minecraft, OBS, Steam, Slack, Blender, Audacity, VLC, Dropbox y más** que funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, sin actualizar macOS. Cada app enlaza a su página con descargas y fuentes oficiales.",
         "ficha": ["| Ficha | |", "|---|---|",
@@ -48,7 +48,7 @@ T = {
             ("¿Por qué una app dice que necesita macOS 13 si en mi Mac funcionaba?",
              "Porque casi todas las apps modernas van sobre Chromium o Electron, y cada versión nueva deja de dar soporte a los macOS más antiguos. La versión anterior sigue funcionando: esta página te dice cuál es la última para tu sistema."),
             ("¿Tengo que actualizar macOS para usar estas apps?",
-             "No. Todo lo de esta página es para seguir con el macOS que tienes. Si una app no tiene arreglo razonable en tu sistema, lo marcamos con ❌."),
+             "No. Todo lo de esta página es para seguir con el macOS que tienes. Si una app no tiene arreglo razonable en tu sistema, lo marcamos como «No funciona»."),
         ],
         "src_h": "## De dónde salen los datos",
         "src": "Cada fila sale de la página de esa app en esta web, que enlaza las notas oficiales del fabricante (Apple, Google, Mozilla, Spotify, GitHub, Electron, Node.js, MacPorts, DisplayLink). Solo lo marcado ✅ está probado en un Mac real, con macOS 10.15.7 Catalina. Si algo no cuadra en tu Mac, [abre una incidencia en GitHub](https://github.com/BertoProjectt/legacy/issues).",
@@ -56,7 +56,7 @@ T = {
     },
     "en": {
         "file": "README.en.md",
-        "other": "🇪🇸 [Versión en español](README.md)",
+        "other": "[Versión en español](README.md)",
         "title": "What runs on my old Mac: the last version of every app for your macOS",
         "lead": "> **Status: 📚 reference (✅ tested on Catalina).** Pick your system and see, in one list, the **last version of Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord, ChatGPT, Obsidian, Signal, Notion, Brave, Postman, Photoshop, Docker, Teams, Minecraft, OBS, Steam, Slack, Blender, Audacity, VLC, Dropbox and more** that runs on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, without upgrading macOS. Each app links to its page with downloads and official sources.",
         "ficha": ["| Fact sheet | |", "|---|---|",
@@ -88,7 +88,7 @@ T = {
             ("Why does an app say it needs macOS 13 when it used to work on my Mac?",
              "Because almost every modern app runs on Chromium or Electron, and each new version drops the oldest macOS releases. The previous version still works: this page tells you the last one for your system."),
             ("Do I have to upgrade macOS to use these apps?",
-             "No. Everything on this page is about staying on the macOS you have. When an app has no reasonable fix on your system, we mark it ❌."),
+             "No. Everything on this page is about staying on the macOS you have. When an app has no reasonable fix on your system, we mark it as not working."),
         ],
         "src_h": "## Where the data comes from",
         "src": "Each row comes from that app's page on this site, which links the vendor's official notes (Apple, Google, Mozilla, Spotify, GitHub, Electron, Node.js, MacPorts, DisplayLink). Only what is marked ✅ is tested on a real Mac, on macOS 10.15.7 Catalina. If something doesn't match on your Mac, [open an issue on GitHub](https://github.com/BertoProjectt/legacy/issues).",

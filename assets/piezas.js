@@ -1,5 +1,4 @@
-// Las cuatro piezas visuales: «Elige tu macOS» (.luz), los cinco pasos (.paso3d), «Antes y después» (.corte) y la línea de
-// fechas (.linea). El HTML está en _includes/piezas y se lee sin JavaScript; aquí solo se mueve. Sin librerías ni sintaxis
+// Las piezas visuales que se mueven: «Elige tu macOS» (.luz) y la línea de fechas (.linea). El HTML está en _includes/piezas y se lee sin JavaScript; aquí solo se mueve. Sin librerías ni sintaxis
 // nueva (?. ??): también funciona en los navegadores de los macOS antiguos.
 (function () {
   const ES = (document.documentElement.lang || '').indexOf('es') === 0, t = (es, en) => (ES ? es : en);
@@ -11,9 +10,9 @@
     io.observe(el);
   };
 
-  /* ---- Elige tu macOS: la pantalla se pinta en un lienzo que usan tanto la imagen fija como el portátil 3D ---- */
+  /* ---- Elige tu macOS: el portátil es una foto quieta y su pantalla, un lienzo pintado encima ---- */
   const SIN_LOGO = { displaylink: 1, handbrake: 1 }, LOGO = { 'chatgpt-gemini': 'chatgpt', 'claude-desktop': 'claude' };
-  // Esquinas de la pantalla en poster-liso.png (0..1): __luzCorners de portada.js con ?debug=1
+  // Esquinas de la pantalla en poster-liso.png (0..1)
   const ESQUINAS = [[.37596, .14921], [.81758, .19575], [.77873, .5352], [.34232, .46614]];
 
   // matriz que lleva un rectángulo w×h a cuatro puntos
@@ -32,7 +31,6 @@
     const vistas = apps.filter((a) => !SIN_LOGO[a.id]), imgs = [], on = vistas.map(() => 0);
     const c = document.createElement('canvas'), x = c.getContext('2d');
     c.width = 1024; c.height = 640; c.className = 'luz__pant';
-    const piece = mac.piece = { canvas: c, light: 0, dirty: true };
     let elegido = 4, nombre = 'catalina', raf = 0, desde = 0;
     const hay = (a) => a.v[elegido] === 'ok' || a.v[elegido] === 'do';
 
@@ -65,8 +63,6 @@
         if (k > 0) { x.globalAlpha = k; x.drawImage(imgs[i][0], cx - s / 2, cy - s / 2, s, s); }
         x.globalAlpha = 1;
       });
-      piece.light = .25 + 1.35 * on.reduce((p, q) => p + q, 0) / on.length;
-      piece.dirty = true;
     };
     const paso = (ahora) => {
       raf = 0;
@@ -116,65 +112,6 @@
         img.onerror = lista;
         img.src = '/assets/models/logos/' + (LOGO[a.id] || a.id) + '.svg';
       });
-    });
-  });
-
-  /* ---- Los cinco pasos: cada objeto gira al tocarlo o arrastrarlo; el giro solo se descarga entonces ---- */
-  $('.paso3d').forEach((o) => {
-    const N = 17, QUIETO = 5;
-    let f = QUIETO, listo = 0, raf = 0, desde = null, dedo = null;
-    const tira = new Image();
-    tira.alt = '';
-    const pon = () => { tira.style.transform = 'translateX(' + (-Math.round(f) / N * 100) + '%)'; };
-    const carga = (cb) => {
-      if (listo === 2) return cb && cb();
-      if (listo) return;
-      listo = 1;
-      tira.onload = () => { listo = 2; o.appendChild(tira); pon(); o.classList.add('gira'); if (cb) cb(); };
-      tira.src = '/assets/iconos3d/' + o.getAttribute('data-o') + '-giro.jpg';
-    };
-    const vuelta = () => carga(() => {
-      if (raf || desde || reduce) return;
-      const t0 = performance.now(), a = Math.asin((f - 8) / 8);
-      const sigue = (n) => {
-        const k = Math.min(1, Math.max(0, (n - t0) / 2200));
-        f = 8 + 8 * Math.sin(a + k * 2 * Math.PI); pon();
-        raf = k < 1 && !desde ? requestAnimationFrame(sigue) : 0;
-      };
-      raf = requestAnimationFrame(sigue);
-    });
-    o.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') vuelta(); });
-    o.addEventListener('click', vuelta);
-    o.addEventListener('pointerdown', (e) => { carga(); desde = null; dedo = [e.clientX, f]; });
-    o.addEventListener('pointermove', (e) => {
-      if (!dedo || (Math.abs(e.clientX - dedo[0]) < 6 && !desde)) return;
-      desde = dedo; f = Math.max(0, Math.min(N - 1, desde[1] + (e.clientX - desde[0]) / 9));
-      if (listo === 2) pon();
-    });
-    const fin = () => { dedo = null; setTimeout(() => { desde = null; }, 0); };
-    ['pointerup', 'pointercancel', 'pointerleave'].forEach((e) => o.addEventListener(e, fin));
-  });
-
-  /* ---- Antes y después ---- */
-  $('.corte').forEach((el) => {
-    const r = el.querySelector('input');
-    let raf = 0;
-    const pon = (v) => el.style.setProperty('--c', v + '%');
-    r.addEventListener('input', () => { cancelAnimationFrame(raf); raf = -1; pon(r.value); });
-    r.addEventListener('keyup', () => el.classList.add('foco'));        // anillo solo si se usa el teclado
-    r.addEventListener('blur', () => el.classList.remove('foco'));
-    pon(r.value);
-    if (reduce) return;
-    // al llegar: primero el error, y la barra lo aparta hasta la mitad
-    near(el, '-25% 0px', () => {
-      const t0 = performance.now();
-      const paso = (n) => {
-        if (raf === -1) return;
-        const k = Math.min(1, Math.max(0, (n - t0 - 500) / 1300)), e = 1 - Math.pow(1 - k, 3);
-        r.value = 100 - 50 * e; pon(100 - 50 * e);
-        if (k < 1) raf = requestAnimationFrame(paso);
-      };
-      raf = requestAnimationFrame(paso);
     });
   });
 
@@ -228,7 +165,23 @@
       const paso = d * Math.max(224, ol.clientWidth * .6);
       if (ol.scrollBy && 'scrollBehavior' in ol.style) ol.scrollBy({ left: paso, behavior: reduce ? 'auto' : 'smooth' }); else ol.scrollLeft += paso;
     }));
-    anyos(); centra();
-    addEventListener('load', () => centra());
+    // La tira ocupa la ventana entera. 100vw no sirve: cuenta también la barra de scroll.
+    const ancho = () => el.style.setProperty('--ancho', document.documentElement.clientWidth + 'px');
+    addEventListener('resize', ancho);
+    // Con el trackpad, un gesto de lado siempre baja unos píxeles: se queda en la tira y la página no se mueve.
+    // El eje solo cambia si el gesto va claramente hacia el otro lado, así que en vertical se sigue bajando con normalidad.
+    let lado = false, ultimo = 0;
+    ol.addEventListener('wheel', (e) => {
+      if (e.ctrlKey) return;                    // zoom
+      const dx = Math.abs(e.deltaX), dy = Math.abs(e.deltaY);
+      if (e.timeStamp - ultimo > 180) lado = dx > dy;
+      else if (lado ? dy > 2 * dx && dy > 3 : dx > 2 * dy && dx > 3) lado = !lado;
+      ultimo = e.timeStamp;
+      if (!lado) return;
+      e.preventDefault(); e.stopPropagation();  // tampoco lo ve el scroll suave de la portada
+      ol.scrollLeft += e.deltaX * (e.deltaMode === 1 ? 16 : 1);
+    }, { passive: false });
+    ancho(); anyos(); centra();
+    addEventListener('load', () => { ancho(); centra(); });
   });
 })();

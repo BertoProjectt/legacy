@@ -1,6 +1,6 @@
 # Iconos al estilo actual de macOS en Catalina
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: ✅ funciona, pero se deshizo** (al final se prefirieron los iconos originales). Queda documentado por si alguien lo quiere: pone a las apps de terceros un icono con la forma redondeada ("squircle") que usa macOS desde Big Sur, sin tocar la app.
 

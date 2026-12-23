@@ -89,8 +89,6 @@ permalink: /
       if (!('IntersectionObserver' in window)) return go();
       var io = new IntersectionObserver(function (e) { if (e.some(function (x) { return x.isIntersecting; })) { io.disconnect(); setTimeout(go, 50); } }, { rootMargin: '300px' });
       io.observe(mac);
-      var luz = document.querySelector('.luz__mac');
-      if (luz) io.observe(luz);
     });
   </script>
   <script defer src="/assets/track.js"></script>
@@ -125,10 +123,10 @@ permalink: /
         <p class="hero__sub">The current Chrome, VS Code, Discord and Claude on macOS Catalina, even though they ask for macOS 12 or 13. Tested on a 2013 Mac, every command included.</p>
         <div class="hero__cta">
           <a class="btn btn--primary" href="#start">Start here<span class="btn__ico"><i class="ph-light ph-arrow-down" aria-hidden="true"></i></span></a>
-          <a class="btn btn--ghost" data-cta="estrella-hero" href="https://github.com/BertoProjectt/legacy">★ Star on GitHub</a>
+          <a class="btn btn--ghost" data-cta="estrella-hero" href="https://github.com/BertoProjectt/legacy"><i class="ph-light ph-star" aria-hidden="true"></i>Star on GitHub</a>
         </div>
       </div>
-      <div id="macbook" class="mac" role="img" aria-label="3D MacBook Pro showing the /legacy_ logo and the apps from these guides."></div>
+      <div id="macbook" class="mac" role="img" aria-label="MacBook Pro showing the /legacy_ logo and the apps from these guides."></div>
     </section>
 
     <section class="sec" id="start">
@@ -176,6 +174,15 @@ claude --model claude-opus-4-6</code></pre>
       </div>
     </section>
 
+    <section class="sec" id="how">
+      <div class="wrap">
+        <h2>How it works, in one picture.</h2>
+        <p class="sec__lead">The new app looks for parts your macOS doesn't have. /legacy_ puts them next to it and leaves the system alone.</p>
+        {% include piezas/puente.html es=false %}
+        {% include piezas/formas.html es=false %}
+      </div>
+    </section>
+
     <section class="sec" id="versions">
       <div class="wrap">
         <h2>Not on Catalina?</h2>
@@ -211,7 +218,25 @@ claude --model claude-opus-4-6</code></pre>
       <div class="wrap">
         <h2>Searched for one of these?</h2>
         <p class="sec__lead">These are the exact messages we hit on Catalina. Each one links to the fix.</p>
-        {% include piezas/corte.html es=false %}
+        <figure class="shell" aria-label="Before and after: the macOS 13 error on Catalina, then the working versions">
+        <div class="shell__in">
+          <div class="shell__head"><span>MacBook Pro 2013</span><span>macOS 10.15.7</span></div>
+          <div class="err-block">
+            <p class="cmd">claude --version</p>
+            <p class="err">dyld: Symbol not found: __ZTVNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEE</p>
+            <p class="dim">Referenced from: …/claude (which was built for Mac OS X 13.0)</p>
+            <p class="dim">Expected in: /usr/lib/libc++.1.dylib</p>
+            <span class="strike" aria-hidden="true"></span>
+          </div>
+          <div class="fix">
+            <p class="cmd">claude --version</p>
+            <p class="okline">2.1.355 (Claude Code)</p>
+            <div class="gap"></div>
+            <p class="cmd">PlistBuddy -c 'Print LSMinimumSystemVersion' Spotify.app/…/Info.plist</p>
+            <p class="okline">10.15.0</p>
+          </div>
+        </div>
+      </figure>
         <ul class="errs">
           <li><a href="/macos-catalina/claude-code/README.en.html"><code>dyld: Symbol not found: __ZTVNSt3__115basic_stringbuf… (built for Mac OS X 13.0)</code><span>Claude Code</span></a></li>
           <li><a href="/macos-catalina/claude-code/README.en.html"><code>Claude Code 2.1.112 does not support this model; version 2.1.280 or newer is required</code><span>Claude Code</span></a></li>
@@ -235,12 +260,12 @@ claude --model claude-opus-4-6</code></pre>
       <div class="wrap">
         <h2>What Claude Code does for you.</h2>
         <p class="sec__lead">In step 3 you don't do anything by hand: Claude Code follows this method, the same one that worked for every app. It never upgrades the OS and never switches off a security control.</p>
-        <ol class="steps steps--3d">
-          <li><div class="paso3d" data-o="mirar" aria-hidden="true"><span>1</span><img src="/assets/iconos3d/mirar.jpg" alt="" width="360" height="360" loading="lazy"></div><h3>Check what it needs</h3><p><code>LSMinimumSystemVersion</code>, <code>otool -l</code> for <code>minos</code>, <code>otool -L</code> for frameworks.</p></li>
-          <li><div class="paso3d" data-o="buscar" aria-hidden="true"><span>2</span><img src="/assets/iconos3d/buscar.jpg" alt="" width="360" height="360" loading="lazy"></div><h3>Find the last version</h3><p>GitHub releases, vendor update URLs, Homebrew's API or the Internet Archive.</p></li>
-          <li><div class="paso3d" data-o="firma" aria-hidden="true"><span>3</span><img src="/assets/iconos3d/firma.jpg" alt="" width="360" height="360" loading="lazy"></div><h3>Verify the signature</h3><p><code>codesign -dvv</code> shows the real developer team before anything runs.</p></li>
-          <li><div class="paso3d" data-o="bloquear" aria-hidden="true"><span>4</span><img src="/assets/iconos3d/bloquear.jpg" alt="" width="360" height="360" loading="lazy"></div><h3>Block updates</h3><p>Otherwise the app updates itself into a version that won't open.</p></li>
-          <li><div class="paso3d" data-o="puente" aria-hidden="true"><span>5</span><img src="/assets/iconos3d/puente.jpg" alt="" width="360" height="360" loading="lazy"></div><h3>Bridge or rebuild</h3><p>Bridge dylibs for a few missing symbols, an older Electron for whole apps.</p></li>
+        <ol class="steps pasos">
+          <li><span class="redondo" aria-hidden="true"><i class="ph-light ph-list-magnifying-glass"></i></span><h3>Check what it needs</h3><p>Which macOS and which parts the app asks for. <code>LSMinimumSystemVersion</code> <code>otool -L</code></p></li>
+          <li><span class="redondo" aria-hidden="true"><i class="ph-light ph-clock-counter-clockwise"></i></span><h3>Find the last version</h3><p>On the vendor's site, GitHub, Homebrew or the Internet Archive.</p></li>
+          <li><span class="redondo" aria-hidden="true"><i class="ph-light ph-seal-check"></i></span><h3>Verify the signature</h3><p>That the app comes from who it says, before it runs. <code>codesign -dvv</code></p></li>
+          <li><span class="redondo" aria-hidden="true"><i class="ph-light ph-lock-simple"></i></span><h3>Block updates</h3><p>Otherwise the app swaps itself for one that won't open.</p></li>
+          <li><span class="redondo" aria-hidden="true"><i class="ph-light ph-puzzle-piece"></i></span><h3>Bridge or rebuild</h3><p>Adds the missing parts, or gives it another engine. <code>dylib</code> <code>Electron</code></p></li>
         </ol>
       </div>
     </section>

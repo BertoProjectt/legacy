@@ -1,6 +1,6 @@
 # Claude Desktop (official app) on macOS 10.15 Catalina — Electron 32 port
 
-🇪🇸 [Versión en español](README.md) · Another macOS version? See [Claude Desktop on Big Sur, Monterey, Mojave…](../../mac-antiguo/claude-desktop/README.en.md)
+[Versión en español](README.md) · Another macOS version? See [Claude Desktop on Big Sur, Monterey, Mojave…](../../mac-antiguo/claude-desktop/README.en.md)
 
 > **Want the current version 19 with its original Electron?** See [current Claude Desktop](../claude-desktop-actual/README.en.md): it runs on 10.15 with bridge dylibs, next to this one, without computer use.
 

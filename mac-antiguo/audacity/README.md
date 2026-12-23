@@ -1,6 +1,6 @@
 # Audacity en un Mac antiguo: la última versión para cada macOS
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: 📚 referencia, sin probar en un Mac.** **Audacity 4** pide **macOS 13**. Para **OS X 10.11 El Capitan, Sierra, High Sierra, Mojave, Catalina, Big Sur y Monterey** la última es **Audacity 3.7.9**, y hay un detalle con la descarga que hace que a muchos no les abra.
 

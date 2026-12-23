@@ -1,6 +1,6 @@
 # Last version of every app for Windows 7, 8.1 and 10
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: 📚 reference, not tested by us.** Which version of **Chrome, Firefox, Spotify, VS Code, Discord, Zoom, Office, Python, Node.js and Claude** is the last one for **Windows 7, Windows 8.1 and Windows 10**, from each vendor's official requirements. We haven't run these versions on a Windows PC, and we say so where a source isn't official.
 

@@ -1,6 +1,6 @@
 # ChatGPT for Mac (current app, 26.12) on macOS 10.15 Catalina
 
-🇪🇸 [Versión en español](README.md) · Just want Codex in the terminal? See [Codex on Catalina](../codex/README.en.md)
+[Versión en español](README.md) · Just want Codex in the terminal? See [Codex on Catalina](../codex/README.en.md)
 
 > **Status: ✅ works, without computer use.** The ChatGPT desktop app (now the same app as Codex) needs **macOS 13 Ventura**. These scripts download OpenAI's official app and adapt it **on your Mac** with bridge dylibs, like [current Chrome](../chrome-actual/README.en.md). You get **"ChatGPT"** in Applications, already signed in if you use Codex.
 >

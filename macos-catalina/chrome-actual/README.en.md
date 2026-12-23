@@ -1,6 +1,6 @@
 # Current Google Chrome (159) on macOS 10.15 Catalina
 
-🇪🇸 [Versión en español](README.md) · Just want the last official Chrome without patches? That's 128: see [Chrome and Firefox on an old Mac](../../mac-antiguo/navegadores/README.en.md)
+[Versión en español](README.md) · Just want the last official Chrome without patches? That's 128: see [Chrome and Firefox on an old Mac](../../mac-antiguo/navegadores/README.en.md)
 
 > **Status: ✅ works, without GPU acceleration.** Google stopped shipping Chrome for Catalina at version 128, and current Chrome needs **macOS 13 Ventura**. These scripts download Google's official Chrome and adapt it **on your Mac**: they lower the minimum version, add the macOS 11–14 functions it is missing (bridge dylibs), fix the sandbox for 10.15 and sign it locally. You get **"Google Chrome Actual"** next to your usual Chrome, with its own profile and no updater.
 

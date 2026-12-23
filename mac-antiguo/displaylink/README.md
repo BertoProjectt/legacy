@@ -1,6 +1,6 @@
 # DisplayLink en un Mac antiguo: el driver para cada macOS (10.6 a 26)
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: 📚 referencia (✅ probado en Catalina).** Qué driver oficial de **DisplayLink** (monitores, docks y adaptadores USB) se instala en cada macOS, desde **Snow Leopard 10.6.8** hasta **macOS 26 Tahoe**. Los datos salen de los propios instaladores oficiales, sin modificar: el sistema que acepta cada uno, su versión, su firma y su huella SHA-256, para que compruebes que tu copia es la buena.
 

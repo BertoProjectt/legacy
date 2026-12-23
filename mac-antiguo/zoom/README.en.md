@@ -1,6 +1,6 @@
 # Zoom on an old Mac: the last version for each macOS
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: 📚 reference (✅ Zoom Workplace 7.2.5 tested on Catalina).** Which **Zoom Workplace** (the Zoom app for meetings) runs on **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, why on Mojave and earlier the app can no longer join meetings, and how to install it on Catalina from Zoom's own installer.
 

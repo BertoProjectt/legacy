@@ -1,6 +1,6 @@
 # Offline automatic subtitles (Vosk) on macOS 10.15 Catalina — when Whisper won't install
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: ✅ works** with **Vosk** (offline speech recognition). Whisper, faster-whisper and mlx-whisper did **not** install on this Intel Mac with Catalina.
 

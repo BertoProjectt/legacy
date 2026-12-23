@@ -1,6 +1,6 @@
 # Microsoft Teams on an old Mac: what to do when the app stops working
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: 📚 reference, not tested on a Mac.** The Teams app only supports **the three most recent versions of macOS**. Here is how to keep joining classes and meetings on **Catalina, Big Sur and Monterey**, and what happens on **High Sierra and Mojave**.
 

@@ -1,6 +1,6 @@
 # Claude Desktop with its original Electron (19.39) on macOS 10.15 Catalina
 
-🇪🇸 [Versión en español](README.md) · Looking for the full rebuild on Electron 32? See [Claude Desktop on Catalina](../claude-desktop/README.en.md)
+[Versión en español](README.md) · Looking for the full rebuild on Electron 32? See [Claude Desktop on Catalina](../claude-desktop/README.en.md)
 
 > **Status: ✅ launches and loads claude.ai, without computer use.** Claude Desktop needs **macOS 13 Ventura**. This folder takes a different path from [the usual guide](../claude-desktop/README.en.md): instead of moving the app's code to Electron 32, it keeps the app **as it is, with its Electron 45 (Chromium 156)**, and adapts it with bridge dylibs, like [current Chrome](../chrome-actual/README.en.md). You get **"Claude Actual"** next to your usual Claude, with its own data folder.
 >

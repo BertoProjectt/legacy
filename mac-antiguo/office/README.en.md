@@ -1,6 +1,6 @@
 # Microsoft Office on an old Mac: the last version for each macOS
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: 📚 reference (✅ Catalina installer checked).** Which **Microsoft Office** version (Word, Excel, PowerPoint, Outlook and OneNote, for Microsoft 365, Office 2021 or Office 2019) is the last one that installs on **macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur, 12 Monterey and 13 Ventura**, and where to download its official Microsoft installer without upgrading macOS.
 

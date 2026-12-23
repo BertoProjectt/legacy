@@ -1,6 +1,6 @@
 # VLC and HandBrake on an old Mac: which version for each macOS
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: 📚 reference, not tested on a Mac.** Good news: **current VLC** still runs from **Mac OS X 10.7.5**, and **current HandBrake** from **macOS 10.13**. Here is the version of each for **Snow Leopard, El Capitan, Sierra, High Sierra, Mojave, Catalina, Big Sur and Monterey**.
 

@@ -1,6 +1,6 @@
 # Microsoft Teams en un Mac antiguo: qué hacer si la app ya no funciona
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: 📚 referencia, sin probar en un Mac.** La app de Teams solo admite **las tres versiones más recientes de macOS**. Aquí está cómo seguir entrando a clases y reuniones en **Catalina, Big Sur y Monterey**, y qué pasa en **High Sierra y Mojave**.
 

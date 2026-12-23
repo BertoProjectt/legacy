@@ -1,5 +1,5 @@
 # Qué funciona en cada macOS antiguo: datos del buscador (mac-antiguo/que-funciona/).
-# _tools/genbuscador.py escribe con esto las tablas de las dos páginas (ES y EN).
+# _tools/genbuscador.py escribe con esto las tablas de las dos páginas (ES y EN); _tools/genreadme.py, el gráfico de los README.
 # s: ok = probado en un Mac real (solo Catalina) · doc = según el fabricante, sin probar aquí
 #    maybe = sin probar, debería funcionar · no = no funciona · none = sin datos
 # t = texto igual en los dos idiomas; es / en = texto distinto.

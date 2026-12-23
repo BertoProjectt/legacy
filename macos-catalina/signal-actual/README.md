@@ -1,6 +1,6 @@
 # Signal actual (8.38) en macOS 10.15 Catalina
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: ✅ funciona (probado hasta la vinculación con el móvil).** El Signal Desktop actual pide **macOS 13 Ventura**. Estos scripts descargan el Signal oficial y lo adaptan **en tu Mac** con dylibs puente, el mismo kit que [Obsidian actual](../obsidian-actual/), y un parche de una línea para que la ventana no se quede en el logo. Te queda **«Signal»** en Aplicaciones.
 >

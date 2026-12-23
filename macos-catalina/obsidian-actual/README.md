@@ -1,6 +1,6 @@
 # Obsidian actual (1.15) en macOS 10.15 Catalina
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: ✅ funciona.** El Obsidian actual pide **macOS 12 Monterey** (su Electron 43 está compilado para macOS 12). Estos scripts descargan el Obsidian oficial y lo adaptan **en tu Mac** con dylibs puente, el mismo kit que [Discord actual](../discord-actual/). Te queda **«Obsidian»** en Aplicaciones, que abre tus bóvedas de siempre.
 >

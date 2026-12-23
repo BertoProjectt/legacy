@@ -1,6 +1,6 @@
 # What runs on my old Mac: the last version of every app for your macOS
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: 📚 reference (✅ tested on Catalina).** Pick your system and see, in one list, the **last version of Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord, ChatGPT, Obsidian, Signal, Notion, Brave, Postman, Photoshop, Docker, Teams, Minecraft, OBS, Steam, Slack, Blender, Audacity, VLC, Dropbox and more** that runs on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, without upgrading macOS. Each app links to its page with downloads and official sources.
 
@@ -382,7 +382,7 @@ Yes. Claude on the web works in the browser of almost every macOS on this list, 
 Because almost every modern app runs on Chromium or Electron, and each new version drops the oldest macOS releases. The previous version still works: this page tells you the last one for your system.
 
 **Do I have to upgrade macOS to use these apps?**
-No. Everything on this page is about staying on the macOS you have. When an app has no reasonable fix on your system, we mark it ❌.
+No. Everything on this page is about staying on the macOS you have. When an app has no reasonable fix on your system, we mark it as not working.
 
 ## Where the data comes from
 

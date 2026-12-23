@@ -29,13 +29,12 @@
   if (!systems.length) return;
 
   // Estado de cada fila: color de la etiqueta y recuento para el resumen.
-  var kinds = { '✅': 'ok', '📚': 'doc', '❔': 'maybe', '❌': 'no', '—': 'none' };
   systems.forEach(function (s) {
     var n = { ok: 0, doc: 0, maybe: 0, no: 0, none: 0 };
     s.sec.querySelectorAll('tbody tr').forEach(function (tr) {
       var td = tr.lastElementChild;
-      var mark = td.textContent.trim().split(' ')[0];
-      var k = kinds[mark] || 'doc';
+      var icono = td.querySelector('.e'); // el icono de estado: «e e--ok» (los pone _layouts/guide.html)
+      var k = icono ? icono.className.replace('e e--', '') : 'none';
       n[k]++;
       tr.className = 'is-' + k;
       td.innerHTML = '<span class="pill pill--' + k + '">' + td.innerHTML + '</span>';

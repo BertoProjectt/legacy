@@ -1,6 +1,6 @@
 # DisplayLink USB monitor on macOS 10.15 Catalina — real refresh rate and lag
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: ⚠️ works, with stutter.** ASUS MB169B+ over USB 3 with DisplayLink Manager 1.4.0: 1920×1080 at 60 Hz, but the cursor feels like "24 fps" when the CPU is busy.
 

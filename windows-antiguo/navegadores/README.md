@@ -1,6 +1,6 @@
 # Navegador para Windows 7, 8.1 y 10: cuál sigue teniendo parches
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: 📚 referencia, sin probar por nosotros.** En **Windows 7, 8 y 8.1** el navegador con parches de seguridad es **Firefox 115 ESR**, hasta marzo de 2027. **Chrome 109**, **Edge 109** y **Opera 95** son los últimos de su marca y ya no reciben ninguno. En **Windows 10** todos siguen al día.
 

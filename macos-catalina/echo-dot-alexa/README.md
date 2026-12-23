@@ -1,6 +1,6 @@
 # Echo Dot / Alexa con un Mac con Catalina
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: ✅ funciona.** Dos formas de sacar el sonido del Mac por un Echo Dot.
 

@@ -1,6 +1,6 @@
 # Subtítulos automáticos (Vosk) en macOS 10.15 Catalina
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: ✅ funciona** con **Vosk** (reconocimiento de voz sin conexión). Whisper, faster-whisper y mlx-whisper **no** se instalaron en este Mac Intel con Catalina.
 

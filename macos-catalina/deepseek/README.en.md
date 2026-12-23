@@ -1,6 +1,6 @@
 # DeepSeek on macOS 10.15 Catalina
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: ✅ works (tested up to the sign-in screen).** DeepSeek has no Mac app for chatting: only the web and the phone apps (its "DeepSeek Harness" desktop program is a separate agent and only exists for Apple Silicon Macs). The fix is the same as for [WhatsApp](../whatsapp/README.en.md): **Electron 32.3.3**, the last one that starts on Catalina, with **DeepSeek's official chat** (`chat.deepseek.com`) inside. You get a "DeepSeek" app with its original icon in the Dock, without upgrading macOS.
 >

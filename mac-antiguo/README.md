@@ -1,6 +1,6 @@
 # Apps modernas en un Mac antiguo: qué versión funciona en cada macOS
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: 📚 referencia.** Qué versión de cada app funciona en **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, sin actualizar el sistema. Lo marcado ✅ está probado en un Mac real; el resto sale de las notas oficiales de cada fabricante (enlazadas) y se dice claramente cuando no está probado.
 

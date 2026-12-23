@@ -1,6 +1,6 @@
 # ffmpeg en macOS 10.15 Catalina
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: ✅ funciona** con **MacPorts** (ffmpeg 9.0.2). Homebrew no está instalado (y ya no soporta Catalina), y los binarios estáticos modernos piden macOS 12.
 

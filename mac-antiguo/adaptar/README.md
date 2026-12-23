@@ -1,6 +1,6 @@
 # Adapta las guías a tu Mac con Claude Code: el prompt
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: 📚 método.** Las guías de esta web están probadas en **macOS 10.15 Catalina**. Si tu Mac tiene **Big Sur, Monterey, Mojave, High Sierra** (o tu ordenador es otro sistema antiguo), no copies los pasos tal cual: deja que **Claude Code los adapte a tu sistema**. Aquí tienes los prompts para pegar.
 

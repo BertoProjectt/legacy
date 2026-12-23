@@ -6,7 +6,7 @@
 
 Errores: enlaces internos, anclas, imágenes o scripts que no existen; página sin title, descripción o H1; títulos
 o descripciones repetidos; canonical o hreflang mal puestos; JSON-LD inválido; preguntas frecuentes de las portadas
-distintas de las de su JSON-LD; color-mix() o :has() en el CSS; scripts con errores de sintaxis.
+distintas de las de su JSON-LD; color-mix() o :has() en el CSS; emojis en las páginas; scripts con errores de sintaxis.
 Avisos (no fallan): títulos y descripciones que Google cortaría.
 Lo ejecuta GitHub en cada push (.github/workflows/revisar.yml). Solo usa la biblioteca estándar.
 """
@@ -116,6 +116,10 @@ def check_site(site):
                 json.loads(block)
             except ValueError as e:
                 errors.append(f"{name}: JSON-LD inválido ({e})")
+        # ✓ (salida de gh) y ⌘ ⌃ ⌥ (teclas) son texto, no emojis
+        emo = re.findall("[\U0001F000-\U0001FAFF\u2600-\u2712\u2714-\u27BF\u2B00-\u2BFF\uFE0F]", f.read_text(encoding="utf-8"))
+        if emo and not name.startswith("/panel/"):
+            errors.append(f"{name}: emojis en la web ({' '.join(sorted(set(emo)))}); usa un icono (.e en site.css)")
         if "noindex" in p.meta.get("robots", "") or name.startswith("/panel/"):
             continue
         desc = p.meta.get("description", "")

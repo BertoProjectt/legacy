@@ -1,6 +1,6 @@
 # Xcode and Command Line Tools on an old Mac: the last version for each macOS
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: 📚 reference (✅ Command Line Tools 12.4 tested on Catalina).** Which **Xcode** is the last that installs on each macOS, from **High Sierra** to **Monterey**, according to Apple's official release notes. The **Command Line Tools** (clang, git, make, Swift) of the same version are what Homebrew, MacPorts, Node native modules or pip need when they compile.
 

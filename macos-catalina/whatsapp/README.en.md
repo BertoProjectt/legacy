@@ -1,6 +1,6 @@
 # WhatsApp on macOS 10.15 Catalina
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: ✅ works (tested up to the linking QR code).** The official WhatsApp app for Mac needs **macOS 11 Big Sur**, and there's no official version that installs on Catalina. The fix is the same idea as with [Claude Desktop](../claude-desktop/README.en.md): use **Electron 32.3.3**, the last one that launches on Catalina, and put **WhatsApp Web, WhatsApp's official one**, inside it. You get a "WhatsApp" app with its Dock icon, notifications and unread count, without upgrading macOS.
 

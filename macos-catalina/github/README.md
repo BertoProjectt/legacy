@@ -1,6 +1,6 @@
 # GitHub (CLI `gh` y GitHub Desktop) en macOS 10.15 Catalina
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 > **Estado: ✅ funciona.** El CLI **`gh` 2.107.0** (la última) con un puente pequeño, y **GitHub Desktop 3.4.16**, la última versión oficial que acepta Catalina. Con `gh` con la sesión iniciada, Claude Code puede crear repos, pull requests e issues desde el Mac.
 

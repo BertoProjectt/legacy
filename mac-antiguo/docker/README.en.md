@@ -1,6 +1,6 @@
 # Docker Desktop on an old Mac: the last version for each macOS
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: 📚 reference, not tested on a Mac.** Which **Docker Desktop** installs on **macOS 10.14 Mojave, 10.15 Catalina, 11 Big Sur, 12 Monterey and 13 Ventura**, per Docker's official release notes. The current one needs macOS 14.
 

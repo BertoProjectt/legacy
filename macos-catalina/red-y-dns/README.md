@@ -1,6 +1,6 @@
 # Red, DNS y TLS en macOS 10.15 Catalina
 
-🇬🇧 [English version](README.en.md)
+[English version](README.en.md)
 
 Problemas de red que aparecieron al usar apps modernas en Catalina y cómo se resolvieron.
 

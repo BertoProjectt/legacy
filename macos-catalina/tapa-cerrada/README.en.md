@@ -1,6 +1,6 @@
 # Keep the Mac awake with the lid closed while Claude works
 
-🇪🇸 [Versión en español](README.md)
+[Versión en español](README.md)
 
 > **Status: ✅ works.** While a Claude Code session is working, you can close the laptop lid (for example, to carry it in a backpack on your phone's hotspot) and the Mac **does not sleep**. When Claude finishes, it stays awake **30 more minutes** (so you can send it another task from your phone), then everything goes back to normal and the lid sleeps the Mac again.
 
