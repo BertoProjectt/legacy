@@ -168,12 +168,12 @@ code, pre, kbd { font-family: var(--mono); }
 .si { width: 18px; height: 18px; flex: none; background: currentColor; opacity: .55; -webkit-mask: var(--i) center / contain no-repeat; mask: var(--i) center / contain no-repeat; }
 .foot__social a:hover { box-shadow: inset 0 0 0 1.5px var(--ink); }
 .foot__legal { color: var(--muted); font-size: 14px; margin: 8px 0 0; align-self: center; }
-/* Firma de Órbita Webs: todo en blanco, por eso lleva su propio fondo oscuro */
-.foot__by { display: inline-flex; align-items: center; justify-self: end; min-height: 44px; margin-top: 8px; padding: 0 18px; border-radius: 999px; background: #1d1d1f; color: #fff; font-size: 14px; text-decoration: none; transition: background-color .25s var(--ease); }
-.foot__by:hover { background: #3a3a3c; }
+/* Firma de Órbita Webs: «By» y logo en negro, de un solo color y sin fondo */
+.foot__by { display: inline-flex; align-items: center; justify-self: end; min-height: 44px; margin-top: 8px; color: #000; font-size: 14px; text-decoration: none; transition: opacity .25s var(--ease); }
+.foot__by:hover { opacity: .65; }
 .foot__by span { margin-right: 10px; }
-.foot__by img { display: block; width: 48px; height: 28px; margin: 9px 0; }
-@media (min-width: 768px) { .foot__by img { width: 106px; height: 15px; margin: 0; } }
+.foot__by img { display: block; width: 48px; height: 28px; }
+@media (min-width: 768px) { .foot__by img { width: 106px; height: 15px; } }
 
 /* Guide pages (rendered Markdown) */
 .doc { max-width: 860px; margin: 0 auto; padding: 32px 24px 40px; }
@@ -205,7 +205,7 @@ code, pre, kbd { font-family: var(--mono); }
   .apps__grid--top { grid-template-columns: 1fr 1fr; }
   .steps { grid-template-columns: 1fr; gap: 28px; }
   .foot__in { grid-template-columns: 1fr; }
-  .foot__by { justify-self: start; margin-top: 0; }
+  .foot__by { justify-self: start; margin-top: -8px; }
 }
 @media (max-width: 640px) {
   .wrap, .bar__in, .foot__in, .doc { padding-inline: 20px; }
