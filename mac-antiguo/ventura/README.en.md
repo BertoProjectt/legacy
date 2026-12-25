@@ -4,7 +4,7 @@
 
 > **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Spotify, Chrome, Office, Slack, VS Code, Xcode and Photoshop** that runs on **macOS 13 Ventura**, without upgrading the OS. Most apps are still current, but some big ones have already dropped Ventura. We haven't tested this on a Mac running Ventura.
 
-**All 46 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-13-ventura).
+**All 59 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-13-ventura).
 
 ## Last version of each app on Ventura
 
@@ -42,7 +42,7 @@
 | **[Node.js](../node/README.en.md)** | Current (13.5 and later) |
 | **[Python and Homebrew](../python-homebrew/README.en.md)** | uv · Homebrew tier 3 |
 | **[Electron (for your apps)](../electron/README.en.md)** | Current |
-| **[Postman](../../macos-catalina/postman-actual/README.en.md)** | Current (12.42) |
+| **[Postman](../postman-insomnia/README.en.md)** | Current (12.42) |
 | **[OBS Studio](../obs/README.en.md)** | Current (33.0) |
 | **[Audacity](../audacity/README.en.md)** | Current (4.0) |
 | **[VLC](../vlc/README.en.md)** | Current (3.0.x) |
@@ -52,6 +52,19 @@
 | **[Minecraft Java](../minecraft/README.en.md)** | Current, with a Vulkan 1.3 graphics card |
 | **[Dropbox](../dropbox-google-drive/README.en.md)** | Full app |
 | **[Google Drive for desktop](../dropbox-google-drive/README.en.md)** | Current (135) |
+| **[Safari](../safari/README.en.md)** | 18.6 |
+| **[TeamViewer](../teamviewer/README.en.md)** | 15.82.6 |
+| **[VirtualBox](../virtualbox-parallels/README.en.md)** | Current (7.2) |
+| **[Parallels Desktop](../virtualbox-parallels/README.en.md)** | 26.4.1 |
+| **[calibre](../calibre-anki/README.en.md)** | 9.6.0 |
+| **[Anki](../calibre-anki/README.en.md)** | Current |
+| **[Transmission](../transmission-qbittorrent/README.en.md)** | Current |
+| **[qBittorrent](../transmission-qbittorrent/README.en.md)** | Current |
+| **[iTerm2](../utilidades/README.en.md)** | Current |
+| **[Rectangle](../utilidades/README.en.md)** | 1.100 |
+| **[Karabiner-Elements](../utilidades/README.en.md)** | Current |
+| **[Stats](../utilidades/README.en.md)** | Current |
+| **[IINA](../utilidades/README.en.md)** | Current |
 | **[DisplayLink (USB monitors)](../displaylink/README.en.md)** | Manager 14.2.0 (13.5 and later) |
 | **[ffmpeg](../ffmpeg/README.en.md)** | With MacPorts |
 

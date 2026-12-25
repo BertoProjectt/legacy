@@ -53,7 +53,7 @@ Not sure which one you have? Apple menu → **About This Mac**, or in Terminal: 
 | [Signal](../signal/README.en.md) | No data | — No data |
 | [Notion (app)](../notion/README.en.md) | No data | — No data |
 | [Brave](../brave/README.en.md) | **1.41.100** | 📚 Per the vendor |
-| [Postman](../../macos-catalina/postman-actual/README.en.md) | No data | — No data |
+| [Postman](../postman-insomnia/README.en.md) | No data | — No data |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | No data | — No data |
 | [Photoshop](../photoshop/README.en.md) | No data | — No data |
 | [Microsoft Teams](../teams/README.en.md) | No: no browser meets the minimum | ❌ Doesn't work |
@@ -73,6 +73,19 @@ Not sure which one you have? Apple menu → **About This Mac**, or in Terminal: 
 | [Vivaldi](../opera-vivaldi/README.en.md) | No data | — No data |
 | [Bitwarden](../1password-bitwarden/README.en.md) | **2022.12.0** | 📚 Per the vendor |
 | [1Password](../1password-bitwarden/README.en.md) | No data | — No data |
+| [Safari](../safari/README.en.md) | **11.1.2** | 📚 Per the vendor |
+| [TeamViewer](../teamviewer/README.en.md) | No data | — No data |
+| [VirtualBox](../virtualbox-parallels/README.en.md) | No data | — No data |
+| [Parallels Desktop](../virtualbox-parallels/README.en.md) | No data | — No data |
+| [calibre](../calibre-anki/README.en.md) | No data | — No data |
+| [Anki](../calibre-anki/README.en.md) | No data | — No data |
+| [Transmission](../transmission-qbittorrent/README.en.md) | **3.00** | 📚 Per the vendor |
+| [qBittorrent](../transmission-qbittorrent/README.en.md) | No data | — No data |
+| [iTerm2](../utilidades/README.en.md) | No data | — No data |
+| [Rectangle](../utilidades/README.en.md) | **0.64** | 📚 Per the vendor |
+| [Karabiner-Elements](../utilidades/README.en.md) | No data | — No data |
+| [Stats](../utilidades/README.en.md) | No data | — No data |
+| [IINA](../utilidades/README.en.md) | No data | — No data |
 
 More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 
@@ -106,7 +119,7 @@ More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 | [Signal](../signal/README.en.md) | No data | — No data |
 | [Notion (app)](../notion/README.en.md) | No data | — No data |
 | [Brave](../brave/README.en.md) | **1.41.100** | 📚 Per the vendor |
-| [Postman](../../macos-catalina/postman-actual/README.en.md) | No data | — No data |
+| [Postman](../postman-insomnia/README.en.md) | No data | — No data |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | No data | — No data |
 | [Photoshop](../photoshop/README.en.md) | No data | — No data |
 | [Microsoft Teams](../teams/README.en.md) | No: no browser meets the minimum | ❌ Doesn't work |
@@ -126,6 +139,19 @@ More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 | [Vivaldi](../opera-vivaldi/README.en.md) | No data | — No data |
 | [Bitwarden](../1password-bitwarden/README.en.md) | **2022.12.0** | 📚 Per the vendor |
 | [1Password](../1password-bitwarden/README.en.md) | No data | — No data |
+| [Safari](../safari/README.en.md) | **12.1.2** | 📚 Per the vendor |
+| [TeamViewer](../teamviewer/README.en.md) | No data | — No data |
+| [VirtualBox](../virtualbox-parallels/README.en.md) | No data | — No data |
+| [Parallels Desktop](../virtualbox-parallels/README.en.md) | No data | — No data |
+| [calibre](../calibre-anki/README.en.md) | No data | — No data |
+| [Anki](../calibre-anki/README.en.md) | No data | — No data |
+| [Transmission](../transmission-qbittorrent/README.en.md) | **3.00** | 📚 Per the vendor |
+| [qBittorrent](../transmission-qbittorrent/README.en.md) | No data | — No data |
+| [iTerm2](../utilidades/README.en.md) | No data | — No data |
+| [Rectangle](../utilidades/README.en.md) | **0.74** | 📚 Per the vendor |
+| [Karabiner-Elements](../utilidades/README.en.md) | **12.10.0** | 📚 Per the vendor |
+| [Stats](../utilidades/README.en.md) | No data | — No data |
+| [IINA](../utilidades/README.en.md) | No data | — No data |
 
 More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 
@@ -159,7 +185,7 @@ More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 | [Signal](../signal/README.en.md) | Old versions expire | ❌ Doesn't work |
 | [Notion (app)](../notion/README.en.md) | No data | — No data |
 | [Brave](../brave/README.en.md) | **1.57.64** | 📚 Per the vendor |
-| [Postman](../../macos-catalina/postman-actual/README.en.md) | No data | — No data |
+| [Postman](../postman-insomnia/README.en.md) | No data | — No data |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | No data | — No data |
 | [Photoshop](../photoshop/README.en.md) | **21 (2020)** | 📚 Per the vendor |
 | [Microsoft Teams](../teams/README.en.md) | No: no browser meets the minimum | ❌ Doesn't work |
@@ -179,6 +205,19 @@ More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 | [Vivaldi](../opera-vivaldi/README.en.md) | **6.2** | 📚 Per the vendor |
 | [Bitwarden](../1password-bitwarden/README.en.md) | **2023.12.1** | 📚 Per the vendor |
 | [1Password](../1password-bitwarden/README.en.md) | **1Password 7** | 📚 Per the vendor |
+| [Safari](../safari/README.en.md) | **13.1.2** | 📚 Per the vendor |
+| [TeamViewer](../teamviewer/README.en.md) | **15.2** | 📚 Per the vendor |
+| [VirtualBox](../virtualbox-parallels/README.en.md) | **6.1** | 📚 Per the vendor |
+| [Parallels Desktop](../virtualbox-parallels/README.en.md) | **17** | 📚 Per the vendor |
+| [calibre](../calibre-anki/README.en.md) | **3.48.0** | 📚 Per the vendor |
+| [Anki](../calibre-anki/README.en.md) | **24.11 (qt5)** | 📚 Per the vendor |
+| [Transmission](../transmission-qbittorrent/README.en.md) | **4.0.6** | 📚 Per the vendor |
+| [qBittorrent](../transmission-qbittorrent/README.en.md) | **4.3.2** | 📚 Per the vendor |
+| [iTerm2](../utilidades/README.en.md) | **3.3.12** | 📚 Per the vendor |
+| [Rectangle](../utilidades/README.en.md) | **0.74** | 📚 Per the vendor |
+| [Karabiner-Elements](../utilidades/README.en.md) | **12.10.0** | 📚 Per the vendor |
+| [Stats](../utilidades/README.en.md) | No data | — No data |
+| [IINA](../utilidades/README.en.md) | **1.3.5** | 📚 Per the vendor |
 
 More on this system: [macOS 10.13 High Sierra](../high-sierra/README.en.md).
 
@@ -212,7 +251,7 @@ More on this system: [macOS 10.13 High Sierra](../high-sierra/README.en.md).
 | [Signal](../signal/README.en.md) | Old versions expire | ❌ Doesn't work |
 | [Notion (app)](../notion/README.en.md) | No data | — No data |
 | [Brave](../brave/README.en.md) | **1.57.64** | 📚 Per the vendor |
-| [Postman](../../macos-catalina/postman-actual/README.en.md) | No data | — No data |
+| [Postman](../postman-insomnia/README.en.md) | No data | — No data |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | No data | — No data |
 | [Photoshop](../photoshop/README.en.md) | **22 (2021)** | 📚 Per the vendor |
 | [Microsoft Teams](../teams/README.en.md) | No: no browser meets the minimum | ❌ Doesn't work |
@@ -232,6 +271,19 @@ More on this system: [macOS 10.13 High Sierra](../high-sierra/README.en.md).
 | [Vivaldi](../opera-vivaldi/README.en.md) | **6.2** | 📚 Per the vendor |
 | [Bitwarden](../1password-bitwarden/README.en.md) | **2023.12.1** | 📚 Per the vendor |
 | [1Password](../1password-bitwarden/README.en.md) | **1Password 7** | 📚 Per the vendor |
+| [Safari](../safari/README.en.md) | **14.1.2** | 📚 Per the vendor |
+| [TeamViewer](../teamviewer/README.en.md) | **15.42** | 📚 Per the vendor |
+| [VirtualBox](../virtualbox-parallels/README.en.md) | **6.1** | 📚 Per the vendor |
+| [Parallels Desktop](../virtualbox-parallels/README.en.md) | **18.3.2** | 📚 Per the vendor |
+| [calibre](../calibre-anki/README.en.md) | **5.44.0** | 📚 Per the vendor |
+| [Anki](../calibre-anki/README.en.md) | **24.11 (qt5)** | 📚 Per the vendor |
+| [Transmission](../transmission-qbittorrent/README.en.md) | **4.0.6** | 📚 Per the vendor |
+| [qBittorrent](../transmission-qbittorrent/README.en.md) | **4.3.9** | 📚 Per the vendor |
+| [iTerm2](../utilidades/README.en.md) | **3.4.16** | 📚 Per the vendor |
+| [Rectangle](../utilidades/README.en.md) | **0.74** | 📚 Per the vendor |
+| [Karabiner-Elements](../utilidades/README.en.md) | **12.10.0** | 📚 Per the vendor |
+| [Stats](../utilidades/README.en.md) | **2.8.26** | 📚 Per the vendor |
+| [IINA](../utilidades/README.en.md) | **1.3.5** | 📚 Per the vendor |
 
 More on this system: [macOS 10.14 Mojave](../mojave/README.en.md).
 
@@ -265,7 +317,7 @@ More on this system: [macOS 10.14 Mojave](../mojave/README.en.md).
 | [Signal](../../macos-catalina/signal-actual/README.en.md) | **8.38 adapted** | ✅ Tested |
 | [Notion (app)](../../macos-catalina/notion-actual/README.en.md) | **7.48 adapted (the last official one is 4.1.2)** | ✅ Tested |
 | [Brave](../../macos-catalina/brave-actual/README.en.md) | **1.101 adapted (the last official one is 1.69.168)** | ✅ Tested |
-| [Postman](../../macos-catalina/postman-actual/README.en.md) | **12.41 adapted** | ✅ Tested |
+| [Postman](../../macos-catalina/postman-actual/README.en.md) | **12.41 adapted (the last official one is 11.63.0)** | ✅ Tested |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | **Official chat in its own app (Electron 32)** | ✅ Tested |
 | [Photoshop](../photoshop/README.en.md) | **23 (2022)** | 📚 Per the vendor |
 | [Microsoft Teams](../teams/README.en.md) | **On the web, in current Firefox** | 📚 Per the vendor |
@@ -285,6 +337,19 @@ More on this system: [macOS 10.14 Mojave](../mojave/README.en.md).
 | [Vivaldi](../opera-vivaldi/README.en.md) | **6.9** | 📚 Per the vendor |
 | [Bitwarden](../1password-bitwarden/README.en.md) | **2024.12.1** | 📚 Per the vendor |
 | [1Password](../1password-bitwarden/README.en.md) | **8.10.60** | 📚 Per the vendor |
+| [Safari](../safari/README.en.md) | **15.6.1** | 📚 Per the vendor |
+| [TeamViewer](../teamviewer/README.en.md) | **15.47** | 📚 Per the vendor |
+| [VirtualBox](../virtualbox-parallels/README.en.md) | **7.0** | 📚 Per the vendor |
+| [Parallels Desktop](../virtualbox-parallels/README.en.md) | **18.3.2** | 📚 Per the vendor |
+| [calibre](../calibre-anki/README.en.md) | **6.11.0** | 📚 Per the vendor |
+| [Anki](../calibre-anki/README.en.md) | **24.11 (qt5)** | 📚 Per the vendor |
+| [Transmission](../transmission-qbittorrent/README.en.md) | **4.0.6** | 📚 Per the vendor |
+| [qBittorrent](../transmission-qbittorrent/README.en.md) | **4.6.7** | 📚 Per the vendor |
+| [iTerm2](../utilidades/README.en.md) | **3.4.16** | 📚 Per the vendor |
+| [Rectangle](../utilidades/README.en.md) | **1.100** | 📚 Per the vendor |
+| [Karabiner-Elements](../utilidades/README.en.md) | **13.7.0** | 📚 Per the vendor |
+| [Stats](../utilidades/README.en.md) | **2.11.67** | 📚 Per the vendor |
+| [IINA](../utilidades/README.en.md) | **1.4.2** | 📚 Per the vendor |
 
 Every step-by-step Catalina guide: [macOS Catalina](../../macos-catalina/README.en.md).
 
@@ -318,7 +383,7 @@ Every step-by-step Catalina guide: [macOS Catalina](../../macos-catalina/README.
 | [Signal](../signal/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
 | [Notion (app)](../notion/README.en.md) | **6.4.0** | 📚 Per the vendor |
 | [Brave](../brave/README.en.md) | **1.80.125** | 📚 Per the vendor |
-| [Postman](../../macos-catalina/postman-actual/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
+| [Postman](../postman-insomnia/README.en.md) | **12.34.0** | 📚 Per the vendor |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
 | [Photoshop](../photoshop/README.en.md) | **25 (2024)** | 📚 Per the vendor |
 | [Microsoft Teams](../teams/README.en.md) | **On the web, in current Firefox** | 📚 Per the vendor |
@@ -338,6 +403,19 @@ Every step-by-step Catalina guide: [macOS Catalina](../../macos-catalina/README.
 | [Vivaldi](../opera-vivaldi/README.en.md) | **7.5** | 📚 Per the vendor |
 | [Bitwarden](../1password-bitwarden/README.en.md) | **2025.12.0** | 📚 Per the vendor |
 | [1Password](../1password-bitwarden/README.en.md) | **8.10.60** | 📚 Per the vendor |
+| [Safari](../safari/README.en.md) | **16.6.1** | 📚 Per the vendor |
+| [TeamViewer](../teamviewer/README.en.md) | **15.71.4** | 📚 Per the vendor |
+| [VirtualBox](../virtualbox-parallels/README.en.md) | **7.1** | 📚 Per the vendor |
+| [Parallels Desktop](../virtualbox-parallels/README.en.md) | **18.3.2** | 📚 Per the vendor |
+| [calibre](../calibre-anki/README.en.md) | **6.29.0** | 📚 Per the vendor |
+| [Anki](../calibre-anki/README.en.md) | **25.02.7** | 📚 Per the vendor |
+| [Transmission](../transmission-qbittorrent/README.en.md) | **4.1.3** | 📚 Per the vendor |
+| [qBittorrent](../transmission-qbittorrent/README.en.md) | **5.0.5** | 📚 Per the vendor |
+| [iTerm2](../utilidades/README.en.md) | **3.5.14** | 📚 Per the vendor |
+| [Rectangle](../utilidades/README.en.md) | **1.100** | 📚 Per the vendor |
+| [Karabiner-Elements](../utilidades/README.en.md) | **14.13.0** | 📚 Per the vendor |
+| [Stats](../utilidades/README.en.md) | **2.12.16** | 📚 Per the vendor |
+| [IINA](../utilidades/README.en.md) | **1.4.2** | 📚 Per the vendor |
 
 More on this system: [macOS 11 Big Sur](../big-sur/README.en.md).
 
@@ -371,7 +449,7 @@ More on this system: [macOS 11 Big Sur](../big-sur/README.en.md).
 | [Signal](../signal/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
 | [Notion (app)](../notion/README.en.md) | **7.37.1** | 📚 Per the vendor |
 | [Brave](../brave/README.en.md) | **1.92.144** | 📚 Per the vendor |
-| [Postman](../../macos-catalina/postman-actual/README.en.md) | **Current** | 📚 Per the vendor |
+| [Postman](../postman-insomnia/README.en.md) | **Current** | 📚 Per the vendor |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
 | [Photoshop](../photoshop/README.en.md) | **25 (2024)** | 📚 Per the vendor |
 | [Microsoft Teams](../teams/README.en.md) | **On the web, in current Firefox** | 📚 Per the vendor |
@@ -391,6 +469,19 @@ More on this system: [macOS 11 Big Sur](../big-sur/README.en.md).
 | [Vivaldi](../opera-vivaldi/README.en.md) | **8.1** | 📚 Per the vendor |
 | [Bitwarden](../1password-bitwarden/README.en.md) | **2026.11.0** | 📚 Per the vendor |
 | [1Password](../1password-bitwarden/README.en.md) | **Current** | 📚 Per the vendor |
+| [Safari](../safari/README.en.md) | **17.6** | 📚 Per the vendor |
+| [TeamViewer](../teamviewer/README.en.md) | **15.71.4** | 📚 Per the vendor |
+| [VirtualBox](../virtualbox-parallels/README.en.md) | **7.1** | 📚 Per the vendor |
+| [Parallels Desktop](../virtualbox-parallels/README.en.md) | **20.4.1** | 📚 Per the vendor |
+| [calibre](../calibre-anki/README.en.md) | **6.29.0** | 📚 Per the vendor |
+| [Anki](../calibre-anki/README.en.md) | **26.05** | 📚 Per the vendor |
+| [Transmission](../transmission-qbittorrent/README.en.md) | **Current** | 📚 Per the vendor |
+| [qBittorrent](../transmission-qbittorrent/README.en.md) | **5.0.5** | 📚 Per the vendor |
+| [iTerm2](../utilidades/README.en.md) | **3.6.11** | 📚 Per the vendor |
+| [Rectangle](../utilidades/README.en.md) | **1.100** | 📚 Per the vendor |
+| [Karabiner-Elements](../utilidades/README.en.md) | **14.13.0** | 📚 Per the vendor |
+| [Stats](../utilidades/README.en.md) | **3.1.5** | 📚 Per the vendor |
+| [IINA](../utilidades/README.en.md) | **Current** | 📚 Per the vendor |
 
 More on this system: [macOS 12 Monterey](../monterey/README.en.md).
 
@@ -424,7 +515,7 @@ More on this system: [macOS 12 Monterey](../monterey/README.en.md).
 | [Signal](../signal/README.en.md) | **Current (8.39)** | 📚 Per the vendor |
 | [Notion (app)](../notion/README.en.md) | **Current (7.48)** | 📚 Per the vendor |
 | [Brave](../brave/README.en.md) | **Current (1.101)** | 📚 Per the vendor |
-| [Postman](../../macos-catalina/postman-actual/README.en.md) | **Current (12.42)** | 📚 Per the vendor |
+| [Postman](../postman-insomnia/README.en.md) | **Current (12.42)** | 📚 Per the vendor |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
 | [Photoshop](../photoshop/README.en.md) | **26 (2025)** | 📚 Per the vendor |
 | [Microsoft Teams](../teams/README.en.md) | **On the web, in Firefox or Chrome** | 📚 Per the vendor |
@@ -444,6 +535,19 @@ More on this system: [macOS 12 Monterey](../monterey/README.en.md).
 | [Vivaldi](../opera-vivaldi/README.en.md) | **Current** | 📚 Per the vendor |
 | [Bitwarden](../1password-bitwarden/README.en.md) | **Current** | 📚 Per the vendor |
 | [1Password](../1password-bitwarden/README.en.md) | **Current** | 📚 Per the vendor |
+| [Safari](../safari/README.en.md) | **18.6** | 📚 Per the vendor |
+| [TeamViewer](../teamviewer/README.en.md) | **15.82.6** | 📚 Per the vendor |
+| [VirtualBox](../virtualbox-parallels/README.en.md) | **Current (7.2)** | 📚 Per the vendor |
+| [Parallels Desktop](../virtualbox-parallels/README.en.md) | **26.4.1** | 📚 Per the vendor |
+| [calibre](../calibre-anki/README.en.md) | **9.6.0** | 📚 Per the vendor |
+| [Anki](../calibre-anki/README.en.md) | **Current** | 📚 Per the vendor |
+| [Transmission](../transmission-qbittorrent/README.en.md) | **Current** | 📚 Per the vendor |
+| [qBittorrent](../transmission-qbittorrent/README.en.md) | **Current** | 📚 Per the vendor |
+| [iTerm2](../utilidades/README.en.md) | **Current** | 📚 Per the vendor |
+| [Rectangle](../utilidades/README.en.md) | **1.100** | 📚 Per the vendor |
+| [Karabiner-Elements](../utilidades/README.en.md) | **Current** | 📚 Per the vendor |
+| [Stats](../utilidades/README.en.md) | **Current** | 📚 Per the vendor |
+| [IINA](../utilidades/README.en.md) | **Current** | 📚 Per the vendor |
 
 More on this system: [macOS 13 Ventura](../ventura/README.en.md).
 

@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop** que funciona en **macOS 10.13 High Sierra**, sin actualizar el sistema. Sale de las notas oficiales de cada fabricante ([fuentes](../#fuentes)); lo que no está probado en High Sierra se dice.
 
-**Las 46 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1013-high-sierra).
+**Las 59 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1013-high-sierra).
 
 ## Última versión de cada app en High Sierra
 
@@ -43,6 +43,18 @@
 | **[Vivaldi](../opera-vivaldi/)** | **6.2** |
 | **[Bitwarden](../1password-bitwarden/)** | **2023.12.1** |
 | **[1Password](../1password-bitwarden/)** | **1Password 7** |
+| **[Safari](../safari/)** | **13.1.2** |
+| **[TeamViewer](../teamviewer/)** | **15.2** |
+| **[VirtualBox](../virtualbox-parallels/)** | **6.1** |
+| **[Parallels Desktop](../virtualbox-parallels/)** | **17** |
+| **[calibre](../calibre-anki/)** | **3.48.0** |
+| **[Anki](../calibre-anki/)** | **24.11 (qt5)** |
+| **[Transmission](../transmission-qbittorrent/)** | **4.0.6** |
+| **[qBittorrent](../transmission-qbittorrent/)** | **4.3.2** |
+| **[iTerm2](../utilidades/)** | **3.3.12** |
+| **[Rectangle](../utilidades/)** | **0.74** |
+| **[Karabiner-Elements](../utilidades/)** | **12.10.0** |
+| **[IINA](../utilidades/)** | **1.3.5** |
 | **[WhatsApp](../whatsapp/)** | ❔ Web en Firefox 115 ESR, sin probar |
 | **[Signal](../signal/)** | ❌ Las versiones antiguas caducan |
 | **[Obsidian](../obsidian/)** | **1.5.3** |

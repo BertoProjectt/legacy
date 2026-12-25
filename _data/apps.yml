@@ -403,15 +403,15 @@ apps:
   - id: postman
     es: Postman
     en: Postman
-    ref: ../macos-catalina/postman-actual
+    ref: postman-insomnia
     guia: postman-actual
     v:
       el-capitan: {s: none}
       sierra: {s: none}
       high-sierra: {s: none}
       mojave: {s: none}
-      catalina: {s: ok, es: "12.41 adaptado", en: "12.41 adapted"}
-      big-sur: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
+      catalina: {s: ok, es: "12.41 adaptado (el último oficial es el 11.63.0)", en: "12.41 adapted (the last official one is 11.63.0)"}
+      big-sur: {s: doc, t: "12.34.0"}
       monterey: {s: doc, es: "Actual", en: "Current"}
       ventura: {s: doc, es: "Actual (12.42)", en: "Current (12.42)"}
   - id: deepseek
@@ -660,5 +660,174 @@ apps:
       mojave: {s: doc, t: "1Password 7"}
       catalina: {s: doc, t: "8.10.60"}
       big-sur: {s: doc, t: "8.10.60"}
+      monterey: {s: doc, es: "Actual", en: "Current"}
+      ventura: {s: doc, es: "Actual", en: "Current"}
+  - id: safari
+    es: Safari
+    en: Safari
+    ref: safari
+    v:
+      el-capitan: {s: doc, t: "11.1.2"}
+      sierra: {s: doc, t: "12.1.2"}
+      high-sierra: {s: doc, t: "13.1.2"}
+      mojave: {s: doc, t: "14.1.2"}
+      catalina: {s: doc, t: "15.6.1"}
+      big-sur: {s: doc, t: "16.6.1"}
+      monterey: {s: doc, t: "17.6"}
+      ventura: {s: doc, t: "18.6"}
+  - id: teamviewer
+    es: TeamViewer
+    en: TeamViewer
+    ref: teamviewer
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: doc, t: "15.2"}
+      mojave: {s: doc, t: "15.42"}
+      catalina: {s: doc, t: "15.47"}
+      big-sur: {s: doc, t: "15.71.4"}
+      monterey: {s: doc, t: "15.71.4"}
+      ventura: {s: doc, t: "15.82.6"}
+  - id: virtualbox
+    es: VirtualBox
+    en: VirtualBox
+    ref: virtualbox-parallels
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: doc, t: "6.1"}
+      mojave: {s: doc, t: "6.1"}
+      catalina: {s: doc, t: "7.0"}
+      big-sur: {s: doc, t: "7.1"}
+      monterey: {s: doc, t: "7.1"}
+      ventura: {s: doc, es: "Actual (7.2)", en: "Current (7.2)"}
+  - id: parallels
+    es: Parallels Desktop
+    en: Parallels Desktop
+    ref: virtualbox-parallels
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: doc, t: "17"}
+      mojave: {s: doc, t: "18.3.2"}
+      catalina: {s: doc, t: "18.3.2"}
+      big-sur: {s: doc, t: "18.3.2"}
+      monterey: {s: doc, t: "20.4.1"}
+      ventura: {s: doc, t: "26.4.1"}
+  - id: calibre
+    es: calibre
+    en: calibre
+    ref: calibre-anki
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: doc, t: "3.48.0"}
+      mojave: {s: doc, t: "5.44.0"}
+      catalina: {s: doc, t: "6.11.0"}
+      big-sur: {s: doc, t: "6.29.0"}
+      monterey: {s: doc, t: "6.29.0"}
+      ventura: {s: doc, t: "9.6.0"}
+  - id: anki
+    es: Anki
+    en: Anki
+    ref: calibre-anki
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: doc, t: "24.11 (qt5)"}
+      mojave: {s: doc, t: "24.11 (qt5)"}
+      catalina: {s: doc, t: "24.11 (qt5)"}
+      big-sur: {s: doc, t: "25.02.7"}
+      monterey: {s: doc, t: "26.05"}
+      ventura: {s: doc, es: "Actual", en: "Current"}
+  - id: transmission
+    es: Transmission
+    en: Transmission
+    ref: transmission-qbittorrent
+    v:
+      el-capitan: {s: doc, t: "3.00"}
+      sierra: {s: doc, t: "3.00"}
+      high-sierra: {s: doc, t: "4.0.6"}
+      mojave: {s: doc, t: "4.0.6"}
+      catalina: {s: doc, t: "4.0.6"}
+      big-sur: {s: doc, t: "4.1.3"}
+      monterey: {s: doc, es: "Actual", en: "Current"}
+      ventura: {s: doc, es: "Actual", en: "Current"}
+  - id: qbittorrent
+    es: qBittorrent
+    en: qBittorrent
+    ref: transmission-qbittorrent
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: doc, t: "4.3.2"}
+      mojave: {s: doc, t: "4.3.9"}
+      catalina: {s: doc, t: "4.6.7"}
+      big-sur: {s: doc, t: "5.0.5"}
+      monterey: {s: doc, t: "5.0.5"}
+      ventura: {s: doc, es: "Actual", en: "Current"}
+  - id: iterm2
+    es: iTerm2
+    en: iTerm2
+    ref: utilidades
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: doc, t: "3.3.12"}
+      mojave: {s: doc, t: "3.4.16"}
+      catalina: {s: doc, t: "3.4.16"}
+      big-sur: {s: doc, t: "3.5.14"}
+      monterey: {s: doc, t: "3.6.11"}
+      ventura: {s: doc, es: "Actual", en: "Current"}
+  - id: rectangle
+    es: Rectangle
+    en: Rectangle
+    ref: utilidades
+    v:
+      el-capitan: {s: doc, t: "0.64"}
+      sierra: {s: doc, t: "0.74"}
+      high-sierra: {s: doc, t: "0.74"}
+      mojave: {s: doc, t: "0.74"}
+      catalina: {s: doc, t: "1.100"}
+      big-sur: {s: doc, t: "1.100"}
+      monterey: {s: doc, t: "1.100"}
+      ventura: {s: doc, t: "1.100"}
+  - id: karabiner
+    es: Karabiner-Elements
+    en: Karabiner-Elements
+    ref: utilidades
+    v:
+      el-capitan: {s: none}
+      sierra: {s: doc, t: "12.10.0"}
+      high-sierra: {s: doc, t: "12.10.0"}
+      mojave: {s: doc, t: "12.10.0"}
+      catalina: {s: doc, t: "13.7.0"}
+      big-sur: {s: doc, t: "14.13.0"}
+      monterey: {s: doc, t: "14.13.0"}
+      ventura: {s: doc, es: "Actual", en: "Current"}
+  - id: stats
+    es: Stats
+    en: Stats
+    ref: utilidades
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: none}
+      mojave: {s: doc, t: "2.8.26"}
+      catalina: {s: doc, t: "2.11.67"}
+      big-sur: {s: doc, t: "2.12.16"}
+      monterey: {s: doc, t: "3.1.5"}
+      ventura: {s: doc, es: "Actual", en: "Current"}
+  - id: iina
+    es: IINA
+    en: IINA
+    ref: utilidades
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: doc, t: "1.3.5"}
+      mojave: {s: doc, t: "1.3.5"}
+      catalina: {s: doc, t: "1.4.2"}
+      big-sur: {s: doc, t: "1.4.2"}
       monterey: {s: doc, es: "Actual", en: "Current"}
       ventura: {s: doc, es: "Actual", en: "Current"}

@@ -21,7 +21,7 @@
 
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
 
-**También para tu macOS:** [Photoshop](../photoshop/) · [Microsoft Teams](../teams/) · [Minecraft Java](../minecraft/) · [Docker Desktop](../docker/) · [OBS Studio](../obs/) · [Steam](../steam/) · [Slack](../slack/) · [Blender](../blender/) · [Audacity](../audacity/) · [VLC y HandBrake](../vlc/) · [Dropbox y Google Drive](../dropbox-google-drive/).
+**También para tu macOS:** [Safari](../safari/) · [WhatsApp](../whatsapp/) · [Office](../office/) · [Discord](../discord/) · [Zoom](../zoom/) · [ChatGPT en Mac Intel](../chatgpt-intel/) · [Photoshop](../photoshop/) · [Microsoft Teams](../teams/) · [Slack](../slack/) · [Steam](../steam/) · [Minecraft](../minecraft/) · [OBS Studio](../obs/) · [VLC](../vlc/) · [Notion](../notion/) · [1Password y Bitwarden](../1password-bitwarden/) · [Dropbox y Google Drive](../dropbox-google-drive/) · [todas las demás](../).
 
 **En resumen: en un Mac antiguo, Firefox.** Mozilla sigue sacando Firefox para macOS 10.15 o superior, y para 10.12–10.14 mantiene **Firefox 115 ESR** con parches de seguridad **hasta marzo de 2027**. Chrome, en cambio, se queda congelado en la última versión que admitía tu macOS y deja de recibir parches.
 
@@ -53,9 +53,18 @@ Para ver tu versión: menú **Chrome → Acerca de Google Chrome**, o en la Term
 - **10.15 Catalina, 11 Big Sur, 12 Monterey:** el **Firefox actual** (162 en diciembre de 2026) pide macOS 10.15 o superior. Descárgalo de [firefox.com](https://www.firefox.com).
 - **10.12 Sierra, 10.13 High Sierra, 10.14 Mojave:** **Firefox 115 ESR**. Mozilla lo ofrece automáticamente al descargar desde esos sistemas y le da parches de seguridad hasta marzo de 2027.
 
-## Safari
+## Safari, Edge, Brave, Opera y Vivaldi en cada macOS
 
-Safari va con el sistema y no se puede actualizar aparte. En Catalina la última es **Safari 15.6.1** (2022); cada vez más webs dejan de funcionar bien en ella. Úsala solo de reserva.
+| macOS | [Safari](../safari/) | [Edge](../edge/) | [Brave](../brave/) | [Opera](../opera-vivaldi/) | [Vivaldi](../opera-vivaldi/) |
+|---|---|---|---|---|---|
+| 10.13 High Sierra | 13.1.2 | 116 | 1.57.64 | 102 | 6.2 |
+| 10.14 Mojave | 14.1.2 | 116 | 1.57.64 | 102 | 6.2 |
+| **10.15 Catalina** | 15.6.1 | 128 | 1.69.168 · [1.101 adaptado](../../macos-catalina/brave-actual/) ✅ | 114 | 6.9 |
+| 11 Big Sur | 16.6.1 | 138 | 1.80.125 | 122 | 7.5 |
+| 12 Monterey | 17.6 | 150 | 1.92.144 | 134 | 8.1 |
+| 13 Ventura | 18.6 | Actual | Actual | Actual | Actual |
+
+Todos menos Safari son Chromium por dentro: dejan tu macOS a la vez que Chrome. Safari va con el sistema y no se puede actualizar aparte: si las webs te fallan en él, mira [qué hacer con Safari en un Mac antiguo](../safari/).
 
 ## ¿Y las apps hechas con Chromium?
 
@@ -74,6 +83,15 @@ Big Sur: Chrome 138. Monterey: Chrome 150.
 
 **¿Qué navegador es más seguro en un Mac antiguo?**
 Firefox: el actual en 10.15 o superior, y Firefox 115 ESR (parches hasta marzo de 2027) en 10.12–10.14.
+
+**¿Cuál es la última versión de Microsoft Edge para Monterey o Big Sur?**
+Edge 150 en Monterey y Edge 138 en Big Sur. Los instaladores oficiales están en la [página de Edge](../edge/).
+
+**¿Cuál es la última versión de Brave para Catalina?**
+La oficial es la 1.69.168. También puedes adaptar la actual con [la guía de Brave en Catalina](../../macos-catalina/brave-actual/).
+
+**¿Hasta cuándo funcionará Chrome en macOS Ventura?**
+Google no ha dado fecha. En diciembre de 2026 la versión actual sigue pidiendo macOS 13, así que en Ventura se actualiza con normalidad.
 
 **¿Funciona claude.ai en un Mac antiguo?**
 Sí, en cualquiera de estos navegadores. Para la app de escritorio, ver [Claude Desktop en un Mac antiguo](../claude-desktop/).

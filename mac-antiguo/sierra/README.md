@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia.** La última versión de **Chrome, Firefox, Spotify, VS Code, GitHub Desktop y Claude** que funciona en **macOS 10.12 Sierra** y **OS X 10.11 El Capitan**, los sistemas de muchos Mac de 2008 a 2010, sin actualizar. Sale de las notas oficiales y del código fuente de cada fabricante ([fuentes](#fuentes)); nada de esto está probado en Sierra ni en El Capitan, y se dice.
 
-**Las 46 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1012-sierra).
+**Las 59 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1012-sierra).
 
 ## Última versión de cada app en Sierra y El Capitan
 
@@ -38,6 +38,10 @@
 | **[Brave](../brave/)** | **1.41.100** | **1.41.100** |
 | **[Microsoft Edge](../edge/)** | **103** | **103** |
 | **[Bitwarden](../1password-bitwarden/)** | **2022.12.0** | **2022.12.0** |
+| **[Safari](../safari/)** | **12.1.2** | **11.1.2** |
+| **[Transmission](../transmission-qbittorrent/)** | **3.00** | **3.00** |
+| **[Rectangle](../utilidades/)** | **0.74** | **0.64** |
+| **[Karabiner-Elements](../utilidades/)** | **12.10.0** | Sin datos |
 | **[WhatsApp](../whatsapp/)** | ❔ Web en Firefox 115 ESR, sin probar | Sin datos |
 | **[Obsidian](../obsidian/)** | **1.1.8** | **1.1.8** |
 | **[Electron](../electron/)** (para tus apps) | 19 (desde Electron 20 pide 10.13) | 19 |

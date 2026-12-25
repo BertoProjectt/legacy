@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Spotify, Chrome, Office, Slack, VS Code, Xcode y Photoshop** que funciona en **macOS 13 Ventura**, sin actualizar el sistema. Casi todo sigue al día, pero ya hay apps importantes que han dejado Ventura. No lo hemos probado en un Mac con Ventura.
 
-**Las 46 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-13-ventura).
+**Las 59 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-13-ventura).
 
 ## Última versión de cada app en Ventura
 
@@ -42,7 +42,7 @@
 | **[Node.js](../node/)** | Actual (desde 13.5) |
 | **[Python y Homebrew](../python-homebrew/)** | uv · Homebrew nivel 3 |
 | **[Electron (para tus apps)](../electron/)** | Actual |
-| **[Postman](../../macos-catalina/postman-actual/)** | Actual (12.42) |
+| **[Postman](../postman-insomnia/)** | Actual (12.42) |
 | **[OBS Studio](../obs/)** | Actual (33.0) |
 | **[Audacity](../audacity/)** | Actual (4.0) |
 | **[VLC](../vlc/)** | Actual (3.0.x) |
@@ -52,6 +52,19 @@
 | **[Minecraft Java](../minecraft/)** | Actual, con gráfica compatible con Vulkan 1.3 |
 | **[Dropbox](../dropbox-google-drive/)** | App completa |
 | **[Google Drive para ordenador](../dropbox-google-drive/)** | Actual (135) |
+| **[Safari](../safari/)** | 18.6 |
+| **[TeamViewer](../teamviewer/)** | 15.82.6 |
+| **[VirtualBox](../virtualbox-parallels/)** | Actual (7.2) |
+| **[Parallels Desktop](../virtualbox-parallels/)** | 26.4.1 |
+| **[calibre](../calibre-anki/)** | 9.6.0 |
+| **[Anki](../calibre-anki/)** | Actual |
+| **[Transmission](../transmission-qbittorrent/)** | Actual |
+| **[qBittorrent](../transmission-qbittorrent/)** | Actual |
+| **[iTerm2](../utilidades/)** | Actual |
+| **[Rectangle](../utilidades/)** | 1.100 |
+| **[Karabiner-Elements](../utilidades/)** | Actual |
+| **[Stats](../utilidades/)** | Actual |
+| **[IINA](../utilidades/)** | Actual |
 | **[DisplayLink (monitores USB)](../displaylink/)** | Manager 14.2.0 (desde 13.5) |
 | **[ffmpeg](../ffmpeg/)** | Con MacPorts |
 

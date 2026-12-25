@@ -4,7 +4,7 @@
 
 > **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 12 Monterey**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on Monterey is labelled.
 
-**All 46 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-12-monterey).
+**All 59 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-12-monterey).
 
 > **Want the current version of an app that asks for macOS 13 (Chrome, Discord, Signal, Notion, the ChatGPT app…)?** On Catalina we adapted them with bridge dylibs ([see the list](../../macos-catalina/README.en.md)). On Monterey fewer functions are missing, and [the adaptation prompt](../adaptar/README.en.md) tells Claude Code how to do the same. Untested on Monterey.
 
@@ -45,10 +45,24 @@
 | **[Vivaldi](../opera-vivaldi/README.en.md)** | **8.1** |
 | **[Bitwarden](../1password-bitwarden/README.en.md)** | **2026.11.0** |
 | **[1Password](../1password-bitwarden/README.en.md)** | Current |
+| **[Safari](../safari/README.en.md)** | **17.6** |
+| **[TeamViewer](../teamviewer/README.en.md)** | **15.71.4** |
+| **[VirtualBox](../virtualbox-parallels/README.en.md)** | **7.1** |
+| **[Parallels Desktop](../virtualbox-parallels/README.en.md)** | **20.4.1** |
+| **[calibre](../calibre-anki/README.en.md)** | **6.29.0** |
+| **[Anki](../calibre-anki/README.en.md)** | **26.05** |
+| **[Transmission](../transmission-qbittorrent/README.en.md)** | Current |
+| **[qBittorrent](../transmission-qbittorrent/README.en.md)** | **5.0.5** |
+| **[iTerm2](../utilidades/README.en.md)** | **3.6.11** |
+| **[Rectangle](../utilidades/README.en.md)** | **1.100** |
+| **[Karabiner-Elements](../utilidades/README.en.md)** | **14.13.0** |
+| **[Stats](../utilidades/README.en.md)** | **3.1.5** |
+| **[IINA](../utilidades/README.en.md)** | Current |
 | **[WhatsApp](../whatsapp/README.en.md)** | Official app (needs 12.1) |
 | **[Signal](../signal/README.en.md)** | ❔ Untested; the Catalina method should work |
 | **[Notion (app)](../notion/README.en.md)** | **7.37.1** |
 | **[Obsidian](../obsidian/README.en.md)** | **1.15.1** |
+| **[Postman](../postman-insomnia/README.en.md)** | Current |
 | **[Electron](../electron/README.en.md)** (for your own apps) | 43 (Electron 44 and later need macOS 13) |
 | **[Node.js](../node/README.en.md)** (official binaries) | 22 |
 | **[DisplayLink](../displaylink/README.en.md)** (USB monitors) | **Manager 1.9.0 (12.0–12.2) · 1.11.0 (12.3+)** |
@@ -91,6 +105,12 @@ Current Firefox, which still supports Monterey. Chrome stopped at 150.
 
 **What is the last VS Code for Monterey?**
 1.151 (December 2026) still declares macOS 12.0 as its minimum, but Microsoft no longer supports even macOS 13 and 14. It uses Electron 43, the last one for Monterey: once VS Code moves to Electron 44 it will need macOS 13. If it works for you, turn off automatic updates.
+
+**What is the last version of Office for Monterey?**
+16.89.1, from September 2024. The official installer and the steps are on the [Office page](../office/README.en.md).
+
+**Why won't Microsoft Edge open on Monterey?**
+Because it updated itself to 151, which needs macOS 13. Install 150 from [the Edge page](../edge/README.en.md); it may update itself again, and that page covers what to do.
 
 **What is the last Spotify for Monterey?**
 Spotify 1.2.98.301. The current version needs macOS 13; the [Spotify table](../spotify/README.en.md) explains how to install the right one.

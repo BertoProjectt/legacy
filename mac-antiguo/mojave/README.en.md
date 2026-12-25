@@ -4,7 +4,7 @@
 
 > **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 10.14 Mojave**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on Mojave is labelled.
 
-**All 46 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1014-mojave).
+**All 59 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1014-mojave).
 
 ## Last version of each app on Mojave
 
@@ -43,6 +43,19 @@
 | **[Vivaldi](../opera-vivaldi/README.en.md)** | **6.2** |
 | **[Bitwarden](../1password-bitwarden/README.en.md)** | **2023.12.1** |
 | **[1Password](../1password-bitwarden/README.en.md)** | **1Password 7** |
+| **[Safari](../safari/README.en.md)** | **14.1.2** |
+| **[TeamViewer](../teamviewer/README.en.md)** | **15.42** |
+| **[VirtualBox](../virtualbox-parallels/README.en.md)** | **6.1** |
+| **[Parallels Desktop](../virtualbox-parallels/README.en.md)** | **18.3.2** |
+| **[calibre](../calibre-anki/README.en.md)** | **5.44.0** |
+| **[Anki](../calibre-anki/README.en.md)** | **24.11 (qt5)** |
+| **[Transmission](../transmission-qbittorrent/README.en.md)** | **4.0.6** |
+| **[qBittorrent](../transmission-qbittorrent/README.en.md)** | **4.3.9** |
+| **[iTerm2](../utilidades/README.en.md)** | **3.4.16** |
+| **[Rectangle](../utilidades/README.en.md)** | **0.74** |
+| **[Karabiner-Elements](../utilidades/README.en.md)** | **12.10.0** |
+| **[Stats](../utilidades/README.en.md)** | **2.8.26** |
+| **[IINA](../utilidades/README.en.md)** | **1.3.5** |
 | **[WhatsApp](../whatsapp/README.en.md)** | ❔ Web in Firefox 115 ESR, untested |
 | **[Signal](../signal/README.en.md)** | ❌ Old versions expire |
 | **[Obsidian](../obsidian/README.en.md)** | **1.5.3** |

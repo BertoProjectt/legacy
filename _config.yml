@@ -736,6 +736,104 @@ defaults:
       locale: es_ES
       description: "Qué apps funcionan en macOS 13 Ventura en 2026 y su última versión: Office 16.101, Slack, Xcode 15.2, VS Code, Docker, Photoshop, Chrome y Claude."
   - scope:
+      path: "mac-antiguo/teamviewer/README.en.md"
+    values:
+      title: "TeamViewer for old Macs: the last version for each macOS"
+      lang: en
+      locale: en_US
+      description: "The last TeamViewer version for High Sierra, Mojave, Catalina, Big Sur, Monterey and Ventura, with official download and SHA-256. The current one needs macOS 14."
+  - scope:
+      path: "mac-antiguo/teamviewer/README.md"
+    values:
+      title: "TeamViewer para Mac antiguo: la última versión por macOS"
+      lang: es
+      locale: es_ES
+      description: "La última versión de TeamViewer para High Sierra, Mojave, Catalina, Big Sur, Monterey y Ventura, con descarga oficial y SHA-256. El actual pide macOS 14."
+  - scope:
+      path: "mac-antiguo/virtualbox-parallels/README.en.md"
+    values:
+      title: "VirtualBox and Parallels on old Macs: last version per macOS"
+      lang: en
+      locale: en_US
+      description: "The last version of VirtualBox, Parallels Desktop, VMware Fusion and UTM for Mojave, Catalina, Big Sur, Monterey and Ventura, with official downloads."
+  - scope:
+      path: "mac-antiguo/virtualbox-parallels/README.md"
+    values:
+      title: "VirtualBox y Parallels en Mac antiguo: última versión por macOS"
+      lang: es
+      locale: es_ES
+      description: "La última versión de VirtualBox, Parallels Desktop, VMware Fusion y UTM para Mojave, Catalina, Big Sur, Monterey y Ventura, con descargas oficiales."
+  - scope:
+      path: "mac-antiguo/calibre-anki/README.en.md"
+    values:
+      title: "calibre and Anki for old Macs: the last version per macOS"
+      lang: en
+      locale: en_US
+      description: "The last calibre and Anki versions for High Sierra, Mojave, Catalina, Big Sur, Monterey and Ventura, with official downloads and their SHA-256."
+  - scope:
+      path: "mac-antiguo/calibre-anki/README.md"
+    values:
+      title: "calibre y Anki para Mac antiguo: la última versión por macOS"
+      lang: es
+      locale: es_ES
+      description: "La última versión de calibre y de Anki para High Sierra, Mojave, Catalina, Big Sur, Monterey y Ventura, con descargas oficiales y su SHA-256."
+  - scope:
+      path: "mac-antiguo/transmission-qbittorrent/README.en.md"
+    values:
+      title: "Transmission and qBittorrent on old Macs: last version"
+      lang: en
+      locale: en_US
+      description: "The last Transmission and qBittorrent versions for High Sierra, Mojave, Catalina, Big Sur and Monterey, with the official download and SHA-256."
+  - scope:
+      path: "mac-antiguo/transmission-qbittorrent/README.md"
+    values:
+      title: "Transmission y qBittorrent en Mac antiguo: última versión"
+      lang: es
+      locale: es_ES
+      description: "La última versión de Transmission y qBittorrent para High Sierra, Mojave, Catalina, Big Sur y Monterey, con la descarga oficial y su SHA-256."
+  - scope:
+      path: "mac-antiguo/safari/README.en.md"
+    values:
+      title: "Safari won't update on an old Mac: last version and the fix"
+      lang: en
+      locale: en_US
+      description: "The last Safari for each macOS, El Capitan to Ventura, why it no longer updates, and how to open the sites that fail without changing your system."
+  - scope:
+      path: "mac-antiguo/safari/README.md"
+    values:
+      title: "Safari no se actualiza en Mac antiguo: última versión y solución"
+      lang: es
+      locale: es_ES
+      description: "El último Safari para cada macOS, de El Capitan a Ventura, por qué ya no se actualiza y cómo abrir las webs que fallan sin cambiar de sistema."
+  - scope:
+      path: "mac-antiguo/postman-insomnia/README.en.md"
+    values:
+      title: "Postman and Insomnia on old Macs: last version per macOS"
+      lang: en
+      locale: en_US
+      description: "The last Postman and Insomnia versions for Mojave, Catalina, Big Sur and Monterey, with official downloads, plus current Postman adapted to Catalina."
+  - scope:
+      path: "mac-antiguo/postman-insomnia/README.md"
+    values:
+      title: "Postman e Insomnia en Mac antiguo: última versión por macOS"
+      lang: es
+      locale: es_ES
+      description: "La última versión de Postman e Insomnia para Mojave, Catalina, Big Sur y Monterey, con descargas oficiales, y el Postman actual adaptado a Catalina."
+  - scope:
+      path: "mac-antiguo/utilidades/README.en.md"
+    values:
+      title: "Rectangle, iTerm2, Karabiner and Stats for old Macs"
+      lang: en
+      locale: en_US
+      description: "The last version of iTerm2, Rectangle, Karabiner-Elements, Stats, BetterDisplay and IINA for High Sierra, Mojave, Catalina, Big Sur and Monterey."
+  - scope:
+      path: "mac-antiguo/utilidades/README.md"
+    values:
+      title: "Rectangle, iTerm2, Karabiner y Stats para Mac antiguo"
+      lang: es
+      locale: es_ES
+      description: "La última versión de iTerm2, Rectangle, Karabiner-Elements, Stats, BetterDisplay e IINA para High Sierra, Mojave, Catalina, Big Sur y Monterey."
+  - scope:
       path: "mac-antiguo/slack/README.en.md"
     values:
       title: "Slack on an old Mac: the app won't let you in? What works"

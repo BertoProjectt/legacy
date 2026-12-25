@@ -260,3 +260,38 @@
   en: "Apps for macOS 13 Ventura"
   es_txt: "La última versión de cada app en Ventura."
   en_txt: "The last version of each app on Ventura."
+- dir: mac-antiguo/teamviewer
+  es: "TeamViewer en Mac antiguo"
+  en: "TeamViewer on an old Mac"
+  es_txt: "La última versión que admite cada macOS."
+  en_txt: "The last version each macOS accepts."
+- dir: mac-antiguo/virtualbox-parallels
+  es: "VirtualBox y Parallels en Mac antiguo"
+  en: "VirtualBox and Parallels on an old Mac"
+  es_txt: "Qué máquina virtual abre en cada macOS."
+  en_txt: "Which virtual machine app opens on each macOS."
+- dir: mac-antiguo/calibre-anki
+  es: "calibre y Anki en Mac antiguo"
+  en: "calibre and Anki on an old Mac"
+  es_txt: "Libros electrónicos y tarjetas de estudio, macOS a macOS."
+  en_txt: "E-books and flashcards, macOS by macOS."
+- dir: mac-antiguo/transmission-qbittorrent
+  es: "Transmission y qBittorrent en Mac antiguo"
+  en: "Transmission and qBittorrent on an old Mac"
+  es_txt: "El último cliente de torrents para tu macOS."
+  en_txt: "The last torrent client for your macOS."
+- dir: mac-antiguo/safari
+  es: "Safari en Mac antiguo"
+  en: "Safari on an old Mac"
+  es_txt: "El último Safari de cada macOS y qué hacer si una web no carga."
+  en_txt: "The last Safari for each macOS and what to do when a site won't load."
+- dir: mac-antiguo/postman-insomnia
+  es: "Postman e Insomnia en Mac antiguo"
+  en: "Postman and Insomnia on an old Mac"
+  es_txt: "Probar APIs en High Sierra, Catalina o Big Sur."
+  en_txt: "Test APIs on High Sierra, Catalina or Big Sur."
+- dir: mac-antiguo/utilidades
+  es: "Utilidades para Mac antiguo"
+  en: "Utilities for an old Mac"
+  es_txt: "iTerm2, Rectangle, Karabiner, Stats, BetterDisplay e IINA."
+  en_txt: "iTerm2, Rectangle, Karabiner, Stats, BetterDisplay and IINA."

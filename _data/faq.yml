@@ -123,6 +123,12 @@ mac-antiguo/navegadores/README.md:
   a: 'Big Sur: Chrome 138. Monterey: Chrome 150.'
 - q: ¿Qué navegador es más seguro en un Mac antiguo?
   a: 'Firefox: el actual en 10.15 o superior, y Firefox 115 ESR (parches hasta marzo de 2027) en 10.12–10.14.'
+- q: ¿Cuál es la última versión de Microsoft Edge para Monterey o Big Sur?
+  a: Edge 150 en Monterey y Edge 138 en Big Sur. Los instaladores oficiales están en la página de Edge.
+- q: ¿Cuál es la última versión de Brave para Catalina?
+  a: La oficial es la 1.69.168. También puedes adaptar la actual con la guía de Brave en Catalina.
+- q: ¿Hasta cuándo funcionará Chrome en macOS Ventura?
+  a: Google no ha dado fecha. En diciembre de 2026 la versión actual sigue pidiendo macOS 13, así que en Ventura se actualiza con normalidad.
 - q: ¿Funciona claude.ai en un Mac antiguo?
   a: Sí, en cualquiera de estos navegadores. Para la app de escritorio, ver Claude Desktop en un Mac antiguo.
 - q: ¿Puedo descargar todavía Chrome 128 para Catalina (o Chrome 138 para Big Sur)?
@@ -138,6 +144,12 @@ mac-antiguo/navegadores/README.en.md:
   a: 'Big Sur: Chrome 138. Monterey: Chrome 150.'
 - q: Which browser is safest on an old Mac?
   a: 'Firefox: the current one on 10.15 or later, and Firefox 115 ESR (patched until March 2027) on 10.12–10.14.'
+- q: What is the last Microsoft Edge for Monterey or Big Sur?
+  a: Edge 150 on Monterey and Edge 138 on Big Sur. The official installers are on the Edge page.
+- q: What is the last Brave version for Catalina?
+  a: The official one is 1.69.168. You can also adapt the current one with the Brave on Catalina guide.
+- q: How long will Chrome work on macOS Ventura?
+  a: Google hasn't given a date. In December 2026 the current version still asks for macOS 13, so on Ventura it updates as usual.
 - q: Does claude.ai work on an old Mac?
   a: Yes, in any of these browsers. For the desktop app, see Claude Desktop on an old Mac.
 - q: Can I still download Chrome 128 for Catalina (or Chrome 138 for Big Sur)?
@@ -299,6 +311,10 @@ mac-antiguo/monterey/README.md:
   a: El Firefox actual, que sigue admitiendo Monterey. Chrome se quedó en la 150.
 - q: ¿Cuál es la última VS Code para Monterey?
   a: 'La 1.151 (diciembre de 2026) todavía declara macOS 12.0 como mínimo, pero Microsoft ya no da soporte ni a macOS 13 y 14. Usa Electron 43, el último para Monterey: cuando VS Code pase a Electron 44, pedirá macOS 13. Si te funciona bien, desactiva las actualizaciones automáticas.'
+- q: ¿Cuál es la última versión de Office para Monterey?
+  a: La 16.89.1, de septiembre de 2024. El instalador oficial y los pasos están en la página de Office.
+- q: ¿Por qué Microsoft Edge no abre en Monterey?
+  a: Porque se actualizó a la 151, que pide macOS 13. Instala la 150 desde la página de Edge; puede volver a actualizarse, y allí te contamos qué hacer.
 - q: ¿Cuál es la última Spotify para Monterey?
   a: Spotify 1.2.98.301. La versión actual pide macOS 13; la tabla de Spotify explica cómo instalar la correcta.
 - q: ¿Cuál es el último GitHub Desktop para Monterey?
@@ -316,6 +332,10 @@ mac-antiguo/monterey/README.en.md:
   a: Current Firefox, which still supports Monterey. Chrome stopped at 150.
 - q: What is the last VS Code for Monterey?
   a: '1.151 (December 2026) still declares macOS 12.0 as its minimum, but Microsoft no longer supports even macOS 13 and 14. It uses Electron 43, the last one for Monterey: once VS Code moves to Electron 44 it will need macOS 13. If it works for you, turn off automatic updates.'
+- q: What is the last version of Office for Monterey?
+  a: 16.89.1, from September 2024. The official installer and the steps are on the Office page.
+- q: Why won't Microsoft Edge open on Monterey?
+  a: Because it updated itself to 151, which needs macOS 13. Install 150 from the Edge page; it may update itself again, and that page covers what to do.
 - q: What is the last Spotify for Monterey?
   a: Spotify 1.2.98.301. The current version needs macOS 13; the Spotify table explains how to install the right one.
 - q: What is the last GitHub Desktop for Monterey?
@@ -1198,6 +1218,172 @@ mac-antiguo/ventura/README.en.md:
   a: Google hasn't announced a date. Chrome 151 dropped Monterey in July 2026 and has asked for macOS 13 since then, so Ventura is next in line.
 - q: What is the last Safari for Ventura?
   a: Safari 18.6. Safari 26 needs macOS 14 or later.
+mac-antiguo/teamviewer/README.md:
+- q: ¿Cuál es la última versión de TeamViewer para macOS Catalina?
+  a: La 15.47, según TeamViewer. Homebrew servía la 15.42.4, que es la que enlazamos porque conocemos su SHA-256.
+- q: ¿Cuál es la última versión de TeamViewer para Monterey y Big Sur?
+  a: La 15.71.4 en los dos.
+- q: ¿Funciona TeamViewer en High Sierra?
+  a: La última para macOS 10.13 es la 15.2. Es muy antigua y puede no conectar con versiones nuevas.
+- q: ¿Qué macOS pide el TeamViewer actual?
+  a: macOS 14 Sonoma. En Ventura, la última es la 15.82.6.
+- q: ¿Por qué solo se ve el fondo de escritorio de mi Mac?
+  a: Falta el permiso de grabación de pantalla. Dáselo en Seguridad y privacidad, y vuelve a abrir TeamViewer.
+mac-antiguo/teamviewer/README.en.md:
+- q: What is the last TeamViewer version for macOS Catalina?
+  a: 15.47, according to TeamViewer. Homebrew served 15.42.4, which is the one we link because we know its SHA-256.
+- q: What is the last TeamViewer version for Monterey and Big Sur?
+  a: 15.71.4 on both.
+- q: Does TeamViewer work on High Sierra?
+  a: The last one for macOS 10.13 is 15.2. It is very old and may not connect to new versions.
+- q: Which macOS does the current TeamViewer need?
+  a: macOS 14 Sonoma. On Ventura the last one is 15.82.6.
+- q: Why does the other person only see my desktop background?
+  a: The Screen Recording permission is missing. Allow it in Security & Privacy and open TeamViewer again.
+mac-antiguo/virtualbox-parallels/README.md:
+- q: ¿Cuál es la última versión de VirtualBox para macOS Catalina?
+  a: La rama 7.0. La guía oficial de VirtualBox 7.1 ya empieza en macOS 11 Big Sur.
+- q: ¿Qué VirtualBox funciona en Monterey o Big Sur?
+  a: La 7.1. Su guía incluye macOS 11 y 12 en Mac Intel; la de la 7.2 empieza en macOS 13.
+- q: ¿Qué Parallels funciona en macOS Catalina?
+  a: Parallels Desktop 18. La versión 19 pide macOS 12 Monterey.
+- q: ¿Qué Parallels funciona en Monterey?
+  a: Parallels Desktop 20. La 26 pide macOS 13 y la 27, macOS 14.
+- q: ¿VMware Fusion es gratis?
+  a: Sí, desde 2024. En Monterey sirve la 13.5.2 y en Ventura la 13.6.4.
+- q: ¿Puedo usar una app moderna de Mac dentro de una máquina virtual?
+  a: En teoría sí, con un macOS más nuevo dentro, pero va lento porque no hay aceleración gráfica. Suele salir mejor buscar la versión que abre en tu sistema.
+mac-antiguo/virtualbox-parallels/README.en.md:
+- q: What is the last VirtualBox version for macOS Catalina?
+  a: The 7.0 branch. The official VirtualBox 7.1 guide starts at macOS 11 Big Sur.
+- q: Which VirtualBox works on Monterey or Big Sur?
+  a: 7.1. Its guide lists macOS 11 and 12 on Intel Macs; the 7.2 guide starts at macOS 13.
+- q: Which Parallels works on macOS Catalina?
+  a: Parallels Desktop 18. Version 19 needs macOS 12 Monterey.
+- q: Which Parallels works on Monterey?
+  a: Parallels Desktop 20. Version 26 needs macOS 13 and version 27 needs macOS 14.
+- q: Is VMware Fusion free?
+  a: Yes, since 2024. On Monterey use 13.5.2 and on Ventura 13.6.4.
+- q: Can I run a modern Mac app inside a virtual machine?
+  a: In theory yes, with a newer macOS inside, but it is slow because there is no graphics acceleration. Finding the version that opens on your system usually works better.
+mac-antiguo/calibre-anki/README.md:
+- q: ¿Cuál es la última versión de calibre para macOS Catalina?
+  a: La 6.11.0. La 6.12 pide macOS 11 Big Sur.
+- q: ¿Cuál es la última versión de calibre para Monterey o Big Sur?
+  a: La 6.29.0. calibre 7 pide macOS 13.
+- q: ¿Cuál es la última versión de calibre para Ventura?
+  a: La 9.6.0. La 9.7 pide macOS 14.
+- q: ¿Funciona Anki en macOS Catalina, Mojave o High Sierra?
+  a: 'Sí: Anki 24.11 en su versión qt5 admite macOS 10.13.4 o posterior en Mac Intel.'
+- q: ¿Pierdo mis mazos si instalo un Anki más antiguo?
+  a: No, pero antes usa Archivo → Exportar con la opción de colección completa, para tener una copia.
+mac-antiguo/calibre-anki/README.en.md:
+- q: What is the last calibre version for macOS Catalina?
+  a: 6.11.0. calibre 6.12 needs macOS 11 Big Sur.
+- q: What is the last calibre version for Monterey or Big Sur?
+  a: 6.29.0. calibre 7 needs macOS 13.
+- q: What is the last calibre version for Ventura?
+  a: 9.6.0. calibre 9.7 needs macOS 14.
+- q: Does Anki work on macOS Catalina, Mojave or High Sierra?
+  a: 'Yes: Anki 24.11 in its qt5 build accepts macOS 10.13.4 or later on Intel Macs.'
+- q: Do I lose my decks if I install an older Anki?
+  a: No, but first use File → Export with the full collection option, so you have a copy.
+mac-antiguo/transmission-qbittorrent/README.md:
+- q: ¿Cuál es la última versión de Transmission para macOS Catalina?
+  a: La 4.0.6, que admite macOS 10.13 o posterior. La 4.1 pide macOS 11 Big Sur.
+- q: ¿Cuál es la última versión de qBittorrent para macOS Catalina?
+  a: La 4.6.7. Las 5.x piden macOS 11.
+- q: ¿Qué cliente de torrents funciona en High Sierra o Mojave?
+  a: Transmission 4.0.6 en los dos. De qBittorrent, la 4.3.2 en High Sierra y la 4.3.9 en Mojave.
+- q: ¿Por qué macOS dice que qBittorrent es de un desarrollador no identificado?
+  a: Porque el proyecto no paga el certificado de Apple. Descárgalo de su sitio oficial, compara el SHA-256 y ábrelo con clic derecho → Abrir.
+- q: ¿Y uTorrent en Mac?
+  a: El uTorrent clásico para Mac es de 32 bits y no abre desde Catalina. Transmission hace lo mismo sin anuncios.
+mac-antiguo/transmission-qbittorrent/README.en.md:
+- q: What is the last Transmission version for macOS Catalina?
+  a: 4.0.6, which accepts macOS 10.13 or later. Transmission 4.1 needs macOS 11 Big Sur.
+- q: What is the last qBittorrent version for macOS Catalina?
+  a: 4.6.7. The 5.x releases need macOS 11.
+- q: Which torrent client works on High Sierra or Mojave?
+  a: Transmission 4.0.6 on both. For qBittorrent, 4.3.2 on High Sierra and 4.3.9 on Mojave.
+- q: Why does macOS say qBittorrent is from an unidentified developer?
+  a: Because the project doesn't pay for Apple's certificate. Get it from its official site, compare the SHA-256, and open it with right-click → Open.
+- q: What about uTorrent on a Mac?
+  a: Classic uTorrent for Mac is 32-bit and won't open since Catalina. Transmission does the same job without ads.
+mac-antiguo/safari/README.md:
+- q: ¿Cuál es el último Safari para macOS Catalina?
+  a: Safari 15.6.1, de agosto de 2022.
+- q: ¿Cuál es el último Safari para macOS Mojave y High Sierra?
+  a: Safari 14.1.2 en Mojave y 13.1.2 en High Sierra.
+- q: ¿Cuál es el último Safari para Big Sur y Monterey?
+  a: Safari 16.6.1 en Big Sur y 17.6 en Monterey.
+- q: ¿Puedo instalar un Safari más nuevo en mi Mac antiguo?
+  a: No. Apple lo publica solo dentro de cada macOS. Los archivos «Safari para Catalina» de otras webs no son de fiar. Usa Firefox, que sí tiene versión actual para macOS 10.15 o posterior.
+- q: ¿Qué hago si el banco me pide actualizar Safari?
+  a: Entra con Firefox actual (Catalina o posterior) o con Firefox 115 ESR (High Sierra y Mojave).
+- q: ¿Es seguro seguir usando Safari en Catalina?
+  a: Para leer páginas conocidas, sí. Para contraseñas y pagos es mejor un navegador que siga recibiendo parches.
+mac-antiguo/safari/README.en.md:
+- q: What is the last Safari for macOS Catalina?
+  a: Safari 15.6.1, from August 2022.
+- q: What is the last Safari for macOS Mojave and High Sierra?
+  a: Safari 14.1.2 on Mojave and 13.1.2 on High Sierra.
+- q: What is the last Safari for Big Sur and Monterey?
+  a: Safari 16.6.1 on Big Sur and 17.6 on Monterey.
+- q: Can I install a newer Safari on my old Mac?
+  a: No. Apple only ships it inside each macOS. "Safari for Catalina" files on other sites can't be trusted. Use Firefox, which does have a current version for macOS 10.15 or later.
+- q: What if my bank asks me to update Safari?
+  a: Log in with current Firefox (Catalina or later) or Firefox 115 ESR (High Sierra and Mojave).
+- q: Is it safe to keep using Safari on Catalina?
+  a: To read sites you know, yes. For passwords and payments, use a browser that still gets patches.
+mac-antiguo/postman-insomnia/README.md:
+- q: ¿Cuál es la última versión de Postman para macOS Catalina?
+  a: La oficial es la 11.63.0. Además, hemos adaptado y probado la 12.41 en Catalina con la guía de esta web.
+- q: ¿Cuál es la última versión de Postman para macOS Big Sur?
+  a: La 12.34.0. Las posteriores piden macOS 12.
+- q: ¿Funciona Insomnia en macOS Catalina?
+  a: Sí, la 10.3.0. Desde la 11 pide macOS 11.
+- q: ¿Funciona Insomnia en Mojave o High Sierra?
+  a: Sí, la 8.3.0.
+- q: ¿Pierdo mis colecciones de Postman al instalar una versión anterior?
+  a: No si tienes cuenta, porque están en la nube. Si no la tienes, expórtalas antes.
+mac-antiguo/postman-insomnia/README.en.md:
+- q: What is the last Postman version for macOS Catalina?
+  a: The official one is 11.63.0. We also adapted and tested 12.41 on Catalina with this site's guide.
+- q: What is the last Postman version for macOS Big Sur?
+  a: 12.34.0. Later ones need macOS 12.
+- q: Does Insomnia work on macOS Catalina?
+  a: Yes, 10.3.0. Version 11 needs macOS 11.
+- q: Does Insomnia work on Mojave or High Sierra?
+  a: Yes, 8.3.0.
+- q: Do I lose my Postman collections if I install an earlier version?
+  a: Not if you have an account, because they are in the cloud. If you don't, export them first.
+mac-antiguo/utilidades/README.md:
+- q: ¿Cuál es la última versión de Rectangle para macOS Catalina?
+  a: La 1.100, que también sirve para Big Sur, Monterey y Ventura. La 2.0 pide macOS 14.
+- q: ¿Cuál es la última versión de iTerm2 para Catalina o Mojave?
+  a: La 3.4.16, según Homebrew. En High Sierra, la 3.3.12.
+- q: ¿Qué Karabiner-Elements funciona en macOS Monterey?
+  a: La 14.13.0. La 15 dejó de admitir macOS 11 y 12.
+- q: ¿Qué Karabiner-Elements funciona en Catalina?
+  a: La 13.7.0. En High Sierra y Mojave, la 12.10.0.
+- q: ¿Funciona Stats en macOS Catalina?
+  a: Sí, la 2.11.67. En Mojave, la 2.8.26.
+- q: ¿Funciona BetterDisplay en Catalina o Big Sur?
+  a: Sí, la 1.4.15, que admite macOS 10.14.6 o posterior.
+mac-antiguo/utilidades/README.en.md:
+- q: What is the last Rectangle version for macOS Catalina?
+  a: 1.100, which also works on Big Sur, Monterey and Ventura. Rectangle 2.0 needs macOS 14.
+- q: What is the last iTerm2 version for Catalina or Mojave?
+  a: 3.4.16, according to Homebrew. On High Sierra, 3.3.12.
+- q: Which Karabiner-Elements works on macOS Monterey?
+  a: 14.13.0. Version 15 dropped macOS 11 and 12.
+- q: Which Karabiner-Elements works on Catalina?
+  a: 13.7.0. On High Sierra and Mojave, 12.10.0.
+- q: Does Stats work on macOS Catalina?
+  a: Yes, 2.11.67. On Mojave, 2.8.26.
+- q: Does BetterDisplay work on Catalina or Big Sur?
+  a: Yes, 1.4.15, which accepts macOS 10.14.6 or later.
 macos-catalina/claude-code/README.md:
 - q: ¿Funciona Claude Code en macOS Catalina?
   a: Sí. La versión oficial pide macOS 13, pero en macOS 10.15.7 Catalina el binario nativo oficial (probado con la 2.1.355, diciembre de 2026) funciona enlazado a tres dylibs puente que actualizar-claude-code.sh compila en tu propio Mac, y responde con Claude Opus 5.6. Sin actualizar macOS y sin tocar SIP.

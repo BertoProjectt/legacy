@@ -4,7 +4,7 @@
 
 > **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 11 Big Sur**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on Big Sur is labelled.
 
-**All 46 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-11-big-sur).
+**All 59 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-11-big-sur).
 
 > **Want the current version of an app that asks for macOS 13 (Chrome, Discord, Signal, Notion, the ChatGPT app…)?** On Catalina we adapted them with bridge dylibs ([see the list](../../macos-catalina/README.en.md)). On Big Sur fewer functions are missing, and [the adaptation prompt](../adaptar/README.en.md) tells Claude Code how to do the same. Untested on Big Sur.
 
@@ -45,10 +45,24 @@
 | **[Vivaldi](../opera-vivaldi/README.en.md)** | **7.5** |
 | **[Bitwarden](../1password-bitwarden/README.en.md)** | **2025.12.0** |
 | **[1Password](../1password-bitwarden/README.en.md)** | **8.10.60** |
+| **[Safari](../safari/README.en.md)** | **16.6.1** |
+| **[TeamViewer](../teamviewer/README.en.md)** | **15.71.4** |
+| **[VirtualBox](../virtualbox-parallels/README.en.md)** | **7.1** |
+| **[Parallels Desktop](../virtualbox-parallels/README.en.md)** | **18.3.2** |
+| **[calibre](../calibre-anki/README.en.md)** | **6.29.0** |
+| **[Anki](../calibre-anki/README.en.md)** | **25.02.7** |
+| **[Transmission](../transmission-qbittorrent/README.en.md)** | **4.1.3** |
+| **[qBittorrent](../transmission-qbittorrent/README.en.md)** | **5.0.5** |
+| **[iTerm2](../utilidades/README.en.md)** | **3.5.14** |
+| **[Rectangle](../utilidades/README.en.md)** | **1.100** |
+| **[Karabiner-Elements](../utilidades/README.en.md)** | **14.13.0** |
+| **[Stats](../utilidades/README.en.md)** | **2.12.16** |
+| **[IINA](../utilidades/README.en.md)** | **1.4.2** |
 | **[WhatsApp](../whatsapp/README.en.md)** | On the web, in current Firefox |
 | **[Signal](../signal/README.en.md)** | ❔ Untested; the Catalina method should work |
 | **[Notion (app)](../notion/README.en.md)** | **6.4.0** |
 | **[Obsidian](../obsidian/README.en.md)** | **1.10.6** |
+| **[Postman](../postman-insomnia/README.en.md)** | **12.34.0** |
 | **[Electron](../electron/README.en.md)** (for your own apps) | 37 (Electron 38 and later need macOS 12) |
 | **[Node.js](../node/README.en.md)** (official binaries) | 22 |
 | **[DisplayLink](../displaylink/README.en.md)** (USB monitors) | **Manager 1.9.0** |

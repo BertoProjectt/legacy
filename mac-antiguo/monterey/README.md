@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop** que funciona en **macOS 12 Monterey**, sin actualizar el sistema. Sale de las notas oficiales de cada fabricante ([fuentes](../#fuentes)); lo que no está probado en Monterey se dice.
 
-**Las 46 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-12-monterey).
+**Las 59 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-12-monterey).
 
 > **¿Quieres la versión actual de una app que pide macOS 13 (Chrome, Discord, Signal, Notion, la app de ChatGPT…)?** En Catalina las hemos adaptado con dylibs puente ([ver la lista](../../macos-catalina/)). En Monterey faltan menos funciones, y [el prompt para adaptar](../adaptar/) le explica a Claude Code cómo hacer lo mismo. Sin probar en Monterey.
 
@@ -45,10 +45,24 @@
 | **[Vivaldi](../opera-vivaldi/)** | **8.1** |
 | **[Bitwarden](../1password-bitwarden/)** | **2026.11.0** |
 | **[1Password](../1password-bitwarden/)** | Actual |
+| **[Safari](../safari/)** | **17.6** |
+| **[TeamViewer](../teamviewer/)** | **15.71.4** |
+| **[VirtualBox](../virtualbox-parallels/)** | **7.1** |
+| **[Parallels Desktop](../virtualbox-parallels/)** | **20.4.1** |
+| **[calibre](../calibre-anki/)** | **6.29.0** |
+| **[Anki](../calibre-anki/)** | **26.05** |
+| **[Transmission](../transmission-qbittorrent/)** | Actual |
+| **[qBittorrent](../transmission-qbittorrent/)** | **5.0.5** |
+| **[iTerm2](../utilidades/)** | **3.6.11** |
+| **[Rectangle](../utilidades/)** | **1.100** |
+| **[Karabiner-Elements](../utilidades/)** | **14.13.0** |
+| **[Stats](../utilidades/)** | **3.1.5** |
+| **[IINA](../utilidades/)** | Actual |
 | **[WhatsApp](../whatsapp/)** | App oficial (pide 12.1) |
 | **[Signal](../signal/)** | ❔ Sin probar; el método de Catalina debería servir |
 | **[Notion (app)](../notion/)** | **7.37.1** |
 | **[Obsidian](../obsidian/)** | **1.15.1** |
+| **[Postman](../postman-insomnia/)** | Actual |
 | **[Electron](../electron/)** (para apps propias) | 43 (desde Electron 44 pide macOS 13) |
 | **[Node.js](../node/)** (binarios oficiales) | 22 |
 | **[DisplayLink](../displaylink/)** (monitores USB) | **Manager 1.9.0 (12.0–12.2) · 1.11.0 (desde 12.3)** |
@@ -91,6 +105,12 @@ El Firefox actual, que sigue admitiendo Monterey. Chrome se quedó en la 150.
 
 **¿Cuál es la última VS Code para Monterey?**
 La 1.151 (diciembre de 2026) todavía declara macOS 12.0 como mínimo, pero Microsoft ya no da soporte ni a macOS 13 y 14. Usa Electron 43, el último para Monterey: cuando VS Code pase a Electron 44, pedirá macOS 13. Si te funciona bien, desactiva las actualizaciones automáticas.
+
+**¿Cuál es la última versión de Office para Monterey?**
+La 16.89.1, de septiembre de 2024. El instalador oficial y los pasos están en la [página de Office](../office/).
+
+**¿Por qué Microsoft Edge no abre en Monterey?**
+Porque se actualizó a la 151, que pide macOS 13. Instala la 150 desde [la página de Edge](../edge/); puede volver a actualizarse, y allí te contamos qué hacer.
 
 **¿Cuál es la última Spotify para Monterey?**
 Spotify 1.2.98.301. La versión actual pide macOS 13; la [tabla de Spotify](../spotify/) explica cómo instalar la correcta.

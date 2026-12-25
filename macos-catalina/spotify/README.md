@@ -221,7 +221,7 @@ rm -rf /Applications/Spotify.app "$HOME/Library/Application Support/Spotify" "$H
 - [TBZify `examples.txt`](https://github.com/jetfir3/TBZify): lista de URLs oficiales `upgrade.scdn.co`
 - [Comunidad de Spotify: Catalina 10.15.7](https://community.spotify.com/t5/Desktop-Mac/Cant-download-Spotify-on-Mac-OS-10-15-7/td-p/6993828)
 
-**También para tu macOS:** [Photoshop](../../mac-antiguo/photoshop/) · [Microsoft Teams](../../mac-antiguo/teams/) · [Minecraft Java](../../mac-antiguo/minecraft/) · [Docker Desktop](../../mac-antiguo/docker/) · [OBS Studio](../../mac-antiguo/obs/) · [Steam](../../mac-antiguo/steam/) · [Slack](../../mac-antiguo/slack/) · [Blender](../../mac-antiguo/blender/) · [Audacity](../../mac-antiguo/audacity/) · [VLC y HandBrake](../../mac-antiguo/vlc/) · [Dropbox y Google Drive](../../mac-antiguo/dropbox-google-drive/).
+**También para tu macOS:** [Navegadores](../../mac-antiguo/navegadores/) · [Safari](../../mac-antiguo/safari/) · [WhatsApp](../../mac-antiguo/whatsapp/) · [Office](../../mac-antiguo/office/) · [Discord](../../mac-antiguo/discord/) · [Zoom](../../mac-antiguo/zoom/) · [ChatGPT en Mac Intel](../../mac-antiguo/chatgpt-intel/) · [Photoshop](../../mac-antiguo/photoshop/) · [Microsoft Teams](../../mac-antiguo/teams/) · [Slack](../../mac-antiguo/slack/) · [Steam](../../mac-antiguo/steam/) · [Minecraft](../../mac-antiguo/minecraft/) · [OBS Studio](../../mac-antiguo/obs/) · [VLC](../../mac-antiguo/vlc/) · [Notion](../../mac-antiguo/notion/) · [1Password y Bitwarden](../../mac-antiguo/1password-bitwarden/) · [Dropbox y Google Drive](../../mac-antiguo/dropbox-google-drive/) · [todas las demás](../../mac-antiguo/).
 
 ## Preguntas frecuentes
 

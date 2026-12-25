@@ -21,7 +21,7 @@
 
 **What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
 
-**Also for your macOS:** [Photoshop](../photoshop/README.en.md) · [Microsoft Teams](../teams/README.en.md) · [Minecraft Java](../minecraft/README.en.md) · [Docker Desktop](../docker/README.en.md) · [OBS Studio](../obs/README.en.md) · [Steam](../steam/README.en.md) · [Slack](../slack/README.en.md) · [Blender](../blender/README.en.md) · [Audacity](../audacity/README.en.md) · [VLC and HandBrake](../vlc/README.en.md) · [Dropbox and Google Drive](../dropbox-google-drive/README.en.md).
+**Also for your macOS:** [Safari](../safari/README.en.md) · [WhatsApp](../whatsapp/README.en.md) · [Office](../office/README.en.md) · [Discord](../discord/README.en.md) · [Zoom](../zoom/README.en.md) · [ChatGPT on Intel Macs](../chatgpt-intel/README.en.md) · [Photoshop](../photoshop/README.en.md) · [Microsoft Teams](../teams/README.en.md) · [Slack](../slack/README.en.md) · [Steam](../steam/README.en.md) · [Minecraft](../minecraft/README.en.md) · [OBS Studio](../obs/README.en.md) · [VLC](../vlc/README.en.md) · [Notion](../notion/README.en.md) · [1Password and Bitwarden](../1password-bitwarden/README.en.md) · [Dropbox and Google Drive](../dropbox-google-drive/README.en.md) · [all the others](../README.en.md).
 
 **In short: on an old Mac, use Firefox.** Mozilla still ships Firefox for macOS 10.15 or later, and for 10.12–10.14 it keeps **Firefox 115 ESR** with security patches **until March 2027**. Chrome, on the other hand, freezes at the last version that supported your macOS and stops getting patches.
 
@@ -53,9 +53,18 @@ To check your version: **Chrome menu → About Google Chrome**, or in Terminal:
 - **10.15 Catalina, 11 Big Sur, 12 Monterey:** **current Firefox** (162 in December 2026) needs macOS 10.15 or later. Download it from [firefox.com](https://www.firefox.com).
 - **10.12 Sierra, 10.13 High Sierra, 10.14 Mojave:** **Firefox 115 ESR**. Mozilla offers it automatically when you download from those systems and patches it until March 2027.
 
-## Safari
+## Safari, Edge, Brave, Opera and Vivaldi on each macOS
 
-Safari comes with the OS and can't be updated on its own. On Catalina the last one is **Safari 15.6.1** (2022); more and more sites don't work well in it. Keep it as a fallback only.
+| macOS | [Safari](../safari/README.en.md) | [Edge](../edge/README.en.md) | [Brave](../brave/README.en.md) | [Opera](../opera-vivaldi/README.en.md) | [Vivaldi](../opera-vivaldi/README.en.md) |
+|---|---|---|---|---|---|
+| 10.13 High Sierra | 13.1.2 | 116 | 1.57.64 | 102 | 6.2 |
+| 10.14 Mojave | 14.1.2 | 116 | 1.57.64 | 102 | 6.2 |
+| **10.15 Catalina** | 15.6.1 | 128 | 1.69.168 · [1.101 adapted](../../macos-catalina/brave-actual/README.en.md) ✅ | 114 | 6.9 |
+| 11 Big Sur | 16.6.1 | 138 | 1.80.125 | 122 | 7.5 |
+| 12 Monterey | 17.6 | 150 | 1.92.144 | 134 | 8.1 |
+| 13 Ventura | 18.6 | Current | Current | Current | Current |
+
+All of them except Safari are Chromium inside, so they drop your macOS along with Chrome. Safari comes with the OS and can't be updated on its own: if sites fail in it, see [what to do about Safari on an old Mac](../safari/README.en.md).
 
 ## What about Chromium-based apps?
 
@@ -74,6 +83,15 @@ Big Sur: Chrome 138. Monterey: Chrome 150.
 
 **Which browser is safest on an old Mac?**
 Firefox: the current one on 10.15 or later, and Firefox 115 ESR (patched until March 2027) on 10.12–10.14.
+
+**What is the last Microsoft Edge for Monterey or Big Sur?**
+Edge 150 on Monterey and Edge 138 on Big Sur. The official installers are on the [Edge page](../edge/README.en.md).
+
+**What is the last Brave version for Catalina?**
+The official one is 1.69.168. You can also adapt the current one with [the Brave on Catalina guide](../../macos-catalina/brave-actual/README.en.md).
+
+**How long will Chrome work on macOS Ventura?**
+Google hasn't given a date. In December 2026 the current version still asks for macOS 13, so on Ventura it updates as usual.
 
 **Does claude.ai work on an old Mac?**
 Yes, in any of these browsers. For the desktop app, see [Claude Desktop on an old Mac](../claude-desktop/README.en.md).

@@ -61,10 +61,19 @@ uname -m                  # x86_64 = Intel, arm64 = Apple Silicon
 | **[Vivaldi](opera-vivaldi/)** | 6.2 | 6.9 | 7.5 | 8.1 | Actual |
 | **[Bitwarden](1password-bitwarden/)** | 2023.12.1 | 2024.12.1 | 2025.12.0 | 2026.11.0 | Actual |
 | **[1Password](1password-bitwarden/)** | 1Password 7 | 8.10.60 | 8.10.60 | Actual | Actual |
+| **[Safari](safari/)** | 13.1.2 en High Sierra · 14.1.2 en Mojave | 15.6.1 | 16.6.1 | 17.6 | 18.6 |
+| **[TeamViewer](teamviewer/)** | 15.2 en High Sierra · 15.42 en Mojave | 15.47 | 15.71.4 | 15.71.4 | 15.82.6 |
+| **[VirtualBox](virtualbox-parallels/)** | 6.1 | 7.0 | 7.1 | 7.1 | Actual (7.2) |
+| **[Parallels Desktop](virtualbox-parallels/)** | 17 en High Sierra · 18.3.2 en Mojave | 18.3.2 | 18.3.2 | 20.4.1 | 26.4.1 |
+| **[calibre](calibre-anki/)** | 3.48.0 en High Sierra · 5.44.0 en Mojave | 6.11.0 | 6.29.0 | 6.29.0 | 9.6.0 |
+| **[Anki](calibre-anki/)** | 24.11 (qt5) | 24.11 (qt5) | 25.02.7 | 26.05 | Actual |
+| **[Transmission](transmission-qbittorrent/)** | 4.0.6 | 4.0.6 | 4.1.3 | Actual | Actual |
+| **[qBittorrent](transmission-qbittorrent/)** | 4.3.2 en High Sierra · 4.3.9 en Mojave | 4.6.7 | 5.0.5 | 5.0.5 | Actual |
 | **[WhatsApp](whatsapp/)** | ❔ Web en Firefox 115 ESR, sin probar | ✅ WhatsApp Web en app propia (Electron 32) | En la web, con Firefox actual | App oficial (pide 12.1) | App oficial |
 | **[Signal](signal/)** | ❌ Las versiones antiguas caducan | ✅ 8.38 adaptado | ❔ Sin probar; el método de Catalina debería servir | ❔ Sin probar; el método de Catalina debería servir | Actual (8.39) |
 | **[Notion (app)](notion/)** | Sin datos | ✅ 7.48 adaptado (la última oficial es la 4.1.2) | 6.4.0 | 7.37.1 | Actual (7.48) |
 | **[Obsidian](obsidian/)** | 1.5.3 | ✅ 1.15 adaptado (el último oficial es el 1.7.7) | 1.10.6 | 1.15.1 | Actual (1.16) |
+| **[Postman](postman-insomnia/)** | Sin datos | ✅ 12.41 adaptado (el último oficial es el 11.63.0) | 12.34.0 | Actual | Actual (12.42) |
 | **[Python y Homebrew](python-homebrew/)** | Homebrew ❌ · Python con `uv` | Homebrew ❌ · ✅ `uv` + Python 3.12 y MacPorts | Homebrew nivel 3 · `uv` | Homebrew nivel 3 · `uv` | uv · Homebrew nivel 3 |
 
 **¿Tu sistema no es Catalina?** Usa [el prompt para que Claude Code adapte las guías a tu sistema](adaptar/).
@@ -73,7 +82,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple Silicon
 
 Por sistema: [Sierra y El Capitan](sierra/) · [High Sierra](high-sierra/) · [Mojave](mojave/) · [Big Sur](big-sur/) · [Monterey](monterey/) · [Ventura](ventura/) · [Catalina](../macos-catalina/).
 
-Detalle y fuentes: [ChatGPT, Gemini y Claude](ia/) · [Claude: web, app y Code, qué elegir](claude/) · [navegadores (Chrome y Firefox)](navegadores/) · [VS Code](vscode/) · [Claude Code](claude-code/) · [Claude Desktop](claude-desktop/) · [Python y Homebrew](python-homebrew/) · [Spotify](spotify/) · [GitHub Desktop y gh](github/) · [Node.js](node/) · [Codex CLI](codex/) · [ChatGPT en Mac Intel después del 15 de enero](chatgpt-intel/) · [ffmpeg sin Homebrew](ffmpeg/) · [DisplayLink](displaylink/) · [Electron](electron/) · [Xcode](xcode/) · [LibreOffice](libreoffice/) · [Microsoft Office](office/) · [Discord](discord/) · [Zoom](zoom/) · [Telegram](telegram/) · [Photoshop](photoshop/) · [Microsoft Teams](teams/) · [Minecraft Java](minecraft/) · [Docker Desktop](docker/) · [OBS Studio](obs/) · [Steam](steam/) · [Slack](slack/) · [Blender](blender/) · [Audacity](audacity/) · [VLC y HandBrake](vlc/) · [Dropbox y Google Drive](dropbox-google-drive/) · [Obsidian](obsidian/) · [1Password y Bitwarden](1password-bitwarden/) · [Brave](brave/) · [Microsoft Edge](edge/) · [Opera y Vivaldi](opera-vivaldi/) · [WhatsApp](whatsapp/) · [Signal](signal/) · [Notion](notion/).
+Detalle y fuentes: [ChatGPT, Gemini y Claude](ia/) · [Claude: web, app y Code, qué elegir](claude/) · [navegadores (Chrome y Firefox)](navegadores/) · [VS Code](vscode/) · [Claude Code](claude-code/) · [Claude Desktop](claude-desktop/) · [Python y Homebrew](python-homebrew/) · [Spotify](spotify/) · [GitHub Desktop y gh](github/) · [Node.js](node/) · [Codex CLI](codex/) · [ChatGPT en Mac Intel después del 15 de enero](chatgpt-intel/) · [ffmpeg sin Homebrew](ffmpeg/) · [DisplayLink](displaylink/) · [Electron](electron/) · [Xcode](xcode/) · [LibreOffice](libreoffice/) · [Microsoft Office](office/) · [Discord](discord/) · [Zoom](zoom/) · [Telegram](telegram/) · [Photoshop](photoshop/) · [Microsoft Teams](teams/) · [Minecraft Java](minecraft/) · [Docker Desktop](docker/) · [OBS Studio](obs/) · [Steam](steam/) · [Slack](slack/) · [Blender](blender/) · [Audacity](audacity/) · [VLC y HandBrake](vlc/) · [Dropbox y Google Drive](dropbox-google-drive/) · [Obsidian](obsidian/) · [1Password y Bitwarden](1password-bitwarden/) · [Brave](brave/) · [Microsoft Edge](edge/) · [Opera y Vivaldi](opera-vivaldi/) · [WhatsApp](whatsapp/) · [Signal](signal/) · [Notion](notion/) · [TeamViewer](teamviewer/) · [VirtualBox y Parallels](virtualbox-parallels/) · [calibre y Anki](calibre-anki/) · [Transmission y qBittorrent](transmission-qbittorrent/) · [Safari](safari/) · [Postman e Insomnia](postman-insomnia/) · [Utilidades para Mac antiguo](utilidades/).
 
 > Si tu Mac **puede** actualizar a una versión mayor de macOS, esta web no te va a decir que lo hagas: la idea es seguir con el sistema que tienes. Pero sí te dirá cuándo una app ya no tiene arreglo razonable en él.
 

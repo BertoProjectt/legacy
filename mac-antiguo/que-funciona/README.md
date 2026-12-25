@@ -53,7 +53,7 @@
 | [Signal](../signal/) | Sin datos | — Sin datos |
 | [Notion (app)](../notion/) | Sin datos | — Sin datos |
 | [Brave](../brave/) | **1.41.100** | 📚 Según el fabricante |
-| [Postman](../../macos-catalina/postman-actual/) | Sin datos | — Sin datos |
+| [Postman](../postman-insomnia/) | Sin datos | — Sin datos |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin datos | — Sin datos |
 | [Photoshop](../photoshop/) | Sin datos | — Sin datos |
 | [Microsoft Teams](../teams/) | No: ningún navegador llega al mínimo | ❌ No funciona |
@@ -73,6 +73,19 @@
 | [Vivaldi](../opera-vivaldi/) | Sin datos | — Sin datos |
 | [Bitwarden](../1password-bitwarden/) | **2022.12.0** | 📚 Según el fabricante |
 | [1Password](../1password-bitwarden/) | Sin datos | — Sin datos |
+| [Safari](../safari/) | **11.1.2** | 📚 Según el fabricante |
+| [TeamViewer](../teamviewer/) | Sin datos | — Sin datos |
+| [VirtualBox](../virtualbox-parallels/) | Sin datos | — Sin datos |
+| [Parallels Desktop](../virtualbox-parallels/) | Sin datos | — Sin datos |
+| [calibre](../calibre-anki/) | Sin datos | — Sin datos |
+| [Anki](../calibre-anki/) | Sin datos | — Sin datos |
+| [Transmission](../transmission-qbittorrent/) | **3.00** | 📚 Según el fabricante |
+| [qBittorrent](../transmission-qbittorrent/) | Sin datos | — Sin datos |
+| [iTerm2](../utilidades/) | Sin datos | — Sin datos |
+| [Rectangle](../utilidades/) | **0.64** | 📚 Según el fabricante |
+| [Karabiner-Elements](../utilidades/) | Sin datos | — Sin datos |
+| [Stats](../utilidades/) | Sin datos | — Sin datos |
+| [IINA](../utilidades/) | Sin datos | — Sin datos |
 
 Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 
@@ -106,7 +119,7 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [Signal](../signal/) | Sin datos | — Sin datos |
 | [Notion (app)](../notion/) | Sin datos | — Sin datos |
 | [Brave](../brave/) | **1.41.100** | 📚 Según el fabricante |
-| [Postman](../../macos-catalina/postman-actual/) | Sin datos | — Sin datos |
+| [Postman](../postman-insomnia/) | Sin datos | — Sin datos |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin datos | — Sin datos |
 | [Photoshop](../photoshop/) | Sin datos | — Sin datos |
 | [Microsoft Teams](../teams/) | No: ningún navegador llega al mínimo | ❌ No funciona |
@@ -126,6 +139,19 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [Vivaldi](../opera-vivaldi/) | Sin datos | — Sin datos |
 | [Bitwarden](../1password-bitwarden/) | **2022.12.0** | 📚 Según el fabricante |
 | [1Password](../1password-bitwarden/) | Sin datos | — Sin datos |
+| [Safari](../safari/) | **12.1.2** | 📚 Según el fabricante |
+| [TeamViewer](../teamviewer/) | Sin datos | — Sin datos |
+| [VirtualBox](../virtualbox-parallels/) | Sin datos | — Sin datos |
+| [Parallels Desktop](../virtualbox-parallels/) | Sin datos | — Sin datos |
+| [calibre](../calibre-anki/) | Sin datos | — Sin datos |
+| [Anki](../calibre-anki/) | Sin datos | — Sin datos |
+| [Transmission](../transmission-qbittorrent/) | **3.00** | 📚 Según el fabricante |
+| [qBittorrent](../transmission-qbittorrent/) | Sin datos | — Sin datos |
+| [iTerm2](../utilidades/) | Sin datos | — Sin datos |
+| [Rectangle](../utilidades/) | **0.74** | 📚 Según el fabricante |
+| [Karabiner-Elements](../utilidades/) | **12.10.0** | 📚 Según el fabricante |
+| [Stats](../utilidades/) | Sin datos | — Sin datos |
+| [IINA](../utilidades/) | Sin datos | — Sin datos |
 
 Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 
@@ -159,7 +185,7 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [Signal](../signal/) | Las versiones antiguas caducan | ❌ No funciona |
 | [Notion (app)](../notion/) | Sin datos | — Sin datos |
 | [Brave](../brave/) | **1.57.64** | 📚 Según el fabricante |
-| [Postman](../../macos-catalina/postman-actual/) | Sin datos | — Sin datos |
+| [Postman](../postman-insomnia/) | Sin datos | — Sin datos |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin datos | — Sin datos |
 | [Photoshop](../photoshop/) | **21 (2020)** | 📚 Según el fabricante |
 | [Microsoft Teams](../teams/) | No: ningún navegador llega al mínimo | ❌ No funciona |
@@ -179,6 +205,19 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [Vivaldi](../opera-vivaldi/) | **6.2** | 📚 Según el fabricante |
 | [Bitwarden](../1password-bitwarden/) | **2023.12.1** | 📚 Según el fabricante |
 | [1Password](../1password-bitwarden/) | **1Password 7** | 📚 Según el fabricante |
+| [Safari](../safari/) | **13.1.2** | 📚 Según el fabricante |
+| [TeamViewer](../teamviewer/) | **15.2** | 📚 Según el fabricante |
+| [VirtualBox](../virtualbox-parallels/) | **6.1** | 📚 Según el fabricante |
+| [Parallels Desktop](../virtualbox-parallels/) | **17** | 📚 Según el fabricante |
+| [calibre](../calibre-anki/) | **3.48.0** | 📚 Según el fabricante |
+| [Anki](../calibre-anki/) | **24.11 (qt5)** | 📚 Según el fabricante |
+| [Transmission](../transmission-qbittorrent/) | **4.0.6** | 📚 Según el fabricante |
+| [qBittorrent](../transmission-qbittorrent/) | **4.3.2** | 📚 Según el fabricante |
+| [iTerm2](../utilidades/) | **3.3.12** | 📚 Según el fabricante |
+| [Rectangle](../utilidades/) | **0.74** | 📚 Según el fabricante |
+| [Karabiner-Elements](../utilidades/) | **12.10.0** | 📚 Según el fabricante |
+| [Stats](../utilidades/) | Sin datos | — Sin datos |
+| [IINA](../utilidades/) | **1.3.5** | 📚 Según el fabricante |
 
 Más detalle de este sistema: [macOS 10.13 High Sierra](../high-sierra/).
 
@@ -212,7 +251,7 @@ Más detalle de este sistema: [macOS 10.13 High Sierra](../high-sierra/).
 | [Signal](../signal/) | Las versiones antiguas caducan | ❌ No funciona |
 | [Notion (app)](../notion/) | Sin datos | — Sin datos |
 | [Brave](../brave/) | **1.57.64** | 📚 Según el fabricante |
-| [Postman](../../macos-catalina/postman-actual/) | Sin datos | — Sin datos |
+| [Postman](../postman-insomnia/) | Sin datos | — Sin datos |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin datos | — Sin datos |
 | [Photoshop](../photoshop/) | **22 (2021)** | 📚 Según el fabricante |
 | [Microsoft Teams](../teams/) | No: ningún navegador llega al mínimo | ❌ No funciona |
@@ -232,6 +271,19 @@ Más detalle de este sistema: [macOS 10.13 High Sierra](../high-sierra/).
 | [Vivaldi](../opera-vivaldi/) | **6.2** | 📚 Según el fabricante |
 | [Bitwarden](../1password-bitwarden/) | **2023.12.1** | 📚 Según el fabricante |
 | [1Password](../1password-bitwarden/) | **1Password 7** | 📚 Según el fabricante |
+| [Safari](../safari/) | **14.1.2** | 📚 Según el fabricante |
+| [TeamViewer](../teamviewer/) | **15.42** | 📚 Según el fabricante |
+| [VirtualBox](../virtualbox-parallels/) | **6.1** | 📚 Según el fabricante |
+| [Parallels Desktop](../virtualbox-parallels/) | **18.3.2** | 📚 Según el fabricante |
+| [calibre](../calibre-anki/) | **5.44.0** | 📚 Según el fabricante |
+| [Anki](../calibre-anki/) | **24.11 (qt5)** | 📚 Según el fabricante |
+| [Transmission](../transmission-qbittorrent/) | **4.0.6** | 📚 Según el fabricante |
+| [qBittorrent](../transmission-qbittorrent/) | **4.3.9** | 📚 Según el fabricante |
+| [iTerm2](../utilidades/) | **3.4.16** | 📚 Según el fabricante |
+| [Rectangle](../utilidades/) | **0.74** | 📚 Según el fabricante |
+| [Karabiner-Elements](../utilidades/) | **12.10.0** | 📚 Según el fabricante |
+| [Stats](../utilidades/) | **2.8.26** | 📚 Según el fabricante |
+| [IINA](../utilidades/) | **1.3.5** | 📚 Según el fabricante |
 
 Más detalle de este sistema: [macOS 10.14 Mojave](../mojave/).
 
@@ -265,7 +317,7 @@ Más detalle de este sistema: [macOS 10.14 Mojave](../mojave/).
 | [Signal](../../macos-catalina/signal-actual/) | **8.38 adaptado** | ✅ Probado |
 | [Notion (app)](../../macos-catalina/notion-actual/) | **7.48 adaptado (la última oficial es la 4.1.2)** | ✅ Probado |
 | [Brave](../../macos-catalina/brave-actual/) | **1.101 adaptado (el último oficial es el 1.69.168)** | ✅ Probado |
-| [Postman](../../macos-catalina/postman-actual/) | **12.41 adaptado** | ✅ Probado |
+| [Postman](../../macos-catalina/postman-actual/) | **12.41 adaptado (el último oficial es el 11.63.0)** | ✅ Probado |
 | [DeepSeek](../../macos-catalina/deepseek/) | **Chat oficial en app propia (Electron 32)** | ✅ Probado |
 | [Photoshop](../photoshop/) | **23 (2022)** | 📚 Según el fabricante |
 | [Microsoft Teams](../teams/) | **En la web, con Firefox actual** | 📚 Según el fabricante |
@@ -285,6 +337,19 @@ Más detalle de este sistema: [macOS 10.14 Mojave](../mojave/).
 | [Vivaldi](../opera-vivaldi/) | **6.9** | 📚 Según el fabricante |
 | [Bitwarden](../1password-bitwarden/) | **2024.12.1** | 📚 Según el fabricante |
 | [1Password](../1password-bitwarden/) | **8.10.60** | 📚 Según el fabricante |
+| [Safari](../safari/) | **15.6.1** | 📚 Según el fabricante |
+| [TeamViewer](../teamviewer/) | **15.47** | 📚 Según el fabricante |
+| [VirtualBox](../virtualbox-parallels/) | **7.0** | 📚 Según el fabricante |
+| [Parallels Desktop](../virtualbox-parallels/) | **18.3.2** | 📚 Según el fabricante |
+| [calibre](../calibre-anki/) | **6.11.0** | 📚 Según el fabricante |
+| [Anki](../calibre-anki/) | **24.11 (qt5)** | 📚 Según el fabricante |
+| [Transmission](../transmission-qbittorrent/) | **4.0.6** | 📚 Según el fabricante |
+| [qBittorrent](../transmission-qbittorrent/) | **4.6.7** | 📚 Según el fabricante |
+| [iTerm2](../utilidades/) | **3.4.16** | 📚 Según el fabricante |
+| [Rectangle](../utilidades/) | **1.100** | 📚 Según el fabricante |
+| [Karabiner-Elements](../utilidades/) | **13.7.0** | 📚 Según el fabricante |
+| [Stats](../utilidades/) | **2.11.67** | 📚 Según el fabricante |
+| [IINA](../utilidades/) | **1.4.2** | 📚 Según el fabricante |
 
 Todas las guías paso a paso de Catalina: [macOS Catalina](../../macos-catalina/).
 
@@ -318,7 +383,7 @@ Todas las guías paso a paso de Catalina: [macOS Catalina](../../macos-catalina/
 | [Signal](../signal/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
 | [Notion (app)](../notion/) | **6.4.0** | 📚 Según el fabricante |
 | [Brave](../brave/) | **1.80.125** | 📚 Según el fabricante |
-| [Postman](../../macos-catalina/postman-actual/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
+| [Postman](../postman-insomnia/) | **12.34.0** | 📚 Según el fabricante |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
 | [Photoshop](../photoshop/) | **25 (2024)** | 📚 Según el fabricante |
 | [Microsoft Teams](../teams/) | **En la web, con Firefox actual** | 📚 Según el fabricante |
@@ -338,6 +403,19 @@ Todas las guías paso a paso de Catalina: [macOS Catalina](../../macos-catalina/
 | [Vivaldi](../opera-vivaldi/) | **7.5** | 📚 Según el fabricante |
 | [Bitwarden](../1password-bitwarden/) | **2025.12.0** | 📚 Según el fabricante |
 | [1Password](../1password-bitwarden/) | **8.10.60** | 📚 Según el fabricante |
+| [Safari](../safari/) | **16.6.1** | 📚 Según el fabricante |
+| [TeamViewer](../teamviewer/) | **15.71.4** | 📚 Según el fabricante |
+| [VirtualBox](../virtualbox-parallels/) | **7.1** | 📚 Según el fabricante |
+| [Parallels Desktop](../virtualbox-parallels/) | **18.3.2** | 📚 Según el fabricante |
+| [calibre](../calibre-anki/) | **6.29.0** | 📚 Según el fabricante |
+| [Anki](../calibre-anki/) | **25.02.7** | 📚 Según el fabricante |
+| [Transmission](../transmission-qbittorrent/) | **4.1.3** | 📚 Según el fabricante |
+| [qBittorrent](../transmission-qbittorrent/) | **5.0.5** | 📚 Según el fabricante |
+| [iTerm2](../utilidades/) | **3.5.14** | 📚 Según el fabricante |
+| [Rectangle](../utilidades/) | **1.100** | 📚 Según el fabricante |
+| [Karabiner-Elements](../utilidades/) | **14.13.0** | 📚 Según el fabricante |
+| [Stats](../utilidades/) | **2.12.16** | 📚 Según el fabricante |
+| [IINA](../utilidades/) | **1.4.2** | 📚 Según el fabricante |
 
 Más detalle de este sistema: [macOS 11 Big Sur](../big-sur/).
 
@@ -371,7 +449,7 @@ Más detalle de este sistema: [macOS 11 Big Sur](../big-sur/).
 | [Signal](../signal/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
 | [Notion (app)](../notion/) | **7.37.1** | 📚 Según el fabricante |
 | [Brave](../brave/) | **1.92.144** | 📚 Según el fabricante |
-| [Postman](../../macos-catalina/postman-actual/) | **Actual** | 📚 Según el fabricante |
+| [Postman](../postman-insomnia/) | **Actual** | 📚 Según el fabricante |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
 | [Photoshop](../photoshop/) | **25 (2024)** | 📚 Según el fabricante |
 | [Microsoft Teams](../teams/) | **En la web, con Firefox actual** | 📚 Según el fabricante |
@@ -391,6 +469,19 @@ Más detalle de este sistema: [macOS 11 Big Sur](../big-sur/).
 | [Vivaldi](../opera-vivaldi/) | **8.1** | 📚 Según el fabricante |
 | [Bitwarden](../1password-bitwarden/) | **2026.11.0** | 📚 Según el fabricante |
 | [1Password](../1password-bitwarden/) | **Actual** | 📚 Según el fabricante |
+| [Safari](../safari/) | **17.6** | 📚 Según el fabricante |
+| [TeamViewer](../teamviewer/) | **15.71.4** | 📚 Según el fabricante |
+| [VirtualBox](../virtualbox-parallels/) | **7.1** | 📚 Según el fabricante |
+| [Parallels Desktop](../virtualbox-parallels/) | **20.4.1** | 📚 Según el fabricante |
+| [calibre](../calibre-anki/) | **6.29.0** | 📚 Según el fabricante |
+| [Anki](../calibre-anki/) | **26.05** | 📚 Según el fabricante |
+| [Transmission](../transmission-qbittorrent/) | **Actual** | 📚 Según el fabricante |
+| [qBittorrent](../transmission-qbittorrent/) | **5.0.5** | 📚 Según el fabricante |
+| [iTerm2](../utilidades/) | **3.6.11** | 📚 Según el fabricante |
+| [Rectangle](../utilidades/) | **1.100** | 📚 Según el fabricante |
+| [Karabiner-Elements](../utilidades/) | **14.13.0** | 📚 Según el fabricante |
+| [Stats](../utilidades/) | **3.1.5** | 📚 Según el fabricante |
+| [IINA](../utilidades/) | **Actual** | 📚 Según el fabricante |
 
 Más detalle de este sistema: [macOS 12 Monterey](../monterey/).
 
@@ -424,7 +515,7 @@ Más detalle de este sistema: [macOS 12 Monterey](../monterey/).
 | [Signal](../signal/) | **Actual (8.39)** | 📚 Según el fabricante |
 | [Notion (app)](../notion/) | **Actual (7.48)** | 📚 Según el fabricante |
 | [Brave](../brave/) | **Actual (1.101)** | 📚 Según el fabricante |
-| [Postman](../../macos-catalina/postman-actual/) | **Actual (12.42)** | 📚 Según el fabricante |
+| [Postman](../postman-insomnia/) | **Actual (12.42)** | 📚 Según el fabricante |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
 | [Photoshop](../photoshop/) | **26 (2025)** | 📚 Según el fabricante |
 | [Microsoft Teams](../teams/) | **En la web, con Firefox o Chrome** | 📚 Según el fabricante |
@@ -444,6 +535,19 @@ Más detalle de este sistema: [macOS 12 Monterey](../monterey/).
 | [Vivaldi](../opera-vivaldi/) | **Actual** | 📚 Según el fabricante |
 | [Bitwarden](../1password-bitwarden/) | **Actual** | 📚 Según el fabricante |
 | [1Password](../1password-bitwarden/) | **Actual** | 📚 Según el fabricante |
+| [Safari](../safari/) | **18.6** | 📚 Según el fabricante |
+| [TeamViewer](../teamviewer/) | **15.82.6** | 📚 Según el fabricante |
+| [VirtualBox](../virtualbox-parallels/) | **Actual (7.2)** | 📚 Según el fabricante |
+| [Parallels Desktop](../virtualbox-parallels/) | **26.4.1** | 📚 Según el fabricante |
+| [calibre](../calibre-anki/) | **9.6.0** | 📚 Según el fabricante |
+| [Anki](../calibre-anki/) | **Actual** | 📚 Según el fabricante |
+| [Transmission](../transmission-qbittorrent/) | **Actual** | 📚 Según el fabricante |
+| [qBittorrent](../transmission-qbittorrent/) | **Actual** | 📚 Según el fabricante |
+| [iTerm2](../utilidades/) | **Actual** | 📚 Según el fabricante |
+| [Rectangle](../utilidades/) | **1.100** | 📚 Según el fabricante |
+| [Karabiner-Elements](../utilidades/) | **Actual** | 📚 Según el fabricante |
+| [Stats](../utilidades/) | **Actual** | 📚 Según el fabricante |
+| [IINA](../utilidades/) | **Actual** | 📚 Según el fabricante |
 
 Más detalle de este sistema: [macOS 13 Ventura](../ventura/).
 
