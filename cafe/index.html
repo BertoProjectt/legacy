@@ -19,7 +19,7 @@ sitemap: false
 (function () {
   var go = function () { location.replace('https://ko-fi.com/bertoproject'); };
   try {
-    var own = navigator.webdriver || localStorage.getItem('legacy-panel-key');
+    var own = navigator.webdriver || localStorage.getItem('legacy-panel-key') || localStorage.getItem('legacy-no-contar');
     var ref = (new URLSearchParams(location.search).get('ref') || 'otro').replace(/[^a-z0-9-]/gi, '').slice(0, 20);
     if (!own) {
       var body = JSON.stringify({ k: 'out', t: 'ko-fi.com/bertoproject', w: 'cafe-' + ref, p: '/cafe/', l: /^es/.test(ref.replace('readme-', '')) ? 'es' : 'en', i: Math.random().toString(36).slice(2, 12) });

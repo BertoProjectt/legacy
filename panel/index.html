@@ -242,6 +242,9 @@ h3{font-size:17px;margin:0 0 10px;letter-spacing:-.01em}
 .rank .bar i{display:block;height:100%;background:var(--accent);border-radius:2px}
 .rank small{grid-column:1/-1;color:var(--muted);font-size:13px}
 .rank .none{display:block;color:var(--muted);border:0}
+.usel{font:16px var(--sans);min-height:44px;width:100%;padding:0 34px 0 12px;margin-bottom:6px;border-radius:10px;border:1px solid var(--line);color:var(--ink);text-overflow:ellipsis;appearance:none;background:var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4' fill='none' stroke='%238e8e93' stroke-width='1.8'/%3E%3C/svg%3E") no-repeat right 10px center/16px}
+.usel:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.rank{overflow-wrap:anywhere}
 .note{font-size:14px;color:var(--muted);margin:0}
 
 .flows{display:grid;gap:14px}
@@ -402,6 +405,27 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
   <div class="cols">
    <div><h3>De dónde llegan a legacy</h3><ol class="rank" id="wsrc" data-sk><li><span><i class="sk" style="width:46%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:34%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:52%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:28%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li></ol></div>
    <details class="fold"><summary><h3>Clics en cada enlace de legacy</h3></summary><ol class="rank" id="wout" data-sk><li><span><i class="sk" style="width:46%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:34%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:52%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:28%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li></ol></details>
+  </div>
+ </section>
+
+ <section class="web" id="uso">
+  <h2>Cómo usan la web</h2>
+  <p class="lede" id="ulede"></p>
+  <dl class="kpis" id="ukpi" data-sk><div><dt><i class="sk" style="width:50%;height:12px"></i></dt><dd><i class="sk" style="width:40%;height:30px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:50%;height:12px"></i></dt><dd><i class="sk" style="width:40%;height:30px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:50%;height:12px"></i></dt><dd><i class="sk" style="width:40%;height:30px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:50%;height:12px"></i></dt><dd><i class="sk" style="width:40%;height:30px;margin-top:6px"></i></dd></div></dl>
+  <div class="cols">
+   <div><h3>Hasta dónde bajan</h3><ol class="rank" id="ubaja"></ol></div>
+   <div><h3><label for="upag">Dónde se quedan en cada página</label></h3><select id="upag" class="usel" hidden></select><ol class="rank" id="upasos"></ol></div>
+  </div>
+  <div class="cols">
+   <details class="fold"><summary><h3>Por dónde entran</h3></summary><ol class="rank" id="uentra"></ol></details>
+   <details class="fold"><summary><h3>A qué página van después</h3></summary><ol class="rank" id="usigue"></ol></details>
+   <details class="fold"><summary><h3>Comandos más copiados</h3></summary><ol class="rank" id="ucopia"></ol></details>
+   <details class="fold"><summary><h3>Aparato</h3></summary><ol class="rank" id="uapar"></ol></details>
+   <details class="fold"><summary><h3>Sistema</h3></summary><ol class="rank" id="usis"></ol></details>
+   <details class="fold"><summary><h3>Navegador</h3></summary><ol class="rank" id="unav"></ol></details>
+   <details class="fold"><summary><h3>A qué hora entran</h3></summary><ol class="rank" id="uhora"></ol></details>
+   <details class="fold"><summary><h3>Donde pulsan muchas veces seguidas</h3></summary><ol class="rank" id="urage"></ol></details>
+   <details class="fold"><summary><h3>Páginas que buscan y no existen</h3></summary><ol class="rank" id="u404"></ol></details>
   </div>
  </section>
 
@@ -757,6 +781,33 @@ function renderMocks(w){const el=$('mocks');if(!el)return;
  const repo='<div class="gh"><span class="lg" style="width:16px;height:16px;border-radius:50%;background:var(--line)"></span><i class="n" style="width:70px"></i><span class="sp" style="flex:1"></span>'+K(c('kofi','cafe-sponsor'),'gray')+'<i class="n" style="width:24px"></i></div>'+L(40)+'<div style="display:grid;grid-template-columns:1.6fr 1fr;gap:10px;margin:0 12px"><div style="display:grid;gap:6px;--m:0">'+L(100,1)+L(100,1)+L(100,1)+L(100,1)+L(100,1)+'</div><div style="display:grid;gap:6px">'+L(100,1)+L(80,1)+'</div></div>'+L(90,1)+L(70,1);
  el.innerHTML=fig(port,'Portada')+fig(guia,'Guías')+fig(vent,'Ventana de donar')+fig(readme,'README de GitHub')+fig(repo,'Repo de GitHub (Sponsor)');
 }
+// Cómo usan la web (función SQL web_use): lectura y apartados desde el 25-12-2026; clics desde el 21-12-2026
+let upag='';
+const dur=n=>n==null?'–':n<60?Math.round(n)+' s':Math.floor(n/60)+' min'+(Math.round(n%60)?' '+Math.round(n%60)+' s':'');
+const pct=(n,t)=>t?Math.round(n/t*100):0;
+const pathName=u=>{const p=PAGES.find(p=>p.u===u);return p?pageName(p):u};
+const secName=id=>{if(id==='inicio')return 'Principio de la página';const t=id.replace(/^\d+-/,'').replace(/-+/g,' ').trim();return t.charAt(0).toUpperCase()+t.slice(1)};
+function bars(el,rows,empty){el.innerHTML=rows.length?rows.map(([l,w,v,sub])=>'<li><span>'+esc(l)+'</span><b class="num">'+esc(v)+'</b><span class="bar"><i style="width:'+Math.min(100,w)+'%"></i></span>'+(sub?'<small>'+esc(sub)+'</small>':'')+'</li>').join(''):'<li class="none">'+esc(empty)+'</li>'}
+function renderUse(codes){const u=data.use;if(!u)return;const w=data.web||{},hay=u.pv>0,no='Aún sin datos: se mide desde el 25 de diciembre.';
+ const src=joinSrc(w.sources||[],codes)[0],ent=(u.entry||[])[0];
+ $('ulede').textContent=!u.visits?'':'La visita más habitual llega '+(src&&src[0]!=='Directo o sin origen'?'desde '+src[0]:'sin origen conocido')+(ent?', entra en «'+pathName(ent[0])+'»':'')+(hay?', lee '+dur(u.secs)+' y baja hasta el '+Math.round(u.depth)+' % de la página':'')+'.';
+ kpis($('ukpi'),[['Tiempo leyendo',u.secs>=60?Math.floor(u.secs/60)+':'+String(Math.floor(u.secs%60)).padStart(2,'0')+'<small>min</small>':dur(u.secs)],['Bajan hasta el',u.depth==null?'–':Math.round(u.depth)+' %'],['Páginas por visita',u.pagesAvg==null?'–':u.pagesAvg.toLocaleString('es-ES',{maximumFractionDigits:1})],['Ven una sola página',u.onePage==null?'–':u.onePage+' %'],['Pulsan algo',u.act==null?'–':u.act+' %'],['Tarda en cargar',u.load==null?'–':(u.load/1000).toLocaleString('es-ES',{maximumFractionDigits:1})+' s']]);
+ const r=u.reach||[];bars($('ubaja'),hay?['Abren la página','Un cuarto','La mitad','Tres cuartos','El final'].map((l,i)=>[l,pct(r[i],r[0]),pct(r[i],r[0])+' %',nf.format(r[i])+(r[i]===1?' vez':' veces')]):[],no);
+ const P=u.pages||[],sel=$('upag');if(!P.some(p=>p.path===upag))upag=P.length?P[0].path:'';sel.hidden=!P.length;
+ sel.innerHTML=P.map(p=>'<option value="'+esc(p.path)+'"'+(p.path===upag?' selected':'')+'>'+esc(pathName(p.path))+' ('+nf.format(p.n)+')</option>').join('');
+ const p=P.find(p=>p.path===upag);
+ bars($('upasos'),p?p.sections.map(([id,n,s,x])=>[secName(id),pct(n,p.n),pct(n,p.n)+' %',dur(s)+(x?' · '+nf.format(x)+(x===1?' se va aquí':' se van aquí'):'')]):[],no);
+ rank($('uentra'),(u.entry||[]).map(([a,n])=>[pathName(a),n]),'Todavía no hay visitas.');
+ rank($('usigue'),(u.next||[]).map(([a,b,n])=>[pathName(b),n,'desde '+pathName(a)]),'Todavía no hay datos.');
+ rank($('ucopia'),(u.copies||[]).map(([t,a,n])=>[t.replace(/^copiar: /,''),n,pathName(a)]),no);
+ const may=s=>s.charAt(0).toUpperCase()+s.slice(1);
+ rank($('uapar'),(u.device||[]).map(([k,n])=>[k==='?'?'Sin saber':may(k),n]),no);
+ rank($('usis'),(u.os||[]).map(([k,n])=>[k==='?'?'Sin saber':k,n]),no);
+ rank($('unav'),(u.browser||[]).map(([k,n])=>[k==='?'?'Sin saber':k,n]),no);
+ const H=u.hours||[];rank($('uhora'),[0,4,8,12,16,20].map(h=>['De '+h+' a '+(h+4)+' h',H.slice(h,h+4).reduce((a,b)=>a+b,0),h?'':'hora de España']),'');
+ rank($('urage'),(u.rage||[]).map(([t,a,n])=>[t.replace(/^\w+: /,''),n,pathName(a)]),'Nadie, de momento.');
+ rank($('u404'),(u.lost||[]).map(([t,f,n])=>[t,n,f?'desde '+f:'']),'Ninguna, de momento.')}
+$('upag').addEventListener('change',e=>{upag=e.target.value;renderWeb()});
 function renderWeb(){
  mineT={};for(const l of data.mine||[])mineT[l.code]=l.title;
  const codes={};for(const e of data.emails||[])if(e.code)codes[e.code]=e.outlet.replace(/\s*\(.*\)$/,'');
@@ -773,7 +824,8 @@ function renderWeb(){
   let a=T.views;spark($('sp-webt'),last30(D).reverse().map(v=>{const x=a;a-=v;return x>0?x:null}).reverse(),'line')}
   rank($('wsrc'),joinSrc(w.sources||[],codes),'Todavía no hay visitas.');
   renderMocks(w);
-  {const zn={'mas-guias':'Más guías (final de guía)',buscador:'Buscador',faq:'Preguntas frecuentes',idioma:'Cambio de idioma',copiar:'Botón Copiar',aviso:'Aviso de guías','aviso-idioma':'Aviso de idioma',menu:'Menú',portada:'Portada',pie:'Pie',tabla:'Tablas',guia:'Texto de las guías','donar-ventana':'Ventana de donar',otro:'Otros'};
+  renderUse(codes);
+  {const zn={'mas-guias':'Más guías (final de guía)',buscador:'Buscador',faq:'Preguntas frecuentes',idioma:'Cambio de idioma',copiar:'Botón Copiar','copiar-mano':'Comandos copiados a mano',aviso:'Aviso de guías','aviso-idioma':'Aviso de idioma',menu:'Menú',portada:'Portada',pie:'Pie',tabla:'Tablas',guia:'Texto de las guías','donar-ventana':'Ventana de donar',otro:'Otros'};
    rank($('wzon'),(w.clickPlaces||[]).map(([k,n])=>[zn[k]||k,n]),'Se mide desde el 21 de diciembre.');
    rank($('wclk'),(w.clicks||[]).slice(0,10).map(([k,n])=>{const i=k.indexOf(' · ');return [k.slice(i+3),n,'en '+(zn[k.slice(0,i)]||k.slice(0,i)).toLowerCase()]}),'Se mide desde el 21 de diciembre.')}
   rank($('wout'),links(['Botón Estrella','Botón Donar (Ko-fi)','Botón Preguntar en GitHub','GitHub del proyecto','BertoProject','TikTok','Instagram','YouTube','Órbita Webs'],splitCta(w.outs),o=>o.cta?Object.entries(o.place).map(([k,v])=>'en '+(placeName[k]||k)+' '+v).join(', '):'inglés '+o.en+' · español '+o.es+' · '+Object.entries(o.place).map(([k,v])=>(placeName[k]||k)+' '+v).join(', ')),'');

@@ -1268,6 +1268,20 @@ defaults:
       locale: es_ES
       description: "Últimas versiones para macOS 10.13 High Sierra: Spotify 1.2.20.1218, Chrome 116, VS Code 1.85, GitHub Desktop 3.3.13, Firefox y Claude. Sin actualizar."
   - scope:
+      path: "privacidad/README.en.md"
+    values:
+      title: "Privacy: what this site measures and what it doesn't"
+      lang: en
+      locale: en_US
+      description: "How legacy counts its visits: no advertising cookies, no IP address stored and nothing shared. What is measured, for how long, and a button to opt out."
+  - scope:
+      path: "privacidad/README.md"
+    values:
+      title: "Privacidad: qué mide esta web y qué no"
+      lang: es
+      locale: es_ES
+      description: "Cómo cuenta legacy sus visitas: sin cookies de publicidad, sin guardar la IP y sin ceder nada. Qué se mide, cuánto tiempo y un botón para no contar."
+  - scope:
       path: "bugs/README.en.md"
     values:
       title: "Bugs: modern apps on old Macs, with fixes"

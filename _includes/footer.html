@@ -13,7 +13,7 @@
       <li><a href="https://github.com/BertoProjectt/legacy"><span class="si" style="--i:url(/assets/icons/github.svg)" aria-hidden="true"></span>GitHub</a></li>
     </ul>
     <p class="foot__legal">MIT © 2026 BertoProject.
-      <a href="{{ '/' | relative_url }}" hreflang="en">English</a> · <a href="{{ '/es/' | relative_url }}" hreflang="es">Español</a></p>
+      <a href="{{ '/' | relative_url }}" hreflang="en">English</a> · <a href="{{ '/es/' | relative_url }}" hreflang="es">Español</a> · <a href="{% if include.es %}{{ '/privacidad/' | relative_url }}">Privacidad{% else %}{{ '/privacidad/README.en.html' | relative_url }}">Privacy{% endif %}</a></p>
     {%- comment -%} Firma de Órbita Webs, igual que en sus otras webs: «By» y el logo, horizontal en ordenador y en dos líneas en móvil. Todo en negro, de un solo color y sin fondo {%- endcomment %}
     <a class="foot__by" href="https://orbitawebs.com" target="_blank" rel="noopener"><span>By</span><picture><source media="(min-width: 768px)" srcset="/assets/brands/orbita-horizontal-negro.png" width="106" height="15"><img src="/assets/brands/orbita-apilado-negro.png" width="48" height="28" alt="Órbita Webs" loading="lazy" decoding="async"></picture></a>
   </div>

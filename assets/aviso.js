@@ -7,7 +7,7 @@
   try { list = JSON.parse(data.textContent); } catch (e) { return; }
   if (!list.length) return;
   var mute = false;
-  try { mute = !!(navigator.webdriver || localStorage.getItem('legacy-panel-key')); } catch (e) {}
+  try { mute = !!(navigator.webdriver || localStorage.getItem('legacy-panel-key') || localStorage.getItem('legacy-no-contar')); } catch (e) {}
   // Misma variante en toda la visita (si existe en esta página); si no, una al azar.
   var pick = null, saved = '';
   try { saved = sessionStorage.getItem('lg-aviso') || ''; } catch (e) {}
