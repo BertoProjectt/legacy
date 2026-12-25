@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference (✅ tested on Catalina).** Which **GitHub Desktop** and which **GitHub CLI (`gh`)** run on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, why the download on GitHub's site says it needs macOS 13, and how to install the right version without upgrading macOS.
+> **Status: ✅ tested on Catalina · 📚 the rest, per the vendor.** Which **GitHub Desktop** and which **`gh`** run on your macOS, and how to install them.
 
 ## Last GitHub Desktop version for each macOS
 
@@ -19,6 +19,11 @@
 
 **In short:** on a Mac older than macOS 13 you can still use GitHub Desktop, as long as you download the last version for your system instead of the one the website offers.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Which **GitHub Desktop** and which **GitHub CLI (`gh`)** run on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, why the download on GitHub's site says it needs macOS 13, and how to install the right version without upgrading macOS.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference · ✅ Catalina tested ([guide with scripts](../../macos-catalina/github/README.en.md)) |
@@ -26,6 +31,8 @@
 | How we know | The Electron version of every GitHub Desktop release (`package.json` of each `release-x.y.z` tag in [desktop/desktop](https://github.com/desktop/desktop)) and the `minos` of every `gh` binary |
 | Security | An old GitHub Desktop gets no fixes. Signing in and pushing keep working because they use GitHub's normal API |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · GitHub Desktop 3.4.16 and `gh` 2.107.0 · December 2026 |
+
+</details>
 
 ## Why the GitHub Desktop download fails on an old Mac
 

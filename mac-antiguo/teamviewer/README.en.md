@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference, untested on a Mac.** Today's TeamViewer (15.85) needs **macOS 14 Sonoma**. TeamViewer publishes the last version for each earlier system: here they are, from **High Sierra to Ventura**, with the official file.
+> **Status: 📚 per the vendor, not tested on a Mac.** Today's TeamViewer needs **macOS 14**. Here is the last one for yours, with the official file.
 
 ## Last TeamViewer version for each macOS
 
@@ -20,6 +20,11 @@
 
 **In short:** download the file on your row, turn off automatic updates, and use the same version 15 on both computers.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Today's TeamViewer (15.85) needs **macOS 14 Sonoma**. TeamViewer publishes the last version for each earlier system: here they are, from **High Sierra to Ventura**, with the official file.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Versions per TeamViewer and Homebrew's history; we haven't installed them |
@@ -27,6 +32,8 @@
 | Works on | Intel and Apple Silicon Macs |
 | Current minimum | macOS 14 Sonoma |
 | Reviewed | December 25, 2026 |
+
+</details>
 
 ## Install it
 

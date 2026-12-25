@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia, sin probar en un Mac.** La app de Teams solo admite **las tres versiones más recientes de macOS**. Aquí está cómo seguir entrando a clases y reuniones en **Catalina, Big Sur y Monterey**, y qué pasa en **High Sierra y Mojave**.
+> **Estado: 📚 según el fabricante, sin probar en un Mac.** La app de Teams solo admite **los tres últimos macOS**. En el tuyo, entra desde el navegador.
 
 ## Teams en cada macOS
 
@@ -18,6 +18,11 @@
 
 **En resumen:** en Catalina, Big Sur o Monterey, instala el **Firefox actual** y entra en [teams.microsoft.com](https://teams.microsoft.com). Es el mismo Teams, con tus equipos, chats y reuniones.
 
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+La app de Teams solo admite **las tres versiones más recientes de macOS**. Aquí está cómo seguir entrando a clases y reuniones en **Catalina, Big Sur y Monterey**, y qué pasa en **High Sierra y Mojave**.
+
 | Ficha | |
 |---|---|
 | Estado | 📚 Referencia: según el fabricante, sin probar aquí |
@@ -25,6 +30,8 @@
 | Mínimo de la app | Una de las tres versiones más recientes de macOS |
 | Mínimo en el navegador | Una de las tres últimas versiones de Firefox, Chrome o Edge, o de las dos últimas de Safari |
 | Revisado | Diciembre de 2026 |
+
+</details>
 
 ## Usar Teams en Firefox
 

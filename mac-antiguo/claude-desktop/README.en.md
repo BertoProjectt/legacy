@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: ✅ on Catalina · ❔ untested on Big Sur and Monterey · ❌ on Mojave and High Sierra.** The official Claude app for Mac needs **macOS 13 (Ventura) or later**. On **macOS 10.15 Catalina** we have it running, with the internal browser, Code tab, notifications and computer use, rebuilt on Electron 32 on your own Mac ([full guide](../../macos-catalina/claude-desktop/README.en.md)). Here is what to expect on each macOS version.
+> **Status: ✅ on Catalina · ❔ untested on Big Sur and Monterey · ❌ on Mojave and High Sierra.** The official app needs **macOS 13**. On Catalina it works with [our guide](../../macos-catalina/claude-desktop/README.en.md).
 
 > **Prefer its original Electron?** The port runs 19.56. Version 19.39 also works with its Electron 45, which still gets security patches, but without computer use: [Claude Desktop with its original Electron](../../macos-catalina/claude-desktop-actual/README.en.md), tested.
 
@@ -18,6 +18,11 @@
 
 **What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+The official Claude app for Mac needs **macOS 13 (Ventura) or later**. On **macOS 10.15 Catalina** we have it running, with the internal browser, Code tab, notifications and computer use, rebuilt on Electron 32 on your own Mac ([full guide](../../macos-catalina/claude-desktop/README.en.md)). Here is what to expect on each macOS version.
+
 | Fact sheet | |
 |---|---|
 | Status | ✅ Catalina (tested) · ❔ Big Sur and Monterey (untested) · ❌ Mojave and High Sierra |
@@ -26,6 +31,8 @@
 | Source | The official app, downloaded by the script and rebuilt on your Mac. Nothing is redistributed. |
 | Security | Electron 32 no longer gets security patches. Local signature. Use it with trusted accounts and sites. |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · Claude Desktop 19.56994.1 · December 2026 |
+
+</details>
 
 ### Install the port (tested on Catalina; untested on Big Sur and Monterey)
 

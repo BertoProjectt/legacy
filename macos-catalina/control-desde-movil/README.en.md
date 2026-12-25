@@ -2,7 +2,12 @@
 
 [Versión en español](README.md)
 
-> **Status: ⚠️ partial.** From the Claude phone app (**Code** section) or claude.ai/code you can use this Mac: open new sessions on it and follow open ones. It does **not** appear in the regular chat's **"Devices"** list, because a 2013 Mac has no Secure Enclave.
+> **Status: ⚠️ partial.** You can use this Mac from the **Code** section of the Claude app, but it doesn't show up under "Devices".
+
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+From the Claude phone app (**Code** section) or claude.ai/code you can use this Mac: open new sessions on it and follow open ones. It does **not** appear in the regular chat's **"Devices"** list, because a 2013 Mac has no Secure Enclave.
 
 | Fact sheet | |
 |---|---|
@@ -11,6 +16,8 @@
 | Source | Official Claude Code feature (Remote Control) |
 | Security | No added risk: nothing is modified. |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |
+
+</details>
 
 | From | Mac with T2 / Apple Silicon | Intel Mac without T2 |
 |---|---|---|

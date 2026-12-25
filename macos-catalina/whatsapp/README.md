@@ -2,7 +2,12 @@
 
 [English version](README.en.md)
 
-> **Estado: ✅ funciona (probado hasta el código QR de vincular).** La app oficial de WhatsApp para Mac pide **macOS 12.1**, y no hay ninguna versión oficial que se instale en Catalina. La solución es la misma idea que con [Claude Desktop](../claude-desktop/): usar **Electron 32.3.3**, el último que arranca en Catalina, y meter dentro **WhatsApp Web, el oficial de WhatsApp**. Te queda una app «WhatsApp» con su icono en el Dock, notificaciones y el número de mensajes sin leer, sin actualizar macOS.
+> **Estado: ✅ funciona (probado hasta el código QR).** El WhatsApp Web oficial en **una app propia**, con su icono, avisos y mensajes sin leer.
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+La app oficial de WhatsApp para Mac pide **macOS 12.1**, y no hay ninguna versión oficial que se instale en Catalina. La solución es la misma idea que con [Claude Desktop](../claude-desktop/): usar **Electron 32.3.3**, el último que arranca en Catalina, y meter dentro **WhatsApp Web, el oficial de WhatsApp**. Te queda una app «WhatsApp» con su icono en el Dock, notificaciones y el número de mensajes sin leer, sin actualizar macOS.
 
 | Ficha | |
 |---|---|
@@ -12,6 +17,8 @@
 | Qué ves dentro | `web.whatsapp.com`, el WhatsApp Web oficial: no es un cliente modificado ni de terceros |
 | Seguridad | Nada del sistema se toca. Tus chats siguen cifrados de extremo a extremo; la sesión se guarda solo en tu Mac (`~/Library/Application Support/WhatsApp`) |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · diciembre de 2026 |
+
+</details>
 
 ## El problema
 

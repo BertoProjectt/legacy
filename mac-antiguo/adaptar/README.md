@@ -2,7 +2,12 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 método.** Las guías de esta web están probadas en **macOS 10.15 Catalina**. Si tu Mac tiene **Big Sur, Monterey, Mojave, High Sierra** (o tu ordenador es otro sistema antiguo), no copies los pasos tal cual: deja que **Claude Code los adapte a tu sistema**. Aquí tienes los prompts para pegar.
+> **Estado: 📚 método.** ¿Tu sistema no es Catalina? Copia uno de estos textos y **Claude Code adapta la guía a tu ordenador**.
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+Las guías de esta web están probadas en **macOS 10.15 Catalina**. Si tu Mac tiene **Big Sur, Monterey, Mojave, High Sierra** (o tu ordenador es otro sistema antiguo), no copies los pasos tal cual: deja que **Claude Code los adapte a tu sistema**. Aquí tienes los prompts para pegar.
 
 | Ficha | |
 |---|---|
@@ -10,6 +15,8 @@
 | Necesitas | Un Claude Code que arranque en tu sistema (aunque sea antiguo) y una cuenta de Claude con Claude Code |
 | Seguridad | El prompt prohíbe actualizar el sistema, desactivar SIP o bajar binarios de fuentes no oficiales |
 | Revisado | Diciembre de 2026 |
+
+</details>
 
 ## Cómo funciona
 

@@ -2,9 +2,14 @@
 
 [English version](README.en.md)
 
-> **Estado: ✅ funciona.** El Postman actual pide **macOS 12 Monterey**. Estos scripts descargan el Postman oficial y lo adaptan **en tu Mac** con dylibs puente, el mismo kit que [Notion actual](../notion-actual/). Te queda **«Postman»** en Aplicaciones, y con él puedes enviar peticiones incluso sin cuenta.
->
-> ✅ **Validada por el usuario en su Mac** (MacBook Pro de 2013 con macOS 10.15.7): la ha usado a mano y funciona.
+> **Estado: ✅ funciona.** El Postman oficial de hoy, **adaptado en tu Mac**. Funciona incluso sin cuenta.
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+El Postman actual pide **macOS 12 Monterey**. Estos scripts descargan el Postman oficial y lo adaptan **en tu Mac** con dylibs puente, el mismo kit que [Notion actual](../notion-actual/). Te queda **«Postman»** en Aplicaciones, y con él puedes enviar peticiones incluso sin cuenta.
+
+✅ **Validada por el usuario en su Mac** (MacBook Pro de 2013 con macOS 10.15.7): la ha usado a mano y funciona.
 
 | Ficha | |
 |---|---|
@@ -13,6 +18,8 @@
 | Origen | Zip Intel oficial de `dl.pstmn.io`, con la firma de Postman, Inc. (`H7H8Q7M5CK`) comprobada antes de tocarlo. No se redistribuye ningún binario |
 | Seguridad | Pierde la firma de Postman. Sin actualizaciones automáticas. No toca SIP, Gatekeeper ni el sistema |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · diciembre de 2026 |
+
+</details>
 
 ## El problema
 

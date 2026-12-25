@@ -2,19 +2,26 @@
 
 [English version](README.en.md) · ¿Otro macOS? Mira [la última Spotify para cada macOS](../../mac-antiguo/spotify/)
 
-> **Estado: ✅ funciona** (instalado y arrancando; el inicio de sesión depende de que Spotify no bloquee esta versión en el futuro). Spotify **1.2.37.701**, la última versión que funciona en Catalina, con el **icono nuevo** y compatible con **Alexa / Echo** vía Spotify Connect.
+> **Estado: ✅ funciona.** Spotify **1.2.37.701**, la última que abre en Catalina. Se instala **arrastrándola a Aplicaciones**.
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+Funciona (instalado y arrancando; el inicio de sesión depende de que Spotify no bloquee esta versión en el futuro). Spotify **1.2.37.701**, la última versión que funciona en Catalina, con el **icono nuevo si lo quieres** (es opcional) y compatible con **Alexa / Echo** vía Spotify Connect.
 
 | Ficha | |
 |---|---|
 | Estado | ✅ Funciona |
 | Dificultad | Baja con el `.dmg` · media con el script (firma ad-hoc) |
 | Origen | Versión antigua oficial (firma de Spotify comprobada), copia del CDN de Spotify en el Internet Archive |
-| Seguridad | Sin actualizaciones de seguridad; Spotify puede bloquear la versión. Se vuelve a firmar ad-hoc por el icono nuevo. |
+| Seguridad | Sin actualizaciones de seguridad; Spotify puede bloquear la versión. El script la vuelve a firmar ad-hoc. |
 | Versión que funciona | **1.2.37.701** (`LSMinimumSystemVersion` 10.15.0, Intel x86_64, firmada por Spotify, equipo `2FNC3A47ZF`, sellada el 3 de mayo de 2024) |
 | No funciona | 1.2.38.720 en adelante (piden macOS 11; la actual 1.3.11 pide macOS 13) |
-| Icono | `AppIcon.icns` de la versión actual (cuadrado negro con el logo verde) |
+| Icono | El original. El nuevo (cuadrado negro con el logo verde) es **opcional** |
 | Scripts | [`instalar-spotify-catalina.sh`](instalar-spotify-catalina.sh) · [`quitar-aviso-sistema-spotify.sh`](quitar-aviso-sistema-spotify.sh) (solo el aviso de sistema desactualizado) |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
+
+</details>
 
 ## Instalación rápida
 
@@ -27,12 +34,14 @@ mkdir -p "$U" && chflags uchg "$U"
 
 Es el instalador que Spotify tenía para Catalina: trae la 1.2.37.701 y conserva su firma completa (equipo `2FNC3A47ZF`, SHA-256 `9c09ba57ea646e49a094e2982930ff02186dd54b273989e7a87b2187dc2e412b`). El Internet Archive va lento: puede tardar 20 minutos.
 
-**O con el script**, que hace lo mismo y además pone el icono nuevo y quita el aviso de sistema desactualizado:
+**O con el script**, que hace lo mismo y además quita el aviso de sistema desactualizado:
 
 ```bash
 curl -fsSLO https://raw.githubusercontent.com/BertoProjectt/legacy/main/macos-catalina/spotify/instalar-spotify-catalina.sh
 bash instalar-spotify-catalina.sh
 ```
+
+> **El icono nuevo es opcional.** El script te lo pregunta antes de empezar. Si pulsas Intro, se queda el icono de siempre; si escribes `s`, pone el nuevo. Spotify funciona exactamente igual con los dos.
 
 Si quieres leer el script antes de ejecutarlo, para antes de la línea que lo ejecuta y escribe `less instalar-spotify-catalina.sh` (sales con `q`).
 
@@ -114,7 +123,9 @@ In subcomponent: …/Contents/MacOS/Spotify.sig
 
 `Contents/MacOS/Spotify.sig` y `Chromium Embedded Framework.framework/Chromium Embedded Framework.sig` son archivos de datos que Spotify **firma guardando la firma en atributos extendidos**. El formato `.tbz` del actualizador no lleva esos atributos, así que al extraer quedan "sin firmar". **No los borres**: están sellados en `CodeResources` (con cdhash) y si faltan la verificación dice `a sealed resource is missing or invalid`.
 
-### 3. Icono nuevo
+### 3. Icono nuevo (opcional)
+
+**Puedes saltarte este paso**: solo cambia el dibujo y Spotify funciona igual con el icono de siempre.
 
 La versión actual trae `Contents/Resources/AppIcon.icns` (y `Assets.car`); la 1.2.37 usa `Contents/Resources/Icon.icns` (el círculo verde antiguo). Se convierte el nuevo a `.icns` completo (le falta el tamaño 256×256 a 1x) y se pone en lugar del antiguo:
 
@@ -123,15 +134,15 @@ hdiutil attach -nobrowse -readonly -mountpoint ./mnt Spotify.dmg
 iconutil -c iconset ./mnt/Spotify.app/Contents/Resources/AppIcon.icns -o new.iconset
 sips -z 256 256 new.iconset/icon_512x512.png --out new.iconset/icon_256x256.png
 iconutil -c icns new.iconset -o Spotify-new.icns
-ditto Spotify.app /Applications/Spotify.app
-cp Spotify-new.icns /Applications/Spotify.app/Contents/Resources/Icon.icns
+cp Spotify-new.icns Spotify.app/Contents/Resources/Icon.icns
 ```
 
-### 4. Volver a firmar
+### 4. Instalar y volver a firmar
 
-Por los `.sig` sin atributos y por el icono cambiado, la firma original ya no vale. Se firma ad-hoc (lo mismo que hacen herramientas como SpotX):
+Por los `.sig` sin atributos (y por el icono, si lo has cambiado), la firma original ya no vale. Se firma ad-hoc (lo mismo que hacen herramientas como SpotX):
 
 ```bash
+ditto Spotify.app /Applications/Spotify.app
 codesign --force --deep --sign - /Applications/Spotify.app
 codesign --verify --deep --strict -v /Applications/Spotify.app
 # valid on disk · satisfies its Designated Requirement
@@ -221,7 +232,12 @@ rm -rf /Applications/Spotify.app "$HOME/Library/Application Support/Spotify" "$H
 - [TBZify `examples.txt`](https://github.com/jetfir3/TBZify): lista de URLs oficiales `upgrade.scdn.co`
 - [Comunidad de Spotify: Catalina 10.15.7](https://community.spotify.com/t5/Desktop-Mac/Cant-download-Spotify-on-Mac-OS-10-15-7/td-p/6993828)
 
-**También para tu macOS:** [Navegadores](../../mac-antiguo/navegadores/) · [Safari](../../mac-antiguo/safari/) · [WhatsApp](../../mac-antiguo/whatsapp/) · [Office](../../mac-antiguo/office/) · [Discord](../../mac-antiguo/discord/) · [Zoom](../../mac-antiguo/zoom/) · [ChatGPT en Mac Intel](../../mac-antiguo/chatgpt-intel/) · [Photoshop](../../mac-antiguo/photoshop/) · [Microsoft Teams](../../mac-antiguo/teams/) · [Slack](../../mac-antiguo/slack/) · [Steam](../../mac-antiguo/steam/) · [Minecraft](../../mac-antiguo/minecraft/) · [OBS Studio](../../mac-antiguo/obs/) · [VLC](../../mac-antiguo/vlc/) · [Notion](../../mac-antiguo/notion/) · [1Password y Bitwarden](../../mac-antiguo/1password-bitwarden/) · [Dropbox y Google Drive](../../mac-antiguo/dropbox-google-drive/) · [todas las demás](../../mac-antiguo/).
+<details class="ficha" markdown="1">
+<summary>Más apps para tu macOS</summary>
+
+[Navegadores](../../mac-antiguo/navegadores/) · [Safari](../../mac-antiguo/safari/) · [WhatsApp](../../mac-antiguo/whatsapp/) · [Office](../../mac-antiguo/office/) · [Discord](../../mac-antiguo/discord/) · [Zoom](../../mac-antiguo/zoom/) · [ChatGPT en Mac Intel](../../mac-antiguo/chatgpt-intel/) · [Photoshop](../../mac-antiguo/photoshop/) · [Microsoft Teams](../../mac-antiguo/teams/) · [Slack](../../mac-antiguo/slack/) · [Steam](../../mac-antiguo/steam/) · [Minecraft](../../mac-antiguo/minecraft/) · [OBS Studio](../../mac-antiguo/obs/) · [VLC](../../mac-antiguo/vlc/) · [Notion](../../mac-antiguo/notion/) · [1Password y Bitwarden](../../mac-antiguo/1password-bitwarden/) · [Dropbox y Google Drive](../../mac-antiguo/dropbox-google-drive/) · [todas las demás](../../mac-antiguo/).
+
+</details>
 
 ## Preguntas frecuentes
 

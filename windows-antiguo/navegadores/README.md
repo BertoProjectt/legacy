@@ -2,13 +2,20 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia, sin probar por nosotros.** En **Windows 7, 8 y 8.1** el navegador con parches de seguridad es **Firefox 115 ESR**, hasta marzo de 2027. **Chrome 109**, **Edge 109** y **Opera 95** son los últimos de su marca y ya no reciben ninguno. En **Windows 10** todos siguen al día.
+> **Estado: 📚 según el fabricante, sin probar en un PC.** En Windows 7 y 8.1 usa **Firefox 115 ESR**: es el que sigue recibiendo parches, hasta marzo de 2027.
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+En **Windows 7, 8 y 8.1** el navegador con parches de seguridad es **Firefox 115 ESR**, hasta marzo de 2027. **Chrome 109**, **Edge 109** y **Opera 95** son los últimos de su marca y ya no reciben ninguno. En **Windows 10** todos siguen al día.
 
 | Ficha | |
 |---|---|
 | Estado | 📚 Referencia · ❔ sin probar en un PC real |
 | Origen | Páginas de soporte de Mozilla, Google, Microsoft, Opera y Brave, consultadas el 21 de diciembre de 2026 |
 | Seguridad | El navegador es la app más expuesta: no uses Chrome 109 para el banco o el correo |
+
+</details>
 
 ## La tabla
 

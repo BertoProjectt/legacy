@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference.** The last **Google Chrome** and **Firefox** version that runs on **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, and which one to use on each to keep getting security patches. Data from Google's and Mozilla's official notes (linked below); Chrome 128 and current Firefox checked on Catalina.
+> **Status: ✅ tested on Catalina · 📚 the rest, per the vendor.** The last Chrome and Firefox for your macOS, and **which one still gets security patches**.
 
 > **Want current Chrome on Catalina?** With bridge dylibs you can run Chrome 159: [current Chrome on Catalina](../../macos-catalina/chrome-actual/README.en.md), tested with YouTube.
 
@@ -21,15 +21,27 @@
 
 **What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
 
-**Also for your macOS:** [Safari](../safari/README.en.md) · [WhatsApp](../whatsapp/README.en.md) · [Office](../office/README.en.md) · [Discord](../discord/README.en.md) · [Zoom](../zoom/README.en.md) · [ChatGPT on Intel Macs](../chatgpt-intel/README.en.md) · [Photoshop](../photoshop/README.en.md) · [Microsoft Teams](../teams/README.en.md) · [Slack](../slack/README.en.md) · [Steam](../steam/README.en.md) · [Minecraft](../minecraft/README.en.md) · [OBS Studio](../obs/README.en.md) · [VLC](../vlc/README.en.md) · [Notion](../notion/README.en.md) · [1Password and Bitwarden](../1password-bitwarden/README.en.md) · [Dropbox and Google Drive](../dropbox-google-drive/README.en.md) · [all the others](../README.en.md).
+<details class="ficha" markdown="1">
+<summary>More apps for your macOS</summary>
+
+[Safari](../safari/README.en.md) · [WhatsApp](../whatsapp/README.en.md) · [Office](../office/README.en.md) · [Discord](../discord/README.en.md) · [Zoom](../zoom/README.en.md) · [ChatGPT on Intel Macs](../chatgpt-intel/README.en.md) · [Photoshop](../photoshop/README.en.md) · [Microsoft Teams](../teams/README.en.md) · [Slack](../slack/README.en.md) · [Steam](../steam/README.en.md) · [Minecraft](../minecraft/README.en.md) · [OBS Studio](../obs/README.en.md) · [VLC](../vlc/README.en.md) · [Notion](../notion/README.en.md) · [1Password and Bitwarden](../1password-bitwarden/README.en.md) · [Dropbox and Google Drive](../dropbox-google-drive/README.en.md) · [all the others](../README.en.md).
+
+</details>
 
 **In short: on an old Mac, use Firefox.** Mozilla still ships Firefox for macOS 10.15 or later, and for 10.12–10.14 it keeps **Firefox 115 ESR** with security patches **until March 2027**. Chrome, on the other hand, freezes at the last version that supported your macOS and stops getting patches.
+
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+The last **Google Chrome** and **Firefox** version that runs on **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, and which one to use on each to keep getting security patches. Data from Google's and Mozilla's official notes (linked below); Chrome 128 and current Firefox checked on Catalina.
 
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · Chrome 128.0.6613.138 and Firefox 161 · December 2026 |
 | Reviewed | December 2026 |
+
+</details>
 
 ## Google Chrome
 

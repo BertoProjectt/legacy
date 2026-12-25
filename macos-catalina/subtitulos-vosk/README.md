@@ -2,7 +2,12 @@
 
 [English version](README.en.md)
 
-> **Estado: ✅ funciona** con **Vosk** (reconocimiento de voz sin conexión). Whisper, faster-whisper y mlx-whisper **no** se instalaron en este Mac Intel con Catalina.
+> **Estado: ✅ funciona.** Subtítulos sin conexión con **Vosk**. Whisper no se instaló en este Mac.
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+Funciona con **Vosk** (reconocimiento de voz sin conexión). Whisper, faster-whisper y mlx-whisper **no** se instalaron en este Mac Intel con Catalina.
 
 | Ficha | |
 |---|---|
@@ -15,6 +20,8 @@
 | Audio | ffmpeg de MacPorts ([`../ffmpeg`](../ffmpeg/)) |
 | Script | [`make_srt.py`](make_srt.py) |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
+
+</details>
 
 ## Lo que no funcionó
 

@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference (✅ Command Line Tools 12.4 tested on Catalina).** Which **Xcode** is the last that installs on each macOS, from **High Sierra** to **Monterey**, according to Apple's official release notes. The **Command Line Tools** (clang, git, make, Swift) of the same version are what Homebrew, MacPorts, Node native modules or pip need when they compile.
+> **Status: ✅ Command Line Tools 12.4 tested on Catalina · 📚 the rest, per Apple.** The last Xcode and its **Command Line Tools** for each macOS, from High Sierra to Monterey.
 
 ## Last Xcode version for each macOS
 
@@ -18,12 +18,19 @@
 
 Mind your exact system version: Xcode 12.4 needs **10.15.4**, so on 10.15.0–10.15.3 you need an older one.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Which **Xcode** is the last that installs on each macOS, from **High Sierra** to **Monterey**, according to Apple's official release notes. The **Command Line Tools** (clang, git, make, Swift) of the same version are what Homebrew, MacPorts, Node native modules or pip need when they compile.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference · ✅ Command Line Tools 12.4 on Catalina (we use them in these guides) |
 | Source | [Xcode release notes](https://developer.apple.com/documentation/xcode-release-notes) ("requires a Mac running macOS…") and [Apple's Xcode requirements](https://developer.apple.com/support/xcode/), read in December 2026 |
 | Security | Download only from Apple (developer.apple.com, with a free Apple ID) |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · Command Line Tools 12.4 · December 2026 |
+
+</details>
 
 ## What Catalina gets with Command Line Tools 12.4
 

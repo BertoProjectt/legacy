@@ -2,7 +2,12 @@
 
 [English version](README.en.md)
 
-> **Estado: ⚠️ parcial.** Desde la app de Claude del móvil (sección **Code**) o claude.ai/code se puede usar este Mac: abrir sesiones nuevas en él y seguir las que están abiertas. **No** aparece en la lista **"Dispositivos"** del chat normal, porque un Mac de 2013 no tiene Secure Enclave.
+> **Estado: ⚠️ parcial.** Puedes usar este Mac desde la sección **Code** de la app de Claude, pero no sale en «Dispositivos».
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+Desde la app de Claude del móvil (sección **Code**) o claude.ai/code se puede usar este Mac: abrir sesiones nuevas en él y seguir las que están abiertas. **No** aparece en la lista **"Dispositivos"** del chat normal, porque un Mac de 2013 no tiene Secure Enclave.
 
 | Ficha | |
 |---|---|
@@ -13,6 +18,8 @@
 | Requisitos | [Claude Desktop portado](../claude-desktop/) y/o Claude Code en la terminal |
 | Mantenerlo despierto | [`claude-despierto.sh`](claude-despierto.sh) + LaunchAgent [`com.usuario.claude-despierto.plist`](com.usuario.claude-despierto.plist) |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
+
+</details>
 
 ## Qué funciona y qué no
 

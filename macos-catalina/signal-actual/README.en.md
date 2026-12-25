@@ -2,9 +2,14 @@
 
 [Versión en español](README.md)
 
-> **Status: ✅ works (tested up to linking with the phone).** Current Signal Desktop needs **macOS 13 Ventura**. These scripts download the official Signal and adapt it **on your Mac** with bridge dylibs, the same kit as [current Obsidian](../obsidian-actual/README.en.md), plus a one-line patch so the window doesn't hang on the logo. You get **"Signal"** in Applications.
->
-> ✅ **Validated by the user on their Mac** (2013 MacBook Pro, macOS 10.15.7): used by hand, it works.
+> **Status: ✅ works (tested up to linking the phone).** Today's official Signal, which needs macOS 13, **adapted on your Mac**.
+
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Current Signal Desktop needs **macOS 13 Ventura**. These scripts download the official Signal and adapt it **on your Mac** with bridge dylibs, the same kit as [current Obsidian](../obsidian-actual/README.en.md), plus a one-line patch so the window doesn't hang on the logo. You get **"Signal"** in Applications.
+
+✅ **Validated by the user on their Mac** (2013 MacBook Pro, macOS 10.15.7): used by hand, it works.
 
 | Fact sheet | |
 |---|---|
@@ -13,6 +18,8 @@
 | Source | Official zip from `updates.signal.org`. The SHA-512 Signal publishes and the Signal Messenger, LLC signature (`U68MSDN6DR`) are checked before anything is changed. No binaries are redistributed |
 | Security | Loses Signal's signature. End-to-end encryption is unchanged: it's Signal's own code. No automatic updates. SIP, Gatekeeper and the system are not touched |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · December 2026 |
+
+</details>
 
 ## The problem
 

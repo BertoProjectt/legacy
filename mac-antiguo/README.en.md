@@ -2,7 +2,14 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference.** Which version of each app runs on **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur, 12 Monterey and 13 Ventura**, without upgrading the OS. Items marked ✅ are tested on a real Mac; the rest comes from each vendor's official notes (linked), and anything untested is labelled as such.
+> **Status: ✅ tested on Catalina · 📚 the rest, per the vendor.** The last version of every app for your macOS, from **High Sierra to Ventura**, without upgrading.
+
+**Fastest way:** [pick your macOS and see only your apps](que-funciona/README.en.md).
+
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Which version of each app runs on **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur, 12 Monterey and 13 Ventura**, without upgrading the OS. Items marked ✅ are tested on a real Mac; the rest comes from each vendor's official notes (linked), and anything untested is labelled as such.
 
 | Fact sheet | |
 |---|---|
@@ -10,6 +17,8 @@
 | Systems | macOS 10.13, 10.14, 10.15, 11, 12 and 13 on Intel Macs |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |
 | Reviewed | December 2026 |
+
+</details>
 
 ## Which macOS do I have?
 
@@ -85,8 +94,6 @@ uname -m                  # x86_64 = Intel, arm64 = Apple silicon
 | **[Python and Homebrew](python-homebrew/README.en.md)** | Homebrew ❌ · Python via `uv` | Homebrew ❌ · ✅ `uv` + Python 3.12 and MacPorts | Homebrew tier 3 · `uv` | Homebrew tier 3 · `uv` | uv · Homebrew tier 3 |
 
 **Not on Catalina?** Use [the prompt that makes Claude Code adapt the guides to your system](adaptar/README.en.md).
-
-**Shortcut:** [What runs on your Mac: pick your macOS and see only yours](que-funciona/README.en.md).
 
 By system: [Sierra and El Capitan](sierra/README.en.md) · [High Sierra](high-sierra/README.en.md) · [Mojave](mojave/README.en.md) · [Big Sur](big-sur/README.en.md) · [Monterey](monterey/README.en.md) · [Ventura](ventura/README.en.md) · [Catalina](../macos-catalina/README.en.md).
 

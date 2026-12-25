@@ -2,9 +2,14 @@
 
 [Versión en español](README.md)
 
-> **Status: ✅ works (tested up to sign-in).** The Notion desktop app needs **macOS 13 Ventura**. These scripts download the official Notion and adapt it **on your Mac** with bridge dylibs, the same kit as [current Signal](../signal-actual/README.en.md), plus a setting that keeps the window from staying blank. You get **"Notion"** in Applications.
->
-> ✅ **Validated by the user on their Mac** (2013 MacBook Pro, macOS 10.15.7): used by hand, it works.
+> **Status: ✅ works (tested up to sign-in).** Today's official Notion, which needs macOS 13, **adapted on your Mac**.
+
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+The Notion desktop app needs **macOS 13 Ventura**. These scripts download the official Notion and adapt it **on your Mac** with bridge dylibs, the same kit as [current Signal](../signal-actual/README.en.md), plus a setting that keeps the window from staying blank. You get **"Notion"** in Applications.
+
+✅ **Validated by the user on their Mac** (2013 MacBook Pro, macOS 10.15.7): used by hand, it works.
 
 | Fact sheet | |
 |---|---|
@@ -13,6 +18,8 @@
 | Source | Official `.dmg` from `notion.so`. The Notion Labs signature (`LBQJ96FQ8D`) is checked before anything is changed. No binaries are redistributed |
 | Security | Loses Notion's signature. SIP, Gatekeeper and the system are not touched |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · December 2026 |
+
+</details>
 
 ## The problem
 

@@ -2,46 +2,53 @@
 
 [English version](README.en.md)
 
+> **Estado: ✅ probado en un Mac real de 2013.** Elige tu app: cada guía lleva los comandos y cómo deshacerlos.
+
+[¿Tienes otro macOS? Elige el tuyo](../mac-antiguo/que-funciona/)
+
+<details class="ficha" markdown="1">
+<summary>Cómo se ha probado</summary>
+
 Guías probadas en un **MacBook Pro de finales de 2013** (MacBookPro11,1: Intel Core i5-4278U de doble núcleo a 2,6 GHz, 8 GB, Intel Iris, **sin chip T2 ni Secure Enclave**) con **macOS 10.15.7 Catalina** (19H2026), entre noviembre y diciembre de 2026. Oficialmente este Mac llega hasta Big Sur, pero la regla de este repo es **no actualizar el sistema** (ni con OpenCore Legacy Patcher): se parchean las apps, se buscan versiones antiguas o se rellenan las APIs que faltan.
 
-> Todo lo de este repositorio, incluida la web, se ha hecho desde este mismo Mac, con el Claude Code y el Claude Desktop portados.
+Todo lo de este repositorio, incluida la web, se ha hecho desde este mismo Mac, con el Claude Code y el Claude Desktop portados.
 
-> ¿Tienes otra versión de macOS (High Sierra, Mojave, Big Sur, Monterey)? Mira [qué funciona en tu Mac: elige tu macOS](../mac-antiguo/que-funciona/).
+</details>
 
 ## Apps
 
-| App | Estado | Versión que funciona | Guía |
-|---|---|---|---|
-| **Claude Code** (CLI) | ✅ | 2.1.112, que se actualiza sola a la nativa actual (2.1.355) con dylibs puente · plan B: parcheada a 2.1.280 | [claude-code](claude-code/) |
-| **Claude Desktop** | ✅ | App oficial 19.56994.1 portada a Electron 32 | [claude-desktop](claude-desktop/) |
-| **VS Code** + extensión Claude Code | ✅ | VS Code 1.94.2 / 1.97.2 Intel + extensión 1.0.31 | [vscode](vscode/) |
-| **VS Code actual** (1.151, pide macOS 12) | ✅ validada | VS Code 1.151.0 oficial adaptado en tu Mac con dylibs puente + extensión Claude Code 2.x nativa | [vscode-actual](vscode-actual/) |
-| **Google Chrome actual** (159, pide macOS 13) | ✅ | Chrome 159 oficial adaptado en tu Mac con dylibs puente y sandbox corregido; YouTube va, sin GPU | [chrome-actual](chrome-actual/) |
-| **Discord actual** (0.0.421, pide macOS 13) | ✅ | Discord oficial adaptado en tu Mac con dylibs puente; un lanzador adapta los módulos de voz que descarga | [discord-actual](discord-actual/) |
-| **Obsidian actual** (1.15, pide macOS 12) | ✅ validada | Obsidian oficial adaptado en tu Mac con dylibs puente; abre bóvedas y guarda notas | [obsidian-actual](obsidian-actual/) |
-| **Signal actual** (8.38, pide macOS 13) | ✅ validada | Signal oficial adaptado en tu Mac con dylibs puente y un parche de una línea; muestra el QR para vincular | [signal-actual](signal-actual/) |
-| **Notion actual** (7.48, pide macOS 13) | ✅ validada | App oficial de Notion adaptada en tu Mac con dylibs puente y un lanzador; abre el inicio de sesión | [notion-actual](notion-actual/) |
-| **Brave actual** (1.101, pide macOS 13) | ✅ validada | Brave oficial adaptado en tu Mac con el método de Chrome actual; perfil propio, vídeo y 60 fps, sin GPU | [brave-actual](brave-actual/) |
-| **Postman actual** (12.41, pide macOS 12) | ✅ validada | Postman oficial adaptado en tu Mac con dylibs puente; envía peticiones incluso sin cuenta | [postman-actual](postman-actual/) |
-| **ChatGPT para Mac** (26.12, pide macOS 13) | ✅ validada | La app oficial (ahora la misma que Codex) adaptada en tu Mac; sesión de Codex, sin uso del ordenador. Teams no se puede: es SwiftUI | [chatgpt-actual](chatgpt-actual/) |
-| **Claude Desktop con su Electron original** (19.39, pide macOS 13) | ✅ validada | La app con su Electron 45 original, adaptada con dylibs puente y al lado de la de siempre; sin uso del ordenador | [claude-desktop-actual](claude-desktop-actual/) |
-| **DeepSeek** (no hay app de Mac para chatear) | ✅ validada | El chat oficial (chat.deepseek.com) en una app propia con Electron 32 y el icono original de DeepSeek | [deepseek](deepseek/) |
-| **GitHub** (CLI `gh` y GitHub Desktop) | ✅ | `gh` 2.107.0 con puente + GitHub Desktop 3.4.16 | [github](github/) |
-| **WhatsApp** | ✅ | WhatsApp Web oficial en una app con Electron 32.3.3 (la oficial pide macOS 12.1) | [whatsapp](whatsapp/) |
-| **Spotify** | ✅ | 1.2.37.701 + icono nuevo | [spotify](spotify/) |
-| **ffmpeg** | ✅ | 9.0.2 con MacPorts | [ffmpeg](ffmpeg/) |
-| **Codex CLI** (OpenAI) | ✅ | codex-cli 0.175.0 con npm | [codex](codex/) |
-| **Subtítulos automáticos** | ✅ | Vosk (sin Whisper) | [subtitulos-vosk](subtitulos-vosk/) |
-| **graphify + uv + Python 3.12** | ✅ | uv 0.13.10 · graphify 0.9.127 | [uv-python-graphify](uv-python-graphify/) |
-| **Skills de Claude Code** | ✅ | 53 skills globales | [skills-claude-code](skills-claude-code/) |
-| **PhoneBox** (Android como panel del Mac) | ✅ | 0.10.20 con dylib puente (`kern.memorystatus_level`) | [phonebox](phonebox/) |
-| **Control desde el móvil** | ⚠️ | Remote Control sí; «Dispositivos» no (sin Secure Enclave) | [control-desde-movil](control-desde-movil/) |
-| **Tapa cerrada sin dormir** mientras Claude trabaja | ✅ | Hooks de Claude Code + `pmset disablesleep`, 30 min de margen tras terminar y límites de calor, batería y 10 h | [tapa-cerrada](tapa-cerrada/) |
-| **Monitor DisplayLink** | ⚠️ | 60 Hz, con tirones si la CPU va cargada | [displaylink](displaylink/) |
-| **Echo Dot / Alexa** | ✅ | Spotify Connect o Bluetooth | [echo-dot-alexa](echo-dot-alexa/) |
-| **Iconos estilo Big Sur** | ✅ (deshecho) | Icono personalizado reversible | [iconos-apps](iconos-apps/) |
-| **Gather (Gather Town)** | ❌ | 1.18.0 abre pero no entra en salas 2.0 → usar la web | [gather](gather/) |
-| **Red, DNS y TLS** | — | Problemas y soluciones | [red-y-dns](red-y-dns/) |
+| App | Estado | Versión que funciona |
+|---|---|---|
+| **[Claude Code](claude-code/)** (CLI) | ✅ | 2.1.112, que se actualiza sola a la nativa actual (2.1.355) con dylibs puente · plan B: parcheada a 2.1.280 |
+| **[Claude Desktop](claude-desktop/)** | ✅ | App oficial 19.56994.1 portada a Electron 32 |
+| **[VS Code](vscode/)** + extensión Claude Code | ✅ | VS Code 1.94.2 / 1.97.2 Intel + extensión 1.0.31 |
+| **[VS Code actual](vscode-actual/)** (1.151, pide macOS 12) | ✅ | VS Code 1.151.0 oficial adaptado en tu Mac con dylibs puente + extensión Claude Code 2.x nativa |
+| **[Google Chrome actual](chrome-actual/)** (159, pide macOS 13) | ✅ | Chrome 159 oficial adaptado en tu Mac con dylibs puente y sandbox corregido; YouTube va, sin GPU |
+| **[Discord actual](discord-actual/)** (0.0.421, pide macOS 13) | ✅ | Discord oficial adaptado en tu Mac con dylibs puente; un lanzador adapta los módulos de voz que descarga |
+| **[Obsidian actual](obsidian-actual/)** (1.15, pide macOS 12) | ✅ | Obsidian oficial adaptado en tu Mac con dylibs puente; abre bóvedas y guarda notas |
+| **[Signal actual](signal-actual/)** (8.38, pide macOS 13) | ✅ | Signal oficial adaptado en tu Mac con dylibs puente y un parche de una línea; muestra el QR para vincular |
+| **[Notion actual](notion-actual/)** (7.48, pide macOS 13) | ✅ | App oficial de Notion adaptada en tu Mac con dylibs puente y un lanzador; abre el inicio de sesión |
+| **[Brave actual](brave-actual/)** (1.101, pide macOS 13) | ✅ | Brave oficial adaptado en tu Mac con el método de Chrome actual; perfil propio, vídeo y 60 fps, sin GPU |
+| **[Postman actual](postman-actual/)** (12.41, pide macOS 12) | ✅ | Postman oficial adaptado en tu Mac con dylibs puente; envía peticiones incluso sin cuenta |
+| **[ChatGPT para Mac](chatgpt-actual/)** (26.12, pide macOS 13) | ✅ | La app oficial (ahora la misma que Codex) adaptada en tu Mac; sesión de Codex, sin uso del ordenador. Teams no se puede: es SwiftUI |
+| **[Claude Desktop con su Electron original](claude-desktop-actual/)** (19.39, pide macOS 13) | ✅ | La app con su Electron 45 original, adaptada con dylibs puente y al lado de la de siempre; sin uso del ordenador |
+| **[DeepSeek](deepseek/)** (no hay app de Mac para chatear) | ✅ | El chat oficial (chat.deepseek.com) en una app propia con Electron 32 y el icono original de DeepSeek |
+| **[GitHub](github/)** (CLI `gh` y GitHub Desktop) | ✅ | `gh` 2.107.0 con puente + GitHub Desktop 3.4.16 |
+| **[WhatsApp](whatsapp/)** | ✅ | WhatsApp Web oficial en una app con Electron 32.3.3 (la oficial pide macOS 12.1) |
+| **[Spotify](spotify/)** | ✅ | 1.2.37.701 (icono nuevo opcional) |
+| **[ffmpeg](ffmpeg/)** | ✅ | 9.0.2 con MacPorts |
+| **[Codex CLI](codex/)** (OpenAI) | ✅ | codex-cli 0.175.0 con npm |
+| **[Subtítulos automáticos](subtitulos-vosk/)** | ✅ | Vosk (sin Whisper) |
+| **[graphify + uv + Python 3.12](uv-python-graphify/)** | ✅ | uv 0.13.10 · graphify 0.9.127 |
+| **[Skills de Claude Code](skills-claude-code/)** | ✅ | 53 skills globales |
+| **[PhoneBox](phonebox/)** (Android como panel del Mac) | ✅ | 0.10.20 con dylib puente (`kern.memorystatus_level`) |
+| **[Control desde el móvil](control-desde-movil/)** | ⚠️ | Remote Control sí; «Dispositivos» no (sin Secure Enclave) |
+| **[Tapa cerrada sin dormir](tapa-cerrada/)** mientras Claude trabaja | ✅ | Hooks de Claude Code + `pmset disablesleep`, 30 min de margen tras terminar y límites de calor, batería y 10 h |
+| **[Monitor DisplayLink](displaylink/)** | ⚠️ | 60 Hz, con tirones si la CPU va cargada |
+| **[Echo Dot / Alexa](echo-dot-alexa/)** | ✅ | Spotify Connect o Bluetooth |
+| **[Iconos estilo Big Sur](iconos-apps/)** | ✅ (deshecho) | Icono personalizado reversible |
+| **[Gather (Gather Town)](gather/)** | ❌ | 1.18.0 abre pero no entra en salas 2.0 → usar la web |
+| **[Red, DNS y TLS](red-y-dns/)** | — | Problemas y soluciones |
 
 ### Otras apps que funcionan tal cual en este Mac
 

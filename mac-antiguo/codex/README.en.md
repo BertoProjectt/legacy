@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference (✅ tested on Catalina).** Whether OpenAI's **Codex CLI** runs on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**. Unlike Claude Code, its Intel binary asks for **macOS 10.12**, so it needs no patch on Catalina; on Mojave and High Sierra you need an earlier version.
+> **Status: ✅ tested on Catalina · 📚 the rest, per the vendor.** Codex CLI runs on Catalina **without patches**. Mojave and High Sierra need an earlier version.
 
 > **On an Intel Mac?** OpenAI ends support for ChatGPT and Codex on Intel on January 15, 2027. What keeps working and what to save now: [ChatGPT on Intel Macs](../chatgpt-intel/README.en.md).
 
@@ -24,12 +24,19 @@
 
 **In short:** on Catalina, Big Sur and Monterey, install it with npm as usual. On Mojave and High Sierra you have to pin an earlier version, because the current one asks for Catalina functions even though its file says 10.12.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Whether OpenAI's **Codex CLI** runs on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**. Unlike Claude Code, its Intel binary asks for **macOS 10.12**, so it needs no patch on Catalina; on Mojave and High Sierra you need an earlier version.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference · ✅ Catalina tested ([guide](../../macos-catalina/codex/README.en.md)) |
 | Source | Official package `@openai/codex` from npm (the Intel binary comes in `@openai/codex-darwin-x64`) |
 | How we know | The `minos` of every binary, the system functions each version asks for, read from the files themselves, and the package's `engines` (`node >= 16`) |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · codex-cli 0.175.0 · Node 22 · December 2026 |
+
+</details>
 
 ## Install
 

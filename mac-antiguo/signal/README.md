@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia · ✅ Signal actual adaptado y probado en Catalina.** Signal Desktop pide **macOS 13 Ventura** desde septiembre de 2026. Y aquí no sirve quedarse en una versión vieja: **las versiones de Signal caducan** y dejan de conectar. Te contamos cuál fue la última para cada macOS y qué opción queda.
+> **Estado: 📚 según el fabricante · ✅ la actual, adaptada, en Catalina.** Signal pide **macOS 13** y sus versiones antiguas **caducan**. Aquí tienes qué opción te queda.
 
 ## Signal Desktop en cada macOS
 
@@ -18,12 +18,19 @@
 
 **En resumen:** con Ventura o posterior, instala el Signal normal. En Catalina, adapta el actual con nuestra guía. En los demás, sigue con Signal en el móvil: tus mensajes no se pierden.
 
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+Signal Desktop pide **macOS 13 Ventura** desde septiembre de 2026. Y aquí no sirve quedarse en una versión vieja: **las versiones de Signal caducan** y dejan de conectar. Te contamos cuál fue la última para cada macOS y qué opción queda.
+
 | Ficha | |
 |---|---|
 | Estado | 📚 Mínimos leídos en el código de Signal · ✅ el adaptado, probado en Catalina hasta vincular el móvil |
 | Mínimo actual | macOS 13 Ventura (desde la 8.28.0) |
 | Caducidad | 60 días por versión en las actuales, según su código |
 | Revisado | 25 de diciembre de 2026 |
+
+</details>
 
 ## Por qué no basta con guardar un Signal antiguo
 

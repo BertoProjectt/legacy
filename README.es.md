@@ -84,7 +84,7 @@ busca la última versión que funcione, comprueba su firma, bloquea las actualiz
 | **DeepSeek** (no tiene app de Mac) | El chat oficial de DeepSeek en una app propia con su icono original | [deepseek](macos-catalina/deepseek/) |
 | **GitHub** (CLI `gh` y GitHub Desktop) | `gh` **2.107.0** con un puente pequeño + GitHub Desktop **3.4.16** | [github](macos-catalina/github/) |
 | **WhatsApp** | WhatsApp Web oficial en su propia app con **Electron 32.3.3** (la oficial pide macOS 12.1) | [whatsapp](macos-catalina/whatsapp/) |
-| **Spotify** | **1.2.37.701** (la última para 10.15) + icono nuevo + actualizaciones bloqueadas; Alexa con Spotify Connect | [spotify](macos-catalina/spotify/) |
+| **Spotify** | **1.2.37.701** (la última para 10.15) + actualizaciones bloqueadas, icono nuevo opcional; Alexa con Spotify Connect | [spotify](macos-catalina/spotify/) |
 | **ffmpeg** | `ffmpeg 9.0.2` de MacPorts (Homebrew ya no, los binarios estáticos piden macOS 12) | [ffmpeg](macos-catalina/ffmpeg/) |
 | **Codex CLI** (OpenAI) | `npm install -g @openai/codex` (0.175.0, sin parches) | [codex](macos-catalina/codex/) |
 | **Subtítulos** sin conexión (`.srt`) | Vosk (Whisper no se instala) | [subtitulos-vosk](macos-catalina/subtitulos-vosk/) |

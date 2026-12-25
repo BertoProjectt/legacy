@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop** que funciona en **macOS 10.13 High Sierra**, sin actualizar el sistema. Sale de las notas oficiales de cada fabricante ([fuentes](../#fuentes)); lo que no está probado en High Sierra se dice.
+> **Estado: 📚 según el fabricante, sin probar en un Mac.** La última versión de cada app que abre en **macOS 10.13 High Sierra**, sin actualizar.
 
 **Las 67 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1013-high-sierra).
 
@@ -71,11 +71,18 @@
 
 Para estas apps, High Sierra y Mojave están en el mismo punto: Chrome, VS Code y Electron las dejaron a la vez, y Firefox 115 ESR es el navegador que sigue recibiendo parches.
 
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+La última versión de **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop** que funciona en **macOS 10.13 High Sierra**, sin actualizar el sistema. Sale de las notas oficiales de cada fabricante ([fuentes](../#fuentes)); lo que no está probado en High Sierra se dice.
+
 | Ficha | |
 |---|---|
 | Estado | 📚 Referencia · probado solo en Catalina, no en High Sierra |
 | Sistema | macOS 10.13 High Sierra |
 | Revisado | Diciembre de 2026 |
+
+</details>
 
 ## Claude en High Sierra
 

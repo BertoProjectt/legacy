@@ -2,7 +2,12 @@
 
 [Versión en español](README.md)
 
-> **Status: ✅ works** via **MacPorts** (ffmpeg 9.0.2). Homebrew isn't available (and no longer supports Catalina), and modern static builds need macOS 12.
+> **Status: ✅ works.** With **MacPorts** (ffmpeg 9.0.2). Homebrew no longer supports Catalina.
+
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+It works via **MacPorts** (ffmpeg 9.0.2). Homebrew isn't available (and no longer supports Catalina), and modern static builds need macOS 12.
 
 | Fact sheet | |
 |---|---|
@@ -14,6 +19,8 @@
 | MacPorts | 2.12.7 in `/opt/local` |
 | Disk | `/opt/local` is **1.1 GB** (ffmpeg pulls ~435 dependencies) |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |
+
+</details>
 
 ## What didn't work
 

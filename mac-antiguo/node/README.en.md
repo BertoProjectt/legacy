@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference (✅ tested on Catalina).** Which **Node.js** runs on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, from Node's official build requirements, and what actually runs on Catalina. Node is what Claude Code, Codex CLI and most `npm` tools need.
+> **Status: ✅ tested on Catalina · 📚 the rest, per the vendor.** The last **Node.js** for your macOS. Claude Code, Codex and almost everything on `npm` need it.
 
 ## Last Node.js version for each macOS
 
@@ -20,12 +20,19 @@
 
 **In short:** on Catalina, install **Node 22** (LTS): it's what we use for [Claude Code](../../macos-catalina/claude-code/README.en.md) and [Codex CLI](../../macos-catalina/codex/README.en.md). On Big Sur and Monterey, Node 22 is also the right line. Node 24 and later ask for macOS 13.5.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Which **Node.js** runs on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, from Node's official build requirements, and what actually runs on Catalina. Node is what Claude Code, Codex CLI and most `npm` tools need.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference · ✅ Node 22 and Node 20 tested on Catalina |
 | Source | `BUILDING.md` of each Node.js release (official binaries, x64) |
 | Security | Lines past their end of life get no patches: use the newest line your Mac accepts |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · Node 22.23.4 (nvm) and MacPorts `nodejs20` · December 2026 |
+
+</details>
 
 ## How to install a specific Node line
 

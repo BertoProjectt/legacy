@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 mínimos comprobados en los archivos y notas oficiales; sin probar en un Mac.** Las utilidades más usadas del Mac también dejan atrás los sistemas antiguos. Todas guardan sus versiones anteriores en su sitio oficial, y aquí está cuál abre en tu macOS.
+> **Estado: 📚 según el fabricante, sin probar en un Mac.** iTerm2, Rectangle, Stats y otras: **qué versión abre en tu macOS**, desde su web oficial.
 
 ## Última versión de cada utilidad para cada macOS
 
@@ -19,12 +19,19 @@
 
 **En resumen:** busca tu columna, descarga y desactiva las actualizaciones automáticas dentro de cada app.
 
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+Las utilidades más usadas del Mac también dejan atrás los sistemas antiguos. Todas guardan sus versiones anteriores en su sitio oficial, y aquí está cuál abre en tu macOS.
+
 | Ficha | |
 |---|---|
 | Estado | 📚 Rectangle, Stats, BetterDisplay e IINA: mínimo leído en cada archivo · Karabiner: sus notas de versión · iTerm2: historial de Homebrew |
 | Origen | GitHub de cada proyecto e iterm2.com |
 | Precio | Gratis; BetterDisplay tiene funciones de pago |
 | Revisado | 25 de diciembre de 2026 |
+
+</details>
 
 ## Instalarlas
 

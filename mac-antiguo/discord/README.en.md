@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference (✅ Discord 0.0.336 tested on Catalina).** Why the Discord you download today won't open on **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur or 12 Monterey**, which is the last version for each one, and Discord's own download link for it, signed and notarized.
+> **Status: ✅ Discord 0.0.336 tested on Catalina · 📚 the rest, per the vendor.** The Discord you download today won't open on macOS 12 or earlier. Here is the one for yours, from Discord itself.
 
 > **Want current Discord on Catalina?** It can be done with bridge dylibs: [current Discord (0.0.421) on Catalina](../../macos-catalina/discord-actual/README.en.md), tested.
 
@@ -20,6 +20,11 @@
 
 **In short:** the button on discord.com always gives you the current Discord, which needs **macOS 13**. On an older Mac, `open` fails with error -10825 or macOS says the app needs a newer system. Download the version for your macOS from the table instead: it's the same Discord, from Discord's own server.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Why the Discord you download today won't open on **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur or 12 Monterey**, which is the last version for each one, and Discord's own download link for it, signed and notarized.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference · ✅ 0.0.336 tested on Catalina: opens, loads and says *Host is up to date* |
@@ -27,6 +32,8 @@
 | Signature | Developer ID Application: Discord, Inc. (53Q6R32WPB), notarized, universal (Intel and Apple Silicon) |
 | Security | Discord no longer supports these systems: the app works, but Discord doesn't promise fixes |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · December 2026 |
+
+</details>
 
 ## Why the download from discord.com won't open
 

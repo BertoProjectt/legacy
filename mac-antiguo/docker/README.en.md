@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference, not tested on a Mac.** Which **Docker Desktop** installs on **macOS 10.14 Mojave, 10.15 Catalina, 11 Big Sur, 12 Monterey and 13 Ventura**, per Docker's official release notes. The current one needs macOS 14.
+> **Status: 📚 per the vendor, not tested on a Mac.** Current Docker Desktop needs **macOS 14**. Here is the last one for yours.
 
 ## Last Docker Desktop version for each macOS
 
@@ -19,12 +19,19 @@
 
 **In short:** on Catalina, Docker Desktop 4.15.0; on Big Sur, 4.24.2; on Monterey, 4.41.2. Docker only supports the current macOS and the two before it, so those versions no longer get patches. It also warns that downloads older than 6 months aren't guaranteed: keep the `.dmg`.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Which **Docker Desktop** installs on **macOS 10.14 Mojave, 10.15 Catalina, 11 Big Sur, 12 Monterey and 13 Ventura**, per Docker's official release notes. The current one needs macOS 14.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference: per the vendor, not tested here |
 | Source | Docker Desktop's release notes. Downloads and signature checked on December 22, 2026, without opening the app |
 | Price | Free for personal use, education and small businesses |
 | Reviewed | December 2026 |
+
+</details>
 
 ## How to install it
 

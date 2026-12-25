@@ -2,7 +2,12 @@
 
 [English version](README.en.md)
 
-> **Estado: ✅ funciona.** Mientras una sesión de Claude Code está trabajando, puedes cerrar la tapa del portátil (por ejemplo, para llevarlo en la mochila compartiendo los datos del móvil) y el Mac **no se duerme**. Cuando Claude termina, aguanta despierto **30 minutos más** (para que puedas mandarle otra tarea desde el móvil) y después todo vuelve a lo normal: la tapa vuelve a dormirlo.
+> **Estado: ✅ funciona.** Cierra la tapa y **Claude Code sigue trabajando**. Cuando termina, el Mac vuelve a dormirse.
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+Mientras una sesión de Claude Code está trabajando, puedes cerrar la tapa del portátil (por ejemplo, para llevarlo en la mochila compartiendo los datos del móvil) y el Mac **no se duerme**. Cuando Claude termina, aguanta despierto **30 minutos más** (para que puedas mandarle otra tarea desde el móvil) y después todo vuelve a lo normal: la tapa vuelve a dormirlo.
 
 | Ficha | |
 |---|---|
@@ -13,6 +18,8 @@
 | Requisitos | Claude Code (terminal o pestaña Code de [Claude Desktop](../claude-desktop/)) |
 | Scripts | [`claude-tapa.sh`](claude-tapa.sh) · [`instalar.sh`](instalar.sh) · [`com.usuario.claude-tapa.plist`](com.usuario.claude-tapa.plist) · [`claude-tapa.sudoers`](claude-tapa.sudoers) |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · diciembre de 2026 |
+
+</details>
 
 ## El problema
 

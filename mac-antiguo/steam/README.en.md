@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference, not tested on a Mac.** Which macOS still runs **Steam** (High Sierra, Mojave, Catalina, Big Sur and Monterey), when it stopped working on each one, and what you can do with the games you already downloaded. Today Steam needs **macOS 12 Monterey**.
+> **Status: 📚 per the vendor, not tested on a Mac.** Steam now needs **macOS 12**. Here is what you can do if yours is older.
 
 ## Steam on each macOS
 
@@ -20,12 +20,19 @@
 
 **In short:** on Monterey, install the normal Steam. On Big Sur or older, the Steam client is no longer supported and there is no official old version to download: the program updates itself from Valve's servers.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Which macOS still runs **Steam** (High Sierra, Mojave, Catalina, Big Sur and Monterey), when it stopped working on each one, and what you can do with the games you already downloaded. Today Steam needs **macOS 12 Monterey**.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference: per the vendor, not tested here |
 | Source | Steam Support pages (Valve) |
 | Current minimum | macOS 12 Monterey |
 | Reviewed | December 2026 |
+
+</details>
 
 ## Why it stopped working
 

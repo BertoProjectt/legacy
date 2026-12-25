@@ -2,13 +2,20 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia, sin probar por nosotros.** En **Windows 7**: VS Code 1.70.3, Node.js 13.14.0, Python 3.8.10 y Git 2.46.2. En **Windows 8.1**: VS Code 1.79.2, Node.js 16.20.2, Python 3.12 y Git 2.55.0(5). En **Windows 10** casi todo sigue al día.
+> **Estado: 📚 según el fabricante, sin probar en un PC.** El último VS Code, Node.js, Python y Git para **Windows 7 y 8.1**. En Windows 10 casi todo sigue al día.
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+En **Windows 7**: VS Code 1.70.3, Node.js 13.14.0, Python 3.8.10 y Git 2.46.2. En **Windows 8.1**: VS Code 1.79.2, Node.js 16.20.2, Python 3.12 y Git 2.55.0(5). En **Windows 10** casi todo sigue al día.
 
 | Ficha | |
 |---|---|
 | Estado | 📚 Referencia · ❔ sin probar en un PC real |
 | Origen | Documentación y código oficial de cada proyecto, consultados el 21 de diciembre de 2026 |
 | Seguridad | Estas versiones no reciben parches: úsalas para programar, no como servidor abierto a internet |
+
+</details>
 
 ## La tabla
 

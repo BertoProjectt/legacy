@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference (✅ Catalina installer checked).** Which **Microsoft Office** version (Word, Excel, PowerPoint, Outlook and OneNote, for Microsoft 365, Office 2021 or Office 2019) is the last one that installs on **macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur, 12 Monterey and 13 Ventura**, and where to download its official Microsoft installer without upgrading macOS.
+> **Status: ✅ Catalina installer checked · 📚 the rest, per the vendor.** The last Word, Excel and PowerPoint for each macOS, with **Microsoft's official installer**.
 
 ## Last Microsoft Office version for each macOS
 
@@ -20,6 +20,11 @@ Word, Excel, PowerPoint, Outlook and OneNote always share the same number: Micro
 
 **What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Which **Microsoft Office** version (Word, Excel, PowerPoint, Outlook and OneNote, for Microsoft 365, Office 2021 or Office 2019) is the last one that installs on **macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur, 12 Monterey and 13 Ventura**, and where to download its official Microsoft installer without upgrading macOS.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference · ✅ 16.66 installer for Catalina downloaded and checked on a Mac running 10.15.7 (Microsoft signature, notarized, requires 10.15) |
@@ -28,6 +33,8 @@ Word, Excel, PowerPoint, Outlook and OneNote always share the same number: Micro
 | License | Your usual one (Microsoft 365, Office 2021 or Office 2019): the installer has no license in it |
 | Security | Old versions get no patches: be careful with documents and attachments from unknown senders |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · December 2026 |
+
+</details>
 
 ## Why the office.com download won't install
 

@@ -1,12 +1,16 @@
 # Claude Desktop (official app) on macOS 10.15 Catalina — Electron 32 port
 
 [Versión en español](README.md) · Another macOS version? See [Claude Desktop on Big Sur, Monterey, Mojave…](../../mac-antiguo/claude-desktop/README.en.md)
+> **Status: ✅ works.** The official app with the Code tab, browser and computer use, **without upgrading macOS**.
 
-> **Want the current version 19 with its original Electron?** See [current Claude Desktop](../claude-desktop-actual/README.en.md): it runs on 10.15 with bridge dylibs, next to this one, without computer use.
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
 
-> **Status: ✅ works.** The official Claude app for Mac — internal browser, Code tab, notifications, computer use and the menu-bar usage meter — rebuilt to run on macOS 10.15 Catalina **without upgrading macOS**.
+**Want the current version 19 with its original Electron?** See [current Claude Desktop](../claude-desktop-actual/README.en.md): it runs on 10.15 with bridge dylibs, next to this one, without computer use.
 
-> **Updated on December 22, 2026 to 19.56994.1.** Checked on macOS 10.15.7 while signed in: it opens without the outdated-version notice, the Code tab answers with Opus 5.6 on Claude Code 2.1.355, and computer use opens Calculator, works out 12 + 30 with clicks and reads 42 off the screen. Accessibility and Screen Recording permissions carry over. What changed: [bug #10](../../bugs/README.en.md#10-claude-desktop-19-keychain-code-tab-and-mouse-fail-because-claude-native-doesnt-load).
+The official Claude app for Mac — internal browser, Code tab, notifications, computer use and the menu-bar usage meter — rebuilt to run on macOS 10.15 Catalina **without upgrading macOS**.
+
+**Updated on December 22, 2026 to 19.56994.1.** Checked on macOS 10.15.7 while signed in: it opens without the outdated-version notice, the Code tab answers with Opus 5.6 on Claude Code 2.1.355, and computer use opens Calculator, works out 12 + 30 with clicks and reads 42 off the screen. Accessibility and Screen Recording permissions carry over. What changed: [bug #10](../../bugs/README.en.md#10-claude-desktop-19-keychain-code-tab-and-mouse-fail-because-claude-native-doesnt-load).
 
 | Fact sheet | |
 |---|---|
@@ -18,6 +22,8 @@
 | Port | Same app code on **Electron 32.3.3** (the last that runs on 10.15; [Electron for each macOS](../../mac-antiguo/electron/README.en.md)) |
 | Code | This folder: `setup.sh`, `build.sh`, `update.sh`, `inject.js`, `shims/`, `compat/`, `icon/`, `signing/`, `tools/` |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 · Claude Desktop **19.56994.1** (2026-12-22; 18.57950.1 before that) · native Claude Code **2.1.355** with Opus 5.6 in the Code tab |
+
+</details>
 
 ## Which option should I pick?
 

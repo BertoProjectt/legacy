@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference, not tested on a Mac.** Edge needs **macOS 13 Ventura** since version 151. Some Monterey users saw it **update itself and stop opening**. Here is the last Edge version for **High Sierra, Mojave, Catalina, Big Sur and Monterey**, and how to go back to it.
+> **Status: 📚 per the vendor, not tested on a Mac.** Edge needs **macOS 13** since version 151. Here is the last one for your macOS and how to go back to it.
 
 ## Last Microsoft Edge version for each macOS
 
@@ -19,12 +19,19 @@
 
 **In short:** if Edge stopped opening, it updated to a version your macOS can't run. Install the one in your row over it. Since it will look for updates again, a [Firefox that still gets patches](../navegadores/README.en.md) is the better everyday browser.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Edge needs **macOS 13 Ventura** since version 151. Some Monterey users saw it **update itself and stop opening**. Here is the last Edge version for **High Sierra, Mojave, Catalina, Big Sur and Monterey**, and how to go back to it.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference: Big Sur and Monterey per Microsoft; Catalina and earlier per Chromium and the Homebrew history |
 | Source | Microsoft's download server |
 | Current minimum | macOS 13 Ventura (since Edge 151) |
 | Reviewed | December 25, 2026 |
+
+</details>
 
 ## Edge updated itself and won't open
 

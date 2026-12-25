@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia, sin probar en un Mac.** Los tres son gratis y siguen al día en **macOS 11 Big Sur**. En Catalina tienes el Krita actual, GIMP 2.10.38 e Inkscape 1.4.2.
+> **Estado: 📚 según el fabricante, sin probar en un Mac.** Los tres son gratis y siguen al día en **Big Sur**. En Catalina tienes el Krita actual, GIMP 2.10.38 e Inkscape 1.4.2.
 
 ## Última versión para cada macOS
 
@@ -19,12 +19,19 @@
 
 **En resumen:** GIMP para fotos, Inkscape para logotipos y vectores, y Krita para dibujar. Los tres tienen versión desde High Sierra.
 
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+Los tres son gratis y siguen al día en **macOS 11 Big Sur**. En Catalina tienes el Krita actual, GIMP 2.10.38 e Inkscape 1.4.2.
+
 | Ficha | |
 |---|---|
 | Estado | 📚 Mínimos según cada proyecto y el historial de Homebrew |
 | Origen | gimp.org, inkscape.org y el servidor de KDE para Krita |
 | Licencia | Libres, gratis y sin cuenta |
 | Revisado | 25 de diciembre de 2026 |
+
+</details>
 
 ## Instalar
 

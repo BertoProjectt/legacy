@@ -1,0 +1,51 @@
+# Palabras técnicas con un «?» que las explica (assets/duda.js). En cada guía sale una vez por palabra, la primera que aparece.
+# busca = cómo aparece en el texto (distingue mayúsculas). Las explicaciones: una o dos frases, sin más palabras técnicas.
+- id: opencore
+  busca: "OpenCore"
+  es_t: "OpenCore Legacy Patcher"
+  es: "Un programa que instala un macOS nuevo en un Mac que Apple ya no actualiza. Cambia el arranque del ordenador. Aquí no hace falta: adaptamos la app y tu macOS se queda como está."
+  en_t: "OpenCore Legacy Patcher"
+  en: "A program that installs a newer macOS on a Mac Apple no longer updates. It changes how the computer starts up. You don't need it here: we adapt the app and your macOS stays as it is."
+- id: dylib
+  busca: "dylibs puente"
+  busca_en: "bridge dylibs"
+  es_t: "Dylibs puente"
+  es: "Archivos pequeños que le dan a la app las piezas que le faltan a tu macOS. Van dentro de la app y no tocan el sistema."
+  en_t: "Bridge dylibs"
+  en: "Small files that give the app the parts your macOS is missing. They live inside the app and don't touch the system."
+- id: adhoc
+  busca: "ad-hoc"
+  es_t: "Firma ad-hoc"
+  es: "Una firma hecha en tu propio Mac. macOS la necesita para abrir una app que se ha modificado, pero ya no lleva el nombre del fabricante."
+  en_t: "Ad-hoc signature"
+  en: "A signature made on your own Mac. macOS needs it to open an app that has been modified, but it no longer carries the maker's name."
+- id: esr
+  busca: "ESR"
+  es_t: "Firefox ESR"
+  es: "La versión de Firefox con soporte largo. Cambia poco y recibe parches de seguridad durante más tiempo."
+  en_t: "Firefox ESR"
+  en: "Firefox's long-support version. It changes little and gets security patches for longer."
+- id: sip
+  busca: "SIP"
+  es_t: "SIP"
+  es: "La protección de macOS que impide cambiar los archivos del sistema. En estas guías se queda siempre activada."
+  en_t: "SIP"
+  en: "The macOS protection that stops system files from being changed. These guides always leave it on."
+- id: electron
+  busca: "Electron"
+  es_t: "Electron"
+  es: "El motor que llevan dentro muchas apps, como Discord, Slack o VS Code. Decide en qué macOS abren."
+  en_t: "Electron"
+  en: "The engine inside many apps, such as Discord, Slack or VS Code. It decides which macOS they open on."
+- id: macports
+  busca: "MacPorts"
+  es_t: "MacPorts"
+  es: "Un instalador gratis de programas para la Terminal. Funciona en Macs antiguos en los que Homebrew ya no."
+  en_t: "MacPorts"
+  en: "A free installer for Terminal programs. It works on old Macs where Homebrew no longer does."
+- id: clt
+  busca: "Command Line Tools"
+  es_t: "Command Line Tools"
+  es: "Las herramientas gratis de Apple para compilar programas. Se instalan escribiendo xcode-select --install en la Terminal."
+  en_t: "Command Line Tools"
+  en: "Apple's free tools for building programs. You install them by typing xcode-select --install in Terminal."

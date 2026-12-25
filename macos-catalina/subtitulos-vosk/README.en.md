@@ -2,7 +2,12 @@
 
 [Versión en español](README.md)
 
-> **Status: ✅ works** with **Vosk** (offline speech recognition). Whisper, faster-whisper and mlx-whisper did **not** install on this Intel Mac with Catalina.
+> **Status: ✅ works.** Offline subtitles with **Vosk**. Whisper wouldn't install on this Mac.
+
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+It works with **Vosk** (offline speech recognition). Whisper, faster-whisper and mlx-whisper did **not** install on this Intel Mac with Catalina.
 
 | Fact sheet | |
 |---|---|
@@ -15,6 +20,8 @@
 | Audio | MacPorts ffmpeg ([`../ffmpeg`](../ffmpeg/README.en.md)) |
 | Script | [`make_srt.py`](make_srt.py) |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |
+
+</details>
 
 ## What didn't work
 

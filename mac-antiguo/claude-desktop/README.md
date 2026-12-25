@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: ✅ en Catalina · ❔ sin probar en Big Sur y Monterey · ❌ en Mojave y High Sierra.** La app oficial de Claude para Mac pide **macOS 13 (Ventura) o superior**. En **macOS 10.15 Catalina** la tenemos funcionando, con navegador interno, pestaña Code, notificaciones y uso del ordenador, reconstruida sobre Electron 32 en tu propio Mac ([guía completa](../../macos-catalina/claude-desktop/)). Aquí está qué esperar en cada versión de macOS.
+> **Estado: ✅ en Catalina · ❔ sin probar en Big Sur y Monterey · ❌ en Mojave y High Sierra.** La app oficial pide **macOS 13**. En Catalina funciona con [nuestra guía](../../macos-catalina/claude-desktop/).
 
 > **¿Prefieres su Electron original?** El port lleva la 19.56. También funciona la 19.39 con su Electron 45, que sí recibe parches de seguridad, pero sin uso del ordenador: [Claude Desktop con su Electron original](../../macos-catalina/claude-desktop-actual/), probado.
 
@@ -18,6 +18,11 @@
 
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
 
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+La app oficial de Claude para Mac pide **macOS 13 (Ventura) o superior**. En **macOS 10.15 Catalina** la tenemos funcionando, con navegador interno, pestaña Code, notificaciones y uso del ordenador, reconstruida sobre Electron 32 en tu propio Mac ([guía completa](../../macos-catalina/claude-desktop/)). Aquí está qué esperar en cada versión de macOS.
+
 | Ficha | |
 |---|---|
 | Estado | ✅ Catalina (probado) · ❔ Big Sur y Monterey (sin probar) · ❌ Mojave y High Sierra |
@@ -26,6 +31,8 @@
 | Origen | App oficial que descarga el script; se reconstruye en tu Mac. No se redistribuye. |
 | Seguridad | Electron 32 ya no recibe parches de seguridad. Firma local. Úsala con cuentas y sitios de confianza. |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · Claude Desktop 19.56994.1 · diciembre de 2026 |
+
+</details>
 
 ### Instalar el port (Catalina probado; Big Sur y Monterey sin probar)
 

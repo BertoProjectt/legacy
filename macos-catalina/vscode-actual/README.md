@@ -2,9 +2,14 @@
 
 [English version](README.en.md) · ¿Prefieres una versión antigua sin parches? Ver [VS Code 1.94/1.97](../vscode/)
 
-> **Estado: ✅ funciona.** El VS Code actual pide **macOS 12 Monterey** (su Electron 43 está compilado para macOS 12). Estos scripts descargan el VS Code oficial de Microsoft y lo adaptan **en tu Mac** a Catalina: le bajan la versión mínima, le añaden las funciones del sistema que le faltan (dylibs puente) y lo firman en local. Te queda **«Visual Studio Code»** en Aplicaciones, ya sin el viejo 1.97, con la **extensión Claude Code 2.x** y su binario nativo funcionando.
->
-> ✅ **Validada por el usuario en su Mac** (MacBook Pro de 2013 con macOS 10.15.7): la ha usado a mano y funciona.
+> **Estado: ✅ funciona.** El VS Code de hoy, **adaptado en tu Mac**, con la extensión de Claude Code 2.x.
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+El VS Code actual pide **macOS 12 Monterey** (su Electron 43 está compilado para macOS 12). Estos scripts descargan el VS Code oficial de Microsoft y lo adaptan **en tu Mac** a Catalina: le bajan la versión mínima, le añaden las funciones del sistema que le faltan (dylibs puente) y lo firman en local. Te queda **«Visual Studio Code»** en Aplicaciones, ya sin el viejo 1.97, con la **extensión Claude Code 2.x** y su binario nativo funcionando.
+
+✅ **Validada por el usuario en su Mac** (MacBook Pro de 2013 con macOS 10.15.7): la ha usado a mano y funciona.
 
 | Ficha | |
 |---|---|
@@ -13,6 +18,8 @@
 | Origen | VS Code oficial de Microsoft (`update.code.visualstudio.com`), con la firma de Microsoft (Team ID `UBF8T346G9`) comprobada antes de tocarlo. No se redistribuye ningún binario |
 | Seguridad | Pierde la firma de Microsoft (se firma en tu Mac). Sin actualización automática. No toca SIP, Gatekeeper ni el sistema: todo va dentro de la app |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · diciembre de 2026 |
+
+</details>
 
 ## El problema
 

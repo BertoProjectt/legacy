@@ -2,7 +2,12 @@
 
 [English version](README.en.md)
 
-> **Estado: ✅ funciona, pero se deshizo** (al final se prefirieron los iconos originales). Queda documentado por si alguien lo quiere: pone a las apps de terceros un icono con la forma redondeada ("squircle") que usa macOS desde Big Sur, sin tocar la app.
+> **Estado: ✅ funciona, y es opcional.** Solo cambia el aspecto: pone a otras apps el **icono redondeado** de Big Sur. Se puede deshacer.
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+(al final se prefirieron los iconos originales). Queda documentado por si alguien lo quiere: pone a las apps de terceros un icono con la forma redondeada ("squircle") que usa macOS desde Big Sur, sin tocar la app.
 
 | Ficha | |
 |---|---|
@@ -11,6 +16,8 @@
 | Origen | Solo cambia el icono; la app no se toca |
 | Seguridad | Ninguno y reversible. |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
+
+</details>
 
 Para cambiar el icono de **una app concreta por el oficial más nuevo** (como se hizo con [Spotify](../spotify/) y [Claude Desktop](../claude-desktop/)), lo mejor es sustituir el `.icns` dentro del paquete y volver a firmar. Esta página es para cuando **no existe** un icono oficial moderno.
 

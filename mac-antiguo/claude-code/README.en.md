@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: ✅ tested on Catalina · 📚 checked in the files for the rest.** Claude Code officially needs **macOS 13.0 or later**, but on **Monterey** the official one can open as is, and on **Big Sur** it misses 17 functions that our script adds. On **macOS 10.15 Catalina** we have it running with the current official binary and Claude Opus 5.6, without upgrading the OS ([full guide](../../macos-catalina/claude-code/README.en.md)). This page covers what to do on each version older than Ventura, and what is tested and what isn't.
+> **Status: ✅ tested on Catalina · 📚 the rest, checked in the files.** Claude Code asks for **macOS 13**, but it can run on older systems. Find yours in the table.
 
 ## What to do on your macOS
 
@@ -17,6 +17,11 @@
 
 **What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Claude Code officially needs **macOS 13.0 or later**, but on **Monterey** the official one can open as is, and on **Big Sur** it misses 17 functions that our script adds. On **macOS 10.15 Catalina** we have it running with the current official binary and Claude Opus 5.6, without upgrading the OS ([full guide](../../macos-catalina/claude-code/README.en.md)). This page covers what to do on each version older than Ventura, and what is tested and what isn't.
+
 | Fact sheet | |
 |---|---|
 | Status | ✅ Catalina (tested) · 📚 Monterey, Big Sur and Mojave (checked in the official files, untested on a Mac) |
@@ -25,6 +30,8 @@
 | Source | Anthropic's official npm (2.1.112 and the native `@anthropic-ai/claude-code-darwin-x64` binary) |
 | Security | The relinked binary loses Anthropic's signature and is signed ad-hoc on your Mac |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |
+
+</details>
 
 ### Monterey: the official one, no patches
 

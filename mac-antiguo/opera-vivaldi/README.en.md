@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference, not tested on a Mac.** Current **Opera** and **Vivaldi** need **macOS 13 Ventura**. Here is the last version of each for **High Sierra, Mojave, Catalina, Big Sur and Monterey**, linked to the official server.
+> **Status: 📚 per the vendor, not tested on a Mac.** Opera and Vivaldi now need **macOS 13**. Here is the last one of each for your macOS.
 
 ## Last version of Opera and Vivaldi for each macOS
 
@@ -18,12 +18,19 @@
 
 **In short:** if your Opera updated itself and no longer opens, install the one in your row over it. None of these versions gets patches any more: for banking and shopping, use a [supported Firefox](../navegadores/README.en.md).
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Current **Opera** and **Vivaldi** need **macOS 13 Ventura**. Here is the last version of each for **High Sierra, Mojave, Catalina, Big Sur and Monterey**, linked to the official server.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference: versions and minimums from the Homebrew history, cross-checked with the Chromium inside each one |
 | Source | Opera's and Vivaldi's download servers |
 | Current minimum | macOS 13 Ventura for both |
 | Reviewed | December 25, 2026 |
+
+</details>
 
 ## Opera won't open after an update
 

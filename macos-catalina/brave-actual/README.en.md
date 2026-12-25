@@ -2,9 +2,14 @@
 
 [Versión en español](README.md)
 
-> **Status: ✅ works, without GPU acceleration.** Current Brave needs **macOS 13 Ventura**. These scripts download the official Brave and adapt it **on your Mac** with the same method as [current Chrome](../chrome-actual/README.en.md): bridge dylibs, two sandbox rules fixed for 10.15, and a launcher. You get **"Brave Actual"** next to your usual Brave, with its own profile and keychain key, and no updater.
->
-> ✅ **Validated by the user on their Mac** (2013 MacBook Pro, macOS 10.15.7): used by hand, it works.
+> **Status: ✅ works, without GPU acceleration.** Today's Brave on Catalina, **next to yours** and without touching it.
+
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Current Brave needs **macOS 13 Ventura**. These scripts download the official Brave and adapt it **on your Mac** with the same method as [current Chrome](../chrome-actual/README.en.md): bridge dylibs, two sandbox rules fixed for 10.15, and a launcher. You get **"Brave Actual"** next to your usual Brave, with its own profile and keychain key, and no updater.
+
+✅ **Validated by the user on their Mac** (2013 MacBook Pro, macOS 10.15.7): used by hand, it works.
 
 | Fact sheet | |
 |---|---|
@@ -13,6 +18,8 @@
 | Source | Official Intel `.dmg` from `updates-cdn.bravesoftware.com`. The Brave Software signature (`KL8N8XSYF4`) is checked before anything is changed. No binaries are redistributed |
 | Security | The sandbox **stays on** (two rules are fixed for 10.15). Loses Brave's signature. **No automatic updates**: for security fixes, run `build.sh` again. SIP, Gatekeeper and the system are not touched |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · December 2026 |
+
+</details>
 
 ## The problem
 

@@ -4,6 +4,9 @@
 
 ## 1. Sites that won't load because of the ISP's DNS
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference |
@@ -11,6 +14,8 @@
 | Source | macOS's own settings |
 | Security | Low: reversible network settings. |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |
+
+</details>
 
 `example.com` opened `chrome-error` in Claude Desktop's internal browser: the home ISP's DNS (`212.166.x.x`) didn't resolve it.
 

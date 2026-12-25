@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference, untested on a Mac.** A virtual machine lets you run **Windows, Linux or another macOS inside your Mac**. Today's programs need macOS 13 or later, but all of them have a version for earlier systems.
+> **Status: 📚 per the vendor, not tested on a Mac.** For running **Windows or Linux inside your Mac**. Today's need macOS 13, but there are earlier versions.
 
 ## Last version for each macOS
 
@@ -19,12 +19,19 @@
 
 **In short:** on an Intel Mac with Catalina, Parallels 18 (paid) or VirtualBox 7.0 (free). On Big Sur or Monterey, UTM and VirtualBox 7.1 are free.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+A virtual machine lets you run **Windows, Linux or another macOS inside your Mac**. Today's programs need macOS 13 or later, but all of them have a version for earlier systems.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 VirtualBox's official guides, VMware's documentation, UTM's files and Homebrew's history; we haven't installed them |
 | Price | VirtualBox and UTM: free · VMware Fusion: free from 13.5.2; version 12 needs a licence · Parallels: paid |
 | Works on | Mostly Intel Macs; on Apple Silicon, UTM and Parallels |
 | Reviewed | December 25, 2026 |
+
+</details>
 
 ## Which one to pick
 

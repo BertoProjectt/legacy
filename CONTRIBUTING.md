@@ -16,7 +16,12 @@ Reglas: nada de actualizar el sistema como "solución", nada de saltarse control
 ````markdown
 # <App> en <sistema y versión>
 
-> **Estado: ✅ funciona / ⚠️ parcial / ❌ no se pudo.** Una frase con el resultado.
+> **Estado: ✅ funciona / ⚠️ parcial / ❌ no se pudo.** Una frase corta con el resultado (dos líneas como mucho).
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+Aquí, lo que haga falta explicar con más calma.
 
 | Ficha | |
 |---|---|
@@ -28,6 +33,8 @@ Reglas: nada de actualizar el sistema como "solución", nada de saltarse control
 | No funciona | |
 | Scripts | |
 | Probado en | Modelo · sistema y versión · mes y año |
+
+</details>
 
 ## El problema
 Mensajes de error exactos (en bloque de código).

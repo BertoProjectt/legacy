@@ -1,12 +1,16 @@
 # Claude Desktop (app oficial) en macOS 10.15 Catalina
 
 [English version](README.en.md) · ¿Otra versión de macOS? Ver [Claude Desktop en Big Sur, Monterey, Mojave…](../../mac-antiguo/claude-desktop/)
+> **Estado: ✅ funciona.** La app oficial con pestaña Code, navegador y uso del ordenador, **sin actualizar macOS**.
 
-> **¿Prefieres la versión 19 actual con su Electron original?** Ver [Claude Desktop actual](../claude-desktop-actual/): arranca en 10.15 con dylibs puente, al lado de esta, sin uso del ordenador.
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
 
-> **Estado: ✅ funciona.** La app oficial de Claude para Mac, con navegador interno, pestaña Code, notificaciones, uso del ordenador y menú de uso en la barra, reconstruida para arrancar en macOS 10.15 Catalina **sin actualizar el sistema**.
+**¿Prefieres la versión 19 actual con su Electron original?** Ver [Claude Desktop actual](../claude-desktop-actual/): arranca en 10.15 con dylibs puente, al lado de esta, sin uso del ordenador.
 
-> **Actualizado el 22 de diciembre de 2026 a la 19.56994.1.** Comprobado en macOS 10.15.7 con sesión iniciada: abre sin el aviso de versión desactualizada, la pestaña Code responde con Opus 5.6 sobre Claude Code 2.1.355, y el uso del ordenador abre la Calculadora, hace 12 + 30 con clics y lee el 42 en la pantalla. Conserva los permisos de Accesibilidad y Grabación de pantalla. Qué cambió: [bug #10](../../bugs/#10-claude-desktop-19-el-llavero-la-pestaña-code-y-el-ratón-fallan-porque-claude-native-no-carga).
+La app oficial de Claude para Mac, con navegador interno, pestaña Code, notificaciones, uso del ordenador y menú de uso en la barra, reconstruida para arrancar en macOS 10.15 Catalina **sin actualizar el sistema**.
+
+**Actualizado el 22 de diciembre de 2026 a la 19.56994.1.** Comprobado en macOS 10.15.7 con sesión iniciada: abre sin el aviso de versión desactualizada, la pestaña Code responde con Opus 5.6 sobre Claude Code 2.1.355, y el uso del ordenador abre la Calculadora, hace 12 + 30 con clics y lee el 42 en la pantalla. Conserva los permisos de Accesibilidad y Grabación de pantalla. Qué cambió: [bug #10](../../bugs/#10-claude-desktop-19-el-llavero-la-pestaña-code-y-el-ratón-fallan-porque-claude-native-no-carga).
 
 | Ficha | |
 |---|---|
@@ -19,6 +23,8 @@
 | Versión probada | Claude Desktop **19.56994.1** (2026-12-22) · Claude Code nativo **2.1.355** con Opus 5.6 en la pestaña Code · antes, 18.57950.1 |
 | Todo el código | Esta carpeta: `setup.sh`, `build.sh`, `update.sh`, `inject.js`, `shims/`, `compat/`, `icon/`, `signing/`, `tools/` |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
+
+</details>
 
 ## ¿Qué opción elegir?
 

@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference · ✅ current Firefox and Chrome tested on Catalina.** Safari can't be downloaded on its own: **each macOS keeps its last Safari for good**. If a page is blank, asks for another browser or won't let you in, the fix isn't updating Safari, it is opening it in another browser.
+> **Status: 📚 per the vendor · ✅ current Firefox and Chrome, on Catalina.** Each macOS keeps its last Safari. If a page comes up blank, **open it in another browser**.
 
 ## Last Safari for each macOS
 
@@ -22,12 +22,19 @@
 
 **In short:** on Catalina, Big Sur and Monterey, install the current Firefox: it still gets features and patches. On High Sierra and Mojave, Firefox 115 ESR.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Safari can't be downloaded on its own: **each macOS keeps its last Safari for good**. If a page is blank, asks for another browser or won't let you in, the fix isn't updating Safari, it is opening it in another browser.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Versions per Apple and its security notices; El Capitan and Sierra are for reference · ✅ Firefox and Chrome tested on Catalina |
 | Where Safari comes from | Only from System Preferences → Software Update |
 | Security | An unpatched Safari is a poor choice for banking or email |
 | Reviewed | December 25, 2026 |
+
+</details>
 
 ## Check your version
 

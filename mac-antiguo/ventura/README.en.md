@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Spotify, Chrome, Office, Slack, VS Code, Xcode and Photoshop** that runs on **macOS 13 Ventura**, without upgrading the OS. Most apps are still current, but some big ones have already dropped Ventura. We haven't tested this on a Mac running Ventura.
+> **Status: 📚 per the vendor, not tested on a Mac.** Almost everything is still current on **macOS 13 Ventura**. Here are the apps that have already dropped it.
 
 **All 67 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-13-ventura).
 
@@ -78,12 +78,19 @@
 
 **What has already dropped Ventura:** Office (since 16.102), the Slack app, Docker Desktop, Photoshop 2026 and Adobe's video apps, Xcode 15.3, the ChatGPT app according to OpenAI, and VS Code, which no longer supports it. Chrome, Edge, Brave, Discord, Spotify and Claude now ask for exactly macOS 13: they run, and Ventura is the next one they will drop.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+The last version of **Claude Code, Claude Desktop, Spotify, Chrome, Office, Slack, VS Code, Xcode and Photoshop** that runs on **macOS 13 Ventura**, without upgrading the OS. Most apps are still current, but some big ones have already dropped Ventura. We haven't tested this on a Mac running Ventura.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference · untested on a Mac running Ventura |
 | System | macOS 13 Ventura (Apple's last security update: 13.7.8, August 2025) |
 | Data | Official installers and their minimum macOS, each vendor's notes and Homebrew's history |
 | Reviewed | December 2026 |
+
+</details>
 
 ## Claude Code and Claude Desktop on Ventura
 

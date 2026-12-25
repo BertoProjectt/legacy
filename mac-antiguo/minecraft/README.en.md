@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference, not tested on a Mac.** Whether you can play **Minecraft: Java Edition** on **High Sierra, Mojave, Catalina, Big Sur and Monterey**, what the launcher needs, what the game needs, and which version to pick if the current one won't start. Data from Mojang.
+> **Status: 📚 per the vendor, not tested on a Mac.** Whether you can play **Minecraft Java** on your macOS, and which version to pick if the current one won't start.
 
 ## Minecraft Java on each macOS
 
@@ -18,6 +18,11 @@
 
 **In short:** the launcher installs from Catalina on. The current game asks for macOS 12, but Mojang says that on computers below the minimum it "should still launch", with no promise about performance. If it doesn't start or it stutters, pick a version before 26.1 in the same launcher.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Whether you can play **Minecraft: Java Edition** on **High Sierra, Mojave, Catalina, Big Sur and Monterey**, what the launcher needs, what the game needs, and which version to pick if the current one won't start. Data from Mojang.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference: per the vendor, not tested here |
@@ -25,6 +30,8 @@
 | Launcher minimum | macOS 10.15 |
 | Game minimum | macOS 12 and a graphics card with Vulkan 1.3 (since July 21, 2026) |
 | Reviewed | December 2026 |
+
+</details>
 
 ## Picking an older version of the game
 

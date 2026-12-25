@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference (✅ tested on Catalina).** Which official **DisplayLink** driver (USB monitors, docks and adapters) installs on each macOS, from **Snow Leopard 10.6.8** to **macOS 26 Tahoe**. The data comes from the official installers themselves, unmodified: the systems each one accepts, its version, its signature and its SHA-256, so you can check your copy is the real one.
+> **Status: ✅ tested on Catalina · 📚 the rest, per the vendor.** The official driver for your USB monitor or dock, from **Snow Leopard** to **macOS 26**.
 
 ## The DisplayLink driver on each macOS
 
@@ -23,12 +23,19 @@
 
 **In short:** on Catalina, install **DisplayLink Manager 1.4.0**. It's the one we use. On 10.11 to 10.13 the right one is **4.3.1**, and on Mojave **5.2.6**. The current installer on DisplayLink's site needs macOS 12.3, so an old Mac needs the one for its system.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Which official **DisplayLink** driver (USB monitors, docks and adapters) installs on each macOS, from **Snow Leopard 10.6.8** to **macOS 26 Tahoe**. The data comes from the official installers themselves, unmodified: the systems each one accepts, its version, its signature and its SHA-256, so you can check your copy is the real one.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference · ✅ DisplayLink Manager 1.4.0 tested on Catalina ([guide](../../macos-catalina/displaylink/README.en.md)) |
 | Source | Official DisplayLink Corp installers. Checked in December 2026 with `pkgutil --check-signature` and by reading each installer's minimum and maximum system |
 | Security | All are signed by **Developer ID Installer: DisplayLink Corp (73YQY62QM3)** and macOS accepts the signature. Don't install one that fails that check |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · ASUS MB169B+ USB monitor · December 2026 |
+
+</details>
 
 ## The official files and their checksums
 

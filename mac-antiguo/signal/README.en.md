@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference · ✅ current Signal adapted and tested on Catalina.** Signal Desktop needs **macOS 13 Ventura** since September 2026. Staying on an old version doesn't work here: **Signal versions expire** and stop connecting. This page tells you which one was the last for each macOS and what is left to do.
+> **Status: 📚 per the vendor · ✅ the current one, adapted, on Catalina.** Signal needs **macOS 13** and its old versions **expire**. Here is what you can still do.
 
 ## Signal Desktop on each macOS
 
@@ -18,12 +18,19 @@
 
 **In short:** on Ventura or later, install normal Signal. On Catalina, adapt the current one with our guide. On the others, keep using Signal on your phone: your messages are not lost.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Signal Desktop needs **macOS 13 Ventura** since September 2026. Staying on an old version doesn't work here: **Signal versions expire** and stop connecting. This page tells you which one was the last for each macOS and what is left to do.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Minimums read from Signal's code · ✅ the adapted one, tested on Catalina up to linking the phone |
 | Current minimum | macOS 13 Ventura (since 8.28.0) |
 | Expiry | 60 days per version in current ones, according to its code |
 | Reviewed | December 25, 2026 |
+
+</details>
 
 ## Why keeping an old Signal isn't enough
 

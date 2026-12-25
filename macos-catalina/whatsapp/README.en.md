@@ -2,7 +2,12 @@
 
 [Versión en español](README.md)
 
-> **Status: ✅ works (tested up to the linking QR code).** The official WhatsApp app for Mac needs **macOS 12.1**, and there's no official version that installs on Catalina. The fix is the same idea as with [Claude Desktop](../claude-desktop/README.en.md): use **Electron 32.3.3**, the last one that launches on Catalina, and put **WhatsApp Web, WhatsApp's official one**, inside it. You get a "WhatsApp" app with its Dock icon, notifications and unread count, without upgrading macOS.
+> **Status: ✅ works (tested up to the QR code).** The official WhatsApp Web in **an app of its own**, with its icon, alerts and unread count.
+
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+The official WhatsApp app for Mac needs **macOS 12.1**, and there's no official version that installs on Catalina. The fix is the same idea as with [Claude Desktop](../claude-desktop/README.en.md): use **Electron 32.3.3**, the last one that launches on Catalina, and put **WhatsApp Web, WhatsApp's official one**, inside it. You get a "WhatsApp" app with its Dock icon, notifications and unread count, without upgrading macOS.
 
 | Fact sheet | |
 |---|---|
@@ -12,6 +17,8 @@
 | What runs inside | `web.whatsapp.com`, the official WhatsApp Web: not a modified or third-party client |
 | Security | Nothing in the system is touched. Your chats stay end-to-end encrypted; the session is stored only on your Mac (`~/Library/Application Support/WhatsApp`) |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · December 2026 |
+
+</details>
 
 ## The problem
 

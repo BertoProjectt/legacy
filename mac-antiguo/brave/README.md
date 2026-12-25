@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia · ✅ Brave actual adaptado y probado en Catalina.** El Brave de hoy pide **macOS 13 Ventura**. Aquí está la última versión para cada macOS, de **El Capitan a Monterey**. **Brave conserva en GitHub todos sus instaladores**, así que puedes descargar el que te toca.
+> **Estado: 📚 según el fabricante · ✅ la actual, adaptada, en Catalina.** El Brave de hoy pide **macOS 13**. Aquí tienes el último instalador oficial para tu macOS.
 
 ## Última versión de Brave para cada macOS
 
@@ -19,6 +19,11 @@
 
 **En resumen:** descarga el instalador de tu fila si quieres seguir con Brave y sus marcadores. Para el banco y las compras, usa mejor un [Firefox con parches](../navegadores/), porque estos Brave ya no reciben arreglos de seguridad.
 
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+El Brave de hoy pide **macOS 13 Ventura**. Aquí está la última versión para cada macOS, de **El Capitan a Monterey**. **Brave conserva en GitHub todos sus instaladores**, así que puedes descargar el que te toca.
+
 | Ficha | |
 |---|---|
 | Estado | 📚 De El Capitan a Mojave, mínimo leído en el archivo oficial; el resto, según Brave y Homebrew · ✅ el adaptado, probado en Catalina |
@@ -26,6 +31,8 @@
 | Sirve para | Mac Intel y Apple Silicon |
 | Mínimo actual | macOS 13 Ventura |
 | Revisado | 25 de diciembre de 2026 |
+
+</details>
 
 ## Instalarlo sin perder tus datos
 

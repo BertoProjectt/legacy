@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference · ✅ current Notion adapted and tested on Catalina.** The Notion Mac app needs **macOS 13 Ventura** since October 2026. Here is the last version for **Catalina, Big Sur and Monterey**, and what to do on **High Sierra and Mojave**.
+> **Status: 📚 per the vendor · ✅ the current one, adapted, on Catalina.** The Notion app needs **macOS 13**. Here is the last one for your macOS, and what to do if there isn't one.
 
 ## Last Notion version for each macOS
 
@@ -18,12 +18,19 @@
 
 **In short:** everything you have in Notion is in its cloud. If the app won't open, go to [notion.so](https://www.notion.so) in Firefox and pick up where you left off. If you prefer the app, install the one in your row.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+The Notion Mac app needs **macOS 13 Ventura** since October 2026. Here is the last version for **Catalina, Big Sur and Monterey**, and what to do on **High Sierra and Mojave**.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference: Notion for the current minimum; the Homebrew history for earlier versions · ✅ the adapted one, tested on Catalina |
 | Source | Notion's download server |
 | Current minimum | macOS 13 Ventura |
 | Reviewed | December 25, 2026 |
+
+</details>
 
 ## Install the version for your macOS
 

@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 12 Monterey**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on Monterey is labelled.
+> **Status: 📚 per the vendor, not tested on a Mac.** The last version of each app that opens on **macOS 12 Monterey**, without upgrading.
 
 **All 67 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-12-monterey).
 
@@ -78,11 +78,18 @@
 
 Claude Desktop needs macOS 13 for two reasons: its engine, Electron 45 (Electron 44 and later need macOS 13; [the last for Monterey is 43](../electron/README.en.md)), and the native Swift add-on (`@ant/claude-swift`). The Catalina port solves both: it moves the app to Electron 32 and replaces the add-on with JavaScript. Chrome dropped Monterey with 151 (July 2026), so more apps will follow.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 12 Monterey**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on Monterey is labelled.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference · tested only on Catalina, not on Monterey |
 | System | macOS 12 Monterey |
 | Reviewed | December 2026 |
+
+</details>
 
 ## Claude on Monterey
 

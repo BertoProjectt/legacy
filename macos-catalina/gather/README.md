@@ -2,7 +2,12 @@
 
 [English version](README.en.md)
 
-> **Estado: ❌ no se pudo.** Las versiones de escritorio que abren en Catalina no sirven para las salas **Gather 2.0**. Alternativa que sí funciona: **app.gather.town en el navegador** (Chrome 128 / Firefox actualizados). Se dejó todo como estaba.
+> **Estado: ❌ no se pudo.** La app no sirve para **Gather 2.0**. Úsalo en el navegador: **app.gather.town**.
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+Las versiones de escritorio que abren en Catalina no sirven para las salas **Gather 2.0**. Alternativa que sí funciona: **app.gather.town en el navegador** (Chrome 128 / Firefox actualizados). Se dejó todo como estaba.
 
 | Ficha | |
 |---|---|
@@ -11,6 +16,8 @@
 | Origen | — |
 | Seguridad | Se dejó todo como estaba; la alternativa es la web oficial. |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
+
+</details>
 
 | Versión | macOS mínimo | Resultado |
 |---|---|---|

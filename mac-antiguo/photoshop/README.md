@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia, sin probar en un Mac.** Qué **Adobe Photoshop** admite **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, según los requisitos que publicó Adobe con cada versión. El actual (28) pide macOS 14.
+> **Estado: 📚 según el fabricante, sin probar en un Mac.** El Photoshop actual pide **macOS 14**. Aquí tienes el último que admite el tuyo, según Adobe.
 
 ## Última versión de Photoshop para cada macOS
 
@@ -20,12 +20,19 @@
 
 **En resumen:** en Catalina, Photoshop 2022 (23.x); en Mojave, Photoshop 2021 (22.x); en Big Sur, Photoshop 2024 (25.x). El problema es conseguirlo: Adobe solo deja instalar la versión actual y la anterior, y las dos piden macOS 14. **Si ya lo tienes instalado, no lo actualices ni lo borres.**
 
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+Qué **Adobe Photoshop** admite **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, según los requisitos que publicó Adobe con cada versión. El actual (28) pide macOS 14.
+
 | Ficha | |
 |---|---|
 | Estado | 📚 Referencia: según el fabricante, sin probar aquí |
 | Fuente | Páginas de requisitos de Adobe, la actual y las de cada año |
 | Precio | De pago, con suscripción |
 | Revisado | Diciembre de 2026 |
+
+</details>
 
 ## Si ya tienes Photoshop instalado
 

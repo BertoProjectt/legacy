@@ -22,4 +22,13 @@ try {
 try {
 {% include_relative aviso.js %}
 } catch (e) { setTimeout(function () { throw e; }); }
+try {
+{% include_relative buscar.js %}
+} catch (e) { setTimeout(function () { throw e; }); }
+try {
+{% include_relative indice.js %}
+} catch (e) { setTimeout(function () { throw e; }); }
+try {
+{% include_relative duda.js %}
+} catch (e) { setTimeout(function () { throw e; }); }
 {% endcapture %}{% include js.html codigo=partes %}

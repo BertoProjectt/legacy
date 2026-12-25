@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference (✅ tested on Catalina).** How to install **ffmpeg** on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey** when `brew install ffmpeg` doesn't work. The answer is the same on all of them: **MacPorts**, which still has an installer for each system and builds ffmpeg for each one.
+> **Status: ✅ tested on Catalina · 📚 the rest, per the vendor.** If `brew install ffmpeg` fails, use **MacPorts**: it has an installer for every old macOS.
 
 ## ffmpeg on each macOS
 
@@ -20,12 +20,19 @@
 
 **In short:** on any old Mac, install MacPorts for your macOS and run `sudo port install ffmpeg`. Don't fight Homebrew on these systems ([why](../python-homebrew/README.en.md)).
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+How to install **ffmpeg** on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey** when `brew install ffmpeg` doesn't work. The answer is the same on all of them: **MacPorts**, which still has an installer for each system and builds ffmpeg for each one.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference · ✅ Catalina tested ([guide](../../macos-catalina/ffmpeg/README.en.md)) |
 | Source | Official MacPorts installer and ffmpeg port, built from ffmpeg's source |
 | How we know | MacPorts 2.12.7 ships one `.pkg` per macOS, and MacPorts' build servers built ffmpeg 9.1 on 10.11, 10.12, 10.13, 10.14, 10.15, 11 and 12 in December 2026 |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · MacPorts 2.12.7 · ffmpeg 9.0.2 · December 2026 |
+
+</details>
 
 ## Install ffmpeg without Homebrew
 

@@ -2,14 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia (✅ probado en Catalina).** Elige tu sistema y verás, en una sola lista, la **última versión de Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord, ChatGPT, Obsidian, Signal, WhatsApp, Notion, Edge, Brave, Opera, Postman, Photoshop, Docker, Teams, Minecraft, OBS, Steam, Slack, Blender, Audacity, VLC, Dropbox y más** que funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur, 12 Monterey y 13 Ventura**, sin actualizar macOS. Cada app enlaza a su página con descargas y fuentes oficiales.
-
-| Ficha | |
-|---|---|
-| Estado | 📚 Referencia: Catalina probado en un Mac real; el resto, según cada fabricante |
-| Sistemas | OS X 10.11 a macOS 13, en Mac Intel |
-| Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
-| Revisado | Diciembre de 2026 |
+La última versión de cada app para el macOS que ya tienes.
 
 ## Elige tu macOS
 
@@ -19,9 +12,9 @@
 
 </nav>
 
-¿No sabes cuál tienes? Menú Apple → **Acerca de este Mac**, o en la Terminal: `sw_vers -productVersion`.
+¿No sabes cuál tienes? Menú Apple → **Acerca de este Mac**.
 
-**Cómo leerlo:** ✅ probado en un Mac real · 📚 según el fabricante, sin probar aquí · ❔ sin probar · ❌ no funciona · — sin datos.
+✅ Probado en un Mac real · 📚 Según el fabricante · ❔ Sin probar · ❌ No funciona
 
 ## OS X 10.11 El Capitan
 
@@ -643,3 +636,17 @@ No. Todo lo de esta página es para seguir con el macOS que tienes. Si una app n
 ## De dónde salen los datos
 
 Cada fila sale de la página de esa app en esta web, que enlaza las notas oficiales del fabricante (Apple, Google, Mozilla, Spotify, GitHub, Electron, Node.js, MacPorts, DisplayLink). Solo lo marcado ✅ está probado en un Mac real, con macOS 10.15.7 Catalina. Si algo no cuadra en tu Mac, [abre una incidencia en GitHub](https://github.com/BertoProjectt/legacy/issues).
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+Elige tu sistema y verás, en una sola lista, la **última versión de Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord, ChatGPT, Obsidian, Signal, WhatsApp, Notion, Edge, Brave, Opera, Postman, Photoshop, Docker, Teams, Minecraft, OBS, Steam, Slack, Blender, Audacity, VLC, Dropbox y más** que funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur, 12 Monterey y 13 Ventura**, sin actualizar macOS. Cada app enlaza a su página con descargas y fuentes oficiales.
+
+| Ficha | |
+|---|---|
+| Estado | 📚 Referencia: Catalina probado en un Mac real; el resto, según cada fabricante |
+| Sistemas | OS X 10.11 a macOS 13, en Mac Intel |
+| Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
+| Revisado | Diciembre de 2026 |
+
+</details>

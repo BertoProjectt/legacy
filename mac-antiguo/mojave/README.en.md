@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 10.14 Mojave**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on Mojave is labelled.
+> **Status: 📚 per the vendor, not tested on a Mac.** The last version of each app that opens on **macOS 10.14 Mojave**, without upgrading.
 
 **All 67 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1014-mojave).
 
@@ -72,11 +72,18 @@
 
 Mojave is the last macOS that opens 32-bit apps; Catalina no longer does. If you rely on an old 32-bit app, that is a good reason to stay on Mojave.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 10.14 Mojave**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on Mojave is labelled.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference · tested only on Catalina, not on Mojave |
 | System | macOS 10.14 Mojave |
 | Reviewed | December 2026 |
+
+</details>
 
 ## Claude on Mojave
 

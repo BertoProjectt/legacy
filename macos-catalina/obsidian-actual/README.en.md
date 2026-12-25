@@ -2,9 +2,14 @@
 
 [Versión en español](README.md)
 
-> **Status: ✅ works.** Current Obsidian needs **macOS 12 Monterey**, because its Electron 43 is built for macOS 12. These scripts download the official Obsidian and adapt it **on your Mac** with bridge dylibs, the same kit as [current Discord](../discord-actual/README.en.md). You get **"Obsidian"** in Applications, and it opens your usual vaults.
->
-> ✅ **Validated by the user on their Mac** (2013 MacBook Pro, macOS 10.15.7): used by hand, it works.
+> **Status: ✅ works.** Today's official Obsidian, **adapted on your Mac**. It opens your usual vaults.
+
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Current Obsidian needs **macOS 12 Monterey**, because its Electron 43 is built for macOS 12. These scripts download the official Obsidian and adapt it **on your Mac** with bridge dylibs, the same kit as [current Discord](../discord-actual/README.en.md). You get **"Obsidian"** in Applications, and it opens your usual vaults.
+
+✅ **Validated by the user on their Mac** (2013 MacBook Pro, macOS 10.15.7): used by hand, it works.
 
 | Fact sheet | |
 |---|---|
@@ -13,6 +18,8 @@
 | Source | Official `.dmg` from [Obsidian's GitHub](https://github.com/obsidianmd/obsidian-releases/releases). The Dynalist Inc. signature (`6JSW4SJWN9`) is checked before anything is changed. No binaries are redistributed |
 | Security | Loses Obsidian's signature. Obsidian's own (signed) in-app updates stay on. SIP, Gatekeeper and the system are not touched |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · December 2026 |
+
+</details>
 
 ## The problem
 

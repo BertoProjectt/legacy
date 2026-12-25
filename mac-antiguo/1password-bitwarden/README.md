@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia, sin probar en un Mac.** El **1Password** actual pide **macOS 12** y el **Bitwarden** actual pide **macOS 13**. Aquí está la última versión de cada uno para **High Sierra, Mojave, Catalina, Big Sur, Monterey y Ventura**, con la descarga oficial.
+> **Estado: 📚 según el fabricante, sin probar en un Mac.** El 1Password actual pide **macOS 12** y el Bitwarden actual, **macOS 13**. Aquí tienes la última versión que abre en el tuyo.
 
 ## Última versión de 1Password y Bitwarden para cada macOS
 
@@ -19,12 +19,19 @@
 
 **En resumen:** tus contraseñas no están en la app, sino en tu cuenta. Si la app ya no abre en tu Mac, entra en la web o usa la extensión en Firefox mientras instalas la versión de tu fila.
 
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+El **1Password** actual pide **macOS 12** y el **Bitwarden** actual pide **macOS 13**. Aquí está la última versión de cada uno para **High Sierra, Mojave, Catalina, Big Sur, Monterey y Ventura**, con la descarga oficial.
+
 | Ficha | |
 |---|---|
 | Estado | 📚 Bitwarden: abrimos cada instalador y leímos qué macOS pide · 1Password: según sus requisitos y el historial de Homebrew |
 | Origen | GitHub de Bitwarden y servidor de descargas de 1Password |
 | Mínimo actual | 1Password: macOS 12 · Bitwarden: macOS 13 |
 | Revisado | 25 de diciembre de 2026 |
+
+</details>
 
 ## Antes de cambiar de versión
 

@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 minimums checked in the official files and notes; untested on a Mac.** The Mac's favourite utilities leave old systems behind too. All of them keep earlier versions on their official site, and here is the one that opens on your macOS.
+> **Status: 📚 per the vendor, not tested on a Mac.** iTerm2, Rectangle, Stats and more: **which version opens on your macOS**, from their official sites.
 
 ## Last version of each utility for each macOS
 
@@ -19,12 +19,19 @@
 
 **In short:** find your column, download, and turn off automatic updates inside each app.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+The Mac's favourite utilities leave old systems behind too. All of them keep earlier versions on their official site, and here is the one that opens on your macOS.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Rectangle, Stats, BetterDisplay and IINA: minimum read from each file · Karabiner: its release notes · iTerm2: Homebrew's history |
 | Source | Each project's GitHub and iterm2.com |
 | Price | Free; BetterDisplay has paid features |
 | Reviewed | December 25, 2026 |
+
+</details>
 
 ## Install them
 

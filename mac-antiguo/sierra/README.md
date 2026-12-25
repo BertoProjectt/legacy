@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia.** La última versión de **Chrome, Firefox, Spotify, VS Code, GitHub Desktop y Claude** que funciona en **macOS 10.12 Sierra** y **OS X 10.11 El Capitan**, los sistemas de muchos Mac de 2008 a 2010, sin actualizar. Sale de las notas oficiales y del código fuente de cada fabricante ([fuentes](#fuentes)); nada de esto está probado en Sierra ni en El Capitan, y se dice.
+> **Estado: 📚 según el fabricante, sin probar en un Mac.** La última versión de cada app que abre en **Sierra** y **El Capitan**, sin actualizar.
 
 **Las 67 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1012-sierra).
 
@@ -50,11 +50,18 @@
 
 **En resumen:** en Sierra, usa **Firefox 115 ESR**, que sigue recibiendo parches de seguridad. En El Capitan el navegador más nuevo es Firefox 78.15 ESR, sin parches desde octubre de 2021: úsalo para navegar a diario y evita el banco o meter contraseñas en él.
 
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+La última versión de **Chrome, Firefox, Spotify, VS Code, GitHub Desktop y Claude** que funciona en **macOS 10.12 Sierra** y **OS X 10.11 El Capitan**, los sistemas de muchos Mac de 2008 a 2010, sin actualizar. Sale de las notas oficiales y del código fuente de cada fabricante ([fuentes](#fuentes)); nada de esto está probado en Sierra ni en El Capitan, y se dice.
+
 | Ficha | |
 |---|---|
 | Estado | 📚 Referencia · sin probar en Sierra ni El Capitan (nuestras pruebas son en Catalina) |
 | Sistemas | macOS 10.12 Sierra · OS X 10.11 El Capitan |
 | Revisado | Diciembre de 2026 |
+
+</details>
 
 ## Spotify en Sierra y El Capitan
 

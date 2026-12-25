@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference (✅ LibreOffice 25.8.7 tested on Catalina).** Which **LibreOffice** version (Writer, Calc, Impress) is the last one that runs on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, taken from LibreOffice's official source code, and how to download it from the official archive without upgrading macOS.
+> **Status: ✅ LibreOffice 25.8.7 tested on Catalina · 📚 the rest, per its source code.** The last LibreOffice for each macOS, from **El Capitan** up, with its official download.
 
 ## Last LibreOffice version for each macOS
 
@@ -20,6 +20,11 @@
 
 **Have a Microsoft Office license?** See [the last Office (Word, Excel, PowerPoint) for your macOS](../office/README.en.md).
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Which **LibreOffice** version (Writer, Calc, Impress) is the last one that runs on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, taken from LibreOffice's official source code, and how to download it from the official archive without upgrading macOS.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference · ✅ 25.8.7.3 tested on Catalina (opens, creates and exports to PDF) |
@@ -27,6 +32,8 @@
 | Download | The Document Foundation's official archive: `downloadarchive.documentfoundation.org/libreoffice/old/` |
 | Security | Old versions get no patches: be careful with documents from unknown senders |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · December 2026 |
+
+</details>
 
 ## Why the download from the website won't open
 

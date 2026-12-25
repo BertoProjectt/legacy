@@ -2,9 +2,14 @@
 
 [English version](README.en.md)
 
-> **Estado: ✅ funciona (probado hasta el inicio de sesión).** La app de escritorio de Notion pide **macOS 13 Ventura**. Estos scripts descargan el Notion oficial y lo adaptan **en tu Mac** con dylibs puente, el mismo kit que [Signal actual](../signal-actual/), y un ajuste que evita que la ventana se quede en blanco. Te queda **«Notion»** en Aplicaciones.
->
-> ✅ **Validada por el usuario en su Mac** (MacBook Pro de 2013 con macOS 10.15.7): la ha usado a mano y funciona.
+> **Estado: ✅ funciona (probado hasta el inicio de sesión).** El Notion oficial de hoy, que pide macOS 13, **adaptado en tu Mac**.
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+La app de escritorio de Notion pide **macOS 13 Ventura**. Estos scripts descargan el Notion oficial y lo adaptan **en tu Mac** con dylibs puente, el mismo kit que [Signal actual](../signal-actual/), y un ajuste que evita que la ventana se quede en blanco. Te queda **«Notion»** en Aplicaciones.
+
+✅ **Validada por el usuario en su Mac** (MacBook Pro de 2013 con macOS 10.15.7): la ha usado a mano y funciona.
 
 | Ficha | |
 |---|---|
@@ -13,6 +18,8 @@
 | Origen | `.dmg` oficial de `notion.so`, con la firma de Notion Labs (`LBQJ96FQ8D`) comprobada antes de tocarlo. No se redistribuye ningún binario |
 | Seguridad | Pierde la firma de Notion. No toca SIP, Gatekeeper ni el sistema |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · diciembre de 2026 |
+
+</details>
 
 ## El problema
 

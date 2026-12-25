@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia (✅ Electron 32 probado en Catalina).** Qué versión de **Electron** es la última que arranca en cada macOS, de **El Capitan** a **Monterey**, según las notas oficiales de Electron. Sirve para saber qué versión de una app hecha con Electron (VS Code, GitHub Desktop, Claude Desktop, Slack, Discord…) va en tu Mac, o qué Electron usar si haces tu propia app.
+> **Estado: ✅ Electron 32 probado en Catalina · 📚 el resto, según el fabricante.** El último Electron que arranca en cada macOS. Te dice qué versión de VS Code, Slack o Discord va en tu Mac.
 
 > **¿Una app Electron actual que pide macOS 12 o 13?** En Catalina hemos adaptado las oficiales con dylibs puente: [Discord](../../macos-catalina/discord-actual/), [Obsidian](../../macos-catalina/obsidian-actual/), [Signal](../../macos-catalina/signal-actual/), [Notion](../../macos-catalina/notion-actual/), [Postman](../../macos-catalina/postman-actual/) y [VS Code](../../macos-catalina/vscode-actual/), todas probadas.
 
@@ -21,12 +21,19 @@
 
 Cada vez que Chromium deja un sistema, Electron lo deja en su siguiente versión grande. Las versiones anteriores siguen funcionando en ese sistema.
 
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+Qué versión de **Electron** es la última que arranca en cada macOS, de **El Capitan** a **Monterey**, según las notas oficiales de Electron. Sirve para saber qué versión de una app hecha con Electron (VS Code, GitHub Desktop, Claude Desktop, Slack, Discord…) va en tu Mac, o qué Electron usar si haces tu propia app.
+
 | Ficha | |
 |---|---|
 | Estado | 📚 Referencia · ✅ Electron 32.3.3 probado en Catalina (es el que usa nuestro [port de Claude Desktop](../../macos-catalina/claude-desktop/)) |
 | Origen | [Cambios incompatibles de Electron](https://github.com/electron/electron/blob/main/docs/breaking-changes.md) («Removed: macOS … support»), leídos en diciembre de 2026 |
 | Seguridad | Las versiones antiguas de Electron ya no reciben parches. Úsalas con cuentas y webs de confianza |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · diciembre de 2026 |
+
+</details>
 
 ## Qué significa para tus apps
 

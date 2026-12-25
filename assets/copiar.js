@@ -6,6 +6,11 @@
   var es = (document.documentElement.lang || '').indexOf('es') === 0;
   var txt = es ? 'Copiar' : 'Copy', done = es ? 'Copiado' : 'Copied';
 
+  // Bloques y tablas más anchos que la pantalla: también se desplazan con el teclado
+  [].forEach.call(document.querySelectorAll('.doc pre, .doc .tabla'), function (e) {
+    if (e.scrollWidth > e.clientWidth + 1) e.tabIndex = 0;
+  });
+
   // Zsh (la Terminal de Catalina en adelante) no admite comentarios al pegar: «bash build.sh  # tarda 5 min -> dist»
   // falla, y un apóstrofo dentro de un comentario deja la terminal esperando. Aquí los comentarios se marcan para
   // verse, pero ni el botón ni la selección con el ratón los copian.

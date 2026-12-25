@@ -2,7 +2,12 @@
 
 [Versión en español](README.md)
 
-> **Status: ❌ not possible.** Desktop versions that open on Catalina can't join **Gather 2.0** spaces. What works: **app.gather.town in the browser** (Chrome 128 / Firefox).
+> **Status: ❌ couldn't be done.** The app doesn't work with **Gather 2.0**. Use it in the browser: **app.gather.town**.
+
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Desktop versions that open on Catalina can't join **Gather 2.0** spaces. What works: **app.gather.town in the browser** (Chrome 128 / Firefox).
 
 | Fact sheet | |
 |---|---|
@@ -11,6 +16,8 @@
 | Source | — |
 | Security | Everything was left as it was; the alternative is the official web app. |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |
+
+</details>
 
 | Version | Min macOS | Result |
 |---|---|---|

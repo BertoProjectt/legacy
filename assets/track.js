@@ -65,7 +65,7 @@
       if (el.tagName === 'SUMMARY') {
         var d = el.parentNode;
         if (d && d.open) return;
-        t = 'faq: ' + label(el);
+        t = (el.closest('.faq') ? 'faq: ' : 'btn: ') + label(el);
       } else {
         t = 'btn: ' + label(el);
       }

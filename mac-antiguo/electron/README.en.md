@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference (✅ Electron 32 tested on Catalina).** Which **Electron** version is the last that runs on each macOS, from **El Capitan** to **Monterey**, according to Electron's official notes. Use it to know which version of an Electron app (VS Code, GitHub Desktop, Claude Desktop, Slack, Discord…) runs on your Mac, or which Electron to use for your own app.
+> **Status: ✅ Electron 32 tested on Catalina · 📚 the rest, per the vendor.** The last Electron that starts on each macOS. It tells you which VS Code, Slack or Discord runs on your Mac.
 
 > **A current Electron app that needs macOS 12 or 13?** On Catalina we adapted the official ones with bridge dylibs: [Discord](../../macos-catalina/discord-actual/README.en.md), [Obsidian](../../macos-catalina/obsidian-actual/README.en.md), [Signal](../../macos-catalina/signal-actual/README.en.md), [Notion](../../macos-catalina/notion-actual/README.en.md), [Postman](../../macos-catalina/postman-actual/README.en.md) and [VS Code](../../macos-catalina/vscode-actual/README.en.md), all tested.
 
@@ -21,12 +21,19 @@
 
 Each time Chromium drops a system, Electron drops it in its next major version. Older versions keep running on that system.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Which **Electron** version is the last that runs on each macOS, from **El Capitan** to **Monterey**, according to Electron's official notes. Use it to know which version of an Electron app (VS Code, GitHub Desktop, Claude Desktop, Slack, Discord…) runs on your Mac, or which Electron to use for your own app.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference · ✅ Electron 32.3.3 tested on Catalina (it's what our [Claude Desktop port](../../macos-catalina/claude-desktop/README.en.md) uses) |
 | Source | [Electron's breaking changes](https://github.com/electron/electron/blob/main/docs/breaking-changes.md) ("Removed: macOS … support"), read in December 2026 |
 | Security | Old Electron versions no longer get security patches. Use them with trusted accounts and sites |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · December 2026 |
+
+</details>
 
 ## What it means for your apps
 

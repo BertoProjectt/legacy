@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference, untested on a Mac.** The current Transmission needs **macOS 12 Monterey** and the current qBittorrent needs **macOS 13 Ventura**. Both have an earlier version that opens on your system, back to El Capitan.
+> **Status: 📚 per the vendor, not tested on a Mac.** The current ones need **macOS 12** and **13**. Both have an earlier version that opens on yours.
 
 ## Last version for each macOS
 
@@ -20,12 +20,19 @@
 
 **In short:** on an old Mac, start with Transmission: it is lighter, made for the Mac, and its 4.0.6 release goes back to High Sierra.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+The current Transmission needs **macOS 12 Monterey** and the current qBittorrent needs **macOS 13 Ventura**. Both have an earlier version that opens on your system, back to El Capitan.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Minimums read from Transmission's files; qBittorrent's come from Homebrew's history |
 | Source | Transmission on GitHub · qBittorrent on SourceForge, its official download |
 | License | Both are free, open source and ad-free |
 | Reviewed | December 25, 2026 |
+
+</details>
 
 ## Install Transmission
 

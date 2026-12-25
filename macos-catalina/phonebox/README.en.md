@@ -2,7 +2,12 @@
 
 [Versión en español](README.md)
 
-> **Status: ✅ works.** The official [PhoneBox](https://github.com/ersinkoc/phonebox) agent (.NET 10, requires macOS 12) starts on Catalina with a 60-line bridge dylib that provides the `kern.memorystatus_level` sysctl. An old Android phone becomes a desk panel for the Mac: CPU, RAM, network, music, Claude Code sessions and quotas, keyboard shortcuts and more, over Wi-Fi or USB.
+> **Status: ✅ works.** Turns an **old Android phone** into a panel for your Mac.
+
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+The official [PhoneBox](https://github.com/ersinkoc/phonebox) agent (.NET 10, requires macOS 12) starts on Catalina with a 60-line bridge dylib that provides the `kern.memorystatus_level` sysctl. An old Android phone becomes a desk panel for the Mac: CPU, RAM, network, music, Claude Code sessions and quotas, keyboard shortcuts and more, over Wi-Fi or USB.
 
 | Fact sheet | |
 |---|---|
@@ -15,6 +20,8 @@
 | Scripts | [`instalar-phonebox.sh`](instalar-phonebox.sh), [`memstatus_shim.c`](memstatus_shim.c) |
 | Footprint | Agent ~55 MB of memory and 5–10% CPU with the phone connected (low priority) |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · December 2026 · Android phone over Wi-Fi |
+
+</details>
 
 ## The problem
 

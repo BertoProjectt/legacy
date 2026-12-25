@@ -2,9 +2,14 @@
 
 [Versión en español](README.md) · Another macOS version? See [Claude Code on Big Sur, Monterey, Mojave…](../../mac-antiguo/claude-code/README.en.md)
 
-> **Status: ✅ works.** Claude Code in the terminal and in VS Code on a Mac running macOS 10.15 Catalina, **without upgrading macOS**. Tested with **Opus 5.6**, Sonnet 5.6, Haiku 5.5 and Opus 5.5 on Claude Code **2.1.355**.
+> **Status: ✅ works.** Claude Code with **Opus 5.6** in the terminal and in VS Code, **without upgrading macOS**.
 
 > **Tested on December 22, 2026: Opus 5.6 and Sonnet 5.6 work on Catalina.** They need Claude Code **2.1.354 or later**; we ran them with **2.1.355** on macOS 10.15.7, Opus 5.6 also using tools (running a command and reading its output). Run [`actualizar-claude-code.sh`](actualizar-claude-code.sh) again, check `claude --version` and launch `claude --model claude-opus-5-6` or `claude --model claude-sonnet-5-6`. If anything fails, go back to the previous one with `bash actualizar-claude-code.sh 2.1.337`.
+
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Claude Code in the terminal and in VS Code on a Mac running macOS 10.15 Catalina, **without upgrading macOS**. Tested with **Opus 5.6**, Sonnet 5.6, Haiku 5.5 and Opus 5.5 on Claude Code **2.1.355**.
 
 | Fact sheet | |
 |---|---|
@@ -16,6 +21,8 @@
 | Version that works | **Native Claude Code 2.1.355** (tested December 22, 2026 in the terminal and in the Code tab of [Claude Desktop](../claude-desktop/README.en.md); 2.1.337 before that, and 2.1.350 [inside VS Code](../vscode-actual/README.en.md)) with bridge dylibs via [`actualizar-claude-code.sh`](actualizar-claude-code.sh) · plan B: CLI `@anthropic-ai/claude-code@2.1.112` (pure JS) with its version patched to `2.1.280` |
 | Editor | VS Code 1.94.2 / 1.97.2 + Claude Code extension **1.0.31** → see [`../vscode`](../vscode/README.en.md) |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |
+
+</details>
 
 ## Quick route (recommended): let Claude Code update itself
 

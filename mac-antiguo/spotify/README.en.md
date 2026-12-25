@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference (✅ tested on Catalina).** Which **Spotify** version works on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, why the current installer fails and how to install the right version without upgrading macOS.
+> **Status: ✅ tested on Catalina · 📚 the rest, per the vendor.** The current installer won't open on an old Mac. **Download the version for yours here.**
 
 ## Last Spotify version for each macOS
 
@@ -19,9 +19,19 @@
 
 **What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
 
-**Also for your macOS:** [Browsers](../navegadores/README.en.md) · [Safari](../safari/README.en.md) · [WhatsApp](../whatsapp/README.en.md) · [Office](../office/README.en.md) · [Discord](../discord/README.en.md) · [Zoom](../zoom/README.en.md) · [ChatGPT on Intel Macs](../chatgpt-intel/README.en.md) · [Photoshop](../photoshop/README.en.md) · [Microsoft Teams](../teams/README.en.md) · [Slack](../slack/README.en.md) · [Steam](../steam/README.en.md) · [Minecraft](../minecraft/README.en.md) · [OBS Studio](../obs/README.en.md) · [VLC](../vlc/README.en.md) · [Notion](../notion/README.en.md) · [1Password and Bitwarden](../1password-bitwarden/README.en.md) · [Dropbox and Google Drive](../dropbox-google-drive/README.en.md) · [all the others](../README.en.md).
+<details class="ficha" markdown="1">
+<summary>More apps for your macOS</summary>
+
+[Browsers](../navegadores/README.en.md) · [Safari](../safari/README.en.md) · [WhatsApp](../whatsapp/README.en.md) · [Office](../office/README.en.md) · [Discord](../discord/README.en.md) · [Zoom](../zoom/README.en.md) · [ChatGPT on Intel Macs](../chatgpt-intel/README.en.md) · [Photoshop](../photoshop/README.en.md) · [Microsoft Teams](../teams/README.en.md) · [Slack](../slack/README.en.md) · [Steam](../steam/README.en.md) · [Minecraft](../minecraft/README.en.md) · [OBS Studio](../obs/README.en.md) · [VLC](../vlc/README.en.md) · [Notion](../notion/README.en.md) · [1Password and Bitwarden](../1password-bitwarden/README.en.md) · [Dropbox and Google Drive](../dropbox-google-drive/README.en.md) · [all the others](../README.en.md).
+
+</details>
 
 > **On Catalina? Not just Spotify:** the **current** versions of [Chrome (159)](../../macos-catalina/chrome-actual/README.en.md), [Discord](../../macos-catalina/discord-actual/README.en.md), [the ChatGPT app](../../macos-catalina/chatgpt-actual/README.en.md), [Claude Desktop](../../macos-catalina/claude-desktop/README.en.md), [WhatsApp](../../macos-catalina/whatsapp/README.en.md) and [VS Code](../../macos-catalina/vscode-actual/README.en.md) also run, adapted on your Mac without upgrading macOS. [See them all](../../macos-catalina/README.en.md).
+
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Which **Spotify** version works on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, why the current installer fails and how to install the right version without upgrading macOS.
 
 | Fact sheet | |
 |---|---|
@@ -29,6 +39,8 @@
 | Source | Old official Spotify releases (signed by Spotify), copied from its CDN by the Internet Archive |
 | Security | An old version gets no patches, and Spotify may block very old versions from signing in |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · Spotify 1.2.37.701 · December 2026 |
+
+</details>
 
 ## With the original .dmg (El Capitan to Catalina)
 
@@ -75,7 +87,7 @@ If the download fails in Terminal (it can happen on El Capitan and Sierra, which
 
 ## Install it by hand
 
-1. **On Catalina**: use the [Catalina guide](../../macos-catalina/spotify/README.en.md). Its script downloads the original 1.2.37.701 from the Internet Archive, checks Spotify's signature, installs it with the new icon and blocks updates.
+1. **On Catalina**: use the [Catalina guide](../../macos-catalina/spotify/README.en.md). Its script downloads the original 1.2.37.701 from the Internet Archive, checks Spotify's signature, installs it (with the new icon only if you ask for it) and blocks updates.
 2. **From El Capitan to Mojave**, the easiest way is [the original `.dmg`](#with-the-original-dmg-el-capitan-to-catalina).
 3. **On High Sierra, Mojave, Big Sur or Monterey**: download the file for your macOS with Firefox. These are Spotify's official file names for Intel Macs (from [TBZify](https://github.com/jetfir3/TBZify)'s list):
 

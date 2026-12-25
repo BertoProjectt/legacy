@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia (✅ Telegram Desktop 7.5.3 probado en Catalina).** Qué **Telegram Desktop** funciona en cada Mac antiguo, de **OS X 10.8 Mountain Lion a macOS 12 Monterey**, con los enlaces del propio Telegram a las versiones antiguas, y cómo arreglar el mensaje *«can't start from here… App Translocation»*.
+> **Estado: ✅ Telegram 7.5.3 probado en Catalina · 📚 el resto, según el fabricante.** Qué Telegram abre en tu Mac, desde **Mountain Lion**, con el enlace del propio Telegram.
 
 ## Última versión de Telegram para cada macOS
 
@@ -22,12 +22,19 @@
 
 **El otro cliente oficial, *Telegram para macOS*** (la app nativa de [macos.telegram.org](https://macos.telegram.org)): la versión 13.5.0 también pide macOS 10.13 (`LSMinimumSystemVersion 10.13`), firmada por TELEGRAM MESSENGER LLP (6N38VWS5BX) y notarizada. Leímos sus datos, pero probamos Telegram Desktop.
 
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+Qué **Telegram Desktop** funciona en cada Mac antiguo, de **OS X 10.8 Mountain Lion a macOS 12 Monterey**, con los enlaces del propio Telegram a las versiones antiguas, y cómo arreglar el mensaje *«can't start from here… App Translocation»*.
+
 | Ficha | |
 |---|---|
 | Estado | 📚 Referencia · ✅ 7.5.3 probado en Catalina: se instala, se abre y muestra *Start Messaging* |
 | Fuente | [Historial de versiones de Telegram Desktop](https://telegram.org/desktop/changelog?setln=es) (enlaces oficiales a versiones antiguas) y el `Info.plist` de la app |
 | Firma | Developer ID Application: Telegram FZ-LLC (C67CF9S4VU), notarizada, universal (Intel y Apple Silicon) |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · diciembre de 2026 |
+
+</details>
 
 ## Cómo instalarlo en Catalina (y en cualquier macOS 10.13 o posterior)
 

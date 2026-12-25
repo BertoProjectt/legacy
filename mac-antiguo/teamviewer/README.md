@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia, sin probar en un Mac.** El TeamViewer de hoy (15.85) pide **macOS 14 Sonoma**. TeamViewer publica cuál es la última versión para cada sistema anterior: aquí están, de **High Sierra a Ventura**, con el archivo oficial.
+> **Estado: 📚 según el fabricante, sin probar en un Mac.** El TeamViewer de hoy pide **macOS 14**. Aquí tienes el último para el tuyo, con el archivo oficial.
 
 ## Última versión de TeamViewer para cada macOS
 
@@ -20,6 +20,11 @@
 
 **En resumen:** descarga el archivo de tu fila, desactiva las actualizaciones automáticas y usa la misma versión 15 en los dos ordenadores.
 
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+El TeamViewer de hoy (15.85) pide **macOS 14 Sonoma**. TeamViewer publica cuál es la última versión para cada sistema anterior: aquí están, de **High Sierra a Ventura**, con el archivo oficial.
+
 | Ficha | |
 |---|---|
 | Estado | 📚 Versiones según TeamViewer y el historial de Homebrew; no las hemos instalado |
@@ -27,6 +32,8 @@
 | Sirve para | Mac Intel y Apple Silicon |
 | Mínimo actual | macOS 14 Sonoma |
 | Revisado | 25 de diciembre de 2026 |
+
+</details>
 
 ## Instalarlo
 

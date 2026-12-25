@@ -2,46 +2,53 @@
 
 [Versión en español](README.md)
 
+> **Status: ✅ tested on a real 2013 Mac.** Pick your app: every guide has the commands and how to undo them.
+
+[On another macOS? Pick yours](../mac-antiguo/que-funciona/README.en.md)
+
+<details class="ficha" markdown="1">
+<summary>How it was tested</summary>
+
 Guides tested on a **late-2013 MacBook Pro** (MacBookPro11,1: dual-core Intel Core i5-4278U at 2.6 GHz, 8 GB, Intel Iris, **no T2 chip / no Secure Enclave**) running **macOS 10.15.7 Catalina** (19H2026), November–December 2026. Officially this Mac can go up to Big Sur, but this repo's rule is **never upgrade the OS** (not even with OpenCore Legacy Patcher): patch the apps, find older versions, or fill in the missing APIs.
 
-> Everything in this repository, website included, was made from this very Mac, with the ported Claude Code and Claude Desktop.
+Everything in this repository, website included, was made from this very Mac, with the ported Claude Code and Claude Desktop.
 
-> On another macOS version (High Sierra, Mojave, Big Sur, Monterey)? See [what runs on your Mac: pick your macOS](../mac-antiguo/que-funciona/README.en.md).
+</details>
 
 ## Apps
 
-| App | Status | Version that works | Guide |
-|---|---|---|---|
-| **Claude Code** (CLI) | ✅ | 2.1.112, which updates itself to the current native build (2.1.355) with bridge dylibs · plan B: patched to 2.1.280 | [claude-code](claude-code/README.en.md) |
-| **Claude Desktop** | ✅ | Official app 19.56994.1 ported to Electron 32 | [claude-desktop](claude-desktop/README.en.md) |
-| **VS Code** + Claude Code extension | ✅ | VS Code 1.94.2 / 1.97.2 Intel + extension 1.0.31 | [vscode](vscode/README.en.md) |
-| **Current VS Code** (1.151, needs macOS 12) | ✅ validated | Official VS Code 1.151.0 adapted on your Mac with bridge dylibs + native Claude Code 2.x extension | [vscode-actual](vscode-actual/README.en.md) |
-| **Current Google Chrome** (159, needs macOS 13) | ✅ | Official Chrome 159 adapted on your Mac with bridge dylibs and a fixed sandbox; YouTube works, no GPU | [chrome-actual](chrome-actual/README.en.md) |
-| **Current Discord** (0.0.421, needs macOS 13) | ✅ | Official Discord adapted on your Mac with bridge dylibs; a launcher adapts the voice modules it downloads | [discord-actual](discord-actual/README.en.md) |
-| **Current Obsidian** (1.15, needs macOS 12) | ✅ validated | Official Obsidian adapted on your Mac with bridge dylibs; opens vaults and saves notes | [obsidian-actual](obsidian-actual/README.en.md) |
-| **Current Signal** (8.38, needs macOS 13) | ✅ validated | Official Signal adapted on your Mac with bridge dylibs and a one-line patch; shows the QR code to link | [signal-actual](signal-actual/README.en.md) |
-| **Current Notion** (7.48, needs macOS 13) | ✅ validated | Official Notion app adapted on your Mac with bridge dylibs and a launcher; opens the sign-in screen | [notion-actual](notion-actual/README.en.md) |
-| **Current Brave** (1.101, needs macOS 13) | ✅ validated | Official Brave adapted on your Mac with the current-Chrome method; own profile, video and 60 fps, no GPU | [brave-actual](brave-actual/README.en.md) |
-| **Current Postman** (12.41, needs macOS 12) | ✅ validated | Official Postman adapted on your Mac with bridge dylibs; sends requests even without an account | [postman-actual](postman-actual/README.en.md) |
-| **ChatGPT for Mac** (26.12, needs macOS 13) | ✅ validated | The official app (now the same as Codex) adapted on your Mac; Codex session, no computer use. Teams can't be done: it's SwiftUI | [chatgpt-actual](chatgpt-actual/README.en.md) |
-| **Current Claude Desktop** (19.39, needs macOS 13) | ✅ validated | The app with its original Electron 45, adapted with bridge dylibs, next to the usual one; no computer use | [claude-desktop-actual](claude-desktop-actual/README.en.md) |
-| **DeepSeek** (no Mac chat app) | ✅ validated | The official chat (chat.deepseek.com) in an app of its own with Electron 32 and DeepSeek's original icon | [deepseek](deepseek/README.en.md) |
-| **GitHub** (`gh` CLI and GitHub Desktop) | ✅ | `gh` 2.107.0 with a bridge + GitHub Desktop 3.4.16 | [github](github/README.en.md) |
-| **WhatsApp** | ✅ | Official WhatsApp Web in an app built on Electron 32.3.3 (the official app needs macOS 12.1) | [whatsapp](whatsapp/README.en.md) |
-| **Spotify** | ✅ | 1.2.37.701 + new icon | [spotify](spotify/README.en.md) |
-| **ffmpeg** | ✅ | 9.0.2 via MacPorts | [ffmpeg](ffmpeg/README.en.md) |
-| **Codex CLI** (OpenAI) | ✅ | codex-cli 0.175.0 with npm | [codex](codex/README.en.md) |
-| **Automatic subtitles** | ✅ | Vosk (no Whisper) | [subtitulos-vosk](subtitulos-vosk/README.en.md) |
-| **graphify + uv + Python 3.12** | ✅ | uv 0.13.10 · graphify 0.9.127 | [uv-python-graphify](uv-python-graphify/README.en.md) |
-| **Claude Code skills** | ✅ | 53 global skills | [skills-claude-code](skills-claude-code/README.en.md) |
-| **PhoneBox** (Android phone as a desk panel) | ✅ | 0.10.20 with a bridge dylib (`kern.memorystatus_level`) | [phonebox](phonebox/README.en.md) |
-| **Control from your phone** | ⚠️ | Remote Control yes; "Devices" no (no Secure Enclave) | [control-desde-movil](control-desde-movil/README.en.md) |
-| **Lid closed, no sleep** while Claude works | ✅ | Claude Code hooks + `pmset disablesleep`, 30 min margin after it finishes, heat, battery and 10 h limits | [tapa-cerrada](tapa-cerrada/README.en.md) |
-| **DisplayLink monitor** | ⚠️ | 60 Hz, stutters under CPU load | [displaylink](displaylink/README.en.md) |
-| **Echo Dot / Alexa** | ✅ | Spotify Connect or Bluetooth | [echo-dot-alexa](echo-dot-alexa/README.en.md) |
-| **Big Sur-style icons** | ✅ (reverted) | Reversible custom icon | [iconos-apps](iconos-apps/README.en.md) |
-| **Gather (Gather Town)** | ❌ | 1.18.0 opens but can't join 2.0 spaces → use the web app | [gather](gather/README.en.md) |
-| **Network, DNS & TLS** | — | Problems and fixes | [red-y-dns](red-y-dns/README.en.md) |
+| App | Status | Version that works |
+|---|---|---|
+| **[Claude Code](claude-code/README.en.md)** (CLI) | ✅ | 2.1.112, which updates itself to the current native build (2.1.355) with bridge dylibs · plan B: patched to 2.1.280 |
+| **[Claude Desktop](claude-desktop/README.en.md)** | ✅ | Official app 19.56994.1 ported to Electron 32 |
+| **[VS Code](vscode/README.en.md)** + Claude Code extension | ✅ | VS Code 1.94.2 / 1.97.2 Intel + extension 1.0.31 |
+| **[Current VS Code](vscode-actual/README.en.md)** (1.151, needs macOS 12) | ✅ | Official VS Code 1.151.0 adapted on your Mac with bridge dylibs + native Claude Code 2.x extension |
+| **[Current Google Chrome](chrome-actual/README.en.md)** (159, needs macOS 13) | ✅ | Official Chrome 159 adapted on your Mac with bridge dylibs and a fixed sandbox; YouTube works, no GPU |
+| **[Current Discord](discord-actual/README.en.md)** (0.0.421, needs macOS 13) | ✅ | Official Discord adapted on your Mac with bridge dylibs; a launcher adapts the voice modules it downloads |
+| **[Current Obsidian](obsidian-actual/README.en.md)** (1.15, needs macOS 12) | ✅ | Official Obsidian adapted on your Mac with bridge dylibs; opens vaults and saves notes |
+| **[Current Signal](signal-actual/README.en.md)** (8.38, needs macOS 13) | ✅ | Official Signal adapted on your Mac with bridge dylibs and a one-line patch; shows the QR code to link |
+| **[Current Notion](notion-actual/README.en.md)** (7.48, needs macOS 13) | ✅ | Official Notion app adapted on your Mac with bridge dylibs and a launcher; opens the sign-in screen |
+| **[Current Brave](brave-actual/README.en.md)** (1.101, needs macOS 13) | ✅ | Official Brave adapted on your Mac with the current-Chrome method; own profile, video and 60 fps, no GPU |
+| **[Current Postman](postman-actual/README.en.md)** (12.41, needs macOS 12) | ✅ | Official Postman adapted on your Mac with bridge dylibs; sends requests even without an account |
+| **[ChatGPT for Mac](chatgpt-actual/README.en.md)** (26.12, needs macOS 13) | ✅ | The official app (now the same as Codex) adapted on your Mac; Codex session, no computer use. Teams can't be done: it's SwiftUI |
+| **[Current Claude Desktop](claude-desktop-actual/README.en.md)** (19.39, needs macOS 13) | ✅ | The app with its original Electron 45, adapted with bridge dylibs, next to the usual one; no computer use |
+| **[DeepSeek](deepseek/README.en.md)** (no Mac chat app) | ✅ | The official chat (chat.deepseek.com) in an app of its own with Electron 32 and DeepSeek's original icon |
+| **[GitHub](github/README.en.md)** (`gh` CLI and GitHub Desktop) | ✅ | `gh` 2.107.0 with a bridge + GitHub Desktop 3.4.16 |
+| **[WhatsApp](whatsapp/README.en.md)** | ✅ | Official WhatsApp Web in an app built on Electron 32.3.3 (the official app needs macOS 12.1) |
+| **[Spotify](spotify/README.en.md)** | ✅ | 1.2.37.701 (new icon optional) |
+| **[ffmpeg](ffmpeg/README.en.md)** | ✅ | 9.0.2 via MacPorts |
+| **[Codex CLI](codex/README.en.md)** (OpenAI) | ✅ | codex-cli 0.175.0 with npm |
+| **[Automatic subtitles](subtitulos-vosk/README.en.md)** | ✅ | Vosk (no Whisper) |
+| **[graphify + uv + Python 3.12](uv-python-graphify/README.en.md)** | ✅ | uv 0.13.10 · graphify 0.9.127 |
+| **[Claude Code skills](skills-claude-code/README.en.md)** | ✅ | 53 global skills |
+| **[PhoneBox](phonebox/README.en.md)** (Android phone as a desk panel) | ✅ | 0.10.20 with a bridge dylib (`kern.memorystatus_level`) |
+| **[Control from your phone](control-desde-movil/README.en.md)** | ⚠️ | Remote Control yes; "Devices" no (no Secure Enclave) |
+| **[Lid closed, no sleep](tapa-cerrada/README.en.md)** while Claude works | ✅ | Claude Code hooks + `pmset disablesleep`, 30 min margin after it finishes, heat, battery and 10 h limits |
+| **[DisplayLink monitor](displaylink/README.en.md)** | ⚠️ | 60 Hz, stutters under CPU load |
+| **[Echo Dot / Alexa](echo-dot-alexa/README.en.md)** | ✅ | Spotify Connect or Bluetooth |
+| **[Big Sur-style icons](iconos-apps/README.en.md)** | ✅ (reverted) | Reversible custom icon |
+| **[Gather (Gather Town)](gather/README.en.md)** | ❌ | 1.18.0 opens but can't join 2.0 spaces → use the web app |
+| **[Network, DNS & TLS](red-y-dns/README.en.md)** | — | Problems and fixes |
 
 ### Other apps that work as-is on this Mac
 

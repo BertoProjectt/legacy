@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia.** La última versión de **Google Chrome** y **Firefox** que funciona en **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, y cuál conviene usar en cada uno para seguir teniendo parches de seguridad. Datos de las notas oficiales de Google y Mozilla (enlazadas abajo); Chrome 128 y Firefox actual comprobados en Catalina.
+> **Estado: ✅ probado en Catalina · 📚 el resto, según el fabricante.** El último Chrome y Firefox para tu macOS, y **cuál sigue recibiendo parches de seguridad**.
 
 > **¿Quieres el Chrome actual en Catalina?** Con dylibs puente se puede usar el Chrome 159: [Chrome actual en Catalina](../../macos-catalina/chrome-actual/), probado con YouTube.
 
@@ -21,15 +21,27 @@
 
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
 
-**También para tu macOS:** [Safari](../safari/) · [WhatsApp](../whatsapp/) · [Office](../office/) · [Discord](../discord/) · [Zoom](../zoom/) · [ChatGPT en Mac Intel](../chatgpt-intel/) · [Photoshop](../photoshop/) · [Microsoft Teams](../teams/) · [Slack](../slack/) · [Steam](../steam/) · [Minecraft](../minecraft/) · [OBS Studio](../obs/) · [VLC](../vlc/) · [Notion](../notion/) · [1Password y Bitwarden](../1password-bitwarden/) · [Dropbox y Google Drive](../dropbox-google-drive/) · [todas las demás](../).
+<details class="ficha" markdown="1">
+<summary>Más apps para tu macOS</summary>
+
+[Safari](../safari/) · [WhatsApp](../whatsapp/) · [Office](../office/) · [Discord](../discord/) · [Zoom](../zoom/) · [ChatGPT en Mac Intel](../chatgpt-intel/) · [Photoshop](../photoshop/) · [Microsoft Teams](../teams/) · [Slack](../slack/) · [Steam](../steam/) · [Minecraft](../minecraft/) · [OBS Studio](../obs/) · [VLC](../vlc/) · [Notion](../notion/) · [1Password y Bitwarden](../1password-bitwarden/) · [Dropbox y Google Drive](../dropbox-google-drive/) · [todas las demás](../).
+
+</details>
 
 **En resumen: en un Mac antiguo, Firefox.** Mozilla sigue sacando Firefox para macOS 10.15 o superior, y para 10.12–10.14 mantiene **Firefox 115 ESR** con parches de seguridad **hasta marzo de 2027**. Chrome, en cambio, se queda congelado en la última versión que admitía tu macOS y deja de recibir parches.
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+La última versión de **Google Chrome** y **Firefox** que funciona en **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, y cuál conviene usar en cada uno para seguir teniendo parches de seguridad. Datos de las notas oficiales de Google y Mozilla (enlazadas abajo); Chrome 128 y Firefox actual comprobados en Catalina.
 
 | Ficha | |
 |---|---|
 | Estado | 📚 Referencia |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · Chrome 128.0.6613.138 y Firefox 161 · diciembre de 2026 |
 | Revisado | Diciembre de 2026 |
+
+</details>
 
 ## Google Chrome
 

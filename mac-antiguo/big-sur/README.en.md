@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 11 Big Sur**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on Big Sur is labelled.
+> **Status: 📚 per the vendor, not tested on a Mac.** The last version of each app that opens on **macOS 11 Big Sur**, without upgrading.
 
 **All 67 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-11-big-sur).
 
@@ -78,11 +78,18 @@
 
 Big Sur is the first macOS for Apple silicon Macs (M1). The Claude Code script picks the right binary for your Mac, Intel or M1. The other Catalina adaptations are Intel-only: on an M1, the [prompt](../adaptar/README.en.md) asks Claude Code to adapt them.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 11 Big Sur**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on Big Sur is labelled.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference · tested only on Catalina, not on Big Sur |
 | System | macOS 11 Big Sur |
 | Reviewed | December 2026 |
+
+</details>
 
 ## Claude on Big Sur
 

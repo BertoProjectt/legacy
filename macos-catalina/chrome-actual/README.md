@@ -2,7 +2,12 @@
 
 [English version](README.en.md) · ¿Solo quieres el último Chrome oficial sin parches? Es el 128: ver [Chrome y Firefox en Mac antiguo](../../mac-antiguo/navegadores/)
 
-> **Estado: ✅ funciona, sin aceleración GPU.** Google dejó de dar Chrome para Catalina en la versión 128 ([descarga oficial](../../mac-antiguo/navegadores/#descargar-chrome-128-138-150-o-116-desde-google)), y el Chrome actual pide **macOS 13 Ventura**. Estos scripts descargan el Chrome oficial de Google y lo adaptan **en tu Mac**: bajan la versión mínima, añaden las funciones de macOS 11–14 que le faltan (dylibs puente), arreglan el sandbox para 10.15 y lo firman en local. Te queda **«Google Chrome Actual»** al lado de tu Chrome de siempre, con perfil propio y sin actualizador.
+> **Estado: ✅ funciona, sin aceleración GPU.** El Chrome de hoy en Catalina, **al lado del tuyo** y sin tocarlo.
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+Google dejó de dar Chrome para Catalina en la versión 128 ([descarga oficial](../../mac-antiguo/navegadores/#descargar-chrome-128-138-150-o-116-desde-google)), y el Chrome actual pide **macOS 13 Ventura**. Estos scripts descargan el Chrome oficial de Google y lo adaptan **en tu Mac**: bajan la versión mínima, añaden las funciones de macOS 11–14 que le faltan (dylibs puente), arreglan el sandbox para 10.15 y lo firman en local. Te queda **«Google Chrome Actual»** al lado de tu Chrome de siempre, con perfil propio y sin actualizador.
 
 | Ficha | |
 |---|---|
@@ -11,6 +16,8 @@
 | Origen | `googlechrome.dmg` oficial de `dl.google.com`, con la firma de Google (Team ID `EQHXZ8M8AV`) comprobada antes de tocarlo. No se redistribuye ningún binario |
 | Seguridad | El sandbox de Chrome **sigue activo** (se corrigen dos reglas para 10.15). Pierde la firma de Google. **No se actualiza solo**: para tener los parches de seguridad, vuelve a ejecutar `build.sh`. No toca SIP, Gatekeeper ni el sistema |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · diciembre de 2026 |
+
+</details>
 
 ## El problema
 

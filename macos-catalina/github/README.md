@@ -2,7 +2,12 @@
 
 [English version](README.en.md)
 
-> **Estado: ✅ funciona.** El CLI **`gh` 2.107.0** (la última) con un puente pequeño, y **GitHub Desktop 3.4.16**, la última versión oficial que acepta Catalina. Con `gh` con la sesión iniciada, Claude Code puede crear repos, pull requests e issues desde el Mac.
+> **Estado: ✅ funciona.** **`gh`**, la última, y **GitHub Desktop 3.4.16**, la última que acepta Catalina.
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+El CLI **`gh` 2.107.0** (la última) con un puente pequeño, y **GitHub Desktop 3.4.16**, la última versión oficial que acepta Catalina. Con `gh` con la sesión iniciada, Claude Code puede crear repos, pull requests e issues desde el Mac.
 
 | Ficha | |
 |---|---|
@@ -12,6 +17,8 @@
 | Seguridad | `gh` queda con firma ad-hoc (el puente solo añade una función). GitHub Desktop 3.4.16 viene firmada y notarizada por GitHub (`VEKTX9H2N7`), pero ya no recibe parches; al cambiarle el icono se firma ad-hoc |
 | Versiones que funcionan | `gh` 2.107.0 con puente (sin puente: hasta la 2.82.x). GitHub Desktop 3.4.16 (Electron 32.1.2) |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · diciembre de 2026 |
+
+</details>
 
 ## El problema
 

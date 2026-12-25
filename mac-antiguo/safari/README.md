@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia · ✅ Firefox y Chrome actuales, probados en Catalina.** Safari no se puede descargar aparte: **cada macOS se queda con su último Safari para siempre**. Si una página sale en blanco, pide otro navegador o no te deja entrar, la solución no es actualizar Safari, es abrirla en otro navegador.
+> **Estado: 📚 según el fabricante · ✅ Firefox y Chrome actuales, en Catalina.** Cada macOS se queda con su último Safari. Si una web sale en blanco, **ábrela con otro navegador**.
 
 ## Último Safari para cada macOS
 
@@ -22,12 +22,19 @@
 
 **En resumen:** en Catalina, Big Sur y Monterey, instala el Firefox actual: sigue recibiendo mejoras y parches. En High Sierra y Mojave, Firefox 115 ESR.
 
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+Safari no se puede descargar aparte: **cada macOS se queda con su último Safari para siempre**. Si una página sale en blanco, pide otro navegador o no te deja entrar, la solución no es actualizar Safari, es abrirla en otro navegador.
+
 | Ficha | |
 |---|---|
 | Estado | 📚 Versiones según Apple y sus avisos de seguridad; las de El Capitan y Sierra, de referencia · ✅ Firefox y Chrome, probados en Catalina |
 | De dónde sale Safari | Solo de Preferencias del Sistema → Actualización de software |
 | Seguridad | Un Safari sin parches no es buena idea para el banco o el correo |
 | Revisado | 25 de diciembre de 2026 |
+
+</details>
 
 ## Comprobar tu versión
 

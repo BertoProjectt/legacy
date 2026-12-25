@@ -4,6 +4,9 @@
 
 > **Estado: ✅ funciona.** 53 skills de diseño web instaladas de forma global en `~/.claude/skills/`, a partir de un paquete preparado en Windows.
 
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
 | Ficha | |
 |---|---|
 | Estado | ✅ Funciona |
@@ -11,6 +14,8 @@
 | Origen | Paquete de skills de terceros (texto, sin binarios) |
 | Seguridad | Lee cada SKILL.md antes de usarlo: las skills le dan instrucciones a Claude. |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
+
+</details>
 
 ## El problema
 

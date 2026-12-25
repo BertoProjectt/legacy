@@ -2,7 +2,12 @@
 
 [Versión en español](README.md)
 
-> **Status: ✅ works.** The **`gh` 2.107.0** CLI (the latest) with a small bridge, and **GitHub Desktop 3.4.16**, the last official release that accepts Catalina. With `gh` signed in, Claude Code can create repos, pull requests and issues from the Mac.
+> **Status: ✅ works.** The latest **`gh`**, and **GitHub Desktop 3.4.16**, the last one Catalina accepts.
+
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+The **`gh` 2.107.0** CLI (the latest) with a small bridge, and **GitHub Desktop 3.4.16**, the last official release that accepts Catalina. With `gh` signed in, Claude Code can create repos, pull requests and issues from the Mac.
 
 | Fact sheet | |
 |---|---|
@@ -12,6 +17,8 @@
 | Security | `gh` ends up ad-hoc signed (the bridge only adds one function). GitHub Desktop 3.4.16 comes signed and notarized by GitHub (`VEKTX9H2N7`) but no longer gets fixes; changing its icon re-signs it ad-hoc |
 | Working versions | `gh` 2.107.0 with the bridge (without it: up to 2.82.x). GitHub Desktop 3.4.16 (Electron 32.1.2) |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · December 2026 |
+
+</details>
 
 ## The problem
 

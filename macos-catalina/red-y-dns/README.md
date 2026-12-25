@@ -4,6 +4,9 @@
 
 Problemas de red que aparecieron al usar apps modernas en Catalina y cómo se resolvieron.
 
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
 | Ficha | |
 |---|---|
 | Estado | 📚 Referencia |
@@ -11,6 +14,8 @@ Problemas de red que aparecieron al usar apps modernas en Catalina y cómo se re
 | Origen | Ajustes del propio macOS |
 | Seguridad | Bajo: cambios de red reversibles. |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
+
+</details>
 
 ## 1. Webs que no cargan por el DNS del operador
 

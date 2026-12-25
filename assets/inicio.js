@@ -18,4 +18,7 @@ try {
 try {
 {% include_relative donar.js %}
 } catch (e) { setTimeout(function () { throw e; }); }
+try {
+{% include_relative buscar.js %}
+} catch (e) { setTimeout(function () { throw e; }); }
 {% endcapture %}{% include js.html codigo=partes %}

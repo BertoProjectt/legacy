@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia (✅ probado en Catalina).** Qué **GitHub Desktop** y qué **GitHub CLI (`gh`)** funcionan en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, por qué la descarga de la web de GitHub dice que necesita macOS 13 y cómo instalar la versión correcta sin actualizar macOS.
+> **Estado: ✅ probado en Catalina · 📚 el resto, según el fabricante.** Qué **GitHub Desktop** y qué **`gh`** funcionan en tu macOS, y cómo instalarlos.
 
 ## Última versión de GitHub Desktop para cada macOS
 
@@ -19,6 +19,11 @@
 
 **En resumen:** en un Mac anterior a macOS 13 puedes seguir usando GitHub Desktop si descargas la última versión para tu sistema en lugar de la que ofrece la web.
 
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+Qué **GitHub Desktop** y qué **GitHub CLI (`gh`)** funcionan en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, por qué la descarga de la web de GitHub dice que necesita macOS 13 y cómo instalar la versión correcta sin actualizar macOS.
+
 | Ficha | |
 |---|---|
 | Estado | 📚 Referencia · ✅ Catalina probado ([guía con scripts](../../macos-catalina/github/)) |
@@ -26,6 +31,8 @@
 | Cómo lo sabemos | La versión de Electron de cada GitHub Desktop (`package.json` de cada etiqueta `release-x.y.z` en [desktop/desktop](https://github.com/desktop/desktop)) y el `minos` de cada binario de `gh` |
 | Seguridad | Un GitHub Desktop antiguo no recibe arreglos. Iniciar sesión y subir cambios siguen funcionando porque usan la API normal de GitHub |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · GitHub Desktop 3.4.16 y `gh` 2.107.0 · diciembre de 2026 |
+
+</details>
 
 ## Por qué la descarga de GitHub Desktop no funciona en un Mac antiguo
 

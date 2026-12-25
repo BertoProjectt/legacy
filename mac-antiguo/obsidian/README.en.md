@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 minimums read from the official files · ✅ current version adapted and tested on Catalina.** Today's Obsidian (1.16.2) needs **macOS 13 Ventura**. Here is the last installer each macOS accepts, from El Capitan to Monterey, plus a detail that helps a lot: even with an old installer, **the app updates itself inside**.
+> **Status: 📚 per the vendor · ✅ the current one, adapted, on Catalina.** Today's Obsidian needs **macOS 13**. Install the last one for your macOS: **it updates itself from inside**.
 
 ## Last Obsidian installer for each macOS
 
@@ -19,6 +19,11 @@
 
 **In short:** download the installer in your row, open it, and let Obsidian update itself inside. Your notes are plain files: they are not lost and their format doesn't change.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Today's Obsidian (1.16.2) needs **macOS 13 Ventura**. Here is the last installer each macOS accepts, from El Capitan to Monterey, plus a detail that helps a lot: even with an old installer, **the app updates itself inside**.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 We opened each installer and read which macOS it needs; we have not used them on those systems · ✅ 1.15 adapted, tested on Catalina |
@@ -26,6 +31,8 @@
 | Works on | Intel and Apple silicon Macs |
 | Current minimum | macOS 13 Ventura |
 | Reviewed | December 25, 2026 |
+
+</details>
 
 ## Why Obsidian has two versions
 

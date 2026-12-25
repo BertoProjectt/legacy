@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia, sin probar en un Mac.** Una máquina virtual te deja usar **Windows, Linux u otro macOS dentro de tu Mac**. Los programas de hoy piden macOS 13 o más, pero todos tienen una versión para sistemas anteriores.
+> **Estado: 📚 según el fabricante, sin probar en un Mac.** Para usar **Windows o Linux dentro de tu Mac**. Los de hoy piden macOS 13, pero hay versiones anteriores.
 
 ## Última versión para cada macOS
 
@@ -19,12 +19,19 @@
 
 **En resumen:** en un Mac Intel con Catalina, Parallels 18 (de pago) o VirtualBox 7.0 (gratis). En Big Sur o Monterey, UTM y VirtualBox 7.1 son gratis.
 
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+Una máquina virtual te deja usar **Windows, Linux u otro macOS dentro de tu Mac**. Los programas de hoy piden macOS 13 o más, pero todos tienen una versión para sistemas anteriores.
+
 | Ficha | |
 |---|---|
 | Estado | 📚 Guías oficiales de VirtualBox, documentación de VMware, archivos de UTM e historial de Homebrew; no los hemos instalado |
 | Precio | VirtualBox y UTM: gratis · VMware Fusion: gratis desde la 13.5.2; la 12 pide licencia · Parallels: de pago |
 | Sirve para | Sobre todo Mac Intel; en Apple Silicon, UTM y Parallels |
 | Revisado | 25 de diciembre de 2026 |
+
+</details>
 
 ## Cuál elegir
 

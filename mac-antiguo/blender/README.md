@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia, sin probar en un Mac.** Qué **Blender** funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, y por qué **Blender 4.5 LTS es el último para cualquier Mac Intel**.
+> **Estado: 📚 según el fabricante, sin probar en un Mac.** **Blender 4.5 LTS** es el último para un Mac Intel. Aquí tienes cuál abre en tu macOS.
 
 ## Última versión de Blender para cada macOS
 
@@ -21,12 +21,19 @@
 
 **En resumen:** en Catalina, Blender 3.6 LTS. En Big Sur o Monterey con Intel, Blender 4.5 LTS. Ojo también con la gráfica: en un Mac de 2015 o anterior, lee el apartado siguiente.
 
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+Qué **Blender** funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, y por qué **Blender 4.5 LTS es el último para cualquier Mac Intel**.
+
 | Ficha | |
 |---|---|
 | Estado | 📚 Referencia: según el fabricante, sin probar aquí |
 | Fuente | Requisitos oficiales de Blender, actuales y de versiones anteriores |
 | Mac Intel | Hasta Blender 4.5 LTS: el 5.0 y posteriores son solo para chip Apple |
 | Revisado | Diciembre de 2026 |
+
+</details>
 
 ## Tu gráfica también cuenta
 

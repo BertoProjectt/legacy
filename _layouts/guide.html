@@ -52,7 +52,14 @@
   {%- if pair -%}{%- if es -%}{%- assign otro = en_url -%}{%- else -%}{%- assign otro = es_url -%}{%- endif -%}{%- else -%}{%- assign otro = nil -%}{%- endif -%}
   {% include menu.html es=es otro=otro %}
 
-  <main id="main" class="doc">
+  {%- comment -%} «En esta página»: en las guías con cuatro apartados o más, a la derecha; en pantallas pequeñas, plegado. {%- endcomment -%}
+  {%- assign indice = "" -%}{%- assign apartados = content | split: '<h2 id="' -%}
+  {%- if pair and dir contains "/" and apartados.size > 4 and page.dir != "/mac-antiguo/que-funciona/" -%}
+    {%- capture indice %}<nav class="indice" aria-label="{% if es %}En esta página{% else %}On this page{% endif %}"><details><summary>{% if es %}En esta página{% else %}On this page{% endif %}</summary><ul>
+      {%- for a in apartados offset:1 -%}{%- assign a_id = a | split: '"' | first -%}{%- assign a_txt = a | split: "</h2>" | first | split: '">' | slice: 1, 9 | join: '">' | strip_html | replace: " (opcional)", "" | replace: " (optional)", "" -%}<li><a href="#{{ a_id }}">{{ a_txt }}</a></li>{%- endfor -%}
+      </ul></details></nav><script>(function(){var d=document.querySelector('.indice details');if(window.matchMedia&&matchMedia('(min-width:1180px)').matches)d.open=true})()</script>{% endcapture -%}
+  {%- endif -%}
+  <main id="main" class="doc{% if indice != "" %} doc--indice{% endif %}">
     {% capture idioma_js %}{% include js/idioma.js %}{% endcapture %}<script>{% include js.html codigo=idioma_js %}</script>
     <nav class="crumbs" aria-label="{% if es %}Ruta{% else %}Breadcrumb{% endif %}">
       <a href="{% if es %}{{ '/es/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">{% if es %}Inicio{% else %}Home{% endif %}</a>
@@ -69,6 +76,7 @@
       <span aria-hidden="true">·</span>
       <a href="https://github.com/BertoProjectt/legacy/blob/main/{{ page.path }}">{% if es %}Ver en GitHub y descargar los scripts{% else %}View on GitHub and download the scripts{% endif %}</a>
     </p>
+    <!--indice-->
     {% endcapture -%}
     {%- assign aviso = false -%}
     {%- comment -%} El aviso habla de «este Mac»: no sale en la sección de Windows. {%- endcomment -%}
@@ -77,7 +85,7 @@
     {%- comment -%} «English version» del Markdown sobra en la web (está en el menú); las tablas van en un panel blanco y la fecha, bajo el título. {%- endcomment -%}
     {%- capture idioma_md %}<p><a href="{% if es %}{{ dirurl }}README.en.html">English version{% else %}{{ dirurl }}">Versión en español{% endif %}</a></p>{% endcapture -%}
     {%- assign texto = content | replace_first: "</h1>", ficha | replace: "<table>", '<div class="tabla"><table>' | replace: "</table>", "</table></div>" -%}
-    {%- if pair -%}{%- assign texto = texto | replace_first: idioma_md, "" -%}{%- endif -%}
+    {%- if pair -%}{%- assign texto = texto | replace_first: idioma_md, "" -%}{%- assign idioma_corto = idioma_md | replace: "</p>", " · " -%}{%- assign texto = texto | replace_first: idioma_corto, "<p>" -%}{%- endif -%}
     {%- assign cuerpo = texto -%}
     {%- if page.donar_antes -%}
       {%- assign partes = texto | split: page.donar_antes -%}
@@ -93,9 +101,11 @@
     {%- if aviso -%}
       {%- if section == "macos-catalina" -%}{%- assign cat = true -%}{%- else -%}{%- assign cat = false -%}{%- endif -%}
       {%- capture tip %}{% include aviso-claude.html es=es cat=cat dir=dir %}{% endcapture -%}
-      {%- assign trozos = cuerpo | split: "</table></div>" -%}
-      {%- assign tras_tabla = tip | prepend: "</table></div>" -%}
-      {%- if trozos.size > 1 -%}{{ cuerpo | replace_first: "</table></div>", tras_tabla }}{%- else -%}{{ tip }}{{ cuerpo }}{%- endif -%}
+      {%- comment -%} Va detrás de la ficha plegada o, si no hay, de la primera tabla. {%- endcomment -%}
+      {%- assign tras = "</table></div>" -%}
+      {%- assign trozos = cuerpo | split: "</details>" -%}{%- if trozos[0] contains '<details class="ficha"' -%}{%- assign tras = "</details>" -%}{%- endif -%}
+      {%- assign tras_tip = tip | prepend: tras -%}
+      {%- if cuerpo contains tras -%}{{ cuerpo | replace_first: tras, tras_tip }}{%- else -%}{{ tip }}{{ cuerpo }}{%- endif -%}
     {%- else -%}
     {{ cuerpo }}
     {%- endif %}
@@ -111,7 +121,10 @@
       {%- capture celda %}<td>{{ m }}</td>{% endcapture -%}
       {%- assign salida = salida | replace: celda, solo | replace: m, icono -%}
     {%- endfor %}
-    {{ salida }}
+    {%- comment -%} «(opcional)» en un título sale como etiqueta {%- endcomment -%}
+    {%- assign salida = salida | replace: " (opcional)</h", ' <span class="opc">Opcional</span></h' | replace: " (optional)</h", ' <span class="opc">Optional</span></h' -%}
+    {%- comment -%} El índice entra al final: si no, su texto se confundiría con el título de donar_antes {%- endcomment -%}
+    {{ salida | replace_first: "<!--indice-->", indice }}
     {%- if linea %}
     <h2 id="{% if es %}fechas{% else %}dates{% endif %}">{% if es %}Lo que ya se fue y lo que viene{% else %}What's gone, and what's next{% endif %}</h2>
     <p>{% if es %}Cuándo deja cada app un sistema antiguo, con la fuente de cada fecha. Se revisa todas las semanas.{% else %}When each app drops an old system, with the source of every date. Reviewed every week.{% endif %}</p>
@@ -125,6 +138,11 @@
   </main>
 
   {% include footer.html es=es %}
+  {%- comment -%} Palabras con «?» (assets/duda.js): solo las que salen en esta página {%- endcomment -%}
+  {%- capture palabras -%}{%- for g in site.data.glosario -%}{%- assign g_b = g.busca -%}{%- if es != true and g.busca_en -%}{%- assign g_b = g.busca_en -%}{%- endif -%}{%- if content contains g_b and page.dir != "/mac-antiguo/que-funciona/" -%},{"b":{{ g_b | jsonify }},"t":{% if es %}{{ g.es_t | jsonify }}{% else %}{{ g.en_t | jsonify }}{% endif %},"d":{% if es %}{{ g.es | jsonify }}{% else %}{{ g.en | jsonify }}{% endif %}}{%- endif -%}{%- endfor -%}{%- endcapture -%}
+  {%- if palabras != "" %}
+  <script type="application/json" id="glosario">[{{ palabras | remove_first: "," }}]</script>
+  {%- endif %}
   <script src="/assets/guia.js" defer></script>
   {%- if page.kofi_widget %}
   {%- comment -%} Solo en la página de prueba pruebas/donar-con-widget: widget flotante oficial de Ko-fi, para comparar su velocidad. {%- endcomment %}

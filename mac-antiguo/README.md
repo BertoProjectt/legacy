@@ -2,7 +2,14 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia.** Qué versión de cada app funciona en **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur, 12 Monterey y 13 Ventura**, sin actualizar el sistema. Lo marcado ✅ está probado en un Mac real; el resto sale de las notas oficiales de cada fabricante (enlazadas) y se dice claramente cuando no está probado.
+> **Estado: ✅ probado en Catalina · 📚 el resto, según el fabricante.** La última versión de cada app para tu macOS, de **High Sierra a Ventura**, sin actualizar el sistema.
+
+**Lo más rápido:** [elige tu macOS y mira solo tus apps](que-funciona/).
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+Qué versión de cada app funciona en **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur, 12 Monterey y 13 Ventura**, sin actualizar el sistema. Lo marcado ✅ está probado en un Mac real; el resto sale de las notas oficiales de cada fabricante (enlazadas) y se dice claramente cuando no está probado.
 
 | Ficha | |
 |---|---|
@@ -10,6 +17,8 @@
 | Sistemas | macOS 10.13, 10.14, 10.15, 11, 12 y 13 en Mac Intel |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
 | Revisado | Diciembre de 2026 |
+
+</details>
 
 ## ¿Qué macOS tengo?
 
@@ -85,8 +94,6 @@ uname -m                  # x86_64 = Intel, arm64 = Apple Silicon
 | **[Python y Homebrew](python-homebrew/)** | Homebrew ❌ · Python con `uv` | Homebrew ❌ · ✅ `uv` + Python 3.12 y MacPorts | Homebrew nivel 3 · `uv` | Homebrew nivel 3 · `uv` | uv · Homebrew nivel 3 |
 
 **¿Tu sistema no es Catalina?** Usa [el prompt para que Claude Code adapte las guías a tu sistema](adaptar/).
-
-**Atajo:** [Qué funciona en tu Mac: elige tu macOS y mira solo lo tuyo](que-funciona/).
 
 Por sistema: [Sierra y El Capitan](sierra/) · [High Sierra](high-sierra/) · [Mojave](mojave/) · [Big Sur](big-sur/) · [Monterey](monterey/) · [Ventura](ventura/) · [Catalina](../macos-catalina/).
 

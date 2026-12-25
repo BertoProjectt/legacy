@@ -2,9 +2,14 @@
 
 [Versión en español](README.md) · Looking for the full rebuild on Electron 32? See [Claude Desktop on Catalina](../claude-desktop/README.en.md)
 
-> **Status: ✅ launches and loads claude.ai, without computer use.** Claude Desktop needs **macOS 13 Ventura**. This folder takes a different path from [the usual guide](../claude-desktop/README.en.md): instead of moving the app's code to Electron 32, it keeps the app **as it is, with its Electron 45 (Chromium 156)**, and adapts it with bridge dylibs, like [current Chrome](../chrome-actual/README.en.md). You get **"Claude Actual"** next to your usual Claude, with its own data folder.
->
-> ✅ **Validated by the user on their Mac** (2013 MacBook Pro, macOS 10.15.7): used by hand, it works.
+> **Status: ✅ starts and loads claude.ai, without computer use.** Version 19 with its original engine, **next to your usual Claude**.
+
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Claude Desktop needs **macOS 13 Ventura**. This folder takes a different path from [the usual guide](../claude-desktop/README.en.md): instead of moving the app's code to Electron 32, it keeps the app **as it is, with its Electron 45 (Chromium 156)**, and adapts it with bridge dylibs, like [current Chrome](../chrome-actual/README.en.md). You get **"Claude Actual"** next to your usual Claude, with its own data folder.
+
+✅ **Validated by the user on their Mac** (2013 MacBook Pro, macOS 10.15.7): used by hand, it works.
 
 | Fact sheet | |
 |---|---|
@@ -14,6 +19,8 @@
 | Source | Official zip from `downloads.claude.ai`. Anthropic's signature (`Q6L2SF6YDW`) is checked before anything is changed. No binaries are redistributed |
 | Security | Loses Anthropic's signature. No automatic updates (the updater is removed). SIP, Gatekeeper and the system are not touched |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · December 2026 |
+
+</details>
 
 ## The problem
 

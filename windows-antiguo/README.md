@@ -2,7 +2,12 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia, sin probar por nosotros.** Qué versión de **Chrome, Firefox, Spotify, VS Code, Discord, Zoom, Office, Python, Node.js y Claude** es la última para **Windows 7, Windows 8.1 y Windows 10**, según los requisitos oficiales de cada programa. No hemos ejecutado estas versiones en un PC con Windows: donde la fuente no es oficial, lo decimos.
+> **Estado: 📚 según el fabricante, sin probar en un PC.** La última versión de cada app para **Windows 7, 8.1 y 10**.
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+Qué versión de **Chrome, Firefox, Spotify, VS Code, Discord, Zoom, Office, Python, Node.js y Claude** es la última para **Windows 7, Windows 8.1 y Windows 10**, según los requisitos oficiales de cada programa. No hemos ejecutado estas versiones en un PC con Windows: donde la fuente no es oficial, lo decimos.
 
 | Ficha | |
 |---|---|
@@ -10,6 +15,8 @@
 | Origen | Requisitos y notas de versión de cada fabricante, consultados el 21 de diciembre de 2026 |
 | Seguridad | Una app sin parches es más arriesgada cuanto más internet toca: en Windows 7 y 8.1 navega con Firefox 115 ESR, que sí los recibe |
 | Sistemas | Windows 7 SP1, Windows 8.1 y Windows 10 (22H2) |
+
+</details>
 
 ## La tabla
 

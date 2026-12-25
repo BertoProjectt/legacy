@@ -39,6 +39,9 @@
       tr.className = 'is-' + k;
       td.innerHTML = '<span class="pill pill--' + k + '">' + td.innerHTML + '</span>';
     });
+    // Las apps sin datos, al final
+    var cuerpo = s.sec.querySelector('tbody');
+    [].slice.call(cuerpo.querySelectorAll('.is-none')).forEach(function (tr) { cuerpo.appendChild(tr); });
     var works = n.ok + n.doc;
     var p = document.createElement('p');
     p.className = 'finder__sum';
@@ -71,6 +74,30 @@
   var hint = document.createElement('p');
   hint.className = 'finder__hint';
   hint.setAttribute('aria-live', 'polite');
+
+  // Filtro por nombre: esconde las filas que no coinciden en todas las tablas
+  function plano(s) { s = s.toLowerCase(); return s.normalize ? s.normalize('NFD').replace(/[\u0300-\u036f]/g, '') : s; }
+  var campo = document.createElement('input');
+  campo.type = 'search';
+  campo.className = 'finder__campo';
+  campo.placeholder = es ? 'Escribe el nombre de una app' : 'Type the name of an app';
+  campo.setAttribute('aria-label', campo.placeholder);
+  campo.setAttribute('autocomplete', 'off');
+  campo.setAttribute('spellcheck', 'false');
+  var nada = document.createElement('p');
+  nada.className = 'finder__nada';
+  nada.setAttribute('role', 'status');
+  campo.addEventListener('input', function () {
+    var q = plano(campo.value.trim()), hay = 0;
+    systems.forEach(function (s) {
+      s.sec.querySelectorAll('tbody tr').forEach(function (tr) {
+        tr.hidden = !!q && plano(tr.firstElementChild.textContent).indexOf(q) < 0;
+        if (!tr.hidden) hay++;
+      });
+      s.sec.classList.toggle('is-filtrada', !!q);
+    });
+    nada.textContent = hay ? '' : (es ? 'No tenemos ninguna app con ese nombre.' : "We don't have an app with that name.");
+  });
 
   nav.innerHTML = '';
   nav.appendChild(bar);
@@ -113,7 +140,13 @@
       }
     }
   }
-  pick(start || 'todos', false);
+  if (!start) {
+    start = systems[4].id; // sin pistas (un móvil, un PC): Catalina, la que está probada
+    hint.textContent = es ? 'Te enseñamos Catalina. Si tienes otro, elígelo arriba.' : 'Showing Catalina. If you have another one, pick it above.';
+  }
+  systems[0].sec.parentNode.insertBefore(campo, systems[0].sec);
+  systems[0].sec.parentNode.insertBefore(nada, systems[0].sec);
+  pick(start, false);
   if (found) {
     var top = nav.getBoundingClientRect().top + window.scrollY - 80;
     window.scrollTo(0, Math.max(0, top));

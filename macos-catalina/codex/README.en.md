@@ -2,9 +2,14 @@
 
 [Versión en español](README.md) · Want the desktop app? [ChatGPT for Mac (current app) on Catalina](../chatgpt-actual/README.en.md)
 
-> **Status: ✅ works** with `npm install -g @openai/codex` (codex-cli 0.175.0). The native Intel binary requires macOS 10.12, so no patch or bridge dylib is needed.
+> **Status: ✅ works.** Install it with `npm install -g @openai/codex`, **no patches needed**.
 
 > **On an Intel Mac?** OpenAI ends support for ChatGPT and Codex on Intel on January 15, 2027. What keeps working and what to save now: [ChatGPT on Intel Macs](../../mac-antiguo/chatgpt-intel/README.en.md).
+
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+It works with `npm install -g @openai/codex` (codex-cli 0.175.0). The native Intel binary requires macOS 10.12, so no patch or bridge dylib is needed.
 
 | Fact sheet | |
 |---|---|
@@ -14,6 +19,8 @@
 | Security | Low. Update with `npm install -g @openai/codex@latest`. The session is stored in `~/.codex` |
 | Working version | `codex-cli 0.175.0` |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · Node 22 (nvm) · December 2026 |
+
+</details>
 
 ## Install
 

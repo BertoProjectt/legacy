@@ -2,9 +2,14 @@
 
 [English version](README.en.md)
 
-> **Estado: ✅ funciona.** El Obsidian actual pide **macOS 12 Monterey** (su Electron 43 está compilado para macOS 12). Estos scripts descargan el Obsidian oficial y lo adaptan **en tu Mac** con dylibs puente, el mismo kit que [Discord actual](../discord-actual/). Te queda **«Obsidian»** en Aplicaciones, que abre tus bóvedas de siempre.
->
-> ✅ **Validada por el usuario en su Mac** (MacBook Pro de 2013 con macOS 10.15.7): la ha usado a mano y funciona.
+> **Estado: ✅ funciona.** El Obsidian oficial de hoy, **adaptado en tu Mac**. Abre tus bóvedas de siempre.
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+El Obsidian actual pide **macOS 12 Monterey** (su Electron 43 está compilado para macOS 12). Estos scripts descargan el Obsidian oficial y lo adaptan **en tu Mac** con dylibs puente, el mismo kit que [Discord actual](../discord-actual/). Te queda **«Obsidian»** en Aplicaciones, que abre tus bóvedas de siempre.
+
+✅ **Validada por el usuario en su Mac** (MacBook Pro de 2013 con macOS 10.15.7): la ha usado a mano y funciona.
 
 | Ficha | |
 |---|---|
@@ -13,6 +18,8 @@
 | Origen | `.dmg` oficial de [GitHub de Obsidian](https://github.com/obsidianmd/obsidian-releases/releases), con la firma de Dynalist Inc. (`6JSW4SJWN9`) comprobada antes de tocarlo. No se redistribuye ningún binario |
 | Seguridad | Pierde la firma de Obsidian. Las actualizaciones internas de Obsidian (firmadas) siguen activas. No toca SIP, Gatekeeper ni el sistema |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · diciembre de 2026 |
+
+</details>
 
 ## El problema
 

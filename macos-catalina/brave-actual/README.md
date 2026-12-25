@@ -2,9 +2,14 @@
 
 [English version](README.en.md)
 
-> **Estado: ✅ funciona, sin aceleración GPU.** El Brave actual pide **macOS 13 Ventura**. Estos scripts descargan el Brave oficial y lo adaptan **en tu Mac** con el mismo método que [Chrome actual](../chrome-actual/): dylibs puente, dos reglas del sandbox corregidas para 10.15 y un lanzador. Te queda **«Brave Actual»** al lado de tu Brave de siempre, con perfil y clave de llavero propios y sin actualizador.
->
-> ✅ **Validada por el usuario en su Mac** (MacBook Pro de 2013 con macOS 10.15.7): la ha usado a mano y funciona.
+> **Estado: ✅ funciona, sin aceleración GPU.** El Brave de hoy en Catalina, **al lado del tuyo** y sin tocarlo.
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+El Brave actual pide **macOS 13 Ventura**. Estos scripts descargan el Brave oficial y lo adaptan **en tu Mac** con el mismo método que [Chrome actual](../chrome-actual/): dylibs puente, dos reglas del sandbox corregidas para 10.15 y un lanzador. Te queda **«Brave Actual»** al lado de tu Brave de siempre, con perfil y clave de llavero propios y sin actualizador.
+
+✅ **Validada por el usuario en su Mac** (MacBook Pro de 2013 con macOS 10.15.7): la ha usado a mano y funciona.
 
 | Ficha | |
 |---|---|
@@ -13,6 +18,8 @@
 | Origen | `.dmg` Intel oficial de `updates-cdn.bravesoftware.com`, con la firma de Brave Software (`KL8N8XSYF4`) comprobada antes de tocarlo. No se redistribuye ningún binario |
 | Seguridad | El sandbox **sigue activo** (se corrigen dos reglas para 10.15). Pierde la firma de Brave. **No se actualiza solo**: para tener los parches de seguridad, vuelve a ejecutar `build.sh`. No toca SIP, Gatekeeper ni el sistema |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · diciembre de 2026 |
+
+</details>
 
 ## El problema
 

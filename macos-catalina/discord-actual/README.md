@@ -2,7 +2,12 @@
 
 [English version](README.en.md) · ¿Prefieres el último Discord oficial para Catalina sin parches? Es el 0.0.336: ver [Discord en Mac antiguo](../../mac-antiguo/discord/)
 
-> **Estado: ✅ funciona (probado hasta la pantalla de inicio de sesión).** Desde la 0.0.420, Discord pide **macOS 13 Ventura**. Estos scripts descargan el Discord oficial y lo adaptan **en tu Mac** con las mismas dylibs puente que [Chrome actual](../chrome-actual/), y añaden un lanzador que adapta los módulos nativos que Discord se descarga después (voz, notificaciones…). Te queda **«Discord»** en Aplicaciones.
+> **Estado: ✅ funciona (probado hasta el inicio de sesión).** El Discord oficial de hoy, que pide macOS 13, **adaptado en tu Mac**.
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+Desde la 0.0.420, Discord pide **macOS 13 Ventura**. Estos scripts descargan el Discord oficial y lo adaptan **en tu Mac** con las mismas dylibs puente que [Chrome actual](../chrome-actual/), y añaden un lanzador que adapta los módulos nativos que Discord se descarga después (voz, notificaciones…). Te queda **«Discord»** en Aplicaciones.
 
 | Ficha | |
 |---|---|
@@ -11,6 +16,8 @@
 | Origen | Paquete completo oficial de Discord (`stable.dl2.discordapp.net`, el mismo que usa su actualizador), con la firma de Discord, Inc. (`53Q6R32WPB`) comprobada antes de tocarlo. No se redistribuye ningún binario |
 | Seguridad | Pierde la firma de Discord. Sin actualización de la app (los módulos sí se actualizan). No toca SIP, Gatekeeper ni el sistema |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · diciembre de 2026 |
+
+</details>
 
 ## El problema
 

@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia (✅ probado en Catalina).** La última **Visual Studio Code** que abre en **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, cómo descargarla de Microsoft, cómo bloquear las actualizaciones y qué extensión de **Claude Code** usar.
+> **Estado: ✅ probado en Catalina · 📚 el resto, según el fabricante.** El último VS Code para tu macOS, cómo descargarlo de Microsoft y **qué extensión de Claude Code usar**.
 
 > **¿Quieres el VS Code actual en Catalina?** Con dylibs puente se puede usar el 1.151 con la extensión Claude Code 2.x: [VS Code actual en Catalina](../../macos-catalina/vscode-actual/), probado.
 
@@ -29,12 +29,19 @@ o, desde la terminal, `dyld: Library not loaded: /System/Library/Frameworks/AVFA
 
 Cada VS Code lleva un Electron, y cada Electron deja de funcionar en algún macOS: la tabla completa está en [Electron para cada macOS](../electron/).
 
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+La última **Visual Studio Code** que abre en **macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, cómo descargarla de Microsoft, cómo bloquear las actualizaciones y qué extensión de **Claude Code** usar.
+
 | Ficha | |
 |---|---|
 | Estado | 📚 Referencia · ✅ Catalina probado ([guía](../../macos-catalina/vscode/)) |
 | Origen | Versiones antiguas oficiales de Microsoft (`update.code.visualstudio.com`), firmadas |
 | Seguridad | Una VS Code antigua no recibe parches de seguridad: cuidado con extensiones y proyectos que no sean de confianza |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · VS Code 1.94.2 y 1.97.2 · diciembre de 2026 |
+
+</details>
 
 ## Descargar una versión concreta (oficial)
 

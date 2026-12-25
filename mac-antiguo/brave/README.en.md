@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference · ✅ current Brave adapted and tested on Catalina.** Today's Brave needs **macOS 13 Ventura**. Here is the last version for each macOS, from **El Capitan to Monterey**. **Brave keeps all its installers on GitHub**, so you can download the one for your system.
+> **Status: 📚 per the vendor · ✅ the current one, adapted, on Catalina.** Today's Brave needs **macOS 13**. Here is the last official installer for your macOS.
 
 ## Last Brave version for each macOS
 
@@ -19,6 +19,11 @@
 
 **In short:** download the installer in your row if you want to stay on Brave with your bookmarks. For banking and shopping, a [Firefox that still gets patches](../navegadores/README.en.md) is the better choice, because these Brave versions no longer get security fixes.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Today's Brave needs **macOS 13 Ventura**. Here is the last version for each macOS, from **El Capitan to Monterey**. **Brave keeps all its installers on GitHub**, so you can download the one for your system.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 El Capitan to Mojave: minimum read from the official file; the rest, per Brave and Homebrew · ✅ the adapted one, tested on Catalina |
@@ -26,6 +31,8 @@
 | Works on | Intel and Apple silicon Macs |
 | Current minimum | macOS 13 Ventura |
 | Reviewed | December 25, 2026 |
+
+</details>
 
 ## Install it without losing your data
 

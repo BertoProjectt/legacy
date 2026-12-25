@@ -2,7 +2,12 @@
 
 [Versión en español](README.md)
 
-> **Status: ⚠️ works, with stutter.** ASUS MB169B+ over USB 3 with DisplayLink Manager 1.4.0: 1920×1080 at 60 Hz, but the cursor feels like "24 fps" when the CPU is busy.
+> **Status: ⚠️ works, with some stutter.** A USB monitor at **1920×1080 and 60 Hz** with DisplayLink Manager 1.4.0.
+
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+ASUS MB169B+ over USB 3 with DisplayLink Manager 1.4.0: 1920×1080 at 60 Hz, but the cursor feels like "24 fps" when the CPU is busy.
 
 | Fact sheet | |
 |---|---|
@@ -11,6 +16,8 @@
 | Source | Official DisplayLink Manager 1.4.0 driver |
 | Security | Needs Screen Recording permission, as on any Mac. |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |
+
+</details>
 
 On another macOS? See [the DisplayLink driver for each macOS](../../mac-antiguo/displaylink/README.en.md), with the SHA-256 of every official installer.
 

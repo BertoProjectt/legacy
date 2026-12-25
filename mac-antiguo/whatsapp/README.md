@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia · ✅ probado en Catalina.** La app de WhatsApp para Mac pide **macOS 12.1 Monterey** o posterior. Aquí está qué puedes usar en **High Sierra, Mojave, Catalina y Big Sur**, y cómo tener una **app de WhatsApp con su icono en el Dock** en Catalina.
+> **Estado: ✅ probado en Catalina · 📚 el resto, según el fabricante.** La app de WhatsApp pide **macOS 12.1**. En tu Mac puedes usar WhatsApp Web, y en Catalina, en su propia app.
 
 ## WhatsApp en cada macOS
 
@@ -19,12 +19,19 @@
 
 **En resumen:** de Monterey en adelante, instala la app normal. En Catalina, usa nuestra guía. En Big Sur o anterior, abre [web.whatsapp.com](https://web.whatsapp.com) en Firefox: son los mismos chats.
 
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+La app de WhatsApp para Mac pide **macOS 12.1 Monterey** o posterior. Aquí está qué puedes usar en **High Sierra, Mojave, Catalina y Big Sur**, y cómo tener una **app de WhatsApp con su icono en el Dock** en Catalina.
+
 | Ficha | |
 |---|---|
 | Estado | 📚 Según el Centro de ayuda de WhatsApp y el historial de Homebrew · ✅ la app propia, probada en Catalina |
 | Mínimo de la app | macOS 12.1 |
 | Mínimo de la web | La última versión de Chrome, Firefox, Edge, Opera o Safari, según WhatsApp |
 | Revisado | 25 de diciembre de 2026 |
+
+</details>
 
 ## La web de WhatsApp todavía dice «macOS 11»
 

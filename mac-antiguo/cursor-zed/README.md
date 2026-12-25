@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia, sin probar en un Mac.** Cursor pide **macOS 12 Monterey** y sus versiones antiguas dejan de conectar con la IA. Zed 1.26.2, en cambio, admite **desde macOS 10.15.7**, y en Catalina también tienes VS Code actual y Claude Code.
+> **Estado: 📚 según el fabricante, sin probar en un Mac.** Cursor pide **macOS 12**. Zed funciona **desde Catalina**.
 
 ## Última versión para cada macOS
 
@@ -19,12 +19,19 @@
 
 **En resumen:** en Catalina y Big Sur no pierdas tiempo con Cursor. Usa Zed 1.26.2, o VS Code con Claude Code en la terminal.
 
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+Cursor pide **macOS 12 Monterey** y sus versiones antiguas dejan de conectar con la IA. Zed 1.26.2, en cambio, admite **desde macOS 10.15.7**, y en Catalina también tienes VS Code actual y Claude Code.
+
 | Ficha | |
 |---|---|
 | Estado | 📚 Mínimo de Zed leído en sus archivos · Cursor, según su documentación y su equipo en el foro |
 | Origen | Zed en GitHub, su descarga oficial |
 | Licencia | Zed es libre y gratis · Cursor tiene plan gratis y de pago |
 | Revisado | 25 de diciembre de 2026 |
+
+</details>
 
 ## Por qué Cursor antiguo no es la solución
 

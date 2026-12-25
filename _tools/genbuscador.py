@@ -18,15 +18,17 @@ T = {
         "file": "README.md",
         "other": "[English version](README.en.md)",
         "title": "Qué funciona en tu Mac antiguo: la última versión de cada app para tu macOS",
-        "lead": "> **Estado: 📚 referencia (✅ probado en Catalina).** Elige tu sistema y verás, en una sola lista, la **última versión de Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord, ChatGPT, Obsidian, Signal, WhatsApp, Notion, Edge, Brave, Opera, Postman, Photoshop, Docker, Teams, Minecraft, OBS, Steam, Slack, Blender, Audacity, VLC, Dropbox y más** que funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur, 12 Monterey y 13 Ventura**, sin actualizar macOS. Cada app enlaza a su página con descargas y fuentes oficiales.",
+        "lead": "La última versión de cada app para el macOS que ya tienes.",
+        "sum": "Ficha y más detalles",
+        "about": "Elige tu sistema y verás, en una sola lista, la **última versión de Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord, ChatGPT, Obsidian, Signal, WhatsApp, Notion, Edge, Brave, Opera, Postman, Photoshop, Docker, Teams, Minecraft, OBS, Steam, Slack, Blender, Audacity, VLC, Dropbox y más** que funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur, 12 Monterey y 13 Ventura**, sin actualizar macOS. Cada app enlaza a su página con descargas y fuentes oficiales.",
         "ficha": ["| Ficha | |", "|---|---|",
                   "| Estado | 📚 Referencia: Catalina probado en un Mac real; el resto, según cada fabricante |",
                   "| Sistemas | OS X 10.11 a macOS 13, en Mac Intel |",
                   "| Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |",
                   "| Revisado | Diciembre de 2026 |"],
         "pick": "## Elige tu macOS",
-        "which": "¿No sabes cuál tienes? Menú Apple → **Acerca de este Mac**, o en la Terminal: `sw_vers -productVersion`.",
-        "legend": "**Cómo leerlo:** ✅ probado en un Mac real · 📚 según el fabricante, sin probar aquí · ❔ sin probar · ❌ no funciona · — sin datos.",
+        "which": "¿No sabes cuál tienes? Menú Apple → **Acerca de este Mac**.",
+        "legend": "✅ Probado en un Mac real · 📚 Según el fabricante · ❔ Sin probar · ❌ No funciona",
         "col": ("App", "Última versión", "Estado"),
         "more": "Más detalle de este sistema: [{name}]({link}).",
         "catalina_more": "Todas las guías paso a paso de Catalina: [macOS Catalina]({link}).",
@@ -58,15 +60,17 @@ T = {
         "file": "README.en.md",
         "other": "[Versión en español](README.md)",
         "title": "What runs on my old Mac: the last version of every app for your macOS",
-        "lead": "> **Status: 📚 reference (✅ tested on Catalina).** Pick your system and see, in one list, the **last version of Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord, ChatGPT, Obsidian, Signal, WhatsApp, Notion, Edge, Brave, Opera, Postman, Photoshop, Docker, Teams, Minecraft, OBS, Steam, Slack, Blender, Audacity, VLC, Dropbox and more** that runs on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur, 12 Monterey and 13 Ventura**, without upgrading macOS. Each app links to its page with downloads and official sources.",
+        "lead": "The last version of each app for the macOS you already have.",
+        "sum": "Fact sheet and more details",
+        "about": "Pick your system and see, in one list, the **last version of Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord, ChatGPT, Obsidian, Signal, WhatsApp, Notion, Edge, Brave, Opera, Postman, Photoshop, Docker, Teams, Minecraft, OBS, Steam, Slack, Blender, Audacity, VLC, Dropbox and more** that runs on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur, 12 Monterey and 13 Ventura**, without upgrading macOS. Each app links to its page with downloads and official sources.",
         "ficha": ["| Fact sheet | |", "|---|---|",
                   "| Status | 📚 Reference: Catalina tested on a real Mac; the rest, per each vendor |",
                   "| Systems | OS X 10.11 to macOS 13, on Intel Macs |",
                   "| Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |",
                   "| Reviewed | December 2026 |"],
         "pick": "## Pick your macOS",
-        "which": "Not sure which one you have? Apple menu → **About This Mac**, or in Terminal: `sw_vers -productVersion`.",
-        "legend": "**How to read it:** ✅ tested on a real Mac · 📚 per the vendor, not tested here · ❔ untested · ❌ doesn't work · — no data.",
+        "which": "Not sure which one you have? Apple menu → **About This Mac**.",
+        "legend": "✅ Tested on a real Mac · 📚 Per the vendor · ❔ Untested · ❌ Doesn't work",
         "col": ("App", "Last version", "Status"),
         "more": "More on this system: [{name}]({link}).",
         "catalina_more": "Every step-by-step Catalina guide: [macOS Catalina]({link}).",
@@ -122,7 +126,7 @@ def cell_text(v, lang, t):
 
 def page(lang):
     t = T[lang]
-    out = ["# " + t["title"], "", t["other"], "", t["lead"], "", *t["ficha"], "", t["pick"], "",
+    out = ["# " + t["title"], "", t["other"], "", t["lead"], "", t["pick"], "",
            '<nav class="finder" markdown="1" aria-label="macOS">']
     out.append("")
     out.append(" · ".join(f"[{s['short']} {s[lang].split(' ', 2)[-1] if s['id'] != 'el-capitan' else 'El Capitan'}](#{slug(s[lang])})"
@@ -151,6 +155,8 @@ def page(lang):
     for q, a in t["faq"]:
         out += [f"**{q}**", a, ""]
     out += [t["src_h"], "", t["src"], ""]
+    # La ficha va plegada y al final: arriba solo se elige el macOS
+    out += ['<details class="ficha" markdown="1">', f"<summary>{t['sum']}</summary>", "", t["about"], "", *t["ficha"], "", "</details>", ""]
     return "\n".join(out)
 
 

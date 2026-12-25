@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference, untested on a Mac.** The current NordVPN and Proton VPN apps need **macOS 14 Sonoma**, and Tailscale needs **macOS 13 Ventura**. All three have earlier versions, and Tunnelblick connects to any VPN that uses OpenVPN, back to High Sierra.
+> **Status: 📚 per the vendor, not tested on a Mac.** NordVPN and Proton VPN need **macOS 14**, and Tailscale **macOS 13**. Here is the version for yours.
 
 ## Last version for each macOS
 
@@ -20,12 +20,19 @@
 
 **In short:** on Catalina, NordVPN 8.24.2 or Tailscale 1.70. On High Sierra and Mojave, Tunnelblick with your provider's OpenVPN files.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+The current NordVPN and Proton VPN apps need **macOS 14 Sonoma**, and Tailscale needs **macOS 13 Ventura**. All three have earlier versions, and Tunnelblick connects to any VPN that uses OpenVPN, back to High Sierra.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Versions according to NordVPN, Proton and Tailscale, plus Homebrew's history |
 | Source | Each company's download servers, and GitHub for Tunnelblick |
 | Account | NordVPN is paid · Proton VPN and Tailscale have a free plan · Tunnelblick is open source and needs a service that offers OpenVPN |
 | Reviewed | December 25, 2026 |
+
+</details>
 
 ## Install the version on your row
 

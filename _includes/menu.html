@@ -3,8 +3,10 @@
 <header class="bar">
     <div class="bar__in">
       <a class="brand" aria-label="legacy" href="{{ m_casa }}"><img src="/assets/icon.svg" alt="" width="28" height="28"><span>legacy</span></a>
+      <div class="bar__der">
+      <a class="bar__lupa" data-buscar data-cta="buscar-abrir" href="/mac-antiguo/que-funciona/{{ m_fin }}" aria-label="{% if include.es %}Buscar una app{% else %}Search for an app{% endif %}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M10.5 4a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13zM15.4 15.4 20 20"/></svg></a>
       <nav aria-label="{% if include.es %}Principal{% else %}Main{% endif %}">
-        <a href="{% unless include.portada %}{{ m_casa }}{% endunless %}#apps">Apps</a>
+        <a class="nav__apps" href="{% unless include.portada %}{{ m_casa }}{% endunless %}#apps">Apps</a>
         <a href="/mac-antiguo/{{ m_fin }}">{% if include.es %}Mac antiguo{% else %}Old Mac{% endif %}</a>
         <a class="nav__opt" href="/windows-antiguo/{{ m_fin }}">Windows</a>
         <a class="nav__opt" href="{% unless include.portada %}{{ m_casa }}{% endunless %}#errors">{% if include.es %}Errores{% else %}Errors{% endif %}</a>
@@ -14,5 +16,6 @@
         {%- endif %}
         <a class="bar__donar" data-cta="cafe-menu" data-donar href="https://ko-fi.com/bertoproject">{% if include.es %}Donar{% else %}Donate{% endif %}</a>
       </nav>
+      </div>
     </div>
   </header>

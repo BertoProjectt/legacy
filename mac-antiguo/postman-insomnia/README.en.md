@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference · ✅ current Postman adapted and tested on Catalina.** Postman and Insomnia now need **macOS 12 Monterey**. Here are the last versions for earlier systems, with their official files.
+> **Status: 📚 per the vendor · ✅ the current one, adapted, on Catalina.** Postman and Insomnia now need **macOS 12**. Here are the last versions for earlier systems.
 
 ## Last version for each macOS
 
@@ -18,12 +18,19 @@
 
 **In short:** on Catalina, Postman 12.41 adapted with our guide or the official 11.63.0. On Big Sur, 12.34.0.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Postman and Insomnia now need **macOS 12 Monterey**. Here are the last versions for earlier systems, with their official files.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Insomnia minimums read from its files; Postman's come from Homebrew's history · ✅ Postman 12.41 adapted, tested on Catalina sending requests |
 | Source | `dl.pstmn.io` (Postman) and Kong's GitHub (Insomnia) |
 | Works on | The Postman links are for Intel Macs; Insomnia works on Intel and Apple Silicon |
 | Reviewed | December 25, 2026 |
+
+</details>
 
 ## Install Postman
 

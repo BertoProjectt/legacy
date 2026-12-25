@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia, sin probar en un Mac.** Buenas noticias: el **VLC actual** todavía funciona desde **Mac OS X 10.7.5**, y el **HandBrake actual** desde **macOS 10.13**. Aquí está la versión de cada uno para **Snow Leopard, El Capitan, Sierra, High Sierra, Mojave, Catalina, Big Sur y Monterey**.
+> **Estado: 📚 según el fabricante, sin probar en un Mac.** Buenas noticias: el **VLC actual** todavía funciona desde **Mac OS X 10.7.5**.
 
 ## VLC y HandBrake en cada macOS
 
@@ -20,12 +20,19 @@
 
 **En resumen:** desde High Sierra, descarga las versiones normales de los dos. HandBrake marca ya macOS 10.13 como *obsoleto*, así que una versión futura pedirá más.
 
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+Buenas noticias: el **VLC actual** todavía funciona desde **Mac OS X 10.7.5**, y el **HandBrake actual** desde **macOS 10.13**. Aquí está la versión de cada uno para **Snow Leopard, El Capitan, Sierra, High Sierra, Mojave, Catalina, Big Sur y Monterey**.
+
 | Ficha | |
 |---|---|
 | Estado | 📚 Referencia: según el fabricante, sin probar aquí |
 | Fuente | Páginas de VideoLAN y HandBrake |
 | Precio | Gratis, código abierto |
 | Revisado | Diciembre de 2026 |
+
+</details>
 
 ## Instalar VLC
 

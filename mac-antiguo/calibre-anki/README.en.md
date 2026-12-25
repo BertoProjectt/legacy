@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 minimums checked in Anki's files and calibre's history; untested on a Mac.** calibre now needs **macOS 15** and Anki needs **macOS 13**, but earlier versions are still on their official servers and are just as good for reading and studying.
+> **Status: 📚 per the vendor, not tested on a Mac.** calibre now needs **macOS 15** and Anki, **macOS 13**. Earlier versions are still on their official sites.
 
 ## Last calibre and Anki for each macOS
 
@@ -21,12 +21,19 @@
 
 **In short:** download the version on your row. Your library and your decks are stored apart from the program.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+Calibre now needs **macOS 15** and Anki needs **macOS 13**, but earlier versions are still on their official servers and are just as good for reading and studying.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference; we haven't installed them on those systems |
 | Source | `download.calibre-ebook.com` and Anki's releases on GitHub |
 | License | Both are free and open source |
 | Reviewed | December 25, 2026 |
+
+</details>
 
 ## calibre: install an earlier version
 

@@ -2,11 +2,16 @@
 
 [English version](README.en.md) · ¿Solo quieres Codex en la terminal? Ver [Codex en Catalina](../codex/)
 
-> **Estado: ✅ funciona, sin uso del ordenador.** La app de escritorio de ChatGPT (ahora la misma que Codex) pide **macOS 13 Ventura**. Estos scripts descargan la app oficial de OpenAI y la adaptan **en tu Mac** con dylibs puente, igual que [Chrome actual](../chrome-actual/). Te queda **«ChatGPT»** en Aplicaciones, que abre ya con tu cuenta si usas Codex.
->
-> ✅ **Validada por el usuario en su Mac** (MacBook Pro de 2013 con macOS 10.15.7): la ha usado a mano y funciona.
+> **Estado: ✅ funciona, sin uso del ordenador.** La app oficial de ChatGPT, que pide macOS 13, **adaptada en tu Mac**.
 
 > **¿Tu Mac es Intel?** OpenAI deja de dar soporte a ChatGPT y Codex en Intel el 15 de enero de 2027. Qué sigue funcionando y qué guardar ya: [ChatGPT en Mac Intel](../../mac-antiguo/chatgpt-intel/).
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+La app de escritorio de ChatGPT (ahora la misma que Codex) pide **macOS 13 Ventura**. Estos scripts descargan la app oficial de OpenAI y la adaptan **en tu Mac** con dylibs puente, igual que [Chrome actual](../chrome-actual/). Te queda **«ChatGPT»** en Aplicaciones, que abre ya con tu cuenta si usas Codex.
+
+✅ **Validada por el usuario en su Mac** (MacBook Pro de 2013 con macOS 10.15.7): la ha usado a mano y funciona.
 
 | Ficha | |
 |---|---|
@@ -15,6 +20,8 @@
 | Origen | Zip Intel oficial de `persistent.oaistatic.com`, con la firma de OpenAI (`2DC432GLL2`) comprobada antes de tocarlo. No se redistribuye ningún binario |
 | Seguridad | El sandbox **sigue activo** (se corrigen dos reglas para 10.15). Pierde la firma de OpenAI. Sin actualizaciones automáticas. No toca SIP, Gatekeeper ni el sistema |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · diciembre de 2026 |
+
+</details>
 
 ## El problema
 

@@ -2,9 +2,14 @@
 
 [Versión en español](README.md)
 
-> **Status: ✅ works (tested up to the sign-in screen).** DeepSeek has no Mac app for chatting: only the web and the phone apps (its "DeepSeek Harness" desktop program is a separate agent and only exists for Apple Silicon Macs). The fix is the same as for [WhatsApp](../whatsapp/README.en.md): **Electron 32.3.3**, the last one that starts on Catalina, with **DeepSeek's official chat** (`chat.deepseek.com`) inside. You get a "DeepSeek" app with its original icon in the Dock, without upgrading macOS.
->
-> ✅ **Validated by the user on their Mac** (2013 MacBook Pro, macOS 10.15.7): used by hand, it works.
+> **Status: ✅ works (tested up to sign-in).** The official DeepSeek chat in **an app of its own**, with its icon in the Dock.
+
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+DeepSeek has no Mac app for chatting: only the web and the phone apps (its "DeepSeek Harness" desktop program is a separate agent and only exists for Apple Silicon Macs). The fix is the same as for [WhatsApp](../whatsapp/README.en.md): **Electron 32.3.3**, the last one that starts on Catalina, with **DeepSeek's official chat** (`chat.deepseek.com`) inside. You get a "DeepSeek" app with its original icon in the Dock, without upgrading macOS.
+
+✅ **Validated by the user on their Mac** (2013 MacBook Pro, macOS 10.15.7): used by hand, it works.
 
 | Overview | |
 |---|---|
@@ -15,6 +20,8 @@
 | Icon | The original one from DeepSeek's official iPhone app, downloaded from the App Store on your Mac (not in the repo) |
 | Safety | Nothing in the system is touched. Your session is stored only on your Mac (`~/Library/Application Support/DeepSeek`) |
 | Tested on | 2013 MacBook Pro · macOS 10.15.7 · December 2026 |
+
+</details>
 
 ## The problem
 

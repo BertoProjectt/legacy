@@ -2,9 +2,14 @@
 
 [English version](README.en.md) · ¿Otra versión de macOS? Ver [la última VS Code para cada macOS](../../mac-antiguo/vscode/)
 
-> **Estado: ✅ funciona.** VS Code 1.94.2 o 1.97.2 (Intel) con la extensión Claude Code 1.0.31, usando la CLI parcheada de [`../claude-code`](../claude-code/).
+> **Estado: ✅ funciona.** VS Code **1.97.2** con la extensión de Claude Code, usando la CLI parcheada.
 
 > **¿Quieres el VS Code más reciente?** El 1.151, con la extensión Claude Code 2.x, también funciona con dylibs puente: [VS Code actual en Catalina](../vscode-actual/).
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+VS Code 1.94.2 o 1.97.2 (Intel) con la extensión Claude Code 1.0.31, usando la CLI parcheada de [`../claude-code`](../claude-code/).
 
 | Ficha | |
 |---|---|
@@ -16,6 +21,8 @@
 | Extensión | `anthropic.claude-code@1.0.31` (la última sin binario nativo) |
 | No funciona | VS Code ≥ ~1.98 (pide macOS 11/12), extensión Claude Code ≥ 2.x (binario para macOS 13) |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
+
+</details>
 
 ## ¿Qué opción elegir?
 

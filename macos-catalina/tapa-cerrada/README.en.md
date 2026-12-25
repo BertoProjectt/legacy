@@ -2,7 +2,12 @@
 
 [Versión en español](README.md)
 
-> **Status: ✅ works.** While a Claude Code session is working, you can close the laptop lid (for example, to carry it in a backpack on your phone's hotspot) and the Mac **does not sleep**. When Claude finishes, it stays awake **30 more minutes** (so you can send it another task from your phone), then everything goes back to normal and the lid sleeps the Mac again.
+> **Status: ✅ works.** Close the lid and **Claude Code keeps working**. When it finishes, the Mac goes back to sleep.
+
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+While a Claude Code session is working, you can close the laptop lid (for example, to carry it in a backpack on your phone's hotspot) and the Mac **does not sleep**. When Claude finishes, it stays awake **30 more minutes** (so you can send it another task from your phone), then everything goes back to normal and the lid sleeps the Mac again.
 
 | Fact sheet | |
 |---|---|
@@ -13,6 +18,8 @@
 | Requirements | Claude Code (terminal, or the Code tab of [Claude Desktop](../claude-desktop/README.en.md)) |
 | Scripts | [`claude-tapa.sh`](claude-tapa.sh) · [`instalar.sh`](instalar.sh) · [`com.usuario.claude-tapa.plist`](com.usuario.claude-tapa.plist) · [`claude-tapa.sudoers`](claude-tapa.sudoers) |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · December 2026 |
+
+</details>
 
 ## The problem
 

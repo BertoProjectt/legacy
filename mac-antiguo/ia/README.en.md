@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference, with Claude and ChatGPT tested on Catalina.** The desktop apps of all three AIs need a recent macOS: **ChatGPT** macOS 14, **Gemini** macOS 15 with Apple Silicon, and **Claude** macOS 13. On a Mac with **macOS 10.15 Catalina, 11 Big Sur, 12 Monterey, 10.14 Mojave or 10.13 High Sierra** you can use all three in the browser, and on Catalina the **Claude** and **ChatGPT** desktop apps (adapted on your Mac) and the Claude Code and Codex CLI terminal tools all run, with this site's guides. No macOS upgrade.
+> **Status: ✅ Claude and ChatGPT tested on Catalina · 📚 the rest, per the vendor.** All three work in your old Mac's **browser**. On Catalina, so do the **Claude** and **ChatGPT** apps.
 
 > **On an Intel Mac?** OpenAI ends support for ChatGPT and Codex on Intel on January 15, 2027. What keeps working and what to save now: [ChatGPT on Intel Macs](../chatgpt-intel/README.en.md).
 
@@ -21,12 +21,19 @@
 
 ✅ tested or confirmed · ❔ untested · ❌ doesn't work
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+The desktop apps of all three AIs need a recent macOS: **ChatGPT** macOS 14, **Gemini** macOS 15 with Apple Silicon, and **Claude** macOS 13. On a Mac with **macOS 10.15 Catalina, 11 Big Sur, 12 Monterey, 10.14 Mojave or 10.13 High Sierra** you can use all three in the browser, and on Catalina the **Claude** and **ChatGPT** desktop apps (adapted on your Mac) and the Claude Code and Codex CLI terminal tools all run, with this site's guides. No macOS upgrade.
+
 | Fact sheet | |
 |---|---|
 | Status | ✅ Claude tested on Catalina (web, app and Claude Code) · ✅ ChatGPT app 26.12 and Codex CLI tested on Catalina · Gemini: official requirements, web not tested in depth |
 | Official requirements | [ChatGPT for macOS](https://help.openai.com/en/articles/9395554-what-are-the-system-requirements-for-the-chatgpt-macos-app): macOS 14 · [Gemini for Mac](https://support.google.com/gemini/answer/17011627): macOS 15 and Apple Silicon · [Claude Desktop](https://support.claude.com/en/articles/10065433-install-claude-desktop): macOS 13 |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · December 2026 |
 | Reviewed | December 2026 |
+
+</details>
 
 ## Which one on an old Mac?
 

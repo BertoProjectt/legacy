@@ -2,7 +2,12 @@
 
 [Versión en español](README.md)
 
-> **Status: ✅ works, but was reverted** (the originals were preferred). Gives third-party apps a Big Sur "squircle" icon without modifying the app.
+> **Status: ✅ works, and it's optional.** It only changes the look: it gives other apps Big Sur's **rounded icon**. You can undo it.
+
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+(the originals were preferred). Gives third-party apps a Big Sur "squircle" icon without modifying the app.
 
 | Fact sheet | |
 |---|---|
@@ -11,6 +16,8 @@
 | Source | Only the icon changes; the app is untouched |
 | Security | None, and reversible. |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |
+
+</details>
 
 To swap an app's icon for its **newest official one** (as done for [Spotify](../spotify/README.en.md) and [Claude Desktop](../claude-desktop/README.en.md)), replace the `.icns` inside the bundle and re-sign. This page is for when **no** modern official icon exists.
 

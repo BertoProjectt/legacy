@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference, not tested on a Mac.** The Teams app only supports **the three most recent versions of macOS**. Here is how to keep joining classes and meetings on **Catalina, Big Sur and Monterey**, and what happens on **High Sierra and Mojave**.
+> **Status: 📚 per the vendor, not tested on a Mac.** The Teams app only supports **the three latest macOS**. On yours, join from the browser.
 
 ## Teams on each macOS
 
@@ -18,6 +18,11 @@
 
 **In short:** on Catalina, Big Sur or Monterey, install **current Firefox** and go to [teams.microsoft.com](https://teams.microsoft.com). It's the same Teams, with your teams, chats and meetings.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+The Teams app only supports **the three most recent versions of macOS**. Here is how to keep joining classes and meetings on **Catalina, Big Sur and Monterey**, and what happens on **High Sierra and Mojave**.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference: per the vendor, not tested here |
@@ -25,6 +30,8 @@
 | App minimum | One of the three most recent versions of macOS |
 | Browser minimum | One of the latest three versions of Firefox, Chrome or Edge, or the latest two of Safari |
 | Reviewed | December 2026 |
+
+</details>
 
 ## Using Teams in Firefox
 

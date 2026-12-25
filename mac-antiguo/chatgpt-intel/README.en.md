@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference (✅ ChatGPT app and Codex CLI tested on an Intel Mac with Catalina).** OpenAI ends official support for **Intel Macs** on **January 15, 2027**: the ChatGPT app, Codex CLI and the Codex extension for code editors. **They won't be switched off that day**: OpenAI says it doesn't plan to disable what you already have installed. Here is what changes, what keeps working and what to save now.
+> **Status: ✅ ChatGPT app and Codex CLI tested on an Intel Mac.** OpenAI ends support for **Intel Macs** on **January 15, 2027**. What you already have installed doesn't switch off that day.
 
 ## What happens to each one
 
@@ -16,6 +16,11 @@
 
 **In short:** if ChatGPT or Codex works on your Intel Mac today, don't uninstall it. OpenAI may still publish Intel versions after that date, but it doesn't promise they will work.
 
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+OpenAI ends official support for **Intel Macs** on **January 15, 2027**: the ChatGPT app, Codex CLI and the Codex extension for code editors. **They won't be switched off that day**: OpenAI says it doesn't plan to disable what you already have installed. Here is what changes, what keeps working and what to save now.
+
 | Fact sheet | |
 |---|---|
 | Status | 📚 Dates per OpenAI's Help Center · ✅ app and Codex CLI tested on Catalina |
@@ -23,6 +28,8 @@
 | Doesn't affect | Macs with M1 or later, and ChatGPT on the web |
 | Tested on | MacBook Pro 2013 (Intel) · macOS 10.15.7 · ChatGPT 26.1215 and Codex CLI 0.175.0 · December 2026 |
 | Reviewed | December 25, 2026 |
+
+</details>
 
 ## Is my Mac Intel?
 

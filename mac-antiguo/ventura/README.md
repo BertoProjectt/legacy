@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Spotify, Chrome, Office, Slack, VS Code, Xcode y Photoshop** que funciona en **macOS 13 Ventura**, sin actualizar el sistema. Casi todo sigue al día, pero ya hay apps importantes que han dejado Ventura. No lo hemos probado en un Mac con Ventura.
+> **Estado: 📚 según el fabricante, sin probar en un Mac.** Casi todo sigue al día en **macOS 13 Ventura**. Aquí tienes las apps que ya lo han dejado.
 
 **Las 67 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-13-ventura).
 
@@ -78,12 +78,19 @@
 
 **Lo que ya ha dejado Ventura:** Office (desde la 16.102), la app de Slack, Docker Desktop, Photoshop 2026 y las apps de vídeo de Adobe, Xcode 15.3, la app de ChatGPT según OpenAI, y VS Code, que ya no le da soporte. Chrome, Edge, Brave, Discord, Spotify y Claude piden ahora justo macOS 13: funcionan, y Ventura será el siguiente que dejen.
 
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+La última versión de **Claude Code, Claude Desktop, Spotify, Chrome, Office, Slack, VS Code, Xcode y Photoshop** que funciona en **macOS 13 Ventura**, sin actualizar el sistema. Casi todo sigue al día, pero ya hay apps importantes que han dejado Ventura. No lo hemos probado en un Mac con Ventura.
+
 | Ficha | |
 |---|---|
 | Estado | 📚 Referencia · sin probar en un Mac con Ventura |
 | Sistema | macOS 13 Ventura (última actualización de seguridad de Apple: 13.7.8, agosto de 2025) |
 | Datos | Instaladores oficiales y su macOS mínimo, notas de cada fabricante e historial de Homebrew |
 | Revisado | Diciembre de 2026 |
+
+</details>
 
 ## Claude Code y Claude Desktop en Ventura
 

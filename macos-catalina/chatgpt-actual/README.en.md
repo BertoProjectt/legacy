@@ -2,11 +2,16 @@
 
 [Versión en español](README.md) · Just want Codex in the terminal? See [Codex on Catalina](../codex/README.en.md)
 
-> **Status: ✅ works, without computer use.** The ChatGPT desktop app (now the same app as Codex) needs **macOS 13 Ventura**. These scripts download OpenAI's official app and adapt it **on your Mac** with bridge dylibs, like [current Chrome](../chrome-actual/README.en.md). You get **"ChatGPT"** in Applications, already signed in if you use Codex.
->
-> ✅ **Validated by the user on their Mac** (2013 MacBook Pro, macOS 10.15.7): used by hand, it works.
+> **Status: ✅ works, without computer use.** The official ChatGPT app, which needs macOS 13, **adapted on your Mac**.
 
 > **On an Intel Mac?** OpenAI ends support for ChatGPT and Codex on Intel on January 15, 2027. What keeps working and what to save now: [ChatGPT on Intel Macs](../../mac-antiguo/chatgpt-intel/README.en.md).
+
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+The ChatGPT desktop app (now the same app as Codex) needs **macOS 13 Ventura**. These scripts download OpenAI's official app and adapt it **on your Mac** with bridge dylibs, like [current Chrome](../chrome-actual/README.en.md). You get **"ChatGPT"** in Applications, already signed in if you use Codex.
+
+✅ **Validated by the user on their Mac** (2013 MacBook Pro, macOS 10.15.7): used by hand, it works.
 
 | Fact sheet | |
 |---|---|
@@ -15,6 +20,8 @@
 | Source | Official Intel zip from `persistent.oaistatic.com`. OpenAI's signature (`2DC432GLL2`) is checked before anything is changed. No binaries are redistributed |
 | Security | The sandbox **stays on** (two rules are fixed for 10.15). Loses OpenAI's signature. No automatic updates. SIP, Gatekeeper and the system are not touched |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · December 2026 |
+
+</details>
 
 ## The problem
 

@@ -2,13 +2,20 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia, sin probar por nosotros.** **Claude Code** pide **Windows 10 1809** y **Claude Desktop**, **Windows 10**. En **Windows 7 y 8.1** no se instalan: queda la web, claude.ai, en Firefox 115 ESR. En Windows 10 puedes usar los modelos actuales, **Opus 5.6** y **Sonnet 5.6** incluidos.
+> **Estado: 📚 según el fabricante, sin probar en un PC.** En Windows 7 y 8.1, Claude solo va en la **web**. En **Windows 10** funcionan también la app y Claude Code.
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+**Claude Code** pide **Windows 10 1809** y **Claude Desktop**, **Windows 10**. En **Windows 7 y 8.1** no se instalan: queda la web, claude.ai, en Firefox 115 ESR. En Windows 10 puedes usar los modelos actuales, **Opus 5.6** y **Sonnet 5.6** incluidos.
 
 | Ficha | |
 |---|---|
 | Estado | 📚 Referencia · ❔ sin probar en un PC real |
 | Origen | Documentación de Anthropic y OpenAI, consultada el 21 de diciembre de 2026 |
 | Seguridad | Claude Code ejecuta comandos en tu PC: en un Windows sin parches, no lo uses con datos delicados |
+
+</details>
 
 ## La tabla
 

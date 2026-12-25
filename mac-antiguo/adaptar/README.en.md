@@ -2,7 +2,12 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 method.** The guides on this site are tested on **macOS 10.15 Catalina**. If your Mac runs **Big Sur, Monterey, Mojave, High Sierra** (or your computer is another old system), don't copy the steps as they are: let **Claude Code adapt them to your system**. Here are the prompts to paste.
+> **Status: 📚 method.** Not on Catalina? Copy one of these prompts and **Claude Code adapts the guide to your computer**.
+
+<details class="ficha" markdown="1">
+<summary>Fact sheet and more details</summary>
+
+The guides on this site are tested on **macOS 10.15 Catalina**. If your Mac runs **Big Sur, Monterey, Mojave, High Sierra** (or your computer is another old system), don't copy the steps as they are: let **Claude Code adapt them to your system**. Here are the prompts to paste.
 
 | Fact sheet | |
 |---|---|
@@ -10,6 +15,8 @@
 | You need | A Claude Code that starts on your system (even an old one) and a Claude account with Claude Code |
 | Security | The prompt forbids upgrading the OS, disabling SIP or downloading binaries from unofficial sources |
 | Reviewed | December 2026 |
+
+</details>
 
 ## How it works
 

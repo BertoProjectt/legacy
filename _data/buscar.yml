@@ -1,0 +1,51 @@
+# Páginas del buscador de la barra (assets/buscar.js) que no salen de _data/apps.yml.
+# k = otras palabras con las que se busca. logo = archivo de assets/models/logos, si tiene.
+paginas:
+  - {dir: mac-antiguo/sierra, es: "OS X 10.11 El Capitan y macOS 10.12 Sierra", en: "OS X 10.11 El Capitan and macOS 10.12 Sierra", k: "10.11 10.12"}
+  - {dir: mac-antiguo/high-sierra, es: "macOS 10.13 High Sierra", en: "macOS 10.13 High Sierra"}
+  - {dir: mac-antiguo/mojave, es: "macOS 10.14 Mojave", en: "macOS 10.14 Mojave"}
+  - {dir: macos-catalina, es: "macOS 10.15 Catalina", en: "macOS 10.15 Catalina"}
+  - {dir: mac-antiguo/big-sur, es: "macOS 11 Big Sur", en: "macOS 11 Big Sur"}
+  - {dir: mac-antiguo/monterey, es: "macOS 12 Monterey", en: "macOS 12 Monterey"}
+  - {dir: mac-antiguo/ventura, es: "macOS 13 Ventura", en: "macOS 13 Ventura"}
+  - {dir: windows-antiguo, es: "Windows 7, 8.1 y 10", en: "Windows 7, 8.1 and 10", logo: windows}
+  - {dir: windows-antiguo/navegadores, es: "Navegadores en Windows antiguo", en: "Browsers on old Windows", logo: windows, k: "chrome firefox edge opera"}
+  - {dir: windows-antiguo/claude, es: "Claude en Windows antiguo", en: "Claude on old Windows", logo: windows, k: "chatgpt codex"}
+  - {dir: windows-antiguo/programar, es: "Programar en Windows antiguo", en: "Coding on old Windows", logo: windows, k: "vscode node python git"}
+  - {dir: mac-antiguo/chatgpt-intel, es: "ChatGPT en Mac Intel: qué cambia en 2027", en: "ChatGPT on Intel Macs: what changes in 2027", logo: chatgpt, k: "openai"}
+  - {dir: macos-catalina/tapa-cerrada, es: "Claude Code con la tapa cerrada", en: "Claude Code with the lid closed", logo: claude-code, k: "dormir sleep"}
+  - {dir: macos-catalina/control-desde-movil, es: "Controlar el Mac desde el móvil", en: "Control the Mac from your phone", logo: claude, k: "iphone android remote"}
+  - {dir: macos-catalina/skills-claude-code, es: "Skills de Claude Code", en: "Claude Code skills", logo: claude-code}
+  - {dir: macos-catalina/echo-dot-alexa, es: "Echo Dot y Alexa", en: "Echo Dot and Alexa", logo: alexa, k: "bluetooth altavoz speaker"}
+  - {dir: macos-catalina/subtitulos-vosk, es: "Subtítulos sin conexión", en: "Offline subtitles", k: "vosk whisper"}
+  - {dir: macos-catalina/phonebox, es: "PhoneBox: un móvil como panel", en: "PhoneBox: a phone as a panel", k: "android"}
+  - {dir: macos-catalina/gather, es: "Gather", en: "Gather"}
+  - {dir: macos-catalina/iconos-apps, es: "Iconos redondeados para tus apps", en: "Rounded icons for your apps", k: "big sur"}
+  - {dir: macos-catalina/red-y-dns, es: "Red y DNS", en: "Network and DNS", k: "wifi internet"}
+  - {dir: bugs, es: "Errores de Claude Desktop", en: "Claude Desktop errors", logo: claude, k: "bugs fallos problemas"}
+  - {dir: mac-antiguo/adaptar, es: "Adaptar una guía a tu sistema", en: "Adapt a guide to your system", k: "prompt ia ai"}
+# Otras formas de escribir una app de apps.yml, su logo si no se llama igual y una frase corta (es/en) en lugar de la versión de Catalina
+alias:
+  claude-code: {es: "Versión actual", en: "Current version"}
+  claude-desktop: {logo: claude, es: "Versión actual, adaptada", en: "Current version, adapted"}
+  whatsapp: {es: "En una app propia", en: "In an app of its own"}
+  deepseek: {es: "En una app propia", en: "In an app of its own"}
+  minecraft: {es: "Sin garantía", en: "No guarantee"}
+  chatgpt-gemini: {k: "openai google ia ai", logo: chatgpt, es: "App actual, adaptada", en: "Current app, adapted"}
+  chrome: {k: "navegador browser google"}
+  firefox: {k: "navegador browser mozilla"}
+  vscode: {k: "visual studio code microsoft"}
+  github: {k: "git gh"}
+  python: {k: "homebrew brew uv pip", es: "Python 3.12", en: "Python 3.12"}
+  node: {k: "npm nodejs"}
+  office: {k: "word excel powerpoint outlook microsoft 365"}
+  codex: {k: "openai"}
+  xcode: {k: "command line tools clang git"}
+  displaylink: {k: "monitor usb pantalla dock"}
+  bitwarden: {k: "contraseñas passwords"}
+  1password: {k: "contraseñas passwords"}
+  virtualbox: {k: "maquina virtual machine windows"}
+  parallels: {k: "maquina virtual machine windows"}
+  transmission: {k: "torrent"}
+  qbittorrent: {k: "torrent"}
+  safari: {k: "navegador browser"}
