@@ -37,7 +37,7 @@
 | **[Bitwarden](../1password-bitwarden/README.en.md)** | Current |
 | **[Photoshop](../photoshop/README.en.md)** | 26 (2025) |
 | **[LibreOffice](../libreoffice/README.en.md)** | Current (26.8) |
-| **[Docker Desktop](../docker/README.en.md)** | 4.48.0 |
+| **[Docker Desktop](../docker/README.en.md)** | 4.48.0 · [.dmg](https://desktop.docker.com/mac/main/amd64/207573/Docker.dmg) |
 | **[Xcode and Command Line Tools](../xcode/README.en.md)** | 15.2 (needs 13.5) |
 | **[Node.js](../node/README.en.md)** | Current (13.5 and later) |
 | **[Python and Homebrew](../python-homebrew/README.en.md)** | uv · Homebrew tier 3 |
@@ -53,20 +53,20 @@
 | **[Dropbox](../dropbox-google-drive/README.en.md)** | Full app |
 | **[Google Drive for desktop](../dropbox-google-drive/README.en.md)** | Current (135) |
 | **[Safari](../safari/README.en.md)** | 18.6 |
-| **[TeamViewer](../teamviewer/README.en.md)** | 15.82.6 |
+| **[TeamViewer](../teamviewer/README.en.md)** | 15.82.6 · [.pkg](https://dl.teamviewer.com/download/version_15x/update/15.82.6/TeamViewer.pkg) |
 | **[VirtualBox](../virtualbox-parallels/README.en.md)** | Current (7.2) |
-| **[Parallels Desktop](../virtualbox-parallels/README.en.md)** | 26.4.1 |
-| **[calibre](../calibre-anki/README.en.md)** | 9.6.0 |
+| **[Parallels Desktop](../virtualbox-parallels/README.en.md)** | 26.4.1 · [.dmg](https://download.parallels.com/desktop/v26/26.4.1-57516/ParallelsDesktop-26.4.1-57516.dmg) |
+| **[calibre](../calibre-anki/README.en.md)** | 9.6.0 · [.dmg](https://download.calibre-ebook.com/9.6.0/calibre-9.6.0.dmg) |
 | **[Anki](../calibre-anki/README.en.md)** | Current |
 | **[Transmission](../transmission-qbittorrent/README.en.md)** | Current |
 | **[qBittorrent](../transmission-qbittorrent/README.en.md)** | Current |
 | **[iTerm2](../utilidades/README.en.md)** | Current |
-| **[Rectangle](../utilidades/README.en.md)** | 1.100 |
+| **[Rectangle](../utilidades/README.en.md)** | 1.100 · [.dmg](https://github.com/rxhanson/Rectangle/releases/download/v1.100/Rectangle1.100.dmg) |
 | **[Karabiner-Elements](../utilidades/README.en.md)** | Current |
 | **[Stats](../utilidades/README.en.md)** | Current |
 | **[IINA](../utilidades/README.en.md)** | Current |
-| **[NordVPN](../vpn/README.en.md)** | 10.8.1 |
-| **[Proton VPN](../vpn/README.en.md)** | 5.1.0 |
+| **[NordVPN](../vpn/README.en.md)** | 10.8.1 · [.pkg](https://downloads.nordcdn.com/apps/macos/generic/NordVPN-OpenVPN/10.8.1/NordVPN.pkg) |
+| **[Proton VPN](../vpn/README.en.md)** | 5.1.0 · [.dmg](https://vpn.protondownload.com/download/macos/5.1.0/ProtonVPN_mac_v5.1.0.dmg) |
 | **[Tailscale](../vpn/README.en.md)** | Current |
 | **[Cursor](../cursor-zed/README.en.md)** | Current |
 | **[Zed](../cursor-zed/README.en.md)** | Current |

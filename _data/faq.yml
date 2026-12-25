@@ -849,23 +849,27 @@ mac-antiguo/docker/README.en.md:
 - q: Why does Docker say my macOS is incompatible?
   a: Because the website always gives you the current version, which needs macOS 14. Download the one for your macOS from the links in the table.
 mac-antiguo/obs/README.md:
+- q: OBS se actualizó a la 32.2 y ya no abre en Monterey. ¿Qué hago?
+  a: Instala encima la 32.1.2 con el enlace de la tabla y di que no a las actualizaciones. OBS explica que la 32.2 usa una versión de Qt que ya no admite macOS 12.
 - q: ¿Cuál es la última versión de OBS para macOS Catalina?
   a: OBS Studio 29.0.2, según la tabla oficial de versiones de OBS para macOS.
 - q: ¿Qué OBS funciona en Mojave o High Sierra?
   a: OBS Studio 27.2.4. OBS 28 pasó a Qt 6, que ya no admite macOS 10.13 ni 10.14.
 - q: ¿Qué OBS instalo en macOS Big Sur o Monterey?
-  a: OBS 31.0.4 en Big Sur y 32.1.2 en Monterey. OBS 33 pide macOS 13.
+  a: OBS 31.0.4 en Big Sur y 32.1.2 en Monterey. La 32.2 y las siguientes piden macOS 13.
 - q: ¿Por qué OBS no graba el sonido del Mac?
   a: Porque antes de macOS 13 el sistema no ofrece a OBS la captura del audio del ordenador. Hace falta un dispositivo de audio virtual.
 - q: ¿Tengo que actualizar macOS para usar OBS?
   a: No. Instala la última versión que OBS indica para tu macOS y no aceptes la actualización.
 mac-antiguo/obs/README.en.md:
+- q: OBS updated itself to 32.2 and won't open on Monterey. What do I do?
+  a: Install 32.1.2 over it with the link in the table, and say no to updates. OBS explains that 32.2 uses a Qt version that no longer supports macOS 12.
 - q: What is the last OBS version for macOS Catalina?
   a: OBS Studio 29.0.2, per OBS's official macOS version table.
 - q: Which OBS works on Mojave or High Sierra?
   a: OBS Studio 27.2.4. OBS 28 moved to Qt 6, which no longer supports macOS 10.13 or 10.14.
 - q: Which OBS should I install on macOS Big Sur or Monterey?
-  a: OBS 31.0.4 on Big Sur and 32.1.2 on Monterey. OBS 33 needs macOS 13.
+  a: OBS 31.0.4 on Big Sur and 32.1.2 on Monterey. 32.2 and later need macOS 13.
 - q: Why doesn't OBS record my Mac's sound?
   a: Because before macOS 13 the system doesn't offer OBS the computer's audio. You need a virtual audio device.
 - q: Do I have to upgrade macOS to use OBS?

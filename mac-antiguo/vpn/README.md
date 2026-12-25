@@ -11,7 +11,7 @@
 | macOS 10.13 High Sierra | Sin datos | Sin datos | **[1.44.0](https://pkgs.tailscale.com/stable/?v=1.44.0)** | **[3.8.8e](https://github.com/Tunnelblick/Tunnelblick/releases/download/v3.8.8e/Tunnelblick_3.8.8e_build_5779.1.dmg)** |
 | macOS 10.14 Mojave | Sin datos | Sin datos | **[1.44.0](https://pkgs.tailscale.com/stable/?v=1.44.0)** | **[3.8.8e](https://github.com/Tunnelblick/Tunnelblick/releases/download/v3.8.8e/Tunnelblick_3.8.8e_build_5779.1.dmg)** |
 | **macOS 10.15 Catalina** | **[8.24.2](https://support.nordvpn.com/hc/en-us/articles/20226455946257-What-operating-system-versions-does-NordVPN-support)** | Sin datos | **[1.70.0](https://pkgs.tailscale.com/stable/?v=1.70.0)** | **[3.8.8e](https://github.com/Tunnelblick/Tunnelblick/releases/download/v3.8.8e/Tunnelblick_3.8.8e_build_5779.1.dmg)** |
-| macOS 11 Big Sur | **[9.3.1](https://downloads.nordcdn.com/apps/macos/generic/NordVPN-OpenVPN/9.3.1/NordVPN.pkg)** | **[3.3.6](https://protonvpn.com/support/product-lifecycle)** | **[1.84.1](https://pkgs.tailscale.com/stable/Tailscale-1.84.1-macos.pkg)** | **[3.8.8e](https://github.com/Tunnelblick/Tunnelblick/releases/download/v3.8.8e/Tunnelblick_3.8.8e_build_5779.1.dmg)** |
+| macOS 11 Big Sur | **[9.3.1](https://downloads.nordcdn.com/apps/macos/generic/NordVPN-OpenVPN/9.3.1/NordVPN.pkg)** | **[3.3.6](https://protonvpn.com/support/product-lifecycle)** | **[1.86.2](https://pkgs.tailscale.com/stable/Tailscale-1.86.2-macos.pkg)** | **[3.8.8e](https://github.com/Tunnelblick/Tunnelblick/releases/download/v3.8.8e/Tunnelblick_3.8.8e_build_5779.1.dmg)** |
 | macOS 12 Monterey | **[10.8.1](https://downloads.nordcdn.com/apps/macos/generic/NordVPN-OpenVPN/10.8.1/NordVPN.pkg)** | **[4.8.0](https://protonvpn.com/download/macos/4.8.0/ProtonVPN_mac_v4.8.0.dmg)** | **[1.102.4](https://pkgs.tailscale.com/stable/Tailscale-1.102.4-macos.pkg)** | **[3.8.8e](https://github.com/Tunnelblick/Tunnelblick/releases/download/v3.8.8e/Tunnelblick_3.8.8e_build_5779.1.dmg)** |
 | macOS 13 Ventura | **[10.8.1](https://downloads.nordcdn.com/apps/macos/generic/NordVPN-OpenVPN/10.8.1/NordVPN.pkg)** | **[5.1.0](https://vpn.protondownload.com/download/macos/5.1.0/ProtonVPN_mac_v5.1.0.dmg)** | Actual | Actual |
 | macOS 14 Sonoma o posterior | Actual | Actual | Actual | Actual |
@@ -65,7 +65,7 @@ Tiene que salir exactamente este código:
 | NordVPN 10.8.1 | `4f3398fc3b04f7e142ae4da788f6e5a51b81479e3ca995b80244dd28c9006fe2` |
 | Proton VPN 4.8.0 | `517079b0ecb9403184aed883633e97127f3c7b006cf0f282eb0e05e5d6332b80` |
 | Proton VPN 5.1.0 | `93310a95e01749e77ca224197341e63c057a56f46f5d4b102945fbcb17d5dd22` |
-| Tailscale 1.84.1 | `c5e0994680ca65dd797148acfc55931ad3b683f9af92e4ab75860cb37af9cfc3` |
+| Tailscale 1.86.2 | `f91999674765d5baff75162729cb4092847b482d21b9a44c2bdc47c5ac2162fc` |
 | Tailscale 1.102.4 | `b40b733af76233fd1e4af7acaeb325268e55e6818c15c6e9aa9e78f427245c5b` |
 | Tunnelblick 3.8.8e | `6eeecb9184c7587363bbd16032e9f1d17385f5da6cea9d6229c8127812783493` |
 

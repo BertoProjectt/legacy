@@ -10,12 +10,12 @@
 |---|---|---|
 | OS X 10.11 El Capitan | **2.79b** | La 2.83 LTS pide 10.12 |
 | macOS 10.12 Sierra | **2.83 LTS** |  |
-| macOS 10.13 High Sierra | **3.4** | O la 3.3 LTS, con más correcciones |
-| macOS 10.14 Mojave | **3.4** | Igual que High Sierra |
-| **macOS 10.15 Catalina** | **3.6 LTS** | Las 4.1 y posteriores piden 11.2 |
-| macOS 11 Big Sur (11.2) | **4.5 LTS** | En Mac M1: 5.2 LTS |
-| macOS 12 Monterey | **4.5 LTS** | En Mac M1 o M2: 5.2 LTS |
-| macOS 13 o posterior | **4.5 LTS** | En chip Apple: el actual (5.3.1) |
+| macOS 10.13 High Sierra | **3.4.1** · [Intel](https://download.blender.org/release/Blender3.4/blender-3.4.1-macos-x64.dmg) | O la 3.3 LTS, con más correcciones |
+| macOS 10.14 Mojave | **3.4.1** · [Intel](https://download.blender.org/release/Blender3.4/blender-3.4.1-macos-x64.dmg) | Igual que High Sierra |
+| **macOS 10.15 Catalina** | **3.6 LTS** · [carpeta oficial](https://download.blender.org/release/Blender3.6/) | Las 4.1 y posteriores piden 11.2 |
+| macOS 11 Big Sur (11.2) | **4.5 LTS** · [Intel](https://download.blender.org/release/Blender4.5/blender-4.5.18-macos-x64.dmg) | En Mac M1: 5.2 LTS |
+| macOS 12 Monterey | **4.5 LTS** · [Intel](https://download.blender.org/release/Blender4.5/blender-4.5.18-macos-x64.dmg) | En Mac M1 o M2: 5.2 LTS |
+| macOS 13 o posterior | **4.5 LTS** · [Intel](https://download.blender.org/release/Blender4.5/blender-4.5.18-macos-x64.dmg) | En chip Apple: el actual (5.3.1) |
 
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y mira la última versión de cada una.
 
@@ -46,6 +46,21 @@ Puedes tener varias versiones a la vez: cambia el nombre de cada una, por ejempl
 
 Un `.blend` guardado en una versión nueva puede perder cosas al abrirlo en una antigua. Si trabajas con otra gente, acordad la versión o pasad los modelos en **glTF**, **FBX** u **OBJ**.
 
+## Comprobar que la descarga es la buena
+
+Antes de abrir el archivo, calcula su SHA-256 en la Terminal (escribe la orden, un espacio y arrastra el archivo a la ventana):
+
+```bash
+shasum -a 256
+```
+
+Tiene que salir exactamente este código, que viene del historial de Homebrew:
+
+| Versión | SHA-256 |
+|---|---|
+| Blender 3.4.1 (Intel) | `f820d363b74694f2a7a4deca8780ae0dbdce3f312e02cc8234c199ce30bd6c9e` |
+| Blender 4.5.18 (Intel) | `3a63826aa6611f00cfbd1dd6d5861af3c59559a45a7c233c53777b10924dee35` |
+
 ## Preguntas frecuentes
 
 **¿Cuál es la última versión de Blender para macOS Catalina?**
@@ -65,6 +80,7 @@ En download.blender.org/release, el archivo oficial de Blender, que conserva tod
 
 ## Fuentes
 
+- Historial de Homebrew: [Blender](https://github.com/Homebrew/homebrew-cask/commits/HEAD/Casks/b/blender.rb)
 - [Blender: requirements, current and older versions](https://www.blender.org/download/requirements/)
 - [Blender: compatibility changes by version](https://developer.blender.org/docs/release_notes/compatibility/)
 - [Blender: removal of macOS Intel builds in 5.0](https://forum.blender.org/t/deprecation-and-removal-of-macos-intel-builds-in-blender-5-0/38835)

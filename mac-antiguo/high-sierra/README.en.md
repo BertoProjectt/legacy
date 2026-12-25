@@ -16,54 +16,54 @@
 | **Firefox** | 115 ESR (patches until March 2027) |
 | **VS Code** | 1.85 ([see](../vscode/README.en.md)) |
 | **Spotify** | **1.2.20.1218** ([see](../spotify/README.en.md)) |
-| **GitHub Desktop** | **3.3.13** ([see](../github/README.en.md)) |
+| **GitHub Desktop** | **3.3.13** ([see](../github/README.en.md)) · [.zip](https://desktop.githubusercontent.com/releases/3.3.13-1b0804db/GitHubDesktop-x64.zip) |
 | **GitHub CLI (`gh`)** | ❔ Untested (Go 1.21 and later officially need 10.15) |
-| **[Codex CLI](../codex/README.en.md)** (OpenAI) | ❔ Untested, should work with Node 16 |
+| **[Codex CLI](../codex/README.en.md)** (OpenAI) | ❔ **0.94.0**, untested |
 | **[LibreOffice](../libreoffice/README.en.md)** | **7.4.7** (7.5 needs 10.14) |
 | **[Microsoft Office](../office/README.en.md)** (Word, Excel, PowerPoint) | **16.43** (16.44 needs 10.14) |
-| **[Discord](../discord/README.en.md)** | **0.0.297** (0.0.298 needs 10.15) |
+| **[Discord](../discord/README.en.md)** | **0.0.297** (0.0.298 needs 10.15) · [.dmg](https://dl.discordapp.net/apps/osx/0.0.297/Discord.dmg) |
 | **[Zoom](../zoom/README.en.md)** | 6.7.6, can no longer join meetings (use the web client) |
 | **[Telegram](../telegram/README.en.md)** | Current (needs 10.13) |
 | **[Photoshop](../photoshop/README.en.md)** | **21 (2020)** |
 | **[Microsoft Teams](../teams/README.en.md)** | ❌ No: no browser meets the minimum |
 | **[Minecraft Java](../minecraft/README.en.md)** | ❌ No: the launcher is no longer supported |
 | **[Docker Desktop](../docker/README.en.md)** | No data |
-| **[OBS Studio](../obs/README.en.md)** | **27.2.4** |
+| **[OBS Studio](../obs/README.en.md)** | **27.2.4** · [.dmg](https://cdn-fastly.obsproject.com/downloads/obs-mac-27.2.4.dmg) |
 | **[Steam](../steam/README.en.md)** | ❌ No: the client is no longer supported |
 | **[Slack](../slack/README.en.md)** | ❌ No: no browser meets the minimum |
-| **[Blender (Intel)](../blender/README.en.md)** | **3.4** |
-| **[Audacity](../audacity/README.en.md)** | **3.7.9 (the Intel .dmg)** |
+| **[Blender (Intel)](../blender/README.en.md)** | **3.4** · [Intel](https://download.blender.org/release/Blender3.4/blender-3.4.1-macos-x64.dmg) |
+| **[Audacity](../audacity/README.en.md)** | **3.7.9 (the Intel .dmg)** · [Intel](https://github.com/audacity/audacity/releases/download/Audacity-3.7.9/audacity-macOS-3.7.9-x86_64.dmg) |
 | **[VLC](../vlc/README.en.md)** | Current (3.0.x) |
 | **[HandBrake](../vlc/README.en.md)** | Current (1.12.0) |
 | **[Dropbox](../dropbox-google-drive/README.en.md)** | Simplified app |
 | **[Google Drive for desktop](../dropbox-google-drive/README.en.md)** | ❌ No longer (use the website) |
-| **[Brave](../brave/README.en.md)** | **1.57.64** |
-| **[Microsoft Edge](../edge/README.en.md)** | **116** |
-| **[Opera](../opera-vivaldi/README.en.md)** | **102** |
+| **[Brave](../brave/README.en.md)** | **1.57.64** · [.dmg](https://github.com/brave/brave-browser/releases/download/v1.57.64/Brave-Browser-universal.dmg) |
+| **[Microsoft Edge](../edge/README.en.md)** | **116** · [.pkg](https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/c88cf1ac-b566-4541-b160-048cb0fefadc/MicrosoftEdge-116.0.1938.81.pkg) |
+| **[Opera](../opera-vivaldi/README.en.md)** | **102** · [.dmg](https://get.geo.opera.com/pub/opera/desktop/102.0.4880.78/mac/Opera_102.0.4880.78_Setup.dmg) |
 | **[Vivaldi](../opera-vivaldi/README.en.md)** | **6.2** |
-| **[Bitwarden](../1password-bitwarden/README.en.md)** | **2023.12.1** |
+| **[Bitwarden](../1password-bitwarden/README.en.md)** | **2023.12.1** · [.dmg](https://github.com/bitwarden/clients/releases/download/desktop-v2023.12.1/Bitwarden-2023.12.1-universal.dmg) |
 | **[1Password](../1password-bitwarden/README.en.md)** | **1Password 7** |
 | **[Safari](../safari/README.en.md)** | **13.1.2** |
 | **[TeamViewer](../teamviewer/README.en.md)** | **15.2** |
 | **[VirtualBox](../virtualbox-parallels/README.en.md)** | **6.1** |
 | **[Parallels Desktop](../virtualbox-parallels/README.en.md)** | **17** |
-| **[calibre](../calibre-anki/README.en.md)** | **3.48.0** |
-| **[Anki](../calibre-anki/README.en.md)** | **24.11 (qt5)** |
-| **[Transmission](../transmission-qbittorrent/README.en.md)** | **4.0.6** |
+| **[calibre](../calibre-anki/README.en.md)** | **3.48.0** · [.dmg](https://download.calibre-ebook.com/3.48.0/calibre-3.48.0.dmg) |
+| **[Anki](../calibre-anki/README.en.md)** | **24.11 (qt5)** · [.dmg](https://github.com/ankitects/anki/releases/download/24.11/anki-24.11-mac-intel-qt5.dmg) |
+| **[Transmission](../transmission-qbittorrent/README.en.md)** | **4.0.6** · [.dmg](https://github.com/transmission/transmission/releases/download/4.0.6/Transmission-4.0.6.dmg) |
 | **[qBittorrent](../transmission-qbittorrent/README.en.md)** | **4.3.2** |
-| **[iTerm2](../utilidades/README.en.md)** | **3.3.12** |
-| **[Rectangle](../utilidades/README.en.md)** | **0.74** |
+| **[iTerm2](../utilidades/README.en.md)** | **3.3.12** · [.zip](https://iterm2.com/downloads/stable/iTerm2-3_3_12.zip) |
+| **[Rectangle](../utilidades/README.en.md)** | **0.74** · [.dmg](https://github.com/rxhanson/Rectangle/releases/download/v0.74/Rectangle0.74.dmg) |
 | **[Karabiner-Elements](../utilidades/README.en.md)** | **12.10.0** |
-| **[IINA](../utilidades/README.en.md)** | **1.3.5** |
+| **[IINA](../utilidades/README.en.md)** | **1.3.5** · [.dmg](https://github.com/iina/iina/releases/download/v1.3.5/IINA.v1.3.5.dmg) |
 | **[Tailscale](../vpn/README.en.md)** | **1.44.0** |
 | **[Cursor](../cursor-zed/README.en.md)** | ❌ Needs macOS 11 |
 | **[Zed](../cursor-zed/README.en.md)** | ❌ Needs 10.15.7 |
 | **[GIMP](../gimp-inkscape-krita/README.en.md)** | **2.10.38** |
 | **[Inkscape](../gimp-inkscape-krita/README.en.md)** | **1.4.2** |
-| **[Krita](../gimp-inkscape-krita/README.en.md)** | **5.2.2** |
+| **[Krita](../gimp-inkscape-krita/README.en.md)** | **5.2.2** · [.dmg](https://download.kde.org/stable/krita/5.2.2/krita-5.2.2.dmg) |
 | **[WhatsApp](../whatsapp/README.en.md)** | ❔ Web in Firefox 115 ESR, untested |
 | **[Signal](../signal/README.en.md)** | ❌ Old versions expire |
-| **[Obsidian](../obsidian/README.en.md)** | **1.5.3** |
+| **[Obsidian](../obsidian/README.en.md)** | **1.5.3** · [.dmg](https://github.com/obsidianmd/obsidian-releases/releases/download/v1.5.3/Obsidian-1.5.3-universal.dmg) |
 | **[Electron](../electron/README.en.md)** (for your own apps) | 26 (Electron 27 and later need 10.15) |
 | **[Node.js](../node/README.en.md)** (official binaries) | 16 |
 | **[DisplayLink](../displaylink/README.en.md)** (USB monitors) | **4.3.1** |

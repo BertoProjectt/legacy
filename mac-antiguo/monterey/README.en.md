@@ -18,49 +18,49 @@
 | **Firefox** | Current |
 | **VS Code** | 1.151: still declares macOS 12.0, but unsupported by Microsoft ([see](../vscode/README.en.md)) |
 | **Spotify** | **1.2.98.301** ([see](../spotify/README.en.md)); with a download, 1.2.83.461 |
-| **GitHub Desktop** | **3.6.7** ([see](../github/README.en.md)) |
+| **GitHub Desktop** | **3.6.7** ([see](../github/README.en.md)) · [.zip](https://desktop.githubusercontent.com/releases/3.6.7-dbc92f97/GitHubDesktop-x64.zip) |
 | **GitHub CLI (`gh`)** | 2.100.0 (`minos 12.0`) |
-| **[Codex CLI](../codex/README.en.md)** (OpenAI) | ❔ Untested, should work (binary asks for 10.12) |
+| **[Codex CLI](../codex/README.en.md)** (OpenAI) | ❔ The current one should open, untested |
 | **[LibreOffice](../libreoffice/README.en.md)** | Current (26.8) |
 | **[Microsoft Office](../office/README.en.md)** (Word, Excel, PowerPoint) | **16.89.1** (16.90 needs macOS 13) |
-| **[Discord](../discord/README.en.md)** | **0.0.419** (0.0.420 needs macOS 13) |
+| **[Discord](../discord/README.en.md)** | **0.0.419** (0.0.420 needs macOS 13) · [.dmg](https://dl.discordapp.net/apps/osx/0.0.419/Discord.dmg) |
 | **[Zoom](../zoom/README.en.md)** | Current |
 | **[Telegram](../telegram/README.en.md)** | Current |
 | **[Photoshop](../photoshop/README.en.md)** | **25 (2024)** |
 | **[Microsoft Teams](../teams/README.en.md)** | On the web, in current Firefox |
 | **[Minecraft Java](../minecraft/README.en.md)** | Current, with a Vulkan 1.3 graphics card |
-| **[Docker Desktop](../docker/README.en.md)** | **4.41.2** |
-| **[OBS Studio](../obs/README.en.md)** | **32.1.2** |
+| **[Docker Desktop](../docker/README.en.md)** | **4.41.2** · [.dmg](https://desktop.docker.com/mac/main/amd64/191736/Docker.dmg) |
+| **[OBS Studio](../obs/README.en.md)** | **32.1.2** · [Intel](https://cdn-fastly.obsproject.com/downloads/obs-studio-32.1.2-macos-intel.dmg) · [M1/M2](https://cdn-fastly.obsproject.com/downloads/obs-studio-32.1.2-macos-apple.dmg) |
 | **[Steam](../steam/README.en.md)** | Current |
 | **[Slack](../slack/README.en.md)** | On the web, in current Firefox |
-| **[Blender (Intel)](../blender/README.en.md)** | **4.5 LTS** |
-| **[Audacity](../audacity/README.en.md)** | **3.7.9** |
+| **[Blender (Intel)](../blender/README.en.md)** | **4.5 LTS** · [Intel](https://download.blender.org/release/Blender4.5/blender-4.5.18-macos-x64.dmg) |
+| **[Audacity](../audacity/README.en.md)** | **3.7.9** · [Intel](https://github.com/audacity/audacity/releases/download/Audacity-3.7.9/audacity-macOS-3.7.9-x86_64.dmg) |
 | **[VLC](../vlc/README.en.md)** | Current (3.0.x) |
 | **[HandBrake](../vlc/README.en.md)** | Current (1.12.0) |
 | **[Dropbox](../dropbox-google-drive/README.en.md)** | Full app |
 | **[Google Drive for desktop](../dropbox-google-drive/README.en.md)** | ❌ No longer (use the website) |
-| **[Brave](../brave/README.en.md)** | **1.92.144** |
-| **[Microsoft Edge](../edge/README.en.md)** | **150** |
-| **[Opera](../opera-vivaldi/README.en.md)** | **134** |
+| **[Brave](../brave/README.en.md)** | **1.92.144** · [.dmg](https://github.com/brave/brave-browser/releases/download/v1.92.144/Brave-Browser-universal.dmg) |
+| **[Microsoft Edge](../edge/README.en.md)** | **150** · [.dmg](https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/91f7c352-7e04-44c0-bafe-101ee6d44bba/MicrosoftEdge-150.0.4078.105.dmg) |
+| **[Opera](../opera-vivaldi/README.en.md)** | **134** · [.dmg](https://get.geo.opera.com/pub/opera/desktop/134.0.5954.66/mac/Opera_134.0.5954.66_Setup.dmg) |
 | **[Vivaldi](../opera-vivaldi/README.en.md)** | **8.1** |
-| **[Bitwarden](../1password-bitwarden/README.en.md)** | **2026.11.0** |
+| **[Bitwarden](../1password-bitwarden/README.en.md)** | **2026.11.0** · [.dmg](https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-2026.11.0-universal.dmg) |
 | **[1Password](../1password-bitwarden/README.en.md)** | Current |
 | **[Safari](../safari/README.en.md)** | **17.6** |
-| **[TeamViewer](../teamviewer/README.en.md)** | **15.71.4** |
+| **[TeamViewer](../teamviewer/README.en.md)** | **15.71.4** · [.pkg](https://dl.teamviewer.com/download/version_15x/update/15.71.4/TeamViewer.pkg) |
 | **[VirtualBox](../virtualbox-parallels/README.en.md)** | **7.1** |
-| **[Parallels Desktop](../virtualbox-parallels/README.en.md)** | **20.4.1** |
-| **[calibre](../calibre-anki/README.en.md)** | **6.29.0** |
-| **[Anki](../calibre-anki/README.en.md)** | **26.05** |
+| **[Parallels Desktop](../virtualbox-parallels/README.en.md)** | **20.4.1** · [.dmg](https://download.parallels.com/desktop/v20/20.4.1-55996/ParallelsDesktop-20.4.1-55996.dmg) |
+| **[calibre](../calibre-anki/README.en.md)** | **6.29.0** · [.dmg](https://download.calibre-ebook.com/6.29.0/calibre-6.29.0.dmg) |
+| **[Anki](../calibre-anki/README.en.md)** | **26.05** · [.dmg](https://github.com/ankitects/anki/releases/download/26.05/anki-26.05-mac-intel.dmg) |
 | **[Transmission](../transmission-qbittorrent/README.en.md)** | Current |
 | **[qBittorrent](../transmission-qbittorrent/README.en.md)** | **5.0.5** |
-| **[iTerm2](../utilidades/README.en.md)** | **3.6.11** |
-| **[Rectangle](../utilidades/README.en.md)** | **1.100** |
+| **[iTerm2](../utilidades/README.en.md)** | **3.6.11** · [.zip](https://iterm2.com/downloads/stable/iTerm2-3_6_11.zip) |
+| **[Rectangle](../utilidades/README.en.md)** | **1.100** · [.dmg](https://github.com/rxhanson/Rectangle/releases/download/v1.100/Rectangle1.100.dmg) |
 | **[Karabiner-Elements](../utilidades/README.en.md)** | **14.13.0** |
-| **[Stats](../utilidades/README.en.md)** | **3.1.5** |
+| **[Stats](../utilidades/README.en.md)** | **3.1.5** · [.dmg](https://github.com/exelban/stats/releases/download/v3.1.5/Stats.dmg) |
 | **[IINA](../utilidades/README.en.md)** | Current |
-| **[NordVPN](../vpn/README.en.md)** | **10.8.1** |
-| **[Proton VPN](../vpn/README.en.md)** | **4.8.0** |
-| **[Tailscale](../vpn/README.en.md)** | **1.102.4** |
+| **[NordVPN](../vpn/README.en.md)** | **10.8.1** · [.pkg](https://downloads.nordcdn.com/apps/macos/generic/NordVPN-OpenVPN/10.8.1/NordVPN.pkg) |
+| **[Proton VPN](../vpn/README.en.md)** | **4.8.0** · [.dmg](https://protonvpn.com/download/macos/4.8.0/ProtonVPN_mac_v4.8.0.dmg) |
+| **[Tailscale](../vpn/README.en.md)** | **1.102.4** · [.pkg](https://pkgs.tailscale.com/stable/Tailscale-1.102.4-macos.pkg) |
 | **[Cursor](../cursor-zed/README.en.md)** | Current |
 | **[Zed](../cursor-zed/README.en.md)** | Current |
 | **[GIMP](../gimp-inkscape-krita/README.en.md)** | Current |
@@ -68,8 +68,8 @@
 | **[Krita](../gimp-inkscape-krita/README.en.md)** | Current |
 | **[WhatsApp](../whatsapp/README.en.md)** | Official app (needs 12.1) |
 | **[Signal](../signal/README.en.md)** | ❔ Untested; the Catalina method should work |
-| **[Notion (app)](../notion/README.en.md)** | **7.37.1** |
-| **[Obsidian](../obsidian/README.en.md)** | **1.15.1** |
+| **[Notion (app)](../notion/README.en.md)** | **7.37.1** · [.dmg](https://desktop-release.notion-static.com/Notion-7.37.1.dmg) |
+| **[Obsidian](../obsidian/README.en.md)** | **1.15.1** · [.dmg](https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/Obsidian-1.15.1.dmg) |
 | **[Postman](../postman-insomnia/README.en.md)** | Current |
 | **[Electron](../electron/README.en.md)** (for your own apps) | 43 (Electron 44 and later need macOS 13) |
 | **[Node.js](../node/README.en.md)** (official binaries) | 22 |

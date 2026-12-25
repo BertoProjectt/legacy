@@ -71,7 +71,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple silicon
 | **[qBittorrent](transmission-qbittorrent/README.en.md)** | 4.3.2 on High Sierra · 4.3.9 on Mojave | 4.6.7 | 5.0.5 | 5.0.5 | Current |
 | **[NordVPN](vpn/README.en.md)** | No data | 8.24.2 | 9.3.1 | 10.8.1 | 10.8.1 |
 | **[Proton VPN](vpn/README.en.md)** | No data | No data | 3.3.6 | 4.8.0 | 5.1.0 |
-| **[Tailscale](vpn/README.en.md)** | 1.44.0 | 1.70.0 | 1.84.1 | 1.102.4 | Current |
+| **[Tailscale](vpn/README.en.md)** | 1.44.0 | 1.70.0 | 1.86.2 | 1.102.4 | Current |
 | **[Cursor](cursor-zed/README.en.md)** | ❌ Needs macOS 11 | ❌ Needs macOS 11 | ❔ 2.4, unsupported | Current | Current |
 | **[Zed](cursor-zed/README.en.md)** | ❌ Needs 10.15.7 | 1.26.2 | 1.26.2 | Current | Current |
 | **[GIMP](gimp-inkscape-krita/README.en.md)** | 2.10.38 | 2.10.38 | Current | Current | Current |

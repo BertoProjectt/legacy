@@ -8,11 +8,11 @@
 
 | macOS | Last Audacity | Which file to download |
 |---|---|---|
-| OS X 10.11 El Capitan / macOS 10.12 Sierra | **3.7.9** | The **Intel-only** `.dmg` (`x86_64`) |
-| macOS 10.13 High Sierra / 10.14 Mojave | **3.7.9** | The **Intel-only** `.dmg` (`x86_64`) |
-| **macOS 10.15 Catalina** | **3.7.9** | Universal or Intel |
-| macOS 11 Big Sur | **3.7.9** | Universal, or the one for your processor |
-| macOS 12 Monterey | **3.7.9** | Universal, or the one for your processor |
+| OS X 10.11 El Capitan / macOS 10.12 Sierra | **3.7.9** · [Intel](https://github.com/audacity/audacity/releases/download/Audacity-3.7.9/audacity-macOS-3.7.9-x86_64.dmg) | The **Intel-only** `.dmg` (`x86_64`) |
+| macOS 10.13 High Sierra / 10.14 Mojave | **3.7.9** · [Intel](https://github.com/audacity/audacity/releases/download/Audacity-3.7.9/audacity-macOS-3.7.9-x86_64.dmg) | The **Intel-only** `.dmg` (`x86_64`) |
+| **macOS 10.15 Catalina** | **3.7.9** · [Intel](https://github.com/audacity/audacity/releases/download/Audacity-3.7.9/audacity-macOS-3.7.9-x86_64.dmg) | Universal or Intel |
+| macOS 11 Big Sur | **3.7.9** · [Intel](https://github.com/audacity/audacity/releases/download/Audacity-3.7.9/audacity-macOS-3.7.9-x86_64.dmg) | Universal, or the one for your processor |
+| macOS 12 Monterey | **3.7.9** · [Intel](https://github.com/audacity/audacity/releases/download/Audacity-3.7.9/audacity-macOS-3.7.9-x86_64.dmg) | Universal, or the one for your processor |
 | macOS 13 or later | Current (4.0.2) | The one on the main page |
 
 **What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
@@ -36,11 +36,26 @@
 
 ## Opening and exporting M4A and other formats
 
-MP3, WAV, FLAC and OGG work with nothing extra. To export M4A (AAC) or open formats like WMA, Audacity uses the **../ffmpeg/README.en.mdmpeg** library: [its manual](https://www.audacityteam.org/manual/installing-ffmpeg/) explains how to add it. On Catalina you can also [install ffmpeg without Homebrew](../ffmpeg/README.en.md) and convert the file to WAV before opening it.
+MP3, WAV, FLAC and OGG work with nothing extra. To export M4A (AAC) or open formats like WMA, Audacity uses the **FFmpeg** library: [its manual](https://www.audacityteam.org/manual/installing-ffmpeg/) explains how to add it. On Catalina you can also [install ffmpeg without Homebrew](../ffmpeg/README.en.md) and convert the file to WAV before opening it.
 
 ## Projects across versions
 
 Audacity 3 saves a single `.aup3` file. Audacity 2 can't open it. If someone sends you an Audacity 4 project that won't open, ask for the tracks as WAV.
+
+## Check that the download is the right one
+
+Before opening the file, work out its SHA-256 in Terminal (type the command, a space, and drag the file onto the window):
+
+```bash
+shasum -a 256
+```
+
+It must print exactly this code, taken from Homebrew's history:
+
+| Version | SHA-256 |
+|---|---|
+| Audacity 3.7.9 (Intel) | `142f3900bea5d49a73e66cce06e156b8e5387643e1b718806e85286753d6294f` |
+| Audacity 3.7.9 (M1) | `fafeb7fa963d3e2ba05ee7aba5290c966362ac5f5feca86eb8b1f61c7819d499` |
 
 ## FAQ
 
@@ -61,6 +76,7 @@ No. Audacity 3.7.9 works from OS X 10.11 on, per its download page.
 
 ## Sources
 
+- Homebrew history: [Audacity](https://github.com/Homebrew/homebrew-cask/commits/HEAD/Casks/a/audacity.rb)
 - [Audacity: download for macOS](https://www.audacityteam.org/download/mac/)
 - [Audacity: older versions](https://www.audacityteam.org/download/older-versions/)
 - [Audacity 3.7.9 release notes](https://www.audacityteam.org/changelog/3.7.9/)

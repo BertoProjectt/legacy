@@ -16,55 +16,55 @@
 | **Firefox** | 115 ESR (parches hasta marzo de 2027) |
 | **VS Code** | 1.85 ([ver](../vscode/)) |
 | **Spotify** | **1.2.20.1218** ([ver](../spotify/)) |
-| **GitHub Desktop** | **3.3.13** ([ver](../github/)) |
+| **GitHub Desktop** | **3.3.13** ([ver](../github/)) · [.zip](https://desktop.githubusercontent.com/releases/3.3.13-1b0804db/GitHubDesktop-x64.zip) |
 | **GitHub CLI (`gh`)** | ❔ Sin probar (Go 1.21 y posteriores piden 10.15 oficialmente) |
-| **[Codex CLI](../codex/)** (OpenAI) | ❔ Sin probar, debería funcionar con Node 16 |
+| **[Codex CLI](../codex/)** (OpenAI) | ❔ **0.152.1**, sin probar |
 | **[LibreOffice](../libreoffice/)** | **7.5.9** (la 7.6 pide 10.15) |
 | **[Microsoft Office](../office/)** (Word, Excel, PowerPoint) | **16.54** (la 16.55 pide 10.15) |
-| **[Discord](../discord/)** | **0.0.297** (la 0.0.298 pide 10.15) |
+| **[Discord](../discord/)** | **0.0.297** (la 0.0.298 pide 10.15) · [.dmg](https://dl.discordapp.net/apps/osx/0.0.297/Discord.dmg) |
 | **[Zoom](../zoom/)** | 6.7.6, ya no entra en reuniones (usa el cliente web) |
 | **[Telegram](../telegram/)** | La actual (pide 10.13) |
 | **[Photoshop](../photoshop/)** | **22 (2021)** |
 | **[Microsoft Teams](../teams/)** | ❌ No: ningún navegador llega al mínimo |
 | **[Minecraft Java](../minecraft/)** | ❌ No: el lanzador ya no tiene soporte |
-| **[Docker Desktop](../docker/)** | **4.11.1** |
-| **[OBS Studio](../obs/)** | **27.2.4** |
+| **[Docker Desktop](../docker/)** | **4.11.1** · [.dmg](https://desktop.docker.com/mac/main/amd64/84025/Docker.dmg) |
+| **[OBS Studio](../obs/)** | **27.2.4** · [.dmg](https://cdn-fastly.obsproject.com/downloads/obs-mac-27.2.4.dmg) |
 | **[Steam](../steam/)** | ❌ No: el cliente ya no tiene soporte |
 | **[Slack](../slack/)** | ❌ No: ningún navegador llega al mínimo |
-| **[Blender (Intel)](../blender/)** | **3.4** |
-| **[Audacity](../audacity/)** | **3.7.9 (el .dmg de Intel)** |
+| **[Blender (Intel)](../blender/)** | **3.4** · [Intel](https://download.blender.org/release/Blender3.4/blender-3.4.1-macos-x64.dmg) |
+| **[Audacity](../audacity/)** | **3.7.9 (el .dmg de Intel)** · [Intel](https://github.com/audacity/audacity/releases/download/Audacity-3.7.9/audacity-macOS-3.7.9-x86_64.dmg) |
 | **[VLC](../vlc/)** | Actual (3.0.x) |
 | **[HandBrake](../vlc/)** | Actual (1.12.0) |
 | **[Dropbox](../dropbox-google-drive/)** | App simplificada |
 | **[Google Drive para ordenador](../dropbox-google-drive/)** | ❌ Ya no (usa la web) |
-| **[Brave](../brave/)** | **1.57.64** |
-| **[Microsoft Edge](../edge/)** | **116** |
-| **[Opera](../opera-vivaldi/)** | **102** |
+| **[Brave](../brave/)** | **1.57.64** · [.dmg](https://github.com/brave/brave-browser/releases/download/v1.57.64/Brave-Browser-universal.dmg) |
+| **[Microsoft Edge](../edge/)** | **116** · [.pkg](https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/c88cf1ac-b566-4541-b160-048cb0fefadc/MicrosoftEdge-116.0.1938.81.pkg) |
+| **[Opera](../opera-vivaldi/)** | **102** · [.dmg](https://get.geo.opera.com/pub/opera/desktop/102.0.4880.78/mac/Opera_102.0.4880.78_Setup.dmg) |
 | **[Vivaldi](../opera-vivaldi/)** | **6.2** |
-| **[Bitwarden](../1password-bitwarden/)** | **2023.12.1** |
+| **[Bitwarden](../1password-bitwarden/)** | **2023.12.1** · [.dmg](https://github.com/bitwarden/clients/releases/download/desktop-v2023.12.1/Bitwarden-2023.12.1-universal.dmg) |
 | **[1Password](../1password-bitwarden/)** | **1Password 7** |
 | **[Safari](../safari/)** | **14.1.2** |
-| **[TeamViewer](../teamviewer/)** | **15.42** |
+| **[TeamViewer](../teamviewer/)** | **15.42** · [.pkg](https://dl.teamviewer.com/download/version_15x/update/15.42.4/TeamViewer.pkg) |
 | **[VirtualBox](../virtualbox-parallels/)** | **6.1** |
-| **[Parallels Desktop](../virtualbox-parallels/)** | **18.3.2** |
-| **[calibre](../calibre-anki/)** | **5.44.0** |
-| **[Anki](../calibre-anki/)** | **24.11 (qt5)** |
-| **[Transmission](../transmission-qbittorrent/)** | **4.0.6** |
+| **[Parallels Desktop](../virtualbox-parallels/)** | **18.3.2** · [.dmg](https://download.parallels.com/desktop/v18/18.3.2-53621/ParallelsDesktop-18.3.2-53621.dmg) |
+| **[calibre](../calibre-anki/)** | **5.44.0** · [.dmg](https://download.calibre-ebook.com/5.44.0/calibre-5.44.0.dmg) |
+| **[Anki](../calibre-anki/)** | **24.11 (qt5)** · [.dmg](https://github.com/ankitects/anki/releases/download/24.11/anki-24.11-mac-intel-qt5.dmg) |
+| **[Transmission](../transmission-qbittorrent/)** | **4.0.6** · [.dmg](https://github.com/transmission/transmission/releases/download/4.0.6/Transmission-4.0.6.dmg) |
 | **[qBittorrent](../transmission-qbittorrent/)** | **4.3.9** |
-| **[iTerm2](../utilidades/)** | **3.4.16** |
-| **[Rectangle](../utilidades/)** | **0.74** |
+| **[iTerm2](../utilidades/)** | **3.4.16** · [.zip](https://iterm2.com/downloads/stable/iTerm2-3_4_16.zip) |
+| **[Rectangle](../utilidades/)** | **0.74** · [.dmg](https://github.com/rxhanson/Rectangle/releases/download/v0.74/Rectangle0.74.dmg) |
 | **[Karabiner-Elements](../utilidades/)** | **12.10.0** |
-| **[Stats](../utilidades/)** | **2.8.26** |
-| **[IINA](../utilidades/)** | **1.3.5** |
+| **[Stats](../utilidades/)** | **2.8.26** · [.dmg](https://github.com/exelban/stats/releases/download/v2.8.26/Stats.dmg) |
+| **[IINA](../utilidades/)** | **1.3.5** · [.dmg](https://github.com/iina/iina/releases/download/v1.3.5/IINA.v1.3.5.dmg) |
 | **[Tailscale](../vpn/)** | **1.44.0** |
 | **[Cursor](../cursor-zed/)** | ❌ Pide macOS 11 |
 | **[Zed](../cursor-zed/)** | ❌ Pide 10.15.7 |
 | **[GIMP](../gimp-inkscape-krita/)** | **2.10.38** |
 | **[Inkscape](../gimp-inkscape-krita/)** | **1.4.2** |
-| **[Krita](../gimp-inkscape-krita/)** | **5.2.3** |
+| **[Krita](../gimp-inkscape-krita/)** | **5.2.3** · [.dmg](https://download.kde.org/stable/krita/5.2.3/krita-5.2.3.dmg) |
 | **[WhatsApp](../whatsapp/)** | ❔ Web en Firefox 115 ESR, sin probar |
 | **[Signal](../signal/)** | ❌ Las versiones antiguas caducan |
-| **[Obsidian](../obsidian/)** | **1.5.3** |
+| **[Obsidian](../obsidian/)** | **1.5.3** · [.dmg](https://github.com/obsidianmd/obsidian-releases/releases/download/v1.5.3/Obsidian-1.5.3-universal.dmg) |
 | **[Electron](../electron/)** (para apps propias) | 26 (desde Electron 27 pide 10.15) |
 | **[Node.js](../node/)** (binarios oficiales) | 16 |
 | **[DisplayLink](../displaylink/)** (monitores USB) | **5.2.6 (o 5.2.5)** |

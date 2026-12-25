@@ -40,9 +40,9 @@ uname -m
 |---|---|---|---|
 | macOS 14 Sonoma or later | Official | Official | Any current browser |
 | macOS 13 Ventura | ❔ OpenAI asks for macOS 14, although Homebrew lists 13 as the minimum | ❔ Should work: the binary asks for 10.12 | Current Chrome or Firefox |
-| macOS 11 Big Sur / 12 Monterey | ❌ The official one doesn't open | ❔ Should work | Current Firefox |
+| macOS 11 Big Sur / 12 Monterey | ❌ The official one doesn't open | ❔ The current one should work | Current Firefox |
 | **macOS 10.15 Catalina** | ✅ [Adapted on your Mac](../../macos-catalina/chatgpt-actual/README.en.md), without computer use | ✅ [As is, with npm](../../macos-catalina/codex/README.en.md) | ✅ Current Firefox |
-| macOS 10.13 High Sierra / 10.14 Mojave | ❌ | ❔ With Node 16, untested | ❔ Firefox 115 ESR, untested |
+| macOS 10.13 High Sierra / 10.14 Mojave | ❌ | ❔ 0.152.1 on Mojave and 0.94.0 on High Sierra ([how](../codex/README.en.md)), untested | ❔ Firefox 115 ESR, untested |
 
 **What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
 

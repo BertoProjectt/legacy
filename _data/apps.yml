@@ -867,7 +867,7 @@ apps:
       high-sierra: {s: doc, t: "1.44.0"}
       mojave: {s: doc, t: "1.44.0"}
       catalina: {s: doc, t: "1.70.0"}
-      big-sur: {s: doc, t: "1.84.1"}
+      big-sur: {s: doc, t: "1.86.2"}
       monterey: {s: doc, t: "1.102.4"}
       ventura: {s: doc, es: "Actual", en: "Current"}
   - id: cursor

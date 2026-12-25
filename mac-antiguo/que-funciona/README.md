@@ -458,7 +458,7 @@ Todas las guías paso a paso de Catalina: [macOS Catalina](../../macos-catalina/
 | [IINA](../utilidades/) | **1.4.2** | 📚 Según el fabricante |
 | [NordVPN](../vpn/) | **9.3.1** | 📚 Según el fabricante |
 | [Proton VPN](../vpn/) | **3.3.6** | 📚 Según el fabricante |
-| [Tailscale](../vpn/) | **1.84.1** | 📚 Según el fabricante |
+| [Tailscale](../vpn/) | **1.86.2** | 📚 Según el fabricante |
 | [Cursor](../cursor-zed/) | 2.4, sin soporte | ❔ Sin probar |
 | [Zed](../cursor-zed/) | **1.26.2** | 📚 Según el fabricante |
 | [GIMP](../gimp-inkscape-krita/) | **Actual** | 📚 Según el fabricante |

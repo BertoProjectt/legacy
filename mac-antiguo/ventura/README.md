@@ -37,7 +37,7 @@
 | **[Bitwarden](../1password-bitwarden/)** | Actual |
 | **[Photoshop](../photoshop/)** | 26 (2025) |
 | **[LibreOffice](../libreoffice/)** | Actual (26.8) |
-| **[Docker Desktop](../docker/)** | 4.48.0 |
+| **[Docker Desktop](../docker/)** | 4.48.0 · [.dmg](https://desktop.docker.com/mac/main/amd64/207573/Docker.dmg) |
 | **[Xcode y Command Line Tools](../xcode/)** | 15.2 (pide 13.5) |
 | **[Node.js](../node/)** | Actual (desde 13.5) |
 | **[Python y Homebrew](../python-homebrew/)** | uv · Homebrew nivel 3 |
@@ -53,20 +53,20 @@
 | **[Dropbox](../dropbox-google-drive/)** | App completa |
 | **[Google Drive para ordenador](../dropbox-google-drive/)** | Actual (135) |
 | **[Safari](../safari/)** | 18.6 |
-| **[TeamViewer](../teamviewer/)** | 15.82.6 |
+| **[TeamViewer](../teamviewer/)** | 15.82.6 · [.pkg](https://dl.teamviewer.com/download/version_15x/update/15.82.6/TeamViewer.pkg) |
 | **[VirtualBox](../virtualbox-parallels/)** | Actual (7.2) |
-| **[Parallels Desktop](../virtualbox-parallels/)** | 26.4.1 |
-| **[calibre](../calibre-anki/)** | 9.6.0 |
+| **[Parallels Desktop](../virtualbox-parallels/)** | 26.4.1 · [.dmg](https://download.parallels.com/desktop/v26/26.4.1-57516/ParallelsDesktop-26.4.1-57516.dmg) |
+| **[calibre](../calibre-anki/)** | 9.6.0 · [.dmg](https://download.calibre-ebook.com/9.6.0/calibre-9.6.0.dmg) |
 | **[Anki](../calibre-anki/)** | Actual |
 | **[Transmission](../transmission-qbittorrent/)** | Actual |
 | **[qBittorrent](../transmission-qbittorrent/)** | Actual |
 | **[iTerm2](../utilidades/)** | Actual |
-| **[Rectangle](../utilidades/)** | 1.100 |
+| **[Rectangle](../utilidades/)** | 1.100 · [.dmg](https://github.com/rxhanson/Rectangle/releases/download/v1.100/Rectangle1.100.dmg) |
 | **[Karabiner-Elements](../utilidades/)** | Actual |
 | **[Stats](../utilidades/)** | Actual |
 | **[IINA](../utilidades/)** | Actual |
-| **[NordVPN](../vpn/)** | 10.8.1 |
-| **[Proton VPN](../vpn/)** | 5.1.0 |
+| **[NordVPN](../vpn/)** | 10.8.1 · [.pkg](https://downloads.nordcdn.com/apps/macos/generic/NordVPN-OpenVPN/10.8.1/NordVPN.pkg) |
+| **[Proton VPN](../vpn/)** | 5.1.0 · [.dmg](https://vpn.protondownload.com/download/macos/5.1.0/ProtonVPN_mac_v5.1.0.dmg) |
 | **[Tailscale](../vpn/)** | Actual |
 | **[Cursor](../cursor-zed/)** | Actual |
 | **[Zed](../cursor-zed/)** | Actual |
