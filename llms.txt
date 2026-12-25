@@ -11,12 +11,12 @@ Key facts: official Claude Code and Claude Desktop need macOS 13. On Catalina, C
 - [Claude on an old Mac: claude.ai, Claude Desktop or Claude Code, what works on each macOS](https://legacy.bertoproject.com/mac-antiguo/claude/README.en.html)
 - [Claude Code on an old Mac](https://legacy.bertoproject.com/mac-antiguo/claude-code/README.en.html)
 - [Claude Desktop on an old Mac](https://legacy.bertoproject.com/mac-antiguo/claude-desktop/README.en.html)
-- [Last Chrome and Firefox for old macOS](https://legacy.bertoproject.com/mac-antiguo/navegadores/README.en.html)
+- [Last Chrome and Firefox for old macOS, with Google's own direct links to Chrome 103, 116, 128, 138 and 150 and their SHA-256](https://legacy.bertoproject.com/mac-antiguo/navegadores/README.en.html)
 - [Last VS Code for old macOS](https://legacy.bertoproject.com/mac-antiguo/vscode/README.en.html)
 - [Last Spotify for each macOS (10.11 to 12), with an install script for Intel Macs on 10.11 to 12 (tested on Catalina) and verified original downloads for every one of them](https://legacy.bertoproject.com/mac-antiguo/spotify/README.en.html)
 - [Last GitHub Desktop and gh CLI for each macOS: 3.1.7 (10.11–10.12), 3.3.13 (10.13–10.14), 3.4.16 (10.15, tested), 3.5.2 (11), 3.6.7 (12), with official download links](https://legacy.bertoproject.com/mac-antiguo/github/README.en.html)
 - [Last Node.js for each macOS: 14 (10.11–10.12), 16 (10.13–10.14), 20 on Catalina with 22 tested, 22 (11–12); Node 24+ needs 13.5](https://legacy.bertoproject.com/mac-antiguo/node/README.en.html)
-- [Codex CLI (OpenAI) on each old macOS: binary asks for 10.12, Node >= 16; works as is on Catalina (tested); voice mode needs macOS 14](https://legacy.bertoproject.com/mac-antiguo/codex/README.en.html)
+- [Codex CLI (OpenAI) on each old macOS: current on Catalina (tested), Big Sur and Monterey; 0.152.1 on Mojave; 0.94.0 on High Sierra; voice mode needs macOS 14](https://legacy.bertoproject.com/mac-antiguo/codex/README.en.html)
 - [Install ffmpeg without Homebrew on any old macOS (10.11–12) with MacPorts; tested on Catalina](https://legacy.bertoproject.com/mac-antiguo/ffmpeg/README.en.html)
 - [Last Electron version for each macOS (19 on Sierra, 26 on Mojave, 32 on Catalina, 37 on Big Sur, 43 on Monterey), from Electron's breaking changes; 32.3.3 tested on Catalina](https://legacy.bertoproject.com/mac-antiguo/electron/README.en.html)
 - [Last Xcode and Command Line Tools for each macOS (10.1 High Sierra, 11.3.1 Mojave, 12.4 Catalina, 13.2.1 Big Sur, 14.2 Monterey), from Apple's release notes; CLT 12.4 tested on Catalina](https://legacy.bertoproject.com/mac-antiguo/xcode/README.en.html)
@@ -77,7 +77,7 @@ Key facts: official Claude Code and Claude Desktop need macOS 13. On Catalina, C
 ## Old Windows (7, 8.1, 10): from official requirements, not tested by us
 
 - [Last version of 18 apps for Windows 7, 8.1 and 10: Firefox 115 ESR (patched until March 2027), Chrome and Edge 109, VS Code 1.70.3 / 1.79.2, LibreOffice 25.2.7, Discord, Zoom, Steam, Spotify; Windows 10 ESU until October 12, 2027](https://legacy.bertoproject.com/windows-antiguo/README.en.html)
-- [Browsers for Windows 7 and 8.1 that still get patches](https://legacy.bertoproject.com/windows-antiguo/navegadores/README.en.html)
+- [Browsers for Windows 7 and 8.1 that still get patches, and Google's own direct links to Chrome 109](https://legacy.bertoproject.com/windows-antiguo/navegadores/README.en.html)
 - [Claude and ChatGPT on Windows 7, 8.1 and 10: Claude Code needs Windows 10 1809, Opus 5.6 and Sonnet 5.6 need 2.1.354](https://legacy.bertoproject.com/windows-antiguo/claude/README.en.html)
 - [Last VS Code, Node.js, Python and Git for Windows 7 and 8.1](https://legacy.bertoproject.com/windows-antiguo/programar/README.en.html)
 - [Versión en español](https://legacy.bertoproject.com/windows-antiguo/)

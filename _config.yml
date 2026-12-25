@@ -1356,17 +1356,17 @@ defaults:
   - scope:
       path: "windows-antiguo/navegadores/README.en.md"
     values:
-      title: "Browser for Windows 7 in 2026: which one still gets patches"
+      title: "Chrome 109 for Windows 7 and 8.1: official download, and safer options"
       lang: en
       locale: en_US
-      description: "Firefox 115 ESR gets patches on Windows 7, 8 and 8.1 until March 2027. Chrome 109, Edge 109 and Opera 95 are the last versions and get none."
+      description: "Chrome 109 from Google's own server for Windows 7, 8 and 8.1 (32 and 64-bit), with SHA-256, and the browser that still gets patches there until 2027."
   - scope:
       path: "windows-antiguo/navegadores/README.md"
     values:
-      title: "Navegador para Windows 7 en 2026: cuál sigue teniendo parches"
+      title: "Chrome 109 para Windows 7 y 8.1: descarga oficial y alternativas"
       lang: es
       locale: es_ES
-      description: "Firefox 115 ESR tiene parches en Windows 7, 8 y 8.1 hasta marzo de 2027. Chrome 109, Edge 109 y Opera 95 son las últimas versiones y ya no reciben."
+      description: "Chrome 109 desde el servidor de Google para Windows 7, 8 y 8.1 (32 y 64 bits), con su SHA-256, y el navegador que allí sigue con parches hasta 2027."
   - scope:
       path: "windows-antiguo/claude/README.en.md"
     values:

@@ -16,7 +16,7 @@
 | App | Windows 7 | Windows 8.1 | Windows 10 |
 |---|---|---|---|
 | **Firefox** | **115 ESR**, patched until March 2027 | **115 ESR**, patched until March 2027 | ✅ Current |
-| **Chrome** | 109 | 109 | ✅ Current |
+| **Chrome** | 109 · [official download](navegadores/README.en.md#download-chrome-109-from-google) | 109 · [official download](navegadores/README.en.md#download-chrome-109-from-google) | ✅ Current |
 | **Edge** | 109 | 109 | ✅ Current |
 | **Opera** | 95 | 95 | ✅ Current |
 | **Claude (web)** | In Firefox 115 ESR | In Firefox 115 ESR | ✅ |

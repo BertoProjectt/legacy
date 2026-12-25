@@ -2059,8 +2059,10 @@ windows-antiguo/README.en.md:
 - q: Did you test these versions?
   a: No. The Mac guides on this site are tested on a real Mac, but this section comes from official requirements. If you try one on your PC, tell us on GitHub and we'll add it.
 windows-antiguo/navegadores/README.md:
+- q: ¿De dónde se descarga Chrome 109 para Windows 7?
+  a: Del propio servidor de Google. La tabla de esta página tiene los enlaces de 32 y 64 bits para Windows 7 y para Windows 8 y 8.1, con el SHA-256 que da Google para comprobar cada archivo. No hace falta usar webs de descargas.
 - q: ¿Cuál es la última versión de Chrome para Windows 7?
-  a: Chrome 109, de enero de 2023. También es la última para Windows 8 y 8.1. Sigue abriéndose, pero no recibe parches.
+  a: Chrome 109.0.5414.120, de enero de 2023. En Windows 8 y 8.1 es la 109.0.5414.168. Sigue abriéndose, pero no recibe parches.
 - q: ¿Hasta cuándo funciona Firefox en Windows 7?
   a: Mozilla ha ampliado los parches de Firefox 115 ESR hasta marzo de 2027 y luego volverá a decidir. Antes la fecha era agosto de 2026.
 - q: ¿Chrome va a dejar Windows 10?
@@ -2068,8 +2070,10 @@ windows-antiguo/navegadores/README.md:
 - q: ¿Por qué algunas webs fallan en Firefox 115?
   a: Porque es una versión de 2023 con parches de seguridad, sin las funciones web nuevas. Las webs que solo aceptan navegadores muy recientes pueden avisar o verse mal.
 windows-antiguo/navegadores/README.en.md:
+- q: Where can I download Chrome 109 for Windows 7?
+  a: From Google's own server. The table on this page has the 32 and 64-bit links for Windows 7 and for Windows 8 and 8.1, with the SHA-256 Google gives to check each file. You don't need any download site.
 - q: What is the last Chrome version for Windows 7?
-  a: Chrome 109, from January 2023. It's also the last one for Windows 8 and 8.1. It still opens but gets no patches.
+  a: Chrome 109.0.5414.120, from January 2023. On Windows 8 and 8.1 it is 109.0.5414.168. It still opens but gets no patches.
 - q: How long will Firefox work on Windows 7?
   a: Mozilla has extended patches for Firefox 115 ESR to March 2027 and will decide again after that. The date used to be August 2026.
 - q: Is Chrome dropping Windows 10?
