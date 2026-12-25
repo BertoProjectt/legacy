@@ -1,14 +1,19 @@
-{%- comment -%} Caja final «¿Te ha servido?»: dar estrella en GitHub y donar en Ko-fi. Se mide en track.js con data-cta (estrella, cafe-caja). {%- endcomment -%}
+{%- comment -%} Caja final «¿Te ha servido?»: dar estrella en GitHub y donar en Ko-fi. Se mide en track.js con data-cta (estrella, cafe-caja). Meta y gracias en _data/donar.yml. {%- endcomment -%}
+{%- assign dn = site.data.donar -%}
 <aside class="star" aria-labelledby="star-t">
   <div class="star__txt">
     {%- if include.es %}
     <h2 id="star-t">¿Te ha servido?</h2>
     <p>Dale una estrella en GitHub: es gratis y ayuda a que lo encuentre el siguiente que tenga un {% if include.win %}ordenador{% else %}Mac{% endif %} antiguo.</p>
-    <p>{% if include.win %}Escribo estas guías gratis.{% else %}Pruebo cada app en Macs antiguos de verdad y escribo las guías gratis.{% endif %} Si alguna te ha ahorrado horas, puedes apoyar el proyecto con lo que quieras.</p>
+    <p>{% if include.win %}Legacy lo hace una sola persona y las guías son gratis.{% else %}Legacy lo hace una sola persona, desde un MacBook Pro de 2013 con Catalina en el que prueba las apps.{% endif %} Si te ha ahorrado horas, puedes apoyarlo con lo que quieras <strong>y decirme en el mensaje qué app quieres que funcione después.</strong></p>
     {%- else %}
     <h2 id="star-t">Did this help?</h2>
     <p>Give it a star on GitHub: it's free and helps the next person with an old {% if include.win %}computer{% else %}Mac{% endif %} find it.</p>
-    <p>{% if include.win %}I write these guides for free.{% else %}I test every app on real old Macs and write the guides for free.{% endif %} If one saved you hours, you can support the project with whatever you like.</p>
+    <p>{% if include.win %}Legacy is made by one person, and the guides are free.{% else %}Legacy is made by one person, on a 2013 MacBook Pro running Catalina where the apps get tested.{% endif %} If it saved you hours, you can support it with whatever you like <strong>and tell me in your message which app you want working next.</strong></p>
+    {%- endif %}
+    {%- include donar-meta.html es=include.es %}
+    {%- if dn.gracias and dn.gracias.size > 0 %}
+    <p class="star__gracias">{% if include.es %}Gracias a{% else %}Thanks to{% endif %} {{ dn.gracias | join: ", " }}.</p>
     {%- endif %}
   </div>
   <div class="star__cta">

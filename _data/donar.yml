@@ -1,0 +1,9 @@
+# Meta de Ko-fi y lista de gracias que salen en la caja «¿Te ha servido?» y en la franja tras la descarga.
+# Al recibir una donación: sube «conseguido» (en euros) y, si la persona dejó su nombre visible en Ko-fi, añádelo a «gracias».
+# Sin «objetivo» no se enseña la barra; con «gracias» vacía no sale la lista.
+meta:
+  es: un Mac con Mojave para probar las guías
+  en: a Mac running Mojave to test the guides
+  objetivo: 100
+  conseguido: 0
+gracias: []

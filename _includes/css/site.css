@@ -406,6 +406,42 @@ code, pre, kbd { font-family: var(--mono); }
 .donar-paso__btn { display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 999px; color: var(--accent); font-weight: 600; text-decoration: none; box-shadow: inset 0 0 0 1.5px var(--accent); transition: background-color .2s var(--ease), color .2s var(--ease); }
 .donar-paso__btn svg { fill: currentColor; }
 .donar-paso__btn:hover { background: var(--accent); color: var(--accent-ink); }
+.doc .donar-paso p { margin: 0; flex: 1 1 260px; max-width: none; color: inherit; font-size: inherit; }
+/* meta de Ko-fi (_includes/donar-meta.html, datos en _data/donar.yml): barra de 4 tramos tipo videojuego.
+   --p = lo conseguido, --g = lo que llenan 5 € (se ve en rayas al pasar por «Donar», .is-preview la pone donar.js). */
+.meta-donar { margin-top: 18px; max-width: 56ch; }
+.meta-donar[data-paso] { flex-basis: 100%; max-width: none; margin-top: 2px; }
+.meta-donar__txt { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 16px; flex-wrap: wrap; font-size: 13.5px; color: var(--muted); margin-bottom: 9px; }
+.meta-donar__num { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.meta-donar__num b { display: inline-block; font-weight: 700; color: var(--accent); }
+.meta-donar__bar { position: relative; height: 12px; margin-right: 22px; border-radius: 999px; background: var(--line); }
+.meta-donar__fill, .meta-donar__ghost { position: absolute; left: 0; top: 0; bottom: 0; border-radius: inherit; }
+.meta-donar__fill { width: var(--p); min-width: 12px; background: linear-gradient(90deg, #0a66c2, #2b8af0); box-shadow: 0 0 0 0 rgba(43, 138, 240, 0); transition: width 1.4s var(--ease), box-shadow .4s var(--ease); overflow: hidden; }
+.meta-donar__fill::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; left: 0; background: linear-gradient(100deg, transparent 20%, rgba(255, 255, 255, .55) 50%, transparent 80%); transform: translateX(-120%); }
+.meta-donar.is-in .meta-donar__fill::after { animation: meta-brillo 2.6s var(--ease) .9s infinite; }
+@keyframes meta-brillo { 0% { transform: translateX(-120%); } 45%, 100% { transform: translateX(120%); } }
+.meta-donar__ghost { width: calc(var(--p) + var(--g)); min-width: calc(12px + var(--g)); opacity: 0; background: repeating-linear-gradient(-45deg, rgba(10, 102, 194, .38) 0 6px, rgba(10, 102, 194, .16) 6px 12px); background-size: 17px 17px; transition: opacity .25s var(--ease), transform .45s var(--ease); transform-origin: left; transform: scaleX(.6); }
+.meta-donar.is-preview .meta-donar__ghost { opacity: 1; transform: none; animation: meta-rayas .8s linear infinite; }
+.meta-donar.is-preview .meta-donar__fill { box-shadow: 0 0 14px 2px rgba(43, 138, 240, .45); }
+@keyframes meta-rayas { to { background-position: 17px 0; } }
+.meta-donar__tick { position: absolute; top: 50%; width: 4px; height: 4px; margin: -2px 0 0 -2px; border-radius: 999px; background: #fff; opacity: .9; transition: transform .4s var(--ease), background-color .4s var(--ease); }
+.meta-donar__tick.is-on { background: #fff; transform: scale(1.6); }
+.meta-donar__goal { position: absolute; right: -24px; top: 50%; width: 20px; height: 20px; margin-top: -10px; fill: var(--line); transition: fill .4s var(--ease), transform .5s cubic-bezier(0.34, 1.6, 0.64, 1); }
+.meta-donar.is-preview .meta-donar__goal { fill: var(--accent); transform: scale(1.15) rotate(-6deg); }
+.meta-donar__goal.is-on { fill: var(--accent); }
+.meta-donar.is-armed .meta-donar__fill { width: 0; transition: none; }
+.meta-donar__hint, .doc .meta-donar__hint, .star .meta-donar__hint, .doc .star .meta-donar__hint { margin: 8px 0 0; font-size: 13px; color: var(--muted); }
+.meta-donar__hint--pre, .doc .meta-donar__hint--pre, .star .meta-donar__hint--pre, .doc .star .meta-donar__hint--pre { display: none; color: var(--accent); font-weight: 600; }
+.meta-donar.is-preview .meta-donar__hint--pre { display: block; animation: meta-pop-in .35s var(--ease); }
+.meta-donar.is-preview .meta-donar__hint:not(.meta-donar__hint--pre) { display: none; }
+@keyframes meta-pop-in { from { opacity: 0; transform: translateY(3px); } }
+.meta-donar .is-pop { animation: meta-pop .5s cubic-bezier(0.34, 1.6, 0.64, 1); }
+@keyframes meta-pop { 40% { transform: scale(1.35); } }
+@media (prefers-reduced-motion: reduce) {
+  .meta-donar__fill, .meta-donar__ghost, .meta-donar__goal { transition: none; }
+  .meta-donar.is-in .meta-donar__fill::after, .meta-donar.is-preview .meta-donar__ghost, .meta-donar.is-preview .meta-donar__hint--pre, .meta-donar .is-pop { animation: none; }
+}
+.star .star__gracias, .doc .star .star__gracias { margin-top: 12px; font-size: 13.5px; }
 /* ventana de donar (assets/donar.js): panel de Ko-fi encima de la página */
 .kofi { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; padding: 16px; background: rgba(29, 29, 31, .45); }
 .kofi__box { width: min(420px, 100%); display: flex; flex-direction: column; background: #fff; border-radius: var(--radius-lg); box-shadow: 0 30px 80px -30px rgba(0, 0, 0, .5); overflow: hidden; }
@@ -415,6 +451,15 @@ code, pre, kbd { font-family: var(--mono); }
 .kofi__ico { display: grid; place-items: center; width: 36px; height: 36px; border: 0; border-radius: 999px; background: transparent; color: var(--ink); cursor: pointer; }
 .kofi__ico:hover { background: rgba(29, 29, 31, 0.08); }
 .sec--star { padding: 0 0 64px; border-top: 0; }
+/* al llegar a la caja (faq.js pone .is-in solo si empezó fuera de pantalla): un halo azul suave una vez,
+   el subrayado de la frase en negrita se pinta como un rotulador y el corazón de «Donar» late dos veces */
+.star--armed.is-in { animation: star-llama 1.8s var(--ease) .15s 1; }
+@keyframes star-llama { 0% { box-shadow: 0 1px 0 var(--line), 0 0 0 0 rgba(10, 102, 194, 0); } 35% { box-shadow: 0 1px 0 var(--line), 0 0 0 7px rgba(10, 102, 194, .16); } 100% { box-shadow: 0 1px 0 var(--line), 0 0 0 14px rgba(10, 102, 194, 0); } }
+.star .star__txt strong { background: linear-gradient(rgba(10, 102, 194, .13), rgba(10, 102, 194, .13)) no-repeat 0 88% / 100% .5em; }
+.star--armed .star__txt strong { background-size: 0 .5em; }
+.star--armed.is-in .star__txt strong { background-size: 100% .5em; transition: background-size 1.1s var(--ease) .7s; }
+.star--armed.is-in .btn--donar .btn__ico svg { animation: beat .7s var(--ease) 1.6s 2; }
+@media (prefers-reduced-motion: reduce) { .star--armed.is-in, .star--armed.is-in .btn--donar .btn__ico svg { animation: none; } .star--armed .star__txt strong { background-size: 100% .5em; transition: none; } }
 @media (max-width: 360px) { .bar nav { gap: 10px; } .bar nav .bar__donar { padding-inline: 10px; } }
 
 /* FAQ accordions (built from the Markdown "**Question**" paragraphs by faq.js, or written as <details> on the home page) */
