@@ -76,7 +76,13 @@ mac-antiguo/claude/README.en.md:
   a: Yes, with VS Code 1.94.2 or 1.97.2 and the Claude Code extension 1.0.31. See the VS Code guide.
 mac-antiguo/claude-code/README.md:
 - q: ¿Qué versión de macOS necesita Claude Code?
-  a: Oficialmente macOS 13.0 o superior. En Catalina (10.15) funciona con el método de esta web; en Big Sur y Monterey debería, pero no está probado.
+  a: Oficialmente macOS 13.0 o superior. En Catalina (10.15) funciona con el método de esta web, probado. En Monterey el oficial puede abrir sin cambios, y en Big Sur necesita las librerías puente; en esos dos no lo hemos probado.
+- q: ¿Cuál es la última versión de Claude Code para macOS Big Sur?
+  a: 'La 2.1.112 es la última oficial que abre sin cambios. Desde la 2.1.113 sale Symbol not found: _ubrk_clone. Para usar la actual, enlázala con el script de esta página.'
+- q: ¿Funciona el Claude Code oficial en macOS Monterey?
+  a: 'Anthropic no le da soporte, pero a la 2.1.358 no le falta ninguna función de Monterey y hay usuarios que lo tienen funcionando. La 2.1.257 es la excepción: se cierra con _DNSServiceGetAddrInfoEx.'
+- q: ¿Se puede usar Claude Code en macOS Mojave?
+  a: La 2.1.112 con Node 20, y solo con modelos anteriores como Opus 4.6. Lo hemos comprobado leyendo los archivos, no en un Mac con Mojave.
 - q: ¿Funciona Claude Code con Opus 5.5 en un Mac antiguo?
   a: Sí en Catalina, con el binario nativo actual (2.1.355) enlazado a dylibs puente. La 2.1.112 sola solo sirve para modelos anteriores, porque el servidor pide la 2.1.280 o superior para los nuevos.
 - q: ¿Y Claude Opus 5.6 y Sonnet 5.6?
@@ -87,7 +93,13 @@ mac-antiguo/claude-code/README.md:
   a: Ver Claude Desktop en un Mac antiguo.
 mac-antiguo/claude-code/README.en.md:
 - q: Which macOS version does Claude Code need?
-  a: Officially macOS 13.0 or later. On Catalina (10.15) it works with this site's method; on Big Sur and Monterey it should, but it's untested.
+  a: Officially macOS 13.0 or later. On Catalina (10.15) it works with this site's method, tested. On Monterey the official one can open unchanged, and on Big Sur it needs the bridge dylibs; we haven't tested those two.
+- q: What is the last Claude Code version for macOS Big Sur?
+  a: '2.1.112 is the last official one that opens unchanged. From 2.1.113 on you get Symbol not found: _ubrk_clone. To use the current one, link it with the script on this page.'
+- q: Does the official Claude Code work on macOS Monterey?
+  a: 'Anthropic doesn''t support it, but 2.1.358 misses no function on Monterey and some users have it running. 2.1.257 is the exception: it quits with _DNSServiceGetAddrInfoEx.'
+- q: Can I use Claude Code on macOS Mojave?
+  a: 2.1.112 with Node 20, and only with older models such as Opus 4.6. We checked it by reading the files, not on a Mac with Mojave.
 - q: Does Claude Code work with Opus 5.5 on an old Mac?
   a: Yes on Catalina, with the current native binary (2.1.355) linked to bridge dylibs. 2.1.112 on its own only works with older models, because the server wants 2.1.280 or later for new ones.
 - q: What about Claude Opus 5.6 and Sonnet 5.6?
@@ -120,7 +132,7 @@ mac-antiguo/navegadores/README.md:
 - q: ¿Cuál es la última versión de Chrome para Mojave o High Sierra?
   a: Chrome 116.0.5845.187. Desde la 117 pide macOS 10.15.
 - q: ¿Cuál es la última versión de Chrome para Big Sur? ¿Y para Monterey?
-  a: 'Big Sur: Chrome 138. Monterey: Chrome 150.'
+  a: 'Big Sur: Chrome 138.0.7204.184. Monterey: Chrome 150.0.7871.125. Los dos se pueden descargar aún del servidor de Google, con los enlaces de esta página.'
 - q: ¿Qué navegador es más seguro en un Mac antiguo?
   a: 'Firefox: el actual en 10.15 o superior, y Firefox 115 ESR (parches hasta marzo de 2027) en 10.12–10.14.'
 - q: ¿Cuál es la última versión de Microsoft Edge para Monterey o Big Sur?
@@ -132,7 +144,7 @@ mac-antiguo/navegadores/README.md:
 - q: ¿Funciona claude.ai en un Mac antiguo?
   a: Sí, en cualquiera de estos navegadores. Para la app de escritorio, ver Claude Desktop en un Mac antiguo.
 - q: ¿Puedo descargar todavía Chrome 128 para Catalina (o Chrome 138 para Big Sur)?
-  a: 'De Google no: solo ofrece el Chrome actual, que no se instala en un macOS antiguo. Si ya tienes Chrome, se queda en la última versión de tu sistema. Si no, instala el Firefox actual (Catalina, Big Sur, Monterey) o Firefox 115 ESR (de Sierra a Mojave) desde firefox.com. Evita las webs de descargas no oficiales de Chrome.'
+  a: 'Sí, del propio servidor de Google. Su página de descarga solo enseña el Chrome actual, pero su servicio de actualizaciones sigue dando la 128 para Catalina, la 138 para Big Sur, la 150 para Monterey y la 116 para High Sierra y Mojave. Los enlaces y sus SHA-256 están en la tabla de arriba. Ya no reciben parches: para el día a día es más seguro Firefox.'
 - q: Chrome dice que necesito un macOS más nuevo para recibir actualizaciones. ¿Sigue funcionando?
   a: Sí. Chrome sigue abriendo en la última versión de tu sistema (128 en Catalina, 138 en Big Sur, 150 en Monterey, 116 en High Sierra y Mojave), pero ya no recibe parches de seguridad. Para navegar a diario en un Mac antiguo, Firefox es la opción más segura.
 mac-antiguo/navegadores/README.en.md:
@@ -141,7 +153,7 @@ mac-antiguo/navegadores/README.en.md:
 - q: What is the last Chrome version for Mojave or High Sierra?
   a: Chrome 116.0.5845.187. From 117 on it needs macOS 10.15.
 - q: What is the last Chrome version for Big Sur? And for Monterey?
-  a: 'Big Sur: Chrome 138. Monterey: Chrome 150.'
+  a: 'Big Sur: Chrome 138.0.7204.184. Monterey: Chrome 150.0.7871.125. Both can still be downloaded from Google''s server, with the links on this page.'
 - q: Which browser is safest on an old Mac?
   a: 'Firefox: the current one on 10.15 or later, and Firefox 115 ESR (patched until March 2027) on 10.12–10.14.'
 - q: What is the last Microsoft Edge for Monterey or Big Sur?
@@ -153,7 +165,7 @@ mac-antiguo/navegadores/README.en.md:
 - q: Does claude.ai work on an old Mac?
   a: Yes, in any of these browsers. For the desktop app, see Claude Desktop on an old Mac.
 - q: Can I still download Chrome 128 for Catalina (or Chrome 138 for Big Sur)?
-  a: 'Not from Google: it only offers the current Chrome, which won''t install on an old macOS. If Chrome is already installed it stays on the last version for your system. If it isn''t, install current Firefox (Catalina, Big Sur, Monterey) or Firefox 115 ESR (Sierra to Mojave) from firefox.com. Avoid unofficial Chrome download sites.'
+  a: 'Yes, from Google''s own server. Its download page only shows current Chrome, but its update service still hands out 128 for Catalina, 138 for Big Sur, 150 for Monterey and 116 for High Sierra and Mojave. The links and their SHA-256 are in the table above. They no longer get patches: Firefox is safer for daily browsing.'
 - q: Chrome says I need a newer macOS to get updates. Does it still work?
   a: Yes. Chrome keeps opening on the last version for your system (128 on Catalina, 138 on Big Sur, 150 on Monterey, 116 on High Sierra and Mojave), but it no longer gets security fixes. For daily browsing on an old Mac, Firefox is the safer choice.
 mac-antiguo/vscode/README.md:
@@ -286,7 +298,7 @@ mac-antiguo/big-sur/README.md:
 - q: ¿Cuál es el último GitHub Desktop para Big Sur?
   a: GitHub Desktop 3.5.2. Sigue en el servidor de descargas de GitHub, firmado y notarizado (enlace y pasos).
 - q: ¿Funciona Claude Code en Big Sur?
-  a: 'No lo hemos probado en Big Sur. El mismo método de Catalina debería servir: instala la 2.1.112 por npm y pídele a Claude Code que adapte el script a tu sistema con el prompt de esta web.'
+  a: La última que abre sin cambios es la 2.1.112. A la actual le faltan 17 funciones en Big Sur y las añade el script de esta web, en Intel y en M1. Lo hemos comprobado en los archivos, no en un Mac con Big Sur.
 - q: ¿Tengo que actualizar macOS?
   a: 'No. Esta web nunca lo recomienda: se adaptan las apps al sistema que tienes.'
 - q: ¿Cuál es el último Xcode para macOS 11 Big Sur?
@@ -303,7 +315,7 @@ mac-antiguo/big-sur/README.en.md:
 - q: What is the last GitHub Desktop for Big Sur?
   a: GitHub Desktop 3.5.2. It is still on GitHub's download server, signed and notarized (link and steps).
 - q: Does Claude Code work on Big Sur?
-  a: 'We haven''t tested it on Big Sur. The Catalina method should work: install 2.1.112 from npm and ask Claude Code to adapt the script to your system with this site''s prompt.'
+  a: The last one that opens unchanged is 2.1.112. The current one misses 17 functions on Big Sur, and this site's script adds them, on Intel and M1. We checked it in the files, not on a Mac with Big Sur.
 - q: Do I have to upgrade macOS?
   a: 'No. This site never recommends it: the apps are adapted to the system you have.'
 - q: What is the last Xcode for macOS 11 Big Sur?
@@ -324,7 +336,7 @@ mac-antiguo/monterey/README.md:
 - q: ¿Cuál es el último GitHub Desktop para Monterey?
   a: GitHub Desktop 3.6.7. Sigue en el servidor de descargas de GitHub, firmado y notarizado (enlace y pasos).
 - q: ¿Funciona Claude Code en Monterey?
-  a: 'No lo hemos probado en Monterey. El mismo método de Catalina debería servir: instala la 2.1.112 por npm y pídele a Claude Code que adapte el script a tu sistema con el prompt de esta web.'
+  a: 'Sí, según lo que hemos comprobado. Anthropic pide macOS 13, pero a la versión actual no le falta ninguna función en Monterey, y hay usuarios que la tienen funcionando. Instálala con npm. Si sale _DNSServiceGetAddrInfoEx, tienes la 2.1.257: instala la actual. No lo hemos probado en un Mac con Monterey.'
 - q: ¿Tengo que actualizar macOS?
   a: 'No. Esta web nunca lo recomienda: se adaptan las apps al sistema que tienes.'
 - q: ¿Cuál es el último Xcode para macOS 12 Monterey?
@@ -345,7 +357,7 @@ mac-antiguo/monterey/README.en.md:
 - q: What is the last GitHub Desktop for Monterey?
   a: GitHub Desktop 3.6.7. It is still on GitHub's download server, signed and notarized (link and steps).
 - q: Does Claude Code work on Monterey?
-  a: 'We haven''t tested it on Monterey. The Catalina method should work: install 2.1.112 from npm and ask Claude Code to adapt the script to your system with this site''s prompt.'
+  a: 'Yes, from what we checked. Anthropic asks for macOS 13, but the current version misses no function on Monterey, and some users have it running. Install it with npm. If you get _DNSServiceGetAddrInfoEx, you have 2.1.257: install the current one. We haven''t tested it on a Mac with Monterey.'
 - q: Do I have to upgrade macOS?
   a: 'No. This site never recommends it: the apps are adapted to the system you have.'
 - q: What is the last Xcode for macOS 12 Monterey?
@@ -362,7 +374,7 @@ mac-antiguo/mojave/README.md:
 - q: ¿Cuál es el último GitHub Desktop para Mojave?
   a: GitHub Desktop 3.3.13. Sigue en el servidor de descargas de GitHub, firmado y notarizado (enlace y pasos).
 - q: ¿Funciona Claude Code en Mojave?
-  a: 'No lo hemos probado. El problema empieza en Node.js: la 2.1.112 necesita Node 18 y sus binarios oficiales piden 10.15.'
+  a: 'La 2.1.112 debería abrir con Node 20 instalado con nvm: no le falta ninguna función en Mojave, aunque Node pida oficialmente 10.15. Sirve para modelos anteriores, como Opus 4.6. No lo hemos probado en un Mac con Mojave.'
 - q: ¿Tengo que actualizar macOS?
   a: 'No. Esta web nunca lo recomienda: se adaptan las apps al sistema que tienes.'
 - q: ¿Cuál es el último Xcode para macOS 10.14 Mojave?
@@ -379,7 +391,7 @@ mac-antiguo/mojave/README.en.md:
 - q: What is the last GitHub Desktop for Mojave?
   a: GitHub Desktop 3.3.13. It is still on GitHub's download server, signed and notarized (link and steps).
 - q: Does Claude Code work on Mojave?
-  a: 'We haven''t tested it. The problem starts with Node.js: 2.1.112 needs Node 18, whose official binaries need 10.15.'
+  a: '2.1.112 should open with Node 20 installed through nvm: it misses no function on Mojave, even though Node officially asks for 10.15. It works with older models such as Opus 4.6. We haven''t tested it on a Mac with Mojave.'
 - q: Do I have to upgrade macOS?
   a: 'No. This site never recommends it: the apps are adapted to the system you have.'
 - q: What is the last Xcode for macOS 10.14 Mojave?
@@ -396,7 +408,7 @@ mac-antiguo/high-sierra/README.md:
 - q: ¿Cuál es el último GitHub Desktop para High Sierra?
   a: GitHub Desktop 3.3.13. Sigue en el servidor de descargas de GitHub, firmado y notarizado (enlace y pasos).
 - q: ¿Funciona Claude Code en High Sierra?
-  a: 'No lo hemos probado. El problema empieza en Node.js: la 2.1.112 necesita Node 18 y sus binarios oficiales piden 10.15.'
+  a: No es fácil. La 2.1.112 pide Node 18, y tanto Node 18 como Node 20 se cierran en High Sierra con ___chkstk_darwin. Usa claude.ai en Firefox 115 ESR.
 - q: ¿Tengo que actualizar macOS?
   a: 'No. Esta web nunca lo recomienda: se adaptan las apps al sistema que tienes.'
 - q: ¿Cuál es el último Xcode para macOS 10.13 High Sierra?
@@ -413,7 +425,7 @@ mac-antiguo/high-sierra/README.en.md:
 - q: What is the last GitHub Desktop for High Sierra?
   a: GitHub Desktop 3.3.13. It is still on GitHub's download server, signed and notarized (link and steps).
 - q: Does Claude Code work on High Sierra?
-  a: 'We haven''t tested it. The problem starts with Node.js: 2.1.112 needs Node 18, whose official binaries need 10.15.'
+  a: Not easily. 2.1.112 needs Node 18, and both Node 18 and Node 20 quit on High Sierra with ___chkstk_darwin. Use claude.ai in Firefox 115 ESR.
 - q: Do I have to upgrade macOS?
   a: 'No. This site never recommends it: the apps are adapted to the system you have.'
 - q: What is the last Xcode for macOS 10.13 High Sierra?
@@ -476,7 +488,7 @@ mac-antiguo/node/README.md:
 - q: ¿Cuál es el último Node.js para macOS Catalina?
   a: 'Oficialmente Node 20, que pide macOS 10.15. En la práctica Node 22 también funciona en Catalina: usamos la 22.23.4, instalada con nvm, para Claude Code y Codex CLI.'
 - q: ¿Cuál es el último Node.js para Mojave o High Sierra?
-  a: Node 16, cuyos binarios oficiales piden macOS 10.13. Desde Node 18 piden 10.15, así que herramientas que necesitan Node 18, como Claude Code, no se instalan tal cual.
+  a: Oficialmente Node 16 en los dos. En Mojave, los archivos de Node 18.20.8 y 20.19.6 no piden ninguna función que falte, así que deberían abrir si los instalas con nvm, aunque sus notas digan 10.15. En High Sierra se cierran con ___chkstk_darwin. Node 22 no abre en ninguno de los dos. Lo hemos comprobado en los archivos, no en un Mac.
 - q: ¿Qué Node.js funciona en Big Sur y Monterey?
   a: Node 22, una rama LTS, cuyos binarios oficiales piden macOS 11.0. Desde Node 24 piden macOS 13.5.
 - q: ¿Por qué falla el instalador de nodejs.org en mi Mac antiguo?
@@ -485,7 +497,7 @@ mac-antiguo/node/README.en.md:
 - q: What is the last Node.js for macOS Catalina?
   a: 'Officially Node 20, which asks for macOS 10.15. In practice Node 22 also runs on Catalina: we use 22.23.4, installed with nvm, for Claude Code and Codex CLI.'
 - q: What is the last Node.js for Mojave or High Sierra?
-  a: Node 16, whose official binaries ask for macOS 10.13. From Node 18 they ask for 10.15, so tools that need Node 18, like Claude Code, won't install as is.
+  a: Officially Node 16 on both. On Mojave, the files of Node 18.20.8 and 20.19.6 ask for no missing function, so they should open if you install them with nvm, even though their notes say 10.15. On High Sierra they quit with ___chkstk_darwin. Node 22 opens on neither. We checked it in the files, not on a Mac.
 - q: What Node.js works on Big Sur and Monterey?
   a: Node 22, an LTS line, whose official binaries ask for macOS 11.0. From Node 24 they ask for macOS 13.5.
 - q: Why does the nodejs.org installer fail on my old Mac?
@@ -494,7 +506,7 @@ mac-antiguo/codex/README.md:
 - q: ¿Funciona Codex CLI en macOS Catalina?
   a: 'Sí, sin parches: npm install -g @openai/codex instala el binario oficial, que pide macOS 10.12. Probamos el inicio de sesión y codex exec en 10.15.7.'
 - q: ¿Funciona Codex CLI en Mojave o High Sierra?
-  a: 'No lo hemos probado, pero nada debería impedirlo: el binario pide 10.12 y el paquete necesita Node 16, cuyos binarios oficiales piden 10.13.'
+  a: 'La versión actual no: usa funciones que llegaron con Catalina. La última que las evita es la 0.152.1 en Mojave y la 0.94.0 en High Sierra. Los modelos más nuevos pueden exigir un Codex más reciente. Lo hemos comprobado en los archivos, no en un Mac.'
 - q: ¿Por qué no funciona el modo voz de Codex en mi Mac?
   a: Los archivos de voz del paquete piden macOS 14.0. El resto de Codex no los usa.
 - q: ¿Codex o Claude Code en un Mac antiguo?
@@ -503,7 +515,7 @@ mac-antiguo/codex/README.en.md:
 - q: Does Codex CLI work on macOS Catalina?
   a: 'Yes, with no patch: npm install -g @openai/codex installs the official binary, which asks for macOS 10.12. We tested signing in and codex exec on 10.15.7.'
 - q: Does Codex CLI work on Mojave or High Sierra?
-  a: 'We haven''t tested it, but nothing should stop it: the binary asks for 10.12 and the package needs Node 16, whose official binaries ask for 10.13.'
+  a: 'Not the current version: it uses functions that arrived with Catalina. The last one that avoids them is 0.152.1 on Mojave and 0.94.0 on High Sierra. The newest models may require a more recent Codex. We checked it in the files, not on a Mac.'
 - q: Why doesn't Codex voice mode work on my Mac?
   a: The voice files in the package ask for macOS 14.0. The rest of Codex does not use them.
 - q: Codex or Claude Code on an old Mac?
@@ -1470,7 +1482,7 @@ macos-catalina/claude-code/README.md:
 - q: ¿Hay que actualizar macOS para usar Claude Code?
   a: No. Esta guía funciona en macOS 10.15.7 sin actualizar, sin OpenCore y sin desactivar SIP.
 - q: ¿Funciona Claude Code en Big Sur, Monterey o Mojave?
-  a: No lo hemos probado. En Big Sur y Monterey el mismo método debería servir; en Mojave y High Sierra es más difícil porque falta Node 18. Lo que sabemos de cada sistema está en Claude Code en un Mac antiguo.
+  a: No lo hemos probado. En Monterey el oficial debería abrir sin cambios, en Big Sur sirve el mismo script y en Mojave la 2.1.112 debería abrir con Node 20. Lo que sabemos de cada sistema está en Claude Code en un Mac antiguo.
 macos-catalina/claude-code/README.en.md:
 - q: Can Claude Code run on macOS Catalina?
   a: Yes. The official build needs macOS 13, but on macOS 10.15.7 Catalina the official native binary (tested with 2.1.355, December 2026) runs relinked to three bridge dylibs that actualizar-claude-code.sh builds on your own Mac, and it answers with Claude Opus 5.6. No macOS upgrade, no SIP changes.
@@ -1491,7 +1503,7 @@ macos-catalina/claude-code/README.en.md:
 - q: Do I have to upgrade macOS to use Claude Code?
   a: No. This guide works on macOS 10.15.7 without upgrading, without OpenCore and without disabling SIP.
 - q: Does Claude Code run on Big Sur, Monterey or Mojave?
-  a: We haven't tested it. On Big Sur and Monterey the same method should work; on Mojave and High Sierra it's harder because Node 18 is missing. What we know about each system is in Claude Code on an old Mac.
+  a: We haven't tested it. On Monterey the official one should open unchanged, on Big Sur the same script applies, and on Mojave 2.1.112 should open with Node 20. What we know about each system is in Claude Code on an old Mac.
 macos-catalina/claude-desktop/README.md:
 - q: ¿Funciona la app de escritorio de Claude en macOS Catalina?
   a: 'La oficial no: pide macOS 13 (Electron 45 y un complemento en Swift). Este port reconstruye el mismo código de la app sobre Electron 32.3.3, el último Electron que funciona en 10.15, a partir de la app oficial que descargas tú. Probado con Claude Desktop 19.56994.1 en diciembre de 2026.'

@@ -9,10 +9,10 @@
 | macOS | claude.ai (web) | Claude Desktop (app) | Claude Code |
 |---|---|---|---|
 | 13 Ventura or later | ✅ | ✅ Official | ✅ Official |
-| 12 Monterey | ✅ Current Firefox | ❔ [Catalina port](../claude-desktop/README.en.md), untested | ❔ [Same method as Catalina](../claude-code/README.en.md), untested |
-| 11 Big Sur | ✅ Current Firefox | ❔ Catalina port, untested | ❔ Same method, untested |
+| 12 Monterey | ✅ Current Firefox | ❔ [Catalina port](../claude-desktop/README.en.md), untested | 📚 [The official one should open as is](../claude-code/README.en.md), untested on a Mac |
+| 11 Big Sur | ✅ Current Firefox | ❔ Catalina port, untested | ❔ [With the bridge dylib script](../claude-code/README.en.md), untested |
 | **10.15 Catalina** | ✅ Current Firefox | ✅ [Electron 32 port](../../macos-catalina/claude-desktop/README.en.md) | ✅ [Current official binary + bridge dylibs](../../macos-catalina/claude-code/README.en.md), with Opus 5.6, Sonnet 5.6 and Opus 5.5 |
-| 10.14 Mojave / 10.13 High Sierra | ✅ Firefox 115 ESR | ❌ No port | ❔ Hard (no Node 18) |
+| 10.14 Mojave / 10.13 High Sierra | ✅ Firefox 115 ESR | ❌ No port | ❔ Mojave: 2.1.112 with Node 20, untested · High Sierra: ❌ |
 
 **What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
 

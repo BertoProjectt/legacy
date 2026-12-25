@@ -9,10 +9,10 @@
 | macOS | claude.ai (web) | Claude Desktop (app) | Claude Code |
 |---|---|---|---|
 | 13 Ventura o superior | ✅ | ✅ Oficial | ✅ Oficial |
-| 12 Monterey | ✅ Firefox actual | ❔ [Port de Catalina](../claude-desktop/), sin probar | ❔ [Mismo método que Catalina](../claude-code/), sin probar |
-| 11 Big Sur | ✅ Firefox actual | ❔ Port de Catalina, sin probar | ❔ Mismo método, sin probar |
+| 12 Monterey | ✅ Firefox actual | ❔ [Port de Catalina](../claude-desktop/), sin probar | 📚 [El oficial debería abrir tal cual](../claude-code/), sin probar en un Mac |
+| 11 Big Sur | ✅ Firefox actual | ❔ Port de Catalina, sin probar | ❔ [Con el script de dylibs puente](../claude-code/), sin probar |
 | **10.15 Catalina** | ✅ Firefox actual | ✅ [Port a Electron 32](../../macos-catalina/claude-desktop/) | ✅ [Binario oficial actual + dylibs puente](../../macos-catalina/claude-code/), con Opus 5.6, Sonnet 5.6 y Opus 5.5 |
-| 10.14 Mojave / 10.13 High Sierra | ✅ Firefox 115 ESR | ❌ No hay port | ❔ Difícil (falta Node 18) |
+| 10.14 Mojave / 10.13 High Sierra | ✅ Firefox 115 ESR | ❌ No hay port | ❔ Mojave: 2.1.112 con Node 20, sin probar · High Sierra: ❌ |
 
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
 

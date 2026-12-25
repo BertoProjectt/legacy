@@ -8,15 +8,15 @@
 
 ## Última versión de Chrome y Firefox para cada macOS
 
-| macOS | Última Chrome | Firefox | Recomendación |
+| macOS | Último Chrome, de Google | Firefox | Recomendación |
 |---|---|---|---|
-| **10.11 El Capitan** | 103 | 78.15 ESR (sin parches desde 2021) | **Firefox 78.15 ESR**, con cuidado ([ver](../sierra/)) |
-| **10.12 Sierra** | 103 | 115 ESR | **Firefox 115 ESR** |
-| **10.13 High Sierra** | 116.0.5845.187 | 115 ESR | **Firefox 115 ESR** |
-| **10.14 Mojave** | 116.0.5845.187 | 115 ESR | **Firefox 115 ESR** |
-| **10.15 Catalina** | 128 (128.0.6613.138) | Actual (162) | **Firefox actual** |
-| **11 Big Sur** | 138 | Actual | **Firefox actual** |
-| **12 Monterey** | 150 | Actual | **Firefox actual** (o Chrome 150 mientras sirva) |
+| **10.11 El Capitan** | 103.0.5060.134 · [.dmg](https://dl.google.com/release2/chrome/fnc67wptv5dybsdbrounkk36mu_103.0.5060.134/GoogleChrome-103.0.5060.134.dmg) | 78.15 ESR (sin parches desde 2021) | **Firefox 78.15 ESR**, con cuidado ([ver](../sierra/)) |
+| **10.12 Sierra** | 103.0.5060.134 · [.dmg](https://dl.google.com/release2/chrome/fnc67wptv5dybsdbrounkk36mu_103.0.5060.134/GoogleChrome-103.0.5060.134.dmg) | 115 ESR | **Firefox 115 ESR** |
+| **10.13 High Sierra** | 116.0.5845.187 · [.dmg](https://dl.google.com/release2/chrome/acmm55cy3sg73rcub4rfcdfjjmza_116.0.5845.187/GoogleChrome-116.0.5845.187.dmg) | 115 ESR | **Firefox 115 ESR** |
+| **10.14 Mojave** | 116.0.5845.187 · [.dmg](https://dl.google.com/release2/chrome/acmm55cy3sg73rcub4rfcdfjjmza_116.0.5845.187/GoogleChrome-116.0.5845.187.dmg) | 115 ESR | **Firefox 115 ESR** |
+| **10.15 Catalina** | 128.0.6613.138 · [.dmg](https://dl.google.com/release2/chrome/gtm24cqmnwgcp7dtscvlmsbrwa_128.0.6613.138/GoogleChrome-128.0.6613.138.dmg) · ✅ [159 adaptado](../../macos-catalina/chrome-actual/) | Actual (162) | **Firefox actual** |
+| **11 Big Sur** | 138.0.7204.184 · [.dmg](https://dl.google.com/release2/chrome/acvbvqaeyyrjo6kygs27pc5y27ea_138.0.7204.184/GoogleChrome-138.0.7204.184.dmg) | Actual | **Firefox actual** |
+| **12 Monterey** | 150.0.7871.125 · [.dmg](https://dl.google.com/release2/chrome/kjpfr4hhda65lyoxi6u4o42bke_150.0.7871.125/GoogleChrome-150.0.7871.125.dmg) | Actual | **Firefox actual** (o Chrome 150 mientras sirva) |
 | 13 Ventura o superior | Actual | Actual | La que prefieras |
 
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
@@ -40,7 +40,28 @@ Cuando Chrome deja de admitir tu macOS, se queda en la última versión compatib
 - **11 Big Sur → Chrome 138.**
 - **12 Monterey → Chrome 150.** La 151 ya no lo admite (julio de 2026).
 
-Google no ofrece descargas de versiones antiguas de Chrome. **No instales Chrome de webs de descargas no oficiales**: si ya lo tienes instalado, se queda en la última versión compatible; si no, usa Firefox.
+### Descargar Chrome 128, 138, 150 o 116 desde Google
+
+La página de descarga de Google solo muestra el Chrome actual, que no se instala en un macOS antiguo. Pero su servidor de actualizaciones sigue dando la última versión de cada sistema. Estos son los archivos que ofrece a cada macOS, preguntado el 25 de diciembre de 2026:
+
+| macOS | Instalador oficial | SHA-256 que da Google |
+|---|---|---|
+| OS X 10.10 Yosemite | [GoogleChrome-87.0.4280.88.dmg](https://dl.google.com/release2/chrome/fTu1vgNsG3M-ZXoynxnQUA_87.0.4280.88/GoogleChrome-87.0.4280.88.dmg) | `bf1fe9c0809833f13e558029f6e01d5ec8c1761b405b3b19e3f1cd2cdc4aea1a` |
+| 10.11 El Capitan, 10.12 Sierra | [GoogleChrome-103.0.5060.134.dmg](https://dl.google.com/release2/chrome/fnc67wptv5dybsdbrounkk36mu_103.0.5060.134/GoogleChrome-103.0.5060.134.dmg) | `cec46f072974f5eb82f660328d395cde5c3e6b2056e5ccba628a7af1c722123a` |
+| 10.13 High Sierra, 10.14 Mojave | [GoogleChrome-116.0.5845.187.dmg](https://dl.google.com/release2/chrome/acmm55cy3sg73rcub4rfcdfjjmza_116.0.5845.187/GoogleChrome-116.0.5845.187.dmg) | `9c338299144c8eabe355e2cfb740dfd1f3d8fe42732f2e015e9901c0b9c499aa` |
+| **10.15 Catalina** | [GoogleChrome-128.0.6613.138.dmg](https://dl.google.com/release2/chrome/gtm24cqmnwgcp7dtscvlmsbrwa_128.0.6613.138/GoogleChrome-128.0.6613.138.dmg) | `c1dea7dc078ac4a773fb95fd5f14e2d501f3981cb329180859c7378811e1b59b` |
+| 11 Big Sur (Intel, M1) | [GoogleChrome-138.0.7204.184.dmg](https://dl.google.com/release2/chrome/acvbvqaeyyrjo6kygs27pc5y27ea_138.0.7204.184/GoogleChrome-138.0.7204.184.dmg) | `28cf5f2b9cda5cd09d55f09137d6f447122f1fb5710a59f8128f5880e11df0f6` |
+| 12 Monterey (Intel, M1) | [GoogleChrome-150.0.7871.125.dmg](https://dl.google.com/release2/chrome/kjpfr4hhda65lyoxi6u4o42bke_150.0.7871.125/GoogleChrome-150.0.7871.125.dmg) | `ba531ef803fae5df550763bbbe12e7497f9d51f0bb5ea59de0668e1105c605a7` |
+
+1. Descarga el archivo de tu macOS y comprueba que es el auténtico. Si el resultado coincide con el de la tabla, no se ha modificado:
+
+```bash
+shasum -a 256 ~/Downloads/GoogleChrome-*.dmg
+```
+
+2. Abre el `.dmg` y arrastra **Google Chrome** a **Aplicaciones**.
+
+No hemos instalado estos archivos: los enlaces y los SHA-256 salen de la respuesta de Google. **Estas versiones ya no reciben parches de seguridad**, así que úsalas solo para lo que Firefox no haga bien. Y no instales Chrome de webs de descargas no oficiales.
 
 Para ver tu versión: menú **Chrome → Acerca de Google Chrome**, o en la Terminal:
 
@@ -79,7 +100,7 @@ La última oficial es Chrome 128 (128.0.6613.138); desde la 129 pide macOS 11. S
 Chrome 116.0.5845.187. Desde la 117 pide macOS 10.15.
 
 **¿Cuál es la última versión de Chrome para Big Sur? ¿Y para Monterey?**
-Big Sur: Chrome 138. Monterey: Chrome 150.
+Big Sur: Chrome 138.0.7204.184. Monterey: Chrome 150.0.7871.125. Los dos se pueden descargar aún del servidor de Google, con los enlaces de esta página.
 
 **¿Qué navegador es más seguro en un Mac antiguo?**
 Firefox: el actual en 10.15 o superior, y Firefox 115 ESR (parches hasta marzo de 2027) en 10.12–10.14.
@@ -97,7 +118,7 @@ Google no ha dado fecha. En diciembre de 2026 la versión actual sigue pidiendo 
 Sí, en cualquiera de estos navegadores. Para la app de escritorio, ver [Claude Desktop en un Mac antiguo](../claude-desktop/).
 
 **¿Puedo descargar todavía Chrome 128 para Catalina (o Chrome 138 para Big Sur)?**
-De Google no: solo ofrece el Chrome actual, que no se instala en un macOS antiguo. Si ya tienes Chrome, se queda en la última versión de tu sistema. Si no, instala el Firefox actual (Catalina, Big Sur, Monterey) o Firefox 115 ESR (de Sierra a Mojave) desde firefox.com. Evita las webs de descargas no oficiales de Chrome.
+Sí, del propio servidor de Google. Su página de descarga solo enseña el Chrome actual, pero su servicio de actualizaciones sigue dando la 128 para Catalina, la 138 para Big Sur, la 150 para Monterey y la 116 para High Sierra y Mojave. Los enlaces y sus SHA-256 están en la tabla de arriba. Ya no reciben parches: para el día a día es más seguro Firefox.
 
 **Chrome dice que necesito un macOS más nuevo para recibir actualizaciones. ¿Sigue funcionando?**
 Sí. Chrome sigue abriendo en la última versión de tu sistema (128 en Catalina, 138 en Big Sur, 150 en Monterey, 116 en High Sierra y Mojave), pero ya no recibe parches de seguridad. Para navegar a diario en un Mac antiguo, Firefox es la opción más segura.
@@ -105,6 +126,7 @@ Sí. Chrome sigue abriendo en la última versión de tu sistema (128 en Catalina
 ## Fuentes
 
 - Chrome 116.0.5845.187, la última para 10.13/10.14 — [TidBITS](https://talk.tidbits.com/t/final-google-chrome-for-macos-10-13-and-10-14/24382)
+- Versión, enlace y SHA-256 de cada instalador — servicio de actualizaciones de Google (`update.googleapis.com`), preguntado el 25 de diciembre de 2026 con cada versión de macOS
 - M128, la última para 10.15 — [Chromium embedder-dev](https://groups.google.com/a/chromium.org/g/embedder-dev/c/7krCQcXLq1Y)
 - Chrome 138, la última para Big Sur — [MacRumors](https://www.macrumors.com/2025/07/16/google-chrome-138-last-version-support-mac-big-sur/)
 - Chrome 150, la última para Monterey — [PiunikaWeb](https://piunikaweb.com/2026/07/01/chrome-151-rolling-out-end-of-support-macos-monterey/) · [9to5Google](https://9to5google.com/2026/01/23/google-chrome-ending-support-for-macos-monterey-in-july-2026/)

@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia (✅ probado en Catalina).** Si la **Codex CLI** de OpenAI funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**. A diferencia de Claude Code, su binario para Intel pide **macOS 10.12**, así que en Catalina no necesita parches; en sistemas más antiguos el límite es Node.js.
+> **Estado: 📚 referencia (✅ probado en Catalina).** Si la **Codex CLI** de OpenAI funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**. A diferencia de Claude Code, su binario para Intel pide **macOS 10.12**, así que en Catalina no necesita parches; en Mojave y High Sierra hay que instalar una versión anterior.
 
 > **¿Tu Mac es Intel?** OpenAI deja de dar soporte a ChatGPT y Codex en Intel el 15 de enero de 2027. Qué sigue funcionando y qué guardar ya: [ChatGPT en Mac Intel](../chatgpt-intel/).
 
@@ -13,21 +13,22 @@
 | macOS | Codex CLI | Por qué |
 |---|---|---|
 | OS X 10.11 El Capitan | ❌ | El binario `codex` pide 10.12 |
-| macOS 10.12 Sierra | ❔ Solo el binario, sin npm | El binario pide 10.12, pero `npm install` necesita Node 16, que pide 10.13 |
-| macOS 10.13 High Sierra / 10.14 Mojave | ❔ Sin probar, debería funcionar | Node 16 (pide 10.13) cumple `node >= 16`, y el binario pide 10.12 |
+| macOS 10.12 Sierra | ❔ **0.94.0**, solo el binario, sin npm | Las posteriores usan funciones que Sierra no tiene, y `npm install` necesita Node 16, que pide 10.13 |
+| macOS 10.13 High Sierra | ❔ **0.94.0** (febrero de 2026) | Última a la que no le falta ninguna función. Con Node 16. Sin probar |
+| macOS 10.14 Mojave | ❔ **0.152.1** | Última a la que no le falta ninguna función. Desde la 0.153 pide funciones de Catalina. Sin probar |
 | **macOS 10.15 Catalina** | ✅ **Funciona** | Probado: `npm install -g @openai/codex`, `codex login` y `codex exec` |
-| macOS 11 Big Sur / 12 Monterey | ❔ Sin probar, debería funcionar | Nada del paquete pide más de 10.12, salvo la voz |
+| macOS 11 Big Sur / 12 Monterey | 📚 Actual | A la 0.180.0 no le falta nada en estos sistemas, salvo la voz. Sin probar en un Mac |
 | Cualquier macOS anterior a 14 | ❌ Modo voz | Los archivos de voz (`codex-voice-host`, GStreamer) piden macOS 14.0 |
 
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
 
-**En resumen:** en Catalina, Big Sur y Monterey, instálalo con npm como siempre. En High Sierra y Mojave, instala antes Node 16 ([Node para cada macOS](../node/)).
+**En resumen:** en Catalina, Big Sur y Monterey, instálalo con npm como siempre. En Mojave y High Sierra hay que fijar una versión anterior, porque la actual pide funciones de Catalina aunque su archivo diga 10.12.
 
 | Ficha | |
 |---|---|
 | Estado | 📚 Referencia · ✅ Catalina probado ([guía](../../macos-catalina/codex/)) |
 | Origen | Paquete oficial `@openai/codex` de npm (el binario para Intel viene en `@openai/codex-darwin-x64`) |
-| Cómo lo sabemos | El `minos` de cada binario de la 0.178.0, leído de los propios archivos, y los `engines` del paquete (`node >= 16`) |
+| Cómo lo sabemos | El `minos` de cada binario, las funciones del sistema que pide cada versión, leídas de los propios archivos, y los `engines` del paquete (`node >= 16`) |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · codex-cli 0.175.0 · Node 22 · diciembre de 2026 |
 
 ## Instalar
@@ -50,11 +51,31 @@ otool -l "$(npm root -g)"/@openai/codex/node_modules/@openai/codex-darwin-x64/ve
 
 ```bash
 mkdir -p ~/codex && cd ~/codex
-curl -fLO https://registry.npmjs.org/@openai/codex/-/codex-0.178.0-darwin-x64.tgz
-shasum codex-0.178.0-darwin-x64.tgz     # 452755e756da790652ae5cf294646734c48a53c9
-tar -xzf codex-0.178.0-darwin-x64.tgz
-./package/vendor/x86_64-apple-darwin/bin/codex --version
+curl -fLO https://registry.npmjs.org/@openai/codex/-/codex-0.94.0.tgz
+shasum codex-0.94.0.tgz     # 97945e40b68fa01b0ec6ce1fc7774e1be9485ef7
+tar -xzf codex-0.94.0.tgz
+./package/vendor/x86_64-apple-darwin/codex/codex --version
 ```
+
+## Instalar una versión concreta en Mojave o High Sierra
+
+El archivo de Codex dice que admite macOS 10.12, pero no basta: desde la 0.153 usa funciones que solo existen en Catalina (`posix_spawn_file_actions_addchdir_np` y, desde la 0.155, `kSecUseDataProtectionKeychain`), y sin ellas falla. Hemos leído más de 80 versiones para encontrar la última que sirve.
+
+En Mojave, con [Node 20](../node/):
+
+```bash
+npm install -g @openai/codex@0.152.1
+codex --version
+```
+
+En High Sierra, con Node 16:
+
+```bash
+npm install -g @openai/codex@0.94.0
+codex --version
+```
+
+Si Codex te pide actualizar para usar un modelo, elige otro con `codex --model`. No lo hemos probado en un Mac con estos sistemas: si lo pruebas, cuéntalo en un [issue](https://github.com/BertoProjectt/legacy/issues).
 
 ## Preguntas frecuentes
 
@@ -62,7 +83,7 @@ tar -xzf codex-0.178.0-darwin-x64.tgz
 Sí, sin parches: npm install -g @openai/codex instala el binario oficial, que pide macOS 10.12. Probamos el inicio de sesión y codex exec en 10.15.7.
 
 **¿Funciona Codex CLI en Mojave o High Sierra?**
-No lo hemos probado, pero nada debería impedirlo: el binario pide 10.12 y el paquete necesita Node 16, cuyos binarios oficiales piden 10.13.
+La versión actual no: usa funciones que llegaron con Catalina. La última que las evita es la 0.152.1 en Mojave y la 0.94.0 en High Sierra. Los modelos más nuevos pueden exigir un Codex más reciente. Lo hemos comprobado en los archivos, no en un Mac.
 
 **¿Por qué no funciona el modo voz de Codex en mi Mac?**
 Los archivos de voz del paquete piden macOS 14.0. El resto de Codex no los usa.
@@ -72,7 +93,7 @@ Codex se instala tal cual en Catalina. El binario oficial de Claude Code pide ma
 
 ## Fuentes
 
-- [`@openai/codex` en npm](https://www.npmjs.com/package/@openai/codex) (0.178.0, `engines: node >= 16`) y [openai/codex](https://github.com/openai/codex)
-- Comprobado aquí: `minos` de `codex`, `codex-code-mode-host` y `rg` (10.12) y de los archivos de voz (14.0) en `@openai/codex@0.178.0-darwin-x64`; Codex 0.175.0 en macOS 10.15.7
+- [`@openai/codex` en npm](https://www.npmjs.com/package/@openai/codex) ( `engines: node >= 16`) y [openai/codex](https://github.com/openai/codex)
+- Comprobado aquí: `minos` de `codex`, `codex-code-mode-host` y `rg` (10.12) y de los archivos de voz (14.0) en la 0.178.0; funciones que piden más de 80 versiones, de la 0.20.0 a la 0.180.0, comparadas con las de cada macOS (libSystem, Security y CoreFoundation); Codex 0.175.0 en macOS 10.15.7
 
 [← Apps modernas en un Mac antiguo](../)

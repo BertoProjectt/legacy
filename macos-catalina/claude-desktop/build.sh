@@ -40,9 +40,11 @@ cp -R "$ORIG/Contents/Helpers" "$C/Helpers"
 cd "$W"
 echo "[5b] Dylibs puente para Claude Code nativo + icono nuevo"
 D=/Applications/Claude.app/Contents/Frameworks/cc-compat; F="-dynamiclib -mmacosx-version-min=10.15 -O2"; mkdir -p "$C/Frameworks/cc-compat"
-clang $F compat/sys.c -o "$C/Frameworks/cc-compat/libSystemCompat.dylib" -install_name $D/libSystemCompat.dylib -Wl,-reexport_library,/usr/lib/libSystem.B.dylib
-clang $F compat/icu.c -o "$C/Frameworks/cc-compat/libicuCompat.dylib" -install_name $D/libicuCompat.dylib -Wl,-reexport_library,/usr/lib/libicucore.A.dylib
-clang++ $F -std=c++17 compat/cxx.cpp -o "$C/Frameworks/cc-compat/libcxxCompat.dylib" -install_name $D/libcxxCompat.dylib -Wl,-reexport_library,/usr/lib/libc++.1.dylib
+# Desde Big Sur las dylibs del sistema no están en el disco: se usan los .tbd del SDK
+syslib() { if [ -e "/usr/lib/$1.dylib" ]; then echo "/usr/lib/$1.dylib"; else echo "$(xcrun --show-sdk-path)/usr/lib/$1.tbd"; fi; }
+clang $F compat/sys.c -o "$C/Frameworks/cc-compat/libSystemCompat.dylib" -install_name $D/libSystemCompat.dylib -Wl,-reexport_library,"$(syslib libSystem.B)"
+clang $F compat/icu.c -o "$C/Frameworks/cc-compat/libicuCompat.dylib" -install_name $D/libicuCompat.dylib -Wl,-reexport_library,"$(syslib libicucore.A)"
+clang++ $F -std=c++17 compat/cxx.cpp -o "$C/Frameworks/cc-compat/libcxxCompat.dylib" -install_name $D/libcxxCompat.dylib -Wl,-reexport_library,"$(syslib libc++.1)"
 clang $F -fobjc-arc compat/uti.m -framework Foundation -framework CoreServices -framework Intents -framework AppKit -o "$C/Frameworks/cc-compat/libutiCompat.dylib" -install_name $D/libutiCompat.dylib
 # claude-native (19.x) enlaza UniformTypeIdentifiers (macOS 11+): sin este puente no carga y fallan ratón/teclado, archivos y la descarga de Claude Code
 NB="$C/Resources/app.asar.unpacked/node_modules/@ant/claude-native/claude-native-binding.node"; UTI=/System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers

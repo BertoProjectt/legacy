@@ -10,9 +10,9 @@
 
 | App | Last version on macOS 10.14 Mojave |
 |---|---|
-| **Claude Code** (official needs macOS 13) | ❔ Untested and hard: 2.1.112 needs Node 18, whose official binaries need 10.15 ([see](../claude-code/README.en.md)) |
+| **Claude Code** (officially needs macOS 13) | ❔ **2.1.112** with Node 20, older models only. Untested on a Mac ([see](../claude-code/README.en.md)) |
 | **Claude Desktop** (official needs macOS 13) | ❌ No port: Electron 32 needs 10.15. Use claude.ai in Firefox 115 ESR ([see](../claude-desktop/README.en.md)) |
-| **Google Chrome** | 116.0.5845.187 ([see](../navegadores/README.en.md)) |
+| **Google Chrome** | 116.0.5845.187 · [.dmg from Google](https://dl.google.com/release2/chrome/acmm55cy3sg73rcub4rfcdfjjmza_116.0.5845.187/GoogleChrome-116.0.5845.187.dmg) ([see](../navegadores/README.en.md)) |
 | **Firefox** | 115 ESR (patches until March 2027) |
 | **VS Code** | 1.85 ([see](../vscode/README.en.md)) |
 | **Spotify** | **1.2.20.1218** ([see](../spotify/README.en.md)) |
@@ -81,7 +81,8 @@ Mojave is the last macOS that opens 32-bit apps; Catalina no longer does. If you
 ## Claude on Mojave
 
 - **In the browser:** [claude.ai](https://claude.ai) works in Firefox 115 ESR.
-- **Claude Code and Claude Desktop:** the official ones need macOS 13. What's tested is Catalina; for Mojave, install the first Claude Code that starts and paste [the prompt that adapts the guides to your system](../adaptar/README.en.md).
+- **Claude Code:** see which version works on Mojave and how to install it in [Claude Code on an old Mac](../claude-code/README.en.md).
+- **Claude Desktop:** the official app needs macOS 13 and the Catalina port needs 10.15 ([see](../claude-desktop/README.en.md)).
 
 ## Spotify on Mojave
 
@@ -115,7 +116,7 @@ Spotify 1.2.20.1218. The current version needs macOS 13; the [Spotify table](../
 GitHub Desktop 3.3.13. It is still on GitHub's download server, signed and notarized ([link and steps](../github/README.en.md)).
 
 **Does Claude Code work on Mojave?**
-We haven't tested it. The problem starts with Node.js: 2.1.112 needs Node 18, whose official binaries need 10.15.
+2.1.112 should open with Node 20 installed through nvm: it misses no function on Mojave, even though Node officially asks for 10.15. It works with older models such as Opus 4.6. We haven't tested it on a Mac with Mojave.
 
 **Do I have to upgrade macOS?**
 No. This site never recommends it: the apps are adapted to the system you have.

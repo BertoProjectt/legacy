@@ -2,7 +2,7 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia · ✅ Brave actual adaptado y probado en Catalina.** El Brave de hoy pide **macOS 13 Ventura**. Aquí está la última versión para cada macOS, de **El Capitan a Monterey**. A diferencia de Google con Chrome, **Brave conserva en GitHub todos sus instaladores**, así que puedes descargar el que te toca.
+> **Estado: 📚 referencia · ✅ Brave actual adaptado y probado en Catalina.** El Brave de hoy pide **macOS 13 Ventura**. Aquí está la última versión para cada macOS, de **El Capitan a Monterey**. **Brave conserva en GitHub todos sus instaladores**, así que puedes descargar el que te toca.
 
 ## Última versión de Brave para cada macOS
 

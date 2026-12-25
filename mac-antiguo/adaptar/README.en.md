@@ -22,9 +22,11 @@
 
 | System | What to install |
 |---|---|
-| macOS 11 Big Sur / 12 Monterey | Node.js 18 or later and `npm install -g @anthropic-ai/claude-code@2.1.112` (untested, see [Claude Code on an old Mac](../claude-code/README.en.md)) |
+| macOS 12 Monterey | Node.js 18 or later and the official one: `npm install -g @anthropic-ai/claude-code` (untested on a Mac, see [Claude Code on an old Mac](../claude-code/README.en.md)). You can skip prompt 1 |
+| macOS 11 Big Sur | Node.js 18 or later and `npm install -g @anthropic-ai/claude-code@2.1.112`. For the current one, try [the script](../claude-code/README.en.md) first |
 | macOS 10.15 Catalina | The same ✅ tested ([guide](../../macos-catalina/claude-code/README.en.md)) |
-| macOS 10.13 / 10.14 | 2.1.112 needs Node.js 18, whose official binaries need 10.15. You'd need a Node 18 for your system (e.g. built with MacPorts). Untested |
+| macOS 10.14 Mojave | Node.js 20 through nvm and 2.1.112: nothing is missing in the file, untested on a Mac |
+| macOS 10.13 High Sierra | Node.js 18 won't open. You would have to build it for your system (e.g. with MacPorts). Untested |
 | Another system (old Linux, Windows) | 2.1.112 from npm, if Node.js 18 runs on your system |
 
 ```bash

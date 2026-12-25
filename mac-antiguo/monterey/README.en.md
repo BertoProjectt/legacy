@@ -12,9 +12,9 @@
 
 | App | Last version on macOS 12 Monterey |
 |---|---|
-| **Claude Code** (official needs macOS 13) | ❔ Untested: 2.1.112 from npm, then adapt the Catalina script ([see](../claude-code/README.en.md)) |
+| **Claude Code** (officially needs macOS 13) | 📚 The current official one should open as is: it misses nothing on Monterey. Untested on a Mac ([see](../claude-code/README.en.md)) |
 | **Claude Desktop** (official needs macOS 13) | ❔ Untested: the Catalina port (Electron 32) should start ([see](../claude-desktop/README.en.md)) |
-| **Google Chrome** | 150 ([see](../navegadores/README.en.md)) |
+| **Google Chrome** | 150.0.7871.125 · [.dmg from Google](https://dl.google.com/release2/chrome/kjpfr4hhda65lyoxi6u4o42bke_150.0.7871.125/GoogleChrome-150.0.7871.125.dmg) ([see](../navegadores/README.en.md)) |
 | **Firefox** | Current |
 | **VS Code** | 1.151: still declares macOS 12.0, but unsupported by Microsoft ([see](../vscode/README.en.md)) |
 | **Spotify** | **1.2.98.301** ([see](../spotify/README.en.md)); with a download, 1.2.83.461 |
@@ -87,7 +87,8 @@ Claude Desktop needs macOS 13 for two reasons: its engine, Electron 45 (Electron
 ## Claude on Monterey
 
 - **In the browser:** [claude.ai](https://claude.ai) works in current Firefox or Chrome 150.
-- **Claude Code and Claude Desktop:** the official ones need macOS 13. What's tested is Catalina; for Monterey, install the first Claude Code that starts and paste [the prompt that adapts the guides to your system](../adaptar/README.en.md).
+- **Claude Code:** see which version works on Monterey and how to install it in [Claude Code on an old Mac](../claude-code/README.en.md).
+- **Claude Desktop:** the official app needs macOS 13. The Catalina port should work, untested here ([see](../claude-desktop/README.en.md)).
 
 ## Spotify on Monterey
 
@@ -127,7 +128,7 @@ Spotify 1.2.98.301. The current version needs macOS 13; the [Spotify table](../s
 GitHub Desktop 3.6.7. It is still on GitHub's download server, signed and notarized ([link and steps](../github/README.en.md)).
 
 **Does Claude Code work on Monterey?**
-We haven't tested it on Monterey. The Catalina method should work: install 2.1.112 from npm and ask Claude Code to adapt the script to your system with this site's prompt.
+Yes, from what we checked. Anthropic asks for macOS 13, but the current version misses no function on Monterey, and some users have it running. Install it with npm. If you get `_DNSServiceGetAddrInfoEx`, you have 2.1.257: install the current one. We haven't tested it on a Mac with Monterey.
 
 **Do I have to upgrade macOS?**
 No. This site never recommends it: the apps are adapted to the system you have.

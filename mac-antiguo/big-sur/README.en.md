@@ -12,9 +12,9 @@
 
 | App | Last version on macOS 11 Big Sur |
 |---|---|
-| **Claude Code** (official needs macOS 13) | ❔ Untested: 2.1.112 from npm, then adapt the Catalina script ([see](../claude-code/README.en.md)) |
+| **Claude Code** (officially needs macOS 13) | ❔ The current one, with the bridge dylib script (Intel and M1). Without it, **2.1.112**. Untested on a Mac ([see](../claude-code/README.en.md)) |
 | **Claude Desktop** (official needs macOS 13) | ❔ Untested: the Catalina port (Electron 32) should start ([see](../claude-desktop/README.en.md)) |
-| **Google Chrome** | 138 ([see](../navegadores/README.en.md)) |
+| **Google Chrome** | 138.0.7204.184 · [.dmg from Google](https://dl.google.com/release2/chrome/acvbvqaeyyrjo6kygs27pc5y27ea_138.0.7204.184/GoogleChrome-138.0.7204.184.dmg) ([see](../navegadores/README.en.md)) |
 | **Firefox** | Current |
 | **VS Code** | 1.106 ([see](../vscode/README.en.md)) |
 | **Spotify** | **1.2.66.447** ([see](../spotify/README.en.md)) |
@@ -76,7 +76,7 @@
 | **[DisplayLink](../displaylink/README.en.md)** (USB monitors) | **Manager 1.9.0** |
 | **[Xcode](../xcode/README.en.md)** (and Command Line Tools) | **13.2.1 (needs 11.3)** |
 
-Big Sur is the first macOS for Apple silicon Macs (M1). The Catalina script is Intel-only (`x86_64`): on an M1 Mac it has to be adapted to the `darwin-arm64` binary, and the [prompt](../adaptar/README.en.md) asks Claude Code to do that.
+Big Sur is the first macOS for Apple silicon Macs (M1). The Claude Code script picks the right binary for your Mac, Intel or M1. The other Catalina adaptations are Intel-only: on an M1, the [prompt](../adaptar/README.en.md) asks Claude Code to adapt them.
 
 | Fact sheet | |
 |---|---|
@@ -87,7 +87,8 @@ Big Sur is the first macOS for Apple silicon Macs (M1). The Catalina script is I
 ## Claude on Big Sur
 
 - **In the browser:** [claude.ai](https://claude.ai) works in current Firefox or Chrome 138.
-- **Claude Code and Claude Desktop:** the official ones need macOS 13. What's tested is Catalina; for Big Sur, install the first Claude Code that starts and paste [the prompt that adapts the guides to your system](../adaptar/README.en.md).
+- **Claude Code:** see which version works on Big Sur and how to install it in [Claude Code on an old Mac](../claude-code/README.en.md).
+- **Claude Desktop:** the official app needs macOS 13. The Catalina port should work, untested here ([see](../claude-desktop/README.en.md)).
 
 ## Spotify on Big Sur
 
@@ -121,7 +122,7 @@ Spotify 1.2.66.447. The current version needs macOS 13; the [Spotify table](../s
 GitHub Desktop 3.5.2. It is still on GitHub's download server, signed and notarized ([link and steps](../github/README.en.md)).
 
 **Does Claude Code work on Big Sur?**
-We haven't tested it on Big Sur. The Catalina method should work: install 2.1.112 from npm and ask Claude Code to adapt the script to your system with this site's prompt.
+The last one that opens unchanged is 2.1.112. The current one misses 17 functions on Big Sur, and this site's script adds them, on Intel and M1. We checked it in the files, not on a Mac with Big Sur.
 
 **Do I have to upgrade macOS?**
 No. This site never recommends it: the apps are adapted to the system you have.

@@ -9,7 +9,8 @@
 | macOS | Rama de Node más nueva (mínimo oficial) | En la práctica |
 |---|---|---|
 | OS X 10.11 El Capitan / macOS 10.12 Sierra | **Node 14** (pide 10.11) | ❔ Sin probar. Node 14 ya no tiene soporte |
-| macOS 10.13 High Sierra / 10.14 Mojave | **Node 16** (pide 10.13) | ❔ Sin probar. Node 16 ya no tiene soporte, así que Claude Code (pide Node 18) no se instala |
+| macOS 10.13 High Sierra | **Node 16** (pide 10.13) | Node 18 y 20 se cierran con `___chkstk_darwin` |
+| macOS 10.14 Mojave | **Node 16** (pide 10.13) | ❔ **Node 20 debería abrir**: a su archivo no le falta ninguna función en Mojave. Sin probar |
 | **macOS 10.15 Catalina** | **Node 20** (pide 10.15) | ✅ **Node 22 también funciona** (probado con 22.23.4 con nvm), aunque sus notas digan 11.0 |
 | macOS 11 Big Sur | **Node 22 / 23** (piden 11.0) | Según las notas oficiales |
 | macOS 12 Monterey | **Node 22 / 23** (piden 11.0) | Según las notas oficiales |
@@ -34,7 +35,8 @@ Con **nvm** (sin contraseña de administrador, se instala en tu carpeta de usuar
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.8/install.sh | bash
 # abre una ventana nueva de Terminal y luego:
 nvm install 22        # Catalina, Big Sur, Monterey
-# nvm install 16      # High Sierra / Mojave
+# nvm install 20      # Mojave (o 16, el oficial)
+# nvm install 16      # High Sierra
 node -v
 ```
 
@@ -54,7 +56,7 @@ Desde **Node 24**, los binarios oficiales para macOS están hechos para **macOS 
 Oficialmente Node 20, que pide macOS 10.15. En la práctica Node 22 también funciona en Catalina: usamos la 22.23.4, instalada con nvm, para Claude Code y Codex CLI.
 
 **¿Cuál es el último Node.js para Mojave o High Sierra?**
-Node 16, cuyos binarios oficiales piden macOS 10.13. Desde Node 18 piden 10.15, así que herramientas que necesitan Node 18, como Claude Code, no se instalan tal cual.
+Oficialmente Node 16 en los dos. En Mojave, los archivos de Node 18.20.8 y 20.19.6 no piden ninguna función que falte, así que deberían abrir si los instalas con nvm, aunque sus notas digan 10.15. En High Sierra se cierran con `___chkstk_darwin`. Node 22 no abre en ninguno de los dos. Lo hemos comprobado en los archivos, no en un Mac.
 
 **¿Qué Node.js funciona en Big Sur y Monterey?**
 Node 22, una rama LTS, cuyos binarios oficiales piden macOS 11.0. Desde Node 24 piden macOS 13.5.

@@ -345,4 +345,4 @@ Instala la 2.1.112 con `npm install -g @anthropic-ai/claude-code@2.1.112` (arran
 No. Esta guía funciona en macOS 10.15.7 sin actualizar, sin OpenCore y sin desactivar SIP.
 
 **¿Funciona Claude Code en Big Sur, Monterey o Mojave?**
-No lo hemos probado. En Big Sur y Monterey el mismo método debería servir; en Mojave y High Sierra es más difícil porque falta Node 18. Lo que sabemos de cada sistema está en [Claude Code en un Mac antiguo](../../mac-antiguo/claude-code/).
+No lo hemos probado. En Monterey el oficial debería abrir sin cambios, en Big Sur sirve el mismo script y en Mojave la 2.1.112 debería abrir con Node 20. Lo que sabemos de cada sistema está en [Claude Code en un Mac antiguo](../../mac-antiguo/claude-code/).

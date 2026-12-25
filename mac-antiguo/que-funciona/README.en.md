@@ -110,7 +110,7 @@ More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 | [VS Code](../vscode/README.en.md) | **1.77** | 📚 Per the vendor |
 | [Spotify](../spotify/README.en.md) | **1.1.89.862** | 📚 Per the vendor |
 | [GitHub Desktop](../github/README.en.md) | **3.1.7** | 📚 Per the vendor |
-| [Codex CLI (OpenAI)](../codex/README.en.md) | Binary only, no npm | ❔ Untested |
+| [Codex CLI (OpenAI)](../codex/README.en.md) | 0.94.0, binary only, untested | ❔ Untested |
 | [Node.js](../node/README.en.md) | **14** | 📚 Per the vendor |
 | [Python and Homebrew](../python-homebrew/README.en.md) | Python with uv · no Homebrew | ❔ Untested |
 | [ffmpeg](../ffmpeg/README.en.md) | **With MacPorts** | 📚 Per the vendor |
@@ -176,7 +176,7 @@ More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 | App | Last version | Status |
 |---|---|---|
 | [Claude (web)](../claude/README.en.md) | **In Firefox 115 ESR** | 📚 Per the vendor |
-| [Claude Code](../claude-code/README.en.md) | Untested | ❔ Untested |
+| [Claude Code](../claude-code/README.en.md) | No: Node 18 won't open | ❌ Doesn't work |
 | [Claude Desktop (app)](../claude-desktop/README.en.md) | No: Electron 32 won't start | ❌ Doesn't work |
 | [ChatGPT and Gemini](../ia/README.en.md) | **Web only (Firefox 115 ESR)** | 📚 Per the vendor |
 | [Google Chrome](../navegadores/README.en.md) | **116.0.5845.187** | 📚 Per the vendor |
@@ -184,7 +184,7 @@ More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 | [VS Code](../vscode/README.en.md) | **1.85** | 📚 Per the vendor |
 | [Spotify](../spotify/README.en.md) | **1.2.20.1218** | 📚 Per the vendor |
 | [GitHub Desktop](../github/README.en.md) | **3.3.13** | 📚 Per the vendor |
-| [Codex CLI (OpenAI)](../codex/README.en.md) | With Node 16, untested | ❔ Untested |
+| [Codex CLI (OpenAI)](../codex/README.en.md) | 0.94.0, untested | ❔ Untested |
 | [Node.js](../node/README.en.md) | **16** | 📚 Per the vendor |
 | [Python and Homebrew](../python-homebrew/README.en.md) | Python with uv · no Homebrew | ❔ Untested |
 | [ffmpeg](../ffmpeg/README.en.md) | **With MacPorts** | 📚 Per the vendor |
@@ -250,7 +250,7 @@ More on this system: [macOS 10.13 High Sierra](../high-sierra/README.en.md).
 | App | Last version | Status |
 |---|---|---|
 | [Claude (web)](../claude/README.en.md) | **In Firefox 115 ESR** | 📚 Per the vendor |
-| [Claude Code](../claude-code/README.en.md) | Untested | ❔ Untested |
+| [Claude Code](../claude-code/README.en.md) | 2.1.112 with Node 20, untested | ❔ Untested |
 | [Claude Desktop (app)](../claude-desktop/README.en.md) | No: Electron 32 won't start | ❌ Doesn't work |
 | [ChatGPT and Gemini](../ia/README.en.md) | **Web only (Firefox 115 ESR)** | 📚 Per the vendor |
 | [Google Chrome](../navegadores/README.en.md) | **116.0.5845.187** | 📚 Per the vendor |
@@ -258,8 +258,8 @@ More on this system: [macOS 10.13 High Sierra](../high-sierra/README.en.md).
 | [VS Code](../vscode/README.en.md) | **1.85** | 📚 Per the vendor |
 | [Spotify](../spotify/README.en.md) | **1.2.20.1218** | 📚 Per the vendor |
 | [GitHub Desktop](../github/README.en.md) | **3.3.13** | 📚 Per the vendor |
-| [Codex CLI (OpenAI)](../codex/README.en.md) | With Node 16, untested | ❔ Untested |
-| [Node.js](../node/README.en.md) | **16** | 📚 Per the vendor |
+| [Codex CLI (OpenAI)](../codex/README.en.md) | 0.152.1, untested | ❔ Untested |
+| [Node.js](../node/README.en.md) | **16 official · 20 should open** | 📚 Per the vendor |
 | [Python and Homebrew](../python-homebrew/README.en.md) | Python with uv · no Homebrew | ❔ Untested |
 | [ffmpeg](../ffmpeg/README.en.md) | **With MacPorts** | 📚 Per the vendor |
 | [DisplayLink (USB monitors)](../displaylink/README.en.md) | **5.2.6** | 📚 Per the vendor |
@@ -398,7 +398,7 @@ Every step-by-step Catalina guide: [macOS Catalina](../../macos-catalina/README.
 | App | Last version | Status |
 |---|---|---|
 | [Claude (web)](../claude/README.en.md) | **In Chrome or Firefox** | 📚 Per the vendor |
-| [Claude Code](../claude-code/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
+| [Claude Code](../claude-code/README.en.md) | Current with bridge dylibs, untested · 2.1.112 as is | ❔ Untested |
 | [Claude Desktop (app)](../claude-desktop/README.en.md) | Untested | ❔ Untested |
 | [ChatGPT and Gemini](../ia/README.en.md) | **Web only** | 📚 Per the vendor |
 | [Google Chrome](../navegadores/README.en.md) | **138** | 📚 Per the vendor |
@@ -472,7 +472,7 @@ More on this system: [macOS 11 Big Sur](../big-sur/README.en.md).
 | App | Last version | Status |
 |---|---|---|
 | [Claude (web)](../claude/README.en.md) | **In Chrome or Firefox** | 📚 Per the vendor |
-| [Claude Code](../claude-code/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
+| [Claude Code](../claude-code/README.en.md) | The current one should open as is, untested | ❔ Untested |
 | [Claude Desktop (app)](../claude-desktop/README.en.md) | Untested | ❔ Untested |
 | [ChatGPT and Gemini](../ia/README.en.md) | **Web only** | 📚 Per the vendor |
 | [Google Chrome](../navegadores/README.en.md) | **150** | 📚 Per the vendor |

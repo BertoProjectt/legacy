@@ -67,11 +67,11 @@ apps:
     v:
       el-capitan: {s: "no", es: "No: pide Node 18", en: "No: needs Node 18"}
       sierra: {s: "no", es: "No: pide Node 18", en: "No: needs Node 18"}
-      high-sierra: {s: maybe, es: "Sin probar", en: "Untested"}
-      mojave: {s: maybe, es: "Sin probar", en: "Untested"}
+      high-sierra: {s: "no", es: "No: Node 18 no abre", en: "No: Node 18 won't open"}
+      mojave: {s: maybe, es: "2.1.112 con Node 20, sin probar", en: "2.1.112 with Node 20, untested"}
       catalina: {s: ok, es: "Versión actual, con dylibs puente", en: "Current version, with bridge dylibs"}
-      big-sur: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
-      monterey: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
+      big-sur: {s: maybe, es: "Actual con dylibs puente, sin probar · 2.1.112 tal cual", en: "Current with bridge dylibs, untested · 2.1.112 as is"}
+      monterey: {s: maybe, es: "La actual debería abrir tal cual, sin probar", en: "The current one should open as is, untested"}
       ventura: {s: doc, es: "Actual (oficial)", en: "Current (official)"}
   - id: claude-desktop
     es: Claude Desktop (app)
@@ -177,9 +177,9 @@ apps:
     guia: codex
     v:
       el-capitan: {s: "no", es: "No: el binario pide 10.12", en: "No: the binary needs 10.12"}
-      sierra: {s: maybe, es: "Solo el binario, sin npm", en: "Binary only, no npm"}
-      high-sierra: {s: maybe, es: "Con Node 16, sin probar", en: "With Node 16, untested"}
-      mojave: {s: maybe, es: "Con Node 16, sin probar", en: "With Node 16, untested"}
+      sierra: {s: maybe, es: "0.94.0, solo el binario, sin probar", en: "0.94.0, binary only, untested"}
+      high-sierra: {s: maybe, es: "0.94.0, sin probar", en: "0.94.0, untested"}
+      mojave: {s: maybe, es: "0.152.1, sin probar", en: "0.152.1, untested"}
       catalina: {s: ok, es: "Versión actual, tal cual", en: "Current version, as is"}
       big-sur: {s: maybe, es: "Debería funcionar", en: "Should work"}
       monterey: {s: maybe, es: "Debería funcionar", en: "Should work"}
@@ -192,7 +192,7 @@ apps:
       el-capitan: {s: doc, t: "14"}
       sierra: {s: doc, t: "14"}
       high-sierra: {s: doc, t: "16"}
-      mojave: {s: doc, t: "16"}
+      mojave: {s: doc, es: "16 oficial · 20 debería abrir", en: "16 official · 20 should open"}
       catalina: {s: ok, es: "20 oficial · 22 probado", en: "20 official · 22 tested"}
       big-sur: {s: doc, t: "22"}
       monterey: {s: doc, t: "22"}

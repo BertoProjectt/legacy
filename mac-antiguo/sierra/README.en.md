@@ -11,7 +11,7 @@
 | App | macOS 10.12 Sierra | OS X 10.11 El Capitan |
 |---|---|---|
 | **Firefox** | **115 ESR** (patches until March 2027) | **78.15 ESR** (no patches since October 2021) |
-| **Google Chrome** | **103** (Chrome 104 needs 10.13) | **103** |
+| **Google Chrome** | **103** (Chrome 104 needs 10.13) · [.dmg from Google](https://dl.google.com/release2/chrome/fnc67wptv5dybsdbrounkk36mu_103.0.5060.134/GoogleChrome-103.0.5060.134.dmg) | **103** · [.dmg](https://dl.google.com/release2/chrome/fnc67wptv5dybsdbrounkk36mu_103.0.5060.134/GoogleChrome-103.0.5060.134.dmg) |
 | **[Spotify](../spotify/README.en.md)** | **1.1.89.862** | **1.1.89.862** |
 | **[VS Code](../vscode/README.en.md)** | **1.77** (last one on Electron 19) | **1.77** |
 | **[GitHub Desktop](../github/README.en.md)** | **3.1.7** (last one on Electron 19) | **3.1.7** |

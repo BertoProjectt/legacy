@@ -9,7 +9,8 @@
 | macOS | Newest Node line (official minimum) | In practice |
 |---|---|---|
 | OS X 10.11 El Capitan / macOS 10.12 Sierra | **Node 14** (needs 10.11) | ❔ Untested. Node 14 is end of life |
-| macOS 10.13 High Sierra / 10.14 Mojave | **Node 16** (needs 10.13) | ❔ Untested. Node 16 is end of life, so Claude Code (needs Node 18) won't install |
+| macOS 10.13 High Sierra | **Node 16** (needs 10.13) | Node 18 and 20 quit with `___chkstk_darwin` |
+| macOS 10.14 Mojave | **Node 16** (needs 10.13) | ❔ **Node 20 should open**: its file misses no function on Mojave. Untested |
 | **macOS 10.15 Catalina** | **Node 20** (needs 10.15) | ✅ **Node 22 runs too** (tested with 22.23.4 via nvm), even though its notes say 11.0 |
 | macOS 11 Big Sur | **Node 22 / 23** (need 11.0) | From the official notes |
 | macOS 12 Monterey | **Node 22 / 23** (need 11.0) | From the official notes |
@@ -34,7 +35,8 @@ With **nvm** (no admin password, installs into your home folder):
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.8/install.sh | bash
 # open a new Terminal window, then:
 nvm install 22        # Catalina, Big Sur, Monterey
-# nvm install 16      # High Sierra / Mojave
+# nvm install 20      # Mojave (or 16, the official one)
+# nvm install 16      # High Sierra
 node -v
 ```
 
@@ -54,7 +56,7 @@ Since **Node 24**, the official macOS binaries are built for **macOS 13.5** or l
 Officially Node 20, which asks for macOS 10.15. In practice Node 22 also runs on Catalina: we use 22.23.4, installed with nvm, for Claude Code and Codex CLI.
 
 **What is the last Node.js for Mojave or High Sierra?**
-Node 16, whose official binaries ask for macOS 10.13. From Node 18 they ask for 10.15, so tools that need Node 18, like Claude Code, won't install as is.
+Officially Node 16 on both. On Mojave, the files of Node 18.20.8 and 20.19.6 ask for no missing function, so they should open if you install them with nvm, even though their notes say 10.15. On High Sierra they quit with `___chkstk_darwin`. Node 22 opens on neither. We checked it in the files, not on a Mac.
 
 **What Node.js works on Big Sur and Monterey?**
 Node 22, an LTS line, whose official binaries ask for macOS 11.0. From Node 24 they ask for macOS 13.5.

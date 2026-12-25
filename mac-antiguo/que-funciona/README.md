@@ -110,7 +110,7 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [VS Code](../vscode/) | **1.77** | 📚 Según el fabricante |
 | [Spotify](../spotify/) | **1.1.89.862** | 📚 Según el fabricante |
 | [GitHub Desktop](../github/) | **3.1.7** | 📚 Según el fabricante |
-| [Codex CLI (OpenAI)](../codex/) | Solo el binario, sin npm | ❔ Sin probar |
+| [Codex CLI (OpenAI)](../codex/) | 0.94.0, solo el binario, sin probar | ❔ Sin probar |
 | [Node.js](../node/) | **14** | 📚 Según el fabricante |
 | [Python y Homebrew](../python-homebrew/) | Python con uv · sin Homebrew | ❔ Sin probar |
 | [ffmpeg](../ffmpeg/) | **Con MacPorts** | 📚 Según el fabricante |
@@ -176,7 +176,7 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | App | Última versión | Estado |
 |---|---|---|
 | [Claude (web)](../claude/) | **En Firefox 115 ESR** | 📚 Según el fabricante |
-| [Claude Code](../claude-code/) | Sin probar | ❔ Sin probar |
+| [Claude Code](../claude-code/) | No: Node 18 no abre | ❌ No funciona |
 | [Claude Desktop (app)](../claude-desktop/) | No: Electron 32 no arranca | ❌ No funciona |
 | [ChatGPT y Gemini](../ia/) | **Solo web (Firefox 115 ESR)** | 📚 Según el fabricante |
 | [Google Chrome](../navegadores/) | **116.0.5845.187** | 📚 Según el fabricante |
@@ -184,7 +184,7 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [VS Code](../vscode/) | **1.85** | 📚 Según el fabricante |
 | [Spotify](../spotify/) | **1.2.20.1218** | 📚 Según el fabricante |
 | [GitHub Desktop](../github/) | **3.3.13** | 📚 Según el fabricante |
-| [Codex CLI (OpenAI)](../codex/) | Con Node 16, sin probar | ❔ Sin probar |
+| [Codex CLI (OpenAI)](../codex/) | 0.94.0, sin probar | ❔ Sin probar |
 | [Node.js](../node/) | **16** | 📚 Según el fabricante |
 | [Python y Homebrew](../python-homebrew/) | Python con uv · sin Homebrew | ❔ Sin probar |
 | [ffmpeg](../ffmpeg/) | **Con MacPorts** | 📚 Según el fabricante |
@@ -250,7 +250,7 @@ Más detalle de este sistema: [macOS 10.13 High Sierra](../high-sierra/).
 | App | Última versión | Estado |
 |---|---|---|
 | [Claude (web)](../claude/) | **En Firefox 115 ESR** | 📚 Según el fabricante |
-| [Claude Code](../claude-code/) | Sin probar | ❔ Sin probar |
+| [Claude Code](../claude-code/) | 2.1.112 con Node 20, sin probar | ❔ Sin probar |
 | [Claude Desktop (app)](../claude-desktop/) | No: Electron 32 no arranca | ❌ No funciona |
 | [ChatGPT y Gemini](../ia/) | **Solo web (Firefox 115 ESR)** | 📚 Según el fabricante |
 | [Google Chrome](../navegadores/) | **116.0.5845.187** | 📚 Según el fabricante |
@@ -258,8 +258,8 @@ Más detalle de este sistema: [macOS 10.13 High Sierra](../high-sierra/).
 | [VS Code](../vscode/) | **1.85** | 📚 Según el fabricante |
 | [Spotify](../spotify/) | **1.2.20.1218** | 📚 Según el fabricante |
 | [GitHub Desktop](../github/) | **3.3.13** | 📚 Según el fabricante |
-| [Codex CLI (OpenAI)](../codex/) | Con Node 16, sin probar | ❔ Sin probar |
-| [Node.js](../node/) | **16** | 📚 Según el fabricante |
+| [Codex CLI (OpenAI)](../codex/) | 0.152.1, sin probar | ❔ Sin probar |
+| [Node.js](../node/) | **16 oficial · 20 debería abrir** | 📚 Según el fabricante |
 | [Python y Homebrew](../python-homebrew/) | Python con uv · sin Homebrew | ❔ Sin probar |
 | [ffmpeg](../ffmpeg/) | **Con MacPorts** | 📚 Según el fabricante |
 | [DisplayLink (monitores USB)](../displaylink/) | **5.2.6** | 📚 Según el fabricante |
@@ -398,7 +398,7 @@ Todas las guías paso a paso de Catalina: [macOS Catalina](../../macos-catalina/
 | App | Última versión | Estado |
 |---|---|---|
 | [Claude (web)](../claude/) | **En Chrome o Firefox** | 📚 Según el fabricante |
-| [Claude Code](../claude-code/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
+| [Claude Code](../claude-code/) | Actual con dylibs puente, sin probar · 2.1.112 tal cual | ❔ Sin probar |
 | [Claude Desktop (app)](../claude-desktop/) | Sin probar | ❔ Sin probar |
 | [ChatGPT y Gemini](../ia/) | **Solo web** | 📚 Según el fabricante |
 | [Google Chrome](../navegadores/) | **138** | 📚 Según el fabricante |
@@ -472,7 +472,7 @@ Más detalle de este sistema: [macOS 11 Big Sur](../big-sur/).
 | App | Última versión | Estado |
 |---|---|---|
 | [Claude (web)](../claude/) | **En Chrome o Firefox** | 📚 Según el fabricante |
-| [Claude Code](../claude-code/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
+| [Claude Code](../claude-code/) | La actual debería abrir tal cual, sin probar | ❔ Sin probar |
 | [Claude Desktop (app)](../claude-desktop/) | Sin probar | ❔ Sin probar |
 | [ChatGPT y Gemini](../ia/) | **Solo web** | 📚 Según el fabricante |
 | [Google Chrome](../navegadores/) | **150** | 📚 Según el fabricante |
