@@ -1,0 +1,9 @@
+{%- comment -%} Barra de la meta de Ko-fi (_data/donar.yml). Solo sale si hay «objetivo». {%- endcomment -%}
+{%- assign mt = site.data.donar.meta -%}
+{%- if mt.objetivo -%}
+{%- assign pct = mt.conseguido | times: 100 | divided_by: mt.objetivo -%}{%- if pct > 100 %}{% assign pct = 100 %}{% endif -%}
+<div class="meta-donar"{% if include.paso %} data-paso{% endif %}>
+  <div class="meta-donar__txt"><span>{% if include.paso %}{% if include.es %}Llevamos{% else %}Raised so far{% endif %}{% else %}{% if include.es %}Meta: {{ mt.es }}{% else %}Goal: {{ mt.en }}{% endif %}{% endif %}</span><span class="meta-donar__num">{% if include.es %}{{ mt.conseguido }} € de {{ mt.objetivo }} €{% else %}€{{ mt.conseguido }} of €{{ mt.objetivo }}{% endif %}</span></div>
+  <div class="meta-donar__bar" role="progressbar" aria-valuemin="0" aria-valuemax="{{ mt.objetivo }}" aria-valuenow="{{ mt.conseguido }}" aria-label="{% if include.es %}Meta de donaciones{% else %}Donation goal{% endif %}"><span style="width: {{ pct }}%"></span></div>
+</div>
+{%- endif -%}

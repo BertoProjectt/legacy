@@ -298,6 +298,15 @@ code, pre, kbd { font-family: var(--mono); }
 .donar-paso__btn { display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 999px; color: var(--accent); font-weight: 600; text-decoration: none; box-shadow: inset 0 0 0 1.5px var(--accent); transition: background-color .2s var(--ease), color .2s var(--ease); }
 .donar-paso__btn svg { fill: currentColor; }
 .donar-paso__btn:hover { background: var(--accent); color: var(--accent-ink); }
+.doc .donar-paso p { margin: 0; flex: 1 1 260px; max-width: none; color: inherit; font-size: inherit; }
+/* meta de Ko-fi (_includes/donar-meta.html, datos en _data/donar.yml): texto + barra fina en el azul de acento */
+.meta-donar { margin-top: 16px; max-width: 56ch; }
+.meta-donar[data-paso] { flex-basis: 100%; max-width: none; margin-top: 2px; }
+.meta-donar__txt { display: flex; justify-content: space-between; gap: 4px 16px; flex-wrap: wrap; font-size: 13.5px; color: var(--muted); margin-bottom: 7px; }
+.meta-donar__num { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.meta-donar__bar { height: 6px; border-radius: 999px; background: var(--line); overflow: hidden; }
+.meta-donar__bar span { display: block; height: 100%; min-width: 6px; border-radius: inherit; background: var(--accent); }
+.star .star__gracias, .doc .star .star__gracias { margin-top: 12px; font-size: 13.5px; }
 /* ventana de donar (assets/donar.js): panel de Ko-fi encima de la página */
 .kofi { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; padding: 16px; background: rgba(29, 29, 31, .45); }
 .kofi__box { width: min(420px, 100%); display: flex; flex-direction: column; background: #fff; border-radius: var(--radius-lg); box-shadow: 0 30px 80px -30px rgba(0, 0, 0, .5); overflow: hidden; }
