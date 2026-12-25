@@ -49,8 +49,8 @@
 
   var opened = false;
   setTimeout(function () { opened = true; }, 600);
-  arrive(document.querySelectorAll('.app, .errs li, .steps li, .start li'), 10, function (els) {
-    if (opened) els.forEach(function (el, i) { rise(el, 18, 700, i * 50); });
+  arrive(document.querySelectorAll('.wrap .group, .steps li, .start li'), 10, function (els) {
+    if (opened) els.forEach(function (el, i) { rise(el, 12, 500, Math.min(i, 7) * 40); });
   });
 
   // Before/after terminal: plays when it scrolls into view

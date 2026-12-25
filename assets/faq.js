@@ -1,4 +1,4 @@
-// Preguntas frecuentes plegables y el brillo de la estrella.
+// Preguntas frecuentes plegables.
 // En las guías, la sección "Preguntas frecuentes" / "FAQ" del Markdown son párrafos "**Pregunta**\nRespuesta":
 // aquí se convierten en <details> con animación. Sin JavaScript se ven como texto normal.
 (function () {
@@ -54,20 +54,4 @@
       anim.onfinish = function () { anim = null; if (!opening) d.open = false; a.classList.remove('is-anim'); };
     });
   });
-
-  // La estrella brilla una vez al entrar en pantalla
-  var star = document.querySelector('.star');
-  if (star && !reduce && 'IntersectionObserver' in window) {
-    // El propio observador dice si empieza por debajo de la pantalla: medirla aquí obligaba a recolocar toda la página
-    var visto = false;
-    var io = new IntersectionObserver(function (es) {
-      var e = es[es.length - 1];
-      if (!visto) {
-        visto = true;
-        if (e.isIntersecting || e.boundingClientRect.top <= innerHeight) { io.disconnect(); return; }
-        star.classList.add('star--armed');
-      } else if (e.isIntersecting && e.intersectionRatio >= 0.6) { star.classList.add('is-in'); io.disconnect(); }
-    }, { threshold: 0.6 });
-    io.observe(star);
-  }
 })();

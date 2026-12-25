@@ -49,23 +49,8 @@
 </head>
 <body class="guide">
   <a class="skip" href="#main">{% if es %}Saltar al contenido{% else %}Skip to content{% endif %}</a>
-  <header class="bar">
-    <div class="bar__in">
-      <a class="brand" aria-label="legacy" href="{% if es %}{{ '/es/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">
-        <img src="{{ '/assets/icon.svg' | relative_url }}" alt="" width="28" height="28">
-        <span>legacy</span>
-      </a>
-      <nav aria-label="{% if es %}Principal{% else %}Main{% endif %}">
-        <a href="{{ '/mac-antiguo/' | relative_url }}{% unless es %}README.en.html{% endunless %}">{% if es %}Mac antiguo{% else %}Old Mac{% endif %}</a>
-        <a class="nav__opt" href="{{ '/macos-catalina/' | relative_url }}{% unless es %}README.en.html{% endunless %}">macOS Catalina</a>
-        {%- if pair %}
-        {% if es %}<a class="lang" href="{{ en_url }}" hreflang="en" lang="en">English</a>{% else %}<a class="lang" href="{{ es_url }}" hreflang="es" lang="es">Español</a>{% endif %}
-        {%- endif %}
-        <a class="bar__gh" href="https://github.com/BertoProjectt/legacy">GitHub</a>
-        <a class="bar__donar" data-cta="cafe-menu" data-donar href="https://ko-fi.com/bertoproject">{% if es %}Donar{% else %}Donate{% endif %}</a>
-      </nav>
-    </div>
-  </header>
+  {%- if pair -%}{%- if es -%}{%- assign otro = en_url -%}{%- else -%}{%- assign otro = es_url -%}{%- endif -%}{%- else -%}{%- assign otro = nil -%}{%- endif -%}
+  {% include menu.html es=es otro=otro %}
 
   <main id="main" class="doc">
     {% capture idioma_js %}{% include js/idioma.js %}{% endcapture %}<script>{% include js.html codigo=idioma_js %}</script>
@@ -78,18 +63,24 @@
     </nav>
     {%- assign f_d = f_mod | date: "%-d" -%}{%- assign f_m = f_mod | date: "%-m" | minus: 1 -%}{%- assign f_y = f_mod | date: "%Y" -%}
     {%- if es -%}{%- assign meses = "enero,febrero,marzo,abril,mayo,junio,julio,agosto,septiembre,octubre,noviembre,diciembre" | split: "," -%}{%- else -%}{%- assign meses = "January,February,March,April,May,June,July,August,September,October,November,December" | split: "," -%}{%- endif %}
+    {%- capture ficha %}</h1>
     <p class="doc__src">
       <time datetime="{{ f_mod }}">{% if es %}Actualizado el {{ f_d }} de {{ meses[f_m] }} de {{ f_y }}{% else %}Updated {{ meses[f_m] }} {{ f_d }}, {{ f_y }}{% endif %}</time>
       <span aria-hidden="true">·</span>
       <a href="https://github.com/BertoProjectt/legacy/blob/main/{{ page.path }}">{% if es %}Ver en GitHub y descargar los scripts{% else %}View on GitHub and download the scripts{% endif %}</a>
     </p>
+    {% endcapture -%}
     {%- assign aviso = false -%}
     {%- comment -%} El aviso habla de «este Mac»: no sale en la sección de Windows. {%- endcomment -%}
     {%- if pair and dir contains "/" and section != "windows-antiguo" -%}{%- assign aviso = true -%}{%- endif -%}
     {%- comment -%} Botón «Donar» justo antes de un título concreto (page.donar_antes, en _config.yml): tras el paso de descarga de las guías más vistas. Se mide como cafe-paso. {%- endcomment -%}
-    {%- assign cuerpo = content -%}
+    {%- comment -%} «English version» del Markdown sobra en la web (está en el menú); las tablas van en un panel blanco y la fecha, bajo el título. {%- endcomment -%}
+    {%- capture idioma_md %}<p><a href="{% if es %}{{ dirurl }}README.en.html">English version{% else %}{{ dirurl }}">Versión en español{% endif %}</a></p>{% endcapture -%}
+    {%- assign texto = content | replace_first: "</h1>", ficha | replace: "<table>", '<div class="tabla"><table>' | replace: "</table>", "</table></div>" -%}
+    {%- if pair -%}{%- assign texto = texto | replace_first: idioma_md, "" -%}{%- endif -%}
+    {%- assign cuerpo = texto -%}
     {%- if page.donar_antes -%}
-      {%- assign partes = content | split: page.donar_antes -%}
+      {%- assign partes = texto | split: page.donar_antes -%}
       {%- if partes.size == 2 -%}
         {%- assign trozos_h2 = partes[0] | split: "<h2" -%}
         {%- assign ultimo_h2 = trozos_h2 | last -%}
@@ -102,9 +93,9 @@
     {%- if aviso -%}
       {%- if section == "macos-catalina" -%}{%- assign cat = true -%}{%- else -%}{%- assign cat = false -%}{%- endif -%}
       {%- capture tip %}{% include aviso-claude.html es=es cat=cat dir=dir %}{% endcapture -%}
-      {%- assign trozos = cuerpo | split: "</table>" -%}
-      {%- assign tras_tabla = tip | prepend: "</table>" -%}
-      {%- if trozos.size > 1 -%}{{ cuerpo | replace_first: "</table>", tras_tabla }}{%- else -%}{{ tip }}{{ cuerpo }}{%- endif -%}
+      {%- assign trozos = cuerpo | split: "</table></div>" -%}
+      {%- assign tras_tabla = tip | prepend: "</table></div>" -%}
+      {%- if trozos.size > 1 -%}{{ cuerpo | replace_first: "</table></div>", tras_tabla }}{%- else -%}{{ tip }}{{ cuerpo }}{%- endif -%}
     {%- else -%}
     {{ cuerpo }}
     {%- endif %}
@@ -127,8 +118,10 @@
     {% include piezas/fechas.html es=es %}
     {%- endif %}
     {% if pair and dir contains "/" %}{% if section == "windows-antiguo" %}{% include mas-windows.html es=es dir=dir %}{% else %}{% include mas-guias.html es=es dir=dir %}{% endif %}{% endif %}
+    <div class="fin">
     {% if section == "windows-antiguo" %}{% include star.html es=es win=true %}{% else %}{% include star.html es=es %}{% endif %}
     {% include pregunta.html es=es %}
+    </div>
   </main>
 
   {% include footer.html es=es %}

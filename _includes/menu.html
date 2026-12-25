@@ -1,0 +1,18 @@
+{%- comment -%} Barra de arriba: la misma en las portadas y en las guías. Uso: include menu.html es=true otro="/README.en.html" (otro = la misma página en el otro idioma; sin él no sale el enlace) {%- endcomment -%}
+{%- if include.es -%}{%- assign m_casa = "/es/" -%}{%- assign m_fin = "" -%}{%- else -%}{%- assign m_casa = "/" -%}{%- assign m_fin = "README.en.html" -%}{%- endif -%}
+<header class="bar">
+    <div class="bar__in">
+      <a class="brand" aria-label="legacy" href="{{ m_casa }}"><img src="/assets/icon.svg" alt="" width="28" height="28"><span>legacy</span></a>
+      <nav aria-label="{% if include.es %}Principal{% else %}Main{% endif %}">
+        <a href="{% unless include.portada %}{{ m_casa }}{% endunless %}#apps">Apps</a>
+        <a href="/mac-antiguo/{{ m_fin }}">{% if include.es %}Mac antiguo{% else %}Old Mac{% endif %}</a>
+        <a class="nav__opt" href="/windows-antiguo/{{ m_fin }}">Windows</a>
+        <a class="nav__opt" href="{% unless include.portada %}{{ m_casa }}{% endunless %}#errors">{% if include.es %}Errores{% else %}Errors{% endif %}</a>
+        <a class="nav__opt" href="https://github.com/BertoProjectt/legacy">GitHub</a>
+        {%- if include.otro %}
+        {% if include.es %}<a class="lang" href="{{ include.otro }}" hreflang="en" lang="en">English</a>{% else %}<a class="lang" href="{{ include.otro }}" hreflang="es" lang="es">Español</a>{% endif %}
+        {%- endif %}
+        <a class="bar__donar" data-cta="cafe-menu" data-donar href="https://ko-fi.com/bertoproject">{% if include.es %}Donar{% else %}Donate{% endif %}</a>
+      </nav>
+    </div>
+  </header>

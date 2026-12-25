@@ -22,7 +22,7 @@ permalink: /
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/icon-96.png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  {% capture hoja %}{% include css/site.css %}{% include css/icons.css %}{% include css/piezas.css %}{% endcapture %}<style>{% include css.html hoja=hoja %}</style>
+  {% capture hoja %}{% include css/site.css %}{% include css/icons.css %}{% endcapture %}<style>{% include css.html hoja=hoja %}</style>
   <script>
     // The 3D laptop loads last, once the page is ready and the laptop is near the screen. Until then its first frame shows as an image.
     addEventListener('load', function () {
@@ -50,21 +50,7 @@ permalink: /
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="bar">
-    <div class="bar__in">
-      <a class="brand" aria-label="legacy" href="/"><img src="/assets/icon.svg" alt="" width="28" height="28"><span>legacy</span></a>
-      <nav aria-label="Main">
-        <a class="nav__opt" href="#apps">Apps</a>
-        <a href="/mac-antiguo/README.en.html">Old Mac</a>
-        <a class="nav__opt" href="/windows-antiguo/README.en.html">Windows</a>
-        <a class="nav__opt" href="#errors">Errors</a>
-        <a href="/bugs/README.en.html">Bugs</a>
-        <a class="nav__opt" href="https://github.com/BertoProjectt/legacy">GitHub</a>
-        <a class="lang" href="/es/" hreflang="es" lang="es">Español</a>
-        <a class="bar__donar" data-cta="cafe-menu" data-donar href="https://ko-fi.com/bertoproject">Donate</a>
-      </nav>
-    </div>
-  </header>
+  {% include menu.html es=false portada=true otro="/es/" %}
 
   <main id="main">
     {% capture idioma_js %}{% include js/idioma.js %}{% endcapture %}<script>{% include js.html codigo=idioma_js %}</script>
@@ -73,11 +59,54 @@ permalink: /
         <h1>Your old computer can still run today's apps.</h1>
         <p class="hero__sub">Spotify, Chrome, Claude Desktop and Claude Code on macOS Catalina, even though their new versions ask for macOS 13. Tested on a 2013 Mac, every command included.</p>
         <div class="hero__cta">
-          <a class="btn btn--primary" href="#start">Start here<span class="btn__ico"><i class="ph-light ph-arrow-down" aria-hidden="true"></i></span></a>
+          <a class="btn btn--primary" href="#apps">Find your app<span class="btn__ico"><i class="ph-light ph-arrow-down" aria-hidden="true"></i></span></a>
           <a class="btn btn--ghost" data-cta="estrella-hero" href="https://github.com/BertoProjectt/legacy"><i class="ph-light ph-star" aria-hidden="true"></i>Star on GitHub</a>
         </div>
       </div>
       <div id="macbook" class="mac" role="img" aria-label="MacBook Pro showing the /legacy_ logo and the apps from these guides."></div>
+    </section>
+
+    <section class="sec" id="apps">
+      <div class="wrap">
+        <h2>Tested on a 2013 MacBook Pro.</h2>
+        <p class="sec__lead">Each guide gives the version that works, the exact errors and how to undo it. Everything, this website included, was made on that same Mac.</p>
+        <div class="apps">
+          <div class="side">
+            <div class="group">
+              <h3 class="group__title">Most visited</h3>
+              <div class="apps__grid">
+              <a class="app" href="/macos-catalina/spotify/README.en.html"><img src="/assets/models/logos/spotify.svg" alt="" width="28" height="28"><div><strong>Spotify</strong><span>1.2.37, the last that opens</span></div><em class="st-ok">Works</em></a>
+              <a class="app" href="/macos-catalina/chrome-actual/README.en.html"><img src="/assets/models/logos/chrome.svg" alt="" width="28" height="28"><div><strong>Chrome</strong><span>159, today's, adapted</span></div><em class="st-ok">Works</em></a>
+              <a class="app" href="/macos-catalina/claude-desktop/README.en.html"><img src="/assets/models/logos/claude.svg" alt="" width="28" height="28"><div><strong>Claude Desktop</strong><span>19.56, on another engine</span></div><em class="st-ok">Works</em></a>
+              <a class="app" href="/macos-catalina/claude-code/README.en.html"><img src="/assets/models/logos/claude-code.svg" alt="" width="28" height="28"><div><strong>Claude Code</strong><span>Today's, with Opus 5.6</span></div><em class="st-ok">Works</em></a>
+              <a class="app" href="/macos-catalina/vscode-actual/README.en.html"><img src="/assets/models/logos/vscode.svg" alt="" width="28" height="28"><div><strong>VS Code</strong><span>1.151, today's, adapted</span></div><em class="st-ok">Works</em></a>
+              <a class="app" href="/macos-catalina/codex/README.en.html"><img src="/assets/models/logos/codex.svg" alt="" width="28" height="28"><div><strong>Codex CLI</strong><span>Today's, as is</span></div><em class="st-ok">Works</em></a>
+              <a class="app" href="/macos-catalina/discord-actual/README.en.html"><img src="/assets/models/logos/discord.svg" alt="" width="28" height="28"><div><strong>Discord</strong><span>0.0.421, adapted</span></div><em class="st-ok">Works</em></a>
+              <a class="app" href="/mac-antiguo/node/README.en.html"><img src="/assets/models/logos/node.svg" alt="" width="28" height="28"><div><strong>Node.js</strong><span>20 official, 22 tested</span></div><em class="st-ok">Works</em></a>
+              </div>
+              <p class="group__go"><a class="btn btn--primary" href="/macos-catalina/README.en.html">See all the guides<span class="btn__ico"><i class="ph-light ph-arrow-right" aria-hidden="true"></i></span></a></p>
+            </div>
+            <div class="group" id="windows">
+              <h3 class="group__title">A Windows PC?</h3>
+              <div class="apps__grid">
+              <a class="app" href="/windows-antiguo/README.en.html"><i class="ph-light ph-table" aria-hidden="true"></i><div><strong>Windows 7, 8.1 and 10</strong><span>18 apps, not tested on a PC</span></div></a>
+              <a class="app" href="/windows-antiguo/navegadores/README.en.html"><i class="ph-light ph-browser" aria-hidden="true"></i><div><strong>Browsers</strong><span>Firefox, until March 2027</span></div></a>
+              <a class="app" href="/windows-antiguo/claude/README.en.html"><i class="ph-light ph-chats-circle" aria-hidden="true"></i><div><strong>Claude and ChatGPT</strong><span>Web, app and Claude Code</span></div></a>
+              <a class="app" href="/windows-antiguo/programar/README.en.html"><i class="ph-light ph-code" aria-hidden="true"></i><div><strong>Coding</strong><span>VS Code, Node.js, Python and Git</span></div></a>
+              </div>
+            </div>
+          </div>
+          <div class="side">
+            <div class="group" id="versions">
+              <h3 class="group__title">Which macOS do you have?</h3>{% include piezas/sistemas.html es=false %}
+              <p class="group__go"><a class="btn btn--ghost btn--solo" data-cta="buscador" href="/mac-antiguo/que-funciona/README.en.html">Look up every app for your Mac</a></p>
+            </div>
+            <div class="group" id="dates">
+              <a class="app" href="/mac-antiguo/README.en.html#dates"><i class="ph-light ph-clock-counter-clockwise" aria-hidden="true"></i><div><strong>What's next</strong><span>When each app drops your system</span></div></a>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section class="sec" id="start">
@@ -105,63 +134,18 @@ claude --model claude-opus-4-6</code></pre>
         <p class="start__more"><a href="/mac-antiguo/adaptar/README.en.html">Not on Catalina? The prompt that adapts it to your system</a> · <a href="/macos-catalina/claude-code/README.en.html">Full Claude Code guide</a> · <a href="/AGENTS.html">What the agent does (AGENTS.md)</a></p>
       </div>
     </section>
-    <section class="sec" id="apps">
-      <div class="wrap">
-        <h2>Tested on a 2013 MacBook Pro.</h2>
-        <p class="sec__lead">Everything here, this website included, was made on that same Mac with the Claude it documents. Each guide gives the version that works, the exact errors and how to undo it.</p>
-        <div class="group">
-          <div class="apps__grid apps__grid--top">
-            <a class="app" href="/macos-catalina/spotify/README.en.html"><i class="ph-light ph-spotify-logo" aria-hidden="true"></i><strong>Spotify</strong></a>
-            <a class="app" href="/macos-catalina/chrome-actual/README.en.html"><i class="ph-light ph-google-chrome-logo" aria-hidden="true"></i><strong>Chrome</strong></a>
-            <a class="app" href="/macos-catalina/claude-desktop/README.en.html"><i class="ph-light ph-desktop" aria-hidden="true"></i><strong>Claude Desktop</strong></a>
-            <a class="app" href="/macos-catalina/claude-code/README.en.html"><i class="ph-light ph-terminal-window" aria-hidden="true"></i><strong>Claude Code</strong></a>
-            <a class="app" href="/macos-catalina/vscode-actual/README.en.html"><i class="ph-light ph-code" aria-hidden="true"></i><strong>VS Code</strong></a>
-            <a class="app" href="/macos-catalina/codex/README.en.html"><i class="ph-light ph-terminal" aria-hidden="true"></i><strong>Codex CLI</strong></a>
-            <a class="app" href="/macos-catalina/discord-actual/README.en.html"><i class="ph-light ph-discord-logo" aria-hidden="true"></i><strong>Discord</strong></a>
-            <a class="app" href="/mac-antiguo/node/README.en.html"><i class="ph-light ph-hexagon" aria-hidden="true"></i><strong>Node.js</strong></a>
-          </div>
-        </div>
-        <p class="apps__all"><a class="btn btn--primary" href="/macos-catalina/README.en.html">See all the guides<span class="btn__ico"><i class="ph-light ph-arrow-right" aria-hidden="true"></i></span></a></p>
-      </div>
-    </section>
 
     <section class="sec" id="how">
       <div class="wrap">
-        <h2>How it works, in one picture.</h2>
-        <p class="sec__lead">The new app won't open on your macOS. /legacy_ adapts it, or gets the last one that opens, and leaves the system alone.</p>
-        {% include piezas/puente.html es=false %}
-        {% include piezas/formas.html es=false %}
-      </div>
-    </section>
-
-    <section class="sec" id="versions">
-      <div class="wrap">
-        <h2>Not on Catalina?</h2>
-        <p class="sec__lead">Claude Code and Claude Desktop officially need macOS 13. Here is what runs on High Sierra, Mojave, Catalina, Big Sur and Monterey, with sources, and what we have and haven't tested.</p>
-        {% include piezas/mac.html es=false %}
-      </div>
-    </section>
-
-    <section class="sec" id="windows">
-      <div class="wrap">
-        <h2>Old Windows PC?</h2>
-        <p class="sec__lead">The last version of each app for Windows 7, 8.1 and 10, from official requirements. We haven't tested these on a PC yet.</p>
-        <div class="group">
-          <div class="apps__grid">
-            <a class="app" href="/windows-antiguo/README.en.html"><i class="ph-light ph-table" aria-hidden="true"></i><div><strong>Every app by Windows version</strong><span>18 apps on Windows 7, 8.1 and 10</span></div></a>
-            <a class="app" href="/windows-antiguo/navegadores/README.en.html"><i class="ph-light ph-browser" aria-hidden="true"></i><div><strong>Browsers</strong><span>Firefox still gets patches until March 2027</span></div></a>
-            <a class="app" href="/windows-antiguo/claude/README.en.html"><i class="ph-light ph-chats-circle" aria-hidden="true"></i><div><strong>Claude and ChatGPT</strong><span>Web, app and Claude Code</span></div></a>
-            <a class="app" href="/windows-antiguo/programar/README.en.html"><i class="ph-light ph-code" aria-hidden="true"></i><div><strong>Coding</strong><span>VS Code, Node.js, Python and Git</span></div></a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec" id="dates">
-      <div class="wrap">
-        <h2>What's gone, and what's next.</h2>
-        <p class="sec__lead">When each app drops an old system, with the source of every date. Reviewed every week.</p>
-        {% include piezas/fechas.html es=false %}
+        <h2>The method, in five steps.</h2>
+        <p class="sec__lead">What Claude Code does for you in step 3, and the same moves that worked for every app. It never upgrades the OS and never switches off a security control.</p>
+        <ol class="steps">
+          <li><h3>Check what it needs</h3><p>Which macOS and which parts the app asks for. <code>LSMinimumSystemVersion</code> <code>otool -L</code></p></li>
+          <li><h3>Find the last version</h3><p>On the vendor's site, GitHub, Homebrew or the Internet Archive.</p></li>
+          <li><h3>Verify the signature</h3><p>That the app comes from who it says, before it runs. <code>codesign -dvv</code></p></li>
+          <li><h3>Block updates</h3><p>Otherwise the app swaps itself for one that won't open.</p></li>
+          <li><h3>Bridge or rebuild</h3><p>Adds the missing parts, or gives it another engine. <code>dylib</code> <code>Electron</code></p></li>
+        </ol>
       </div>
     </section>
 
@@ -169,7 +153,20 @@ claude --model claude-opus-4-6</code></pre>
       <div class="wrap">
         <h2>Searched for one of these?</h2>
         <p class="sec__lead">These are the exact messages we hit on Catalina. Each one links to the fix.</p>
-        <figure class="shell" aria-label="Before and after: the macOS 13 error on Catalina, then the working versions">
+        <div class="apps apps--errs">
+          <ul class="group errs">
+            <li><a href="/macos-catalina/claude-code/README.en.html"><code>dyld: Symbol not found: __ZTVNSt3__115basic_stringbuf… (built for Mac OS X 13.0)</code><span>Claude Code</span></a></li>
+            <li><a href="/macos-catalina/claude-code/README.en.html"><code>Claude Code 2.1.112 does not support this model; version 2.1.280 or newer is required</code><span>Claude Code</span></a></li>
+            <li><a href="/macos-catalina/github/README.en.html"><code>dyld: Symbol not found: _SecTrustCopyCertificateChain</code><span>GitHub CLI</span></a></li>
+            <li><a href="/macos-catalina/vscode/README.en.html"><code>Claude Code process terminated by signal SIGABRT</code><span>VS Code</span></a></li>
+            <li><a href="/macos-catalina/vscode/README.en.html"><code>The application requires macOS 12.0 or later</code><span>VS Code</span></a></li>
+            <li><a href="/macos-catalina/vscode/README.en.html"><code>dyld: Library not loaded: /System/Library/Frameworks/AVFAudio.framework</code><span>VS Code</span></a></li>
+            <li><a href="/macos-catalina/spotify/README.en.html"><code>Unsupported Platform: this version of Spotify is for macOS 11.0 or later</code><span>Spotify</span></a></li>
+            <li><a href="/macos-catalina/red-y-dns/README.en.html"><code>curl: (35) error:1400442E … tlsv1 alert protocol version</code><span>Network</span></a></li>
+            <li><a href="/macos-catalina/gather/README.en.html"><code>LSOpenURLsWithRole() failed with error -10825</code><span>Any app</span></a></li>
+            <li><a href="/bugs/README.en.html"><strong>More Claude Desktop errors</strong><span>Bugs</span></a></li>
+          </ul>
+          <figure class="shell" aria-label="Before and after: the macOS 13 error on Catalina, then the working versions">
         <div class="shell__in">
           <div class="shell__head"><span>MacBook Pro 2013</span><span>macOS 10.15.7</span></div>
           <div class="err-block">
@@ -187,36 +184,7 @@ claude --model claude-opus-4-6</code></pre>
           </div>
         </div>
       </figure>
-        <ul class="errs">
-          <li><a href="/macos-catalina/claude-code/README.en.html"><code>dyld: Symbol not found: __ZTVNSt3__115basic_stringbuf… (built for Mac OS X 13.0)</code><span>Claude Code</span></a></li>
-          <li><a href="/macos-catalina/claude-code/README.en.html"><code>Claude Code 2.1.112 does not support this model; version 2.1.280 or newer is required</code><span>Claude Code</span></a></li>
-          <li><a href="/macos-catalina/github/README.en.html"><code>dyld: Symbol not found: _SecTrustCopyCertificateChain</code><span>GitHub CLI</span></a></li>
-          <li><a href="/macos-catalina/vscode/README.en.html"><code>Claude Code process terminated by signal SIGABRT</code><span>VS Code</span></a></li>
-          <li><a href="/macos-catalina/vscode/README.en.html"><code>The application requires macOS 12.0 or later</code><span>VS Code</span></a></li>
-          <li><a href="/macos-catalina/vscode/README.en.html"><code>dyld: Library not loaded: /System/Library/Frameworks/AVFAudio.framework</code><span>VS Code</span></a></li>
-          <li><a href="/macos-catalina/spotify/README.en.html"><code>Unsupported Platform: this version of Spotify is for macOS 11.0 or later</code><span>Spotify</span></a></li>
-          <li><a href="/macos-catalina/red-y-dns/README.en.html"><code>curl: (35) error:1400442E … tlsv1 alert protocol version</code><span>Network</span></a></li>
-          <li><a href="/macos-catalina/gather/README.en.html"><code>LSOpenURLsWithRole() failed with error -10825</code><span>Any app</span></a></li>
-          <li><a href="/bugs/README.en.html"><code>Claude Desktop: built-in browser, menus or previews turn black</code><span>Bugs</span></a></li>
-          <li><a href="/bugs/README.en.html"><code>Claude Desktop: the New project dialog is black inside</code><span>Bugs</span></a></li>
-          <li><a href="/bugs/README.en.html"><code>Claude Desktop full screen: title bar covers the top bar</code><span>Bugs</span></a></li>
-          <li><a href="/bugs/README.en.html"><code>RegExp.escape is not a function</code><span>Bugs</span></a></li>
-          <li><a href="/bugs/README.en.html"><code>Computer use: Command failed: …/cc-compat/cuhelper shot</code><span>Bugs</span></a></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="sec">
-      <div class="wrap">
-        <h2>What Claude Code does for you.</h2>
-        <p class="sec__lead">In step 3 you don't do anything by hand: Claude Code follows this method, the same one that worked for every app. It never upgrades the OS and never switches off a security control.</p>
-        <ol class="steps pasos">
-          <li><span class="redondo" aria-hidden="true"><i class="ph-light ph-list-magnifying-glass"></i></span><h3>Check what it needs</h3><p>Which macOS and which parts the app asks for. <code>LSMinimumSystemVersion</code> <code>otool -L</code></p></li>
-          <li><span class="redondo" aria-hidden="true"><i class="ph-light ph-clock-counter-clockwise"></i></span><h3>Find the last version</h3><p>On the vendor's site, GitHub, Homebrew or the Internet Archive.</p></li>
-          <li><span class="redondo" aria-hidden="true"><i class="ph-light ph-seal-check"></i></span><h3>Verify the signature</h3><p>That the app comes from who it says, before it runs. <code>codesign -dvv</code></p></li>
-          <li><span class="redondo" aria-hidden="true"><i class="ph-light ph-lock-simple"></i></span><h3>Block updates</h3><p>Otherwise the app swaps itself for one that won't open.</p></li>
-          <li><span class="redondo" aria-hidden="true"><i class="ph-light ph-puzzle-piece"></i></span><h3>Bridge or rebuild</h3><p>Adds the missing parts, or gives it another engine. <code>dylib</code> <code>Electron</code></p></li>
-        </ol>
+        </div>
       </div>
     </section>
 
@@ -234,10 +202,11 @@ claude --model claude-opus-4-6</code></pre>
         </div>
       </div>
     </section>
+
     <section class="sec" id="faq">
       <div class="wrap">
         <h2>Frequently asked questions</h2>
-        <div class="faq">
+        <div class="faq group">
           <details class="faq__item"><summary>How do I know which apps still run on my old Mac?</summary><div class="faq__a"><p>Pick your macOS in the «What runs on your Mac» finder (El Capitan to Monterey) and see the last version of Chrome, Firefox, Spotify, VS Code, Node, Xcode, Claude, Claude Code and more, marked tested, per the vendor or untested. <a href="/mac-antiguo/que-funciona/README.en.html">Open the finder</a></p></div></details>
           <details class="faq__item"><summary>Can I run current Chrome, Discord or ChatGPT on macOS Catalina?</summary><div class="faq__a"><p>Yes. The official apps need macOS 12 or 13, but on Catalina they can be adapted on the Mac itself with bridge dylibs: Chrome 159, Brave 1.101, Discord 0.0.421, the ChatGPT app 26.12, Claude Desktop 19, Obsidian 1.15, Signal 8.38, Notion 7.48, Postman 12.41 and VS Code 1.151, all tested on 10.15.7 (without GPU). <a href="/macos-catalina/README.en.html">See every Catalina guide</a></p></div></details>
           <details class="faq__item"><summary>Can I run Claude Code with Claude Opus 5.6 on macOS 10.15 Catalina?</summary><div class="faq__a"><p>Yes. Install 2.1.112 (the last pure-JavaScript release) and let it update itself to the current native Claude Code (2.1.355) with bridge dylibs that add the symbols Catalina is missing. Plan B: patch 2.1.112 to report 2.1.280. Opus 5.6 and Sonnet 5.6 arrive with Claude Code 2.1.354: the same script installs it, and both are tested on Catalina with 2.1.355. <a href="/macos-catalina/claude-code/README.en.html">Read the guide</a></p></div></details>
@@ -257,7 +226,7 @@ claude --model claude-opus-4-6</code></pre>
     </section>
 
     <section class="sec sec--star">
-      <div class="wrap">
+      <div class="wrap fin">
         {% include star.html es=false %}
         {% include pregunta.html es=false %}
       </div>

@@ -1,0 +1,8 @@
+{%- comment -%} «Tu Mac»: una fila por cada macOS, con cuántas apps tienen versión que funciona. Se cuenta solo al compilar, de _data/apps.yml.
+Uso: include piezas/sistemas.html es=true {%- endcomment -%}
+{%- assign apps = site.data.apps.apps -%}
+{%- for s in site.data.apps.systems -%}
+  {%- assign n = 0 -%}
+  {%- for a in apps -%}{%- if a.v[s.id].s == "ok" or a.v[s.id].s == "doc" -%}{%- assign n = n | plus: 1 -%}{%- endif -%}{%- endfor %}
+              <a class="app app--sis" href="{% if s.id == 'catalina' %}/macos-catalina/{% else %}/mac-antiguo/{{ s.page }}/{% endif %}{% unless include.es %}README.en.html{% endunless %}"><strong>{{ s.es | split: s.short | last | strip }}</strong><small>{{ s.short }}</small><span>{{ n }} apps</span></a>
+{%- endfor %}

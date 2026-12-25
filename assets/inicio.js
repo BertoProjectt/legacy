@@ -10,9 +10,6 @@ try {
 {% include_relative site.js %}
 } catch (e) { setTimeout(function () { throw e; }); }
 try {
-{% include_relative piezas.js %}
-} catch (e) { setTimeout(function () { throw e; }); }
-try {
 {% include_relative faq.js %}
 } catch (e) { setTimeout(function () { throw e; }); }
 try {
