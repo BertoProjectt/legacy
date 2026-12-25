@@ -1,9 +1,21 @@
-{%- comment -%} Barra de la meta de Ko-fi (_data/donar.yml). Solo sale si hay «objetivo». {%- endcomment -%}
+{%- comment -%} Barra de la meta de Ko-fi (_data/donar.yml), en 4 tramos que se encienden. Solo sale si hay «objetivo».
+assets/donar.js la anima al verla (se llena y cuenta) y, al pasar por «Donar», enseña en rayas lo que llenarían 5 €. Sin JS se ve quieta y completa. {%- endcomment -%}
 {%- assign mt = site.data.donar.meta -%}
 {%- if mt.objetivo -%}
 {%- assign pct = mt.conseguido | times: 100 | divided_by: mt.objetivo -%}{%- if pct > 100 %}{% assign pct = 100 %}{% endif -%}
-<div class="meta-donar"{% if include.paso %} data-paso{% endif %}>
-  <div class="meta-donar__txt"><span>{% if include.paso %}{% if include.es %}Llevamos{% else %}Raised so far{% endif %}{% else %}{% if include.es %}Meta: {{ mt.es }}{% else %}Goal: {{ mt.en }}{% endif %}{% endif %}</span><span class="meta-donar__num">{% if include.es %}{{ mt.conseguido }} € de {{ mt.objetivo }} €{% else %}€{{ mt.conseguido }} of €{{ mt.objetivo }}{% endif %}</span></div>
-  <div class="meta-donar__bar" role="progressbar" aria-valuemin="0" aria-valuemax="{{ mt.objetivo }}" aria-valuenow="{{ mt.conseguido }}" aria-label="{% if include.es %}Meta de donaciones{% else %}Donation goal{% endif %}"><span style="width: {{ pct }}%"></span></div>
+{%- assign falta = mt.objetivo | minus: mt.conseguido -%}{%- if falta < 0 %}{% assign falta = 0 %}{% endif -%}
+{%- assign paso5 = 500 | divided_by: mt.objetivo -%}{%- assign con5 = mt.conseguido | plus: 5 -%}
+<div class="meta-donar"{% if include.paso %} data-paso{% endif %} data-obj="{{ mt.objetivo }}" data-ok="{{ mt.conseguido }}" style="--p: {{ pct }}%; --g: {{ paso5 }}%">
+  <div class="meta-donar__txt">
+    <span>{% if include.paso %}{% if include.es %}Llevamos{% else %}Raised so far{% endif %}{% else %}{% if include.es %}Meta: {{ mt.es }}{% else %}Goal: {{ mt.en }}{% endif %}{% endif %}</span>
+    <span class="meta-donar__num">{% if include.es %}<b>{{ mt.conseguido }}</b> € de {{ mt.objetivo }} €{% else %}€<b>{{ mt.conseguido }}</b> of €{{ mt.objetivo }}{% endif %}</span>
+  </div>
+  <div class="meta-donar__bar" role="progressbar" aria-valuemin="0" aria-valuemax="{{ mt.objetivo }}" aria-valuenow="{{ mt.conseguido }}" aria-label="{% if include.es %}Meta de donaciones{% else %}Donation goal{% endif %}">
+    <span class="meta-donar__ghost"></span><span class="meta-donar__fill"></span>
+    {%- for t in (1..3) %}<i class="meta-donar__tick{% if pct >= t | times: 25 %} is-on{% endif %}" style="left: {{ t | times: 25 }}%"></i>{% endfor %}
+    <svg class="meta-donar__goal{% if pct >= 100 %} is-on{% endif %}" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5A1.5 1.5 0 0 1 6.5 4h11A1.5 1.5 0 0 1 19 5.5V15H5zM2 16.5h20l-1 2.2c-.2.5-.7.8-1.2.8H4.2c-.5 0-1-.3-1.2-.8z"/></svg>
+  </div>
+  <p class="meta-donar__hint meta-donar__hint--pre" aria-hidden="true">{% if include.es %}Con tus 5 € llegaríamos a {{ con5 }} € de {{ mt.objetivo }} €{% else %}Your €5 would take it to €{{ con5 }} of €{{ mt.objetivo }}{% endif %}</p>
+  <p class="meta-donar__hint">{% if falta == 0 %}{% if include.es %}¡Conseguido! Gracias a todos.{% else %}Done! Thank you all.{% endif %}{% elsif pct >= 75 %}{% if include.es %}¡Ya casi! Faltan {{ falta }} €.{% else %}Almost there! €{{ falta }} to go.{% endif %}{% else %}{% if include.es %}Con 5 € la barra sube un {{ paso5 }} %.{% else %}€5 moves the bar {{ paso5 }}%.{% endif %}{% endif %}</p>
 </div>
 {%- endif -%}

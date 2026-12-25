@@ -39,3 +39,51 @@
     open(a);
   });
 })();
+
+// Barra de la meta (_includes/donar-meta.html): al entrar en pantalla se llena desde cero y cuenta los euros;
+// luego enseña una vez, en rayas, lo que llenarían 5 €. Lo mismo al pasar el ratón o el foco por «Donar» de su caja.
+(function () {
+  var metas = document.querySelectorAll('.meta-donar');
+  if (!metas.length) return;
+  var quieto = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function preview(m, on) { m.classList.toggle('is-preview', on); }
+  function contar(m) {
+    var b = m.querySelector('.meta-donar__num b'), fin = +m.dataset.ok || 0, obj = +m.dataset.obj || 1;
+    var ticks = m.querySelectorAll('.meta-donar__tick'), t0 = null, dur = 1400;
+    ticks.forEach(function (t) { t.classList.remove('is-on'); });
+    function paso(t) {
+      if (!t0) t0 = t;
+      var k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 4), v = Math.round(fin * e);
+      if (b) b.textContent = v;
+      ticks.forEach(function (tk, i) {
+        if (!tk.classList.contains('is-on') && v * 100 / obj >= (i + 1) * 25) { tk.classList.add('is-on', 'is-pop'); }
+      });
+      if (k < 1) requestAnimationFrame(paso);
+    }
+    requestAnimationFrame(paso);
+  }
+  metas.forEach(function (m) {
+    var caja = m.closest('.star, .donar-paso') || m.parentNode;
+    caja.querySelectorAll('a[data-donar]').forEach(function (a) {
+      a.addEventListener('mouseenter', function () { preview(m, true); });
+      a.addEventListener('mouseleave', function () { preview(m, false); });
+      a.addEventListener('focus', function () { preview(m, true); });
+      a.addEventListener('blur', function () { preview(m, false); });
+    });
+    if (quieto || !('IntersectionObserver' in window)) { m.classList.add('is-in'); return; }
+    var r = m.getBoundingClientRect();
+    if (r.top < innerHeight && r.bottom > 0) { m.classList.add('is-in'); return; }
+    m.classList.add('is-armed');
+    var io = new IntersectionObserver(function (en) {
+      if (!en[0].isIntersecting) return;
+      io.disconnect();
+      m.getBoundingClientRect();
+      requestAnimationFrame(function () {
+        m.classList.remove('is-armed'); m.classList.add('is-in'); contar(m);
+        setTimeout(function () { if (!m.matches(':hover')) { preview(m, true); setTimeout(function () { preview(m, false); }, 1800); } }, 1500);
+      });
+    }, { threshold: 0.6 });
+    io.observe(m);
+  });
+})();
+
