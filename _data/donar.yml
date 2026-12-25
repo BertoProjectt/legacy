@@ -6,4 +6,6 @@ meta:
   en: a Mac running Mojave to test the guides
   objetivo: 100
   conseguido: 0
+# Desde esta cantidad (en euros), la app que pida el donante pasa al principio de la lista de pruebas. Se promete probarla, no que funcione.
+elige: 10
 gracias: []

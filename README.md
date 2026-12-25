@@ -10,7 +10,7 @@
 
 <p align="center"><a href="https://legacy.bertoproject.com/cafe/?ref=readme-en-top"><img src="assets/readme/donate-en.svg" alt="Donate to keep these guides free" width="380" height="64"></a></p>
 <p align="center"><a href="https://legacy.bertoproject.com/cafe/?ref=readme-en-meta"><img src="assets/readme/meta-en.svg" alt="Goal: a Mac running Mojave to test the guides" width="460" height="104"></a></p>
-<p align="center"><sub>/legacy_ is made by one person, on a 2013 MacBook Pro running Catalina where the apps get tested. The goal is a Mac running Mojave, so the guides for older macOS get tested on a real machine too. Donate any amount and tell me in your message which app you want working next.</sub></p>
+<p align="center"><sub>/legacy_ is made by one person, on a 2013 MacBook Pro running Catalina where the apps get tested. The goal is a Mac running Mojave, so the guides for older macOS get tested on a real machine too. Any amount helps. <b>With €10 or more, the app you name in your message goes to the top of my testing list.</b></sub></p>
 
 ## Most visited
 

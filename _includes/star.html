@@ -5,11 +5,11 @@
     {%- if include.es %}
     <h2 id="star-t">¿Te ha servido?</h2>
     <p>Dale una estrella en GitHub: es gratis y ayuda a que lo encuentre el siguiente que tenga un {% if include.win %}ordenador{% else %}Mac{% endif %} antiguo.</p>
-    <p>{% if include.win %}Legacy lo hace una sola persona y las guías son gratis.{% else %}Legacy lo hace una sola persona, desde un MacBook Pro de 2013 con Catalina en el que prueba las apps.{% endif %} Si te ha ahorrado horas, puedes apoyarlo con lo que quieras <strong>y decirme en el mensaje qué app quieres que funcione después.</strong></p>
+    <p>{% if include.win %}Legacy lo hace una sola persona y las guías son gratis.{% else %}Legacy lo hace una sola persona, desde un MacBook Pro de 2013 con Catalina en el que prueba las apps.{% endif %} Si te ha ahorrado horas, puedes apoyarlo con lo que quieras. <strong>Con {{ dn.elige }} € o más, la app que me digas en el mensaje pasa al principio de mi lista de pruebas.</strong></p>
     {%- else %}
     <h2 id="star-t">Did this help?</h2>
     <p>Give it a star on GitHub: it's free and helps the next person with an old {% if include.win %}computer{% else %}Mac{% endif %} find it.</p>
-    <p>{% if include.win %}Legacy is made by one person, and the guides are free.{% else %}Legacy is made by one person, on a 2013 MacBook Pro running Catalina where the apps get tested.{% endif %} If it saved you hours, you can support it with whatever you like <strong>and tell me in your message which app you want working next.</strong></p>
+    <p>{% if include.win %}Legacy is made by one person, and the guides are free.{% else %}Legacy is made by one person, on a 2013 MacBook Pro running Catalina where the apps get tested.{% endif %} If it saved you hours, you can support it with whatever you like. <strong>With €{{ dn.elige }} or more, the app you name in your message goes to the top of my testing list.</strong></p>
     {%- endif %}
     {%- include donar-meta.html es=include.es %}
     {%- if dn.gracias and dn.gracias.size > 0 %}

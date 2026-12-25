@@ -10,7 +10,7 @@
 
 <p align="center"><a href="https://legacy.bertoproject.com/cafe/?ref=readme-es-top"><img src="assets/readme/donar-es.svg" alt="Donar para que sigan siendo gratis" width="400" height="64"></a></p>
 <p align="center"><a href="https://legacy.bertoproject.com/cafe/?ref=readme-es-meta"><img src="assets/readme/meta-es.svg" alt="Meta: un Mac con Mojave para probar las guías" width="460" height="104"></a></p>
-<p align="center"><sub>/legacy_ lo hace una sola persona, desde un MacBook Pro de 2013 con Catalina en el que prueba las apps. La meta es un Mac con Mojave, para probar también en un Mac de verdad las guías de macOS más antiguos. Dona lo que quieras y dime en el mensaje qué app quieres que funcione después.</sub></p>
+<p align="center"><sub>/legacy_ lo hace una sola persona, desde un MacBook Pro de 2013 con Catalina en el que prueba las apps. La meta es un Mac con Mojave, para probar también en un Mac de verdad las guías de macOS más antiguos. Cualquier cantidad ayuda. <b>Con 10 € o más, la app que me digas en el mensaje pasa al principio de mi lista de pruebas.</b></sub></p>
 
 ## Las más visitadas
 
