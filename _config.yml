@@ -834,6 +834,48 @@ defaults:
       locale: es_ES
       description: "La última versión de iTerm2, Rectangle, Karabiner-Elements, Stats, BetterDisplay e IINA para High Sierra, Mojave, Catalina, Big Sur y Monterey."
   - scope:
+      path: "mac-antiguo/vpn/README.en.md"
+    values:
+      title: "VPN on old Macs: NordVPN, Proton VPN, Tailscale versions"
+      lang: en
+      locale: en_US
+      description: "The last NordVPN, Proton VPN, Tailscale and Tunnelblick versions for High Sierra, Mojave, Catalina, Big Sur, Monterey and Ventura, with official links."
+  - scope:
+      path: "mac-antiguo/vpn/README.md"
+    values:
+      title: "VPN en Mac antiguo: NordVPN, Proton VPN y Tailscale"
+      lang: es
+      locale: es_ES
+      description: "La última versión de NordVPN, Proton VPN, Tailscale y Tunnelblick para High Sierra, Mojave, Catalina, Big Sur, Monterey y Ventura, con descarga oficial."
+  - scope:
+      path: "mac-antiguo/cursor-zed/README.en.md"
+    values:
+      title: "Cursor and Zed on old Macs: which version works"
+      lang: en
+      locale: en_US
+      description: "Which Cursor and Zed version works on Catalina, Big Sur, Monterey and Ventura, and how to code with AI on a Mac that Cursor no longer supports."
+  - scope:
+      path: "mac-antiguo/cursor-zed/README.md"
+    values:
+      title: "Cursor y Zed en Mac antiguo: qué versión funciona"
+      lang: es
+      locale: es_ES
+      description: "Qué versión de Cursor y Zed funciona en Catalina, Big Sur, Monterey y Ventura, y cómo programar con IA en el Mac cuando Cursor ya no abre."
+  - scope:
+      path: "mac-antiguo/gimp-inkscape-krita/README.en.md"
+    values:
+      title: "GIMP, Inkscape and Krita on old Macs: last version"
+      lang: en
+      locale: en_US
+      description: "The last GIMP, Inkscape and Krita versions for High Sierra, Mojave, Catalina and Big Sur, with the official download and SHA-256. Free, no account."
+  - scope:
+      path: "mac-antiguo/gimp-inkscape-krita/README.md"
+    values:
+      title: "GIMP, Inkscape y Krita en Mac antiguo: última versión"
+      lang: es
+      locale: es_ES
+      description: "La última versión de GIMP, Inkscape y Krita para High Sierra, Mojave, Catalina y Big Sur, con la descarga oficial y su SHA-256. Gratis y sin cuenta."
+  - scope:
       path: "mac-antiguo/slack/README.en.md"
     values:
       title: "Slack on an old Mac: the app won't let you in? What works"

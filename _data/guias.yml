@@ -295,3 +295,18 @@
   en: "Utilities for an old Mac"
   es_txt: "iTerm2, Rectangle, Karabiner, Stats, BetterDisplay e IINA."
   en_txt: "iTerm2, Rectangle, Karabiner, Stats, BetterDisplay and IINA."
+- dir: mac-antiguo/vpn
+  es: "VPN en Mac antiguo"
+  en: "VPN on an old Mac"
+  es_txt: "NordVPN, Proton VPN, Tailscale y Tunnelblick según tu macOS."
+  en_txt: "NordVPN, Proton VPN, Tailscale and Tunnelblick for your macOS."
+- dir: mac-antiguo/cursor-zed
+  es: "Cursor y Zed en Mac antiguo"
+  en: "Cursor and Zed on an old Mac"
+  es_txt: "Editores con IA: qué abre en tu macOS y qué usar si no."
+  en_txt: "AI code editors: what opens on your macOS and what to use if not."
+- dir: mac-antiguo/gimp-inkscape-krita
+  es: "GIMP, Inkscape y Krita en Mac antiguo"
+  en: "GIMP, Inkscape and Krita on an old Mac"
+  es_txt: "Editar fotos, vectores y dibujar, gratis, en tu macOS."
+  en_txt: "Edit photos, draw and make vectors, free, on your macOS."

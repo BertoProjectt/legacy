@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Spotify, Chrome, Office, Slack, VS Code, Xcode y Photoshop** que funciona en **macOS 13 Ventura**, sin actualizar el sistema. Casi todo sigue al día, pero ya hay apps importantes que han dejado Ventura. No lo hemos probado en un Mac con Ventura.
 
-**Las 59 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-13-ventura).
+**Las 67 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-13-ventura).
 
 ## Última versión de cada app en Ventura
 
@@ -65,6 +65,14 @@
 | **[Karabiner-Elements](../utilidades/)** | Actual |
 | **[Stats](../utilidades/)** | Actual |
 | **[IINA](../utilidades/)** | Actual |
+| **[NordVPN](../vpn/)** | 10.8.1 |
+| **[Proton VPN](../vpn/)** | 5.1.0 |
+| **[Tailscale](../vpn/)** | Actual |
+| **[Cursor](../cursor-zed/)** | Actual |
+| **[Zed](../cursor-zed/)** | Actual |
+| **[GIMP](../gimp-inkscape-krita/)** | Actual |
+| **[Inkscape](../gimp-inkscape-krita/)** | Actual |
+| **[Krita](../gimp-inkscape-krita/)** | Actual |
 | **[DisplayLink (monitores USB)](../displaylink/)** | Manager 14.2.0 (desde 13.5) |
 | **[ffmpeg](../ffmpeg/)** | Con MacPorts |
 

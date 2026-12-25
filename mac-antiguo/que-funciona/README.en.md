@@ -86,6 +86,14 @@ Not sure which one you have? Apple menu → **About This Mac**, or in Terminal: 
 | [Karabiner-Elements](../utilidades/README.en.md) | No data | — No data |
 | [Stats](../utilidades/README.en.md) | No data | — No data |
 | [IINA](../utilidades/README.en.md) | No data | — No data |
+| [NordVPN](../vpn/README.en.md) | No data | — No data |
+| [Proton VPN](../vpn/README.en.md) | No data | — No data |
+| [Tailscale](../vpn/README.en.md) | No data | — No data |
+| [Cursor](../cursor-zed/README.en.md) | Needs macOS 11 | ❌ Doesn't work |
+| [Zed](../cursor-zed/README.en.md) | Needs 10.15.7 | ❌ Doesn't work |
+| [GIMP](../gimp-inkscape-krita/README.en.md) | No data | — No data |
+| [Inkscape](../gimp-inkscape-krita/README.en.md) | No data | — No data |
+| [Krita](../gimp-inkscape-krita/README.en.md) | No data | — No data |
 
 More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 
@@ -152,6 +160,14 @@ More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 | [Karabiner-Elements](../utilidades/README.en.md) | **12.10.0** | 📚 Per the vendor |
 | [Stats](../utilidades/README.en.md) | No data | — No data |
 | [IINA](../utilidades/README.en.md) | No data | — No data |
+| [NordVPN](../vpn/README.en.md) | No data | — No data |
+| [Proton VPN](../vpn/README.en.md) | No data | — No data |
+| [Tailscale](../vpn/README.en.md) | No data | — No data |
+| [Cursor](../cursor-zed/README.en.md) | Needs macOS 11 | ❌ Doesn't work |
+| [Zed](../cursor-zed/README.en.md) | Needs 10.15.7 | ❌ Doesn't work |
+| [GIMP](../gimp-inkscape-krita/README.en.md) | No data | — No data |
+| [Inkscape](../gimp-inkscape-krita/README.en.md) | No data | — No data |
+| [Krita](../gimp-inkscape-krita/README.en.md) | No data | — No data |
 
 More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 
@@ -218,6 +234,14 @@ More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 | [Karabiner-Elements](../utilidades/README.en.md) | **12.10.0** | 📚 Per the vendor |
 | [Stats](../utilidades/README.en.md) | No data | — No data |
 | [IINA](../utilidades/README.en.md) | **1.3.5** | 📚 Per the vendor |
+| [NordVPN](../vpn/README.en.md) | No data | — No data |
+| [Proton VPN](../vpn/README.en.md) | No data | — No data |
+| [Tailscale](../vpn/README.en.md) | **1.44.0** | 📚 Per the vendor |
+| [Cursor](../cursor-zed/README.en.md) | Needs macOS 11 | ❌ Doesn't work |
+| [Zed](../cursor-zed/README.en.md) | Needs 10.15.7 | ❌ Doesn't work |
+| [GIMP](../gimp-inkscape-krita/README.en.md) | **2.10.38** | 📚 Per the vendor |
+| [Inkscape](../gimp-inkscape-krita/README.en.md) | **1.4.2** | 📚 Per the vendor |
+| [Krita](../gimp-inkscape-krita/README.en.md) | **5.2.2** | 📚 Per the vendor |
 
 More on this system: [macOS 10.13 High Sierra](../high-sierra/README.en.md).
 
@@ -284,6 +308,14 @@ More on this system: [macOS 10.13 High Sierra](../high-sierra/README.en.md).
 | [Karabiner-Elements](../utilidades/README.en.md) | **12.10.0** | 📚 Per the vendor |
 | [Stats](../utilidades/README.en.md) | **2.8.26** | 📚 Per the vendor |
 | [IINA](../utilidades/README.en.md) | **1.3.5** | 📚 Per the vendor |
+| [NordVPN](../vpn/README.en.md) | No data | — No data |
+| [Proton VPN](../vpn/README.en.md) | No data | — No data |
+| [Tailscale](../vpn/README.en.md) | **1.44.0** | 📚 Per the vendor |
+| [Cursor](../cursor-zed/README.en.md) | Needs macOS 11 | ❌ Doesn't work |
+| [Zed](../cursor-zed/README.en.md) | Needs 10.15.7 | ❌ Doesn't work |
+| [GIMP](../gimp-inkscape-krita/README.en.md) | **2.10.38** | 📚 Per the vendor |
+| [Inkscape](../gimp-inkscape-krita/README.en.md) | **1.4.2** | 📚 Per the vendor |
+| [Krita](../gimp-inkscape-krita/README.en.md) | **5.2.3** | 📚 Per the vendor |
 
 More on this system: [macOS 10.14 Mojave](../mojave/README.en.md).
 
@@ -350,6 +382,14 @@ More on this system: [macOS 10.14 Mojave](../mojave/README.en.md).
 | [Karabiner-Elements](../utilidades/README.en.md) | **13.7.0** | 📚 Per the vendor |
 | [Stats](../utilidades/README.en.md) | **2.11.67** | 📚 Per the vendor |
 | [IINA](../utilidades/README.en.md) | **1.4.2** | 📚 Per the vendor |
+| [NordVPN](../vpn/README.en.md) | **8.24.2** | 📚 Per the vendor |
+| [Proton VPN](../vpn/README.en.md) | No data | — No data |
+| [Tailscale](../vpn/README.en.md) | **1.70.0** | 📚 Per the vendor |
+| [Cursor](../cursor-zed/README.en.md) | Needs macOS 11 | ❌ Doesn't work |
+| [Zed](../cursor-zed/README.en.md) | **1.26.2** | 📚 Per the vendor |
+| [GIMP](../gimp-inkscape-krita/README.en.md) | **2.10.38** | 📚 Per the vendor |
+| [Inkscape](../gimp-inkscape-krita/README.en.md) | **1.4.2** | 📚 Per the vendor |
+| [Krita](../gimp-inkscape-krita/README.en.md) | **Current** | 📚 Per the vendor |
 
 Every step-by-step Catalina guide: [macOS Catalina](../../macos-catalina/README.en.md).
 
@@ -416,6 +456,14 @@ Every step-by-step Catalina guide: [macOS Catalina](../../macos-catalina/README.
 | [Karabiner-Elements](../utilidades/README.en.md) | **14.13.0** | 📚 Per the vendor |
 | [Stats](../utilidades/README.en.md) | **2.12.16** | 📚 Per the vendor |
 | [IINA](../utilidades/README.en.md) | **1.4.2** | 📚 Per the vendor |
+| [NordVPN](../vpn/README.en.md) | **9.3.1** | 📚 Per the vendor |
+| [Proton VPN](../vpn/README.en.md) | **3.3.6** | 📚 Per the vendor |
+| [Tailscale](../vpn/README.en.md) | **1.84.1** | 📚 Per the vendor |
+| [Cursor](../cursor-zed/README.en.md) | 2.4, unsupported | ❔ Untested |
+| [Zed](../cursor-zed/README.en.md) | **1.26.2** | 📚 Per the vendor |
+| [GIMP](../gimp-inkscape-krita/README.en.md) | **Current** | 📚 Per the vendor |
+| [Inkscape](../gimp-inkscape-krita/README.en.md) | **Current** | 📚 Per the vendor |
+| [Krita](../gimp-inkscape-krita/README.en.md) | **Current** | 📚 Per the vendor |
 
 More on this system: [macOS 11 Big Sur](../big-sur/README.en.md).
 
@@ -482,6 +530,14 @@ More on this system: [macOS 11 Big Sur](../big-sur/README.en.md).
 | [Karabiner-Elements](../utilidades/README.en.md) | **14.13.0** | 📚 Per the vendor |
 | [Stats](../utilidades/README.en.md) | **3.1.5** | 📚 Per the vendor |
 | [IINA](../utilidades/README.en.md) | **Current** | 📚 Per the vendor |
+| [NordVPN](../vpn/README.en.md) | **10.8.1** | 📚 Per the vendor |
+| [Proton VPN](../vpn/README.en.md) | **4.8.0** | 📚 Per the vendor |
+| [Tailscale](../vpn/README.en.md) | **1.102.4** | 📚 Per the vendor |
+| [Cursor](../cursor-zed/README.en.md) | **Current** | 📚 Per the vendor |
+| [Zed](../cursor-zed/README.en.md) | **Current** | 📚 Per the vendor |
+| [GIMP](../gimp-inkscape-krita/README.en.md) | **Current** | 📚 Per the vendor |
+| [Inkscape](../gimp-inkscape-krita/README.en.md) | **Current** | 📚 Per the vendor |
+| [Krita](../gimp-inkscape-krita/README.en.md) | **Current** | 📚 Per the vendor |
 
 More on this system: [macOS 12 Monterey](../monterey/README.en.md).
 
@@ -548,6 +604,14 @@ More on this system: [macOS 12 Monterey](../monterey/README.en.md).
 | [Karabiner-Elements](../utilidades/README.en.md) | **Current** | 📚 Per the vendor |
 | [Stats](../utilidades/README.en.md) | **Current** | 📚 Per the vendor |
 | [IINA](../utilidades/README.en.md) | **Current** | 📚 Per the vendor |
+| [NordVPN](../vpn/README.en.md) | **10.8.1** | 📚 Per the vendor |
+| [Proton VPN](../vpn/README.en.md) | **5.1.0** | 📚 Per the vendor |
+| [Tailscale](../vpn/README.en.md) | **Current** | 📚 Per the vendor |
+| [Cursor](../cursor-zed/README.en.md) | **Current** | 📚 Per the vendor |
+| [Zed](../cursor-zed/README.en.md) | **Current** | 📚 Per the vendor |
+| [GIMP](../gimp-inkscape-krita/README.en.md) | **Current** | 📚 Per the vendor |
+| [Inkscape](../gimp-inkscape-krita/README.en.md) | **Current** | 📚 Per the vendor |
+| [Krita](../gimp-inkscape-krita/README.en.md) | **Current** | 📚 Per the vendor |
 
 More on this system: [macOS 13 Ventura](../ventura/README.en.md).
 

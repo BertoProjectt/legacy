@@ -83,4 +83,7 @@ The `anthropic.claude-code` 2.x extension ships the native Claude Code binary bu
 **Does the Claude Code extension work in an old VS Code?**
 On Catalina, 1.0.31 does. See [the guide](../../macos-catalina/vscode/README.en.md).
 
+**What about Cursor or Zed on an old Mac?**
+Cursor needs macOS 12. Zed 1.26.2 accepts macOS 10.15.7 or later. See [Cursor and Zed on an old Mac](../cursor-zed/README.en.md).
+
 [← All apps by macOS version](../README.en.md)

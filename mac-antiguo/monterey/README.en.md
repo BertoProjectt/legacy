@@ -4,7 +4,7 @@
 
 > **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 12 Monterey**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on Monterey is labelled.
 
-**All 59 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-12-monterey).
+**All 67 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-12-monterey).
 
 > **Want the current version of an app that asks for macOS 13 (Chrome, Discord, Signal, Notion, the ChatGPT app…)?** On Catalina we adapted them with bridge dylibs ([see the list](../../macos-catalina/README.en.md)). On Monterey fewer functions are missing, and [the adaptation prompt](../adaptar/README.en.md) tells Claude Code how to do the same. Untested on Monterey.
 
@@ -58,6 +58,14 @@
 | **[Karabiner-Elements](../utilidades/README.en.md)** | **14.13.0** |
 | **[Stats](../utilidades/README.en.md)** | **3.1.5** |
 | **[IINA](../utilidades/README.en.md)** | Current |
+| **[NordVPN](../vpn/README.en.md)** | **10.8.1** |
+| **[Proton VPN](../vpn/README.en.md)** | **4.8.0** |
+| **[Tailscale](../vpn/README.en.md)** | **1.102.4** |
+| **[Cursor](../cursor-zed/README.en.md)** | Current |
+| **[Zed](../cursor-zed/README.en.md)** | Current |
+| **[GIMP](../gimp-inkscape-krita/README.en.md)** | Current |
+| **[Inkscape](../gimp-inkscape-krita/README.en.md)** | Current |
+| **[Krita](../gimp-inkscape-krita/README.en.md)** | Current |
 | **[WhatsApp](../whatsapp/README.en.md)** | Official app (needs 12.1) |
 | **[Signal](../signal/README.en.md)** | ❔ Untested; the Catalina method should work |
 | **[Notion (app)](../notion/README.en.md)** | **7.37.1** |

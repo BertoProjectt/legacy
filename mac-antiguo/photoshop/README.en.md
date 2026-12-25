@@ -66,6 +66,9 @@ Adobe states it only offers the current version and the one before. If you didn'
 **Why won't Creative Cloud install on my Mac?**
 Because the Creative Cloud app needs macOS 12 Monterey or later.
 
+**Is there a free alternative to Photoshop on an old Mac?**
+GIMP 2.10.38 opens back to High Sierra, and the current Krita accepts Catalina. The downloads are in [GIMP, Inkscape and Krita on an old Mac](../gimp-inkscape-krita/README.en.md).
+
 ## Sources
 
 - [Adobe: Photoshop requirements (current)](https://helpx.adobe.com/photoshop/desktop/get-started/technical-requirements-installation/adobe-photoshop-on-desktop-technical-requirements.html)

@@ -4,7 +4,7 @@
 
 > **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 11 Big Sur**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on Big Sur is labelled.
 
-**All 59 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-11-big-sur).
+**All 67 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-11-big-sur).
 
 > **Want the current version of an app that asks for macOS 13 (Chrome, Discord, Signal, Notion, the ChatGPT app…)?** On Catalina we adapted them with bridge dylibs ([see the list](../../macos-catalina/README.en.md)). On Big Sur fewer functions are missing, and [the adaptation prompt](../adaptar/README.en.md) tells Claude Code how to do the same. Untested on Big Sur.
 
@@ -58,6 +58,14 @@
 | **[Karabiner-Elements](../utilidades/README.en.md)** | **14.13.0** |
 | **[Stats](../utilidades/README.en.md)** | **2.12.16** |
 | **[IINA](../utilidades/README.en.md)** | **1.4.2** |
+| **[NordVPN](../vpn/README.en.md)** | **9.3.1** |
+| **[Proton VPN](../vpn/README.en.md)** | **3.3.6** |
+| **[Tailscale](../vpn/README.en.md)** | **1.84.1** |
+| **[Cursor](../cursor-zed/README.en.md)** | ❔ 2.4, unsupported |
+| **[Zed](../cursor-zed/README.en.md)** | **1.26.2** |
+| **[GIMP](../gimp-inkscape-krita/README.en.md)** | Current |
+| **[Inkscape](../gimp-inkscape-krita/README.en.md)** | Current |
+| **[Krita](../gimp-inkscape-krita/README.en.md)** | Current |
 | **[WhatsApp](../whatsapp/README.en.md)** | On the web, in current Firefox |
 | **[Signal](../signal/README.en.md)** | ❔ Untested; the Catalina method should work |
 | **[Notion (app)](../notion/README.en.md)** | **6.4.0** |

@@ -4,7 +4,7 @@
 
 > **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 10.14 Mojave**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on Mojave is labelled.
 
-**All 59 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1014-mojave).
+**All 67 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1014-mojave).
 
 ## Last version of each app on Mojave
 
@@ -56,6 +56,12 @@
 | **[Karabiner-Elements](../utilidades/README.en.md)** | **12.10.0** |
 | **[Stats](../utilidades/README.en.md)** | **2.8.26** |
 | **[IINA](../utilidades/README.en.md)** | **1.3.5** |
+| **[Tailscale](../vpn/README.en.md)** | **1.44.0** |
+| **[Cursor](../cursor-zed/README.en.md)** | ❌ Needs macOS 11 |
+| **[Zed](../cursor-zed/README.en.md)** | ❌ Needs 10.15.7 |
+| **[GIMP](../gimp-inkscape-krita/README.en.md)** | **2.10.38** |
+| **[Inkscape](../gimp-inkscape-krita/README.en.md)** | **1.4.2** |
+| **[Krita](../gimp-inkscape-krita/README.en.md)** | **5.2.3** |
 | **[WhatsApp](../whatsapp/README.en.md)** | ❔ Web in Firefox 115 ESR, untested |
 | **[Signal](../signal/README.en.md)** | ❌ Old versions expire |
 | **[Obsidian](../obsidian/README.en.md)** | **1.5.3** |

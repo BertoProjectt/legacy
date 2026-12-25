@@ -165,6 +165,8 @@ mac-antiguo/vscode/README.md:
   a: La 1.106. Desde la 1.107 ya no se actualiza en Big Sur.
 - q: ¿Funciona la extensión de Claude Code en una VS Code antigua?
   a: En Catalina, la 1.0.31 sí. Ver la guía.
+- q: ¿Y Cursor o Zed en un Mac antiguo?
+  a: Cursor pide macOS 12. Zed 1.26.2 admite desde macOS 10.15.7. Todo está en Cursor y Zed en Mac antiguo.
 mac-antiguo/vscode/README.en.md:
 - q: What is the last VS Code for macOS Catalina?
   a: '1.97.2 Intel (darwin) or 1.94.2 universal. Both declare LSMinimumSystemVersion 10.15. If you want the current one, VS Code 1.151 can be adapted on Catalina with bridge dylibs: current VS Code on Catalina, tested with the Claude Code 2.x extension.'
@@ -174,6 +176,8 @@ mac-antiguo/vscode/README.en.md:
   a: 1.106. From 1.107 on it no longer updates on Big Sur.
 - q: Does the Claude Code extension work in an old VS Code?
   a: On Catalina, 1.0.31 does. See the guide.
+- q: What about Cursor or Zed on an old Mac?
+  a: Cursor needs macOS 12. Zed 1.26.2 accepts macOS 10.15.7 or later. See Cursor and Zed on an old Mac.
 mac-antiguo/spotify/README.md:
 - q: ¿Por qué Spotify dice «Tu sistema operativo está desactualizado»?
   a: Spotify muestra ese aviso al abrir versiones antiguas. En Catalina, el script quitar-aviso-sistema-spotify.sh lo quita sin tocar nada más (cómo funciona). En otras versiones de Spotify el código puede ser distinto y el script no cambia nada.
@@ -751,6 +755,8 @@ mac-antiguo/photoshop/README.md:
   a: Adobe indica que solo ofrece la versión actual y la anterior. Si no lo tenías ya instalado, lo normal es que no aparezca.
 - q: ¿Por qué Creative Cloud no se instala en mi Mac?
   a: Porque la app de Creative Cloud pide macOS 12 Monterey o posterior.
+- q: ¿Hay alguna alternativa gratis a Photoshop en un Mac antiguo?
+  a: GIMP 2.10.38 abre desde High Sierra y el Krita actual admite Catalina. Las descargas están en GIMP, Inkscape y Krita en Mac antiguo.
 mac-antiguo/photoshop/README.en.md:
 - q: What is the last Photoshop version for macOS Catalina?
   a: Photoshop 2022 (23.x). Photoshop 2023 (24.x) needs macOS 11 Big Sur, per Adobe's requirements.
@@ -762,6 +768,8 @@ mac-antiguo/photoshop/README.en.md:
   a: Adobe states it only offers the current version and the one before. If you didn't already have it installed, it normally won't show up.
 - q: Why won't Creative Cloud install on my Mac?
   a: Because the Creative Cloud app needs macOS 12 Monterey or later.
+- q: Is there a free alternative to Photoshop on an old Mac?
+  a: GIMP 2.10.38 opens back to High Sierra, and the current Krita accepts Catalina. The downloads are in GIMP, Inkscape and Krita on an old Mac.
 mac-antiguo/teams/README.md:
 - q: ¿Funciona Teams en macOS Catalina?
   a: 'La app no. En el navegador sí: Microsoft admite las tres últimas versiones de Firefox, y el Firefox actual todavía se instala en Catalina.'
@@ -1384,6 +1392,64 @@ mac-antiguo/utilidades/README.en.md:
   a: Yes, 2.11.67. On Mojave, 2.8.26.
 - q: Does BetterDisplay work on Catalina or Big Sur?
   a: Yes, 1.4.15, which accepts macOS 10.14.6 or later.
+mac-antiguo/vpn/README.md:
+- q: ¿Qué versión de NordVPN funciona en macOS Catalina?
+  a: La 8.24.2, según NordVPN. En Big Sur es la 9.3.1, y en Monterey y Ventura, la 10.8.1.
+- q: ¿Qué versión de Proton VPN funciona en macOS Monterey?
+  a: La 4.8.0. En Big Sur es la 3.3.6 y en Ventura, la 5.1.0. Proton ya no da una versión para Catalina.
+- q: ¿Cuál es la última versión de Tailscale para Catalina?
+  a: La 1.70, según Tailscale. En High Sierra y Mojave es la 1.44.0, y en Monterey, la 1.102.4.
+- q: ¿Hay alguna VPN para High Sierra o Mojave?
+  a: Tailscale 1.44.0 y Tunnelblick 3.8.8e admiten los dos. Con Tunnelblick necesitas un proveedor que ofrezca archivos OpenVPN.
+- q: ¿Es seguro usar una versión antigua de una VPN?
+  a: Funciona, pero ya no recibe arreglos. Descárgala del sitio oficial, compara el SHA-256 y, si tu macOS admite una más nueva, usa la más nueva.
+mac-antiguo/vpn/README.en.md:
+- q: Which NordVPN version works on macOS Catalina?
+  a: 8.24.2, according to NordVPN. On Big Sur it is 9.3.1, and on Monterey and Ventura, 10.8.1.
+- q: Which Proton VPN version works on macOS Monterey?
+  a: 4.8.0. On Big Sur it is 3.3.6 and on Ventura, 5.1.0. Proton no longer lists a version for Catalina.
+- q: What is the last Tailscale version for Catalina?
+  a: 1.70, according to Tailscale. On High Sierra and Mojave it is 1.44.0, and on Monterey, 1.102.4.
+- q: Is there a VPN for High Sierra or Mojave?
+  a: Tailscale 1.44.0 and Tunnelblick 3.8.8e accept both. With Tunnelblick you need a provider that offers OpenVPN files.
+- q: Is it safe to use an old version of a VPN?
+  a: It works, but it no longer gets fixes. Download it from the official site, compare the SHA-256 and, if your macOS accepts a newer one, use the newer one.
+mac-antiguo/cursor-zed/README.md:
+- q: ¿Funciona Cursor en macOS Catalina?
+  a: No. Pide macOS 11 o posterior para abrir, y macOS 12 para tener soporte. En Catalina usa Zed 1.26.2, o VS Code con Claude Code.
+- q: ¿Cuál es la última versión de Cursor para macOS Big Sur?
+  a: La 2.4 fue la última serie que abría en Big Sur, pero el equipo de Cursor dice que ya no le da soporte y que el agente puede no conectar.
+- q: ¿Cuál es la última versión de Zed para Catalina y Big Sur?
+  a: La 1.26.2, que admite desde macOS 10.15.7. La 1.27 pide macOS 12 Monterey.
+- q: ¿Qué uso en lugar de Cursor en un Mac antiguo?
+  a: Claude Code o Codex en la terminal, junto a VS Code o Zed. Los dos primeros están probados en Catalina.
+mac-antiguo/cursor-zed/README.en.md:
+- q: Does Cursor work on macOS Catalina?
+  a: No. It needs macOS 11 or later to open, and macOS 12 to be supported. On Catalina use Zed 1.26.2, or VS Code with Claude Code.
+- q: What is the last Cursor version for macOS Big Sur?
+  a: 2.4 was the last series that opened on Big Sur, but Cursor's team says it is no longer supported and the agent may not connect.
+- q: What is the last Zed version for Catalina and Big Sur?
+  a: 1.26.2, which accepts macOS 10.15.7 or later. Zed 1.27 needs macOS 12 Monterey.
+- q: What can I use instead of Cursor on an old Mac?
+  a: Claude Code or Codex in the terminal, next to VS Code or Zed. The first two are tested on Catalina.
+mac-antiguo/gimp-inkscape-krita/README.md:
+- q: ¿Cuál es la última versión de GIMP para macOS Catalina?
+  a: La 2.10.38, que también admite High Sierra y Mojave. GIMP 3 pide macOS 11 Big Sur.
+- q: ¿Funciona Krita en macOS Catalina?
+  a: Sí. El Krita actual, 5.3.5, admite macOS 10.15 o posterior. En Mojave usa la 5.2.3.
+- q: ¿Qué versión de Inkscape instalo en High Sierra, Mojave o Catalina?
+  a: La 1.4.2. De las siguientes hay datos contradictorios sobre el macOS mínimo.
+- q: ¿Hay un Photoshop gratis para un Mac antiguo?
+  a: GIMP es lo más parecido y abre muchos archivos PSD. Si necesitas Photoshop, mira qué versión admite tu macOS en su propia guía.
+mac-antiguo/gimp-inkscape-krita/README.en.md:
+- q: What is the last GIMP version for macOS Catalina?
+  a: 2.10.38, which also accepts High Sierra and Mojave. GIMP 3 needs macOS 11 Big Sur.
+- q: Does Krita work on macOS Catalina?
+  a: Yes. The current Krita, 5.3.5, accepts macOS 10.15 or later. On Mojave use 5.2.3.
+- q: Which Inkscape version should I install on High Sierra, Mojave or Catalina?
+  a: 1.4.2. Sources disagree about the minimum macOS of later ones.
+- q: Is there a free Photoshop for an old Mac?
+  a: GIMP is the closest thing and opens many PSD files. If you need Photoshop, its own guide shows which version your macOS accepts.
 macos-catalina/claude-code/README.md:
 - q: ¿Funciona Claude Code en macOS Catalina?
   a: Sí. La versión oficial pide macOS 13, pero en macOS 10.15.7 Catalina el binario nativo oficial (probado con la 2.1.355, diciembre de 2026) funciona enlazado a tres dylibs puente que actualizar-claude-code.sh compila en tu propio Mac, y responde con Claude Opus 5.6. Sin actualizar macOS y sin tocar SIP.

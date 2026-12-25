@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop** que funciona en **macOS 11 Big Sur**, sin actualizar el sistema. Sale de las notas oficiales de cada fabricante ([fuentes](../#fuentes)); lo que no está probado en Big Sur se dice.
 
-**Las 59 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-11-big-sur).
+**Las 67 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-11-big-sur).
 
 > **¿Quieres la versión actual de una app que pide macOS 13 (Chrome, Discord, Signal, Notion, la app de ChatGPT…)?** En Catalina las hemos adaptado con dylibs puente ([ver la lista](../../macos-catalina/)). En Big Sur faltan menos funciones, y [el prompt para adaptar](../adaptar/) le explica a Claude Code cómo hacer lo mismo. Sin probar en Big Sur.
 
@@ -58,6 +58,14 @@
 | **[Karabiner-Elements](../utilidades/)** | **14.13.0** |
 | **[Stats](../utilidades/)** | **2.12.16** |
 | **[IINA](../utilidades/)** | **1.4.2** |
+| **[NordVPN](../vpn/)** | **9.3.1** |
+| **[Proton VPN](../vpn/)** | **3.3.6** |
+| **[Tailscale](../vpn/)** | **1.84.1** |
+| **[Cursor](../cursor-zed/)** | ❔ 2.4, sin soporte |
+| **[Zed](../cursor-zed/)** | **1.26.2** |
+| **[GIMP](../gimp-inkscape-krita/)** | Actual |
+| **[Inkscape](../gimp-inkscape-krita/)** | Actual |
+| **[Krita](../gimp-inkscape-krita/)** | Actual |
 | **[WhatsApp](../whatsapp/)** | En la web, con Firefox actual |
 | **[Signal](../signal/)** | ❔ Sin probar; el método de Catalina debería servir |
 | **[Notion (app)](../notion/)** | **6.4.0** |

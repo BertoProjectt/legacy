@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop** que funciona en **macOS 10.14 Mojave**, sin actualizar el sistema. Sale de las notas oficiales de cada fabricante ([fuentes](../#fuentes)); lo que no está probado en Mojave se dice.
 
-**Las 59 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1014-mojave).
+**Las 67 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1014-mojave).
 
 ## Última versión de cada app en Mojave
 
@@ -56,6 +56,12 @@
 | **[Karabiner-Elements](../utilidades/)** | **12.10.0** |
 | **[Stats](../utilidades/)** | **2.8.26** |
 | **[IINA](../utilidades/)** | **1.3.5** |
+| **[Tailscale](../vpn/)** | **1.44.0** |
+| **[Cursor](../cursor-zed/)** | ❌ Pide macOS 11 |
+| **[Zed](../cursor-zed/)** | ❌ Pide 10.15.7 |
+| **[GIMP](../gimp-inkscape-krita/)** | **2.10.38** |
+| **[Inkscape](../gimp-inkscape-krita/)** | **1.4.2** |
+| **[Krita](../gimp-inkscape-krita/)** | **5.2.3** |
 | **[WhatsApp](../whatsapp/)** | ❔ Web en Firefox 115 ESR, sin probar |
 | **[Signal](../signal/)** | ❌ Las versiones antiguas caducan |
 | **[Obsidian](../obsidian/)** | **1.5.3** |

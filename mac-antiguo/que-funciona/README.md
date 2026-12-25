@@ -86,6 +86,14 @@
 | [Karabiner-Elements](../utilidades/) | Sin datos | — Sin datos |
 | [Stats](../utilidades/) | Sin datos | — Sin datos |
 | [IINA](../utilidades/) | Sin datos | — Sin datos |
+| [NordVPN](../vpn/) | Sin datos | — Sin datos |
+| [Proton VPN](../vpn/) | Sin datos | — Sin datos |
+| [Tailscale](../vpn/) | Sin datos | — Sin datos |
+| [Cursor](../cursor-zed/) | Pide macOS 11 | ❌ No funciona |
+| [Zed](../cursor-zed/) | Pide 10.15.7 | ❌ No funciona |
+| [GIMP](../gimp-inkscape-krita/) | Sin datos | — Sin datos |
+| [Inkscape](../gimp-inkscape-krita/) | Sin datos | — Sin datos |
+| [Krita](../gimp-inkscape-krita/) | Sin datos | — Sin datos |
 
 Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 
@@ -152,6 +160,14 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [Karabiner-Elements](../utilidades/) | **12.10.0** | 📚 Según el fabricante |
 | [Stats](../utilidades/) | Sin datos | — Sin datos |
 | [IINA](../utilidades/) | Sin datos | — Sin datos |
+| [NordVPN](../vpn/) | Sin datos | — Sin datos |
+| [Proton VPN](../vpn/) | Sin datos | — Sin datos |
+| [Tailscale](../vpn/) | Sin datos | — Sin datos |
+| [Cursor](../cursor-zed/) | Pide macOS 11 | ❌ No funciona |
+| [Zed](../cursor-zed/) | Pide 10.15.7 | ❌ No funciona |
+| [GIMP](../gimp-inkscape-krita/) | Sin datos | — Sin datos |
+| [Inkscape](../gimp-inkscape-krita/) | Sin datos | — Sin datos |
+| [Krita](../gimp-inkscape-krita/) | Sin datos | — Sin datos |
 
 Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 
@@ -218,6 +234,14 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [Karabiner-Elements](../utilidades/) | **12.10.0** | 📚 Según el fabricante |
 | [Stats](../utilidades/) | Sin datos | — Sin datos |
 | [IINA](../utilidades/) | **1.3.5** | 📚 Según el fabricante |
+| [NordVPN](../vpn/) | Sin datos | — Sin datos |
+| [Proton VPN](../vpn/) | Sin datos | — Sin datos |
+| [Tailscale](../vpn/) | **1.44.0** | 📚 Según el fabricante |
+| [Cursor](../cursor-zed/) | Pide macOS 11 | ❌ No funciona |
+| [Zed](../cursor-zed/) | Pide 10.15.7 | ❌ No funciona |
+| [GIMP](../gimp-inkscape-krita/) | **2.10.38** | 📚 Según el fabricante |
+| [Inkscape](../gimp-inkscape-krita/) | **1.4.2** | 📚 Según el fabricante |
+| [Krita](../gimp-inkscape-krita/) | **5.2.2** | 📚 Según el fabricante |
 
 Más detalle de este sistema: [macOS 10.13 High Sierra](../high-sierra/).
 
@@ -284,6 +308,14 @@ Más detalle de este sistema: [macOS 10.13 High Sierra](../high-sierra/).
 | [Karabiner-Elements](../utilidades/) | **12.10.0** | 📚 Según el fabricante |
 | [Stats](../utilidades/) | **2.8.26** | 📚 Según el fabricante |
 | [IINA](../utilidades/) | **1.3.5** | 📚 Según el fabricante |
+| [NordVPN](../vpn/) | Sin datos | — Sin datos |
+| [Proton VPN](../vpn/) | Sin datos | — Sin datos |
+| [Tailscale](../vpn/) | **1.44.0** | 📚 Según el fabricante |
+| [Cursor](../cursor-zed/) | Pide macOS 11 | ❌ No funciona |
+| [Zed](../cursor-zed/) | Pide 10.15.7 | ❌ No funciona |
+| [GIMP](../gimp-inkscape-krita/) | **2.10.38** | 📚 Según el fabricante |
+| [Inkscape](../gimp-inkscape-krita/) | **1.4.2** | 📚 Según el fabricante |
+| [Krita](../gimp-inkscape-krita/) | **5.2.3** | 📚 Según el fabricante |
 
 Más detalle de este sistema: [macOS 10.14 Mojave](../mojave/).
 
@@ -350,6 +382,14 @@ Más detalle de este sistema: [macOS 10.14 Mojave](../mojave/).
 | [Karabiner-Elements](../utilidades/) | **13.7.0** | 📚 Según el fabricante |
 | [Stats](../utilidades/) | **2.11.67** | 📚 Según el fabricante |
 | [IINA](../utilidades/) | **1.4.2** | 📚 Según el fabricante |
+| [NordVPN](../vpn/) | **8.24.2** | 📚 Según el fabricante |
+| [Proton VPN](../vpn/) | Sin datos | — Sin datos |
+| [Tailscale](../vpn/) | **1.70.0** | 📚 Según el fabricante |
+| [Cursor](../cursor-zed/) | Pide macOS 11 | ❌ No funciona |
+| [Zed](../cursor-zed/) | **1.26.2** | 📚 Según el fabricante |
+| [GIMP](../gimp-inkscape-krita/) | **2.10.38** | 📚 Según el fabricante |
+| [Inkscape](../gimp-inkscape-krita/) | **1.4.2** | 📚 Según el fabricante |
+| [Krita](../gimp-inkscape-krita/) | **Actual** | 📚 Según el fabricante |
 
 Todas las guías paso a paso de Catalina: [macOS Catalina](../../macos-catalina/).
 
@@ -416,6 +456,14 @@ Todas las guías paso a paso de Catalina: [macOS Catalina](../../macos-catalina/
 | [Karabiner-Elements](../utilidades/) | **14.13.0** | 📚 Según el fabricante |
 | [Stats](../utilidades/) | **2.12.16** | 📚 Según el fabricante |
 | [IINA](../utilidades/) | **1.4.2** | 📚 Según el fabricante |
+| [NordVPN](../vpn/) | **9.3.1** | 📚 Según el fabricante |
+| [Proton VPN](../vpn/) | **3.3.6** | 📚 Según el fabricante |
+| [Tailscale](../vpn/) | **1.84.1** | 📚 Según el fabricante |
+| [Cursor](../cursor-zed/) | 2.4, sin soporte | ❔ Sin probar |
+| [Zed](../cursor-zed/) | **1.26.2** | 📚 Según el fabricante |
+| [GIMP](../gimp-inkscape-krita/) | **Actual** | 📚 Según el fabricante |
+| [Inkscape](../gimp-inkscape-krita/) | **Actual** | 📚 Según el fabricante |
+| [Krita](../gimp-inkscape-krita/) | **Actual** | 📚 Según el fabricante |
 
 Más detalle de este sistema: [macOS 11 Big Sur](../big-sur/).
 
@@ -482,6 +530,14 @@ Más detalle de este sistema: [macOS 11 Big Sur](../big-sur/).
 | [Karabiner-Elements](../utilidades/) | **14.13.0** | 📚 Según el fabricante |
 | [Stats](../utilidades/) | **3.1.5** | 📚 Según el fabricante |
 | [IINA](../utilidades/) | **Actual** | 📚 Según el fabricante |
+| [NordVPN](../vpn/) | **10.8.1** | 📚 Según el fabricante |
+| [Proton VPN](../vpn/) | **4.8.0** | 📚 Según el fabricante |
+| [Tailscale](../vpn/) | **1.102.4** | 📚 Según el fabricante |
+| [Cursor](../cursor-zed/) | **Actual** | 📚 Según el fabricante |
+| [Zed](../cursor-zed/) | **Actual** | 📚 Según el fabricante |
+| [GIMP](../gimp-inkscape-krita/) | **Actual** | 📚 Según el fabricante |
+| [Inkscape](../gimp-inkscape-krita/) | **Actual** | 📚 Según el fabricante |
+| [Krita](../gimp-inkscape-krita/) | **Actual** | 📚 Según el fabricante |
 
 Más detalle de este sistema: [macOS 12 Monterey](../monterey/).
 
@@ -548,6 +604,14 @@ Más detalle de este sistema: [macOS 12 Monterey](../monterey/).
 | [Karabiner-Elements](../utilidades/) | **Actual** | 📚 Según el fabricante |
 | [Stats](../utilidades/) | **Actual** | 📚 Según el fabricante |
 | [IINA](../utilidades/) | **Actual** | 📚 Según el fabricante |
+| [NordVPN](../vpn/) | **10.8.1** | 📚 Según el fabricante |
+| [Proton VPN](../vpn/) | **5.1.0** | 📚 Según el fabricante |
+| [Tailscale](../vpn/) | **Actual** | 📚 Según el fabricante |
+| [Cursor](../cursor-zed/) | **Actual** | 📚 Según el fabricante |
+| [Zed](../cursor-zed/) | **Actual** | 📚 Según el fabricante |
+| [GIMP](../gimp-inkscape-krita/) | **Actual** | 📚 Según el fabricante |
+| [Inkscape](../gimp-inkscape-krita/) | **Actual** | 📚 Según el fabricante |
+| [Krita](../gimp-inkscape-krita/) | **Actual** | 📚 Según el fabricante |
 
 Más detalle de este sistema: [macOS 13 Ventura](../ventura/).
 

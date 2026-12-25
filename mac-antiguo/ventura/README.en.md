@@ -4,7 +4,7 @@
 
 > **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Spotify, Chrome, Office, Slack, VS Code, Xcode and Photoshop** that runs on **macOS 13 Ventura**, without upgrading the OS. Most apps are still current, but some big ones have already dropped Ventura. We haven't tested this on a Mac running Ventura.
 
-**All 59 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-13-ventura).
+**All 67 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-13-ventura).
 
 ## Last version of each app on Ventura
 
@@ -65,6 +65,14 @@
 | **[Karabiner-Elements](../utilidades/README.en.md)** | Current |
 | **[Stats](../utilidades/README.en.md)** | Current |
 | **[IINA](../utilidades/README.en.md)** | Current |
+| **[NordVPN](../vpn/README.en.md)** | 10.8.1 |
+| **[Proton VPN](../vpn/README.en.md)** | 5.1.0 |
+| **[Tailscale](../vpn/README.en.md)** | Current |
+| **[Cursor](../cursor-zed/README.en.md)** | Current |
+| **[Zed](../cursor-zed/README.en.md)** | Current |
+| **[GIMP](../gimp-inkscape-krita/README.en.md)** | Current |
+| **[Inkscape](../gimp-inkscape-krita/README.en.md)** | Current |
+| **[Krita](../gimp-inkscape-krita/README.en.md)** | Current |
 | **[DisplayLink (USB monitors)](../displaylink/README.en.md)** | Manager 14.2.0 (13.5 and later) |
 | **[ffmpeg](../ffmpeg/README.en.md)** | With MacPorts |
 

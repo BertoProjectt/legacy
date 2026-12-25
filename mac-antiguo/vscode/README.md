@@ -83,4 +83,7 @@ La 1.106. Desde la 1.107 ya no se actualiza en Big Sur.
 **¿Funciona la extensión de Claude Code en una VS Code antigua?**
 En Catalina, la 1.0.31 sí. Ver [la guía](../../macos-catalina/vscode/).
 
+**¿Y Cursor o Zed en un Mac antiguo?**
+Cursor pide macOS 12. Zed 1.26.2 admite desde macOS 10.15.7. Todo está en [Cursor y Zed en Mac antiguo](../cursor-zed/).
+
 [← Todas las apps por versión de macOS](../)

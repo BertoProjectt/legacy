@@ -831,3 +831,107 @@ apps:
       big-sur: {s: doc, t: "1.4.2"}
       monterey: {s: doc, es: "Actual", en: "Current"}
       ventura: {s: doc, es: "Actual", en: "Current"}
+  - id: nordvpn
+    es: NordVPN
+    en: NordVPN
+    ref: vpn
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: none}
+      mojave: {s: none}
+      catalina: {s: doc, t: "8.24.2"}
+      big-sur: {s: doc, t: "9.3.1"}
+      monterey: {s: doc, t: "10.8.1"}
+      ventura: {s: doc, t: "10.8.1"}
+  - id: protonvpn
+    es: Proton VPN
+    en: Proton VPN
+    ref: vpn
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: none}
+      mojave: {s: none}
+      catalina: {s: none}
+      big-sur: {s: doc, t: "3.3.6"}
+      monterey: {s: doc, t: "4.8.0"}
+      ventura: {s: doc, t: "5.1.0"}
+  - id: tailscale
+    es: Tailscale
+    en: Tailscale
+    ref: vpn
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: doc, t: "1.44.0"}
+      mojave: {s: doc, t: "1.44.0"}
+      catalina: {s: doc, t: "1.70.0"}
+      big-sur: {s: doc, t: "1.84.1"}
+      monterey: {s: doc, t: "1.102.4"}
+      ventura: {s: doc, es: "Actual", en: "Current"}
+  - id: cursor
+    es: Cursor
+    en: Cursor
+    ref: cursor-zed
+    v:
+      el-capitan: {s: "no", es: "Pide macOS 11", en: "Needs macOS 11"}
+      sierra: {s: "no", es: "Pide macOS 11", en: "Needs macOS 11"}
+      high-sierra: {s: "no", es: "Pide macOS 11", en: "Needs macOS 11"}
+      mojave: {s: "no", es: "Pide macOS 11", en: "Needs macOS 11"}
+      catalina: {s: "no", es: "Pide macOS 11", en: "Needs macOS 11"}
+      big-sur: {s: maybe, es: "2.4, sin soporte", en: "2.4, unsupported"}
+      monterey: {s: doc, es: "Actual", en: "Current"}
+      ventura: {s: doc, es: "Actual", en: "Current"}
+  - id: zed
+    es: Zed
+    en: Zed
+    ref: cursor-zed
+    v:
+      el-capitan: {s: "no", es: "Pide 10.15.7", en: "Needs 10.15.7"}
+      sierra: {s: "no", es: "Pide 10.15.7", en: "Needs 10.15.7"}
+      high-sierra: {s: "no", es: "Pide 10.15.7", en: "Needs 10.15.7"}
+      mojave: {s: "no", es: "Pide 10.15.7", en: "Needs 10.15.7"}
+      catalina: {s: doc, t: "1.26.2"}
+      big-sur: {s: doc, t: "1.26.2"}
+      monterey: {s: doc, es: "Actual", en: "Current"}
+      ventura: {s: doc, es: "Actual", en: "Current"}
+  - id: gimp
+    es: GIMP
+    en: GIMP
+    ref: gimp-inkscape-krita
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: doc, t: "2.10.38"}
+      mojave: {s: doc, t: "2.10.38"}
+      catalina: {s: doc, t: "2.10.38"}
+      big-sur: {s: doc, es: "Actual", en: "Current"}
+      monterey: {s: doc, es: "Actual", en: "Current"}
+      ventura: {s: doc, es: "Actual", en: "Current"}
+  - id: inkscape
+    es: Inkscape
+    en: Inkscape
+    ref: gimp-inkscape-krita
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: doc, t: "1.4.2"}
+      mojave: {s: doc, t: "1.4.2"}
+      catalina: {s: doc, t: "1.4.2"}
+      big-sur: {s: doc, es: "Actual", en: "Current"}
+      monterey: {s: doc, es: "Actual", en: "Current"}
+      ventura: {s: doc, es: "Actual", en: "Current"}
+  - id: krita
+    es: Krita
+    en: Krita
+    ref: gimp-inkscape-krita
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: doc, t: "5.2.2"}
+      mojave: {s: doc, t: "5.2.3"}
+      catalina: {s: doc, es: "Actual", en: "Current"}
+      big-sur: {s: doc, es: "Actual", en: "Current"}
+      monterey: {s: doc, es: "Actual", en: "Current"}
+      ventura: {s: doc, es: "Actual", en: "Current"}

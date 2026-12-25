@@ -4,7 +4,7 @@
 
 > **Status: 📚 reference.** The last version of **Chrome, Firefox, Spotify, VS Code, GitHub Desktop and Claude** that runs on **macOS 10.12 Sierra** and **OS X 10.11 El Capitan**, the systems of many 2008–2010 Macs, without upgrading. It comes from each vendor's official notes and source code ([sources](#sources)); nothing here is tested on Sierra or El Capitan, and it says so.
 
-**All 59 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1012-sierra).
+**All 67 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1012-sierra).
 
 ## Last version of each app on Sierra and El Capitan
 
@@ -42,6 +42,8 @@
 | **[Transmission](../transmission-qbittorrent/README.en.md)** | **3.00** | **3.00** |
 | **[Rectangle](../utilidades/README.en.md)** | **0.74** | **0.64** |
 | **[Karabiner-Elements](../utilidades/README.en.md)** | **12.10.0** | No data |
+| **[Cursor](../cursor-zed/README.en.md)** | ❌ Needs macOS 11 | ❌ Needs macOS 11 |
+| **[Zed](../cursor-zed/README.en.md)** | ❌ Needs 10.15.7 | ❌ Needs 10.15.7 |
 | **[WhatsApp](../whatsapp/README.en.md)** | ❔ Web in Firefox 115 ESR, untested | No data |
 | **[Obsidian](../obsidian/README.en.md)** | **1.1.8** | **1.1.8** |
 | **[Electron](../electron/README.en.md)** (for your own apps) | 19 (Electron 20 and later need 10.13) | 19 |
