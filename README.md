@@ -22,7 +22,8 @@ Tested on a late-2013 **MacBook Pro (MacBookPro11,1, Intel, no T2 / no Secure En
 <p align="center"><img src="assets/readme/puente-en.svg" alt="Spotify, Chrome, Claude Desktop and Claude Code now need macOS 13. /legacy_ checks what each one needs, adapts it or gets the last one that opens, and locks the version. Your macOS stays untouched." width="100%"></p>
 
 <p align="center"><a href="https://legacy.bertoproject.com/cafe/?ref=readme-en-top"><img src="assets/readme/donate-en.svg" alt="Donate to keep these guides free" width="380" height="64"></a></p>
-<p align="center"><sub>Every guide here is free and was tested by hand on a real 2013 Mac, so you don't have to. If one saves you an afternoon, a small donation keeps the next one coming. Any amount helps.</sub></p>
+<p align="center"><a href="https://legacy.bertoproject.com/cafe/?ref=readme-en-meta"><img src="assets/readme/meta-en.svg" alt="Goal: a Mac running Mojave to test the guides" width="460" height="104"></a></p>
+<p align="center"><sub>/legacy_ is made by one person, on a 2013 MacBook Pro running Catalina where the apps get tested. The goal is a Mac running Mojave, so the guides for older macOS get tested on a real machine too. Donate any amount and tell me in your message which app you want working next.</sub></p>
 
 ## Start here: Claude Code first
 
