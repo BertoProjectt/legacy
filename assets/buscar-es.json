@@ -2,4 +2,4 @@
 layout: null
 # Lista del buscador de la barra (assets/buscar.js), hecha al compilar con _data/apps.yml y _data/buscar.yml.
 ---
-{% include buscar.json lang="es" %}
+{% include buscar-lista.html lang="es" %}

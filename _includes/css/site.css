@@ -407,6 +407,7 @@ code, pre, kbd { font-family: var(--mono); }
 .donar-paso__btn svg { fill: currentColor; }
 .donar-paso__btn:hover { background: var(--accent); color: var(--accent-ink); }
 .doc .donar-paso p { margin: 0; flex: 1 1 260px; max-width: none; color: inherit; font-size: inherit; }
+.doc .donar-paso .meta-donar__hint { margin-top: 8px; font-size: 13px; }
 /* meta de Ko-fi (_includes/donar-meta.html, datos en _data/donar.yml): barra de 4 tramos tipo videojuego.
    --p = lo conseguido, --g = lo que llenan 5 € (se ve en rayas al pasar por «Donar», .is-preview la pone donar.js). */
 .meta-donar { margin-top: 18px; max-width: 56ch; }

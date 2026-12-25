@@ -170,7 +170,9 @@ def check_repo():
                 errors.append(f"{name}: {e}")
         elif name.endswith(".json"):
             try:
-                json.loads(f.read_text(encoding="utf-8"))
+                texto = f.read_text(encoding="utf-8")
+                if not texto.startswith("---"):  # con cabecera lo escribe Jekyll (la lista del buscador): se mira ya compilado
+                    json.loads(texto)
             except ValueError as e:
                 errors.append(f"{name}: {e}")
     for f in sorted((ROOT / "_includes/css").glob("*.css")):

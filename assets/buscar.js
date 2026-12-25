@@ -3,8 +3,8 @@
 (function () {
   var es = (document.documentElement.lang || '').slice(0, 2) === 'es';
   var T = es
-    ? { ph: 'Busca una app o tu macOS', label: 'Buscar una app', top: 'Las más buscadas', cat: 'En Catalina: ', none: 'No tenemos ninguna guía con ese nombre.', ask: 'Pídela en GitHub', x: 'Cerrar', n: ' resultados', err: 'No se ha podido cargar la lista.', all: 'Ver todas las apps' }
-    : { ph: 'Search for an app or your macOS', label: 'Search for an app', top: 'Most searched', cat: 'On Catalina: ', none: "We don't have a guide with that name.", ask: 'Ask for it on GitHub', x: 'Close', n: ' results', err: "The list couldn't be loaded.", all: 'See every app' };
+    ? { ph: 'Busca una app o tu macOS', label: 'Buscar una app', top: 'Las más buscadas', cat: 'En Catalina: ', none: 'No tenemos ninguna guía con ese nombre.', ask: 'Pídela en GitHub', x: 'Cerrar', n: ' resultado', err: 'No se ha podido cargar la lista.', all: 'Ver todas las apps' }
+    : { ph: 'Search for an app or your macOS', label: 'Search for an app', top: 'Most searched', cat: 'On Catalina: ', none: "We don't have a guide with that name.", ask: 'Ask for it on GitHub', x: 'Close', n: ' result', err: "The list couldn't be loaded.", all: 'See every app' };
   var TOP = ['Spotify', 'Google Chrome', 'Claude Desktop (app)', 'Claude Code'];
   var TODAS = es ? '/mac-antiguo/que-funciona/' : '/mac-antiguo/que-funciona/README.en.html';
   var list = null, asked = null, box = null, last = null, sel = -1, input, out, live;
@@ -80,7 +80,7 @@
       a.href = 'https://github.com/BertoProjectt/legacy/issues/new?template=pregunta.yml'; a.target = '_blank'; a.rel = 'noopener'; a.dataset.cta = 'pregunta';
       p.appendChild(a); out.appendChild(p);
     }
-    live.textContent = q ? (res.length ? res.length + T.n : T.none) : '';
+    live.textContent = q ? (res.length ? res.length + (res.length > 1 ? T.n + 's' : T.n) : T.none) : '';
     sel = -1; pick(q && res.length ? 0 : -1);
   }
   function close(focus) {
