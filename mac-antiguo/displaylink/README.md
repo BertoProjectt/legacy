@@ -6,22 +6,22 @@
 
 ## El driver DisplayLink en cada macOS
 
-| macOS | Driver que se instala | Sistemas que acepta el instalador | En la práctica |
-|---|---|---|---|
-| 10.6.8 Snow Leopard / 10.7 Lion | **DisplayLink 2.2** (2.2.55481) | Desde 10.6.8 | ❔ Sin probar |
-| 10.8 Mountain Lion / 10.9 Mavericks | **DisplayLink 2.6.0** (75598) | Desde 10.8 (en 10.8 pide 10.8.3) | ❔ Sin probar |
-| 10.10 Yosemite | **DisplayLink 2.6.0** (75598) | Desde 10.8 | ❔ Sin probar. Según DisplayLink, la última para Yosemite fue la 3.1, que no tenemos |
-| 10.11 El Capitan / 10.12 Sierra / 10.13 High Sierra | **DisplayLink 4.3.1** | De 10.11 a 10.13 (no se instala en 10.10 ni en 10.14) | ❔ Sin probar. Según DisplayLink, la 4.3 fue la última para 10.13 |
-| 10.14 Mojave | **DisplayLink 5.2.6** (o 5.2.5) | Desde 10.14 | ❔ Sin probar |
-| **10.15 Catalina** | **DisplayLink Manager 1.4.0** | Desde 10.15 | ✅ **Probado**: 1920×1080 a 60 Hz, con tirones si la CPU está ocupada ([guía](../../macos-catalina/displaylink/)) |
-| 10.15 Catalina con la tapa cerrada | **DisplayLink 5.2.5** | Desde 10.14 | ❔ Sin probar. Las notas de la 1.4 dicen que en Intel no hay modo «clamshell»; el driver clásico 5.2.5 sí lo tenía y está probado por DisplayLink en 10.15.4 |
-| 11 Big Sur / 12.0–12.2 Monterey | **DisplayLink Manager 1.9.0** | Desde 11.0 | ❔ Sin probar. Sus notas dicen 11, 12 y 13 |
-| 12.3–13.4 | **DisplayLink Manager 1.11.0** | Desde 12.3 | ❔ Sin probar |
-| 13.5 Ventura, 14 Sonoma, 15 Sequoia y 26 Tahoe | **DisplayLink Manager 14.2.0** | Desde 12.3 | ❔ Sin probar. Sus notas dicen 13, 14, 15 y 26 |
+| macOS | Driver que se instala | Descargar | Sistemas que acepta el instalador | En la práctica |
+|---|---|---|---|---|
+| 10.6.8 Snow Leopard / 10.7 Lion | **DisplayLink 2.2** (2.2.55481) | [Descargar 2.2](https://www.synaptics.com/products/displaylink-usb-graphics-software-mac-os-x-22?filetype=exe) | Desde 10.6.8 | ❔ Sin probar |
+| 10.8 Mountain Lion / 10.9 Mavericks | **DisplayLink 2.6.0** (75598) | [Descargar 2.6](https://www.synaptics.com/products/displaylink-usb-graphics-software-mac-os-x-26?filetype=exe) | Desde 10.8 (en 10.8 pide 10.8.3) | ❔ Sin probar |
+| 10.10 Yosemite | **DisplayLink 3.1.1** (o 2.6.0) | [Descargar 3.1.1](https://www.synaptics.com/products/displaylink-usb-graphics-software-mac-os-x-311?filetype=exe) · [Descargar 2.6](https://www.synaptics.com/products/displaylink-usb-graphics-software-mac-os-x-26?filetype=exe) | 3.1.1: de 10.10 a 10.12, según sus notas · 2.6.0: desde 10.8 | ❔ Sin probar. Según DisplayLink, la última para Yosemite fue la 3.1 |
+| 10.11 El Capitan / 10.12 Sierra / 10.13 High Sierra | **DisplayLink 4.3.1** | [Descargar 4.3.1](https://www.synaptics.com/products/displaylink-usb-graphics-software-mac-os-x-and-macos-431?filetype=exe) | De 10.11 a 10.13 (no se instala en 10.10 ni en 10.14) | ❔ Sin probar. Según DisplayLink, la 4.3 fue la última para 10.13 |
+| 10.14 Mojave | **DisplayLink 5.2.6** (o 5.2.5) | [Descargar 5.2.6](https://www.synaptics.com/products/displaylink-graphics/downloads/macos-5.2.6?filetype=exe) | Desde 10.14 | ❔ Sin probar |
+| **10.15 Catalina** | **DisplayLink Manager 1.4.0** | 1.4: [StarTech](https://www.startech.com/en-us/products/usb32dp4k) · [Descargar 1.5](https://www.synaptics.com/products/displaylink-manager-graphics-connectivity-15?filetype=exe) | Desde 10.15 | ✅ **Probado**: 1920×1080 a 60 Hz, con tirones si la CPU está ocupada ([guía](../../macos-catalina/displaylink/)) |
+| 10.15 Catalina con la tapa cerrada | **DisplayLink 5.2.5** | 5.2.5: [StarTech](https://www.startech.com/en-us/products/usb32dp4k) · [Descargar 5.2.6](https://www.synaptics.com/products/displaylink-graphics/downloads/macos-5.2.6?filetype=exe) | Desde 10.14 | ❔ Sin probar. Las notas de la 1.4 dicen que en Intel no hay modo «clamshell»; el driver clásico 5.2.5 sí lo tenía y está probado por DisplayLink en 10.15.4 |
+| 11 Big Sur / 12.0–12.2 Monterey | **DisplayLink Manager 1.9.0** | [Descargar 1.9](https://www.synaptics.com/products/displaylink-graphics/downloads/macos-connectivity-1.9?filetype=exe) | Desde 11.0 | ❔ Sin probar. Sus notas dicen 11, 12 y 13 |
+| 12.3–13.4 | **DisplayLink Manager 1.11.0** | [Descargar 1.11](https://www.synaptics.com/products/displaylink-manager-graphics-connectivity-111?filetype=exe) | Desde 12.3 | ❔ Sin probar |
+| 13.5 Ventura, 14 Sonoma, 15 Sequoia y 26 Tahoe | **DisplayLink Manager 14.2.0** | [Descargar 14.2](https://www.synaptics.com/products/displaylink-manager-graphics-connectivity-142?filetype=exe) | Desde 12.3 | ❔ Sin probar. Sus notas dicen 13, 14, 15 y 26 |
 
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
 
-**En resumen:** en Catalina, instala **DisplayLink Manager 1.4.0**. Es el que usamos. Del 10.11 al 10.13 el bueno es el **4.3.1** y en Mojave el **5.2.6**. El instalador actual de la web de DisplayLink pide macOS 12.3, así que en un Mac antiguo hay que usar el de su sistema.
+**En resumen:** en Catalina, instala **DisplayLink Manager 1.4.0**. Es el que usamos. Del 10.11 al 10.13 el bueno es el **4.3.1** y en Mojave el **5.2.6**. Los instaladores recientes de DisplayLink piden macOS 12.3 o posterior, así que en un Mac antiguo hay que usar el de su sistema.
 
 <details class="ficha" markdown="1">
 <summary>Ficha y más detalles</summary>
@@ -60,7 +60,11 @@ En los `.dmg`, abre la imagen y comprueba el `.pkg` que trae dentro con `pkgutil
 | Manager 1.11.0 | `DisplayLink Manager Graphics Connectivity1.11-EXE.pkg` | 7423542 | `e154588f340aefe887d10e3566703ac381592eefc0175b7f1a53569fcc315a3f` | 08-10-2024 |
 | Manager 14.2.0 | `DisplayLinkManager-14.2.0-34.pkg` | 7774688 | `6db5e08ae8661be5de9e0f292da9433dc20b6efbcc0222d7f87697a65ce00ac6` | 13-11-2025 |
 
-Los drivers son de DisplayLink (Synaptics), así que no los alojamos aquí. Descárgalos de la [página oficial de DisplayLink para macOS](https://www.synaptics.com/products/displaylink-graphics/downloads/macos) o del soporte del fabricante de tu dock o adaptador. Muchos fabricantes, como StarTech, guardan las versiones antiguas.
+Los enlaces **Descargar** de la primera tabla abren la página oficial de DisplayLink de esa versión exacta: acepta allí la licencia y se descarga el archivo. No alojamos copias porque la licencia de DisplayLink no permite redistribuirlas. Todas las versiones están en la [página oficial de DisplayLink para macOS](https://www.synaptics.com/products/displaylink-graphics/downloads/macos).
+
+- **La 2.6 y la 14.2** vienen en un `.zip`, así que su huella no es la de esta tabla: compara la del archivo que trae dentro.
+- **La 1.4 y la 5.2.5** ya no están en la web de DisplayLink. Vienen en el paquete de drivers para Mac que StarTech ofrece con sus adaptadores ([por ejemplo, el USB32DP4K](https://www.startech.com/en-us/products/usb32dp4k), en el apartado de drivers), con una carpeta por cada macOS.
+- **La 1.5 (septiembre de 2021)** está en la web oficial y sus notas incluyen Catalina 10.15. No la hemos probado.
 
 ## Lo que dicen las notas oficiales
 
@@ -82,7 +86,10 @@ DisplayLink 4.3.1. Su instalador acepta de 10.11 a 10.13 y DisplayLink dice que 
 DisplayLink 5.2.6, que pide macOS 10.14. La versión anterior, 5.2.5, también sirve.
 
 **¿Por qué no se instala el DisplayLink de la web en mi Mac antiguo?**
-Porque el instalador actual, DisplayLink Manager 14.2.0, pide macOS 12.3 o posterior. En un Mac antiguo hay que usar el driver de su sistema, de la tabla de arriba.
+Porque los instaladores recientes, como DisplayLink Manager 14.2.0, piden macOS 12.3 o posterior. En un Mac antiguo hay que usar el driver de su sistema, de la tabla de arriba.
+
+**¿Dónde descargo los drivers antiguos de DisplayLink para Mac?**
+En la web oficial de DisplayLink, que aún guarda la 2.2, 2.6, 3.1.1, 4.3.1, 5.2.6 y las Manager 1.5, 1.9 y 1.11. La tabla de arriba enlaza a cada una. La 1.4 y la 5.2.5 vienen en el paquete de drivers para Mac de StarTech.
 
 **¿Cómo sé que mi instalador antiguo de DisplayLink es auténtico?**
 Comprueba que su SHA-256 coincide con el de esta página y que pkgutil --check-signature dice Developer ID Installer: DisplayLink Corp (73YQY62QM3).
