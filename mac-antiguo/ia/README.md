@@ -4,6 +4,8 @@
 
 > **Estado: 📚 referencia, con Claude y ChatGPT probados en Catalina.** Las apps de escritorio de las tres IAs piden un macOS reciente: **ChatGPT** macOS 14, **Gemini** macOS 15 con Apple Silicon y **Claude** macOS 13. En un Mac con **macOS 10.15 Catalina, 11 Big Sur, 12 Monterey, 10.14 Mojave o 10.13 High Sierra** las tres se pueden usar en el navegador, y en Catalina funcionan las apps de escritorio de **Claude** y de **ChatGPT** (adaptadas en tu Mac) y las herramientas de terminal Claude Code y Codex CLI, con las guías de esta web. Sin actualizar macOS.
 
+> **¿Tu Mac es Intel?** OpenAI deja de dar soporte a ChatGPT y Codex en Intel el 15 de enero de 2027. Qué sigue funcionando y qué guardar ya: [ChatGPT en Mac Intel](../chatgpt-intel/).
+
 ## La tabla: cada IA en un Mac antiguo
 
 | | ChatGPT | Gemini | Claude |

@@ -962,6 +962,32 @@ mac-antiguo/dropbox-google-drive/README.en.md:
   a: Dropbox, with its simplified app, per its requirements page.
 - q: Do I lose my files if the app stops working?
   a: No, files already uploaded stay in the cloud. Just check that nothing is still waiting to upload.
+mac-antiguo/chatgpt-intel/README.md:
+- q: ¿ChatGPT dejará de funcionar en los Mac Intel el 15 de enero de 2027?
+  a: No. Ese día termina el soporte oficial, pero OpenAI dice que no tiene previsto desactivar las instalaciones que ya existen. A ChatGPT en la web no le afecta.
+- q: ¿Cuál es la última versión de ChatGPT para Mac Intel?
+  a: Todavía no hay una definitiva. A 25 de diciembre de 2026 la última para Intel es la 26.1218.51550, y OpenAI dice que puede publicar más después del 15 de enero, sin garantía.
+- q: ¿Qué pasa con ChatGPT Classic?
+  a: 'Es otra fecha: OpenAI retira la app anterior de ChatGPT para macOS y Windows el 30 de enero de 2027. Pasa a la app actual o usa chatgpt.com.'
+- q: ¿Codex CLI sigue funcionando en un Mac Intel?
+  a: Sí. La versión 0.180.0 todavía trae el binario de Intel y pide macOS 10.12. Desde el 15 de enero de 2027 OpenAI ya no garantiza las versiones nuevas en Intel, así que fija una que funcione con npm install -g @openai/codex@0.180.0.
+- q: ¿Puedo usar la app de ChatGPT en un Mac Intel con macOS Catalina?
+  a: Sí, adaptada en tu propio Mac con nuestra guía de Catalina, probada en un MacBook Pro de 2013. Pierde el uso del ordenador.
+- q: ¿Afecta a los Mac con M1, M2 o posterior?
+  a: No. Si uno de ellos tiene instalada la versión de Intel, basta con instalar la de chip de Apple.
+mac-antiguo/chatgpt-intel/README.en.md:
+- q: Will ChatGPT stop working on Intel Macs on January 15, 2027?
+  a: No. That day official support ends, but OpenAI says it doesn't plan to disable existing installations. ChatGPT on the web isn't affected.
+- q: What is the last ChatGPT version for Intel Macs?
+  a: There is no final one yet. On December 25, 2026 the latest Intel version is 26.1218.51550, and OpenAI says it may publish more after January 15, with no guarantee.
+- q: What happens to ChatGPT Classic?
+  a: 'It is a different date: OpenAI retires the previous ChatGPT app for macOS and Windows on January 30, 2027. Move to the current app or use chatgpt.com.'
+- q: Does Codex CLI still work on an Intel Mac?
+  a: Yes. Version 0.180.0 still ships the Intel binary and asks for macOS 10.12. From January 15, 2027 OpenAI no longer guarantees new versions on Intel, so pin one that works with npm install -g @openai/codex@0.180.0.
+- q: Can I use the ChatGPT app on an Intel Mac with macOS Catalina?
+  a: Yes, adapted on your own Mac with our Catalina guide, tested on a 2013 MacBook Pro. It loses computer use.
+- q: Does this affect Macs with M1, M2 or later?
+  a: No. If one of them has the Intel version installed, just install the Apple silicon one.
 macos-catalina/claude-code/README.md:
 - q: ¿Funciona Claude Code en macOS Catalina?
   a: Sí. La versión oficial pide macOS 13, pero en macOS 10.15.7 Catalina el binario nativo oficial (probado con la 2.1.355, diciembre de 2026) funciona enlazado a tres dylibs puente que actualizar-claude-code.sh compila en tu propio Mac, y responde con Claude Opus 5.6. Sin actualizar macOS y sin tocar SIP.

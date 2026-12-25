@@ -210,3 +210,8 @@
   en: DeepSeek on Catalina
   es_txt: El chat oficial de DeepSeek en una app propia con Electron 32, probado.
   en_txt: DeepSeek's official chat in an app of its own with Electron 32, tested.
+- dir: mac-antiguo/chatgpt-intel
+  es: "ChatGPT en Mac Intel"
+  en: "ChatGPT on Intel Macs"
+  es_txt: "Qué cambia el 15 de enero de 2027 y qué guardar ya."
+  en_txt: "What changes on January 15, 2027 and what to save now."

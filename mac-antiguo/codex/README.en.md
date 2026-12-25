@@ -4,6 +4,8 @@
 
 > **Status: 📚 reference (✅ tested on Catalina).** Whether OpenAI's **Codex CLI** runs on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**. Unlike Claude Code, its Intel binary asks for **macOS 10.12**, so it needs no patch on Catalina; on older systems the limit is Node.js.
 
+> **On an Intel Mac?** OpenAI ends support for ChatGPT and Codex on Intel on January 15, 2027. What keeps working and what to save now: [ChatGPT on Intel Macs](../chatgpt-intel/README.en.md).
+
 > **Looking for the desktop app?** The ChatGPT app (now the same as the Codex app) also runs on Catalina, adapted on your Mac: [ChatGPT for Mac on Catalina](../../macos-catalina/chatgpt-actual/README.en.md), tested.
 
 ## Last Codex CLI version for each macOS

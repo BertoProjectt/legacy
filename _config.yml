@@ -596,6 +596,20 @@ defaults:
       locale: es_ES
       description: "Steam pide macOS 12. Qué pasa en High Sierra, Mojave, Catalina y Big Sur, desde qué fecha, y cómo abrir los juegos que ya tienes descargados."
   - scope:
+      path: "mac-antiguo/chatgpt-intel/README.en.md"
+    values:
+      title: "ChatGPT and Codex on Intel Macs after January 15, 2027"
+      lang: en
+      locale: en_US
+      description: "OpenAI drops Intel Macs on January 15, 2027. What keeps working in ChatGPT and Codex, which Intel version to save now, and how to run them on an old Mac."
+  - scope:
+      path: "mac-antiguo/chatgpt-intel/README.md"
+    values:
+      title: "ChatGPT en Mac Intel: qué pasa el 15 de enero de 2027"
+      lang: es
+      locale: es_ES
+      description: "OpenAI deja los Mac Intel el 15 de enero de 2027. Qué sigue funcionando de ChatGPT y Codex, qué versión guardar ya y cómo usarlos en un Mac antiguo."
+  - scope:
       path: "mac-antiguo/slack/README.en.md"
     values:
       title: "Slack on an old Mac: the app won't let you in? What works"

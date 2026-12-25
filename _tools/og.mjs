@@ -17,7 +17,7 @@ fs.mkdirSync(salida, { recursive: true });
 
 // Logo de cada carpeta cuando no se llama igual que la app.
 const LOGO = {
-  ia: 'chatgpt', navegadores: 'chrome', 'claude-desktop': 'claude', 'control-desde-movil': 'claude-code',
+  ia: 'chatgpt', 'chatgpt-intel': 'chatgpt', navegadores: 'chrome', 'claude-desktop': 'claude', 'control-desde-movil': 'claude-code',
   'tapa-cerrada': 'claude-code', 'skills-claude-code': 'claude-code', adaptar: 'claude-code',
   'dropbox-google-drive': 'dropbox', 'python-homebrew': 'python', 'uv-python-graphify': 'python',
   programar: 'vscode', 'echo-dot-alexa': 'alexa',
@@ -31,7 +31,7 @@ const logoDe = carpeta => {
   return '';
 };
 // Logos blancos o muy claros: van sobre un cuadro gris oscuro.
-const CLAROS = /(^|\/)(github|chatgpt(-actual)?|ia|obs|steam|electron)$/;
+const CLAROS = /(^|\/)(github|chatgpt(-actual)?|chatgpt-intel|ia|obs|steam|electron)$/;
 const quita = s => s.replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 const escapa = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 

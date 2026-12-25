@@ -6,6 +6,8 @@
 >
 > ✅ **Validated by the user on their Mac** (2013 MacBook Pro, macOS 10.15.7): used by hand, it works.
 
+> **On an Intel Mac?** OpenAI ends support for ChatGPT and Codex on Intel on January 15, 2027. What keeps working and what to save now: [ChatGPT on Intel Macs](../../mac-antiguo/chatgpt-intel/README.en.md).
+
 | Fact sheet | |
 |---|---|
 | Status | ✅ ChatGPT 26.1215 (Chromium 159) launches, signs in and draws at 60 fps · ⚠️ no GPU · ❌ no computer use, no global shortcut and no animated Dock icon |
