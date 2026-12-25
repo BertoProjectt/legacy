@@ -15,7 +15,7 @@ jobs:
       - name: Enviar todas las URL del sitemap
         run: |
           set -e
-          HOST=legacy.bertoproject.com
+          HOST=getlegacy.dev
           KEY=b8f5f9696db546eab272d6684320a510
           curl -fsSL "https://$HOST/sitemap.xml" | grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g' | grep -v '/panel/' > urls.txt
           wc -l urls.txt

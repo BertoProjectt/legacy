@@ -102,7 +102,7 @@ case "${SHELL:-/bin/zsh}" in
 esac
 grep -q 'claude-legacy' "$PROFILE" 2>/dev/null || cat >> "$PROFILE" <<'EOF'
 
-# claude-legacy: native Claude Code with bridge dylibs (legacy.bertoproject.com)
+# claude-legacy: native Claude Code with bridge dylibs (getlegacy.dev)
 export PATH="$HOME/.local/bin:$PATH"
 export DISABLE_AUTOUPDATER=1
 export CLAUDE_CODE_IDE_SKIP_AUTO_INSTALL=1
@@ -120,6 +120,6 @@ EOF
 
 echo
 echo "Guía completa, ayuda si algo falla y avisos si deja de funcionar / Full guide, help and updates:"
-echo "  https://legacy.bertoproject.com/macos-catalina/claude-code/?utm_source=script"
+echo "  https://getlegacy.dev/macos-catalina/claude-code/?utm_source=script"
 echo "¿Te ha servido? Una estrella en GitHub ayuda a que más gente lo encuentre / Did it help? Star it:"
 echo "  https://github.com/BertoProjectt/legacy"

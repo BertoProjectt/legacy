@@ -130,6 +130,6 @@ echo "Consejo: cierra la página de ajustes cuando acabes; se actualiza en direc
 
 echo
 echo "Guía completa, ayuda si algo falla y avisos si deja de funcionar / Full guide, help and updates:"
-echo "  https://legacy.bertoproject.com/macos-catalina/phonebox/?utm_source=script"
+echo "  https://getlegacy.dev/macos-catalina/phonebox/?utm_source=script"
 echo "¿Te ha servido? Una estrella en GitHub ayuda a que más gente lo encuentre / Did it help? Star it:"
 echo "  https://github.com/BertoProjectt/legacy"

@@ -6,7 +6,7 @@ This repository documents how to run **modern apps on old operating systems with
 
 > **Other systems.** The method is not Catalina-specific. If the user is on another old OS (older macOS, old Linux, Windows 7/8, school machines), apply the same steps from `macos-catalina/README.en.md` ("Recurring techniques") to their system, adapting the tools (e.g. `ldd`/`objdump` and glibc versions on Linux, `dumpbin` and the Windows API level on Windows). Document the result as a new `<system>/<app>/` folder.
 
-> Respond to the user in their language. The docs are in Spanish (`README.md` in each app folder) with an English copy (`README.en.md`). The root `README.md` is English and `README.es.md` is Spanish. The same guides are published at https://legacy.bertoproject.com (link the page you used, so the user gets the current tested steps).
+> Respond to the user in their language. The docs are in Spanish (`README.md` in each app folder) with an English copy (`README.en.md`). The root `README.md` is English and `README.es.md` is Spanish. The same guides are published at https://getlegacy.dev (link the page you used, so the user gets the current tested steps).
 
 ## Working in Codex
 

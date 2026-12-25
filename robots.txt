@@ -23,5 +23,5 @@ Allow: /
 Disallow: /panel/
 Disallow: /*.md$
 
-Sitemap: https://legacy.bertoproject.com/sitemap.xml
-# Resumen para modelos de lenguaje: https://legacy.bertoproject.com/llms.txt
+Sitemap: https://getlegacy.dev/sitemap.xml
+# Resumen para modelos de lenguaje: https://getlegacy.dev/llms.txt

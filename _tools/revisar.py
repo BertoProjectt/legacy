@@ -23,7 +23,7 @@ from html.parser import HTMLParser
 from urllib.parse import unquote, urljoin, urlparse
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-BASE = "https://legacy.bertoproject.com"
+BASE = "https://getlegacy.dev"
 errors, warnings = [], []
 
 

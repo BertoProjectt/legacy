@@ -58,7 +58,7 @@ for (const u of rutas) {
     h1{font-weight:700;font-size:${titulo.length > 62 ? 62 : 72}px;line-height:1.1;letter-spacing:-.035em;margin:auto 0;text-wrap:balance}
     p{font-size:28px;color:#a1a1a6}
   </style><div class="m"><span class="b">/legacy<i>_</i></span>${logo ? `<span class="l"><img src="${logo}"></span>` : ''}</div>
-  <h1>${escapa(titulo)}</h1><p>legacy.bertoproject.com${/^(windows|educaandos)/.test(carpeta) ? '' : en ? ' · No macOS upgrade' : ' · Sin actualizar macOS'}</p>`);
+  <h1>${escapa(titulo)}</h1><p>getlegacy.dev${/^(windows|educaandos)/.test(carpeta) ? '' : en ? ' · No macOS upgrade' : ' · Sin actualizar macOS'}</p>`);
   await pagina.evaluate(() => Promise.all([document.fonts.ready, ...[...document.images].map(i => i.decode().catch(() => {}))]));
   const f = path.join(salida, `${carpeta.replace(/\//g, '-')}.${en ? 'en' : 'es'}.png`);
   await sharp(await pagina.screenshot()).png({ palette: true, colours: 64, effort: 7 }).toFile(f);

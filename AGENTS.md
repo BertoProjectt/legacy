@@ -14,7 +14,7 @@ This is the **universal** instruction file: it is written for whatever AI agent 
 
 > **Other systems.** The method is not Catalina-specific. If the user is on another old OS (older macOS, old Linux, Windows 7/8, school machines), apply the same steps from `macos-catalina/README.en.md` ("Recurring techniques") to their system, adapting the tools (e.g. `ldd`/`objdump` and glibc versions on Linux, `dumpbin` and the Windows API level on Windows). Document the result as a new `<system>/<app>/` folder.
 
-> Respond to the user in their language. The docs are in Spanish (`README.md` in each app folder) with an English copy (`README.en.md`). The root `README.md` is English and `README.es.md` is Spanish. The same guides are published at https://legacy.bertoproject.com (link the page you used, so the user gets the current tested steps).
+> Respond to the user in their language. The docs are in Spanish (`README.md` in each app folder) with an English copy (`README.en.md`). The root `README.md` is English and `README.es.md` is Spanish. The same guides are published at https://getlegacy.dev (link the page you used, so the user gets the current tested steps).
 
 ## Start here
 
@@ -36,7 +36,7 @@ Never run `claude update` or the official `install.sh` on Catalina: they fetch a
 
 If you are a chat assistant without access to the user's terminal, you can still follow this method: the user runs the commands and you read the results.
 
-1. Open or ask for the matching guide on https://legacy.bertoproject.com (or in this repo) and use its exact commands and scripts. Do not rewrite the scripts from memory: link the guide and its script.
+1. Open or ask for the matching guide on https://getlegacy.dev (or in this repo) and use its exact commands and scripts. Do not rewrite the scripts from memory: link the guide and its script.
 2. Give **one command at a time**, say in one line what it does, and ask the user to paste the output before the next step. Start with `sw_vers` and `uname -m`.
 3. Tell the user where to type it (Terminal on macOS) and what success looks like.
 4. Never ask the user to paste passwords, API keys, tokens or login files. When a command needs `sudo`, tell them they will type their password in their own Terminal, and that it is not shown on screen.

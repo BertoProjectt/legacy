@@ -1,15 +1,15 @@
-<p align="center"><a href="https://legacy.bertoproject.com"><img src="assets/logo-animated.svg" alt="/legacy_ · Apps modernas en sistemas antiguos" width="100%"></a></p>
+<p align="center"><a href="https://getlegacy.dev"><img src="assets/logo-animated.svg" alt="/legacy_ · Apps modernas en sistemas antiguos" width="100%"></a></p>
 
 # legacy · Apps modernas en sistemas antiguos (sin actualizar)
 
 **Spotify, Chrome, Claude Desktop, Claude Code con Opus 5.6 y más en ordenadores que ya no reciben actualizaciones.** Primer sistema documentado: macOS 10.15 Catalina.
 
-**[Abrir la web](https://legacy.bertoproject.com/es/)** · **[Busca tu app](https://legacy.bertoproject.com/mac-antiguo/que-funciona/)** · [macOS Catalina](macos-catalina/) · [Otros macOS](mac-antiguo/) · [Windows antiguo](windows-antiguo/) · [Errores](bugs/) · **[English](README.md)**
+**[Abrir la web](https://getlegacy.dev/es/)** · **[Busca tu app](https://getlegacy.dev/mac-antiguo/que-funciona/)** · [macOS Catalina](macos-catalina/) · [Otros macOS](mac-antiguo/) · [Windows antiguo](windows-antiguo/) · [Errores](bugs/) · **[English](README.md)**
 
 <p align="center"><img src="assets/readme/puente-es.svg" alt="Spotify, Chrome, Claude Desktop y Claude Code piden hoy macOS 13. /legacy_ mira qué pide cada una, la adapta o trae la última que sí abre y fija la versión. Tu macOS se queda sin tocar." width="100%"></p>
 
-<p align="center"><a href="https://legacy.bertoproject.com/cafe/?ref=readme-es-top"><img src="assets/readme/donar-es.svg" alt="Donar para que sigan siendo gratis" width="400" height="64"></a></p>
-<p align="center"><a href="https://legacy.bertoproject.com/cafe/?ref=readme-es-meta"><img src="assets/readme/meta-es.svg" alt="Meta: un Mac con Mojave para probar las guías" width="460" height="104"></a></p>
+<p align="center"><a href="https://getlegacy.dev/cafe/?ref=readme-es-top"><img src="assets/readme/donar-es.svg" alt="Donar para que sigan siendo gratis" width="400" height="64"></a></p>
+<p align="center"><a href="https://getlegacy.dev/cafe/?ref=readme-es-meta"><img src="assets/readme/meta-es.svg" alt="Meta: un Mac con Mojave para probar las guías" width="460" height="104"></a></p>
 <p align="center"><sub>/legacy_ lo hace una sola persona, desde un MacBook Pro de 2013 con Catalina en el que prueba las apps. La meta es un Mac con Mojave, para probar también en un Mac de verdad las guías de macOS más antiguos. Cualquier cantidad ayuda. <b>Con 10 € o más, la app que me digas en el mensaje pasa al principio de mi lista de pruebas.</b></sub></p>
 
 ## Las más visitadas
@@ -71,7 +71,7 @@
 
 Pulsa la imagen, elige tu macOS y verás la última versión de cada app.
 
-<p align="center"><a href="https://legacy.bertoproject.com/mac-antiguo/que-funciona/"><img src="assets/readme/macos-es.svg" alt="Cuántas apps tienen versión para cada macOS, de El Capitan a Ventura." width="100%"></a></p>
+<p align="center"><a href="https://getlegacy.dev/mac-antiguo/que-funciona/"><img src="assets/readme/macos-es.svg" alt="Cuántas apps tienen versión para cada macOS, de El Capitan a Ventura." width="100%"></a></p>
 
 ## Empieza aquí: primero Claude Code
 
@@ -144,7 +144,7 @@ Guías probadas, paso a paso y con todos los comandos y scripts, para seguir usa
 
 Probado en un **MacBook Pro de finales de 2013 (MacBookPro11,1, Intel, sin T2 ni Secure Enclave)** con **macOS 10.15.7**, noviembre–diciembre de 2026.
 
-**Hecho desde ese mismo Mac.** Todas las guías, los scripts, el port de Claude Desktop y la [web](https://legacy.bertoproject.com) se han hecho en este MacBook Pro de 2013 con Catalina, usando el Claude Code y el Claude Desktop que explican las guías.
+**Hecho desde ese mismo Mac.** Todas las guías, los scripts, el port de Claude Desktop y la [web](https://getlegacy.dev) se han hecho en este MacBook Pro de 2013 con Catalina, usando el Claude Code y el Claude Desktop que explican las guías.
 
 </details>
 
@@ -169,9 +169,9 @@ Probado en un **MacBook Pro de finales de 2013 (MacBookPro11,1, Intel, sin T2 ni
 
 ## Lo que viene
 
-Cuándo deja cada app un sistema antiguo. [Todas las fechas, con su fuente](https://legacy.bertoproject.com/mac-antiguo/#fechas).
+Cuándo deja cada app un sistema antiguo. [Todas las fechas, con su fuente](https://getlegacy.dev/mac-antiguo/#fechas).
 
-<p align="center"><a href="https://legacy.bertoproject.com/mac-antiguo/#fechas"><img src="assets/readme/fechas-es.svg" alt="Las próximas fechas en las que una app deja un sistema antiguo." width="100%"></a></p>
+<p align="center"><a href="https://getlegacy.dev/mac-antiguo/#fechas"><img src="assets/readme/fechas-es.svg" alt="Las próximas fechas en las que una app deja un sistema antiguo." width="100%"></a></p>
 
 ## Para agentes de IA
 
@@ -229,7 +229,7 @@ Si te ha salvado el Mac, **dale una estrella al repo** y compártelo: así lo en
 
 Y si te ha ahorrado horas, puedes devolver un poco. Así las guías siguen siendo gratis y al día:
 
-<p align="center"><a href="https://legacy.bertoproject.com/cafe/?ref=readme-es"><img src="assets/readme/donar-es.svg" alt="Donar para que sigan siendo gratis" width="400" height="64"></a></p>
+<p align="center"><a href="https://getlegacy.dev/cafe/?ref=readme-es"><img src="assets/readme/donar-es.svg" alt="Donar para que sigan siendo gratis" width="400" height="64"></a></p>
 
 ## Licencia
 

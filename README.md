@@ -1,15 +1,15 @@
-<p align="center"><a href="https://legacy.bertoproject.com"><img src="assets/logo-animated.svg" alt="/legacy_ · Modern apps on old systems" width="100%"></a></p>
+<p align="center"><a href="https://getlegacy.dev"><img src="assets/logo-animated.svg" alt="/legacy_ · Modern apps on old systems" width="100%"></a></p>
 
 # legacy · Run modern apps on old systems (no OS upgrade)
 
 **Spotify, Chrome, Claude Desktop, Claude Code with Opus 5.6 and more on computers that no longer get updates.** First system covered: macOS 10.15 Catalina.
 
-**[Open the website](https://legacy.bertoproject.com/)** · **[Find your app](https://legacy.bertoproject.com/mac-antiguo/que-funciona/README.en.html)** · [macOS Catalina](macos-catalina/README.en.md) · [Other macOS](mac-antiguo/README.en.md) · [Old Windows](windows-antiguo/README.en.md) · [Errors](bugs/README.en.md) · **[Español](README.es.md)**
+**[Open the website](https://getlegacy.dev/)** · **[Find your app](https://getlegacy.dev/mac-antiguo/que-funciona/README.en.html)** · [macOS Catalina](macos-catalina/README.en.md) · [Other macOS](mac-antiguo/README.en.md) · [Old Windows](windows-antiguo/README.en.md) · [Errors](bugs/README.en.md) · **[Español](README.es.md)**
 
 <p align="center"><img src="assets/readme/puente-en.svg" alt="Spotify, Chrome, Claude Desktop and Claude Code now need macOS 13. /legacy_ checks what each one needs, adapts it or gets the last one that opens, and locks the version. Your macOS stays untouched." width="100%"></p>
 
-<p align="center"><a href="https://legacy.bertoproject.com/cafe/?ref=readme-en-top"><img src="assets/readme/donate-en.svg" alt="Donate to keep these guides free" width="380" height="64"></a></p>
-<p align="center"><a href="https://legacy.bertoproject.com/cafe/?ref=readme-en-meta"><img src="assets/readme/meta-en.svg" alt="Goal: a Mac running Mojave to test the guides" width="460" height="104"></a></p>
+<p align="center"><a href="https://getlegacy.dev/cafe/?ref=readme-en-top"><img src="assets/readme/donate-en.svg" alt="Donate to keep these guides free" width="380" height="64"></a></p>
+<p align="center"><a href="https://getlegacy.dev/cafe/?ref=readme-en-meta"><img src="assets/readme/meta-en.svg" alt="Goal: a Mac running Mojave to test the guides" width="460" height="104"></a></p>
 <p align="center"><sub>/legacy_ is made by one person, on a 2013 MacBook Pro running Catalina where the apps get tested. The goal is a Mac running Mojave, so the guides for older macOS get tested on a real machine too. Any amount helps. <b>With €10 or more, the app you name in your message goes to the top of my testing list.</b></sub></p>
 
 ## Most visited
@@ -71,7 +71,7 @@
 
 Click the picture, pick your macOS and see the last version of each app.
 
-<p align="center"><a href="https://legacy.bertoproject.com/mac-antiguo/que-funciona/README.en.html"><img src="assets/readme/macos-en.svg" alt="How many apps have a version for each macOS, from El Capitan to Ventura." width="100%"></a></p>
+<p align="center"><a href="https://getlegacy.dev/mac-antiguo/que-funciona/README.en.html"><img src="assets/readme/macos-en.svg" alt="How many apps have a version for each macOS, from El Capitan to Ventura." width="100%"></a></p>
 
 ## Start here: Claude Code first
 
@@ -144,7 +144,7 @@ Tested, step-by-step guides (with every command and script) to keep an **old, un
 
 Tested on a late-2013 **MacBook Pro (MacBookPro11,1, Intel, no T2 / no Secure Enclave)** with **macOS 10.15.7**, November–December 2026.
 
-**Made on that same Mac.** Every guide, script, the Claude Desktop port and the [website](https://legacy.bertoproject.com) were built on this 2013 MacBook Pro running Catalina, using the Claude Code and Claude Desktop the guides describe.
+**Made on that same Mac.** Every guide, script, the Claude Desktop port and the [website](https://getlegacy.dev) were built on this 2013 MacBook Pro running Catalina, using the Claude Code and Claude Desktop the guides describe.
 
 </details>
 
@@ -172,9 +172,9 @@ If you searched for one of these, you're in the right place:
 
 ## What's next
 
-When each app drops an old system. [Every date, with its source](https://legacy.bertoproject.com/mac-antiguo/README.en.html#dates).
+When each app drops an old system. [Every date, with its source](https://getlegacy.dev/mac-antiguo/README.en.html#dates).
 
-<p align="center"><a href="https://legacy.bertoproject.com/mac-antiguo/README.en.html#dates"><img src="assets/readme/fechas-en.svg" alt="The next dates when an app drops an old system." width="100%"></a></p>
+<p align="center"><a href="https://getlegacy.dev/mac-antiguo/README.en.html#dates"><img src="assets/readme/fechas-en.svg" alt="The next dates when an app drops an old system." width="100%"></a></p>
 
 ## For AI agents
 
@@ -232,7 +232,7 @@ If this saved your old Mac, **star the repo** and share it — that's how other 
 
 And if it saved you hours, you can give a little back. It keeps these guides free and updated:
 
-<p align="center"><a href="https://legacy.bertoproject.com/cafe/?ref=readme-en"><img src="assets/readme/donate-en.svg" alt="Donate to keep these guides free" width="380" height="64"></a></p>
+<p align="center"><a href="https://getlegacy.dev/cafe/?ref=readme-en"><img src="assets/readme/donate-en.svg" alt="Donate to keep these guides free" width="380" height="64"></a></p>
 
 ## License
 

@@ -351,7 +351,7 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
 <header class="slab">
 <div class="wrap">
  <div class="top">
-  <a class="brand" href="https://legacy.bertoproject.com/" aria-label="/legacy panel_"><span class="sl" aria-hidden="true"></span>legacy<span class="pn">panel</span><span class="cur" aria-hidden="true"></span></a>
+  <a class="brand" href="https://getlegacy.dev/" aria-label="/legacy panel_"><span class="sl" aria-hidden="true"></span>legacy<span class="pn">panel</span><span class="cur" aria-hidden="true"></span></a>
   <div class="switch" role="tablist" aria-label="Sección" id="switch">
    <button type="button" role="tab" data-to="legacy" aria-selected="true">Legacy</button>
    <button type="button" role="tab" data-to="bio" aria-selected="false">BertoProject</button>
@@ -400,7 +400,7 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
 <div data-tab="legacy">
  <section class="web first" id="web">
   <h2>Visitas a legacy</h2>
-  <p class="lede">legacy.bertoproject.com en los últimos 30 días. Las tuyas no cuentan.</p>
+  <p class="lede">getlegacy.dev en los últimos 30 días. Las tuyas no cuentan.</p>
   <dl class="kpis" id="wkpi" data-sk><div><dt><i class="sk" style="width:50%;height:12px"></i></dt><dd><i class="sk" style="width:40%;height:30px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:50%;height:12px"></i></dt><dd><i class="sk" style="width:40%;height:30px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:50%;height:12px"></i></dt><dd><i class="sk" style="width:40%;height:30px;margin-top:6px"></i></dd></div><div><dt><i class="sk" style="width:50%;height:12px"></i></dt><dd><i class="sk" style="width:40%;height:30px;margin-top:6px"></i></dd></div></dl>
   <div class="cols">
    <div><h3>De dónde llegan a legacy</h3><ol class="rank" id="wsrc" data-sk><li><span><i class="sk" style="width:46%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:34%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:52%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li><li><span><i class="sk" style="width:28%;height:14px"></i></span><b><i class="sk" style="width:2ch;height:14px"></i></b><span class="bar"></span></li></ol></div>
@@ -618,7 +618,7 @@ function renderPress(){
 
 
 // Mis enlaces
-const GH='https://github.com/BertoProjectt/legacy',WEB='https://legacy.bertoproject.com';
+const GH='https://github.com/BertoProjectt/legacy',WEB='https://getlegacy.dev';
 let PAGES=[];try{PAGES=JSON.parse($('pages').textContent)}catch(e){}
 const pageName=p=>p.u==='/'?'Portada (inglés)':p.u==='/es/'?'Portada (español)':String(p.t||p.u).replace(/\s*\|\s*legacy$/,'');
 const ghUrl=p=>{const f=String(p.p||'').replace(/^\//,'');if(!f||/(^|\/)index\.html$/.test(f))return GH;return /(^|\/)README\.md$/.test(f)?GH+'/tree/main/'+f.replace(/\/?README\.md$/,''):GH+'/blob/main/'+f};
@@ -706,7 +706,7 @@ const srcName=(k,codes)=>{const t=k.split(':')[0],raw=k.slice(k.indexOf(':')+1);
  if(/chatgpt|openai/.test(v))return 'ChatGPT';if(/gemini/.test(v))return 'Gemini';if(/perplexity/.test(v))return 'Perplexity';if(v==='claude.ai'||v==='claude')return 'Claude';if(/copilot/.test(v))return 'Copilot';
  if(/(^|\.)google(\.|$)/.test(v))return 'Google';if(/(^|\.)bing(\.|$)/.test(v))return 'Bing';if(/(^|\.)yahoo(\.|$)/.test(v))return 'Yahoo';if(/duckduckgo/.test(v))return 'DuckDuckGo';if(/(^|\.)github(\.|$)/.test(v))return 'GitHub';if(v==='t.co'||v==='x.com'||v==='twitter.com')return 'X';
  if(/instagram/.test(v))return 'Instagram';if(/tiktok/.test(v))return 'TikTok';if(/youtube|youtu\.be/.test(v))return 'YouTube';if(/reddit/.test(v))return 'Reddit';if(/macrumors/.test(v))return 'MacRumors';
- if(/facebook/.test(v))return 'Facebook';if(v==='legacy.bertoproject.com')return 'legacy';if(/bertoproject\.com$/.test(v))return 'bertoproject.com';
+ if(/facebook/.test(v))return 'Facebook';if(v==='getlegacy.dev'||v==='legacy.bertoproject.com')return 'legacy';if(/bertoproject\.com$/.test(v))return 'bertoproject.com';
  // valores sin sentido (bots que prueban la web): cuentan como sin origen
  if(!/^[a-z0-9][a-z0-9.-]{0,60}$/.test(v)||(v.includes('.')&&!TLD.test(v)))return 'Directo o sin origen';
  return v};
