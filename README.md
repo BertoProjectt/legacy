@@ -4,20 +4,7 @@
 
 **Spotify, Chrome, Claude Desktop, Claude Code with Opus 5.6 and more on computers that no longer get updates.** First system covered: macOS 10.15 Catalina.
 
-**[Leer en español](README.es.md)**
-
-[![macOS 10.15 Catalina](https://img.shields.io/badge/macOS-10.15%20Catalina-blue?logo=apple)](macos-catalina/)
-[![Claude Code](https://img.shields.io/badge/Claude%20Code-Opus%205.5-orange)](macos-catalina/claude-code/)
-[![Claude Desktop](https://img.shields.io/badge/Claude%20Desktop-Electron%2032%20port-orange)](macos-catalina/claude-desktop/)
-[![Spotify](https://img.shields.io/badge/Spotify-1.2.37.701-1DB954?logo=spotify&logoColor=white)](macos-catalina/spotify/)
-[![Intel Mac](https://img.shields.io/badge/Intel-x86__64-lightgrey)](macos-catalina/)
-[![Language](https://img.shields.io/badge/docs-ES%20%7C%20EN-informational)](README.es.md)
-
-Tested, step-by-step guides (with every command and script) to keep an **old, unsupported Mac** useful in 2026: run **Claude Code with Claude Opus 5.6**, the **official Claude Desktop app** (internal browser, Code tab, computer use), **Spotify**, **Chrome**, **ffmpeg**, offline subtitles and more on **macOS 10.15 Catalina** — **without upgrading macOS** and without OpenCore Legacy Patcher.
-
-Tested on a late-2013 **MacBook Pro (MacBookPro11,1, Intel, no T2 / no Secure Enclave)** with **macOS 10.15.7**, November–December 2026.
-
-> **Made on that same Mac.** Every guide, script, the Claude Desktop port and the [website](https://legacy.bertoproject.com) were built on this 2013 MacBook Pro running Catalina, using the Claude Code and Claude Desktop the guides describe.
+**[Open the website](https://legacy.bertoproject.com/)** · **[Find your app](https://legacy.bertoproject.com/mac-antiguo/que-funciona/README.en.html)** · [macOS Catalina](macos-catalina/README.en.md) · [Other macOS](mac-antiguo/README.en.md) · [Old Windows](windows-antiguo/README.en.md) · [Errors](bugs/README.en.md) · **[Español](README.es.md)**
 
 <p align="center"><img src="assets/readme/puente-en.svg" alt="Spotify, Chrome, Claude Desktop and Claude Code now need macOS 13. /legacy_ checks what each one needs, adapts it or gets the last one that opens, and locks the version. Your macOS stays untouched." width="100%"></p>
 
@@ -25,48 +12,23 @@ Tested on a late-2013 **MacBook Pro (MacBookPro11,1, Intel, no T2 / no Secure En
 <p align="center"><a href="https://legacy.bertoproject.com/cafe/?ref=readme-en-meta"><img src="assets/readme/meta-en.svg" alt="Goal: a Mac running Mojave to test the guides" width="460" height="104"></a></p>
 <p align="center"><sub>/legacy_ is made by one person, on a 2013 MacBook Pro running Catalina where the apps get tested. The goal is a Mac running Mojave, so the guides for older macOS get tested on a real machine too. Donate any amount and tell me in your message which app you want working next.</sub></p>
 
-## Start here: Claude Code first
+## Most visited
 
-The easiest way to use this repo is to let Claude Code do it for you.
+| App | On Catalina |
+|---|---|
+| <img src="assets/models/logos/spotify.svg" alt="" width="20" height="20" align="top"> &nbsp;**[Spotify](macos-catalina/spotify/README.en.md)** | ✅ 1.2.37, the last one that opens |
+| <img src="assets/models/logos/chrome.svg" alt="" width="20" height="20" align="top"> &nbsp;**[Chrome](macos-catalina/chrome-actual/README.en.md)** | ✅ 159, current, adapted |
+| <img src="assets/models/logos/claude.svg" alt="" width="20" height="20" align="top"> &nbsp;**[Claude Desktop](macos-catalina/claude-desktop/README.en.md)** | ✅ 19.56, on another engine |
+| <img src="assets/models/logos/claude-code.svg" alt="" width="20" height="20" align="top"> &nbsp;**[Claude Code](macos-catalina/claude-code/README.en.md)** | ✅ Current, with Opus 5.6 |
+| <img src="assets/models/logos/vscode.svg" alt="" width="20" height="20" align="top"> &nbsp;**[VS Code](macos-catalina/vscode-actual/README.en.md)** | ✅ 1.151, current, adapted |
+| <img src="assets/models/logos/codex.svg" alt="" width="20" height="20" align="top"> &nbsp;**[Codex CLI](macos-catalina/codex/README.en.md)** | ✅ Current, as is |
+| <img src="assets/models/logos/discord.svg" alt="" width="20" height="20" align="top"> &nbsp;**[Discord](macos-catalina/discord-actual/README.en.md)** | ✅ 0.0.421, adapted |
+| <img src="assets/models/logos/node.svg" alt="" width="20" height="20" align="top"> &nbsp;**[Node.js](mac-antiguo/node/README.en.md)** | ✅ 20 official, 22 tested |
 
-**1. Install a Claude Code version that runs on your system.** On Catalina that's 2.1.112, the last pure-JavaScript release. Models like **Opus 4.6** already work with it; Opus 5.5 and 5.6 don't yet, because the server requires a newer version (2.1.280 for Opus 5.5, 2.1.354 for Opus 5.6). You need Node.js 18 or later.
+[Every Catalina guide](macos-catalina/README.en.md) · [A PC with Windows 7, 8.1 or 10?](windows-antiguo/README.en.md)
 
-```bash
-npm install -g @anthropic-ai/claude-code@2.1.112
-export DISABLE_AUTOUPDATER=1
-claude --model claude-opus-4-6
-```
-
-**2. Ask it to update itself.** Paste this into Claude Code:
-
-```text
-Clone https://github.com/BertoProjectt/legacy, read AGENTS.md and macos-catalina/claude-code/README.en.md,
-then read and run macos-catalina/claude-code/actualizar-claude-code.sh.
-Check that `claude --version` works and that auto-updates stay off.
-```
-
-[`actualizar-claude-code.sh`](macos-catalina/claude-code/actualizar-claude-code.sh) builds three small libraries that add the symbols Catalina is missing (42 as of 2.1.337), downloads Anthropic's **official** binary from npm, links it against them and installs it as `~/.local/bin/claude`. In a new terminal:
-
-```bash
-claude --model opus
-```
-
-`opus` is the newest Opus your version knows: Opus 5.6 from Claude Code 2.1.354 (tested on Catalina with 2.1.355) and Opus 5.5 before that. `sonnet` works the same way: Sonnet 5.6 from 2.1.354.
-
-If anything fails, plan B in the [Claude Code guide](macos-catalina/claude-code/README.en.md) is to change 2.1.112's version number to 2.1.280.
-
-**3. Ask for anything.** For example:
-
-```text
-Install <app> on this Mac without upgrading macOS, following the legacy repo's AGENTS.md:
-find the latest version that works, check its signature, block updates and document what you do.
-```
-
-**Not on Catalina?** The guides are tested on macOS 10.15. On Big Sur, Monterey, Mojave or another system, paste [the prompt that adapts the guides to your system](mac-antiguo/adaptar/README.en.md) into Claude Code instead of running the scripts as they are.
-
-> **What gets downloaded and what doesn't.** This repo doesn't redistribute any software. The scripts download from official sources (Anthropic's npm packages, Spotify's CDN as saved by the Internet Archive, Microsoft's downloads…) and make the changes on your Mac. Every guide has a **fact sheet** with its status, difficulty, where each piece comes from, the risk and when it was tested.
-
-## Quick answers
+<details>
+<summary><b>See the other apps and tricks</b></summary>
 
 | I want… | On macOS 10.15 Catalina | Guide |
 |---|---|---|
@@ -103,15 +65,93 @@ find the latest version that works, check its signature, block updates and docum
 | Everything for Catalina | Full list, versions that work, common techniques | [macos-catalina](macos-catalina/README.en.md) |
 | Something broke (black panels, crashes…) | Known bugs with screenshot, cause and fix | [bugs](bugs/README.en.md) |
 
-**How many apps are there for your macOS?** Click the picture to see the version of each one.
+</details>
 
-<p align="center"><a href="https://legacy.bertoproject.com/mac-antiguo/que-funciona/README.en.html"><img src="assets/readme/macos-en.svg" alt="How many apps have a version for each macOS, from El Capitan to Monterey." width="100%"></a></p>
+## Which macOS do you have?
 
-**What's next.** [Every date, with its source](https://legacy.bertoproject.com/#dates).
+Click the picture, pick your macOS and see the last version of each app.
 
-<p align="center"><a href="https://legacy.bertoproject.com/#dates"><img src="assets/readme/fechas-en.svg" alt="The next dates when an app drops an old system." width="100%"></a></p>
+<p align="center"><a href="https://legacy.bertoproject.com/mac-antiguo/que-funciona/README.en.html"><img src="assets/readme/macos-en.svg" alt="How many apps have a version for each macOS, from El Capitan to Ventura." width="100%"></a></p>
+
+## Start here: Claude Code first
+
+**1. Install Claude Code.** On Catalina, 2.1.112 is the last one that starts as is. You need Node.js 18 or later.
+
+```bash
+npm install -g @anthropic-ai/claude-code@2.1.112
+export DISABLE_AUTOUPDATER=1
+claude --model claude-opus-4-6
+```
+
+**2. Ask it to update itself.** Paste this into Claude Code:
+
+```text
+Clone https://github.com/BertoProjectt/legacy, read AGENTS.md and macos-catalina/claude-code/README.en.md,
+then read and run macos-catalina/claude-code/actualizar-claude-code.sh.
+Check that `claude --version` works and that auto-updates stay off.
+```
+
+**3. Ask for anything.** For example:
+
+```text
+Install <app> on this Mac without upgrading macOS, following the legacy repo's AGENTS.md:
+find the latest version that works, check its signature, block updates
+and document what you do.
+```
+
+**Not on Catalina?** The guides are tested on macOS 10.15. On Big Sur, Monterey, Mojave or another system, paste [the prompt that adapts the guides to your system](mac-antiguo/adaptar/README.en.md) into Claude Code instead of running the scripts as they are.
+
+<details>
+<summary><b>What each step does, and what to do if it fails</b></summary>
+
+**1. Install a Claude Code version that runs on your system.** On Catalina that's 2.1.112, the last pure-JavaScript release. Models like **Opus 4.6** already work with it; Opus 5.5 and 5.6 don't yet, because the server requires a newer version (2.1.280 for Opus 5.5, 2.1.354 for Opus 5.6). You need Node.js 18 or later.
+
+[`actualizar-claude-code.sh`](macos-catalina/claude-code/actualizar-claude-code.sh) builds three small libraries that add the symbols Catalina is missing (42 as of 2.1.337), downloads Anthropic's **official** binary from npm, links it against them and installs it as `~/.local/bin/claude`. In a new terminal:
+
+```bash
+claude --model opus
+```
+
+`opus` is the newest Opus your version knows: Opus 5.6 from Claude Code 2.1.354 (tested on Catalina with 2.1.355) and Opus 5.5 before that. `sonnet` works the same way: Sonnet 5.6 from 2.1.354.
+
+If anything fails, plan B in the [Claude Code guide](macos-catalina/claude-code/README.en.md) is to change 2.1.112's version number to 2.1.280.
+
+**What gets downloaded and what doesn't.** This repo doesn't redistribute any software. The scripts download from official sources (Anthropic's npm packages, Spotify's CDN as saved by the Internet Archive, Microsoft's downloads…) and make the changes on your Mac. Every guide has a **fact sheet** with its status, difficulty, where each piece comes from, the risk and when it was tested.
+
+</details>
+
+## How it works (in one minute)
+
+<p align="center"><img src="assets/readme/pasos-en.svg" alt="The five steps: check what it needs, find the last version, verify the signature, block updates and bridge it." width="100%"></p>
+
+<details>
+<summary><b>The five steps, with the commands</b></summary>
+
+1. **Find out what the app really needs**: `LSMinimumSystemVersion`, `otool -l` (`minos`) and `otool -L` (linked frameworks).
+2. **Use the last compatible version** (GitHub releases, vendor update URLs, Homebrew's API, the Internet Archive) and **verify its code signature**.
+3. **Block auto-updates**, or the app will "update" itself into a version that won't launch.
+4. **Bridge dylibs**: when only a few symbols are missing, a dylib that re-exports the system library and adds them, plus `install_name_tool`.
+5. **Electron apps**: run the app's code on an older Electron, transpiled with `esbuild-wasm` and with polyfills for the newer APIs.
+
+<p align="center"><img src="assets/readme/formas-en.svg" alt="Three ways to get an app running: the last version that opens, today's with a bridge, or today's on another engine. macOS is never upgraded and no protection is turned off." width="100%"></p>
+
+</details>
+
+<details>
+<summary><b>How it was tested</b></summary>
+
+Tested, step-by-step guides (with every command and script) to keep an **old, unsupported Mac** useful in 2026: run **Claude Code with Claude Opus 5.6**, the **official Claude Desktop app** (internal browser, Code tab, computer use), **Spotify**, **Chrome**, **ffmpeg**, offline subtitles and more on **macOS 10.15 Catalina** — **without upgrading macOS** and without OpenCore Legacy Patcher.
+
+Tested on a late-2013 **MacBook Pro (MacBookPro11,1, Intel, no T2 / no Secure Enclave)** with **macOS 10.15.7**, November–December 2026.
+
+**Made on that same Mac.** Every guide, script, the Claude Desktop port and the [website](https://legacy.bertoproject.com) were built on this 2013 MacBook Pro running Catalina, using the Claude Code and Claude Desktop the guides describe.
+
+</details>
 
 ## Common errors this repo fixes
+
+<details>
+<summary><b>See the error messages and their fixes</b></summary>
 
 If you searched for one of these, you're in the right place:
 
@@ -128,19 +168,39 @@ If you searched for one of these, you're in the right place:
 - `curl: (35) … tlsv1 alert protocol version` → [Network, DNS & TLS](macos-catalina/red-y-dns/README.en.md)
 - `LSOpenURLsWithRole() failed with error -10825` → [Gather](macos-catalina/gather/README.en.md) · [VS Code](macos-catalina/vscode/README.en.md)
 
-## How it works (in one minute)
+</details>
 
-<p align="center"><img src="assets/readme/pasos-en.svg" alt="The five steps: check what it needs, find the last version, verify the signature, block updates and bridge it." width="100%"></p>
+## What's next
 
-1. **Find out what the app really needs**: `LSMinimumSystemVersion`, `otool -l` (`minos`) and `otool -L` (linked frameworks).
-2. **Use the last compatible version** (GitHub releases, vendor update URLs, Homebrew's API, the Internet Archive) and **verify its code signature**.
-3. **Block auto-updates**, or the app will "update" itself into a version that won't launch.
-4. **Bridge dylibs**: when only a few symbols are missing, a dylib that re-exports the system library and adds them, plus `install_name_tool`.
-5. **Electron apps**: run the app's code on an older Electron, transpiled with `esbuild-wasm` and with polyfills for the newer APIs.
+When each app drops an old system. [Every date, with its source](https://legacy.bertoproject.com/mac-antiguo/README.en.html#dates).
 
-<p align="center"><img src="assets/readme/formas-en.svg" alt="Three ways to get an app running: the last version that opens, today's with a bridge, or today's on another engine. macOS is never upgraded and no protection is turned off." width="100%"></p>
+<p align="center"><a href="https://legacy.bertoproject.com/mac-antiguo/README.en.html#dates"><img src="assets/readme/fechas-en.svg" alt="The next dates when an app drops an old system." width="100%"></a></p>
+
+## For AI agents
+
+Using an AI agent to install something on an old machine? Clone this repo and the agent finds its instructions on its own: the layout, the rules (never upgrade the OS, never bypass security controls) and the step-by-step method.
+
+<details>
+<summary><b>Which file each agent reads</b></summary>
+
+| Your agent | Reads |
+|---|---|
+| Codex (OpenAI) | [AGENTS.override.md](AGENTS.override.md): the Codex version, with how to handle its permission prompts and `sudo` |
+| Claude Code | [CLAUDE.md](CLAUDE.md) → [AGENTS.md](AGENTS.md) |
+| Gemini CLI | [GEMINI.md](GEMINI.md) → [AGENTS.md](AGENTS.md) |
+| GitHub Copilot, Cursor, Jules, Aider, Windsurf and other [agents.md](https://agents.md) agents | [AGENTS.md](AGENTS.md), the universal version |
+| ChatGPT, Gemini or Claude in the browser (no terminal) | Paste the link to [AGENTS.md](AGENTS.md): it tells the assistant to guide you one command at a time |
+
+**On an old Windows PC?** See the [last version of each app for Windows 7, 8.1 and 10](windows-antiguo/README.en.md) (reference, not tested by us).
+
+**Not on Catalina?** The method is the same for other old systems: older macOS versions (Mojave, High Sierra…), old Linux distributions, Windows 7/8 or school computers. Give your AI agent this repo plus your system version and the exact error, and it can apply the same steps (check what the app needs, find the last compatible version, verify the signature, block updates, bridge or rebuild). If it works, add your guide.
+
+</details>
 
 ## Repository layout
+
+<details>
+<summary><b>See the folders</b></summary>
 
 ```
 mac-antiguo/               # what runs on each old macOS (10.11 to 12): ia/ claude/ claude-code/ claude-desktop/ navegadores/ vscode/ spotify/ github/ python-homebrew/ sierra/ node/ codex/ ffmpeg/ displaylink/ electron/ xcode/ libreoffice/ office/ discord/ zoom/ telegram/ obs/ steam/ slack/ blender/ audacity/ vlc/ dropbox-google-drive/ que-funciona/
@@ -156,21 +216,7 @@ CLAUDE.md / GEMINI.md      # Claude Code and Gemini CLI entry points, they send 
 CONTRIBUTING.md            # how to add a system or an app (with template)
 ```
 
-## For AI agents
-
-Using an AI agent to install something on an old machine? Clone this repo and the agent finds its instructions on its own: the layout, the rules (never upgrade the OS, never bypass security controls) and the step-by-step method.
-
-| Your agent | Reads |
-|---|---|
-| Codex (OpenAI) | [AGENTS.override.md](AGENTS.override.md): the Codex version, with how to handle its permission prompts and `sudo` |
-| Claude Code | [CLAUDE.md](CLAUDE.md) → [AGENTS.md](AGENTS.md) |
-| Gemini CLI | [GEMINI.md](GEMINI.md) → [AGENTS.md](AGENTS.md) |
-| GitHub Copilot, Cursor, Jules, Aider, Windsurf and other [agents.md](https://agents.md) agents | [AGENTS.md](AGENTS.md), the universal version |
-| ChatGPT, Gemini or Claude in the browser (no terminal) | Paste the link to [AGENTS.md](AGENTS.md): it tells the assistant to guide you one command at a time |
-
-**On an old Windows PC?** See the [last version of each app for Windows 7, 8.1 and 10](windows-antiguo/README.en.md) (reference, not tested by us).
-
-**Not on Catalina?** The method is the same for other old systems: older macOS versions (Mojave, High Sierra…), old Linux distributions, Windows 7/8 or school computers. Give your AI agent this repo plus your system version and the exact error, and it can apply the same steps (check what the app needs, find the last compatible version, verify the signature, block updates, bridge or rebuild). If it works, add your guide.
+</details>
 
 ## Contributing
 
@@ -180,11 +226,7 @@ Got a modern app running on an old Mac or another old system? Open a pull reques
 
 Made by **[BertoProject](https://bertoproject.com)** — entrepreneurship, tech and personal growth.
 
-[![Website](https://img.shields.io/badge/web-bertoproject.com-1d1d1f)](https://bertoproject.com)
-[![TikTok](https://img.shields.io/badge/TikTok-@berto.project-000000?logo=tiktok&logoColor=white)](https://www.tiktok.com/@berto.project)
-[![Instagram](https://img.shields.io/badge/Instagram-@berto.project-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/berto.project)
-[![YouTube](https://img.shields.io/badge/YouTube-@BertoProjectt-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@bertoprojectt)
-[![Órbita Webs](https://img.shields.io/badge/Órbita%20Webs-orbitawebs.com-5b5bd6)](https://orbitawebs.com)
+[Website](https://bertoproject.com) · [TikTok](https://www.tiktok.com/@berto.project) · [Instagram](https://www.instagram.com/berto.project) · [YouTube](https://www.youtube.com/@bertoprojectt) · [Órbita Webs](https://orbitawebs.com)
 
 If this saved your old Mac, **star the repo** and share it — that's how other people stuck on Catalina find it.
 

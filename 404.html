@@ -4,12 +4,28 @@ permalink: /404.html
 sitemap: false
 ---
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
-<title>Page not found · legacy</title><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/svg+xml" href="/assets/icon.svg"><link rel="stylesheet" href="/assets/site.css"></head>
-<body><main class="doc" style="min-height:70vh">
-<h1>This page isn't here.</h1>
-<p>The guide may have moved. Start from the <a href="/">home page</a> or the <a href="/macos-catalina/README.en.html">macOS Catalina guides</a>, or see <a href="/mac-antiguo/README.en.html">what works on each old macOS</a>.</p>
-<p>Most read: <a href="/mac-antiguo/spotify/README.en.html">Spotify for your macOS</a> · <a href="/macos-catalina/chrome-actual/README.en.html">current Chrome on Catalina</a> · <a href="/macos-catalina/claude-code/README.en.html">Claude Code on Catalina</a> · <a href="/mac-antiguo/que-funciona/README.en.html">what runs on your Mac</a>.</p>
-<p lang="es">Esta página no existe. Empieza por la <a href="/es/">portada en español</a> o las <a href="/macos-catalina/">guías de macOS Catalina</a>, o mira <a href="/mac-antiguo/">qué funciona en cada macOS antiguo</a>.</p>
-<p lang="es">Lo más leído: <a href="/mac-antiguo/spotify/">Spotify para tu macOS</a> · <a href="/macos-catalina/chrome-actual/">Chrome actual en Catalina</a> · <a href="/macos-catalina/claude-code/">Claude Code en Catalina</a> · <a href="/mac-antiguo/que-funciona/">qué funciona en tu Mac</a>.</p>
-</main><script src="/assets/track.js" defer></script></body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#f5f5f7">
+<title>Page not found · legacy</title><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
+{% capture hoja %}{% include css/site.css %}{% endcapture %}<style>{% include css.html hoja=hoja %}</style></head>
+<body class="guide">
+  {% include menu.html otro="/es/" %}
+  <main id="main" class="doc" style="min-height:70vh">
+    <h1>This page isn't here.</h1>
+    <p>Look for your app with the search icon at the top, or go to the <a href="/">home page</a> or <a href="/mac-antiguo/que-funciona/README.en.html">what runs on your Mac</a>.</p>
+    <div class="group">
+      <p class="group__title">Most visited</p>
+      <a class="app" href="/mac-antiguo/spotify/README.en.html"><img src="/assets/models/logos/spotify.svg" alt="" width="28" height="28"><div><strong>Spotify</strong><span>The last version for your macOS</span></div></a>
+      <a class="app" href="/macos-catalina/chrome-actual/README.en.html"><img src="/assets/models/logos/chrome.svg" alt="" width="28" height="28"><div><strong>Chrome</strong><span>The current one, on Catalina</span></div></a>
+      <a class="app" href="/macos-catalina/claude-code/README.en.html"><img src="/assets/models/logos/claude-code.svg" alt="" width="28" height="28"><div><strong>Claude Code</strong><span>The current one, on Catalina</span></div></a>
+    </div>
+    <h2 lang="es">Esta página no existe.</h2>
+    <p lang="es">Busca tu app con la lupa de arriba, o ve a la <a href="/es/">portada en español</a> o a <a href="/mac-antiguo/que-funciona/">qué funciona en tu Mac</a>.</p>
+    <div class="group" lang="es">
+      <p class="group__title">Las más visitadas</p>
+      <a class="app" href="/mac-antiguo/spotify/"><img src="/assets/models/logos/spotify.svg" alt="" width="28" height="28"><div><strong>Spotify</strong><span>La última versión para tu macOS</span></div></a>
+      <a class="app" href="/macos-catalina/chrome-actual/"><img src="/assets/models/logos/chrome.svg" alt="" width="28" height="28"><div><strong>Chrome</strong><span>La actual, en Catalina</span></div></a>
+      <a class="app" href="/macos-catalina/claude-code/"><img src="/assets/models/logos/claude-code.svg" alt="" width="28" height="28"><div><strong>Claude Code</strong><span>La actual, en Catalina</span></div></a>
+    </div>
+  </main>
+  <script src="/assets/guia.js" defer></script>
+</body></html>
