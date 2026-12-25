@@ -78,6 +78,6 @@ Sí. macOS 12 es el mínimo que pide el Steam actual.
 - [Steam Support: macOS 10.13 and 10.14](https://help.steampowered.com/en/faqs/view/743F-2E0E-C9A5-C375)
 - [MacRumors: Steam requires macOS 12 from October 15, 2025](https://www.macrumors.com/2025/08/06/steam-client-requires-macos-12-october-15/)
 
-Todo lo demás que funciona en tu sistema: [Sierra y El Capitan](../sierra/) · [High Sierra](../high-sierra/) · [Mojave](../mojave/) · [Catalina](../../macos-catalina/) · [Big Sur](../big-sur/) · [Monterey](../monterey/).
+Todo lo demás que funciona en tu sistema: [Sierra y El Capitan](../sierra/) · [High Sierra](../high-sierra/) · [Mojave](../mojave/) · [Catalina](../../macos-catalina/) · [Big Sur](../big-sur/) · [Monterey](../monterey/) · [Ventura](../ventura/).
 
 [← Apps modernas en un Mac antiguo](../)

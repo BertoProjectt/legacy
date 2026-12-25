@@ -71,6 +71,6 @@ Porque tu gráfica no los descodifica y todo el trabajo recae en el procesador. 
 - [HandBrake: system requirements](https://handbrake.fr/docs/en/latest/technical/system-requirements.html)
 - [HandBrake: downloads](https://handbrake.fr/downloads.php)
 
-Todo lo demás que funciona en tu sistema: [Sierra y El Capitan](../sierra/) · [High Sierra](../high-sierra/) · [Mojave](../mojave/) · [Catalina](../../macos-catalina/) · [Big Sur](../big-sur/) · [Monterey](../monterey/).
+Todo lo demás que funciona en tu sistema: [Sierra y El Capitan](../sierra/) · [High Sierra](../high-sierra/) · [Mojave](../mojave/) · [Catalina](../../macos-catalina/) · [Big Sur](../big-sur/) · [Monterey](../monterey/) · [Ventura](../ventura/).
 
 [← Apps modernas en un Mac antiguo](../)

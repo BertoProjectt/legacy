@@ -4,7 +4,7 @@
 
 > **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 12 Monterey**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on Monterey is labelled.
 
-**All 41 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-12-monterey).
+**All 46 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-12-monterey).
 
 > **Want the current version of an app that asks for macOS 13 (Chrome, Discord, Signal, Notion, the ChatGPT app…)?** On Catalina we adapted them with bridge dylibs ([see the list](../../macos-catalina/README.en.md)). On Monterey fewer functions are missing, and [the adaptation prompt](../adaptar/README.en.md) tells Claude Code how to do the same. Untested on Monterey.
 
@@ -22,7 +22,7 @@
 | **GitHub CLI (`gh`)** | 2.100.0 (`minos 12.0`) |
 | **[Codex CLI](../codex/README.en.md)** (OpenAI) | ❔ Untested, should work (binary asks for 10.12) |
 | **[LibreOffice](../libreoffice/README.en.md)** | Current (26.8) |
-| **[Microsoft Office](../office/README.en.md)** (Word, Excel, PowerPoint) | **16.88** (16.89 needs macOS 13) |
+| **[Microsoft Office](../office/README.en.md)** (Word, Excel, PowerPoint) | **16.89.1** (16.90 needs macOS 13) |
 | **[Discord](../discord/README.en.md)** | **0.0.419** (0.0.420 needs macOS 13) |
 | **[Zoom](../zoom/README.en.md)** | Current |
 | **[Telegram](../telegram/README.en.md)** | Current |
@@ -39,6 +39,16 @@
 | **[HandBrake](../vlc/README.en.md)** | Current (1.12.0) |
 | **[Dropbox](../dropbox-google-drive/README.en.md)** | Full app |
 | **[Google Drive for desktop](../dropbox-google-drive/README.en.md)** | ❌ No longer (use the website) |
+| **[Brave](../brave/README.en.md)** | **1.92.144** |
+| **[Microsoft Edge](../edge/README.en.md)** | **150** |
+| **[Opera](../opera-vivaldi/README.en.md)** | **134** |
+| **[Vivaldi](../opera-vivaldi/README.en.md)** | **8.1** |
+| **[Bitwarden](../1password-bitwarden/README.en.md)** | **2026.11.0** |
+| **[1Password](../1password-bitwarden/README.en.md)** | Current |
+| **[WhatsApp](../whatsapp/README.en.md)** | Official app (needs 12.1) |
+| **[Signal](../signal/README.en.md)** | ❔ Untested; the Catalina method should work |
+| **[Notion (app)](../notion/README.en.md)** | **7.37.1** |
+| **[Obsidian](../obsidian/README.en.md)** | **1.15.1** |
 | **[Electron](../electron/README.en.md)** (for your own apps) | 43 (Electron 44 and later need macOS 13) |
 | **[Node.js](../node/README.en.md)** (official binaries) | 22 |
 | **[DisplayLink](../displaylink/README.en.md)** (USB monitors) | **Manager 1.9.0 (12.0–12.2) · 1.11.0 (12.3+)** |

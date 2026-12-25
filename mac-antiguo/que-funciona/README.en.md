@@ -2,12 +2,12 @@
 
 [Versión en español](README.md)
 
-> **Status: 📚 reference (✅ tested on Catalina).** Pick your system and see, in one list, the **last version of Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord, ChatGPT, Obsidian, Signal, Notion, Brave, Postman, Photoshop, Docker, Teams, Minecraft, OBS, Steam, Slack, Blender, Audacity, VLC, Dropbox and more** that runs on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur and 12 Monterey**, without upgrading macOS. Each app links to its page with downloads and official sources.
+> **Status: 📚 reference (✅ tested on Catalina).** Pick your system and see, in one list, the **last version of Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord, ChatGPT, Obsidian, Signal, WhatsApp, Notion, Edge, Brave, Opera, Postman, Photoshop, Docker, Teams, Minecraft, OBS, Steam, Slack, Blender, Audacity, VLC, Dropbox and more** that runs on **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur, 12 Monterey and 13 Ventura**, without upgrading macOS. Each app links to its page with downloads and official sources.
 
 | Fact sheet | |
 |---|---|
 | Status | 📚 Reference: Catalina tested on a real Mac; the rest, per each vendor |
-| Systems | OS X 10.11 to macOS 12, on Intel Macs |
+| Systems | OS X 10.11 to macOS 13, on Intel Macs |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · November–December 2026 |
 | Reviewed | December 2026 |
 
@@ -15,7 +15,7 @@
 
 <nav class="finder" markdown="1" aria-label="macOS">
 
-[10.11 El Capitan](#os-x-1011-el-capitan) · [10.12 Sierra](#macos-1012-sierra) · [10.13 High Sierra](#macos-1013-high-sierra) · [10.14 Mojave](#macos-1014-mojave) · [10.15 Catalina](#macos-1015-catalina) · [11 Big Sur](#macos-11-big-sur) · [12 Monterey](#macos-12-monterey)
+[10.11 El Capitan](#os-x-1011-el-capitan) · [10.12 Sierra](#macos-1012-sierra) · [10.13 High Sierra](#macos-1013-high-sierra) · [10.14 Mojave](#macos-1014-mojave) · [10.15 Catalina](#macos-1015-catalina) · [11 Big Sur](#macos-11-big-sur) · [12 Monterey](#macos-12-monterey) · [13 Ventura](#macos-13-ventura)
 
 </nav>
 
@@ -44,15 +44,15 @@ Not sure which one you have? Apple menu → **About This Mac**, or in Terminal: 
 | [LibreOffice](../libreoffice/README.en.md) | **7.2.7** | 📚 Per the vendor |
 | [Microsoft Office](../office/README.en.md) | No data | — No data |
 | [Zoom](../zoom/README.en.md) | No longer (Zoom dropped it in 2024) | ❌ Doesn't work |
-| [WhatsApp](../../macos-catalina/whatsapp/README.en.md) | No data | — No data |
+| [WhatsApp](../whatsapp/README.en.md) | No data | — No data |
 | [Telegram](../telegram/README.en.md) | **2.4.4** | 📚 Per the vendor |
 | [Discord](../discord/README.en.md) | No data | — No data |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | No data | — No data |
 | [Electron (for your apps)](../electron/README.en.md) | **19** | 📚 Per the vendor |
-| [Obsidian](../../macos-catalina/obsidian-actual/README.en.md) | No data | — No data |
-| [Signal](../../macos-catalina/signal-actual/README.en.md) | No data | — No data |
-| [Notion (app)](../../macos-catalina/notion-actual/README.en.md) | No data | — No data |
-| [Brave](../../macos-catalina/brave-actual/README.en.md) | No data | — No data |
+| [Obsidian](../obsidian/README.en.md) | **1.1.8** | 📚 Per the vendor |
+| [Signal](../signal/README.en.md) | No data | — No data |
+| [Notion (app)](../notion/README.en.md) | No data | — No data |
+| [Brave](../brave/README.en.md) | **1.41.100** | 📚 Per the vendor |
 | [Postman](../../macos-catalina/postman-actual/README.en.md) | No data | — No data |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | No data | — No data |
 | [Photoshop](../photoshop/README.en.md) | No data | — No data |
@@ -68,6 +68,11 @@ Not sure which one you have? Apple menu → **About This Mac**, or in Terminal: 
 | [HandBrake](../vlc/README.en.md) | **1.4.2** | 📚 Per the vendor |
 | [Dropbox](../dropbox-google-drive/README.en.md) | No longer (since October 2022) | ❌ Doesn't work |
 | [Google Drive for desktop](../dropbox-google-drive/README.en.md) | No longer (use the website) | ❌ Doesn't work |
+| [Microsoft Edge](../edge/README.en.md) | **103** | 📚 Per the vendor |
+| [Opera](../opera-vivaldi/README.en.md) | No data | — No data |
+| [Vivaldi](../opera-vivaldi/README.en.md) | No data | — No data |
+| [Bitwarden](../1password-bitwarden/README.en.md) | **2022.12.0** | 📚 Per the vendor |
+| [1Password](../1password-bitwarden/README.en.md) | No data | — No data |
 
 More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 
@@ -92,15 +97,15 @@ More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 | [LibreOffice](../libreoffice/README.en.md) | **7.3.7** | 📚 Per the vendor |
 | [Microsoft Office](../office/README.en.md) | **16.30** | 📚 Per the vendor |
 | [Zoom](../zoom/README.en.md) | No longer (Zoom dropped it in 2024) | ❌ Doesn't work |
-| [WhatsApp](../../macos-catalina/whatsapp/README.en.md) | No data | — No data |
+| [WhatsApp](../whatsapp/README.en.md) | Web in Firefox 115 ESR, untested | ❔ Untested |
 | [Telegram](../telegram/README.en.md) | **4.9.9** | 📚 Per the vendor |
 | [Discord](../discord/README.en.md) | No data | — No data |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | No data | — No data |
 | [Electron (for your apps)](../electron/README.en.md) | **19** | 📚 Per the vendor |
-| [Obsidian](../../macos-catalina/obsidian-actual/README.en.md) | No data | — No data |
-| [Signal](../../macos-catalina/signal-actual/README.en.md) | No data | — No data |
-| [Notion (app)](../../macos-catalina/notion-actual/README.en.md) | No data | — No data |
-| [Brave](../../macos-catalina/brave-actual/README.en.md) | No data | — No data |
+| [Obsidian](../obsidian/README.en.md) | **1.1.8** | 📚 Per the vendor |
+| [Signal](../signal/README.en.md) | No data | — No data |
+| [Notion (app)](../notion/README.en.md) | No data | — No data |
+| [Brave](../brave/README.en.md) | **1.41.100** | 📚 Per the vendor |
 | [Postman](../../macos-catalina/postman-actual/README.en.md) | No data | — No data |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | No data | — No data |
 | [Photoshop](../photoshop/README.en.md) | No data | — No data |
@@ -116,6 +121,11 @@ More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 | [HandBrake](../vlc/README.en.md) | **1.4.2** | 📚 Per the vendor |
 | [Dropbox](../dropbox-google-drive/README.en.md) | No longer | ❌ Doesn't work |
 | [Google Drive for desktop](../dropbox-google-drive/README.en.md) | No longer (use the website) | ❌ Doesn't work |
+| [Microsoft Edge](../edge/README.en.md) | **103** | 📚 Per the vendor |
+| [Opera](../opera-vivaldi/README.en.md) | No data | — No data |
+| [Vivaldi](../opera-vivaldi/README.en.md) | No data | — No data |
+| [Bitwarden](../1password-bitwarden/README.en.md) | **2022.12.0** | 📚 Per the vendor |
+| [1Password](../1password-bitwarden/README.en.md) | No data | — No data |
 
 More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 
@@ -140,15 +150,15 @@ More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 | [LibreOffice](../libreoffice/README.en.md) | **7.4.7** | 📚 Per the vendor |
 | [Microsoft Office](../office/README.en.md) | **16.43** | 📚 Per the vendor |
 | [Zoom](../zoom/README.en.md) | 6.7.6, can no longer join meetings | ❌ Doesn't work |
-| [WhatsApp](../../macos-catalina/whatsapp/README.en.md) | No data | — No data |
+| [WhatsApp](../whatsapp/README.en.md) | Web in Firefox 115 ESR, untested | ❔ Untested |
 | [Telegram](../telegram/README.en.md) | **Current (7.5.3)** | 📚 Per the vendor |
 | [Discord](../discord/README.en.md) | **0.0.297** | 📚 Per the vendor |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | **10.1** | 📚 Per the vendor |
 | [Electron (for your apps)](../electron/README.en.md) | **26** | 📚 Per the vendor |
-| [Obsidian](../../macos-catalina/obsidian-actual/README.en.md) | No data | — No data |
-| [Signal](../../macos-catalina/signal-actual/README.en.md) | No data | — No data |
-| [Notion (app)](../../macos-catalina/notion-actual/README.en.md) | No data | — No data |
-| [Brave](../../macos-catalina/brave-actual/README.en.md) | No data | — No data |
+| [Obsidian](../obsidian/README.en.md) | **1.5.3** | 📚 Per the vendor |
+| [Signal](../signal/README.en.md) | Old versions expire | ❌ Doesn't work |
+| [Notion (app)](../notion/README.en.md) | No data | — No data |
+| [Brave](../brave/README.en.md) | **1.57.64** | 📚 Per the vendor |
 | [Postman](../../macos-catalina/postman-actual/README.en.md) | No data | — No data |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | No data | — No data |
 | [Photoshop](../photoshop/README.en.md) | **21 (2020)** | 📚 Per the vendor |
@@ -164,6 +174,11 @@ More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 | [HandBrake](../vlc/README.en.md) | **Current (1.12.0)** | 📚 Per the vendor |
 | [Dropbox](../dropbox-google-drive/README.en.md) | **Simplified app** | 📚 Per the vendor |
 | [Google Drive for desktop](../dropbox-google-drive/README.en.md) | No longer (use the website) | ❌ Doesn't work |
+| [Microsoft Edge](../edge/README.en.md) | **116** | 📚 Per the vendor |
+| [Opera](../opera-vivaldi/README.en.md) | **102** | 📚 Per the vendor |
+| [Vivaldi](../opera-vivaldi/README.en.md) | **6.2** | 📚 Per the vendor |
+| [Bitwarden](../1password-bitwarden/README.en.md) | **2023.12.1** | 📚 Per the vendor |
+| [1Password](../1password-bitwarden/README.en.md) | **1Password 7** | 📚 Per the vendor |
 
 More on this system: [macOS 10.13 High Sierra](../high-sierra/README.en.md).
 
@@ -188,15 +203,15 @@ More on this system: [macOS 10.13 High Sierra](../high-sierra/README.en.md).
 | [LibreOffice](../libreoffice/README.en.md) | **7.5.9** | 📚 Per the vendor |
 | [Microsoft Office](../office/README.en.md) | **16.54** | 📚 Per the vendor |
 | [Zoom](../zoom/README.en.md) | 6.7.6, can no longer join meetings | ❌ Doesn't work |
-| [WhatsApp](../../macos-catalina/whatsapp/README.en.md) | No data | — No data |
+| [WhatsApp](../whatsapp/README.en.md) | Web in Firefox 115 ESR, untested | ❔ Untested |
 | [Telegram](../telegram/README.en.md) | **Current (7.5.3)** | 📚 Per the vendor |
 | [Discord](../discord/README.en.md) | **0.0.297** | 📚 Per the vendor |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | **11.3.1** | 📚 Per the vendor |
 | [Electron (for your apps)](../electron/README.en.md) | **26** | 📚 Per the vendor |
-| [Obsidian](../../macos-catalina/obsidian-actual/README.en.md) | No data | — No data |
-| [Signal](../../macos-catalina/signal-actual/README.en.md) | No data | — No data |
-| [Notion (app)](../../macos-catalina/notion-actual/README.en.md) | No data | — No data |
-| [Brave](../../macos-catalina/brave-actual/README.en.md) | No data | — No data |
+| [Obsidian](../obsidian/README.en.md) | **1.5.3** | 📚 Per the vendor |
+| [Signal](../signal/README.en.md) | Old versions expire | ❌ Doesn't work |
+| [Notion (app)](../notion/README.en.md) | No data | — No data |
+| [Brave](../brave/README.en.md) | **1.57.64** | 📚 Per the vendor |
 | [Postman](../../macos-catalina/postman-actual/README.en.md) | No data | — No data |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | No data | — No data |
 | [Photoshop](../photoshop/README.en.md) | **22 (2021)** | 📚 Per the vendor |
@@ -212,6 +227,11 @@ More on this system: [macOS 10.13 High Sierra](../high-sierra/README.en.md).
 | [HandBrake](../vlc/README.en.md) | **Current (1.12.0)** | 📚 Per the vendor |
 | [Dropbox](../dropbox-google-drive/README.en.md) | **Simplified app** | 📚 Per the vendor |
 | [Google Drive for desktop](../dropbox-google-drive/README.en.md) | No longer (use the website) | ❌ Doesn't work |
+| [Microsoft Edge](../edge/README.en.md) | **116** | 📚 Per the vendor |
+| [Opera](../opera-vivaldi/README.en.md) | **102** | 📚 Per the vendor |
+| [Vivaldi](../opera-vivaldi/README.en.md) | **6.2** | 📚 Per the vendor |
+| [Bitwarden](../1password-bitwarden/README.en.md) | **2023.12.1** | 📚 Per the vendor |
+| [1Password](../1password-bitwarden/README.en.md) | **1Password 7** | 📚 Per the vendor |
 
 More on this system: [macOS 10.14 Mojave](../mojave/README.en.md).
 
@@ -241,10 +261,10 @@ More on this system: [macOS 10.14 Mojave](../mojave/README.en.md).
 | [Discord](../../macos-catalina/discord-actual/README.en.md) | **0.0.421 adapted (the last official one is 0.0.336)** | ✅ Tested |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | **12.4 (Command Line Tools tested)** | ✅ Tested |
 | [Electron (for your apps)](../electron/README.en.md) | **32 (32.3.3 tested)** | ✅ Tested |
-| [Obsidian](../../macos-catalina/obsidian-actual/README.en.md) | **1.15 adapted** | ✅ Tested |
+| [Obsidian](../../macos-catalina/obsidian-actual/README.en.md) | **1.15 adapted (the last official one is 1.7.7)** | ✅ Tested |
 | [Signal](../../macos-catalina/signal-actual/README.en.md) | **8.38 adapted** | ✅ Tested |
-| [Notion (app)](../../macos-catalina/notion-actual/README.en.md) | **7.48 adapted** | ✅ Tested |
-| [Brave](../../macos-catalina/brave-actual/README.en.md) | **1.101 adapted** | ✅ Tested |
+| [Notion (app)](../../macos-catalina/notion-actual/README.en.md) | **7.48 adapted (the last official one is 4.1.2)** | ✅ Tested |
+| [Brave](../../macos-catalina/brave-actual/README.en.md) | **1.101 adapted (the last official one is 1.69.168)** | ✅ Tested |
 | [Postman](../../macos-catalina/postman-actual/README.en.md) | **12.41 adapted** | ✅ Tested |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | **Official chat in its own app (Electron 32)** | ✅ Tested |
 | [Photoshop](../photoshop/README.en.md) | **23 (2022)** | 📚 Per the vendor |
@@ -260,6 +280,11 @@ More on this system: [macOS 10.14 Mojave](../mojave/README.en.md).
 | [HandBrake](../vlc/README.en.md) | **Current (1.12.0)** | 📚 Per the vendor |
 | [Dropbox](../dropbox-google-drive/README.en.md) | **Simplified app** | 📚 Per the vendor |
 | [Google Drive for desktop](../dropbox-google-drive/README.en.md) | No longer (use the website) | ❌ Doesn't work |
+| [Microsoft Edge](../edge/README.en.md) | **128** | 📚 Per the vendor |
+| [Opera](../opera-vivaldi/README.en.md) | **114** | 📚 Per the vendor |
+| [Vivaldi](../opera-vivaldi/README.en.md) | **6.9** | 📚 Per the vendor |
+| [Bitwarden](../1password-bitwarden/README.en.md) | **2024.12.1** | 📚 Per the vendor |
+| [1Password](../1password-bitwarden/README.en.md) | **8.10.60** | 📚 Per the vendor |
 
 Every step-by-step Catalina guide: [macOS Catalina](../../macos-catalina/README.en.md).
 
@@ -284,15 +309,15 @@ Every step-by-step Catalina guide: [macOS Catalina](../../macos-catalina/README.
 | [LibreOffice](../libreoffice/README.en.md) | **Current (26.8)** | 📚 Per the vendor |
 | [Microsoft Office](../office/README.en.md) | **16.77** | 📚 Per the vendor |
 | [Zoom](../zoom/README.en.md) | **Current** | 📚 Per the vendor |
-| [WhatsApp](../../macos-catalina/whatsapp/README.en.md) | **Official app (needs macOS 11)** | 📚 Per the vendor |
+| [WhatsApp](../whatsapp/README.en.md) | **On the web, in current Firefox** | 📚 Per the vendor |
 | [Telegram](../telegram/README.en.md) | **Current** | 📚 Per the vendor |
 | [Discord](../discord/README.en.md) | **0.0.402** | 📚 Per the vendor |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | **13.2.1** | 📚 Per the vendor |
 | [Electron (for your apps)](../electron/README.en.md) | **37** | 📚 Per the vendor |
-| [Obsidian](../../macos-catalina/obsidian-actual/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
-| [Signal](../../macos-catalina/signal-actual/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
-| [Notion (app)](../../macos-catalina/notion-actual/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
-| [Brave](../../macos-catalina/brave-actual/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
+| [Obsidian](../obsidian/README.en.md) | **1.10.6** | 📚 Per the vendor |
+| [Signal](../signal/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
+| [Notion (app)](../notion/README.en.md) | **6.4.0** | 📚 Per the vendor |
+| [Brave](../brave/README.en.md) | **1.80.125** | 📚 Per the vendor |
 | [Postman](../../macos-catalina/postman-actual/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
 | [Photoshop](../photoshop/README.en.md) | **25 (2024)** | 📚 Per the vendor |
@@ -308,6 +333,11 @@ Every step-by-step Catalina guide: [macOS Catalina](../../macos-catalina/README.
 | [HandBrake](../vlc/README.en.md) | **Current (1.12.0)** | 📚 Per the vendor |
 | [Dropbox](../dropbox-google-drive/README.en.md) | **Full app** | 📚 Per the vendor |
 | [Google Drive for desktop](../dropbox-google-drive/README.en.md) | No longer (use the website) | ❌ Doesn't work |
+| [Microsoft Edge](../edge/README.en.md) | **138** | 📚 Per the vendor |
+| [Opera](../opera-vivaldi/README.en.md) | **122** | 📚 Per the vendor |
+| [Vivaldi](../opera-vivaldi/README.en.md) | **7.5** | 📚 Per the vendor |
+| [Bitwarden](../1password-bitwarden/README.en.md) | **2025.12.0** | 📚 Per the vendor |
+| [1Password](../1password-bitwarden/README.en.md) | **8.10.60** | 📚 Per the vendor |
 
 More on this system: [macOS 11 Big Sur](../big-sur/README.en.md).
 
@@ -330,17 +360,17 @@ More on this system: [macOS 11 Big Sur](../big-sur/README.en.md).
 | [ffmpeg](../ffmpeg/README.en.md) | **With MacPorts** | 📚 Per the vendor |
 | [DisplayLink (USB monitors)](../displaylink/README.en.md) | **1.9.0 (12.0–12.2) · 1.11.0 (12.3 and later)** | 📚 Per the vendor |
 | [LibreOffice](../libreoffice/README.en.md) | **Current (26.8)** | 📚 Per the vendor |
-| [Microsoft Office](../office/README.en.md) | **16.88** | 📚 Per the vendor |
+| [Microsoft Office](../office/README.en.md) | **16.89.1** | 📚 Per the vendor |
 | [Zoom](../zoom/README.en.md) | **Current** | 📚 Per the vendor |
-| [WhatsApp](../../macos-catalina/whatsapp/README.en.md) | **Official app** | 📚 Per the vendor |
+| [WhatsApp](../whatsapp/README.en.md) | **Official app (needs 12.1)** | 📚 Per the vendor |
 | [Telegram](../telegram/README.en.md) | **Current** | 📚 Per the vendor |
 | [Discord](../discord/README.en.md) | **0.0.419** | 📚 Per the vendor |
 | [Xcode and Command Line Tools](../xcode/README.en.md) | **14.2** | 📚 Per the vendor |
 | [Electron (for your apps)](../electron/README.en.md) | **43** | 📚 Per the vendor |
-| [Obsidian](../../macos-catalina/obsidian-actual/README.en.md) | **Current** | 📚 Per the vendor |
-| [Signal](../../macos-catalina/signal-actual/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
-| [Notion (app)](../../macos-catalina/notion-actual/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
-| [Brave](../../macos-catalina/brave-actual/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
+| [Obsidian](../obsidian/README.en.md) | **1.15.1** | 📚 Per the vendor |
+| [Signal](../signal/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
+| [Notion (app)](../notion/README.en.md) | **7.37.1** | 📚 Per the vendor |
+| [Brave](../brave/README.en.md) | **1.92.144** | 📚 Per the vendor |
 | [Postman](../../macos-catalina/postman-actual/README.en.md) | **Current** | 📚 Per the vendor |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
 | [Photoshop](../photoshop/README.en.md) | **25 (2024)** | 📚 Per the vendor |
@@ -356,8 +386,66 @@ More on this system: [macOS 11 Big Sur](../big-sur/README.en.md).
 | [HandBrake](../vlc/README.en.md) | **Current (1.12.0)** | 📚 Per the vendor |
 | [Dropbox](../dropbox-google-drive/README.en.md) | **Full app** | 📚 Per the vendor |
 | [Google Drive for desktop](../dropbox-google-drive/README.en.md) | No longer (use the website) | ❌ Doesn't work |
+| [Microsoft Edge](../edge/README.en.md) | **150** | 📚 Per the vendor |
+| [Opera](../opera-vivaldi/README.en.md) | **134** | 📚 Per the vendor |
+| [Vivaldi](../opera-vivaldi/README.en.md) | **8.1** | 📚 Per the vendor |
+| [Bitwarden](../1password-bitwarden/README.en.md) | **2026.11.0** | 📚 Per the vendor |
+| [1Password](../1password-bitwarden/README.en.md) | **Current** | 📚 Per the vendor |
 
 More on this system: [macOS 12 Monterey](../monterey/README.en.md).
+
+## macOS 13 Ventura
+
+| App | Last version | Status |
+|---|---|---|
+| [Claude (web)](../claude/README.en.md) | **In any current browser** | 📚 Per the vendor |
+| [Claude Code](../claude-code/README.en.md) | **Current (official)** | 📚 Per the vendor |
+| [Claude Desktop (app)](../claude-desktop/README.en.md) | **Current (official)** | 📚 Per the vendor |
+| [ChatGPT and Gemini](../ia/README.en.md) | **On the web · the app needs macOS 14** | 📚 Per the vendor |
+| [Google Chrome](../navegadores/README.en.md) | **Current (159)** | 📚 Per the vendor |
+| [Firefox](../navegadores/README.en.md) | **Current** | 📚 Per the vendor |
+| [VS Code](../vscode/README.en.md) | **1.151 (unsupported by Microsoft)** | 📚 Per the vendor |
+| [Spotify](../spotify/README.en.md) | **Current (1.3)** | 📚 Per the vendor |
+| [GitHub Desktop](../github/README.en.md) | **Current (4.0)** | 📚 Per the vendor |
+| [Codex CLI (OpenAI)](../codex/README.en.md) | Should work | ❔ Untested |
+| [Node.js](../node/README.en.md) | **Current (13.5 and later)** | 📚 Per the vendor |
+| [Python and Homebrew](../python-homebrew/README.en.md) | **uv · Homebrew tier 3** | 📚 Per the vendor |
+| [ffmpeg](../ffmpeg/README.en.md) | **With MacPorts** | 📚 Per the vendor |
+| [DisplayLink (USB monitors)](../displaylink/README.en.md) | **Manager 14.2.0 (13.5 and later)** | 📚 Per the vendor |
+| [LibreOffice](../libreoffice/README.en.md) | **Current (26.8)** | 📚 Per the vendor |
+| [Microsoft Office](../office/README.en.md) | **16.101** | 📚 Per the vendor |
+| [Zoom](../zoom/README.en.md) | **Current** | 📚 Per the vendor |
+| [WhatsApp](../whatsapp/README.en.md) | **Official app** | 📚 Per the vendor |
+| [Telegram](../telegram/README.en.md) | **Current** | 📚 Per the vendor |
+| [Discord](../discord/README.en.md) | **Current** | 📚 Per the vendor |
+| [Xcode and Command Line Tools](../xcode/README.en.md) | **15.2 (needs 13.5)** | 📚 Per the vendor |
+| [Electron (for your apps)](../electron/README.en.md) | **Current** | 📚 Per the vendor |
+| [Obsidian](../obsidian/README.en.md) | **Current (1.16)** | 📚 Per the vendor |
+| [Signal](../signal/README.en.md) | **Current (8.39)** | 📚 Per the vendor |
+| [Notion (app)](../notion/README.en.md) | **Current (7.48)** | 📚 Per the vendor |
+| [Brave](../brave/README.en.md) | **Current (1.101)** | 📚 Per the vendor |
+| [Postman](../../macos-catalina/postman-actual/README.en.md) | **Current (12.42)** | 📚 Per the vendor |
+| [DeepSeek](../../macos-catalina/deepseek/README.en.md) | Untested; the Catalina method should work | ❔ Untested |
+| [Photoshop](../photoshop/README.en.md) | **26 (2025)** | 📚 Per the vendor |
+| [Microsoft Teams](../teams/README.en.md) | **On the web, in Firefox or Chrome** | 📚 Per the vendor |
+| [Minecraft Java](../minecraft/README.en.md) | **Current, with a Vulkan 1.3 graphics card** | 📚 Per the vendor |
+| [Docker Desktop](../docker/README.en.md) | **4.48.0** | 📚 Per the vendor |
+| [OBS Studio](../obs/README.en.md) | **Current (33.0)** | 📚 Per the vendor |
+| [Steam](../steam/README.en.md) | **Current** | 📚 Per the vendor |
+| [Slack](../slack/README.en.md) | **On the web, in Firefox or Chrome** | 📚 Per the vendor |
+| [Blender (Intel)](../blender/README.en.md) | **4.5 LTS (Intel) · 5.3 (Apple silicon)** | 📚 Per the vendor |
+| [Audacity](../audacity/README.en.md) | **Current (4.0)** | 📚 Per the vendor |
+| [VLC](../vlc/README.en.md) | **Current (3.0.x)** | 📚 Per the vendor |
+| [HandBrake](../vlc/README.en.md) | **Current (1.12.0)** | 📚 Per the vendor |
+| [Dropbox](../dropbox-google-drive/README.en.md) | **Full app** | 📚 Per the vendor |
+| [Google Drive for desktop](../dropbox-google-drive/README.en.md) | **Current (135)** | 📚 Per the vendor |
+| [Microsoft Edge](../edge/README.en.md) | **Current** | 📚 Per the vendor |
+| [Opera](../opera-vivaldi/README.en.md) | **Current** | 📚 Per the vendor |
+| [Vivaldi](../opera-vivaldi/README.en.md) | **Current** | 📚 Per the vendor |
+| [Bitwarden](../1password-bitwarden/README.en.md) | **Current** | 📚 Per the vendor |
+| [1Password](../1password-bitwarden/README.en.md) | **Current** | 📚 Per the vendor |
+
+More on this system: [macOS 13 Ventura](../ventura/README.en.md).
 
 Want your AI assistant to install something from this list on your system? Use [the prompt to adapt the guides](../adaptar/README.en.md).
 
@@ -370,7 +458,7 @@ Many more than the official sites say: on Catalina we tested Claude Code, Claude
 Firefox 115 ESR, which still gets security patches until March 2027. Chrome stopped at version 116 on those systems.
 
 **What is the last Spotify version for my old Mac?**
-1.1.89.862 on El Capitan and Sierra, 1.2.20.1218 on High Sierra and Mojave, 1.2.37.701 on Catalina, 1.2.66.447 on Big Sur and 1.2.98.301 on Monterey.
+1.1.89.862 on El Capitan and Sierra, 1.2.20.1218 on High Sierra and Mojave, 1.2.37.701 on Catalina, 1.2.66.447 on Big Sur and 1.2.98.301 on Monterey. On Ventura, the current one.
 
 **Can I run current Chrome, Discord or ChatGPT on macOS Catalina?**
 Yes. The official apps need macOS 12 or 13, but on Catalina we adapted them on the Mac itself with bridge dylibs: Chrome 159, Brave 1.101, Discord 0.0.421, the ChatGPT app 26.12, Claude Desktop 19, Obsidian 1.15, Signal 8.38, Notion 7.48, Postman 12.41 and VS Code 1.151. All tested on macOS 10.15.7, without GPU. Each one has its guide with the commands in the Catalina list.

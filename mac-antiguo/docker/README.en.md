@@ -69,6 +69,6 @@ Because the website always gives you the current version, which needs macOS 14. 
 - [Docker Desktop: Mac requirements](https://docs.docker.com/desktop/setup/install/mac-install/)
 - [Docker: end of macOS 10.14 support](https://www.docker.com/blog/what-you-need-to-know-about-macos-x-10-14-deprecation/)
 
-Everything else that runs on your system: [Sierra and El Capitan](../sierra/README.en.md) · [High Sierra](../high-sierra/README.en.md) · [Mojave](../mojave/README.en.md) · [Catalina](../../macos-catalina/README.en.md) · [Big Sur](../big-sur/README.en.md) · [Monterey](../monterey/README.en.md).
+Everything else that runs on your system: [Sierra and El Capitan](../sierra/README.en.md) · [High Sierra](../high-sierra/README.en.md) · [Mojave](../mojave/README.en.md) · [Catalina](../../macos-catalina/README.en.md) · [Big Sur](../big-sur/README.en.md) · [Monterey](../monterey/README.en.md) · [Ventura](../ventura/README.en.md).
 
 [← Modern apps on an old Mac](../README.en.md)

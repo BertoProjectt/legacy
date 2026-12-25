@@ -70,6 +70,6 @@ No. Instala la última versión que OBS indica para tu macOS y no aceptes la act
 - [OBS Studio releases](https://github.com/obsproject/obs-studio/releases)
 - [OBS 28.0: why macOS 10.13 and 10.14 were dropped](https://obsproject.com/forum/threads/obs-studio-28-0-release-candidate.158248/)
 
-Todo lo demás que funciona en tu sistema: [Sierra y El Capitan](../sierra/) · [High Sierra](../high-sierra/) · [Mojave](../mojave/) · [Catalina](../../macos-catalina/) · [Big Sur](../big-sur/) · [Monterey](../monterey/).
+Todo lo demás que funciona en tu sistema: [Sierra y El Capitan](../sierra/) · [High Sierra](../high-sierra/) · [Mojave](../mojave/) · [Catalina](../../macos-catalina/) · [Big Sur](../big-sur/) · [Monterey](../monterey/) · [Ventura](../ventura/).
 
 [← Apps modernas en un Mac antiguo](../)

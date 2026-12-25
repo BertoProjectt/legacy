@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop** que funciona en **macOS 12 Monterey**, sin actualizar el sistema. Sale de las notas oficiales de cada fabricante ([fuentes](../#fuentes)); lo que no está probado en Monterey se dice.
 
-**Las 41 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-12-monterey).
+**Las 46 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-12-monterey).
 
 > **¿Quieres la versión actual de una app que pide macOS 13 (Chrome, Discord, Signal, Notion, la app de ChatGPT…)?** En Catalina las hemos adaptado con dylibs puente ([ver la lista](../../macos-catalina/)). En Monterey faltan menos funciones, y [el prompt para adaptar](../adaptar/) le explica a Claude Code cómo hacer lo mismo. Sin probar en Monterey.
 
@@ -22,7 +22,7 @@
 | **GitHub CLI (`gh`)** | 2.100.0 (`minos 12.0`) |
 | **[Codex CLI](../codex/)** (OpenAI) | ❔ Sin probar, debería funcionar (el binario pide 10.12) |
 | **[LibreOffice](../libreoffice/)** | La actual (26.8) |
-| **[Microsoft Office](../office/)** (Word, Excel, PowerPoint) | **16.88** (la 16.89 pide macOS 13) |
+| **[Microsoft Office](../office/)** (Word, Excel, PowerPoint) | **16.89.1** (la 16.90 pide macOS 13) |
 | **[Discord](../discord/)** | **0.0.419** (la 0.0.420 pide macOS 13) |
 | **[Zoom](../zoom/)** | La actual |
 | **[Telegram](../telegram/)** | La actual |
@@ -39,6 +39,16 @@
 | **[HandBrake](../vlc/)** | Actual (1.12.0) |
 | **[Dropbox](../dropbox-google-drive/)** | App completa |
 | **[Google Drive para ordenador](../dropbox-google-drive/)** | ❌ Ya no (usa la web) |
+| **[Brave](../brave/)** | **1.92.144** |
+| **[Microsoft Edge](../edge/)** | **150** |
+| **[Opera](../opera-vivaldi/)** | **134** |
+| **[Vivaldi](../opera-vivaldi/)** | **8.1** |
+| **[Bitwarden](../1password-bitwarden/)** | **2026.11.0** |
+| **[1Password](../1password-bitwarden/)** | Actual |
+| **[WhatsApp](../whatsapp/)** | App oficial (pide 12.1) |
+| **[Signal](../signal/)** | ❔ Sin probar; el método de Catalina debería servir |
+| **[Notion (app)](../notion/)** | **7.37.1** |
+| **[Obsidian](../obsidian/)** | **1.15.1** |
 | **[Electron](../electron/)** (para apps propias) | 43 (desde Electron 44 pide macOS 13) |
 | **[Node.js](../node/)** (binarios oficiales) | 22 |
 | **[DisplayLink](../displaylink/)** (monitores USB) | **Manager 1.9.0 (12.0–12.2) · 1.11.0 (desde 12.3)** |

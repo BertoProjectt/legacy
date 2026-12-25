@@ -154,6 +154,6 @@ Yes. In March 2023 the Internet Archive saved Spotify's official installer for t
 - [TBZify](https://github.com/jetfir3/TBZify): official URLs for each version
 - Checked here: `LSMinimumSystemVersion` of 1.1.89.862 (10.11.0), 1.2.37.701 (10.15.0), 1.2.38.720 (11.0.0), Intel 1.2.83.461 and Apple Silicon 1.2.82.428 (12.0) and 1.3.11.2657 (13.0)
 
-Everything else that works on your system: [Sierra and El Capitan](../sierra/README.en.md) · [High Sierra](../high-sierra/README.en.md) · [Mojave](../mojave/README.en.md) · [Big Sur](../big-sur/README.en.md) · [Monterey](../monterey/README.en.md).
+Everything else that works on your system: [Sierra and El Capitan](../sierra/README.en.md) · [High Sierra](../high-sierra/README.en.md) · [Mojave](../mojave/README.en.md) · [Big Sur](../big-sur/README.en.md) · [Monterey](../monterey/README.en.md) · [Ventura](../ventura/README.en.md).
 
 [← Modern apps on an old Mac](../README.en.md)

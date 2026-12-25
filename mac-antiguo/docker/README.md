@@ -69,6 +69,6 @@ Porque la descarga de la web es siempre la versión actual, que pide macOS 14. D
 - [Docker Desktop: requisitos en Mac](https://docs.docker.com/desktop/setup/install/mac-install/)
 - [Docker: fin del soporte de macOS 10.14](https://www.docker.com/blog/what-you-need-to-know-about-macos-x-10-14-deprecation/)
 
-Todo lo demás que funciona en tu sistema: [Sierra y El Capitan](../sierra/) · [High Sierra](../high-sierra/) · [Mojave](../mojave/) · [Catalina](../../macos-catalina/) · [Big Sur](../big-sur/) · [Monterey](../monterey/).
+Todo lo demás que funciona en tu sistema: [Sierra y El Capitan](../sierra/) · [High Sierra](../high-sierra/) · [Mojave](../mojave/) · [Catalina](../../macos-catalina/) · [Big Sur](../big-sur/) · [Monterey](../monterey/) · [Ventura](../ventura/).
 
 [← Apps modernas en un Mac antiguo](../)

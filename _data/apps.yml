@@ -39,6 +39,11 @@ systems:
     en: macOS 12 Monterey
     short: "12"
     page: monterey
+  - id: ventura
+    es: macOS 13 Ventura
+    en: macOS 13 Ventura
+    short: "13"
+    page: ventura
 
 apps:
   - id: claude
@@ -53,6 +58,7 @@ apps:
       catalina: {s: ok, es: "En Firefox actual", en: "In current Firefox"}
       big-sur: {s: doc, es: "En Chrome o Firefox", en: "In Chrome or Firefox"}
       monterey: {s: doc, es: "En Chrome o Firefox", en: "In Chrome or Firefox"}
+      ventura: {s: doc, es: "En cualquier navegador actual", en: "In any current browser"}
   - id: claude-code
     es: Claude Code
     en: Claude Code
@@ -66,6 +72,7 @@ apps:
       catalina: {s: ok, es: "Versión actual, con dylibs puente", en: "Current version, with bridge dylibs"}
       big-sur: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
       monterey: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
+      ventura: {s: doc, es: "Actual (oficial)", en: "Current (official)"}
   - id: claude-desktop
     es: Claude Desktop (app)
     en: Claude Desktop (app)
@@ -79,6 +86,7 @@ apps:
       catalina: {s: ok, es: "Port a Electron 32.3.3 (19.56) · o la 19.39 con su Electron original", en: "Port to Electron 32.3.3 (19.56) · or 19.39 with its original Electron"}
       big-sur: {s: maybe, es: "Sin probar", en: "Untested"}
       monterey: {s: maybe, es: "Sin probar", en: "Untested"}
+      ventura: {s: doc, es: "Actual (oficial)", en: "Current (official)"}
   - id: chatgpt-gemini
     es: ChatGPT y Gemini
     en: ChatGPT and Gemini
@@ -92,6 +100,7 @@ apps:
       catalina: {s: ok, es: "App de ChatGPT actual (26.12) adaptada · Gemini solo web", en: "Current ChatGPT app (26.12) adapted · Gemini web only"}
       big-sur: {s: doc, es: "Solo web", en: "Web only"}
       monterey: {s: doc, es: "Solo web", en: "Web only"}
+      ventura: {s: doc, es: "En la web · la app pide macOS 14", en: "On the web · the app needs macOS 14"}
   - id: chrome
     es: Google Chrome
     en: Google Chrome
@@ -105,6 +114,7 @@ apps:
       catalina: {s: ok, es: "159 adaptado (la última oficial es la 128)", en: "159 adapted (the last official one is 128)"}
       big-sur: {s: doc, t: "138"}
       monterey: {s: doc, t: "150"}
+      ventura: {s: doc, es: "Actual (159)", en: "Current (159)"}
   - id: firefox
     es: Firefox
     en: Firefox
@@ -117,6 +127,7 @@ apps:
       catalina: {s: ok, es: "Actual", en: "Current"}
       big-sur: {s: doc, es: "Actual", en: "Current"}
       monterey: {s: doc, es: "Actual", en: "Current"}
+      ventura: {s: doc, es: "Actual", en: "Current"}
   - id: vscode
     es: VS Code
     en: VS Code
@@ -130,6 +141,7 @@ apps:
       catalina: {s: ok, es: "1.151 adaptado · 1.97.2 sin parches", en: "1.151 adapted · 1.97.2 unpatched"}
       big-sur: {s: doc, t: "1.106"}
       monterey: {s: doc, es: "1.151 (sin soporte de Microsoft)", en: "1.151 (unsupported by Microsoft)"}
+      ventura: {s: doc, es: "1.151 (sin soporte de Microsoft)", en: "1.151 (unsupported by Microsoft)"}
   - id: spotify
     es: Spotify
     en: Spotify
@@ -143,6 +155,7 @@ apps:
       catalina: {s: ok, t: "1.2.37.701"}
       big-sur: {s: doc, t: "1.2.66.447"}
       monterey: {s: doc, t: "1.2.98.301"}
+      ventura: {s: doc, es: "Actual (1.3)", en: "Current (1.3)"}
   - id: github
     es: GitHub Desktop
     en: GitHub Desktop
@@ -156,6 +169,7 @@ apps:
       catalina: {s: ok, t: "3.4.16"}
       big-sur: {s: doc, t: "3.5.2"}
       monterey: {s: doc, t: "3.6.7"}
+      ventura: {s: doc, es: "Actual (4.0)", en: "Current (4.0)"}
   - id: codex
     es: Codex CLI (OpenAI)
     en: Codex CLI (OpenAI)
@@ -169,6 +183,7 @@ apps:
       catalina: {s: ok, es: "Versión actual, tal cual", en: "Current version, as is"}
       big-sur: {s: maybe, es: "Debería funcionar", en: "Should work"}
       monterey: {s: maybe, es: "Debería funcionar", en: "Should work"}
+      ventura: {s: maybe, es: "Debería funcionar", en: "Should work"}
   - id: node
     es: Node.js
     en: Node.js
@@ -181,6 +196,7 @@ apps:
       catalina: {s: ok, es: "20 oficial · 22 probado", en: "20 official · 22 tested"}
       big-sur: {s: doc, t: "22"}
       monterey: {s: doc, t: "22"}
+      ventura: {s: doc, es: "Actual (desde 13.5)", en: "Current (13.5 and later)"}
   - id: python
     es: Python y Homebrew
     en: Python and Homebrew
@@ -193,6 +209,7 @@ apps:
       catalina: {s: ok, es: "uv + Python 3.12 · MacPorts", en: "uv + Python 3.12 · MacPorts"}
       big-sur: {s: doc, es: "uv · Homebrew nivel 3", en: "uv · Homebrew tier 3"}
       monterey: {s: doc, es: "uv · Homebrew nivel 3", en: "uv · Homebrew tier 3"}
+      ventura: {s: doc, es: "uv · Homebrew nivel 3", en: "uv · Homebrew tier 3"}
   - id: ffmpeg
     es: ffmpeg
     en: ffmpeg
@@ -206,6 +223,7 @@ apps:
       catalina: {s: ok, es: "Con MacPorts", en: "With MacPorts"}
       big-sur: {s: doc, es: "Con MacPorts", en: "With MacPorts"}
       monterey: {s: doc, es: "Con MacPorts", en: "With MacPorts"}
+      ventura: {s: doc, es: "Con MacPorts", en: "With MacPorts"}
   - id: displaylink
     es: DisplayLink (monitores USB)
     en: DisplayLink (USB monitors)
@@ -219,6 +237,7 @@ apps:
       catalina: {s: ok, t: "Manager 1.4.0"}
       big-sur: {s: doc, t: "Manager 1.9.0"}
       monterey: {s: doc, es: "1.9.0 (12.0–12.2) · 1.11.0 (desde 12.3)", en: "1.9.0 (12.0–12.2) · 1.11.0 (12.3 and later)"}
+      ventura: {s: doc, es: "Manager 14.2.0 (desde 13.5)", en: "Manager 14.2.0 (13.5 and later)"}
   - id: libreoffice
     es: LibreOffice
     en: LibreOffice
@@ -231,6 +250,7 @@ apps:
       catalina: {s: ok, t: "25.8.7"}
       big-sur: {s: doc, es: "Actual (26.8)", en: "Current (26.8)"}
       monterey: {s: doc, es: "Actual (26.8)", en: "Current (26.8)"}
+      ventura: {s: doc, es: "Actual (26.8)", en: "Current (26.8)"}
   - id: office
     es: Microsoft Office
     en: Microsoft Office
@@ -242,7 +262,8 @@ apps:
       mojave: {s: doc, t: "16.54"}
       catalina: {s: doc, es: "16.66 (instalador comprobado)", en: "16.66 (installer checked)"}
       big-sur: {s: doc, t: "16.77"}
-      monterey: {s: doc, t: "16.88"}
+      monterey: {s: doc, t: "16.89.1"}
+      ventura: {s: doc, t: "16.101"}
   - id: zoom
     es: Zoom
     en: Zoom
@@ -255,18 +276,21 @@ apps:
       catalina: {s: ok, es: "Actual (7.2.5)", en: "Current (7.2.5)"}
       big-sur: {s: doc, es: "Actual", en: "Current"}
       monterey: {s: doc, es: "Actual", en: "Current"}
+      ventura: {s: doc, es: "Actual", en: "Current"}
   - id: whatsapp
     es: WhatsApp
     en: WhatsApp
-    ref: ../macos-catalina/whatsapp
+    ref: whatsapp
+    guia: whatsapp
     v:
       el-capitan: {s: none}
-      sierra: {s: none}
-      high-sierra: {s: none}
-      mojave: {s: none}
+      sierra: {s: maybe, es: "Web en Firefox 115 ESR, sin probar", en: "Web in Firefox 115 ESR, untested"}
+      high-sierra: {s: maybe, es: "Web en Firefox 115 ESR, sin probar", en: "Web in Firefox 115 ESR, untested"}
+      mojave: {s: maybe, es: "Web en Firefox 115 ESR, sin probar", en: "Web in Firefox 115 ESR, untested"}
       catalina: {s: ok, es: "WhatsApp Web en app propia (Electron 32)", en: "WhatsApp Web in its own app (Electron 32)"}
-      big-sur: {s: doc, es: "App oficial (pide macOS 11)", en: "Official app (needs macOS 11)"}
-      monterey: {s: doc, es: "App oficial", en: "Official app"}
+      big-sur: {s: doc, es: "En la web, con Firefox actual", en: "On the web, in current Firefox"}
+      monterey: {s: doc, es: "App oficial (pide 12.1)", en: "Official app (needs 12.1)"}
+      ventura: {s: doc, es: "App oficial", en: "Official app"}
   - id: telegram
     es: Telegram
     en: Telegram
@@ -279,6 +303,7 @@ apps:
       catalina: {s: ok, es: "Actual (7.5.3)", en: "Current (7.5.3)"}
       big-sur: {s: doc, es: "Actual", en: "Current"}
       monterey: {s: doc, es: "Actual", en: "Current"}
+      ventura: {s: doc, es: "Actual", en: "Current"}
   - id: discord
     es: Discord
     en: Discord
@@ -292,6 +317,7 @@ apps:
       catalina: {s: ok, es: "0.0.421 adaptado (la última oficial es la 0.0.336)", en: "0.0.421 adapted (the last official one is 0.0.336)"}
       big-sur: {s: doc, t: "0.0.402"}
       monterey: {s: doc, t: "0.0.419"}
+      ventura: {s: doc, es: "Actual", en: "Current"}
   - id: xcode
     es: Xcode y Command Line Tools
     en: Xcode and Command Line Tools
@@ -304,6 +330,7 @@ apps:
       catalina: {s: ok, es: "12.4 (Command Line Tools probadas)", en: "12.4 (Command Line Tools tested)"}
       big-sur: {s: doc, t: "13.2.1"}
       monterey: {s: doc, t: "14.2"}
+      ventura: {s: doc, es: "15.2 (pide 13.5)", en: "15.2 (needs 13.5)"}
   - id: electron
     es: Electron (para tus apps)
     en: Electron (for your apps)
@@ -316,58 +343,63 @@ apps:
       catalina: {s: ok, es: "32 (32.3.3 probado)", en: "32 (32.3.3 tested)"}
       big-sur: {s: doc, t: "37"}
       monterey: {s: doc, t: "43"}
+      ventura: {s: doc, es: "Actual", en: "Current"}
   - id: obsidian
     es: Obsidian
     en: Obsidian
-    ref: ../macos-catalina/obsidian-actual
+    ref: obsidian
     guia: obsidian-actual
     v:
-      el-capitan: {s: none}
-      sierra: {s: none}
-      high-sierra: {s: none}
-      mojave: {s: none}
-      catalina: {s: ok, es: "1.15 adaptado", en: "1.15 adapted"}
-      big-sur: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
-      monterey: {s: doc, es: "Actual", en: "Current"}
+      el-capitan: {s: doc, t: "1.1.8"}
+      sierra: {s: doc, t: "1.1.8"}
+      high-sierra: {s: doc, t: "1.5.3"}
+      mojave: {s: doc, t: "1.5.3"}
+      catalina: {s: ok, es: "1.15 adaptado (el último oficial es el 1.7.7)", en: "1.15 adapted (the last official one is 1.7.7)"}
+      big-sur: {s: doc, t: "1.10.6"}
+      monterey: {s: doc, t: "1.15.1"}
+      ventura: {s: doc, es: "Actual (1.16)", en: "Current (1.16)"}
   - id: signal
     es: Signal
     en: Signal
-    ref: ../macos-catalina/signal-actual
+    ref: signal
     guia: signal-actual
     v:
       el-capitan: {s: none}
       sierra: {s: none}
-      high-sierra: {s: none}
-      mojave: {s: none}
+      high-sierra: {s: "no", es: "Las versiones antiguas caducan", en: "Old versions expire"}
+      mojave: {s: "no", es: "Las versiones antiguas caducan", en: "Old versions expire"}
       catalina: {s: ok, es: "8.38 adaptado", en: "8.38 adapted"}
       big-sur: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
       monterey: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
+      ventura: {s: doc, es: "Actual (8.39)", en: "Current (8.39)"}
   - id: notion
     es: Notion (app)
     en: Notion (app)
-    ref: ../macos-catalina/notion-actual
+    ref: notion
     guia: notion-actual
     v:
       el-capitan: {s: none}
       sierra: {s: none}
       high-sierra: {s: none}
       mojave: {s: none}
-      catalina: {s: ok, es: "7.48 adaptado", en: "7.48 adapted"}
-      big-sur: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
-      monterey: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
+      catalina: {s: ok, es: "7.48 adaptado (la última oficial es la 4.1.2)", en: "7.48 adapted (the last official one is 4.1.2)"}
+      big-sur: {s: doc, t: "6.4.0"}
+      monterey: {s: doc, t: "7.37.1"}
+      ventura: {s: doc, es: "Actual (7.48)", en: "Current (7.48)"}
   - id: brave
     es: Brave
     en: Brave
-    ref: ../macos-catalina/brave-actual
+    ref: brave
     guia: brave-actual
     v:
-      el-capitan: {s: none}
-      sierra: {s: none}
-      high-sierra: {s: none}
-      mojave: {s: none}
-      catalina: {s: ok, es: "1.101 adaptado", en: "1.101 adapted"}
-      big-sur: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
-      monterey: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
+      el-capitan: {s: doc, t: "1.41.100"}
+      sierra: {s: doc, t: "1.41.100"}
+      high-sierra: {s: doc, t: "1.57.64"}
+      mojave: {s: doc, t: "1.57.64"}
+      catalina: {s: ok, es: "1.101 adaptado (el último oficial es el 1.69.168)", en: "1.101 adapted (the last official one is 1.69.168)"}
+      big-sur: {s: doc, t: "1.80.125"}
+      monterey: {s: doc, t: "1.92.144"}
+      ventura: {s: doc, es: "Actual (1.101)", en: "Current (1.101)"}
   - id: postman
     es: Postman
     en: Postman
@@ -381,6 +413,7 @@ apps:
       catalina: {s: ok, es: "12.41 adaptado", en: "12.41 adapted"}
       big-sur: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
       monterey: {s: doc, es: "Actual", en: "Current"}
+      ventura: {s: doc, es: "Actual (12.42)", en: "Current (12.42)"}
   - id: deepseek
     es: DeepSeek
     en: DeepSeek
@@ -394,6 +427,7 @@ apps:
       catalina: {s: ok, es: "Chat oficial en app propia (Electron 32)", en: "Official chat in its own app (Electron 32)"}
       big-sur: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
       monterey: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
+      ventura: {s: maybe, es: "Sin probar; el método de Catalina debería servir", en: "Untested; the Catalina method should work"}
   - id: photoshop
     es: Photoshop
     en: Photoshop
@@ -406,6 +440,7 @@ apps:
       catalina: {s: doc, t: "23 (2022)"}
       big-sur: {s: doc, t: "25 (2024)"}
       monterey: {s: doc, t: "25 (2024)"}
+      ventura: {s: doc, t: "26 (2025)"}
   - id: teams
     es: Microsoft Teams
     en: Microsoft Teams
@@ -418,6 +453,7 @@ apps:
       catalina: {s: "doc", es: "En la web, con Firefox actual", en: "On the web, in current Firefox"}
       big-sur: {s: "doc", es: "En la web, con Firefox actual", en: "On the web, in current Firefox"}
       monterey: {s: "doc", es: "En la web, con Firefox actual", en: "On the web, in current Firefox"}
+      ventura: {s: doc, es: "En la web, con Firefox o Chrome", en: "On the web, in Firefox or Chrome"}
   - id: minecraft
     es: Minecraft Java
     en: Minecraft Java
@@ -430,6 +466,7 @@ apps:
       catalina: {s: "maybe", es: "Lanzador ✅; el juego actual puede arrancar, sin garantía", en: "Launcher ✅; the current game may start, no guarantee"}
       big-sur: {s: "maybe", es: "Lanzador ✅; el juego actual puede arrancar, sin garantía", en: "Launcher ✅; the current game may start, no guarantee"}
       monterey: {s: "doc", es: "Actual, con gráfica compatible con Vulkan 1.3", en: "Current, with a Vulkan 1.3 graphics card"}
+      ventura: {s: doc, es: "Actual, con gráfica compatible con Vulkan 1.3", en: "Current, with a Vulkan 1.3 graphics card"}
   - id: docker
     es: Docker Desktop
     en: Docker Desktop
@@ -442,6 +479,7 @@ apps:
       catalina: {s: doc, t: "4.15.0"}
       big-sur: {s: doc, t: "4.24.2"}
       monterey: {s: doc, t: "4.41.2"}
+      ventura: {s: doc, t: "4.48.0"}
   - id: obs
     es: OBS Studio
     en: OBS Studio
@@ -454,6 +492,7 @@ apps:
       catalina: {s: doc, t: "29.0.2"}
       big-sur: {s: doc, t: "31.0.4"}
       monterey: {s: doc, t: "32.1.2"}
+      ventura: {s: doc, es: "Actual (33.0)", en: "Current (33.0)"}
   - id: steam
     es: Steam
     en: Steam
@@ -466,6 +505,7 @@ apps:
       catalina: {s: "no", es: "No: el cliente ya no tiene soporte", en: "No: the client is no longer supported"}
       big-sur: {s: "no", es: "No: el cliente ya no tiene soporte", en: "No: the client is no longer supported"}
       monterey: {s: doc, es: "Actual", en: "Current"}
+      ventura: {s: doc, es: "Actual", en: "Current"}
   - id: slack
     es: Slack
     en: Slack
@@ -478,6 +518,7 @@ apps:
       catalina: {s: doc, es: "En la web, con Firefox actual", en: "On the web, in current Firefox"}
       big-sur: {s: doc, es: "En la web, con Firefox actual", en: "On the web, in current Firefox"}
       monterey: {s: doc, es: "En la web, con Firefox actual", en: "On the web, in current Firefox"}
+      ventura: {s: doc, es: "En la web, con Firefox o Chrome", en: "On the web, in Firefox or Chrome"}
   - id: blender
     es: Blender (Intel)
     en: Blender (Intel)
@@ -490,6 +531,7 @@ apps:
       catalina: {s: doc, t: "3.6 LTS"}
       big-sur: {s: doc, t: "4.5 LTS"}
       monterey: {s: doc, t: "4.5 LTS"}
+      ventura: {s: doc, es: "4.5 LTS (Intel) · 5.3 (chip de Apple)", en: "4.5 LTS (Intel) · 5.3 (Apple silicon)"}
   - id: audacity
     es: Audacity
     en: Audacity
@@ -502,6 +544,7 @@ apps:
       catalina: {s: doc, t: "3.7.9"}
       big-sur: {s: doc, t: "3.7.9"}
       monterey: {s: doc, t: "3.7.9"}
+      ventura: {s: doc, es: "Actual (4.0)", en: "Current (4.0)"}
   - id: vlc
     es: VLC
     en: VLC
@@ -514,6 +557,7 @@ apps:
       catalina: {s: doc, es: "Actual (3.0.x)", en: "Current (3.0.x)"}
       big-sur: {s: doc, es: "Actual (3.0.x)", en: "Current (3.0.x)"}
       monterey: {s: doc, es: "Actual (3.0.x)", en: "Current (3.0.x)"}
+      ventura: {s: doc, es: "Actual (3.0.x)", en: "Current (3.0.x)"}
   - id: handbrake
     es: HandBrake
     en: HandBrake
@@ -526,6 +570,7 @@ apps:
       catalina: {s: doc, es: "Actual (1.12.0)", en: "Current (1.12.0)"}
       big-sur: {s: doc, es: "Actual (1.12.0)", en: "Current (1.12.0)"}
       monterey: {s: doc, es: "Actual (1.12.0)", en: "Current (1.12.0)"}
+      ventura: {s: doc, es: "Actual (1.12.0)", en: "Current (1.12.0)"}
   - id: dropbox
     es: Dropbox
     en: Dropbox
@@ -538,6 +583,7 @@ apps:
       catalina: {s: doc, es: "App simplificada", en: "Simplified app"}
       big-sur: {s: doc, es: "App completa", en: "Full app"}
       monterey: {s: doc, es: "App completa", en: "Full app"}
+      ventura: {s: doc, es: "App completa", en: "Full app"}
   - id: google-drive
     es: Google Drive para ordenador
     en: Google Drive for desktop
@@ -550,3 +596,69 @@ apps:
       catalina: {s: "no", es: "Ya no (usa la web)", en: "No longer (use the website)"}
       big-sur: {s: "no", es: "Ya no (usa la web)", en: "No longer (use the website)"}
       monterey: {s: "no", es: "Ya no (usa la web)", en: "No longer (use the website)"}
+      ventura: {s: doc, es: "Actual (135)", en: "Current (135)"}
+  - id: edge
+    es: Microsoft Edge
+    en: Microsoft Edge
+    ref: edge
+    v:
+      el-capitan: {s: doc, t: "103"}
+      sierra: {s: doc, t: "103"}
+      high-sierra: {s: doc, t: "116"}
+      mojave: {s: doc, t: "116"}
+      catalina: {s: doc, t: "128"}
+      big-sur: {s: doc, t: "138"}
+      monterey: {s: doc, t: "150"}
+      ventura: {s: doc, es: "Actual", en: "Current"}
+  - id: opera
+    es: Opera
+    en: Opera
+    ref: opera-vivaldi
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: doc, t: "102"}
+      mojave: {s: doc, t: "102"}
+      catalina: {s: doc, t: "114"}
+      big-sur: {s: doc, t: "122"}
+      monterey: {s: doc, t: "134"}
+      ventura: {s: doc, es: "Actual", en: "Current"}
+  - id: vivaldi
+    es: Vivaldi
+    en: Vivaldi
+    ref: opera-vivaldi
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: doc, t: "6.2"}
+      mojave: {s: doc, t: "6.2"}
+      catalina: {s: doc, t: "6.9"}
+      big-sur: {s: doc, t: "7.5"}
+      monterey: {s: doc, t: "8.1"}
+      ventura: {s: doc, es: "Actual", en: "Current"}
+  - id: bitwarden
+    es: Bitwarden
+    en: Bitwarden
+    ref: 1password-bitwarden
+    v:
+      el-capitan: {s: doc, t: "2022.12.0"}
+      sierra: {s: doc, t: "2022.12.0"}
+      high-sierra: {s: doc, t: "2023.12.1"}
+      mojave: {s: doc, t: "2023.12.1"}
+      catalina: {s: doc, t: "2024.12.1"}
+      big-sur: {s: doc, t: "2025.12.0"}
+      monterey: {s: doc, t: "2026.11.0"}
+      ventura: {s: doc, es: "Actual", en: "Current"}
+  - id: 1password
+    es: 1Password
+    en: 1Password
+    ref: 1password-bitwarden
+    v:
+      el-capitan: {s: none}
+      sierra: {s: none}
+      high-sierra: {s: doc, t: "1Password 7"}
+      mojave: {s: doc, t: "1Password 7"}
+      catalina: {s: doc, t: "8.10.60"}
+      big-sur: {s: doc, t: "8.10.60"}
+      monterey: {s: doc, es: "Actual", en: "Current"}
+      ventura: {s: doc, es: "Actual", en: "Current"}

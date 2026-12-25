@@ -13,10 +13,10 @@
 | macOS 10.14 Mojave | **16.54** (21101001) | October 2021 | 16.55 needs 10.15 |
 | **macOS 10.15 Catalina** | **16.66** (22100900) ✅ installer checked | October 2022 | 16.67 needs macOS 11 |
 | macOS 11 Big Sur | **16.77** (23091003) | September 2023 | 16.78 needs macOS 12 |
-| macOS 12 Monterey | **16.88** (24081116) | August 2024 | 16.89 needs macOS 13 |
+| macOS 12 Monterey | **16.89.1** (24091630); 16.88 per Microsoft | September 2024 | 16.90 needs macOS 13 |
 | macOS 13 Ventura | **16.101** (25091314) | September 2025 | 16.102 needs macOS 14 |
 
-Word, Excel, PowerPoint, Outlook and OneNote always share the same number: Microsoft ships them together. The Sierra, High Sierra and Mojave rows come from Wikipedia and TidBITS, because Microsoft's support page no longer mentions systems older than Big Sur; their installers are still on Microsoft's server, but we haven't tested them on those systems.
+Word, Excel, PowerPoint, Outlook and OneNote always share the same number: Microsoft ships them together. The Sierra, High Sierra and Mojave rows come from Wikipedia and TidBITS, because Microsoft's support page no longer mentions systems older than Big Sur; their installers are still on Microsoft's server, but we haven't tested them on those systems. On Monterey, Microsoft's page names 16.88 as the last one, but it later released 16.89.1, which still installs there and is the one Homebrew serves for macOS 12. Below we link the 16.88 installer, which is the one we checked on its server.
 
 **What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
 
@@ -79,7 +79,7 @@ So the fix isn't upgrading macOS: it's installing the last version Microsoft rel
 16.54 on Mojave (October 2021) and 16.43 on High Sierra (November 2020). On Sierra, 16.30. We haven't tested them on those systems.
 
 **And for Big Sur, Monterey or Ventura?**
-16.77 on Big Sur, 16.88 on Monterey and 16.101 on Ventura, according to Microsoft's support page.
+16.77 on Big Sur, 16.89.1 on Monterey (Microsoft names 16.88) and 16.101 on Ventura.
 
 **Does Microsoft 365 work on an old Mac?**
 Yes, with the version that matches your macOS. According to Microsoft, Office apps keep working even when your system no longer gets Office updates; what you lose is new updates, security ones included.

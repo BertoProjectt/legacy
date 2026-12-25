@@ -154,6 +154,6 @@ Sí. El Internet Archive guardó en marzo de 2023 el instalador oficial de Spoti
 - [TBZify](https://github.com/jetfir3/TBZify): URLs oficiales de cada versión
 - Comprobado aquí: `LSMinimumSystemVersion` de la 1.1.89.862 (10.11.0), la 1.2.37.701 (10.15.0), la 1.2.38.720 (11.0.0), la 1.2.83.461 de Intel y la 1.2.82.428 de Apple Silicon (12.0) y la 1.3.11.2657 (13.0)
 
-Todo lo demás que funciona en tu sistema: [Sierra y El Capitan](../sierra/) · [High Sierra](../high-sierra/) · [Mojave](../mojave/) · [Big Sur](../big-sur/) · [Monterey](../monterey/).
+Todo lo demás que funciona en tu sistema: [Sierra y El Capitan](../sierra/) · [High Sierra](../high-sierra/) · [Mojave](../mojave/) · [Big Sur](../big-sur/) · [Monterey](../monterey/) · [Ventura](../ventura/).
 
 [← Apps modernas en un Mac antiguo](../)

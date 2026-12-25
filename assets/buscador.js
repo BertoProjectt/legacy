@@ -108,7 +108,7 @@
         start = systems[guess].id;
         // Safari, Chrome y Firefox dicen «10.15» también en macOS 11 o posterior: avisarlo.
         hint.textContent = minor === 15
-          ? (es ? 'Tu navegador dice macOS 10.15 (o posterior). Si tu Mac tiene Big Sur o Monterey, elígelo arriba.' : 'Your browser reports macOS 10.15 (or later). If your Mac runs Big Sur or Monterey, pick it above.')
+          ? (es ? 'Tu navegador dice macOS 10.15 (o posterior). Si tu Mac tiene Big Sur, Monterey o Ventura, elígelo arriba.' : 'Your browser reports macOS 10.15 (or later). If your Mac runs Big Sur, Monterey or Ventura, pick it above.')
           : (es ? 'Hemos elegido tu sistema según tu navegador: ' + systems[guess].label + '.' : 'We picked your system from your browser: ' + systems[guess].label + '.');
       }
     }

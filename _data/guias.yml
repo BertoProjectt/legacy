@@ -154,7 +154,7 @@
   es: WhatsApp en Catalina
   en: WhatsApp on Catalina
   es_txt: La app oficial pide macOS 11; WhatsApp Web en una app propia, probado.
-  en_txt: The official app needs macOS 11; WhatsApp Web in its own app, tested.
+  en_txt: The official app needs macOS 12.1; WhatsApp Web in its own app, tested.
 - dir: macos-catalina/vscode-actual
   es: VS Code actual en Catalina
   en: Current VS Code on Catalina
@@ -215,3 +215,48 @@
   en: "ChatGPT on Intel Macs"
   es_txt: "Qué cambia el 15 de enero de 2027 y qué guardar ya."
   en_txt: "What changes on January 15, 2027 and what to save now."
+- dir: mac-antiguo/obsidian
+  es: "Obsidian en Mac antiguo"
+  en: "Obsidian on an old Mac"
+  es_txt: "El instalador que abre en cada macOS y cómo seguir al día."
+  en_txt: "The installer that opens on each macOS and how to stay current."
+- dir: mac-antiguo/1password-bitwarden
+  es: "1Password y Bitwarden"
+  en: "1Password and Bitwarden"
+  es_txt: "El gestor de contraseñas que abre en cada macOS."
+  en_txt: "The password manager that opens on each macOS."
+- dir: mac-antiguo/brave
+  es: "Brave en Mac antiguo"
+  en: "Brave on an old Mac"
+  es_txt: "Última versión y descarga oficial para cada macOS."
+  en_txt: "Last version and official download for each macOS."
+- dir: mac-antiguo/edge
+  es: "Microsoft Edge en Mac antiguo"
+  en: "Microsoft Edge on an old Mac"
+  es_txt: "La última versión para tu macOS y qué hacer si ya no abre."
+  en_txt: "The last version for your macOS and what to do if it won't open."
+- dir: mac-antiguo/opera-vivaldi
+  es: "Opera y Vivaldi en Mac antiguo"
+  en: "Opera and Vivaldi on an old Mac"
+  es_txt: "Última versión de los dos para cada macOS."
+  en_txt: "Last version of both for each macOS."
+- dir: mac-antiguo/whatsapp
+  es: "WhatsApp en Mac antiguo"
+  en: "WhatsApp on an old Mac"
+  es_txt: "Cómo tenerlo en cada macOS si la app pide Monterey."
+  en_txt: "How to have it on each macOS if the app needs Monterey."
+- dir: mac-antiguo/signal
+  es: "Signal en Mac antiguo"
+  en: "Signal on an old Mac"
+  es_txt: "Por qué caduca y qué puedes usar en cada macOS."
+  en_txt: "Why it expires and what you can use on each macOS."
+- dir: mac-antiguo/notion
+  es: "Notion en Mac antiguo"
+  en: "Notion on an old Mac"
+  es_txt: "La última app para tu macOS y la opción de la web."
+  en_txt: "The last app for your macOS and the browser option."
+- dir: mac-antiguo/ventura
+  es: "Apps para macOS 13 Ventura"
+  en: "Apps for macOS 13 Ventura"
+  es_txt: "La última versión de cada app en Ventura."
+  en_txt: "The last version of each app on Ventura."

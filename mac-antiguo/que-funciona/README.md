@@ -2,12 +2,12 @@
 
 [English version](README.en.md)
 
-> **Estado: 📚 referencia (✅ probado en Catalina).** Elige tu sistema y verás, en una sola lista, la **última versión de Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord, ChatGPT, Obsidian, Signal, Notion, Brave, Postman, Photoshop, Docker, Teams, Minecraft, OBS, Steam, Slack, Blender, Audacity, VLC, Dropbox y más** que funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur y 12 Monterey**, sin actualizar macOS. Cada app enlaza a su página con descargas y fuentes oficiales.
+> **Estado: 📚 referencia (✅ probado en Catalina).** Elige tu sistema y verás, en una sola lista, la **última versión de Chrome, Firefox, Spotify, VS Code, GitHub Desktop, Node.js, Xcode, Claude, Claude Code, Codex, LibreOffice, Microsoft Office, Zoom, Telegram, Discord, ChatGPT, Obsidian, Signal, WhatsApp, Notion, Edge, Brave, Opera, Postman, Photoshop, Docker, Teams, Minecraft, OBS, Steam, Slack, Blender, Audacity, VLC, Dropbox y más** que funciona en **OS X 10.11 El Capitan, macOS 10.12 Sierra, 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina, 11 Big Sur, 12 Monterey y 13 Ventura**, sin actualizar macOS. Cada app enlaza a su página con descargas y fuentes oficiales.
 
 | Ficha | |
 |---|---|
 | Estado | 📚 Referencia: Catalina probado en un Mac real; el resto, según cada fabricante |
-| Sistemas | OS X 10.11 a macOS 12, en Mac Intel |
+| Sistemas | OS X 10.11 a macOS 13, en Mac Intel |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · noviembre–diciembre de 2026 |
 | Revisado | Diciembre de 2026 |
 
@@ -15,7 +15,7 @@
 
 <nav class="finder" markdown="1" aria-label="macOS">
 
-[10.11 El Capitan](#os-x-1011-el-capitan) · [10.12 Sierra](#macos-1012-sierra) · [10.13 High Sierra](#macos-1013-high-sierra) · [10.14 Mojave](#macos-1014-mojave) · [10.15 Catalina](#macos-1015-catalina) · [11 Big Sur](#macos-11-big-sur) · [12 Monterey](#macos-12-monterey)
+[10.11 El Capitan](#os-x-1011-el-capitan) · [10.12 Sierra](#macos-1012-sierra) · [10.13 High Sierra](#macos-1013-high-sierra) · [10.14 Mojave](#macos-1014-mojave) · [10.15 Catalina](#macos-1015-catalina) · [11 Big Sur](#macos-11-big-sur) · [12 Monterey](#macos-12-monterey) · [13 Ventura](#macos-13-ventura)
 
 </nav>
 
@@ -44,15 +44,15 @@
 | [LibreOffice](../libreoffice/) | **7.2.7** | 📚 Según el fabricante |
 | [Microsoft Office](../office/) | Sin datos | — Sin datos |
 | [Zoom](../zoom/) | Ya no (Zoom lo dejó en 2024) | ❌ No funciona |
-| [WhatsApp](../../macos-catalina/whatsapp/) | Sin datos | — Sin datos |
+| [WhatsApp](../whatsapp/) | Sin datos | — Sin datos |
 | [Telegram](../telegram/) | **2.4.4** | 📚 Según el fabricante |
 | [Discord](../discord/) | Sin datos | — Sin datos |
 | [Xcode y Command Line Tools](../xcode/) | Sin datos | — Sin datos |
 | [Electron (para tus apps)](../electron/) | **19** | 📚 Según el fabricante |
-| [Obsidian](../../macos-catalina/obsidian-actual/) | Sin datos | — Sin datos |
-| [Signal](../../macos-catalina/signal-actual/) | Sin datos | — Sin datos |
-| [Notion (app)](../../macos-catalina/notion-actual/) | Sin datos | — Sin datos |
-| [Brave](../../macos-catalina/brave-actual/) | Sin datos | — Sin datos |
+| [Obsidian](../obsidian/) | **1.1.8** | 📚 Según el fabricante |
+| [Signal](../signal/) | Sin datos | — Sin datos |
+| [Notion (app)](../notion/) | Sin datos | — Sin datos |
+| [Brave](../brave/) | **1.41.100** | 📚 Según el fabricante |
 | [Postman](../../macos-catalina/postman-actual/) | Sin datos | — Sin datos |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin datos | — Sin datos |
 | [Photoshop](../photoshop/) | Sin datos | — Sin datos |
@@ -68,6 +68,11 @@
 | [HandBrake](../vlc/) | **1.4.2** | 📚 Según el fabricante |
 | [Dropbox](../dropbox-google-drive/) | Ya no (desde octubre de 2022) | ❌ No funciona |
 | [Google Drive para ordenador](../dropbox-google-drive/) | Ya no (usa la web) | ❌ No funciona |
+| [Microsoft Edge](../edge/) | **103** | 📚 Según el fabricante |
+| [Opera](../opera-vivaldi/) | Sin datos | — Sin datos |
+| [Vivaldi](../opera-vivaldi/) | Sin datos | — Sin datos |
+| [Bitwarden](../1password-bitwarden/) | **2022.12.0** | 📚 Según el fabricante |
+| [1Password](../1password-bitwarden/) | Sin datos | — Sin datos |
 
 Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 
@@ -92,15 +97,15 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [LibreOffice](../libreoffice/) | **7.3.7** | 📚 Según el fabricante |
 | [Microsoft Office](../office/) | **16.30** | 📚 Según el fabricante |
 | [Zoom](../zoom/) | Ya no (Zoom lo dejó en 2024) | ❌ No funciona |
-| [WhatsApp](../../macos-catalina/whatsapp/) | Sin datos | — Sin datos |
+| [WhatsApp](../whatsapp/) | Web en Firefox 115 ESR, sin probar | ❔ Sin probar |
 | [Telegram](../telegram/) | **4.9.9** | 📚 Según el fabricante |
 | [Discord](../discord/) | Sin datos | — Sin datos |
 | [Xcode y Command Line Tools](../xcode/) | Sin datos | — Sin datos |
 | [Electron (para tus apps)](../electron/) | **19** | 📚 Según el fabricante |
-| [Obsidian](../../macos-catalina/obsidian-actual/) | Sin datos | — Sin datos |
-| [Signal](../../macos-catalina/signal-actual/) | Sin datos | — Sin datos |
-| [Notion (app)](../../macos-catalina/notion-actual/) | Sin datos | — Sin datos |
-| [Brave](../../macos-catalina/brave-actual/) | Sin datos | — Sin datos |
+| [Obsidian](../obsidian/) | **1.1.8** | 📚 Según el fabricante |
+| [Signal](../signal/) | Sin datos | — Sin datos |
+| [Notion (app)](../notion/) | Sin datos | — Sin datos |
+| [Brave](../brave/) | **1.41.100** | 📚 Según el fabricante |
 | [Postman](../../macos-catalina/postman-actual/) | Sin datos | — Sin datos |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin datos | — Sin datos |
 | [Photoshop](../photoshop/) | Sin datos | — Sin datos |
@@ -116,6 +121,11 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [HandBrake](../vlc/) | **1.4.2** | 📚 Según el fabricante |
 | [Dropbox](../dropbox-google-drive/) | Ya no | ❌ No funciona |
 | [Google Drive para ordenador](../dropbox-google-drive/) | Ya no (usa la web) | ❌ No funciona |
+| [Microsoft Edge](../edge/) | **103** | 📚 Según el fabricante |
+| [Opera](../opera-vivaldi/) | Sin datos | — Sin datos |
+| [Vivaldi](../opera-vivaldi/) | Sin datos | — Sin datos |
+| [Bitwarden](../1password-bitwarden/) | **2022.12.0** | 📚 Según el fabricante |
+| [1Password](../1password-bitwarden/) | Sin datos | — Sin datos |
 
 Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 
@@ -140,15 +150,15 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [LibreOffice](../libreoffice/) | **7.4.7** | 📚 Según el fabricante |
 | [Microsoft Office](../office/) | **16.43** | 📚 Según el fabricante |
 | [Zoom](../zoom/) | 6.7.6, ya no entra en reuniones | ❌ No funciona |
-| [WhatsApp](../../macos-catalina/whatsapp/) | Sin datos | — Sin datos |
+| [WhatsApp](../whatsapp/) | Web en Firefox 115 ESR, sin probar | ❔ Sin probar |
 | [Telegram](../telegram/) | **Actual (7.5.3)** | 📚 Según el fabricante |
 | [Discord](../discord/) | **0.0.297** | 📚 Según el fabricante |
 | [Xcode y Command Line Tools](../xcode/) | **10.1** | 📚 Según el fabricante |
 | [Electron (para tus apps)](../electron/) | **26** | 📚 Según el fabricante |
-| [Obsidian](../../macos-catalina/obsidian-actual/) | Sin datos | — Sin datos |
-| [Signal](../../macos-catalina/signal-actual/) | Sin datos | — Sin datos |
-| [Notion (app)](../../macos-catalina/notion-actual/) | Sin datos | — Sin datos |
-| [Brave](../../macos-catalina/brave-actual/) | Sin datos | — Sin datos |
+| [Obsidian](../obsidian/) | **1.5.3** | 📚 Según el fabricante |
+| [Signal](../signal/) | Las versiones antiguas caducan | ❌ No funciona |
+| [Notion (app)](../notion/) | Sin datos | — Sin datos |
+| [Brave](../brave/) | **1.57.64** | 📚 Según el fabricante |
 | [Postman](../../macos-catalina/postman-actual/) | Sin datos | — Sin datos |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin datos | — Sin datos |
 | [Photoshop](../photoshop/) | **21 (2020)** | 📚 Según el fabricante |
@@ -164,6 +174,11 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [HandBrake](../vlc/) | **Actual (1.12.0)** | 📚 Según el fabricante |
 | [Dropbox](../dropbox-google-drive/) | **App simplificada** | 📚 Según el fabricante |
 | [Google Drive para ordenador](../dropbox-google-drive/) | Ya no (usa la web) | ❌ No funciona |
+| [Microsoft Edge](../edge/) | **116** | 📚 Según el fabricante |
+| [Opera](../opera-vivaldi/) | **102** | 📚 Según el fabricante |
+| [Vivaldi](../opera-vivaldi/) | **6.2** | 📚 Según el fabricante |
+| [Bitwarden](../1password-bitwarden/) | **2023.12.1** | 📚 Según el fabricante |
+| [1Password](../1password-bitwarden/) | **1Password 7** | 📚 Según el fabricante |
 
 Más detalle de este sistema: [macOS 10.13 High Sierra](../high-sierra/).
 
@@ -188,15 +203,15 @@ Más detalle de este sistema: [macOS 10.13 High Sierra](../high-sierra/).
 | [LibreOffice](../libreoffice/) | **7.5.9** | 📚 Según el fabricante |
 | [Microsoft Office](../office/) | **16.54** | 📚 Según el fabricante |
 | [Zoom](../zoom/) | 6.7.6, ya no entra en reuniones | ❌ No funciona |
-| [WhatsApp](../../macos-catalina/whatsapp/) | Sin datos | — Sin datos |
+| [WhatsApp](../whatsapp/) | Web en Firefox 115 ESR, sin probar | ❔ Sin probar |
 | [Telegram](../telegram/) | **Actual (7.5.3)** | 📚 Según el fabricante |
 | [Discord](../discord/) | **0.0.297** | 📚 Según el fabricante |
 | [Xcode y Command Line Tools](../xcode/) | **11.3.1** | 📚 Según el fabricante |
 | [Electron (para tus apps)](../electron/) | **26** | 📚 Según el fabricante |
-| [Obsidian](../../macos-catalina/obsidian-actual/) | Sin datos | — Sin datos |
-| [Signal](../../macos-catalina/signal-actual/) | Sin datos | — Sin datos |
-| [Notion (app)](../../macos-catalina/notion-actual/) | Sin datos | — Sin datos |
-| [Brave](../../macos-catalina/brave-actual/) | Sin datos | — Sin datos |
+| [Obsidian](../obsidian/) | **1.5.3** | 📚 Según el fabricante |
+| [Signal](../signal/) | Las versiones antiguas caducan | ❌ No funciona |
+| [Notion (app)](../notion/) | Sin datos | — Sin datos |
+| [Brave](../brave/) | **1.57.64** | 📚 Según el fabricante |
 | [Postman](../../macos-catalina/postman-actual/) | Sin datos | — Sin datos |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin datos | — Sin datos |
 | [Photoshop](../photoshop/) | **22 (2021)** | 📚 Según el fabricante |
@@ -212,6 +227,11 @@ Más detalle de este sistema: [macOS 10.13 High Sierra](../high-sierra/).
 | [HandBrake](../vlc/) | **Actual (1.12.0)** | 📚 Según el fabricante |
 | [Dropbox](../dropbox-google-drive/) | **App simplificada** | 📚 Según el fabricante |
 | [Google Drive para ordenador](../dropbox-google-drive/) | Ya no (usa la web) | ❌ No funciona |
+| [Microsoft Edge](../edge/) | **116** | 📚 Según el fabricante |
+| [Opera](../opera-vivaldi/) | **102** | 📚 Según el fabricante |
+| [Vivaldi](../opera-vivaldi/) | **6.2** | 📚 Según el fabricante |
+| [Bitwarden](../1password-bitwarden/) | **2023.12.1** | 📚 Según el fabricante |
+| [1Password](../1password-bitwarden/) | **1Password 7** | 📚 Según el fabricante |
 
 Más detalle de este sistema: [macOS 10.14 Mojave](../mojave/).
 
@@ -241,10 +261,10 @@ Más detalle de este sistema: [macOS 10.14 Mojave](../mojave/).
 | [Discord](../../macos-catalina/discord-actual/) | **0.0.421 adaptado (la última oficial es la 0.0.336)** | ✅ Probado |
 | [Xcode y Command Line Tools](../xcode/) | **12.4 (Command Line Tools probadas)** | ✅ Probado |
 | [Electron (para tus apps)](../electron/) | **32 (32.3.3 probado)** | ✅ Probado |
-| [Obsidian](../../macos-catalina/obsidian-actual/) | **1.15 adaptado** | ✅ Probado |
+| [Obsidian](../../macos-catalina/obsidian-actual/) | **1.15 adaptado (el último oficial es el 1.7.7)** | ✅ Probado |
 | [Signal](../../macos-catalina/signal-actual/) | **8.38 adaptado** | ✅ Probado |
-| [Notion (app)](../../macos-catalina/notion-actual/) | **7.48 adaptado** | ✅ Probado |
-| [Brave](../../macos-catalina/brave-actual/) | **1.101 adaptado** | ✅ Probado |
+| [Notion (app)](../../macos-catalina/notion-actual/) | **7.48 adaptado (la última oficial es la 4.1.2)** | ✅ Probado |
+| [Brave](../../macos-catalina/brave-actual/) | **1.101 adaptado (el último oficial es el 1.69.168)** | ✅ Probado |
 | [Postman](../../macos-catalina/postman-actual/) | **12.41 adaptado** | ✅ Probado |
 | [DeepSeek](../../macos-catalina/deepseek/) | **Chat oficial en app propia (Electron 32)** | ✅ Probado |
 | [Photoshop](../photoshop/) | **23 (2022)** | 📚 Según el fabricante |
@@ -260,6 +280,11 @@ Más detalle de este sistema: [macOS 10.14 Mojave](../mojave/).
 | [HandBrake](../vlc/) | **Actual (1.12.0)** | 📚 Según el fabricante |
 | [Dropbox](../dropbox-google-drive/) | **App simplificada** | 📚 Según el fabricante |
 | [Google Drive para ordenador](../dropbox-google-drive/) | Ya no (usa la web) | ❌ No funciona |
+| [Microsoft Edge](../edge/) | **128** | 📚 Según el fabricante |
+| [Opera](../opera-vivaldi/) | **114** | 📚 Según el fabricante |
+| [Vivaldi](../opera-vivaldi/) | **6.9** | 📚 Según el fabricante |
+| [Bitwarden](../1password-bitwarden/) | **2024.12.1** | 📚 Según el fabricante |
+| [1Password](../1password-bitwarden/) | **8.10.60** | 📚 Según el fabricante |
 
 Todas las guías paso a paso de Catalina: [macOS Catalina](../../macos-catalina/).
 
@@ -284,15 +309,15 @@ Todas las guías paso a paso de Catalina: [macOS Catalina](../../macos-catalina/
 | [LibreOffice](../libreoffice/) | **Actual (26.8)** | 📚 Según el fabricante |
 | [Microsoft Office](../office/) | **16.77** | 📚 Según el fabricante |
 | [Zoom](../zoom/) | **Actual** | 📚 Según el fabricante |
-| [WhatsApp](../../macos-catalina/whatsapp/) | **App oficial (pide macOS 11)** | 📚 Según el fabricante |
+| [WhatsApp](../whatsapp/) | **En la web, con Firefox actual** | 📚 Según el fabricante |
 | [Telegram](../telegram/) | **Actual** | 📚 Según el fabricante |
 | [Discord](../discord/) | **0.0.402** | 📚 Según el fabricante |
 | [Xcode y Command Line Tools](../xcode/) | **13.2.1** | 📚 Según el fabricante |
 | [Electron (para tus apps)](../electron/) | **37** | 📚 Según el fabricante |
-| [Obsidian](../../macos-catalina/obsidian-actual/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
-| [Signal](../../macos-catalina/signal-actual/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
-| [Notion (app)](../../macos-catalina/notion-actual/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
-| [Brave](../../macos-catalina/brave-actual/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
+| [Obsidian](../obsidian/) | **1.10.6** | 📚 Según el fabricante |
+| [Signal](../signal/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
+| [Notion (app)](../notion/) | **6.4.0** | 📚 Según el fabricante |
+| [Brave](../brave/) | **1.80.125** | 📚 Según el fabricante |
 | [Postman](../../macos-catalina/postman-actual/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
 | [Photoshop](../photoshop/) | **25 (2024)** | 📚 Según el fabricante |
@@ -308,6 +333,11 @@ Todas las guías paso a paso de Catalina: [macOS Catalina](../../macos-catalina/
 | [HandBrake](../vlc/) | **Actual (1.12.0)** | 📚 Según el fabricante |
 | [Dropbox](../dropbox-google-drive/) | **App completa** | 📚 Según el fabricante |
 | [Google Drive para ordenador](../dropbox-google-drive/) | Ya no (usa la web) | ❌ No funciona |
+| [Microsoft Edge](../edge/) | **138** | 📚 Según el fabricante |
+| [Opera](../opera-vivaldi/) | **122** | 📚 Según el fabricante |
+| [Vivaldi](../opera-vivaldi/) | **7.5** | 📚 Según el fabricante |
+| [Bitwarden](../1password-bitwarden/) | **2025.12.0** | 📚 Según el fabricante |
+| [1Password](../1password-bitwarden/) | **8.10.60** | 📚 Según el fabricante |
 
 Más detalle de este sistema: [macOS 11 Big Sur](../big-sur/).
 
@@ -330,17 +360,17 @@ Más detalle de este sistema: [macOS 11 Big Sur](../big-sur/).
 | [ffmpeg](../ffmpeg/) | **Con MacPorts** | 📚 Según el fabricante |
 | [DisplayLink (monitores USB)](../displaylink/) | **1.9.0 (12.0–12.2) · 1.11.0 (desde 12.3)** | 📚 Según el fabricante |
 | [LibreOffice](../libreoffice/) | **Actual (26.8)** | 📚 Según el fabricante |
-| [Microsoft Office](../office/) | **16.88** | 📚 Según el fabricante |
+| [Microsoft Office](../office/) | **16.89.1** | 📚 Según el fabricante |
 | [Zoom](../zoom/) | **Actual** | 📚 Según el fabricante |
-| [WhatsApp](../../macos-catalina/whatsapp/) | **App oficial** | 📚 Según el fabricante |
+| [WhatsApp](../whatsapp/) | **App oficial (pide 12.1)** | 📚 Según el fabricante |
 | [Telegram](../telegram/) | **Actual** | 📚 Según el fabricante |
 | [Discord](../discord/) | **0.0.419** | 📚 Según el fabricante |
 | [Xcode y Command Line Tools](../xcode/) | **14.2** | 📚 Según el fabricante |
 | [Electron (para tus apps)](../electron/) | **43** | 📚 Según el fabricante |
-| [Obsidian](../../macos-catalina/obsidian-actual/) | **Actual** | 📚 Según el fabricante |
-| [Signal](../../macos-catalina/signal-actual/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
-| [Notion (app)](../../macos-catalina/notion-actual/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
-| [Brave](../../macos-catalina/brave-actual/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
+| [Obsidian](../obsidian/) | **1.15.1** | 📚 Según el fabricante |
+| [Signal](../signal/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
+| [Notion (app)](../notion/) | **7.37.1** | 📚 Según el fabricante |
+| [Brave](../brave/) | **1.92.144** | 📚 Según el fabricante |
 | [Postman](../../macos-catalina/postman-actual/) | **Actual** | 📚 Según el fabricante |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
 | [Photoshop](../photoshop/) | **25 (2024)** | 📚 Según el fabricante |
@@ -356,8 +386,66 @@ Más detalle de este sistema: [macOS 11 Big Sur](../big-sur/).
 | [HandBrake](../vlc/) | **Actual (1.12.0)** | 📚 Según el fabricante |
 | [Dropbox](../dropbox-google-drive/) | **App completa** | 📚 Según el fabricante |
 | [Google Drive para ordenador](../dropbox-google-drive/) | Ya no (usa la web) | ❌ No funciona |
+| [Microsoft Edge](../edge/) | **150** | 📚 Según el fabricante |
+| [Opera](../opera-vivaldi/) | **134** | 📚 Según el fabricante |
+| [Vivaldi](../opera-vivaldi/) | **8.1** | 📚 Según el fabricante |
+| [Bitwarden](../1password-bitwarden/) | **2026.11.0** | 📚 Según el fabricante |
+| [1Password](../1password-bitwarden/) | **Actual** | 📚 Según el fabricante |
 
 Más detalle de este sistema: [macOS 12 Monterey](../monterey/).
+
+## macOS 13 Ventura
+
+| App | Última versión | Estado |
+|---|---|---|
+| [Claude (web)](../claude/) | **En cualquier navegador actual** | 📚 Según el fabricante |
+| [Claude Code](../claude-code/) | **Actual (oficial)** | 📚 Según el fabricante |
+| [Claude Desktop (app)](../claude-desktop/) | **Actual (oficial)** | 📚 Según el fabricante |
+| [ChatGPT y Gemini](../ia/) | **En la web · la app pide macOS 14** | 📚 Según el fabricante |
+| [Google Chrome](../navegadores/) | **Actual (159)** | 📚 Según el fabricante |
+| [Firefox](../navegadores/) | **Actual** | 📚 Según el fabricante |
+| [VS Code](../vscode/) | **1.151 (sin soporte de Microsoft)** | 📚 Según el fabricante |
+| [Spotify](../spotify/) | **Actual (1.3)** | 📚 Según el fabricante |
+| [GitHub Desktop](../github/) | **Actual (4.0)** | 📚 Según el fabricante |
+| [Codex CLI (OpenAI)](../codex/) | Debería funcionar | ❔ Sin probar |
+| [Node.js](../node/) | **Actual (desde 13.5)** | 📚 Según el fabricante |
+| [Python y Homebrew](../python-homebrew/) | **uv · Homebrew nivel 3** | 📚 Según el fabricante |
+| [ffmpeg](../ffmpeg/) | **Con MacPorts** | 📚 Según el fabricante |
+| [DisplayLink (monitores USB)](../displaylink/) | **Manager 14.2.0 (desde 13.5)** | 📚 Según el fabricante |
+| [LibreOffice](../libreoffice/) | **Actual (26.8)** | 📚 Según el fabricante |
+| [Microsoft Office](../office/) | **16.101** | 📚 Según el fabricante |
+| [Zoom](../zoom/) | **Actual** | 📚 Según el fabricante |
+| [WhatsApp](../whatsapp/) | **App oficial** | 📚 Según el fabricante |
+| [Telegram](../telegram/) | **Actual** | 📚 Según el fabricante |
+| [Discord](../discord/) | **Actual** | 📚 Según el fabricante |
+| [Xcode y Command Line Tools](../xcode/) | **15.2 (pide 13.5)** | 📚 Según el fabricante |
+| [Electron (para tus apps)](../electron/) | **Actual** | 📚 Según el fabricante |
+| [Obsidian](../obsidian/) | **Actual (1.16)** | 📚 Según el fabricante |
+| [Signal](../signal/) | **Actual (8.39)** | 📚 Según el fabricante |
+| [Notion (app)](../notion/) | **Actual (7.48)** | 📚 Según el fabricante |
+| [Brave](../brave/) | **Actual (1.101)** | 📚 Según el fabricante |
+| [Postman](../../macos-catalina/postman-actual/) | **Actual (12.42)** | 📚 Según el fabricante |
+| [DeepSeek](../../macos-catalina/deepseek/) | Sin probar; el método de Catalina debería servir | ❔ Sin probar |
+| [Photoshop](../photoshop/) | **26 (2025)** | 📚 Según el fabricante |
+| [Microsoft Teams](../teams/) | **En la web, con Firefox o Chrome** | 📚 Según el fabricante |
+| [Minecraft Java](../minecraft/) | **Actual, con gráfica compatible con Vulkan 1.3** | 📚 Según el fabricante |
+| [Docker Desktop](../docker/) | **4.48.0** | 📚 Según el fabricante |
+| [OBS Studio](../obs/) | **Actual (33.0)** | 📚 Según el fabricante |
+| [Steam](../steam/) | **Actual** | 📚 Según el fabricante |
+| [Slack](../slack/) | **En la web, con Firefox o Chrome** | 📚 Según el fabricante |
+| [Blender (Intel)](../blender/) | **4.5 LTS (Intel) · 5.3 (chip de Apple)** | 📚 Según el fabricante |
+| [Audacity](../audacity/) | **Actual (4.0)** | 📚 Según el fabricante |
+| [VLC](../vlc/) | **Actual (3.0.x)** | 📚 Según el fabricante |
+| [HandBrake](../vlc/) | **Actual (1.12.0)** | 📚 Según el fabricante |
+| [Dropbox](../dropbox-google-drive/) | **App completa** | 📚 Según el fabricante |
+| [Google Drive para ordenador](../dropbox-google-drive/) | **Actual (135)** | 📚 Según el fabricante |
+| [Microsoft Edge](../edge/) | **Actual** | 📚 Según el fabricante |
+| [Opera](../opera-vivaldi/) | **Actual** | 📚 Según el fabricante |
+| [Vivaldi](../opera-vivaldi/) | **Actual** | 📚 Según el fabricante |
+| [Bitwarden](../1password-bitwarden/) | **Actual** | 📚 Según el fabricante |
+| [1Password](../1password-bitwarden/) | **Actual** | 📚 Según el fabricante |
+
+Más detalle de este sistema: [macOS 13 Ventura](../ventura/).
 
 ¿Quieres que tu asistente de IA instale algo de esta lista en tu sistema? Usa [el prompt para adaptar las guías](../adaptar/).
 
@@ -370,7 +458,7 @@ Muchas más de las que dicen las webs oficiales: probamos en Catalina Claude Cod
 Firefox 115 ESR, que sigue recibiendo parches de seguridad hasta marzo de 2027. Chrome se quedó en la versión 116 en esos sistemas.
 
 **¿Cuál es la última versión de Spotify para mi Mac antiguo?**
-1.1.89.862 en El Capitan y Sierra, 1.2.20.1218 en High Sierra y Mojave, 1.2.37.701 en Catalina, 1.2.66.447 en Big Sur y 1.2.98.301 en Monterey.
+1.1.89.862 en El Capitan y Sierra, 1.2.20.1218 en High Sierra y Mojave, 1.2.37.701 en Catalina, 1.2.66.447 en Big Sur y 1.2.98.301 en Monterey. En Ventura, la actual.
 
 **¿Puedo tener el Chrome, Discord o ChatGPT actuales en macOS Catalina?**
 Sí. Las apps oficiales piden macOS 12 o 13, pero en Catalina hemos adaptado en el propio Mac, con dylibs puente, Chrome 159, Brave 1.101, Discord 0.0.421, la app de ChatGPT 26.12, Claude Desktop 19, Obsidian 1.15, Signal 8.38, Notion 7.48, Postman 12.41 y VS Code 1.151. Todas probadas en macOS 10.15.7, sin GPU. Cada una tiene su guía con los comandos en la lista de Catalina.

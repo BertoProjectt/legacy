@@ -4,7 +4,7 @@
 
 > **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 11 Big Sur**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on Big Sur is labelled.
 
-**All 41 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-11-big-sur).
+**All 46 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-11-big-sur).
 
 > **Want the current version of an app that asks for macOS 13 (Chrome, Discord, Signal, Notion, the ChatGPT app…)?** On Catalina we adapted them with bridge dylibs ([see the list](../../macos-catalina/README.en.md)). On Big Sur fewer functions are missing, and [the adaptation prompt](../adaptar/README.en.md) tells Claude Code how to do the same. Untested on Big Sur.
 
@@ -39,6 +39,16 @@
 | **[HandBrake](../vlc/README.en.md)** | Current (1.12.0) |
 | **[Dropbox](../dropbox-google-drive/README.en.md)** | Full app |
 | **[Google Drive for desktop](../dropbox-google-drive/README.en.md)** | ❌ No longer (use the website) |
+| **[Brave](../brave/README.en.md)** | **1.80.125** |
+| **[Microsoft Edge](../edge/README.en.md)** | **138** |
+| **[Opera](../opera-vivaldi/README.en.md)** | **122** |
+| **[Vivaldi](../opera-vivaldi/README.en.md)** | **7.5** |
+| **[Bitwarden](../1password-bitwarden/README.en.md)** | **2025.12.0** |
+| **[1Password](../1password-bitwarden/README.en.md)** | **8.10.60** |
+| **[WhatsApp](../whatsapp/README.en.md)** | On the web, in current Firefox |
+| **[Signal](../signal/README.en.md)** | ❔ Untested; the Catalina method should work |
+| **[Notion (app)](../notion/README.en.md)** | **6.4.0** |
+| **[Obsidian](../obsidian/README.en.md)** | **1.10.6** |
 | **[Electron](../electron/README.en.md)** (for your own apps) | 37 (Electron 38 and later need macOS 12) |
 | **[Node.js](../node/README.en.md)** (official binaries) | 22 |
 | **[DisplayLink](../displaylink/README.en.md)** (USB monitors) | **Manager 1.9.0** |

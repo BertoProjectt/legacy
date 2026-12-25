@@ -62,6 +62,6 @@ En Catalina se quedó en la 128, en Big Sur en la 138 y en Monterey en la 150, y
 - [Microsoft: requisitos del cliente de Teams](https://learn.microsoft.com/en-us/microsoftteams/teams-client-system-requirements)
 - [Última versión de cada navegador por macOS](../navegadores/)
 
-Todo lo demás que funciona en tu sistema: [Sierra y El Capitan](../sierra/) · [High Sierra](../high-sierra/) · [Mojave](../mojave/) · [Catalina](../../macos-catalina/) · [Big Sur](../big-sur/) · [Monterey](../monterey/).
+Todo lo demás que funciona en tu sistema: [Sierra y El Capitan](../sierra/) · [High Sierra](../high-sierra/) · [Mojave](../mojave/) · [Catalina](../../macos-catalina/) · [Big Sur](../big-sur/) · [Monterey](../monterey/) · [Ventura](../ventura/).
 
 [← Apps modernas en un Mac antiguo](../)

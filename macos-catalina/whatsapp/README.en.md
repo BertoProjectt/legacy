@@ -2,7 +2,7 @@
 
 [Versión en español](README.md)
 
-> **Status: ✅ works (tested up to the linking QR code).** The official WhatsApp app for Mac needs **macOS 11 Big Sur**, and there's no official version that installs on Catalina. The fix is the same idea as with [Claude Desktop](../claude-desktop/README.en.md): use **Electron 32.3.3**, the last one that launches on Catalina, and put **WhatsApp Web, WhatsApp's official one**, inside it. You get a "WhatsApp" app with its Dock icon, notifications and unread count, without upgrading macOS.
+> **Status: ✅ works (tested up to the linking QR code).** The official WhatsApp app for Mac needs **macOS 12.1**, and there's no official version that installs on Catalina. The fix is the same idea as with [Claude Desktop](../claude-desktop/README.en.md): use **Electron 32.3.3**, the last one that launches on Catalina, and put **WhatsApp Web, WhatsApp's official one**, inside it. You get a "WhatsApp" app with its Dock icon, notifications and unread count, without upgrading macOS.
 
 | Fact sheet | |
 |---|---|
@@ -15,7 +15,7 @@
 
 ## The problem
 
-- The **native WhatsApp app** (from whatsapp.com and the App Store) needs **macOS 11 or later**. It won't install on Catalina.
+- The **native WhatsApp app** (from whatsapp.com and the App Store) needs **macOS 12.1 or later**. It won't install on Catalina.
 - The **old WhatsApp Desktop** (the Electron one) was retired by Meta, and if you restore it from a backup it tries to update itself and stops working.
 - The **"WhatsApp for Catalina" installers** going around the internet aren't official: don't use them.
 
@@ -72,19 +72,19 @@ And on your phone, in **Linked devices**, log the Mac out.
 
 ## Another macOS?
 
-- **macOS 11 Big Sur or later:** use the official app from whatsapp.com.
+- **macOS 12.1 Monterey or later:** use the official app from whatsapp.com.
 - **Mojave or older:** Electron 32 won't launch (from Electron 27 on it needs 10.15). See [which Electron runs on each macOS](../../mac-antiguo/electron/README.en.md).
 
 ## FAQ
 
 **Is there WhatsApp for macOS Catalina?**
-There's no official version: the WhatsApp app for Mac needs macOS 11 Big Sur. What does work on Catalina is the official WhatsApp Web inside an app built with Electron 32.3.3, which we tested on a 2013 MacBook Pro running macOS 10.15.7.
+There's no official version: the WhatsApp app for Mac needs macOS 12.1. What does work on Catalina is the official WhatsApp Web inside an app built with Electron 32.3.3, which we tested on a 2013 MacBook Pro running macOS 10.15.7.
 
 **Is it safe? Is it a modified WhatsApp?**
 It isn't a modified client: the window loads web.whatsapp.com, the official WhatsApp Web, with its end-to-end encryption. Our own code is about 100 lines (app/main.js) you can read, and Electron is downloaded from its official GitHub with the SHA-256 checked.
 
 **Why doesn't the whatsapp.com app work on Catalina?**
-Because it's a new native app that requires macOS 11 or later. The old Electron WhatsApp Desktop no longer exists, and old copies update themselves and stop opening.
+Because it's a new native app that requires macOS 12.1 or later. The old Electron WhatsApp Desktop no longer exists, and old copies update themselves and stop opening.
 
 **Do I get notifications and an unread count?**
 Yes. The app asks for notification permission the first time and shows the unread count on its Dock icon.

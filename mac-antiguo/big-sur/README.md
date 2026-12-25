@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop** que funciona en **macOS 11 Big Sur**, sin actualizar el sistema. Sale de las notas oficiales de cada fabricante ([fuentes](../#fuentes)); lo que no está probado en Big Sur se dice.
 
-**Las 41 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-11-big-sur).
+**Las 46 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-11-big-sur).
 
 > **¿Quieres la versión actual de una app que pide macOS 13 (Chrome, Discord, Signal, Notion, la app de ChatGPT…)?** En Catalina las hemos adaptado con dylibs puente ([ver la lista](../../macos-catalina/)). En Big Sur faltan menos funciones, y [el prompt para adaptar](../adaptar/) le explica a Claude Code cómo hacer lo mismo. Sin probar en Big Sur.
 
@@ -39,6 +39,16 @@
 | **[HandBrake](../vlc/)** | Actual (1.12.0) |
 | **[Dropbox](../dropbox-google-drive/)** | App completa |
 | **[Google Drive para ordenador](../dropbox-google-drive/)** | ❌ Ya no (usa la web) |
+| **[Brave](../brave/)** | **1.80.125** |
+| **[Microsoft Edge](../edge/)** | **138** |
+| **[Opera](../opera-vivaldi/)** | **122** |
+| **[Vivaldi](../opera-vivaldi/)** | **7.5** |
+| **[Bitwarden](../1password-bitwarden/)** | **2025.12.0** |
+| **[1Password](../1password-bitwarden/)** | **8.10.60** |
+| **[WhatsApp](../whatsapp/)** | En la web, con Firefox actual |
+| **[Signal](../signal/)** | ❔ Sin probar; el método de Catalina debería servir |
+| **[Notion (app)](../notion/)** | **6.4.0** |
+| **[Obsidian](../obsidian/)** | **1.10.6** |
 | **[Electron](../electron/)** (para apps propias) | 37 (desde Electron 38 pide macOS 12) |
 | **[Node.js](../node/)** (binarios oficiales) | 22 |
 | **[DisplayLink](../displaylink/)** (monitores USB) | **Manager 1.9.0** |

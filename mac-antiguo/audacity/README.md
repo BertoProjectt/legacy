@@ -65,6 +65,6 @@ No. Audacity 3.7.9 funciona desde OS X 10.11, según su página de descarga.
 - [Audacity: older versions](https://www.audacityteam.org/download/older-versions/)
 - [Audacity 3.7.9 release notes](https://www.audacityteam.org/changelog/3.7.9/)
 
-Todo lo demás que funciona en tu sistema: [Sierra y El Capitan](../sierra/) · [High Sierra](../high-sierra/) · [Mojave](../mojave/) · [Catalina](../../macos-catalina/) · [Big Sur](../big-sur/) · [Monterey](../monterey/).
+Todo lo demás que funciona en tu sistema: [Sierra y El Capitan](../sierra/) · [High Sierra](../high-sierra/) · [Mojave](../mojave/) · [Catalina](../../macos-catalina/) · [Big Sur](../big-sur/) · [Monterey](../monterey/) · [Ventura](../ventura/).
 
 [← Apps modernas en un Mac antiguo](../)

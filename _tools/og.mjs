@@ -20,7 +20,7 @@ const LOGO = {
   ia: 'chatgpt', 'chatgpt-intel': 'chatgpt', navegadores: 'chrome', 'claude-desktop': 'claude', 'control-desde-movil': 'claude-code',
   'tapa-cerrada': 'claude-code', 'skills-claude-code': 'claude-code', adaptar: 'claude-code',
   'dropbox-google-drive': 'dropbox', 'python-homebrew': 'python', 'uv-python-graphify': 'python',
-  programar: 'vscode', 'echo-dot-alexa': 'alexa',
+  programar: 'vscode', 'opera-vivaldi': 'opera', 'echo-dot-alexa': 'alexa',
 };
 const logoDe = carpeta => {
   const n = carpeta.split('/').pop().replace(/-actual$/, '');

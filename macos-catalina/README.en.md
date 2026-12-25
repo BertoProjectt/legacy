@@ -27,7 +27,7 @@ Guides tested on a **late-2013 MacBook Pro** (MacBookPro11,1: dual-core Intel Co
 | **Current Claude Desktop** (19.39, needs macOS 13) | ✅ validated | The app with its original Electron 45, adapted with bridge dylibs, next to the usual one; no computer use | [claude-desktop-actual](claude-desktop-actual/README.en.md) |
 | **DeepSeek** (no Mac chat app) | ✅ validated | The official chat (chat.deepseek.com) in an app of its own with Electron 32 and DeepSeek's original icon | [deepseek](deepseek/README.en.md) |
 | **GitHub** (`gh` CLI and GitHub Desktop) | ✅ | `gh` 2.107.0 with a bridge + GitHub Desktop 3.4.16 | [github](github/README.en.md) |
-| **WhatsApp** | ✅ | Official WhatsApp Web in an app built on Electron 32.3.3 (the official app needs macOS 11) | [whatsapp](whatsapp/README.en.md) |
+| **WhatsApp** | ✅ | Official WhatsApp Web in an app built on Electron 32.3.3 (the official app needs macOS 12.1) | [whatsapp](whatsapp/README.en.md) |
 | **Spotify** | ✅ | 1.2.37.701 + new icon | [spotify](spotify/README.en.md) |
 | **ffmpeg** | ✅ | 9.0.2 via MacPorts | [ffmpeg](ffmpeg/README.en.md) |
 | **Codex CLI** (OpenAI) | ✅ | codex-cli 0.175.0 with npm | [codex](codex/README.en.md) |

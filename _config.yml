@@ -610,6 +610,132 @@ defaults:
       locale: es_ES
       description: "OpenAI deja los Mac Intel el 15 de enero de 2027. Qué sigue funcionando de ChatGPT y Codex, qué versión guardar ya y cómo usarlos en un Mac antiguo."
   - scope:
+      path: "mac-antiguo/obsidian/README.en.md"
+    values:
+      title: "Obsidian on an old Mac: the last version for each macOS"
+      lang: en
+      locale: en_US
+      description: "Which Obsidian installer opens on High Sierra, Mojave, Catalina, Big Sur and Monterey, with official link and SHA-256, and how the app stays current inside."
+  - scope:
+      path: "mac-antiguo/obsidian/README.md"
+    values:
+      title: "Obsidian en Mac antiguo: la última versión para cada macOS"
+      lang: es
+      locale: es_ES
+      description: "Qué instalador de Obsidian abre en High Sierra, Mojave, Catalina, Big Sur y Monterey, con enlace oficial y SHA-256, y cómo tener la app al día dentro."
+  - scope:
+      path: "mac-antiguo/1password-bitwarden/README.en.md"
+    values:
+      title: "1Password & Bitwarden on an old Mac: last version per macOS"
+      lang: en
+      locale: en_US
+      description: "The last 1Password and Bitwarden for High Sierra, Mojave, Catalina, Big Sur and Monterey, with official links and SHA-256, and what to do if it won't open."
+  - scope:
+      path: "mac-antiguo/1password-bitwarden/README.md"
+    values:
+      title: "1Password y Bitwarden en Mac antiguo: última versión por macOS"
+      lang: es
+      locale: es_ES
+      description: "La última versión de 1Password y Bitwarden para High Sierra, Mojave, Catalina, Big Sur y Monterey, con enlaces oficiales y SHA-256, y qué hacer si no abre."
+  - scope:
+      path: "mac-antiguo/brave/README.en.md"
+    values:
+      title: "Brave for old Macs: the last version for each macOS"
+      lang: en
+      locale: en_US
+      description: "The last Brave version for El Capitan, High Sierra, Mojave, Catalina, Big Sur and Monterey, with the official GitHub installer and its SHA-256."
+  - scope:
+      path: "mac-antiguo/brave/README.md"
+    values:
+      title: "Brave para Mac antiguo: la última versión para cada macOS"
+      lang: es
+      locale: es_ES
+      description: "La última versión de Brave para El Capitan, High Sierra, Mojave, Catalina, Big Sur y Monterey, con el instalador oficial de GitHub y su SHA-256."
+  - scope:
+      path: "mac-antiguo/edge/README.en.md"
+    values:
+      title: "Microsoft Edge won't open on an old Mac? The last version"
+      lang: en
+      locale: en_US
+      description: "Edge updated itself and won't open on Monterey or Big Sur? The last Microsoft Edge version for each macOS, with official download and SHA-256."
+  - scope:
+      path: "mac-antiguo/edge/README.md"
+    values:
+      title: "Microsoft Edge no abre en Mac antiguo: la última versión"
+      lang: es
+      locale: es_ES
+      description: "Edge se actualiza y deja de abrir en Monterey o Big Sur. La última versión de Microsoft Edge para cada macOS, con descarga oficial y SHA-256."
+  - scope:
+      path: "mac-antiguo/opera-vivaldi/README.en.md"
+    values:
+      title: "Opera and Vivaldi on an old Mac: last version per macOS"
+      lang: en
+      locale: en_US
+      description: "The last Opera and Vivaldi for High Sierra, Mojave, Catalina, Big Sur and Monterey, with official links, SHA-256 and what to do if it won't open."
+  - scope:
+      path: "mac-antiguo/opera-vivaldi/README.md"
+    values:
+      title: "Opera y Vivaldi en Mac antiguo: última versión por macOS"
+      lang: es
+      locale: es_ES
+      description: "La última versión de Opera y Vivaldi para High Sierra, Mojave, Catalina, Big Sur y Monterey, con enlaces oficiales, SHA-256 y qué hacer si ya no abre."
+  - scope:
+      path: "mac-antiguo/whatsapp/README.en.md"
+    values:
+      title: "WhatsApp on an old Mac: what works on each macOS"
+      lang: en
+      locale: en_US
+      description: "The WhatsApp Mac app needs macOS 12.1. How to use WhatsApp on High Sierra, Mojave, Catalina and Big Sur, and why an old version won't help you."
+  - scope:
+      path: "mac-antiguo/whatsapp/README.md"
+    values:
+      title: "WhatsApp en Mac antiguo: qué funciona en cada macOS"
+      lang: es
+      locale: es_ES
+      description: "La app de WhatsApp para Mac pide macOS 12.1. Cómo usar WhatsApp en High Sierra, Mojave, Catalina y Big Sur, y por qué una versión antigua no sirve."
+  - scope:
+      path: "mac-antiguo/signal/README.en.md"
+    values:
+      title: "Signal Desktop on an old Mac: what works on each macOS"
+      lang: en
+      locale: en_US
+      description: "Signal Desktop needs macOS 13 and its old versions expire. Which version was the last one for each macOS, and how to run current Signal on Catalina."
+  - scope:
+      path: "mac-antiguo/signal/README.md"
+    values:
+      title: "Signal Desktop en Mac antiguo: qué funciona en cada macOS"
+      lang: es
+      locale: es_ES
+      description: "Signal Desktop pide macOS 13 y sus versiones antiguas caducan. Qué versión fue la última para cada macOS y cómo usar el Signal actual en Catalina."
+  - scope:
+      path: "mac-antiguo/notion/README.en.md"
+    values:
+      title: "Notion on an old Mac: the last version for each macOS"
+      lang: en
+      locale: en_US
+      description: "The Notion app needs macOS 13. The last version for Catalina, Big Sur and Monterey, with official link and SHA-256, and how to run the current one on Catalina."
+  - scope:
+      path: "mac-antiguo/notion/README.md"
+    values:
+      title: "Notion en Mac antiguo: la última versión para cada macOS"
+      lang: es
+      locale: es_ES
+      description: "La app de Notion pide macOS 13. La última versión para Catalina, Big Sur y Monterey, con enlace oficial y SHA-256, y cómo tener la actual en Catalina."
+  - scope:
+      path: "mac-antiguo/ventura/README.en.md"
+    values:
+      title: "macOS Ventura in 2026: the last version of each app"
+      lang: en
+      locale: en_US
+      description: "Which apps still run on macOS 13 Ventura in 2026 and their last version: Office 16.101, Slack, Xcode 15.2, VS Code, Docker, Photoshop, Chrome and Claude."
+  - scope:
+      path: "mac-antiguo/ventura/README.md"
+    values:
+      title: "macOS Ventura en 2026: la última versión de cada app"
+      lang: es
+      locale: es_ES
+      description: "Qué apps funcionan en macOS 13 Ventura en 2026 y su última versión: Office 16.101, Slack, Xcode 15.2, VS Code, Docker, Photoshop, Chrome y Claude."
+  - scope:
       path: "mac-antiguo/slack/README.en.md"
     values:
       title: "Slack on an old Mac: the app won't let you in? What works"
@@ -839,14 +965,14 @@ defaults:
       title: "Microsoft Office for old Macs: last Word & Excel for Catalina, Mojave"
       lang: en
       locale: en_US
-      description: "The last Office (Word, Excel, PowerPoint) for each macOS: 16.66 Catalina, 16.54 Mojave, 16.43 High Sierra, 16.77 Big Sur, 16.88 Monterey. Official Microsoft installers."
+      description: "The last Office (Word, Excel, PowerPoint) for each macOS: 16.66 Catalina, 16.54 Mojave, 16.43 High Sierra, 16.77 Big Sur, 16.89 Monterey. Official Microsoft installers."
   - scope:
       path: "mac-antiguo/office/README.md"
     values:
       title: "Office para Mac antiguo: último Word y Excel para Catalina y Mojave"
       lang: es
       locale: es_ES
-      description: "El último Office (Word, Excel, PowerPoint) para cada macOS: 16.66 Catalina, 16.54 Mojave, 16.43 High Sierra, 16.77 Big Sur, 16.88 Monterey. Instaladores oficiales."
+      description: "El último Office (Word, Excel, PowerPoint) para cada macOS: 16.66 Catalina, 16.54 Mojave, 16.43 High Sierra, 16.77 Big Sur, 16.89 Monterey. Instaladores oficiales."
   - scope:
       path: "mac-antiguo/libreoffice/README.en.md"
     values:

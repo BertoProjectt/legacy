@@ -81,6 +81,6 @@ There is no Bedrock version for the Mac. On a Mac you play Java Edition.
 - [Minecraft: store page with the minimums](https://www.minecraft.net/en-us/store/minecraft-java-bedrock-edition-pc)
 - [Mojang: official version list](https://launchermeta.mojang.com/mc/game/version_manifest_v2.json)
 
-Everything else that runs on your system: [Sierra and El Capitan](../sierra/README.en.md) · [High Sierra](../high-sierra/README.en.md) · [Mojave](../mojave/README.en.md) · [Catalina](../../macos-catalina/README.en.md) · [Big Sur](../big-sur/README.en.md) · [Monterey](../monterey/README.en.md).
+Everything else that runs on your system: [Sierra and El Capitan](../sierra/README.en.md) · [High Sierra](../high-sierra/README.en.md) · [Mojave](../mojave/README.en.md) · [Catalina](../../macos-catalina/README.en.md) · [Big Sur](../big-sur/README.en.md) · [Monterey](../monterey/README.en.md) · [Ventura](../ventura/README.en.md).
 
 [← Modern apps on an old Mac](../README.en.md)

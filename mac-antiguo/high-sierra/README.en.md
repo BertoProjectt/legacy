@@ -4,7 +4,7 @@
 
 > **Status: 📚 reference.** The last version of **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify and GitHub Desktop** that runs on **macOS 10.13 High Sierra**, without upgrading the OS. It comes from each vendor's official notes ([sources](../README.en.md#sources)); whatever is untested on High Sierra is labelled.
 
-**All 41 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1013-high-sierra).
+**All 46 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1013-high-sierra).
 
 ## Last version of each app on High Sierra
 
@@ -37,6 +37,15 @@
 | **[HandBrake](../vlc/README.en.md)** | Current (1.12.0) |
 | **[Dropbox](../dropbox-google-drive/README.en.md)** | Simplified app |
 | **[Google Drive for desktop](../dropbox-google-drive/README.en.md)** | ❌ No longer (use the website) |
+| **[Brave](../brave/README.en.md)** | **1.57.64** |
+| **[Microsoft Edge](../edge/README.en.md)** | **116** |
+| **[Opera](../opera-vivaldi/README.en.md)** | **102** |
+| **[Vivaldi](../opera-vivaldi/README.en.md)** | **6.2** |
+| **[Bitwarden](../1password-bitwarden/README.en.md)** | **2023.12.1** |
+| **[1Password](../1password-bitwarden/README.en.md)** | **1Password 7** |
+| **[WhatsApp](../whatsapp/README.en.md)** | ❔ Web in Firefox 115 ESR, untested |
+| **[Signal](../signal/README.en.md)** | ❌ Old versions expire |
+| **[Obsidian](../obsidian/README.en.md)** | **1.5.3** |
 | **[Electron](../electron/README.en.md)** (for your own apps) | 26 (Electron 27 and later need 10.15) |
 | **[Node.js](../node/README.en.md)** (official binaries) | 16 |
 | **[DisplayLink](../displaylink/README.en.md)** (USB monitors) | **4.3.1** |

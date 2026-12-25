@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia.** La última versión de **Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop** que funciona en **macOS 10.13 High Sierra**, sin actualizar el sistema. Sale de las notas oficiales de cada fabricante ([fuentes](../#fuentes)); lo que no está probado en High Sierra se dice.
 
-**Las 41 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1013-high-sierra).
+**Las 46 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1013-high-sierra).
 
 ## Última versión de cada app en High Sierra
 
@@ -37,6 +37,15 @@
 | **[HandBrake](../vlc/)** | Actual (1.12.0) |
 | **[Dropbox](../dropbox-google-drive/)** | App simplificada |
 | **[Google Drive para ordenador](../dropbox-google-drive/)** | ❌ Ya no (usa la web) |
+| **[Brave](../brave/)** | **1.57.64** |
+| **[Microsoft Edge](../edge/)** | **116** |
+| **[Opera](../opera-vivaldi/)** | **102** |
+| **[Vivaldi](../opera-vivaldi/)** | **6.2** |
+| **[Bitwarden](../1password-bitwarden/)** | **2023.12.1** |
+| **[1Password](../1password-bitwarden/)** | **1Password 7** |
+| **[WhatsApp](../whatsapp/)** | ❔ Web en Firefox 115 ESR, sin probar |
+| **[Signal](../signal/)** | ❌ Las versiones antiguas caducan |
+| **[Obsidian](../obsidian/)** | **1.5.3** |
 | **[Electron](../electron/)** (para apps propias) | 26 (desde Electron 27 pide 10.15) |
 | **[Node.js](../node/)** (binarios oficiales) | 16 |
 | **[DisplayLink](../displaylink/)** (monitores USB) | **4.3.1** |

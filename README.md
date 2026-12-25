@@ -84,7 +84,7 @@ find the latest version that works, check its signature, block updates and docum
 | **Claude Desktop 19 with its original Electron** (needs macOS 13) | Official Claude **19.39** adapted on your Mac, next to the usual one | [claude-desktop-actual](macos-catalina/claude-desktop-actual/README.en.md) |
 | **DeepSeek** (has no Mac app) | DeepSeek's official chat in an app of its own with its original icon | [deepseek](macos-catalina/deepseek/README.en.md) |
 | **GitHub** (`gh` CLI and GitHub Desktop) | `gh` **2.107.0** with a small bridge + GitHub Desktop **3.4.16** | [github](macos-catalina/github/README.en.md) |
-| **WhatsApp** | Official WhatsApp Web in its own app on **Electron 32.3.3** (the official app needs macOS 11) | [whatsapp](macos-catalina/whatsapp/README.en.md) |
+| **WhatsApp** | Official WhatsApp Web in its own app on **Electron 32.3.3** (the official app needs macOS 12.1) | [whatsapp](macos-catalina/whatsapp/README.en.md) |
 | **Spotify** | **1.2.37.701** (last version for 10.15) + new icon + updates blocked; Alexa via Spotify Connect | [spotify](macos-catalina/spotify/README.en.md) |
 | **ffmpeg** | MacPorts `ffmpeg 9.0.2` (Homebrew is gone, static builds need macOS 12) | [ffmpeg](macos-catalina/ffmpeg/README.en.md) |
 | **Codex CLI** (OpenAI) | `npm install -g @openai/codex` (0.175.0, no patch needed) | [codex](macos-catalina/codex/README.en.md) |

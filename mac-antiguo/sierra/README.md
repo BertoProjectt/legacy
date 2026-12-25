@@ -4,7 +4,7 @@
 
 > **Estado: 📚 referencia.** La última versión de **Chrome, Firefox, Spotify, VS Code, GitHub Desktop y Claude** que funciona en **macOS 10.12 Sierra** y **OS X 10.11 El Capitan**, los sistemas de muchos Mac de 2008 a 2010, sin actualizar. Sale de las notas oficiales y del código fuente de cada fabricante ([fuentes](#fuentes)); nada de esto está probado en Sierra ni en El Capitan, y se dice.
 
-**Las 41 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1012-sierra).
+**Las 46 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1012-sierra).
 
 ## Última versión de cada app en Sierra y El Capitan
 
@@ -35,6 +35,11 @@
 | **[HandBrake](../vlc/)** | **1.4.2** | **1.4.2** |
 | **[Dropbox](../dropbox-google-drive/)** | ❌ Ya no | ❌ Ya no (desde octubre de 2022) |
 | **[Google Drive para ordenador](../dropbox-google-drive/)** | ❌ Ya no (usa la web) | ❌ Ya no (usa la web) |
+| **[Brave](../brave/)** | **1.41.100** | **1.41.100** |
+| **[Microsoft Edge](../edge/)** | **103** | **103** |
+| **[Bitwarden](../1password-bitwarden/)** | **2022.12.0** | **2022.12.0** |
+| **[WhatsApp](../whatsapp/)** | ❔ Web en Firefox 115 ESR, sin probar | Sin datos |
+| **[Obsidian](../obsidian/)** | **1.1.8** | **1.1.8** |
 | **[Electron](../electron/)** (para tus apps) | 19 (desde Electron 20 pide 10.13) | 19 |
 
 **En resumen:** en Sierra, usa **Firefox 115 ESR**, que sigue recibiendo parches de seguridad. En El Capitan el navegador más nuevo es Firefox 78.15 ESR, sin parches desde octubre de 2021: úsalo para navegar a diario y evita el banco o meter contraseñas en él.

@@ -578,7 +578,7 @@ mac-antiguo/que-funciona/README.md:
 - q: ¿Qué navegador uso en un Mac con High Sierra o Mojave?
   a: Firefox 115 ESR, que sigue recibiendo parches de seguridad hasta marzo de 2027. Chrome se quedó en la versión 116 en esos sistemas.
 - q: ¿Cuál es la última versión de Spotify para mi Mac antiguo?
-  a: 1.1.89.862 en El Capitan y Sierra, 1.2.20.1218 en High Sierra y Mojave, 1.2.37.701 en Catalina, 1.2.66.447 en Big Sur y 1.2.98.301 en Monterey.
+  a: 1.1.89.862 en El Capitan y Sierra, 1.2.20.1218 en High Sierra y Mojave, 1.2.37.701 en Catalina, 1.2.66.447 en Big Sur y 1.2.98.301 en Monterey. En Ventura, la actual.
 - q: ¿Puedo tener el Chrome, Discord o ChatGPT actuales en macOS Catalina?
   a: Sí. Las apps oficiales piden macOS 12 o 13, pero en Catalina hemos adaptado en el propio Mac, con dylibs puente, Chrome 159, Brave 1.101, Discord 0.0.421, la app de ChatGPT 26.12, Claude Desktop 19, Obsidian 1.15, Signal 8.38, Notion 7.48, Postman 12.41 y VS Code 1.151. Todas probadas en macOS 10.15.7, sin GPU. Cada una tiene su guía con los comandos en la lista de Catalina.
 - q: ¿Puedo usar Claude en un Mac antiguo?
@@ -593,7 +593,7 @@ mac-antiguo/que-funciona/README.en.md:
 - q: Which browser should I use on a Mac with High Sierra or Mojave?
   a: Firefox 115 ESR, which still gets security patches until March 2027. Chrome stopped at version 116 on those systems.
 - q: What is the last Spotify version for my old Mac?
-  a: 1.1.89.862 on El Capitan and Sierra, 1.2.20.1218 on High Sierra and Mojave, 1.2.37.701 on Catalina, 1.2.66.447 on Big Sur and 1.2.98.301 on Monterey.
+  a: 1.1.89.862 on El Capitan and Sierra, 1.2.20.1218 on High Sierra and Mojave, 1.2.37.701 on Catalina, 1.2.66.447 on Big Sur and 1.2.98.301 on Monterey. On Ventura, the current one.
 - q: Can I run current Chrome, Discord or ChatGPT on macOS Catalina?
   a: 'Yes. The official apps need macOS 12 or 13, but on Catalina we adapted them on the Mac itself with bridge dylibs: Chrome 159, Brave 1.101, Discord 0.0.421, the ChatGPT app 26.12, Claude Desktop 19, Obsidian 1.15, Signal 8.38, Notion 7.48, Postman 12.41 and VS Code 1.151. All tested on macOS 10.15.7, without GPU. Each one has its guide with the commands in the Catalina list.'
 - q: Can I use Claude on an old Mac?
@@ -630,7 +630,7 @@ mac-antiguo/office/README.md:
 - q: ¿Cuál es la última versión de Office para Mojave o High Sierra?
   a: La 16.54 en Mojave (octubre de 2021) y la 16.43 en High Sierra (noviembre de 2020). En Sierra, la 16.30. No las hemos probado en esos sistemas.
 - q: ¿Y para Big Sur, Monterey o Ventura?
-  a: La 16.77 en Big Sur, la 16.88 en Monterey y la 16.101 en Ventura, según la página de soporte de Microsoft.
+  a: La 16.77 en Big Sur, la 16.89.1 en Monterey (Microsoft cita la 16.88) y la 16.101 en Ventura.
 - q: ¿Funciona Microsoft 365 en un Mac antiguo?
   a: Sí, con la versión que corresponde a tu macOS. Según Microsoft, las apps de Office siguen funcionando aunque tu sistema ya no reciba actualizaciones de Office; lo único que pierdes son las actualizaciones nuevas, también las de seguridad.
 - q: ¿Dónde descargo una versión antigua de Office de forma segura?
@@ -645,7 +645,7 @@ mac-antiguo/office/README.en.md:
 - q: What is the last Office version for Mojave or High Sierra?
   a: 16.54 on Mojave (October 2021) and 16.43 on High Sierra (November 2020). On Sierra, 16.30. We haven't tested them on those systems.
 - q: And for Big Sur, Monterey or Ventura?
-  a: 16.77 on Big Sur, 16.88 on Monterey and 16.101 on Ventura, according to Microsoft's support page.
+  a: 16.77 on Big Sur, 16.89.1 on Monterey (Microsoft names 16.88) and 16.101 on Ventura.
 - q: Does Microsoft 365 work on an old Mac?
   a: Yes, with the version that matches your macOS. According to Microsoft, Office apps keep working even when your system no longer gets Office updates; what you lose is new updates, security ones included.
 - q: Where can I safely download an old version of Office for Mac?
@@ -988,6 +988,216 @@ mac-antiguo/chatgpt-intel/README.en.md:
   a: Yes, adapted on your own Mac with our Catalina guide, tested on a 2013 MacBook Pro. It loses computer use.
 - q: Does this affect Macs with M1, M2 or later?
   a: No. If one of them has the Intel version installed, just install the Apple silicon one.
+mac-antiguo/obsidian/README.md:
+- q: ¿Cuál es la última versión de Obsidian para macOS Monterey?
+  a: El instalador 1.15.1. Desde el 1.16.2 pide macOS 13 Ventura.
+- q: ¿Cuál es la última versión de Obsidian para macOS Big Sur?
+  a: El instalador 1.10.6. El 1.11.4 ya pide macOS 12.
+- q: ¿Funciona Obsidian en macOS Catalina?
+  a: Sí. El último instalador oficial es el 1.7.7, y además hemos adaptado y probado la versión 1.15 en Catalina.
+- q: ¿Funciona Obsidian en Mojave o High Sierra?
+  a: El instalador 1.5.3 admite macOS 10.13 y 10.14. La app de dentro se sigue actualizando sola, aunque alguna función puede pedir un instalador más nuevo.
+- q: ¿Pierdo mis notas si instalo una versión anterior?
+  a: No. Las notas son archivos de texto en una carpeta de tu Mac. Aun así, haz una copia de esa carpeta antes de cambiar de versión.
+mac-antiguo/obsidian/README.en.md:
+- q: What is the last Obsidian version for macOS Monterey?
+  a: The 1.15.1 installer. From 1.16.2 it needs macOS 13 Ventura.
+- q: What is the last Obsidian version for macOS Big Sur?
+  a: The 1.10.6 installer. 1.11.4 already needs macOS 12.
+- q: Does Obsidian work on macOS Catalina?
+  a: Yes. The last official installer is 1.7.7, and we also adapted and tested version 1.15 on Catalina.
+- q: Does Obsidian work on Mojave or High Sierra?
+  a: The 1.5.3 installer accepts macOS 10.13 and 10.14. The app inside keeps updating itself, although some features may ask for a newer installer.
+- q: Do I lose my notes if I install an earlier version?
+  a: No. Notes are text files in a folder on your Mac. Still, back up that folder before you change versions.
+mac-antiguo/1password-bitwarden/README.md:
+- q: ¿Cuál es la última versión de Bitwarden para macOS Catalina?
+  a: La 2024.12.1. Desde la 2025.1.0 pide macOS 11.
+- q: ¿Cuál es la última versión de Bitwarden para macOS Monterey?
+  a: La 2026.11.0. La 2026.11.1 ya pide macOS 13.
+- q: ¿Funciona 1Password 8 en macOS Catalina o Big Sur?
+  a: 'El actual no: pide macOS 12. La 8.10.60, de febrero de 2025, es la última anterior al cambio que tenemos localizada. No la hemos probado.'
+- q: ¿Pierdo mis contraseñas si la app no abre?
+  a: No. Están cifradas en tu cuenta. Puedes verlas en la web de Bitwarden o de 1Password con tus datos de acceso.
+- q: ¿Es seguro usar una versión antigua de un gestor de contraseñas?
+  a: Es menos seguro que la actual, porque no recibe arreglos. Si puedes, usa la extensión con un Firefox al día y deja la app antigua solo para consultar.
+mac-antiguo/1password-bitwarden/README.en.md:
+- q: What is the last Bitwarden version for macOS Catalina?
+  a: 2024.12.1. From 2025.1.0 it needs macOS 11.
+- q: What is the last Bitwarden version for macOS Monterey?
+  a: 2026.11.0. 2026.11.1 already needs macOS 13.
+- q: Does 1Password 8 work on macOS Catalina or Big Sur?
+  a: 'Not the current one: it needs macOS 12. 8.10.60, from February 2025, is the last one before the change that we located. We have not tested it.'
+- q: Do I lose my passwords if the app won't open?
+  a: No. They are encrypted in your account. You can see them on the Bitwarden or 1Password website with your sign-in details.
+- q: Is it safe to use an old version of a password manager?
+  a: It is less safe than the current one, because it gets no fixes. If you can, use the extension in an up-to-date Firefox and keep the old app only for lookups.
+mac-antiguo/brave/README.md:
+- q: ¿Cuál es la última versión de Brave para macOS Big Sur?
+  a: La 1.80.125, con Chromium 138. Lo dice la propia ayuda de Brave.
+- q: ¿Cuál es la última versión de Brave para macOS Monterey?
+  a: La 1.92.144, con Chromium 150. La 1.93, de julio de 2026, ya pide macOS 13.
+- q: ¿Cuál es la última versión de Brave para macOS Catalina?
+  a: La oficial es la 1.69.168. También puedes adaptar la actual en tu Mac con la guía de esta web.
+- q: ¿Funciona Brave en Mojave o High Sierra?
+  a: Sí, la 1.57.64. Es de septiembre de 2023 y no recibe parches de seguridad.
+- q: ¿Dónde están las versiones antiguas de Brave?
+  a: En la página de versiones de Brave en GitHub, que es la oficial. No hace falta descargarlas de otras webs.
+mac-antiguo/brave/README.en.md:
+- q: What is the last Brave version for macOS Big Sur?
+  a: 1.80.125, with Chromium 138. Brave's own help page says so.
+- q: What is the last Brave version for macOS Monterey?
+  a: 1.92.144, with Chromium 150. 1.93, from July 2026, already needs macOS 13.
+- q: What is the last Brave version for macOS Catalina?
+  a: The official one is 1.69.168. You can also adapt the current one on your Mac with this site's guide.
+- q: Does Brave work on Mojave or High Sierra?
+  a: Yes, 1.57.64. It is from September 2023 and gets no security patches.
+- q: Where are the old Brave versions?
+  a: On Brave's releases page on GitHub, which is the official one. You don't need to download them from other sites.
+mac-antiguo/edge/README.md:
+- q: ¿Por qué Microsoft Edge no abre en macOS Monterey?
+  a: 'Porque se ha actualizado a la versión 151 o posterior, que pide macOS 13. La última para Monterey es la 150: instálala encima.'
+- q: ¿Cuál es la última versión de Edge para macOS Big Sur?
+  a: La 138. Según Microsoft, macOS 11 tuvo soporte de Edge 129 a Edge 138.
+- q: ¿Cuál es la última versión de Edge para macOS Catalina?
+  a: La 128, porque Chromium 129 ya pide macOS 11.
+- q: ¿Pierdo los favoritos al instalar una versión anterior?
+  a: 'No deberías: están en una carpeta aparte de tu usuario. Haz una copia antes, porque un Edge antiguo puede no abrir un perfil creado por uno más nuevo.'
+- q: ¿Es seguro seguir con Edge 150 en Monterey?
+  a: Funciona, pero ya no recibe parches. Para el banco o las compras es más seguro el Firefox actual, que sigue admitiendo Monterey.
+mac-antiguo/edge/README.en.md:
+- q: Why won't Microsoft Edge open on macOS Monterey?
+  a: 'Because it updated to version 151 or later, which needs macOS 13. The last one for Monterey is 150: install it over the top.'
+- q: What is the last Edge version for macOS Big Sur?
+  a: 138. According to Microsoft, macOS 11 was supported from Edge 129 to Edge 138.
+- q: What is the last Edge version for macOS Catalina?
+  a: 128, because Chromium 129 already needs macOS 11.
+- q: Do I lose my favorites if I install an earlier version?
+  a: 'You shouldn''t: they are in a separate folder in your user account. Back it up first, because an old Edge may not open a profile created by a newer one.'
+- q: Is it safe to stay on Edge 150 on Monterey?
+  a: It works, but it gets no more patches. For banking or shopping, current Firefox is safer and still supports Monterey.
+mac-antiguo/opera-vivaldi/README.md:
+- q: ¿Cuál es la última versión de Opera para macOS Catalina?
+  a: Opera 114, con Chromium 128. Nosotros enlazamos la 114.0.5282.222.
+- q: ¿Cuál es la última versión de Opera para macOS Big Sur?
+  a: Opera 122. La 123 usa Chromium 139 y ya no abre en macOS 11.
+- q: ¿Cuál es la última versión de Vivaldi para macOS Monterey?
+  a: Vivaldi 8.1. Desde la 8.2, de septiembre de 2026, pide macOS 13.
+- q: ¿Cuál es la última versión de Vivaldi para macOS Catalina?
+  a: Vivaldi 6.9.3447.55. La 7.0 pide macOS 11.
+- q: ¿Son seguras estas versiones?
+  a: Abren, pero no reciben parches de seguridad. En Catalina, Big Sur y Monterey el Firefox actual sí los recibe.
+mac-antiguo/opera-vivaldi/README.en.md:
+- q: What is the last Opera version for macOS Catalina?
+  a: Opera 114, with Chromium 128. We link 114.0.5282.222.
+- q: What is the last Opera version for macOS Big Sur?
+  a: Opera 122. Opera 123 uses Chromium 139 and no longer opens on macOS 11.
+- q: What is the last Vivaldi version for macOS Monterey?
+  a: Vivaldi 8.1. From 8.2, released in September 2026, it needs macOS 13.
+- q: What is the last Vivaldi version for macOS Catalina?
+  a: Vivaldi 6.9.3447.55. Version 7.0 needs macOS 11.
+- q: Are these versions safe?
+  a: They open, but they get no security patches. On Catalina, Big Sur and Monterey, current Firefox does.
+mac-antiguo/whatsapp/README.md:
+- q: ¿Funciona WhatsApp en macOS Catalina?
+  a: La app oficial no, porque pide macOS 12.1. Sí funciona WhatsApp Web, en Firefox o como app propia con la guía de esta web.
+- q: ¿Funciona la app de WhatsApp en macOS Big Sur?
+  a: Ya no. Desde 2025 pide macOS 12. Usa WhatsApp Web en el Firefox actual.
+- q: ¿Qué macOS pide WhatsApp para Mac?
+  a: macOS 12.1 Monterey o posterior, según el Centro de ayuda de WhatsApp.
+- q: ¿Puedo descargar una versión antigua de WhatsApp para Mac?
+  a: 'No sirve: las versiones antiguas dejan de conectar y piden actualizar. Tampoco es seguro bajarlas de otras webs.'
+- q: ¿Funciona WhatsApp en High Sierra o Mojave?
+  a: La app no. WhatsApp Web podría abrir en Firefox 115 ESR, pero no lo hemos probado y WhatsApp solo garantiza los navegadores actuales.
+mac-antiguo/whatsapp/README.en.md:
+- q: Does WhatsApp work on macOS Catalina?
+  a: Not the official app, because it needs macOS 12.1. WhatsApp Web does work, in Firefox or as its own app with this site's guide.
+- q: Does the WhatsApp app work on macOS Big Sur?
+  a: Not any more. Since 2025 it needs macOS 12. Use WhatsApp Web in current Firefox.
+- q: Which macOS does WhatsApp for Mac need?
+  a: macOS 12.1 Monterey or later, according to the WhatsApp Help Center.
+- q: Can I download an old version of WhatsApp for Mac?
+  a: 'It won''t help: old versions stop connecting and ask you to update. Getting them from other sites isn''t safe either.'
+- q: Does WhatsApp work on High Sierra or Mojave?
+  a: Not the app. WhatsApp Web might open in Firefox 115 ESR, but we have not tested it and WhatsApp only promises current browsers.
+mac-antiguo/signal/README.md:
+- q: ¿Funciona Signal en macOS Monterey?
+  a: 'La versión actual no: desde la 8.28.0 pide macOS 13. La última para Monterey fue la 8.27.0, de septiembre de 2026, que caducó a los 91 días.'
+- q: ¿Funciona Signal en macOS Catalina?
+  a: El oficial no. Con la guía de esta web, el Signal 8.38 funciona en Catalina hasta vincular el móvil; no hemos probado las llamadas.
+- q: ¿Por qué Signal dice que mi versión ha caducado?
+  a: Porque cada versión tiene fecha de caducidad. Hay que instalar una más nueva, y la nueva puede pedir un macOS que tú no tienes.
+- q: ¿Puedo cambiar la fecha del Mac para que no caduque?
+  a: 'No lo recomendamos: con la fecha mal fallan las páginas web seguras y otras apps.'
+- q: ¿Pierdo mis chats si Signal deja de abrir en el Mac?
+  a: No. Los tienes en el móvil, que es el dispositivo principal.
+mac-antiguo/signal/README.en.md:
+- q: Does Signal work on macOS Monterey?
+  a: 'Not the current version: since 8.28.0 it needs macOS 13. The last one for Monterey was 8.27.0, from September 2026, which expired after 91 days.'
+- q: Does Signal work on macOS Catalina?
+  a: Not the official one. With this site's guide, Signal 8.38 runs on Catalina up to linking your phone; we have not tested calls.
+- q: Why does Signal say my version has expired?
+  a: Because every version has an expiry date. You have to install a newer one, and the newer one may need a macOS you don't have.
+- q: Can I change the Mac's date so it doesn't expire?
+  a: 'We don''t recommend it: with a wrong date, secure websites and other apps fail.'
+- q: Do I lose my chats if Signal stops opening on the Mac?
+  a: No. They are on your phone, which is the main device.
+mac-antiguo/notion/README.md:
+- q: ¿Cuál es la última versión de Notion para macOS Monterey?
+  a: La 7.37.1, de octubre de 2026. La 7.38.1 ya pide macOS 13.
+- q: ¿Cuál es la última versión de Notion para macOS Big Sur?
+  a: La 6.4.0. La 7.0.0, de enero de 2026, pide macOS 12.
+- q: ¿Funciona Notion en macOS Catalina?
+  a: Sí. La última app oficial es la 4.1.2, en Firefox va la web, y además hemos adaptado la 7.48 en Catalina.
+- q: ¿Pierdo mis páginas si cambio de versión?
+  a: No. Están en los servidores de Notion. Solo asegúrate de que lo último que escribiste sin conexión se haya sincronizado.
+- q: ¿Y Notion Calendar?
+  a: 'Es otra app con otros requisitos: Notion dice que admite macOS 11 o posterior.'
+mac-antiguo/notion/README.en.md:
+- q: What is the last Notion version for macOS Monterey?
+  a: 7.37.1, from October 2026. 7.38.1 already needs macOS 13.
+- q: What is the last Notion version for macOS Big Sur?
+  a: 6.4.0. 7.0.0, from January 2026, needs macOS 12.
+- q: Does Notion work on macOS Catalina?
+  a: Yes. The last official app is 4.1.2, the web version runs in Firefox, and we also adapted 7.48 on Catalina.
+- q: Do I lose my pages if I change versions?
+  a: No. They are on Notion's servers. Just make sure the last thing you wrote offline has synced.
+- q: What about Notion Calendar?
+  a: 'It is a separate app with other requirements: Notion says it supports macOS 11 or later.'
+mac-antiguo/ventura/README.md:
+- q: ¿Ventura todavía sirve en 2026?
+  a: 'Sí. La mayoría de las apps siguen al día en macOS 13: Chrome, Firefox, Spotify, Discord, Zoom, WhatsApp o Claude. Las que ya no, como Office o Docker, tienen una última versión que sigue funcionando. Apple ya no publica parches de seguridad para Ventura, así que mantén el navegador al día.'
+- q: ¿Cuál es la última versión de Office para macOS Ventura?
+  a: La 16.101, de septiembre de 2025. La 16.102 pide macOS 14. El enlace al instalador oficial está en la página de Office.
+- q: ¿Funciona Claude Code en macOS Ventura?
+  a: 'Sí, el oficial: Claude Code y Claude Desktop piden macOS 13 o posterior.'
+- q: ¿Por qué no se abre Slack en mi Mac con Ventura?
+  a: 'Slack dejó de admitir macOS 13 en noviembre de 2026. Úsalo en la web con Firefox o Chrome al día: ver Slack.'
+- q: ¿Cuál es el último Xcode para macOS 13 Ventura?
+  a: Xcode 15.2, que necesita macOS 13.5. Xcode 15.3 ya pide macOS 14.
+- q: ¿Qué Photoshop va en Ventura?
+  a: Photoshop 26 (2025). El de 2026 pide macOS 14. Ver Photoshop.
+- q: ¿Hasta cuándo funcionará Chrome en Ventura?
+  a: Google no ha anunciado una fecha. Chrome 151 dejó Monterey en julio de 2026 y desde entonces pide macOS 13, así que Ventura es el siguiente de la lista.
+- q: ¿Cuál es el último Safari para Ventura?
+  a: Safari 18.6. Safari 26 pide macOS 14 o posterior.
+mac-antiguo/ventura/README.en.md:
+- q: Is Ventura still usable in 2026?
+  a: 'Yes. Most apps are still current on macOS 13: Chrome, Firefox, Spotify, Discord, Zoom, WhatsApp or Claude. The ones that left, such as Office or Docker, have a last version that keeps working. Apple no longer ships security patches for Ventura, so keep your browser up to date.'
+- q: What is the last version of Office for macOS Ventura?
+  a: 16.101, from September 2025. 16.102 needs macOS 14. The link to the official installer is on the Office page.
+- q: Does Claude Code work on macOS Ventura?
+  a: 'Yes, the official one: Claude Code and Claude Desktop need macOS 13 or later.'
+- q: Why won't Slack open on my Ventura Mac?
+  a: 'Slack stopped supporting macOS 13 in November 2026. Use it on the web in an up-to-date Firefox or Chrome: see Slack.'
+- q: What is the last Xcode for macOS 13 Ventura?
+  a: Xcode 15.2, which needs macOS 13.5. Xcode 15.3 already needs macOS 14.
+- q: Which Photoshop runs on Ventura?
+  a: Photoshop 26 (2025). The 2026 release needs macOS 14. See Photoshop.
+- q: How long will Chrome work on Ventura?
+  a: Google hasn't announced a date. Chrome 151 dropped Monterey in July 2026 and has asked for macOS 13 since then, so Ventura is next in line.
+- q: What is the last Safari for Ventura?
+  a: Safari 18.6. Safari 26 needs macOS 14 or later.
 macos-catalina/claude-code/README.md:
 - q: ¿Funciona Claude Code en macOS Catalina?
   a: Sí. La versión oficial pide macOS 13, pero en macOS 10.15.7 Catalina el binario nativo oficial (probado con la 2.1.355, diciembre de 2026) funciona enlazado a tres dylibs puente que actualizar-claude-code.sh compila en tu propio Mac, y responde con Claude Opus 5.6. Sin actualizar macOS y sin tocar SIP.
@@ -1322,22 +1532,22 @@ macos-catalina/control-desde-movil/README.en.md:
   a: Run claude remote-control --name "My MacBook" on the Mac. When it says Connected, open Code on your phone, start a new session and pick that environment.
 macos-catalina/whatsapp/README.md:
 - q: ¿Hay WhatsApp para macOS Catalina?
-  a: 'No hay versión oficial: la app de WhatsApp para Mac pide macOS 11 Big Sur. Lo que sí funciona en Catalina es WhatsApp Web oficial dentro de una app propia hecha con Electron 32.3.3, que probamos en un MacBook Pro de 2013 con macOS 10.15.7.'
+  a: 'No hay versión oficial: la app de WhatsApp para Mac pide macOS 12.1. Lo que sí funciona en Catalina es WhatsApp Web oficial dentro de una app propia hecha con Electron 32.3.3, que probamos en un MacBook Pro de 2013 con macOS 10.15.7.'
 - q: ¿Es seguro? ¿Es un WhatsApp modificado?
   a: 'No es un cliente modificado: la ventana carga web.whatsapp.com, el WhatsApp Web oficial, con su cifrado de extremo a extremo. El código propio son unas 100 líneas (app/main.js) que puedes leer, y Electron se descarga de su GitHub oficial con el SHA-256 comprobado.'
 - q: ¿Por qué no funciona la app de whatsapp.com en Catalina?
-  a: Porque es una app nativa nueva que exige macOS 11 o posterior. La antigua WhatsApp Desktop de Electron ya no existe y las copias viejas se actualizan solas y dejan de abrir.
+  a: Porque es una app nativa nueva que exige macOS 12.1 o posterior. La antigua WhatsApp Desktop de Electron ya no existe y las copias viejas se actualizan solas y dejan de abrir.
 - q: ¿Tengo notificaciones y contador de mensajes?
   a: Sí. La app pide permiso de notificaciones la primera vez y pone el número de mensajes sin leer en el icono del Dock.
 - q: ¿Puedo mandar notas de voz?
   a: Sí, la app deja usar el micrófono; macOS te pedirá permiso la primera vez.
 macos-catalina/whatsapp/README.en.md:
 - q: Is there WhatsApp for macOS Catalina?
-  a: 'There''s no official version: the WhatsApp app for Mac needs macOS 11 Big Sur. What does work on Catalina is the official WhatsApp Web inside an app built with Electron 32.3.3, which we tested on a 2013 MacBook Pro running macOS 10.15.7.'
+  a: 'There''s no official version: the WhatsApp app for Mac needs macOS 12.1. What does work on Catalina is the official WhatsApp Web inside an app built with Electron 32.3.3, which we tested on a 2013 MacBook Pro running macOS 10.15.7.'
 - q: Is it safe? Is it a modified WhatsApp?
   a: 'It isn''t a modified client: the window loads web.whatsapp.com, the official WhatsApp Web, with its end-to-end encryption. Our own code is about 100 lines (app/main.js) you can read, and Electron is downloaded from its official GitHub with the SHA-256 checked.'
 - q: Why doesn't the whatsapp.com app work on Catalina?
-  a: Because it's a new native app that requires macOS 11 or later. The old Electron WhatsApp Desktop no longer exists, and old copies update themselves and stop opening.
+  a: Because it's a new native app that requires macOS 12.1 or later. The old Electron WhatsApp Desktop no longer exists, and old copies update themselves and stop opening.
 - q: Do I get notifications and an unread count?
   a: Yes. The app asks for notification permission the first time and shows the unread count on its Dock icon.
 - q: Can I send voice notes?

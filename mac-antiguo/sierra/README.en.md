@@ -4,7 +4,7 @@
 
 > **Status: 📚 reference.** The last version of **Chrome, Firefox, Spotify, VS Code, GitHub Desktop and Claude** that runs on **macOS 10.12 Sierra** and **OS X 10.11 El Capitan**, the systems of many 2008–2010 Macs, without upgrading. It comes from each vendor's official notes and source code ([sources](#sources)); nothing here is tested on Sierra or El Capitan, and it says so.
 
-**All 41 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1012-sierra).
+**All 46 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1012-sierra).
 
 ## Last version of each app on Sierra and El Capitan
 
@@ -35,6 +35,11 @@
 | **[HandBrake](../vlc/README.en.md)** | **1.4.2** | **1.4.2** |
 | **[Dropbox](../dropbox-google-drive/README.en.md)** | ❌ No longer | ❌ No longer (since October 2022) |
 | **[Google Drive for desktop](../dropbox-google-drive/README.en.md)** | ❌ No longer (use the website) | ❌ No longer (use the website) |
+| **[Brave](../brave/README.en.md)** | **1.41.100** | **1.41.100** |
+| **[Microsoft Edge](../edge/README.en.md)** | **103** | **103** |
+| **[Bitwarden](../1password-bitwarden/README.en.md)** | **2022.12.0** | **2022.12.0** |
+| **[WhatsApp](../whatsapp/README.en.md)** | ❔ Web in Firefox 115 ESR, untested | No data |
+| **[Obsidian](../obsidian/README.en.md)** | **1.1.8** | **1.1.8** |
 | **[Electron](../electron/README.en.md)** (for your own apps) | 19 (Electron 20 and later need 10.13) | 19 |
 
 **In short:** on Sierra, use **Firefox 115 ESR**, which still gets security patches. On El Capitan the newest browser is Firefox 78.15 ESR, with no patches since October 2021: use it for everyday browsing and avoid banking or entering passwords on it.
