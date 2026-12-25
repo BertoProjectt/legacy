@@ -550,7 +550,9 @@ mac-antiguo/displaylink/README.md:
 - q: ¿Cuál es el último driver de DisplayLink para Mojave?
   a: DisplayLink 5.2.6, que pide macOS 10.14. La versión anterior, 5.2.5, también sirve.
 - q: ¿Por qué no se instala el DisplayLink de la web en mi Mac antiguo?
-  a: Porque el instalador actual, DisplayLink Manager 14.2.0, pide macOS 12.3 o posterior. En un Mac antiguo hay que usar el driver de su sistema, de la tabla de arriba.
+  a: Porque los instaladores recientes, como DisplayLink Manager 14.2.0, piden macOS 12.3 o posterior. En un Mac antiguo hay que usar el driver de su sistema, de la tabla de arriba.
+- q: ¿Dónde descargo los drivers antiguos de DisplayLink para Mac?
+  a: En la web oficial de DisplayLink, que aún guarda la 2.2, 2.6, 3.1.1, 4.3.1, 5.2.6 y las Manager 1.5, 1.9 y 1.11. La tabla de arriba enlaza a cada una. La 1.4 viene en el paquete de drivers para Mac de StarTech.
 - q: ¿Cómo sé que mi instalador antiguo de DisplayLink es auténtico?
   a: 'Comprueba que su SHA-256 coincide con el de esta página y que pkgutil --check-signature dice Developer ID Installer: DisplayLink Corp (73YQY62QM3).'
 mac-antiguo/displaylink/README.en.md:
@@ -561,7 +563,9 @@ mac-antiguo/displaylink/README.en.md:
 - q: What is the last DisplayLink driver for Mojave?
   a: DisplayLink 5.2.6, which needs macOS 10.14. The previous version, 5.2.5, also works.
 - q: Why won't the DisplayLink installer from the website install on my old Mac?
-  a: Because the current installer, DisplayLink Manager 14.2.0, needs macOS 12.3 or later. An old Mac needs the driver for its system, from the table above.
+  a: Because recent installers, such as DisplayLink Manager 14.2.0, need macOS 12.3 or later. An old Mac needs the driver for its system, from the table above.
+- q: Where can I download old DisplayLink drivers for Mac?
+  a: From DisplayLink's official site, which still keeps 2.2, 2.6, 3.1.1, 4.3.1, 5.2.6 and Manager 1.5, 1.9 and 1.11. The table above links to each one. 1.4 comes in StarTech's Mac driver package.
 - q: How do I know my old DisplayLink installer is genuine?
   a: 'Check that its SHA-256 matches this page and that pkgutil --check-signature says Developer ID Installer: DisplayLink Corp (73YQY62QM3).'
 mac-antiguo/electron/README.md:
