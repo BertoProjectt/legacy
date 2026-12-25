@@ -7,7 +7,7 @@
 <details class="ficha" markdown="1">
 <summary>Ficha y más detalles</summary>
 
-(al final se prefirieron los iconos originales). Queda documentado por si alguien lo quiere: pone a las apps de terceros un icono con la forma redondeada ("squircle") que usa macOS desde Big Sur, sin tocar la app.
+En nuestro Mac al final preferimos los iconos originales; queda aquí por si alguien lo quiere. Pone a las apps de terceros un icono con la forma redondeada ("squircle") que usa macOS desde Big Sur, sin tocar la app.
 
 | Ficha | |
 |---|---|

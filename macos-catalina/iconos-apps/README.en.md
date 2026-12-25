@@ -7,7 +7,7 @@
 <details class="ficha" markdown="1">
 <summary>Fact sheet and more details</summary>
 
-(the originals were preferred). Gives third-party apps a Big Sur "squircle" icon without modifying the app.
+On our Mac we went back to the original icons; this stays here in case you want it. It gives third-party apps a Big Sur "squircle" icon without modifying the app.
 
 | Fact sheet | |
 |---|---|

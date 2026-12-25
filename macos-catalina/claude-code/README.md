@@ -2,12 +2,12 @@
 
 [English version](README.en.md) · ¿Otra versión de macOS? Ver [Claude Code en Big Sur, Monterey, Mojave…](../../mac-antiguo/claude-code/)
 
-> **Estado: ✅ funciona.** Claude Code con **Opus 5.6** en la terminal y en VS Code, **sin actualizar macOS**.
-
-> **Probado el 22 de diciembre de 2026: Opus 5.6 y Sonnet 5.6 funcionan en Catalina.** Necesitan Claude Code **2.1.354 o superior**; lo hemos ejecutado con la **2.1.355** en macOS 10.15.7, y Opus 5.6 también usando herramientas (ejecutar un comando y leer el resultado). Vuelve a ejecutar [`actualizar-claude-code.sh`](actualizar-claude-code.sh), comprueba `claude --version` y lanza `claude --model claude-opus-5-6` o `claude --model claude-sonnet-5-6`. Si algo falla, vuelve a la anterior con `bash actualizar-claude-code.sh 2.1.337`.
+> **Estado: ✅ funciona.** Claude Code con **Opus 5.6** en la terminal y en VS Code. Pide la versión **2.1.354 o superior**.
 
 <details class="ficha" markdown="1">
 <summary>Ficha y más detalles</summary>
+
+**Probado el 22 de diciembre de 2026: Opus 5.6 y Sonnet 5.6 funcionan en Catalina.** Necesitan Claude Code **2.1.354 o superior**; lo hemos ejecutado con la **2.1.355** en macOS 10.15.7, y Opus 5.6 también usando herramientas (ejecutar un comando y leer el resultado). Vuelve a ejecutar [`actualizar-claude-code.sh`](actualizar-claude-code.sh), comprueba `claude --version` y lanza `claude --model claude-opus-5-6` o `claude --model claude-sonnet-5-6`. Si algo falla, vuelve a la anterior con `bash actualizar-claude-code.sh 2.1.337`.
 
 Claude Code en la terminal y en VS Code en un Mac con macOS 10.15 Catalina, **sin actualizar el sistema**. Probado con **Opus 5.6**, Sonnet 5.6, Haiku 5.5 y Opus 5.5 en Claude Code **2.1.355**.
 

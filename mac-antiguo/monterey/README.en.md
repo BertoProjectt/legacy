@@ -6,7 +6,7 @@
 
 **All 67 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-12-monterey).
 
-> **Want the current version of an app that asks for macOS 13 (Chrome, Discord, Signal, Notion, the ChatGPT app…)?** On Catalina we adapted them with bridge dylibs ([see the list](../../macos-catalina/README.en.md)). On Monterey fewer functions are missing, and [the adaptation prompt](../adaptar/README.en.md) tells Claude Code how to do the same. Untested on Monterey.
+> **Want the current Chrome, Discord or ChatGPT?** On Catalina [we adapted them](../../macos-catalina/README.en.md). To try it on Monterey, use [the prompt that adapts a guide](../adaptar/README.en.md).
 
 ## Last version of each app on Monterey
 
