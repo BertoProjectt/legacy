@@ -13,8 +13,8 @@
 | **Claude Code** (pide oficialmente macOS 13) | ❔ **2.1.112** con Node 20, solo modelos anteriores. Sin probar en un Mac ([ver](../claude-code/)) |
 | **Claude Desktop** (oficial pide macOS 13) | ❌ No hay port: Electron 32 pide 10.15. Usa claude.ai en Firefox 115 ESR ([ver](../claude-desktop/)) |
 | **Google Chrome** | 116.0.5845.187 · [.dmg de Google](https://dl.google.com/release2/chrome/acmm55cy3sg73rcub4rfcdfjjmza_116.0.5845.187/GoogleChrome-116.0.5845.187.dmg) ([ver](../navegadores/)) |
-| **Firefox** | 115 ESR (parches hasta marzo de 2027) |
-| **VS Code** | 1.85 ([ver](../vscode/)) |
+| **Firefox** | 115 ESR (parches hasta marzo de 2027) · [.dmg](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/mac/es-ES/Firefox%20115.47.0esr.dmg) |
+| **VS Code** | 1.85.2 ([ver](../vscode/)) · [Intel](https://update.code.visualstudio.com/1.85.2/darwin/stable) |
 | **Spotify** | **1.2.20.1218** ([ver](../spotify/)) |
 | **GitHub Desktop** | **3.3.13** ([ver](../github/)) · [.zip](https://desktop.githubusercontent.com/releases/3.3.13-1b0804db/GitHubDesktop-x64.zip) |
 | **GitHub CLI (`gh`)** | ❔ Sin probar (Go 1.21 y posteriores piden 10.15 oficialmente) |

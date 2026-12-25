@@ -13,8 +13,8 @@
 | **Claude Code** (officially needs macOS 13) | ❌ Hard: it needs Node 18, which quits on High Sierra with `___chkstk_darwin` ([see](../claude-code/README.en.md)) |
 | **Claude Desktop** (official needs macOS 13) | ❌ No port: Electron 32 needs 10.15. Use claude.ai in Firefox 115 ESR ([see](../claude-desktop/README.en.md)) |
 | **Google Chrome** | 116.0.5845.187 · [.dmg from Google](https://dl.google.com/release2/chrome/acmm55cy3sg73rcub4rfcdfjjmza_116.0.5845.187/GoogleChrome-116.0.5845.187.dmg) ([see](../navegadores/README.en.md)) |
-| **Firefox** | 115 ESR (patches until March 2027) |
-| **VS Code** | 1.85 ([see](../vscode/README.en.md)) |
+| **Firefox** | 115 ESR (patches until March 2027) · [.dmg](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/mac/en-US/Firefox%20115.47.0esr.dmg) |
+| **VS Code** | 1.85.2 ([see](../vscode/README.en.md)) · [Intel](https://update.code.visualstudio.com/1.85.2/darwin/stable) |
 | **Spotify** | **1.2.20.1218** ([see](../spotify/README.en.md)) |
 | **GitHub Desktop** | **3.3.13** ([see](../github/README.en.md)) · [.zip](https://desktop.githubusercontent.com/releases/3.3.13-1b0804db/GitHubDesktop-x64.zip) |
 | **GitHub CLI (`gh`)** | ❔ Untested (Go 1.21 and later officially need 10.15) |

@@ -14,7 +14,7 @@
 
 | Browser | Last on Windows 7, 8 and 8.1 | Still patched? | Windows 10 |
 |---|---|---|---|
-| **Firefox** | **115 ESR** | ✅ Until March 2027 | ✅ Current |
+| **Firefox** | **115 ESR** · [64-bit](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/win64/en-US/Firefox%20Setup%20115.47.0esr.exe) · [32-bit](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/win32/en-US/Firefox%20Setup%20115.47.0esr.exe) | ✅ Until March 2027 | ✅ Current |
 | **Chrome** | [109](#download-chrome-109-from-google) (January 2023) | ❌ | ✅ Current, no end date |
 | **Edge** | 109 (January 2023) | ❌ | ✅ Current |
 | **Opera** | 95 (February 2023) | ❌ | ✅ Current |

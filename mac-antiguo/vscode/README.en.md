@@ -10,11 +10,11 @@
 
 | macOS | Last VS Code | Source |
 |---|---|---|
-| **10.11 El Capitan / 10.12 Sierra** | **1.77** (March 2023) | Last one on Electron 19 ([see](../sierra/README.en.md)) |
-| **10.13 High Sierra / 10.14 Mojave** | **1.85** (November 2023) | [1.85 release notes](https://code.visualstudio.com/updates/v1_85) |
-| **10.15 Catalina** | **1.97.2 Intel** (`darwin`) or **1.94.2** universal | ✅ Tested: [Catalina guide](../../macos-catalina/vscode/README.en.md) |
-| **11 Big Sur** | **1.106** | [VS Code FAQ](https://code.visualstudio.com/docs/supporting/faq) |
-| **12 Monterey** | **1.151** (December 2026) still installs, unsupported by Microsoft | The app declares macOS 12.0 as its minimum, but [Microsoft](https://code.visualstudio.com/updates/v1_151) no longer supports macOS 13 and 14, or anything older |
+| **10.11 El Capitan / 10.12 Sierra** | **1.77.3** · [Intel](https://update.code.visualstudio.com/1.77.3/darwin/stable) (March 2023) | Last one on Electron 19 ([see](../sierra/README.en.md)) |
+| **10.13 High Sierra / 10.14 Mojave** | **1.85.2** · [Intel](https://update.code.visualstudio.com/1.85.2/darwin/stable) (November 2023) | [1.85 release notes](https://code.visualstudio.com/updates/v1_85) |
+| **10.15 Catalina** | **1.97.2** · [Intel](https://update.code.visualstudio.com/1.97.2/darwin/stable), or **1.94.2** universal | ✅ Tested: [Catalina guide](../../macos-catalina/vscode/README.en.md) |
+| **11 Big Sur** | **1.106.3** · [Intel](https://update.code.visualstudio.com/1.106.3/darwin/stable) · [M1](https://update.code.visualstudio.com/1.106.3/darwin-arm64/stable) | [VS Code FAQ](https://code.visualstudio.com/docs/supporting/faq) |
+| **12 Monterey** | **1.151.1** · [Intel](https://update.code.visualstudio.com/1.151.1/darwin/stable) · [M1](https://update.code.visualstudio.com/1.151.1/darwin-arm64/stable) (December 2026) still installs, unsupported by Microsoft | The app declares macOS 12.0 as its minimum, but [Microsoft](https://code.visualstudio.com/updates/v1_151) no longer supports macOS 13 and 14, or anything older |
 | **13 Ventura / 14 Sonoma** | **1.150** is the last supported one | [VS Code FAQ](https://code.visualstudio.com/docs/supporting/faq) |
 
 **What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.
@@ -41,7 +41,7 @@ Each VS Code ships an Electron, and each Electron stops working on some macOS: t
 Microsoft keeps every release at `update.code.visualstudio.com/<version>/<platform>/stable`. `darwin` is Intel, `darwin-universal` is universal:
 
 ```bash
-VERSION=1.94.2            # 1.97.2 with darwin on Catalina; a 1.85.x on Mojave/High Sierra; a 1.106.x on Big Sur
+VERSION=1.94.2
 cd "$(mktemp -d)"
 curl -fL -o vscode.zip "https://update.code.visualstudio.com/$VERSION/darwin-universal/stable"
 unzip -q vscode.zip
@@ -52,6 +52,16 @@ codesign -dvv "Visual Studio Code.app" 2>&1 | grep -E 'Authority=Developer ID|Te
 Check that `LSMinimumSystemVersion` isn't above your macOS and that the signature is Microsoft's before moving it to Applications. For the exact last patch number of a release (for example the last 1.85.x or 1.106.x), see its [release notes](https://code.visualstudio.com/updates).
 
 > On Catalina, the **universal** 1.97.2 asked for macOS 12.0; the **Intel** build (`darwin`) opened. If in doubt, use 1.94.2.
+
+**With the browser:** the links in the table above download the `.zip` from Microsoft. Open it and move **Visual Studio Code** to **Applications**. To check a file, use `shasum -a 256` and compare it with these codes, taken from Homebrew's history:
+
+| Version | SHA-256 |
+|---|---|
+| 1.77.3 (Intel) | `7c866c3dc24f3e1a7b511249f43d60e331ab290f632677bca993dab80b604388` |
+| 1.85.2 (Intel) | `330cdfd8ff41a703c0ad09d7c523cfdeeddaf56b1220ebe61d7d22ff4e40e1b3` |
+| 1.97.2 (Intel) | `cfe48cf7bce34830cb7a20ee7b5e8fbe575fe95a47ef49f62dce8ccf3087dd89` |
+| 1.106.3 (Intel) | `c41872149a205f3a3be3e5d3a8f04920407a0762531e607f78dc93f4d4813cda` |
+| 1.151.1 (Intel) | `fefeda8bc56185c816290a444ec71713c9e3f4d1c32c609ba05a5dd73f57d1af` |
 
 ## Block updates
 

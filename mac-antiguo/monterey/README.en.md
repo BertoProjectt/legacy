@@ -16,7 +16,7 @@
 | **Claude Desktop** (official needs macOS 13) | ❔ Untested: the Catalina port (Electron 32) should start ([see](../claude-desktop/README.en.md)) |
 | **Google Chrome** | 150.0.7871.125 · [.dmg from Google](https://dl.google.com/release2/chrome/kjpfr4hhda65lyoxi6u4o42bke_150.0.7871.125/GoogleChrome-150.0.7871.125.dmg) ([see](../navegadores/README.en.md)) |
 | **Firefox** | Current |
-| **VS Code** | 1.151: still declares macOS 12.0, but unsupported by Microsoft ([see](../vscode/README.en.md)) |
+| **VS Code** | 1.151.1: still declares macOS 12.0, but unsupported by Microsoft ([see](../vscode/README.en.md)) · [Intel](https://update.code.visualstudio.com/1.151.1/darwin/stable) · [M1](https://update.code.visualstudio.com/1.151.1/darwin-arm64/stable) |
 | **Spotify** | **1.2.98.301** ([see](../spotify/README.en.md)); with a download, 1.2.83.461 |
 | **GitHub Desktop** | **3.6.7** ([see](../github/README.en.md)) · [.zip](https://desktop.githubusercontent.com/releases/3.6.7-dbc92f97/GitHubDesktop-x64.zip) |
 | **GitHub CLI (`gh`)** | 2.100.0 (`minos 12.0`) |

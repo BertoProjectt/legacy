@@ -10,10 +10,10 @@
 
 | macOS | Last Chrome, from Google | Firefox | Recommendation |
 |---|---|---|---|
-| **10.11 El Capitan** | 103.0.5060.134 · [.dmg](https://dl.google.com/release2/chrome/fnc67wptv5dybsdbrounkk36mu_103.0.5060.134/GoogleChrome-103.0.5060.134.dmg) | 78.15 ESR (no patches since 2021) | **Firefox 78.15 ESR**, with care ([see](../sierra/README.en.md)) |
-| **10.12 Sierra** | 103.0.5060.134 · [.dmg](https://dl.google.com/release2/chrome/fnc67wptv5dybsdbrounkk36mu_103.0.5060.134/GoogleChrome-103.0.5060.134.dmg) | 115 ESR | **Firefox 115 ESR** |
-| **10.13 High Sierra** | 116.0.5845.187 · [.dmg](https://dl.google.com/release2/chrome/acmm55cy3sg73rcub4rfcdfjjmza_116.0.5845.187/GoogleChrome-116.0.5845.187.dmg) | 115 ESR | **Firefox 115 ESR** |
-| **10.14 Mojave** | 116.0.5845.187 · [.dmg](https://dl.google.com/release2/chrome/acmm55cy3sg73rcub4rfcdfjjmza_116.0.5845.187/GoogleChrome-116.0.5845.187.dmg) | 115 ESR | **Firefox 115 ESR** |
+| **10.11 El Capitan** | 103.0.5060.134 · [.dmg](https://dl.google.com/release2/chrome/fnc67wptv5dybsdbrounkk36mu_103.0.5060.134/GoogleChrome-103.0.5060.134.dmg) | 78.15 ESR · [.dmg](https://releases.mozilla.org/pub/firefox/releases/78.15.0esr/mac/en-US/Firefox%2078.15.0esr.dmg) (no patches since 2021) | **Firefox 78.15 ESR**, with care ([see](../sierra/README.en.md)) |
+| **10.12 Sierra** | 103.0.5060.134 · [.dmg](https://dl.google.com/release2/chrome/fnc67wptv5dybsdbrounkk36mu_103.0.5060.134/GoogleChrome-103.0.5060.134.dmg) | 115 ESR · [.dmg](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/mac/en-US/Firefox%20115.47.0esr.dmg) | **Firefox 115 ESR** |
+| **10.13 High Sierra** | 116.0.5845.187 · [.dmg](https://dl.google.com/release2/chrome/acmm55cy3sg73rcub4rfcdfjjmza_116.0.5845.187/GoogleChrome-116.0.5845.187.dmg) | 115 ESR · [.dmg](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/mac/en-US/Firefox%20115.47.0esr.dmg) | **Firefox 115 ESR** |
+| **10.14 Mojave** | 116.0.5845.187 · [.dmg](https://dl.google.com/release2/chrome/acmm55cy3sg73rcub4rfcdfjjmza_116.0.5845.187/GoogleChrome-116.0.5845.187.dmg) | 115 ESR · [.dmg](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/mac/en-US/Firefox%20115.47.0esr.dmg) | **Firefox 115 ESR** |
 | **10.15 Catalina** | 128.0.6613.138 · [.dmg](https://dl.google.com/release2/chrome/gtm24cqmnwgcp7dtscvlmsbrwa_128.0.6613.138/GoogleChrome-128.0.6613.138.dmg) · ✅ [159 adapted](../../macos-catalina/chrome-actual/README.en.md) | Current (162) | **Current Firefox** |
 | **11 Big Sur** | 138.0.7204.184 · [.dmg](https://dl.google.com/release2/chrome/acvbvqaeyyrjo6kygs27pc5y27ea_138.0.7204.184/GoogleChrome-138.0.7204.184.dmg) | Current | **Current Firefox** |
 | **12 Monterey** | 150.0.7871.125 · [.dmg](https://dl.google.com/release2/chrome/kjpfr4hhda65lyoxi6u4o42bke_150.0.7871.125/GoogleChrome-150.0.7871.125.dmg) | Current | **Current Firefox** (or Chrome 150 while it lasts) |
@@ -72,7 +72,7 @@ To check your version: **Chrome menu → About Google Chrome**, or in Terminal:
 ## Firefox
 
 - **10.15 Catalina, 11 Big Sur, 12 Monterey:** **current Firefox** (162 in December 2026) needs macOS 10.15 or later. Download it from [firefox.com](https://www.firefox.com).
-- **10.12 Sierra, 10.13 High Sierra, 10.14 Mojave:** **Firefox 115 ESR**. Mozilla offers it automatically when you download from those systems and patches it until March 2027.
+- **10.12 Sierra, 10.13 High Sierra, 10.14 Mojave:** **Firefox 115 ESR**. Mozilla offers it automatically when you download from those systems and patches it until March 2027. Direct download from Mozilla: [115.47.0 ESR](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/mac/en-US/Firefox%20115.47.0esr.dmg), the December 2026 one. It then updates itself.
 
 ## Safari, Edge, Brave, Opera and Vivaldi on each macOS
 

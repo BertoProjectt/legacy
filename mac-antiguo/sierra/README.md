@@ -10,10 +10,10 @@
 
 | App | macOS 10.12 Sierra | OS X 10.11 El Capitan |
 |---|---|---|
-| **Firefox** | **115 ESR** (parches hasta marzo de 2027) | **78.15 ESR** (sin parches desde octubre de 2021) |
+| **Firefox** | **115 ESR** (parches hasta marzo de 2027) · [.dmg](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/mac/es-ES/Firefox%20115.47.0esr.dmg) | **78.15 ESR** (sin parches desde octubre de 2021) · [.dmg](https://releases.mozilla.org/pub/firefox/releases/78.15.0esr/mac/es-ES/Firefox%2078.15.0esr.dmg) |
 | **Google Chrome** | **103** (Chrome 104 pide 10.13) · [.dmg de Google](https://dl.google.com/release2/chrome/fnc67wptv5dybsdbrounkk36mu_103.0.5060.134/GoogleChrome-103.0.5060.134.dmg) | **103** · [.dmg](https://dl.google.com/release2/chrome/fnc67wptv5dybsdbrounkk36mu_103.0.5060.134/GoogleChrome-103.0.5060.134.dmg) |
 | **[Spotify](../spotify/)** | **1.1.89.862** | **1.1.89.862** |
-| **[VS Code](../vscode/)** | **1.77** (la última con Electron 19) | **1.77** |
+| **[VS Code](../vscode/)** | **1.77.3** · [Intel](https://update.code.visualstudio.com/1.77.3/darwin/stable) (la última con Electron 19) | **1.77.3** · [Intel](https://update.code.visualstudio.com/1.77.3/darwin/stable) |
 | **[GitHub Desktop](../github/)** | **3.1.7** (el último con Electron 19) | **3.1.7** |
 | **[DisplayLink](../displaylink/)** (monitores USB) | **4.3.1** | **4.3.1** |
 | **[Claude](../claude/)** | ❔ claude.ai en Firefox 115 ESR: sin probar en Sierra | ❔ Firefox 78 es de 2020; sin probar |
