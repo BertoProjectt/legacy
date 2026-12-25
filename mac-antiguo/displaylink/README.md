@@ -13,8 +13,8 @@
 | 10.10 Yosemite | **DisplayLink 3.1.1** (o 2.6.0) | [Descargar 3.1.1](https://www.synaptics.com/products/displaylink-usb-graphics-software-mac-os-x-311?filetype=exe) · [Descargar 2.6](https://www.synaptics.com/products/displaylink-usb-graphics-software-mac-os-x-26?filetype=exe) | 3.1.1: de 10.10 a 10.12, según sus notas · 2.6.0: desde 10.8 | ❔ Sin probar. Según DisplayLink, la última para Yosemite fue la 3.1 |
 | 10.11 El Capitan / 10.12 Sierra / 10.13 High Sierra | **DisplayLink 4.3.1** | [Descargar 4.3.1](https://www.synaptics.com/products/displaylink-usb-graphics-software-mac-os-x-and-macos-431?filetype=exe) | De 10.11 a 10.13 (no se instala en 10.10 ni en 10.14) | ❔ Sin probar. Según DisplayLink, la 4.3 fue la última para 10.13 |
 | 10.14 Mojave | **DisplayLink 5.2.6** (o 5.2.5) | [Descargar 5.2.6](https://www.synaptics.com/products/displaylink-graphics/downloads/macos-5.2.6?filetype=exe) | Desde 10.14 | ❔ Sin probar |
-| **10.15 Catalina** | **DisplayLink Manager 1.4.0** | 1.4: [StarTech](https://www.startech.com/en-us/products/usb32dp4k) · [Descargar 1.5](https://www.synaptics.com/products/displaylink-manager-graphics-connectivity-15?filetype=exe) | Desde 10.15 | ✅ **Probado**: 1920×1080 a 60 Hz, con tirones si la CPU está ocupada ([guía](../../macos-catalina/displaylink/)) |
-| 10.15 Catalina con la tapa cerrada | **DisplayLink 5.2.5** | 5.2.5: [StarTech](https://www.startech.com/en-us/products/usb32dp4k) · [Descargar 5.2.6](https://www.synaptics.com/products/displaylink-graphics/downloads/macos-5.2.6?filetype=exe) | Desde 10.14 | ❔ Sin probar. Las notas de la 1.4 dicen que en Intel no hay modo «clamshell»; el driver clásico 5.2.5 sí lo tenía y está probado por DisplayLink en 10.15.4 |
+| **10.15 Catalina** | **DisplayLink Manager 1.4.0** | 1.4: [StarTech](https://www.startech.com/es-es/products/usb32dp4k) · [Descargar 1.5](https://www.synaptics.com/products/displaylink-manager-graphics-connectivity-15?filetype=exe) | Desde 10.15 | ✅ **Probado**: 1920×1080 a 60 Hz, con tirones si la CPU está ocupada ([guía](../../macos-catalina/displaylink/)) |
+| 10.15 Catalina con la tapa cerrada | **DisplayLink 5.2.5** | [Descargar 5.2.6](https://www.synaptics.com/products/displaylink-graphics/downloads/macos-5.2.6?filetype=exe) | Desde 10.14 | ❔ Sin probar. Las notas de la 1.4 dicen que en Intel no hay modo «clamshell»; el driver clásico 5.2.5 sí lo tenía y está probado por DisplayLink en 10.15.4 |
 | 11 Big Sur / 12.0–12.2 Monterey | **DisplayLink Manager 1.9.0** | [Descargar 1.9](https://www.synaptics.com/products/displaylink-graphics/downloads/macos-connectivity-1.9?filetype=exe) | Desde 11.0 | ❔ Sin probar. Sus notas dicen 11, 12 y 13 |
 | 12.3–13.4 | **DisplayLink Manager 1.11.0** | [Descargar 1.11](https://www.synaptics.com/products/displaylink-manager-graphics-connectivity-111?filetype=exe) | Desde 12.3 | ❔ Sin probar |
 | 13.5 Ventura, 14 Sonoma, 15 Sequoia y 26 Tahoe | **DisplayLink Manager 14.2.0** | [Descargar 14.2](https://www.synaptics.com/products/displaylink-manager-graphics-connectivity-142?filetype=exe) | Desde 12.3 | ❔ Sin probar. Sus notas dicen 13, 14, 15 y 26 |
@@ -63,7 +63,8 @@ En los `.dmg`, abre la imagen y comprueba el `.pkg` que trae dentro con `pkgutil
 Los enlaces **Descargar** de la primera tabla abren la página oficial de DisplayLink de esa versión exacta: acepta allí la licencia y se descarga el archivo. No alojamos copias porque la licencia de DisplayLink no permite redistribuirlas. Todas las versiones están en la [página oficial de DisplayLink para macOS](https://www.synaptics.com/products/displaylink-graphics/downloads/macos).
 
 - **La 2.6 y la 14.2** vienen en un `.zip`, así que su huella no es la de esta tabla: compara la del archivo que trae dentro.
-- **La 1.4 y la 5.2.5** ya no están en la web de DisplayLink. Vienen en el paquete de drivers para Mac que StarTech ofrece con sus adaptadores ([por ejemplo, el USB32DP4K](https://www.startech.com/en-us/products/usb32dp4k), en el apartado de drivers), con una carpeta por cada macOS.
+- **La 1.4** ya no está en la web de DisplayLink. Viene dentro de `(displaylink) mac usb display adapter.zip` (77,5 MB), en el apartado Controladores de la [página del adaptador USB32DP4K de StarTech](https://www.startech.com/es-es/products/usb32dp4k), con una carpeta por cada macOS. Comprobado en diciembre de 2026.
+- **La 5.2.5** no sale en la lista actual de StarTech, que para 10.14 indica la 5.2.6. Una copia anterior de ese paquete la traía en la carpeta `OS 10.14`, en `Previous Driver Version`.
 - **La 1.5 (septiembre de 2021)** está en la web oficial y sus notas incluyen Catalina 10.15. No la hemos probado.
 
 ## Lo que dicen las notas oficiales
@@ -89,7 +90,7 @@ DisplayLink 5.2.6, que pide macOS 10.14. La versión anterior, 5.2.5, también s
 Porque los instaladores recientes, como DisplayLink Manager 14.2.0, piden macOS 12.3 o posterior. En un Mac antiguo hay que usar el driver de su sistema, de la tabla de arriba.
 
 **¿Dónde descargo los drivers antiguos de DisplayLink para Mac?**
-En la web oficial de DisplayLink, que aún guarda la 2.2, 2.6, 3.1.1, 4.3.1, 5.2.6 y las Manager 1.5, 1.9 y 1.11. La tabla de arriba enlaza a cada una. La 1.4 y la 5.2.5 vienen en el paquete de drivers para Mac de StarTech.
+En la web oficial de DisplayLink, que aún guarda la 2.2, 2.6, 3.1.1, 4.3.1, 5.2.6 y las Manager 1.5, 1.9 y 1.11. La tabla de arriba enlaza a cada una. La 1.4 viene en el paquete de drivers para Mac de StarTech.
 
 **¿Cómo sé que mi instalador antiguo de DisplayLink es auténtico?**
 Comprueba que su SHA-256 coincide con el de esta página y que pkgutil --check-signature dice Developer ID Installer: DisplayLink Corp (73YQY62QM3).
