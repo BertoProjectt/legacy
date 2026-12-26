@@ -5,8 +5,11 @@
 // Desde el 25-12-2026, también cómo se lee cada página: segundos con la página a la vista, hasta dónde se baja,
 // apartados y en cuál se va; qué comando se copia; muchos clics seguidos en un sitio y páginas que no existen.
 // Todo cabe en la medición de audiencia propia que no necesita aviso de cookies: explicado en /privacidad/.
+// Chrome puede preparar una página antes de que se pulse su enlace (_includes/precarga.html): eso no es una visita,
+// así que no se cuenta nada hasta que se abre de verdad.
 // No añadir aquí nada que reconozca a alguien entre visitas, huellas del navegador ni lo que se escribe.
-(function () {
+(function contar() {
+  if (document.prerendering) { document.addEventListener('prerenderingchange', contar, { once: true }); return; }
   try {
     if (navigator.webdriver || localStorage.getItem('legacy-panel-key') || localStorage.getItem('legacy-no-contar')) return;
   } catch (e) {}
@@ -139,7 +142,8 @@
   }, 1000);
   function load() {
     var n = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
-    return n && n.loadEventEnd > 0 ? Math.round(n.loadEventEnd) : null;
+    // Si la página ya estaba preparada, cuenta desde que se abre: lo que espera la persona
+    return n && n.loadEventEnd > 0 ? Math.max(1, Math.round(n.loadEventEnd - (n.activationStart || 0))) : null;
   }
   var aparato = (function () {
     var u = navigator.userAgent;

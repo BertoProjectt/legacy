@@ -132,7 +132,7 @@
     {%- endif %}
     {% if pair and dir contains "/" %}{% if section == "windows-antiguo" %}{% include mas-windows.html es=es dir=dir %}{% else %}{% include mas-guias.html es=es dir=dir %}{% endif %}{% endif %}
     <div class="fin">
-    {% if section == "windows-antiguo" %}{% include star.html es=es win=true %}{% else %}{% include star.html es=es %}{% endif %}
+    {% if section == "windows-antiguo" %}{% include_cached star.html es=es win=true %}{% else %}{% include_cached star.html es=es %}{% endif %}
     {% include pregunta.html es=es %}
     </div>
   </main>

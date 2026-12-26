@@ -1,0 +1,2 @@
+{%- comment -%} Imágenes para compartir que existen, en una sola línea. seo.html la pide con include_cached: se hace una vez y no en cada página. {%- endcomment -%}
+{%- assign og_todas = site.static_files | map: "path" | join: "|" -%}|{{ og_todas }}|

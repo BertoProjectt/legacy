@@ -21,11 +21,11 @@
     box.innerHTML = '<p><strong>' + esc(pick.t) + '</strong> ' + esc(pick.p) + '</p><p class="tip__go"><a class="btn btn--primary" href="' + esc(pick.h) + '">' + esc(pick.b) + '</a>' +
       (pick.h2 ? ' <a class="btn btn--ghost" href="' + esc(pick.h2) + '">' + esc(pick.b2) + '</a>' : '') + '</p>';
   }
-  var sid = '';
-  try { sid = sessionStorage.getItem('lg-sid') || ''; } catch (e) {}
   var API = 'https://haddqshywgyoiluzymhz.supabase.co/functions/v1/promo';
   function send(e, t) {
     if (mute) return;
+    var sid = '';
+    try { sid = sessionStorage.getItem('lg-sid') || ''; } catch (e) {}
     var body = JSON.stringify({ e: e, v: pick.id, t: t || '', p: location.pathname, l: (document.documentElement.lang || 'en').slice(0, 2), i: sid });
     if (!(navigator.sendBeacon && navigator.sendBeacon(API, new Blob([body], { type: 'text/plain' })))) {
       fetch(API, { method: 'POST', body: body, keepalive: true, mode: 'cors' }).catch(function () {});
@@ -33,10 +33,17 @@
   }
   var seen = false;
   function see() { if (!seen) { seen = true; send('see'); } }
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { see(); io.disconnect(); } }, { threshold: 0.6 });
-    io.observe(box);
-  } else see();
+  function mirar() {
+    // En una página preparada de antemano, lo guardado mientras tanto se pierde al abrirla
+    try { sessionStorage.setItem('lg-aviso', pick.id); } catch (e) {}
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { see(); io.disconnect(); } }, { threshold: 0.6 });
+      io.observe(box);
+    } else see();
+  }
+  // Chrome puede preparar la página antes de abrirla: el aviso no se ha visto hasta entonces
+  if (document.prerendering) document.addEventListener('prerenderingchange', mirar, { once: true });
+  else mirar();
   box.addEventListener('click', function (ev) {
     var a = ev.target.closest && ev.target.closest('a[href]');
     if (a) { see(); send('click', a.getAttribute('href')); }

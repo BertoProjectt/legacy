@@ -521,7 +521,7 @@ body.locked #lock{display:block}body.locked main,body.locked .slab{display:none}
 </footer>
 </main>
 
-{% endraw %}<script type="application/json" id="pages">[{%- assign first = true -%}{%- for p in site.pages -%}{%- if p.sitemap == false or p.noindex or p.url == "/404.html" -%}{%- continue -%}{%- endif -%}{%- assign last = p.url | slice: -1, 1 -%}{%- unless last == "/" or p.url contains ".html" -%}{%- continue -%}{%- endunless -%}{%- unless first -%},{%- endunless -%}{%- assign first = false -%}{"u":{{ p.url | jsonify }},"p":{{ p.path | jsonify }},"t":{{ p.title | default: p.url | strip_html | jsonify }}}{%- endfor -%}]</script>{% raw %}
+{% endraw %}<script type="application/json" id="pages">[{%- assign first = true -%}{%- for pagina in site.pages -%}{%- assign p = pagina -%}{%- if p.sitemap == false or p.noindex or p.url == "/404.html" -%}{%- continue -%}{%- endif -%}{%- assign last = p.url | slice: -1, 1 -%}{%- unless last == "/" or p.url contains ".html" -%}{%- continue -%}{%- endunless -%}{%- unless first -%},{%- endunless -%}{%- assign first = false -%}{"u":{{ p.url | jsonify }},"p":{{ p.path | jsonify }},"t":{{ p.title | default: p.url | strip_html | jsonify }}}{%- endfor -%}]</script>{% raw %}
 <script>
 {
 const API='https://haddqshywgyoiluzymhz.supabase.co/functions/v1/stats?k=';

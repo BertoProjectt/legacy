@@ -4,7 +4,9 @@ sitemap: false
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-{%- for p in site.pages -%}
+{%- comment -%} «assign p» copia los datos de la página: sin eso, Jekyll los vuelve a calcular en cada p.algo {%- endcomment -%}
+{%- for pagina in site.pages -%}
+  {%- assign p = pagina -%}
   {%- if p.sitemap == false or p.noindex or p.url == "/404.html" -%}{%- continue -%}{%- endif -%}
   {%- assign last = p.url | slice: -1, 1 -%}
   {%- unless last == "/" or p.url contains ".html" -%}{%- continue -%}{%- endunless -%}

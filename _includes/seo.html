@@ -6,9 +6,9 @@ Cada página usa assets/og/<carpeta>.<idioma>.png si existe (se crean con _tools
 {%- assign og_dir = page.path | split: "/" | pop | join: "-" -%}
 {%- assign og_lang = "en" -%}{%- if page.lang == "es" -%}{%- assign og_lang = "es" -%}{%- endif -%}
 {%- assign og_path = "/assets/og/" | append: og_dir | append: "." | append: og_lang | append: ".png" -%}
-{%- assign og_file = site.static_files | where: "path", og_path | first -%}
+{%- capture og_lista -%}{% include_cached og-lista.html %}{%- endcapture -%}{%- assign og_marca = "|" | append: og_path | append: "|" -%}
 {%- assign og_w = 1200 -%}{%- assign og_h = 630 -%}
-{%- unless og_file -%}{%- assign og_path = "/assets/og.png" -%}{%- assign og_w = 1280 -%}{%- assign og_h = 640 -%}{%- endunless -%}
+{%- unless og_lista contains og_marca -%}{%- assign og_path = "/assets/og.png" -%}{%- assign og_w = 1280 -%}{%- assign og_h = 640 -%}{%- endunless -%}
 {%- capture og_seo -%}{% seo title=false %}{%- endcapture -%}
 {{ og_seo | replace: '<meta name="twitter:site" content="@" />', '' | replace: '<meta name="twitter:card" content="summary" />', '<meta name="twitter:card" content="summary_large_image" />' }}
   <meta property="og:image" content="{{ og_path | absolute_url }}">
