@@ -8,8 +8,7 @@
 
 <p align="center"><img src="assets/readme/puente-es.svg" alt="Spotify, Chrome, Claude Desktop y Claude Code piden hoy macOS 13. /legacy_ mira qué pide cada una, la adapta o trae la última que sí abre y fija la versión. Tu macOS se queda sin tocar." width="100%"></p>
 
-<p align="center"><a href="https://getlegacy.dev/cafe/?ref=readme-es-top"><img src="assets/readme/donar-es.svg" alt="Donar para que sigan siendo gratis" width="400" height="64"></a></p>
-<p align="center"><a href="https://getlegacy.dev/cafe/?ref=readme-es-meta"><img src="assets/readme/meta-es.svg" alt="Meta: un Mac con Mojave para probar las guías" width="460" height="104"></a></p>
+<p><a href="https://getlegacy.dev/cafe/?ref=readme-es-top"><img src="assets/readme/donar-es-top.svg" alt="Donar para que sigan siendo gratis" width="320" height="104" align="right"></a><a href="https://getlegacy.dev/cafe/?ref=readme-es-meta"><img src="assets/readme/meta-es.svg" alt="Meta: un Mac con Mojave para probar las guías" width="460" height="104"></a></p>
 <p align="center"><sub>/legacy_ lo hace una sola persona, desde un MacBook Pro de 2013 con Catalina en el que prueba las apps. La meta es un Mac con Mojave, para probar también en un Mac de verdad las guías de macOS más antiguos. Cualquier cantidad ayuda. <b>Con 10 € o más, la app que me digas en el mensaje pasa al principio de mi lista de pruebas.</b></sub></p>
 
 ## Las más visitadas
@@ -229,7 +228,7 @@ Si te ha salvado el Mac, **dale una estrella al repo** y compártelo: así lo en
 
 Y si te ha ahorrado horas, puedes devolver un poco. Así las guías siguen siendo gratis y al día:
 
-<p align="center"><a href="https://getlegacy.dev/cafe/?ref=readme-es"><img src="assets/readme/donar-es.svg" alt="Donar para que sigan siendo gratis" width="400" height="64"></a></p>
+<p align="center"><a href="https://getlegacy.dev/cafe/?ref=readme-es"><img src="assets/readme/donar-es.svg" alt="Donar para que sigan siendo gratis" width="250" height="40"></a></p>
 
 ## Licencia
 

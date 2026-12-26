@@ -8,8 +8,7 @@
 
 <p align="center"><img src="assets/readme/puente-en.svg" alt="Spotify, Chrome, Claude Desktop and Claude Code now need macOS 13. /legacy_ checks what each one needs, adapts it or gets the last one that opens, and locks the version. Your macOS stays untouched." width="100%"></p>
 
-<p align="center"><a href="https://getlegacy.dev/cafe/?ref=readme-en-top"><img src="assets/readme/donate-en.svg" alt="Donate to keep these guides free" width="380" height="64"></a></p>
-<p align="center"><a href="https://getlegacy.dev/cafe/?ref=readme-en-meta"><img src="assets/readme/meta-en.svg" alt="Goal: a Mac running Mojave to test the guides" width="460" height="104"></a></p>
+<p><a href="https://getlegacy.dev/cafe/?ref=readme-en-top"><img src="assets/readme/donate-en-top.svg" alt="Donate to keep these guides free" width="320" height="104" align="right"></a><a href="https://getlegacy.dev/cafe/?ref=readme-en-meta"><img src="assets/readme/meta-en.svg" alt="Goal: a Mac running Mojave to test the guides" width="460" height="104"></a></p>
 <p align="center"><sub>/legacy_ is made by one person, on a 2013 MacBook Pro running Catalina where the apps get tested. The goal is a Mac running Mojave, so the guides for older macOS get tested on a real machine too. Any amount helps. <b>With €10 or more, the app you name in your message goes to the top of my testing list.</b></sub></p>
 
 ## Most visited
@@ -232,7 +231,7 @@ If this saved your old Mac, **star the repo** and share it — that's how other 
 
 And if it saved you hours, you can give a little back. It keeps these guides free and updated:
 
-<p align="center"><a href="https://getlegacy.dev/cafe/?ref=readme-en"><img src="assets/readme/donate-en.svg" alt="Donate to keep these guides free" width="380" height="64"></a></p>
+<p align="center"><a href="https://getlegacy.dev/cafe/?ref=readme-en"><img src="assets/readme/donate-en.svg" alt="Donate to keep these guides free" width="238" height="40"></a></p>
 
 ## License
 
