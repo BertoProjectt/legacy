@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="316" viewBox="0 0 300 316" role="img" aria-label="Donar. Meta: un Mac con Mojave para probar las guías. Llevamos 0 € de 100 €." font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="314" viewBox="0 0 300 314" role="img" aria-label="Donar. Meta: un Mac con Mojave para probar las guías. Llevamos 0 € de 100 €." font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
   <title>Donar. Meta: un Mac con Mojave para probar las guías. Llevamos 0 € de 100 €.</title>
   <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0a66c2"/><stop offset="1" stop-color="#2b8af0"/></linearGradient></defs>
-  <rect x=".5" y=".5" width="299" height="315" rx="22" fill="#ffffff" stroke="#d2d2d7"/>
+  <rect x=".5" y=".5" width="299" height="297" rx="22" fill="#ffffff" stroke="#d2d2d7"/>
   <text x="20" y="34" font-size="14" font-weight="600" fill="#1d1d1f">Meta: un Mac con Mojave</text>
   <rect x="20" y="50" width="228" height="12" rx="6" fill="#d2d2d7"/>
   <rect x="20" y="50" width="12.0" height="12" rx="6" fill="url(#g)"/>
@@ -14,7 +14,7 @@
   <text x="20" y="158" font-size="13" fill="#515154">para probar las guías de Mojave.</text>
   <text x="20" y="184" font-size="13" font-weight="600" fill="#1d1d1f">Con 10 € o más, la app que me digas</text>
   <text x="20" y="202" font-size="13" font-weight="600" fill="#1d1d1f">pasa al principio de mi lista.</text>
-  <rect x="20" y="252" width="260" height="44" rx="22" fill="#0a66c2"/>
-  <path transform="translate(35 264) scale(.85)" fill="#ffffff" d="M12 20.3l-1.2-1.1C6.4 15.2 3.5 12.6 3.5 9.4 3.5 6.8 5.5 4.8 8.1 4.8c1.5 0 2.9.7 3.9 1.8 1-1.1 2.4-1.8 3.9-1.8 2.6 0 4.6 2 4.6 4.6 0 3.2-2.9 5.8-7.3 9.8z"/>
-  <text x="163" y="279" text-anchor="middle" font-size="14" font-weight="600" fill="#ffffff">Donar para que siga gratis</text>
+  <rect x="20" y="234" width="260" height="44" rx="22" fill="#0a66c2"/>
+  <path transform="translate(48 246) scale(.85)" fill="#ffffff" d="M12 20.3l-1.2-1.1C6.4 15.2 3.5 12.6 3.5 9.4 3.5 6.8 5.5 4.8 8.1 4.8c1.5 0 2.9.7 3.9 1.8 1-1.1 2.4-1.8 3.9-1.8 2.6 0 4.6 2 4.6 4.6 0 3.2-2.9 5.8-7.3 9.8z"/>
+  <text x="76" y="261" font-size="14" font-weight="600" fill="#ffffff">Donar para que siga gratis</text>
 </svg>
