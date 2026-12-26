@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Dibuja la barra de la meta de Ko-fi para los README (assets/readme/meta-es.svg y meta-en.svg).
+"""Dibuja la tarjeta de donar de los README (assets/readme/apoyo-es.svg y apoyo-en.svg): meta, barra, texto y botón.
 
-Lee _data/donar.yml (objetivo y conseguido). Ejecutarlo cada vez que cambie «conseguido»:
+Lee _data/donar.yml (objetivo, conseguido y elige). Ejecutarlo cada vez que cambie «conseguido»:
     python3 _tools/genmeta.py
 La web no lo necesita: allí la barra sale de _includes/donar-meta.html.
 """
@@ -18,38 +18,56 @@ obj = int(valor('objetivo') or 100)
 ok = int(valor('conseguido') or 0)
 pct = max(0, min(100, ok * 100 // obj))
 paso5 = 500 // obj
+elige = re.search(r'^elige:\s*(\d+)', datos, re.M).group(1)
 FUENTE = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+CORAZON = 'M12 20.3l-1.2-1.1C6.4 15.2 3.5 12.6 3.5 9.4 3.5 6.8 5.5 4.8 8.1 4.8c1.5 0 2.9.7 3.9 1.8 1-1.1 2.4-1.8 3.9-1.8 2.6 0 4.6 2 4.6 4.6 0 3.2-2.9 5.8-7.3 9.8z'
 LAPTOP = 'M5 5.5A1.5 1.5 0 0 1 6.5 4h11A1.5 1.5 0 0 1 19 5.5V15H5zM2 16.5h20l-1 2.2c-.2.5-.7.8-1.2.8H4.2c-.5 0-1-.3-1.2-.8z'
 
 def esc(t):
     return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
 
-def svg(meta, cifra, pista, etiqueta):
-    W, x0, x1, y = 460, 20, 410, 50
-    ancho = x1 - x0
+def svg(meta, cifra, pista, historia, regla, boton, etiqueta):
+    """Una sola imagen: en GitHub solo una imagen se puede pegar a la derecha con la tabla al lado."""
+    W, H, x0, x1 = 300, 316, 20, 280
+    ancho = x1 - x0 - 32
     lleno = max(12, ancho * pct / 100)
     ticks = ''.join(
-        f'<circle cx="{x0 + ancho * t / 4:.1f}" cy="{y + 6}" r="{3 if pct >= t * 25 else 2}" fill="#ffffff"/>'
+        f'<circle cx="{x0 + ancho * t / 4:.1f}" cy="56" r="{3 if pct >= t * 25 else 2}" fill="#ffffff"/>'
         for t in (1, 2, 3))
     color_meta = '#0a66c2' if pct >= 100 else '#c7c7cc'
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="104" viewBox="0 0 {W} 104" role="img" aria-label="{esc(etiqueta)}">
+    def parrafo(lineas, y, extra):
+        return ''.join(f'\n  <text x="{x0}" y="{y + 18 * i}" font-size="13" {extra}>{esc(l)}</text>' for i, l in enumerate(lineas))
+    y_regla = 122 + 18 * len(historia) + 8
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{esc(etiqueta)}" font-family="{FUENTE}">
   <title>{esc(etiqueta)}</title>
   <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0a66c2"/><stop offset="1" stop-color="#2b8af0"/></linearGradient></defs>
-  <rect width="{W}" height="104" rx="22" fill="#ffffff" stroke="#d2d2d7"/>
-  <text x="{x0}" y="34" font-family="{FUENTE}" font-size="14" fill="#6e6e73">{esc(meta)}</text>
-  <text x="{x1 + 30}" y="34" text-anchor="end" font-family="{FUENTE}" font-size="14" font-weight="700" fill="#1d1d1f">{esc(cifra)}</text>
-  <rect x="{x0}" y="{y}" width="{ancho}" height="12" rx="6" fill="#d2d2d7"/>
-  <rect x="{x0}" y="{y}" width="{lleno:.1f}" height="12" rx="6" fill="url(#g)"/>
+  <rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="22" fill="#ffffff" stroke="#d2d2d7"/>
+  <text x="{x0}" y="34" font-size="14" font-weight="600" fill="#1d1d1f">{esc(meta)}</text>
+  <rect x="{x0}" y="50" width="{ancho}" height="12" rx="6" fill="#d2d2d7"/>
+  <rect x="{x0}" y="50" width="{lleno:.1f}" height="12" rx="6" fill="url(#g)"/>
   {ticks}
-  <path transform="translate({x1 + 8} {y - 4})" fill="{color_meta}" d="{LAPTOP}"/>
-  <text x="{x0}" y="88" font-family="{FUENTE}" font-size="13" fill="#6e6e73">{esc(pista)}</text>
+  <path transform="translate({x1 - 22} 44)" fill="{color_meta}" d="{LAPTOP}"/>
+  <text x="{x0}" y="86" font-size="13" font-weight="600" fill="#1d1d1f">{esc(cifra)}</text>
+  <text x="{x1}" y="86" text-anchor="end" font-size="13" fill="#6e6e73">{esc(pista)}</text>{parrafo(historia, 122, 'fill="#515154"')}{parrafo(regla, y_regla, 'font-weight="600" fill="#1d1d1f"')}
+  <rect x="{x0}" y="{H - 64}" width="{x1 - x0}" height="44" rx="22" fill="#0a66c2"/>
+  <path transform="translate({x0 + 15} {H - 52}) scale(.85)" fill="#ffffff" d="{CORAZON}"/>
+  <text x="{(x0 + x1) / 2 + 13:.0f}" y="{H - 37}" text-anchor="middle" font-size="14" font-weight="600" fill="#ffffff">{esc(boton)}</text>
 </svg>
 '''
 
-m_es, m_en = valor('es'), valor('en')
 falta = max(0, obj - ok)
-es_pista = '¡Conseguido! Gracias a todos.' if falta == 0 else (f'¡Ya casi! Faltan {falta} €.' if pct >= 75 else f'Con 5 € la barra sube un {paso5} %.')
-en_pista = 'Done! Thank you all.' if falta == 0 else (f'Almost there! €{falta} to go.' if pct >= 75 else f'€5 moves the bar {paso5}%.')
-(RAIZ / 'assets/readme/meta-es.svg').write_text(svg(f'Meta: {m_es}', f'{ok} € de {obj} €', es_pista, f'Meta: {m_es}. Llevamos {ok} € de {obj} €.'), encoding='utf-8')
-(RAIZ / 'assets/readme/meta-en.svg').write_text(svg(f'Goal: {m_en}', f'€{ok} of €{obj}', en_pista, f'Goal: {m_en}. €{ok} raised of €{obj}.'), encoding='utf-8')
+es = dict(
+    meta='Meta: un Mac con Mojave', cifra=f'{ok} € de {obj} €',
+    pista='¡Conseguido!' if falta == 0 else f'Faltan {falta} €' if pct >= 75 else f'5 € suben un {paso5} %',
+    historia=['/legacy_ lo hace una sola persona, con', 'un MacBook Pro de 2013. Ese Mac es', 'para probar las guías de Mojave.'],
+    regla=[f'Con {elige} € o más, la app que me digas', 'pasa al principio de mi lista.'],
+    boton='Donar para que siga gratis', etiqueta=f'Donar. Meta: {valor("es")}. Llevamos {ok} € de {obj} €.')
+en = dict(
+    meta='Goal: a Mac running Mojave', cifra=f'€{ok} of €{obj}',
+    pista='Done!' if falta == 0 else f'€{falta} to go' if pct >= 75 else f'€5 moves it {paso5}%',
+    historia=['One person makes /legacy_, on a 2013', 'MacBook Pro. That Mac is for testing', 'the Mojave guides on a real machine.'],
+    regla=[f'With €{elige} or more, the app you name', 'goes to the top of my testing list.'],
+    boton='Donate to keep it free', etiqueta=f'Donate. Goal: {valor("en")}. €{ok} raised of €{obj}.')
+for idioma, d in (('es', es), ('en', en)):
+    (RAIZ / f'assets/readme/apoyo-{idioma}.svg').write_text(svg(**d), encoding='utf-8')
 print(f'meta: {ok}/{obj} ({pct} %)')

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="316" viewBox="0 0 300 316" role="img" aria-label="Donate. Goal: a Mac running Mojave to test the guides. €0 raised of €100." font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>Donate. Goal: a Mac running Mojave to test the guides. €0 raised of €100.</title>
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0a66c2"/><stop offset="1" stop-color="#2b8af0"/></linearGradient></defs>
+  <rect x=".5" y=".5" width="299" height="315" rx="22" fill="#ffffff" stroke="#d2d2d7"/>
+  <text x="20" y="34" font-size="14" font-weight="600" fill="#1d1d1f">Goal: a Mac running Mojave</text>
+  <rect x="20" y="50" width="228" height="12" rx="6" fill="#d2d2d7"/>
+  <rect x="20" y="50" width="12.0" height="12" rx="6" fill="url(#g)"/>
+  <circle cx="77.0" cy="56" r="2" fill="#ffffff"/><circle cx="134.0" cy="56" r="2" fill="#ffffff"/><circle cx="191.0" cy="56" r="2" fill="#ffffff"/>
+  <path transform="translate(258 44)" fill="#c7c7cc" d="M5 5.5A1.5 1.5 0 0 1 6.5 4h11A1.5 1.5 0 0 1 19 5.5V15H5zM2 16.5h20l-1 2.2c-.2.5-.7.8-1.2.8H4.2c-.5 0-1-.3-1.2-.8z"/>
+  <text x="20" y="86" font-size="13" font-weight="600" fill="#1d1d1f">€0 of €100</text>
+  <text x="280" y="86" text-anchor="end" font-size="13" fill="#6e6e73">€5 moves it 5%</text>
+  <text x="20" y="122" font-size="13" fill="#515154">One person makes /legacy_, on a 2013</text>
+  <text x="20" y="140" font-size="13" fill="#515154">MacBook Pro. That Mac is for testing</text>
+  <text x="20" y="158" font-size="13" fill="#515154">the Mojave guides on a real machine.</text>
+  <text x="20" y="184" font-size="13" font-weight="600" fill="#1d1d1f">With €10 or more, the app you name</text>
+  <text x="20" y="202" font-size="13" font-weight="600" fill="#1d1d1f">goes to the top of my testing list.</text>
+  <rect x="20" y="252" width="260" height="44" rx="22" fill="#0a66c2"/>
+  <path transform="translate(35 264) scale(.85)" fill="#ffffff" d="M12 20.3l-1.2-1.1C6.4 15.2 3.5 12.6 3.5 9.4 3.5 6.8 5.5 4.8 8.1 4.8c1.5 0 2.9.7 3.9 1.8 1-1.1 2.4-1.8 3.9-1.8 2.6 0 4.6 2 4.6 4.6 0 3.2-2.9 5.8-7.3 9.8z"/>
+  <text x="163" y="279" text-anchor="middle" font-size="14" font-weight="600" fill="#ffffff">Donate to keep it free</text>
+</svg>
