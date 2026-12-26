@@ -27,8 +27,8 @@ def esc(t):
     return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
 
 def svg(meta, cifra, pista, historia, regla, boton, ancho_boton, etiqueta):
-    """Una sola imagen: en GitHub solo una imagen se puede pegar a la derecha con la tabla al lado.
-    H es el alto de esa tabla; los 16 px transparentes de debajo la separan en el móvil. ancho_boton: ancho del texto del botón."""
+    """Una sola imagen: en GitHub solo una imagen se puede pegar a un lado con la tabla junto a ella.
+    H es el alto de esa tabla; los 14 px transparentes de debajo la separan en el móvil. ancho_boton: ancho del texto del botón."""
     W, H, x0, x1 = 300, 298, 20, 280
     ancho = x1 - x0 - 32
     lleno = max(12, ancho * pct / 100)
@@ -40,7 +40,7 @@ def svg(meta, cifra, pista, historia, regla, boton, ancho_boton, etiqueta):
     def parrafo(lineas, y, extra):
         return ''.join(f'\n  <text x="{x0}" y="{y + 18 * i}" font-size="13" {extra}>{esc(l)}</text>' for i, l in enumerate(lineas))
     y_regla = 122 + 18 * len(historia) + 8
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H + 16}" viewBox="0 0 {W} {H + 16}" role="img" aria-label="{esc(etiqueta)}" font-family="{FUENTE}">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H + 14}" viewBox="0 0 {W} {H + 14}" role="img" aria-label="{esc(etiqueta)}" font-family="{FUENTE}">
   <title>{esc(etiqueta)}</title>
   <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0a66c2"/><stop offset="1" stop-color="#2b8af0"/></linearGradient></defs>
   <rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="22" fill="#ffffff" stroke="#d2d2d7"/>

@@ -10,7 +10,7 @@
 
 ## Las más visitadas
 
-<a href="https://getlegacy.dev/cafe/?ref=readme-es-top"><img src="assets/readme/apoyo-es.svg" alt="Donar. Meta: un Mac con Mojave para probar las guías. /legacy_ lo hace una sola persona, con un MacBook Pro de 2013. Con 10 € o más, la app que me digas en el mensaje pasa al principio de mi lista de pruebas." width="300" height="314" align="right"></a>
+<a href="https://getlegacy.dev/cafe/?ref=readme-es-top"><img src="assets/readme/apoyo-es.svg" alt="Donar. Meta: un Mac con Mojave para probar las guías. /legacy_ lo hace una sola persona, con un MacBook Pro de 2013. Con 10 € o más, la app que me digas en el mensaje pasa al principio de mi lista de pruebas." width="300" height="312" align="left"></a>
 
 | App | En Catalina |
 |---|---|
@@ -227,7 +227,7 @@ Si te ha salvado el Mac, **dale una estrella al repo** y compártelo: así lo en
 
 Y si te ha ahorrado horas, puedes devolver un poco. Así las guías siguen siendo gratis y al día:
 
-<p align="right"><a href="https://getlegacy.dev/cafe/?ref=readme-es"><img src="assets/readme/donar-es.svg" alt="Donar para que sigan siendo gratis" width="250" height="40"></a></p>
+<p><a href="https://getlegacy.dev/cafe/?ref=readme-es"><img src="assets/readme/donar-es.svg" alt="Donar para que sigan siendo gratis" width="250" height="40"></a></p>
 
 ## Licencia
 
