@@ -48,6 +48,7 @@
   {% capture hoja %}{% include css/site.css %}{% if linea %}{% include css/icons.css %}{% include css/piezas.css %}{% endif %}{% endcapture %}<style>{% include css.html hoja=hoja %}</style>
 </head>
 <body class="guide">
+  <!--email_off-->
   <a class="skip" href="#main">{% if es %}Saltar al contenido{% else %}Skip to content{% endif %}</a>
   {%- if pair -%}{%- if es -%}{%- assign otro = en_url -%}{%- else -%}{%- assign otro = es_url -%}{%- endif -%}{%- else -%}{%- assign otro = nil -%}{%- endif -%}
   {% include menu.html es=es otro=otro %}
@@ -137,13 +138,13 @@
     </div>
   </main>
 
-  {% include footer.html es=es %}
+  {% include footer.html es=es otro=otro %}
   {%- comment -%} Palabras con «?» (assets/duda.js): solo las que salen en esta página {%- endcomment -%}
   {%- capture palabras -%}{%- for g in site.data.glosario -%}{%- assign g_b = g.busca -%}{%- if es != true and g.busca_en -%}{%- assign g_b = g.busca_en -%}{%- endif -%}{%- if content contains g_b and page.dir != "/mac-antiguo/que-funciona/" -%},{"b":{{ g_b | jsonify }},"t":{% if es %}{{ g.es_t | jsonify }}{% else %}{{ g.en_t | jsonify }}{% endif %},"d":{% if es %}{{ g.es | jsonify }}{% else %}{{ g.en | jsonify }}{% endif %}}{%- endif -%}{%- endfor -%}{%- endcapture -%}
   {%- if palabras != "" %}
   <script type="application/json" id="glosario">[{{ palabras | remove_first: "," }}]</script>
   {%- endif %}
-  <script src="/assets/guia.js" defer></script>
+  <script src="/assets/guia.js?v={{ site.time | date: '%s' }}" defer></script>
   {%- if page.kofi_widget %}
   {%- comment -%} Solo en la página de prueba pruebas/donar-con-widget: widget flotante oficial de Ko-fi, para comparar su velocidad. {%- endcomment %}
   <script src="https://storage.ko-fi.com/cdn/scripts/overlay-widget.js"></script>
@@ -153,7 +154,7 @@
   <script src="/assets/piezas.js?v={{ site.time | date: '%s' }}" defer></script>
   {%- endif %}
   {%- if page.dir contains "que-funciona" %}
-  <script src="/assets/buscador.js" defer></script>
+  <script src="/assets/buscador.js?v={{ site.time | date: '%s' }}" defer></script>
   {%- endif %}
   <script type="application/ld+json">
   {
@@ -194,5 +195,6 @@
   }
   </script>
   {% include precarga.html %}
+  <!--/email_off-->
 </body>
 </html>

@@ -21,4 +21,4 @@ try {
 try {
 {% include_relative buscar.js %}
 } catch (e) { setTimeout(function () { throw e; }); }
-{% endcapture %}{% include js.html codigo=partes %}
+{% endcapture %}{% capture lenis %}/assets/lenis.js?v={{ site.time | date: '%s' }}{% endcapture %}{% assign partes = partes | replace: '/assets/lenis.js', lenis %}{% include js.html codigo=partes %}

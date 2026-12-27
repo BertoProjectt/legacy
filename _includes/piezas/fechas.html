@@ -27,7 +27,7 @@ lo pasado de lo que falta según el día, así que no hace falta volver a compil
     <li data-f="{{ x.f }}" data-s="{{ x.sis | join: ' ' }}"{% if a != anyo %} data-a="{{ a }}"{% endif %}>
       <time datetime="{{ x.f }}">{% if d != "" and d != nil %}{{ d | plus: 0 }} {% endif %}{{ meses[m] }} {{ a }}</time>
       <div class="linea__c">
-        <span class="linea__l"><img src="/assets/models/logos/{{ x.logo }}.svg" alt="" width="24" height="24" loading="lazy"></span>
+        <span class="linea__l"><img src="/assets/models/logos/{{ x.logo }}.svg?v={{ site.time | date: '%s' }}" alt="" width="24" height="24" loading="lazy"></span>
         <h3>{% if include.es %}{{ x.es }}{% else %}{{ x.en }}{% endif %}</h3>
         <p>{% if include.es %}{{ x.es_s }}{% else %}{{ x.en_s }}{% endif %}</p>
         <p class="linea__pie"><span class="linea__q">{% if x.previsto %}{% if include.es %}previsto{% else %}planned{% endif %}{% endif %}</span>{% if x.ref %}<a href="/{{ x.ref }}/{% unless include.es %}README.en.html{% endunless %}">{% if include.es %}Guía{% else %}Guide{% endif %}</a>{% endif %}<a href="{{ x.src }}" rel="nofollow noopener">{% if include.es %}Fuente{% else %}Source{% endif %}</a></p>

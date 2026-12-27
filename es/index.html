@@ -18,7 +18,7 @@ permalink: /es/
   <link rel="alternate" hreflang="es" href="https://getlegacy.dev/es/">
   <link rel="alternate" hreflang="x-default" href="https://getlegacy.dev/">
   <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
-  <link rel="preload" as="image" href="/assets/models/poster.jpg" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/models/poster.jpg?v={{ site.time | date: '%s' }}" fetchpriority="high">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/icon-96.png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -49,6 +49,7 @@ permalink: /es/
   </script>
 </head>
 <body>
+  <!--email_off-->
   <a class="skip" href="#main">Saltar al contenido</a>
   {% include menu.html es=true portada=true otro="/" %}
 
@@ -75,14 +76,14 @@ permalink: /es/
             <div class="group">
               <div class="group__cab"><h3 class="group__title">Las más visitadas</h3><a class="abre-busca" data-buscar data-cta="buscar-abrir" href="/mac-antiguo/que-funciona/"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M10.5 4a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13zM15.4 15.4 20 20"/></svg>Buscar una app</a></div>
               <div class="apps__grid">
-              <a class="app" href="/macos-catalina/spotify/"><img src="/assets/models/logos/spotify.svg" alt="" width="28" height="28"><div><strong>Spotify</strong><span>1.2.37, la última que abre</span></div><em class="st-ok">Funciona</em></a>
-              <a class="app" href="/macos-catalina/chrome-actual/"><img src="/assets/models/logos/chrome.svg" alt="" width="28" height="28"><div><strong>Chrome</strong><span>159, la actual, adaptada</span></div><em class="st-ok">Funciona</em></a>
-              <a class="app" href="/macos-catalina/claude-desktop/"><img src="/assets/models/logos/claude.svg" alt="" width="28" height="28"><div><strong>Claude Desktop</strong><span>19.56, con otro motor</span></div><em class="st-ok">Funciona</em></a>
-              <a class="app" href="/macos-catalina/claude-code/"><img src="/assets/models/logos/claude-code.svg" alt="" width="28" height="28"><div><strong>Claude Code</strong><span>La actual, con Opus 5.6</span></div><em class="st-ok">Funciona</em></a>
-              <a class="app" href="/macos-catalina/vscode-actual/"><img src="/assets/models/logos/vscode.svg" alt="" width="28" height="28"><div><strong>VS Code</strong><span>1.151, la actual, adaptada</span></div><em class="st-ok">Funciona</em></a>
-              <a class="app" href="/macos-catalina/codex/"><img src="/assets/models/logos/codex.svg" alt="" width="28" height="28"><div><strong>Codex CLI</strong><span>La actual, tal cual</span></div><em class="st-ok">Funciona</em></a>
-              <a class="app" href="/macos-catalina/discord-actual/"><img src="/assets/models/logos/discord.svg" alt="" width="28" height="28"><div><strong>Discord</strong><span>0.0.421, adaptada</span></div><em class="st-ok">Funciona</em></a>
-              <a class="app" href="/mac-antiguo/node/"><img src="/assets/models/logos/node.svg" alt="" width="28" height="28"><div><strong>Node.js</strong><span>20 oficial, 22 probado</span></div><em class="st-ok">Funciona</em></a>
+              <a class="app" href="/macos-catalina/spotify/"><img src="/assets/models/logos/spotify.svg?v={{ site.time | date: '%s' }}" alt="" width="28" height="28"><div><strong>Spotify</strong><span>1.2.37, la última que abre</span></div><em class="st-ok">Funciona</em></a>
+              <a class="app" href="/macos-catalina/chrome-actual/"><img src="/assets/models/logos/chrome.svg?v={{ site.time | date: '%s' }}" alt="" width="28" height="28"><div><strong>Chrome</strong><span>159, la actual, adaptada</span></div><em class="st-ok">Funciona</em></a>
+              <a class="app" href="/macos-catalina/claude-desktop/"><img src="/assets/models/logos/claude.svg?v={{ site.time | date: '%s' }}" alt="" width="28" height="28"><div><strong>Claude Desktop</strong><span>19.56, con otro motor</span></div><em class="st-ok">Funciona</em></a>
+              <a class="app" href="/macos-catalina/claude-code/"><img src="/assets/models/logos/claude-code.svg?v={{ site.time | date: '%s' }}" alt="" width="28" height="28"><div><strong>Claude Code</strong><span>La actual, con Opus 5.6</span></div><em class="st-ok">Funciona</em></a>
+              <a class="app" href="/macos-catalina/vscode-actual/"><img src="/assets/models/logos/vscode.svg?v={{ site.time | date: '%s' }}" alt="" width="28" height="28"><div><strong>VS Code</strong><span>1.151, la actual, adaptada</span></div><em class="st-ok">Funciona</em></a>
+              <a class="app" href="/macos-catalina/codex/"><img src="/assets/models/logos/codex.svg?v={{ site.time | date: '%s' }}" alt="" width="28" height="28"><div><strong>Codex CLI</strong><span>La actual, tal cual</span></div><em class="st-ok">Funciona</em></a>
+              <a class="app" href="/macos-catalina/discord-actual/"><img src="/assets/models/logos/discord.svg?v={{ site.time | date: '%s' }}" alt="" width="28" height="28"><div><strong>Discord</strong><span>0.0.421, adaptada</span></div><em class="st-ok">Funciona</em></a>
+              <a class="app" href="/mac-antiguo/node/"><img src="/assets/models/logos/node.svg?v={{ site.time | date: '%s' }}" alt="" width="28" height="28"><div><strong>Node.js</strong><span>20 oficial, 22 probado</span></div><em class="st-ok">Funciona</em></a>
               </div>
               <p class="group__go"><a class="btn btn--primary" href="/macos-catalina/">Ver todas las guías<span class="btn__ico"><i class="ph-light ph-arrow-right" aria-hidden="true"></i></span></a></p>
             </div>
@@ -234,7 +235,7 @@ claude --model claude-opus-4-6</code></pre>
   </main>
 
   {% include footer.html es=true %}
-  <script src="/assets/inicio.js" defer></script>
+  <script src="/assets/inicio.js?v={{ site.time | date: '%s' }}" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -275,5 +276,6 @@ claude --model claude-opus-4-6</code></pre>
   {"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "legacy", "alternateName": "legacy · BertoProject", "description": "Guías, scripts y un AGENTS.md para que Claude Code instale apps modernas (Spotify, Chrome, Claude Desktop, Claude Code, ffmpeg) en Macs antiguos sin actualizar macOS.", "codeRepository": "https://github.com/BertoProjectt/legacy", "url": "https://getlegacy.dev/es/", "inLanguage": "es", "license": "https://opensource.org/licenses/MIT", "programmingLanguage": ["Shell", "JavaScript", "Python", "C"], "runtimePlatform": "macOS 10.15 Catalina", "image": "https://getlegacy.dev/assets/og.png", "author": {"@type": "Person", "name": "BertoProject", "url": "https://bertoproject.com", "sameAs": ["https://www.tiktok.com/@berto.project", "https://www.instagram.com/berto.project", "https://www.youtube.com/@bertoprojectt", "https://github.com/BertoProjectt"]}}
   </script>
   {% include precarga.html %}
+  <!--/email_off-->
 </body>
 </html>
