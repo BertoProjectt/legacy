@@ -7,9 +7,10 @@
   var txt = es ? 'Copiar' : 'Copy', done = es ? 'Copiado' : 'Copied';
 
   // Bloques y tablas más anchos que la pantalla: también se desplazan con el teclado
-  [].forEach.call(document.querySelectorAll('.doc pre, .doc .tabla'), function (e) {
-    if (e.scrollWidth > e.clientWidth + 1) e.tabIndex = 0;
-  });
+  // (ResizeObserver mide cuando el navegador ya ha colocado la página, sin obligarle a hacerlo antes de tiempo)
+  function ancho(e) { if (e.scrollWidth > e.clientWidth + 1) e.tabIndex = 0; }
+  var ro = window.ResizeObserver && new ResizeObserver(function (en) { en.forEach(function (x) { ancho(x.target); }); });
+  [].forEach.call(document.querySelectorAll('.doc pre, .doc .tabla'), function (e) { if (ro) ro.observe(e); else ancho(e); });
 
   // Zsh (la Terminal de Catalina en adelante) no admite comentarios al pegar: «bash build.sh  # tarda 5 min -> dist»
   // falla, y un apóstrofo dentro de un comentario deja la terminal esperando. Aquí los comentarios se marcan para

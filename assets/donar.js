@@ -71,10 +71,16 @@
       a.addEventListener('blur', function () { preview(m, false); });
     });
     if (quieto || !('IntersectionObserver' in window)) { m.classList.add('is-in'); return; }
-    var r = m.getBoundingClientRect();
-    if (r.top < innerHeight && r.bottom > 0) { m.classList.add('is-in'); return; }
-    m.classList.add('is-armed');
+    // El primer aviso llega con la página ya colocada: dice si la barra se ve de entrada, sin tener que medirla
+    var primera = true;
     var io = new IntersectionObserver(function (en) {
+      if (primera) {
+        primera = false;
+        var r = en[0].boundingClientRect;
+        if (r.top < innerHeight && r.bottom > 0) { io.disconnect(); m.classList.add('is-in'); return; }
+        m.classList.add('is-armed');
+        return;
+      }
       if (!en[0].isIntersecting) return;
       io.disconnect();
       m.getBoundingClientRect();

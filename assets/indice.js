@@ -17,5 +17,5 @@
     links.forEach(function (a, i) { if (i === cur) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
   }
   addEventListener('scroll', function () { if (!wait && wide.matches) { wait = true; requestAnimationFrame(mark); } }, { passive: true });
-  mark();
+  if (wide.matches) { wait = true; requestAnimationFrame(mark); }
 })();
