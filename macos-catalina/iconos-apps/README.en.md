@@ -37,7 +37,7 @@ killall Dock; killall Finder
 $P unseticon.py "/Applications/VLC.app"
 ```
 
-Notes: JXA ([`mkicon.js`](mkicon.js)) fails building `NSMakeRect`/`NSZeroRect`, hence Python; on Catalina use `NSCompositeSourceOver` instead of `NSCompositingOperationSourceOver`. Manual undo: select app → `⌘I` → click the small icon → Delete.
+Notes: JXA ([`mkicon.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/iconos-apps/mkicon.js)) fails building `NSMakeRect`/`NSZeroRect`, hence Python; on Catalina use `NSCompositeSourceOver` instead of `NSCompositingOperationSourceOver`. Manual undo: select app → `⌘I` → click the small icon → Delete.
 
 On another macOS? See [which apps work on each old macOS](../../mac-antiguo/README.en.md).
 

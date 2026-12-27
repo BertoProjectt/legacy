@@ -40,7 +40,7 @@ Con el navegador integrado abierto, en cuanto un menú, un tooltip o un submenú
 
 ### Cómo se corrige
 
-Una línea al principio de [`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js), antes de que la app esté lista:
+Una línea al principio de [`shims/main-shim.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/shims/main-shim.js), antes de que la app esté lista:
 
 ```js
 app.commandLine.appendSwitch("disable-accelerated-2d-canvas");
@@ -62,7 +62,7 @@ Este arreglo cubre la foto del navegador. Los modales y menús que seguían en n
 
 **Causa:** el primer error real era `RangeError: Maximum call stack size exceeded` dentro de esbuild-wasm. Los archivos nuevos de la app (uno de 8 MB) tienen expresiones tan anidadas que el parser se queda sin pila. esbuild-wasm lanza un proceso `node` hijo con la pila por defecto; al caer, todos los archivos siguientes quedan sin transpilar y los parches posteriores no encuentran su código.
 
-**Arreglo:** [`tools/transpile.js`](../macos-catalina/claude-desktop/tools/transpile.js) añade `--stack-size=56000` al proceso hijo de esbuild y [`build.sh`](../macos-catalina/claude-desktop/build.sh) sube el límite con `ulimit -s 65520`. Resultado: 999 de 999 archivos sin errores.
+**Arreglo:** [`tools/transpile.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/tools/transpile.js) añade `--stack-size=56000` al proceso hijo de esbuild y [`build.sh`](../macos-catalina/claude-desktop/build.sh) sube el límite con `ulimit -s 65520`. Resultado: 999 de 999 archivos sin errores.
 
 ---
 
@@ -81,11 +81,11 @@ Este arreglo cubre la foto del navegador. Los modales y menús que seguían en n
 
 | Falta | Dónde se rellena |
 |---|---|
-| `RegExp.escape`, `Promise.withResolvers`, `Promise.try`, `Error.isError`, `Map.groupBy`/`Object.groupBy`, `Array.fromAsync`, métodos de `Set` (`union`, `isSubsetOf`…), `Uint8Array` base64/hex | [`shims/node-shim.js`](../macos-catalina/claude-desktop/shims/node-shim.js) |
-| `app.isActive()`, `WebFrameMain.isDestroyed()` | [`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js) |
-| `sharedTexture` (solo lo usa el simulador) | Stub en [`shims/preload-shim.js`](../macos-catalina/claude-desktop/shims/preload-shim.js) |
+| `RegExp.escape`, `Promise.withResolvers`, `Promise.try`, `Error.isError`, `Map.groupBy`/`Object.groupBy`, `Array.fromAsync`, métodos de `Set` (`union`, `isSubsetOf`…), `Uint8Array` base64/hex | [`shims/node-shim.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/shims/node-shim.js) |
+| `app.isActive()`, `WebFrameMain.isDestroyed()` | [`shims/main-shim.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/shims/main-shim.js) |
+| `sharedTexture` (solo lo usa el simulador) | Stub en [`shims/preload-shim.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/shims/preload-shim.js) |
 
-También cambió el clic en el icono de la barra de menús (ahora abre la ventana rápida, que exige macOS 14): [`inject.js`](../macos-catalina/claude-desktop/inject.js) reconoce el código nuevo y el clic sigue abriendo el menú de uso.
+También cambió el clic en el icono de la barra de menús (ahora abre la ventana rápida, que exige macOS 14): [`inject.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/inject.js) reconoce el código nuevo y el clic sigue abriendo el menú de uso.
 
 ---
 
@@ -105,7 +105,7 @@ Esas zonas tienen scroll y un difuminado arriba y abajo hecho con `mask-image: l
 
 ### Cómo se corrige
 
-[`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js) inyecta en cada página, en un mundo aislado, un script que recorre las hojas de estilo y pone `mask-image: none` solo en las reglas cuya máscara es un degradado (`linear-gradient`, `radial-gradient` o las variables `--tw-mask-*`, `--fade`…). Las máscaras con `url()` (iconos) no se tocan. Un `MutationObserver` aplica lo mismo a las hojas que se cargan después. Lo único que se pierde es el difuminado de los bordes al hacer scroll.
+[`shims/main-shim.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/shims/main-shim.js) inyecta en cada página, en un mundo aislado, un script que recorre las hojas de estilo y pone `mask-image: none` solo en las reglas cuya máscara es un degradado (`linear-gradient`, `radial-gradient` o las variables `--tw-mask-*`, `--fade`…). Las máscaras con `url()` (iconos) no se tocan. Un `MutationObserver` aplica lo mismo a las hojas que se cargan después. Lo único que se pierde es el difuminado de los bordes al hacer scroll.
 
 <img src="img/modal-negro-despues.png" alt="Después: el modal completo, con nombre, descripción y contexto" width="1000" height="625" loading="lazy">
 
@@ -130,7 +130,7 @@ En la pantalla completa nativa de macOS, Electron vuelve opaca y visible la barr
 
 ### Cómo se corrige
 
-[`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js) cambia qué es «pantalla completa»: la ventana normal pasa a ocupar toda la pantalla (`setBounds` con el tamaño de la pantalla). No hay barra de título gris porque nunca entra en la pantalla completa nativa, y los **semáforos siguen integrados** junto a «ocultar barra lateral» y el selector Claude / Claude Code. Con la barra de menús en ocultación automática se ve igual que la pantalla completa.
+[`shims/main-shim.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/shims/main-shim.js) cambia qué es «pantalla completa»: la ventana normal pasa a ocupar toda la pantalla (`setBounds` con el tamaño de la pantalla). No hay barra de título gris porque nunca entra en la pantalla completa nativa, y los **semáforos siguen integrados** junto a «ocultar barra lateral» y el selector Claude / Claude Code. Con la barra de menús en ocultación automática se ve igual que la pantalla completa.
 
 - `setFullScreen()` e `isFullScreen()` usan ese modo, así que Ver → Pantalla completa y ⌃⌘F siguen funcionando, y al salir la ventana vuelve a su tamaño.
 - La web de Claude quita el hueco de los semáforos cuando cree que hay pantalla completa; se le emite `leave-full-screen` (también tras cada recarga) para que lo mantenga.
@@ -163,7 +163,7 @@ Dos causas a la vez:
 
 ### Cómo se corrige
 
-[`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js):
+[`shims/main-shim.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/shims/main-shim.js):
 
 - Envuelve `@ant/claude-native`: si `hardwareKeyGetOrCreate` falla, crea una clave **P-256 por software** por etiqueta (fichero `0600` en `~/Library/Application Support/Claude/cc-port-device-keys/`) y firma con ella. Se declara `isHardwareBacked: false`, el mismo modo «software_shim» que la app usa en PCs sin TPM: no se finge hardware ni se salta ninguna comprobación.
 - Añade un `net.WebSocket` compatible (WHATWG) sobre el paquete `ws` de la propia app, con las cookies de la sesión cuando se piden.
@@ -192,7 +192,7 @@ En `main.log`: `Claude Code process exited with code 134. dyld: Symbol not found
 ### Cómo se corrige
 
 - [`compat/cxx.cpp`](../macos-catalina/claude-desktop/compat/cxx.cpp) instancia `basic_ostringstream`/`basic_istringstream` y define las tres funciones de espera con un contador por dirección (quien espera vuelve a comprobar el valor, así que basta una espera corta).
-- [`shims/node-shim.js`](../macos-catalina/claude-desktop/shims/node-shim.js) copia cada trozo antes de pasarlo a `fzstd`.
+- [`shims/node-shim.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/shims/node-shim.js) copia cada trozo antes de pasarlo a `fzstd`.
 
 Comprobado: `claude --version` → `2.1.337 (Claude Code)` y una pregunta con `-p` responde.
 
@@ -212,8 +212,8 @@ Los permisos están bien (el registro de macOS no muestra ninguna denegación). 
 
 ### Cómo se corrige
 
-- [`compat/cuhelper.m`](../macos-catalina/claude-desktop/compat/cuhelper.m): antes de nada llama a `CGMainDisplayID()`, que inicializa la conexión con la WindowServer sin bloquearse; después ya funcionan `CGDisplayBounds` y la lista de ventanas. (Pedir primero la lista de ventanas no basta: probado, se cuelga igual.) Además lleva un vigilante: si macOS no responde en 10 s, sale con un error claro (código 3) en vez de quedarse colgado. Comprobado en un MacBook Pro 2013 con 10.15.7: la misma orden que antes se colgaba devuelve la captura en menos de 1 s.
-- [`shims/claude-swift.js`](../macos-catalina/claude-desktop/shims/claude-swift.js) le pasa siempre el rectángulo de la pantalla (lo sabe Electron), así que `cuhelper` ya no necesita preguntarlo.
+- [`compat/cuhelper.m`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/compat/cuhelper.m): antes de nada llama a `CGMainDisplayID()`, que inicializa la conexión con la WindowServer sin bloquearse; después ya funcionan `CGDisplayBounds` y la lista de ventanas. (Pedir primero la lista de ventanas no basta: probado, se cuelga igual.) Además lleva un vigilante: si macOS no responde en 10 s, sale con un error claro (código 3) en vez de quedarse colgado. Comprobado en un MacBook Pro 2013 con 10.15.7: la misma orden que antes se colgaba devuelve la captura en menos de 1 s.
+- [`shims/claude-swift.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/shims/claude-swift.js) le pasa siempre el rectángulo de la pantalla (lo sabe Electron), así que `cuhelper` ya no necesita preguntarlo.
 
 Para aplicarlo hay que volver a ejecutar `setup.sh` (ver [Actualizar](../macos-catalina/claude-desktop/#actualizar)).
 
@@ -233,7 +233,7 @@ Desde la 18.57, antes de cada acción con el puntero la app pregunta al addon na
 
 ### Cómo se corrige
 
-[`shims/claude-swift.js`](../macos-catalina/claude-desktop/shims/claude-swift.js) añade `apps.restMayClickAt(x, y)`, que devuelve `false`: es lo que contesta el addon original cuando no hay ventana de Permanencia ni teclado en pantalla. El teclado en pantalla lo sigue vigilando la app por otro camino (`appUnderPoint`).
+[`shims/claude-swift.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/shims/claude-swift.js) añade `apps.restMayClickAt(x, y)`, que devuelve `false`: es lo que contesta el addon original cuando no hay ventana de Permanencia ni teclado en pantalla. El teclado en pantalla lo sigue vigilando la app por otro camino (`appUnderPoint`).
 
 Comprobado en un MacBook Pro 2013 con 10.15.7: tras reconstruir la app y reiniciar Claude, Claude abre la Calculadora, ve la pantalla y pulsa el 7 (la pantalla de la Calculadora pasa de 0 a 7).
 
@@ -264,7 +264,7 @@ Al enlazarlo a una dylib puente apareció un segundo fallo: `safeStorage unavail
 
 ### Cómo se corrige
 
-- [`compat/uti.m`](../macos-catalina/claude-desktop/compat/uti.m) crea `UTType` sobre las funciones de CoreServices de 10.15, y añade `allowedContentTypes` a los paneles de abrir y guardar.
+- [`compat/uti.m`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/compat/uti.m) crea `UTType` sobre las funciones de CoreServices de 10.15, y añade `allowedContentTypes` a los paneles de abrir y guardar.
 - [`build.sh`](../macos-catalina/claude-desktop/build.sh) enlaza el módulo a esa dylib, **lo firma por separado** y comprueba las dos firmas al terminar.
 
 Comprobado en un MacBook Pro 2013 con 10.15.7: el proceso es válido, el llavero responde, la pestaña Code contesta con Opus 5.6 (Claude Code 2.1.355) y el uso del ordenador hace una suma en la Calculadora con clics y lee el resultado.

@@ -17,7 +17,7 @@ The official [PhoneBox](https://github.com/ersinkoc/phonebox) agent (.NET 10, re
 | Security | Low. The official binary is not modified or re-signed. Wi-Fi opens port 8766 on the local network (HTTPS with its own certificate and a secret key). Enable USB debugging on the phone only for your own Mac |
 | Version that works | PhoneBox **0.10.20** (`osx-x64` agent + Android app) |
 | Doesn't work | Official `setup.sh`: stops with `GC: Failed to initialize GCToOSInterface` |
-| Scripts | [`instalar-phonebox.sh`](instalar-phonebox.sh), [`memstatus_shim.c`](memstatus_shim.c) |
+| Scripts | [`instalar-phonebox.sh`](instalar-phonebox.sh), [`memstatus_shim.c`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/phonebox/memstatus_shim.c) |
 | Footprint | Agent ~55 MB of memory and 5–10% CPU with the phone connected (low priority) |
 | Tested on | MacBook Pro 2013 · macOS 10.15.7 · December 2026 · Android phone over Wi-Fi |
 
@@ -56,7 +56,7 @@ sysctl: unknown oid 'kern.memorystatus_level'
 
 ## The fix
 
-A bridge dylib ([`memstatus_shim.c`](memstatus_shim.c)) interposes `sysctlnametomib`, `sysctl` and `sysctlbyname` through dyld's `__DATA,__interpose` section. When something asks for `kern.memorystatus_level` it returns the percentage of available memory computed with `host_statistics64`; everything else goes to the system unchanged. It is loaded with `DYLD_INSERT_LIBRARIES` from the launchd plist. This works because the agent isn't signed with the hardened runtime (`codesign -dv` → `flags=0x0(none)`), so the official binary doesn't need to be touched or re-signed.
+A bridge dylib ([`memstatus_shim.c`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/phonebox/memstatus_shim.c)) interposes `sysctlnametomib`, `sysctl` and `sysctlbyname` through dyld's `__DATA,__interpose` section. When something asks for `kern.memorystatus_level` it returns the percentage of available memory computed with `host_statistics64`; everything else goes to the system unchanged. It is loaded with `DYLD_INSERT_LIBRARIES` from the launchd plist. This works because the agent isn't signed with the hardened runtime (`codesign -dv` → `flags=0x0(none)`), so the official binary doesn't need to be touched or re-signed.
 
 ## Step by step
 

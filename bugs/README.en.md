@@ -40,7 +40,7 @@ With the built-in browser open, as soon as a menu, tooltip or submenu covers par
 
 ### How to fix it
 
-One line at the top of [`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js), before the app is ready:
+One line at the top of [`shims/main-shim.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/shims/main-shim.js), before the app is ready:
 
 ```js
 app.commandLine.appendSwitch("disable-accelerated-2d-canvas");
@@ -62,7 +62,7 @@ This fixes the browser picture. Dialogs and menus that stayed black had a differ
 
 **Cause:** the first real error was `RangeError: Maximum call stack size exceeded` inside esbuild-wasm. The app's new files (one is 8 MB) have such deeply nested expressions that the parser runs out of stack. esbuild-wasm spawns a child `node` process with the default stack; once it dies, every remaining file stays untranspiled and later patches can't find their code.
 
-**Fix:** [`tools/transpile.js`](../macos-catalina/claude-desktop/tools/transpile.js) passes `--stack-size=56000` to esbuild's child process and [`build.sh`](../macos-catalina/claude-desktop/build.sh) raises the limit with `ulimit -s 65520`. Result: 999 of 999 files, no errors.
+**Fix:** [`tools/transpile.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/tools/transpile.js) passes `--stack-size=56000` to esbuild's child process and [`build.sh`](../macos-catalina/claude-desktop/build.sh) raises the limit with `ulimit -s 65520`. Result: 999 of 999 files, no errors.
 
 ---
 
@@ -81,11 +81,11 @@ This fixes the browser picture. Dialogs and menus that stayed black had a differ
 
 | Missing | Filled in |
 |---|---|
-| `RegExp.escape`, `Promise.withResolvers`, `Promise.try`, `Error.isError`, `Map.groupBy`/`Object.groupBy`, `Array.fromAsync`, `Set` methods (`union`, `isSubsetOf`…), `Uint8Array` base64/hex | [`shims/node-shim.js`](../macos-catalina/claude-desktop/shims/node-shim.js) |
-| `app.isActive()`, `WebFrameMain.isDestroyed()` | [`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js) |
-| `sharedTexture` (only used by the simulator) | Stub in [`shims/preload-shim.js`](../macos-catalina/claude-desktop/shims/preload-shim.js) |
+| `RegExp.escape`, `Promise.withResolvers`, `Promise.try`, `Error.isError`, `Map.groupBy`/`Object.groupBy`, `Array.fromAsync`, `Set` methods (`union`, `isSubsetOf`…), `Uint8Array` base64/hex | [`shims/node-shim.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/shims/node-shim.js) |
+| `app.isActive()`, `WebFrameMain.isDestroyed()` | [`shims/main-shim.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/shims/main-shim.js) |
+| `sharedTexture` (only used by the simulator) | Stub in [`shims/preload-shim.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/shims/preload-shim.js) |
 
-Clicking the menu bar icon also changed (it now opens the quick window, which needs macOS 14): [`inject.js`](../macos-catalina/claude-desktop/inject.js) recognizes the new code and the click still opens the usage menu.
+Clicking the menu bar icon also changed (it now opens the quick window, which needs macOS 14): [`inject.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/inject.js) recognizes the new code and the click still opens the usage menu.
 
 ---
 
@@ -105,7 +105,7 @@ Those areas scroll and fade at the edges with `mask-image: linear-gradient(...)`
 
 ### How to fix it
 
-[`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js) injects into every page, in an isolated world, a script that walks the stylesheets and sets `mask-image: none` only on rules whose mask is a gradient (`linear-gradient`, `radial-gradient` or the `--tw-mask-*`, `--fade`… variables). `url()` masks (icons) are left alone. A `MutationObserver` does the same for stylesheets loaded later. The only loss is the edge fade while scrolling.
+[`shims/main-shim.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/shims/main-shim.js) injects into every page, in an isolated world, a script that walks the stylesheets and sets `mask-image: none` only on rules whose mask is a gradient (`linear-gradient`, `radial-gradient` or the `--tw-mask-*`, `--fade`… variables). `url()` masks (icons) are left alone. A `MutationObserver` does the same for stylesheets loaded later. The only loss is the edge fade while scrolling.
 
 <img src="img/modal-negro-despues.png" alt="After: the full dialog with name, description and context" width="1000" height="625" loading="lazy">
 
@@ -130,7 +130,7 @@ In macOS's native full screen, Electron makes the title bar of frameless windows
 
 ### How to fix it
 
-[`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js) changes what "full screen" means: the normal window fills the whole screen (`setBounds` to the display size). There's no grey title bar because it never enters native full screen, and the **traffic lights stay built in** next to "hide sidebar" and the Claude / Claude Code switch. With an auto-hiding menu bar it looks just like full screen.
+[`shims/main-shim.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/shims/main-shim.js) changes what "full screen" means: the normal window fills the whole screen (`setBounds` to the display size). There's no grey title bar because it never enters native full screen, and the **traffic lights stay built in** next to "hide sidebar" and the Claude / Claude Code switch. With an auto-hiding menu bar it looks just like full screen.
 
 - `setFullScreen()` and `isFullScreen()` use this mode, so View → Full Screen and ⌃⌘F keep working, and leaving restores the window size.
 - Claude's web UI drops the traffic-light gap when it thinks it's full screen; `leave-full-screen` is emitted (also after every reload) so it keeps it.
@@ -163,7 +163,7 @@ Two causes at once:
 
 ### How it's fixed
 
-[`shims/main-shim.js`](../macos-catalina/claude-desktop/shims/main-shim.js):
+[`shims/main-shim.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/shims/main-shim.js):
 
 - Wraps `@ant/claude-native`: if `hardwareKeyGetOrCreate` fails, it creates a **software P-256 key** per tag (`0600` file in `~/Library/Application Support/Claude/cc-port-device-keys/`) and signs with it. It reports `isHardwareBacked: false`, the same "software_shim" mode the app uses on PCs without a TPM: no hardware is faked and no check is skipped.
 - Adds a WHATWG-compatible `net.WebSocket` built on the app's own `ws` package, with session cookies when requested.
@@ -192,7 +192,7 @@ In `main.log`: `Claude Code process exited with code 134. dyld: Symbol not found
 ### How it's fixed
 
 - [`compat/cxx.cpp`](../macos-catalina/claude-desktop/compat/cxx.cpp) instantiates `basic_ostringstream`/`basic_istringstream` and defines the three wait functions with a per-address counter (waiters re-check the value, so a short wait is enough).
-- [`shims/node-shim.js`](../macos-catalina/claude-desktop/shims/node-shim.js) copies each chunk before handing it to `fzstd`.
+- [`shims/node-shim.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/shims/node-shim.js) copies each chunk before handing it to `fzstd`.
 
 Verified: `claude --version` → `2.1.337 (Claude Code)` and a `-p` prompt answers.
 
@@ -212,8 +212,8 @@ The permissions are fine (the macOS log shows no denial). The bug is in `cuhelpe
 
 ### How it's fixed
 
-- [`compat/cuhelper.m`](../macos-catalina/claude-desktop/compat/cuhelper.m) first calls `CGMainDisplayID()`, which sets up the WindowServer connection without blocking; after that `CGDisplayBounds` and the window list work. (Asking for the window list first is not enough: tested, it hangs the same way.) It also has a watchdog: if macOS doesn't answer within 10 s it exits with a clear error (code 3) instead of hanging. Tested on a 2013 MacBook Pro with 10.15.7: the same command that used to hang returns the screenshot in under 1 s.
-- [`shims/claude-swift.js`](../macos-catalina/claude-desktop/shims/claude-swift.js) always passes the screen rectangle (Electron knows it), so `cuhelper` no longer has to ask for it.
+- [`compat/cuhelper.m`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/compat/cuhelper.m) first calls `CGMainDisplayID()`, which sets up the WindowServer connection without blocking; after that `CGDisplayBounds` and the window list work. (Asking for the window list first is not enough: tested, it hangs the same way.) It also has a watchdog: if macOS doesn't answer within 10 s it exits with a clear error (code 3) instead of hanging. Tested on a 2013 MacBook Pro with 10.15.7: the same command that used to hang returns the screenshot in under 1 s.
+- [`shims/claude-swift.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/shims/claude-swift.js) always passes the screen rectangle (Electron knows it), so `cuhelper` no longer has to ask for it.
 
 To apply it, run `setup.sh` again (see [Update](../macos-catalina/claude-desktop/README.en.md#update)).
 
@@ -233,7 +233,7 @@ Since 18.57, before every pointer action the app asks the native `@ant/claude-sw
 
 ### How it's fixed
 
-[`shims/claude-swift.js`](../macos-catalina/claude-desktop/shims/claude-swift.js) adds `apps.restMayClickAt(x, y)`, returning `false`: what the original addon answers when no Dwell window or on-screen keyboard is up. The app still watches for the on-screen keyboard another way (`appUnderPoint`).
+[`shims/claude-swift.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/shims/claude-swift.js) adds `apps.restMayClickAt(x, y)`, returning `false`: what the original addon answers when no Dwell window or on-screen keyboard is up. The app still watches for the on-screen keyboard another way (`appUnderPoint`).
 
 Verified on a 2013 MacBook Pro with 10.15.7: after rebuilding the app and restarting Claude, Claude opens Calculator, sees the screen and presses 7 (the display goes from 0 to 7).
 
@@ -264,7 +264,7 @@ Linking it to a bridge dylib uncovered a second failure: `safeStorage unavailabl
 
 ### How it's fixed
 
-- [`compat/uti.m`](../macos-catalina/claude-desktop/compat/uti.m) builds `UTType` on top of the CoreServices functions in 10.15, and adds `allowedContentTypes` to the open and save panels.
+- [`compat/uti.m`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/claude-desktop/compat/uti.m) builds `UTType` on top of the CoreServices functions in 10.15, and adds `allowedContentTypes` to the open and save panels.
 - [`build.sh`](../macos-catalina/claude-desktop/build.sh) links the module to that dylib, **signs it on its own** and checks both signatures at the end.
 
 Verified on a 2013 MacBook Pro with 10.15.7: the process is valid, the keychain answers, the Code tab replies with Opus 5.6 (Claude Code 2.1.355), and computer use does a sum in Calculator with clicks and reads the result.

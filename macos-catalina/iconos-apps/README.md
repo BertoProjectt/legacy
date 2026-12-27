@@ -59,7 +59,7 @@ killall Dock; killall Finder
 
 Notas:
 
-- Primero se intentó con JavaScript for Automation (`osascript -l JavaScript`, script [`mkicon.js`](mkicon.js)), pero el puente ObjC de JXA falla al crear `NSMakeRect`/`NSZeroRect`; se cambió a Python + PyObjC.
+- Primero se intentó con JavaScript for Automation (`osascript -l JavaScript`, script [`mkicon.js`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/iconos-apps/mkicon.js)), pero el puente ObjC de JXA falla al crear `NSMakeRect`/`NSZeroRect`; se cambió a Python + PyObjC.
 - En Catalina `NSCompositingOperationSourceOver` no existe en PyObjC: hay que usar `NSCompositeSourceOver`.
 - Si la app estaba abierta, el Dock puede seguir mostrando el icono anterior hasta que la cierres y la abras.
 - Si actualizas una app, puede recuperar su icono original.

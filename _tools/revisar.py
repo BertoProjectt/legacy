@@ -182,8 +182,22 @@ def check_repo():
                 errors.append(f"_includes/css/{f.name} usa {bad}…): los navegadores de los Mac antiguos no lo entienden")
     # Los scripts pasan por Liquid al juntarlos (assets/guia.js, assets/inicio.js y _includes/js)
     for f in sorted([*(ROOT / "assets").glob("*.js"), *(ROOT / "_includes/js").glob("*.js")]):
-        if f.name not in ("guia.js", "inicio.js", "macbook.js", "lenis.js") and re.search(r"\{\{|\{%", f.read_text(encoding="utf-8")):
+        if f.name not in ("macbook.js", "lenis.js") and not f.read_text(encoding="utf-8").startswith("---") and re.search(r"\{\{|\{%", f.read_text(encoding="utf-8")):
             errors.append(f"{f.name}: tiene {{{{ o {{% y se estropearía al juntarlo; escríbelo de otra forma")
+    # _includes/js.html junta líneas y quita espacios: un comentario al final de una línea se comería la siguiente
+    for f in sorted([*(ROOT / "assets").glob("*.js"), *(ROOT / "_includes/js").glob("*.js")]):
+        texto = f.read_text(encoding="utf-8")
+        if f.name in ("macbook.js", "lenis.js") or texto.startswith("---"):
+            continue
+        for n, linea in enumerate(texto.split("\n"), 1):
+            if linea.strip().startswith("//"):
+                continue
+            sin_textos = re.sub(r"'(?:\\.|[^'\\])*'|\"(?:\\.|[^\"\\])*\"", "''", linea)
+            if re.search(r"(^|\s)//|/\*", sin_textos):
+                errors.append(f"{f.relative_to(ROOT)}:{n}: el comentario debe ir solo en su línea (// …), por _includes/js.html")
+            for t in re.findall(r"'(?:\\.|[^'\\])*'|\"(?:\\.|[^\"\\])*\"", linea):
+                if re.search(r" (=|===|!==|&&|\|\|) |\) \{", t):
+                    errors.append(f"{f.relative_to(ROOT)}:{n}: _includes/js.html cambiaría este texto: {t[:60]}")
     source = hashlib.sha256((ROOT / "_tools/mac3d/portada.js").read_bytes()).hexdigest()[:16]
     if source not in (ROOT / "assets/macbook.js").read_text(encoding="utf-8")[:400]:
         errors.append("assets/macbook.js no corresponde a _tools/mac3d/portada.js: ejecuta npm run build en _tools/mac3d")

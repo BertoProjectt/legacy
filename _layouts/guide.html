@@ -45,7 +45,7 @@
   <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
   {%- comment -%} La línea de fechas sale en la página principal de «Mac antiguo» y de «Windows antiguo» {%- endcomment -%}
   {%- assign linea = false -%}{%- if page.dir == "/mac-antiguo/" or page.dir == "/windows-antiguo/" -%}{%- assign linea = true -%}{%- endif %}
-  {% capture hoja %}{% include css/site.css %}{% if linea %}{% include css/icons.css %}{% include css/piezas.css %}{% endif %}{% endcapture %}<style>{% include css.html hoja=hoja %}</style>
+  {% capture hoja %}{% include css/site.css %}{% if linea %}{% include css/icons.css %}{% include css/piezas.css %}{% endif %}{% endcapture %}{% assign quita = "@portada @buscador" %}{% if page.dir contains "que-funciona" %}{% assign quita = "@portada" %}{% endif %}<style>{% include css.html hoja=hoja quita=quita %}</style>
 </head>
 <body class="guide">
   <!--email_off-->
@@ -171,7 +171,7 @@
         "dateModified": "{{ f_mod }}",
         "mainEntityOfPage": "{{ page.url | absolute_url }}",
         "proficiencyLevel": "Expert",
-        "about": [{% if section == "mac-antiguo" %}{"@type": "SoftwareApplication", "name": "macOS 10.13 High Sierra"}, {"@type": "SoftwareApplication", "name": "macOS 10.14 Mojave"}, {"@type": "SoftwareApplication", "name": "macOS 10.15 Catalina"}, {"@type": "SoftwareApplication", "name": "macOS 11 Big Sur"}, {"@type": "SoftwareApplication", "name": "macOS 12 Monterey"}{% elsif section == "windows-antiguo" %}{"@type": "SoftwareApplication", "name": "Windows 7"}, {"@type": "SoftwareApplication", "name": "Windows 8.1"}, {"@type": "SoftwareApplication", "name": "Windows 10"}{% else %}{"@type": "SoftwareApplication", "name": "macOS 10.15 Catalina", "operatingSystem": "macOS 10.15"}{% endif %}],
+        "about": [{% if section == "mac-antiguo" %}{"@type": "Thing", "name": "macOS 10.13 High Sierra"}, {"@type": "Thing", "name": "macOS 10.14 Mojave"}, {"@type": "Thing", "name": "macOS 10.15 Catalina"}, {"@type": "Thing", "name": "macOS 11 Big Sur"}, {"@type": "Thing", "name": "macOS 12 Monterey"}{% elsif section == "windows-antiguo" %}{"@type": "Thing", "name": "Windows 7"}, {"@type": "Thing", "name": "Windows 8.1"}, {"@type": "Thing", "name": "Windows 10"}{% else %}{"@type": "Thing", "name": "macOS 10.15 Catalina"}{% endif %}],
         "author": {"@type": "Person", "name": "BertoProject", "url": "https://bertoproject.com"},
         "publisher": {"@type": "Organization", "name": "BertoProject", "url": "https://bertoproject.com", "logo": {"@type": "ImageObject", "url": "{{ '/assets/icon-512.png' | absolute_url }}"}},
         "isPartOf": {"@type": "WebSite", "name": {{ site.title | jsonify }}, "url": "{{ '/' | absolute_url }}"}

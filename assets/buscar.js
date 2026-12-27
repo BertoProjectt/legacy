@@ -41,7 +41,8 @@
         if (!s) return null;
         pts += s;
       }
-      if (a.u.indexOf('/windows') === 0 && w.indexOf('windows') < 0) pts -= 3; // casi todos buscan para Mac
+      // casi todos buscan para Mac
+      if (a.u.indexOf('/windows') === 0 && w.indexOf('windows') < 0) pts -= 3;
       return { a: a, s: pts, i: i };
     }).filter(Boolean).sort(function (x, y) { return y.s - x.s || x.i - y.i; }).slice(0, 7).map(function (r) { return r.a; });
   }
@@ -111,7 +112,8 @@
       if (e.key === 'Escape') { e.preventDefault(); close(); }
       else if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && n) { e.preventDefault(); pick(e.key === 'ArrowDown' ? (sel + 1) % n : (sel + n * 2 - (sel < 0 ? 0 : 1)) % n); }
       else if (e.key === 'Enter' && e.target === input) { e.preventDefault(); if (rows[sel]) rows[sel].click(); }
-      else if (e.key === 'Tab') { // el foco no sale de la ventana
+      // el foco no sale de la ventana
+      else if (e.key === 'Tab') {
         var f = [input, x, pie], k = f.indexOf(document.activeElement);
         e.preventDefault(); f[(k + (e.shiftKey ? 2 : 1)) % 3].focus();
       }

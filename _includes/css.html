@@ -1,6 +1,7 @@
 {%- comment -%} CSS de _includes/css dentro de la página, sin comentarios ni espacios de más: se pinta sin esperar a otro archivo.
-Uso: include css.html hoja=(contenido capturado con include css/site.css) {%- endcomment -%}
+Uso: include css.html hoja=(contenido capturado con include css/site.css) quita="@portada @buscador"
+Un comentario que empieza por @portada o @buscador marca reglas que solo hacen falta ahí: quita= las deja fuera de las demás páginas, hasta el siguiente comentario. {%- endcomment -%}
 {%- assign css_trozos = include.hoja | split: "/*" -%}
-{%- capture css_limpio -%}{%- for t in css_trozos -%}{%- if forloop.first -%}{{ t }}{%- else -%}{%- assign css_par = t | split: "*/" -%}{{ css_par[1] }}{%- endif -%}{%- endfor -%}{%- endcapture -%}
+{%- capture css_limpio -%}{%- for t in css_trozos -%}{%- if forloop.first -%}{{ t }}{%- else -%}{%- assign css_par = t | split: "*/" -%}{%- assign css_marca = css_par[0] | split: " " | first | default: "-" -%}{%- assign css_a = css_marca | slice: 0, 1 -%}{%- unless css_a == "@" and include.quita contains css_marca -%}{{ css_par[1] }}{%- endunless -%}{%- endif -%}{%- endfor -%}{%- endcapture -%}
 {%- assign css_limpio = css_limpio | strip_newlines | replace: "    ", " " | replace: "  ", " " | replace: "  ", " " | replace: " {", "{" | replace: "{ ", "{" | replace: "; ", ";" | replace: " }", "}" | replace: ";}", "}" | replace: "} ", "}" | replace: ": ", ":" | strip -%}
 {{ css_limpio }}

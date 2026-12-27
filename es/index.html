@@ -1,7 +1,7 @@
 ---
 layout: null
 title: Apps modernas en un Mac antiguo, sin actualizar macOS
-description: Usa Spotify, Chrome, Claude Desktop y Claude Code con Opus 5.6 en Macs antiguos (Catalina, Big Sur, Monterey, Mojave) sin actualizar macOS. Con todos los comandos.
+description: Usa Spotify, Chrome, Claude Desktop y Claude Code en Macs antiguos (Catalina, Mojave, Big Sur, Monterey) sin actualizar macOS. Con todos los comandos.
 lang: es
 permalink: /es/
 ---
@@ -22,7 +22,7 @@ permalink: /es/
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/icon-96.png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  {% capture hoja %}{% include css/site.css %}{% include css/icons.css %}{% endcapture %}<style>{% include css.html hoja=hoja %}</style>
+  {% capture hoja %}{% include css/site.css %}{% include css/icons.css %}{% endcapture %}<style>{% include css.html hoja=hoja quita="@buscador" %}</style>
   <script>
     // The 3D laptop loads last, once the page is ready and the laptop is near the screen. Until then its first frame shows as an image.
     addEventListener('load', function () {

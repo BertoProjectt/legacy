@@ -56,7 +56,7 @@ defaults:
       title: "DeepSeek app on macOS Catalina 10.15 (official chat, tested)"
       lang: en
       locale: en_US
-      description: "DeepSeek has no Mac app for chatting. One script builds a DeepSeek app for Catalina with Electron 32 and the official chat.deepseek.com, with its original icon. Tested."
+      description: "DeepSeek has no Mac app for chatting. One script builds one for Catalina with Electron 32 and the official chat.deepseek.com. Tested."
   - scope:
       path: "macos-catalina/deepseek/README.md"
     values:
@@ -70,14 +70,14 @@ defaults:
       title: "Claude Desktop on macOS Catalina with its original Electron (19.39)"
       lang: en
       locale: en_US
-      description: "Claude Desktop 19 needs macOS 13. Two scripts adapt the official current app on your Catalina Mac with bridge dylibs, keeping its Electron 45. Tested on 10.15.7."
+      description: "Claude Desktop 19 needs macOS 13. Two scripts adapt the official current app on your Catalina Mac, keeping its Electron 45. Tested on 10.15.7."
   - scope:
       path: "macos-catalina/claude-desktop-actual/README.md"
     values:
       title: "Claude Desktop en macOS Catalina con su Electron original (19.39)"
       lang: es
       locale: es_ES
-      description: "Claude Desktop 19 pide macOS 13. Dos scripts adaptan la app oficial actual en tu Mac con Catalina con dylibs puente, conservando su Electron 45. Probado en 10.15.7."
+      description: "Claude Desktop 19 pide macOS 13. Dos scripts adaptan la app oficial actual en tu Mac con Catalina, con su Electron 45. Probado en 10.15.7."
   - scope:
       path: "macos-catalina/chatgpt-actual/README.en.md"
     values:
@@ -91,7 +91,7 @@ defaults:
       title: "La app de ChatGPT actual (26.12) en macOS Catalina, probado"
       lang: es
       locale: es_ES
-      description: "La app de escritorio de ChatGPT pide macOS 13. Dos scripts adaptan la app oficial actual en tu Mac con Catalina con dylibs puente. Probado: arranca e inicia sesión."
+      description: "La app de ChatGPT pide macOS 13. Dos scripts adaptan la app oficial actual en tu Mac con Catalina. Probado: arranca e inicia sesión."
   - scope:
       path: "macos-catalina/README.en.md"
     values:
@@ -112,7 +112,7 @@ defaults:
       title: "How to install Claude Code on macOS Catalina (Opus 5.6, 5.5)"
       lang: en
       locale: en_US
-      description: "Claude Code on macOS 10.15 Catalina: tested with Opus 5.6, Sonnet 5.6 and Haiku 5.5, plus the fix for 'dyld: Symbol not found' and 'claude_code_version_too_old'."
+      description: "Claude Code on macOS Catalina, tested with Opus 5.6 and Sonnet 5.6, plus the fix for ‘dyld: Symbol not found’ and ‘claude_code_version_too_old’."
   - scope:
       path: "macos-catalina/claude-code/README.md"
     values:
@@ -364,7 +364,7 @@ defaults:
       title: "Chrome for Catalina, Mojave, Big Sur, Monterey: official downloads"
       lang: en
       locale: en_US
-      description: "Direct links to the last Chrome for each old macOS on Google's own server, with SHA-256, and how to run current Chrome on Catalina. Plus the browser still patched."
+      description: "The last Chrome for each old macOS, direct from Google’s server with SHA-256, how to run current Chrome on Catalina and the browser still patched."
   - scope:
       path: "mac-antiguo/navegadores/README.md"
     values:
@@ -392,7 +392,7 @@ defaults:
       title: "Claude for older Macs: web, desktop app and Claude Code"
       lang: en
       locale: en_US
-      description: "Claude on Catalina, Big Sur, Monterey or Mojave: claude.ai in the browser, Claude Desktop (needs macOS 13, ported to Catalina) and Claude Code. What works where."
+      description: "Claude on Catalina, Big Sur, Monterey or Mojave: claude.ai in the browser, Claude Desktop (needs macOS 13, ported to Catalina) and Claude Code."
   - scope:
       path: "mac-antiguo/claude/README.md"
     values:
@@ -473,14 +473,14 @@ defaults:
   - scope:
       path: "mac-antiguo/xcode/README.en.md"
     values:
-      title: "Last Xcode for each macOS: Catalina 12.4, Mojave 11.3.1, Big Sur 13.2.1"
+      title: "Last Xcode for each macOS: Catalina, Mojave, Big Sur, Monterey"
       lang: en
       locale: en_US
       description: "The last Xcode and Command Line Tools for each old macOS, from Apple's release notes: 10.1 High Sierra, 11.3.1 Mojave, 12.4 Catalina (tested), 13.2.1, 14.2."
   - scope:
       path: "mac-antiguo/xcode/README.md"
     values:
-      title: "Último Xcode para cada macOS: Catalina 12.4, Mojave 11.3.1, Big Sur 13.2.1"
+      title: "Último Xcode para cada macOS: Catalina, Mojave, Big Sur"
       lang: es
       locale: es_ES
       description: "El último Xcode y Command Line Tools de cada macOS antiguo, según Apple: 10.1 High Sierra, 11.3.1 Mojave, 12.4 Catalina (probado), 13.2.1 Big Sur y 14.2."
@@ -613,7 +613,7 @@ defaults:
   - scope:
       path: "mac-antiguo/obsidian/README.en.md"
     values:
-      title: "Obsidian on an old Mac: the last version for each macOS"
+      title: "Obsidian for old Macs: last version for each macOS + download"
       lang: en
       locale: en_US
       description: "Which Obsidian installer opens on High Sierra, Mojave, Catalina, Big Sur and Monterey, with official link and SHA-256, and how the app stays current inside."
@@ -683,7 +683,7 @@ defaults:
   - scope:
       path: "mac-antiguo/whatsapp/README.en.md"
     values:
-      title: "WhatsApp on an old Mac: what works on each macOS"
+      title: "WhatsApp for old Macs: Catalina, Mojave, High Sierra, Big Sur"
       lang: en
       locale: en_US
       description: "The WhatsApp Mac app needs macOS 12.1. How to use WhatsApp on High Sierra, Mojave, Catalina and Big Sur, and why an old version won't help you."
@@ -697,7 +697,7 @@ defaults:
   - scope:
       path: "mac-antiguo/signal/README.en.md"
     values:
-      title: "Signal Desktop on an old Mac: what works on each macOS"
+      title: "Signal Desktop for old Macs: last version for each macOS"
       lang: en
       locale: en_US
       description: "Signal Desktop needs macOS 13 and its old versions expire. Which version was the last one for each macOS, and how to run current Signal on Catalina."
@@ -711,7 +711,7 @@ defaults:
   - scope:
       path: "mac-antiguo/notion/README.en.md"
     values:
-      title: "Notion on an old Mac: the last version for each macOS"
+      title: "Notion for old Macs: last version for each macOS + download"
       lang: en
       locale: en_US
       description: "The Notion app needs macOS 13. The last version for Catalina, Big Sur and Monterey, with official link and SHA-256, and how to run the current one on Catalina."
@@ -742,7 +742,7 @@ defaults:
       title: "TeamViewer for old Macs: the last version for each macOS"
       lang: en
       locale: en_US
-      description: "The last TeamViewer version for High Sierra, Mojave, Catalina, Big Sur, Monterey and Ventura, with official download and SHA-256. The current one needs macOS 14."
+      description: "The last TeamViewer for High Sierra, Mojave, Catalina, Big Sur, Monterey and Ventura, with official download and SHA-256. Current needs macOS 14."
   - scope:
       path: "mac-antiguo/teamviewer/README.md"
     values:
@@ -931,7 +931,7 @@ defaults:
       title: "VLC y HandBrake en Mac antiguo: qué versión para cada macOS"
       lang: es
       locale: es_ES
-      description: "El VLC actual funciona desde Mac OS X 10.7.5 y HandBrake desde macOS 10.13. Versiones para Snow Leopard, El Capitan y Sierra, y qué hacer si un vídeo va a saltos."
+      description: "El VLC actual funciona desde Mac OS X 10.7.5 y HandBrake desde macOS 10.13. Versiones para Sierra y anteriores, y qué hacer si un vídeo va a saltos."
   - scope:
       path: "mac-antiguo/dropbox-google-drive/README.en.md"
     values:
@@ -952,14 +952,14 @@ defaults:
       title: "Zoom on macOS Catalina and older Macs: what still works (tested)"
       lang: en
       locale: en_US
-      description: "Current Zoom 7.2.5 still installs and runs on Catalina (tested). Mojave and High Sierra stop at 6.7.6, which can no longer join meetings. How to install it safely."
+      description: "Current Zoom 7.2.5 still runs on Catalina (tested). Mojave and High Sierra stop at 6.7.6, which can no longer join meetings. How to install it."
   - scope:
       path: "mac-antiguo/zoom/README.md"
     values:
       title: "Zoom en macOS Catalina y Mac antiguos: qué funciona (probado)"
       lang: es
       locale: es_ES
-      description: "El Zoom actual 7.2.5 sigue instalándose y funcionando en Catalina (probado). Mojave y High Sierra se quedan en la 6.7.6, que ya no entra en reuniones. Cómo instalarlo."
+      description: "El Zoom actual 7.2.5 funciona en Catalina (probado). Mojave y High Sierra se quedan en la 6.7.6, que ya no entra en reuniones. Cómo instalarlo."
   - scope:
       path: "mac-antiguo/telegram/README.en.md"
     values:
@@ -994,7 +994,7 @@ defaults:
       title: "Postman on macOS Catalina 10.15: current version 12.41 (tested)"
       lang: en
       locale: en_US
-      description: "Postman now needs macOS 12. Two scripts adapt the official current Postman on your Catalina Mac with bridge dylibs: it sends requests, even without an account. Tested."
+      description: "Postman now needs macOS 12. Two scripts adapt the official current app on your Catalina Mac: it sends requests, even without an account. Tested."
   - scope:
       path: "macos-catalina/postman-actual/README.md"
     values:
@@ -1043,21 +1043,21 @@ defaults:
       title: "Signal Desktop actual (8.38) en macOS Catalina, probado"
       lang: es
       locale: es_ES
-      description: "Signal Desktop pide macOS 13 y las versiones viejas caducan. Dos scripts adaptan el Signal oficial actual en tu Mac con Catalina con dylibs puente. Probado en 10.15.7."
+      description: "Signal pide macOS 13 y las versiones viejas caducan. Dos scripts adaptan el Signal oficial actual en tu Mac con Catalina. Probado en 10.15.7."
   - scope:
       path: "macos-catalina/obsidian-actual/README.en.md"
     values:
       title: "Obsidian on macOS Catalina 10.15: current version 1.15 (tested)"
       lang: en
       locale: en_US
-      description: "Obsidian 1.15 needs macOS 12. Two scripts adapt the official Obsidian on your Catalina Mac with bridge dylibs: vaults open, notes edit and save. Tested on 10.15.7."
+      description: "Obsidian 1.15 needs macOS 12. Two scripts adapt the official app on your Catalina Mac: vaults open, notes edit and save. Tested on 10.15.7."
   - scope:
       path: "macos-catalina/obsidian-actual/README.md"
     values:
       title: "Obsidian en macOS Catalina 10.15: la versión actual 1.15 (probado)"
       lang: es
       locale: es_ES
-      description: "Obsidian 1.15 pide macOS 12. Dos scripts adaptan el Obsidian oficial en tu Mac con Catalina con dylibs puente: abre bóvedas, edita y guarda notas. Probado en 10.15.7."
+      description: "Obsidian 1.15 pide macOS 12. Dos scripts adaptan la app oficial en tu Mac con Catalina: abre bóvedas, edita y guarda notas. Probado en 10.15.7."
   - scope:
       path: "macos-catalina/discord-actual/README.en.md"
     values:
@@ -1078,21 +1078,21 @@ defaults:
       title: "Latest Google Chrome on macOS Catalina 10.15 (159, tested)"
       lang: en
       locale: en_US
-      description: "The last official Chrome for Catalina is 128. Two scripts adapt Google's current Chrome 159 on your Mac with bridge dylibs and a sandbox fix. YouTube works. Tested."
+      description: "The last official Chrome for Catalina is 128. Two scripts adapt Google’s current Chrome 159 on your Mac with bridge dylibs. YouTube works. Tested."
   - scope:
       path: "macos-catalina/chrome-actual/README.md"
     values:
       title: "El Chrome más reciente en macOS Catalina 10.15 (159, probado)"
       lang: es
       locale: es_ES
-      description: "El último Chrome oficial para Catalina es el 128. Dos scripts adaptan el Chrome 159 de Google en tu Mac con dylibs puente y el sandbox corregido. YouTube va. Probado."
+      description: "El último Chrome oficial para Catalina es el 128. Dos scripts adaptan el Chrome 159 de Google en tu Mac con dylibs puente. YouTube va. Probado."
   - scope:
       path: "macos-catalina/vscode-actual/README.en.md"
     values:
       title: "Latest VS Code on macOS Catalina 10.15 (1.151, tested)"
       lang: en
       locale: en_US
-      description: "VS Code 1.151 needs macOS 12. Two scripts adapt Microsoft's official build on your Catalina Mac with bridge dylibs, plus the native Claude Code 2.x extension. Tested."
+      description: "VS Code 1.151 needs macOS 12. Two scripts adapt Microsoft’s official build on your Catalina Mac, plus the Claude Code 2.x extension. Tested."
   - scope:
       path: "macos-catalina/vscode-actual/README.md"
     values:
@@ -1106,14 +1106,14 @@ defaults:
       title: "Microsoft Office for old Macs: last Word & Excel for Catalina, Mojave"
       lang: en
       locale: en_US
-      description: "The last Office (Word, Excel, PowerPoint) for each macOS: 16.66 Catalina, 16.54 Mojave, 16.43 High Sierra, 16.77 Big Sur, 16.89 Monterey. Official Microsoft installers."
+      description: "The last Word, Excel and PowerPoint for each macOS: 16.66 Catalina, 16.54 Mojave, 16.43 High Sierra, 16.77 Big Sur. Official Microsoft installers."
   - scope:
       path: "mac-antiguo/office/README.md"
     values:
       title: "Office para Mac antiguo: último Word y Excel para Catalina y Mojave"
       lang: es
       locale: es_ES
-      description: "El último Office (Word, Excel, PowerPoint) para cada macOS: 16.66 Catalina, 16.54 Mojave, 16.43 High Sierra, 16.77 Big Sur, 16.89 Monterey. Instaladores oficiales."
+      description: "El último Word, Excel y PowerPoint para cada macOS: 16.66 Catalina, 16.54 Mojave, 16.43 High Sierra, 16.77 Big Sur. Instaladores oficiales."
   - scope:
       path: "mac-antiguo/libreoffice/README.en.md"
     values:
@@ -1190,7 +1190,7 @@ defaults:
       title: "VS Code on old macOS: last version and download for each (2026)"
       lang: en
       locale: en_US
-      description: "Your macOS is no longer supported? Official VS Code download for High Sierra, Mojave, Catalina and Big Sur, how to stop updates, and the current 1.151 on Catalina."
+      description: "Official VS Code download for High Sierra, Mojave, Catalina and Big Sur, how to stop the updates, and how to run the current 1.151 on Catalina."
   - scope:
       path: "mac-antiguo/vscode/README.md"
     values:
@@ -1364,7 +1364,7 @@ defaults:
   - scope:
       path: "windows-antiguo/README.md"
     values:
-      title: "Última versión de cada app para Windows 7, 8.1 y 10"
+      title: "Windows 7, 8.1 y 10: última versión de cada app y descarga"
       lang: es
       locale: es_ES
       description: "Windows 7, 8.1 y 10: la última versión de Chrome, Firefox, Spotify, Discord, VS Code, Python y Node.js para cada uno, según los requisitos oficiales."
@@ -1414,7 +1414,7 @@ defaults:
       path: "AGENTS.md"
     values:
       title: "AGENTS.md: instructions for any AI agent"
-      description: "Universal instructions for any AI agent (Codex, Claude Code, Gemini CLI, Copilot, Cursor or a chat assistant) that installs modern apps on old systems: rules and method."
+      description: "How any AI agent (Codex, Claude Code, Gemini CLI, Copilot, Cursor or a chat) should install modern apps on old systems: rules and method."
 
 # --- Botón «Donar» tras el paso de descarga (layout guide.html, donar_antes = inicio del título que va justo después) ---
   - scope: {path: "mac-antiguo/spotify/README.en.md"}

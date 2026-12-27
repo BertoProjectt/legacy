@@ -1,5 +1,7 @@
-{%- comment -%} JavaScript sin las líneas de comentario ni la sangría. Uso: include js.html codigo=(contenido capturado) {%- endcomment -%}
+{%- comment -%} JavaScript sin comentarios, sangría ni saltos de línea de más. Uso: include js.html codigo=(contenido capturado).
+Los comentarios // van siempre en su propia línea, y los textos entre comillas no pueden llevar « = », « === », « !== », « && », « || » ni «) {» (revisar.py avisa). {%- endcomment -%}
 {%- capture js_nl %}
 {% endcapture -%}
-{%- assign js_lineas = include.codigo | split: js_nl -%}
-{%- for l in js_lineas -%}{%- assign js_l = l | strip -%}{%- assign js_dos = js_l | slice: 0, 2 -%}{%- if js_l != "" and js_dos != "//" -%}{{ js_l }}{{ js_nl }}{%- endif -%}{%- endfor -%}
+{%- assign js_lineas = include.codigo | split: js_nl -%}{%- assign js_salto = false -%}{%- assign js_une = ";{,(" -%}{%- assign js_cierra = "})" -%}
+{%- capture js_todo -%}{%- for l in js_lineas -%}{%- assign js_l = l | strip -%}{%- assign js_dos = js_l | slice: 0, 2 -%}{%- if js_l != "" and js_dos != "//" -%}{%- assign js_a = js_l | slice: 0, 1 -%}{%- assign js_z = js_l | slice: -1, 1 -%}{%- if js_salto -%}{%- unless js_cierra contains js_a -%}{{ js_nl }}{%- endunless -%}{%- endif -%}{{ js_l }}{%- if js_une contains js_z -%}{%- assign js_salto = false -%}{%- else -%}{%- assign js_salto = true -%}{%- endif -%}{%- endif -%}{%- endfor -%}{%- endcapture -%}
+{{ js_todo | replace: " = ", "=" | replace: " === ", "===" | replace: " !== ", "!==" | replace: " && ", "&&" | replace: " || ", "||" | replace: ") {", "){" }}

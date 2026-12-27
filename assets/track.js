@@ -130,7 +130,8 @@
     cur = 0;
     for (i = 1; i < parts.length; i++) {
       var r = parts[i].h.getBoundingClientRect();
-      if (!r.width && !r.height) continue; // apartado oculto
+      // apartado oculto
+      if (!r.width && !r.height) continue;
       if (r.top < innerHeight * 0.5) cur = i;
       if (r.top < innerHeight * 0.9) max = Math.max(max, i);
     }
@@ -160,5 +161,6 @@
       a: parts.slice(0, max + 1).filter(function (q) { return !q.h || q.h.offsetParent !== null; }).map(function (q) { return [q.id, q.s]; }) });
   }
   document.addEventListener('visibilitychange', function () { if (document.hidden) leave(); else last = Date.now(); });
-  addEventListener('pagehide', leave); // Safari antiguo no avisa con visibilitychange al cambiar de página
+  // Safari antiguo no avisa con visibilitychange al cambiar de página
+  addEventListener('pagehide', leave);
 })();

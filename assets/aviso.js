@@ -16,7 +16,7 @@
     pick = list[Math.floor(Math.random() * list.length)];
     try { sessionStorage.setItem('lg-aviso', pick.id); } catch (e) {}
   }
-  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function esc(s) { return String(s).replace(/[&<>\x22]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   if (pick.id !== data.dataset.v) {
     box.innerHTML = '<p><strong>' + esc(pick.t) + '</strong> ' + esc(pick.p) + '</p><p class="tip__go"><a class="btn btn--primary" href="' + esc(pick.h) + '">' + esc(pick.b) + '</a>' +
       (pick.h2 ? ' <a class="btn btn--ghost" href="' + esc(pick.h2) + '">' + esc(pick.b2) + '</a>' : '') + '</p>';

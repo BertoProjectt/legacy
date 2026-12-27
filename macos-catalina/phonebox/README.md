@@ -17,7 +17,7 @@ El agente oficial de [PhoneBox](https://github.com/ersinkoc/phonebox) (.NET 10, 
 | Seguridad | Bajo. El binario oficial no se modifica ni se vuelve a firmar. El Wi-Fi abre el puerto 8766 en la red local (HTTPS con certificado propio y clave secreta). La depuración USB del móvil solo para tu propio Mac |
 | Versión que funciona | PhoneBox **0.10.20** (agente `osx-x64` + app Android) |
 | No funciona | `setup.sh` oficial: se para con `GC: Failed to initialize GCToOSInterface` |
-| Scripts | [`instalar-phonebox.sh`](instalar-phonebox.sh), [`memstatus_shim.c`](memstatus_shim.c) |
+| Scripts | [`instalar-phonebox.sh`](instalar-phonebox.sh), [`memstatus_shim.c`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/phonebox/memstatus_shim.c) |
 | Consumo | Agente ~55 MB de memoria y 5–10 % de CPU con el móvil conectado (prioridad baja) |
 | Probado en | MacBook Pro 2013 · macOS 10.15.7 · diciembre de 2026 · móvil Android por Wi-Fi |
 
@@ -56,7 +56,7 @@ sysctl: unknown oid 'kern.memorystatus_level'
 
 ## La solución
 
-Una dylib puente ([`memstatus_shim.c`](memstatus_shim.c)) intercepta `sysctlnametomib`, `sysctl` y `sysctlbyname` con la sección `__DATA,__interpose` de dyld. Si alguien pide `kern.memorystatus_level`, devuelve el porcentaje de memoria disponible calculado con `host_statistics64`; todo lo demás pasa al sistema tal cual. Se carga con `DYLD_INSERT_LIBRARIES` desde el plist de launchd. Funciona porque el agente no está firmado con *hardened runtime* (`codesign -dv` → `flags=0x0(none)`), así que no hace falta tocar ni volver a firmar el binario oficial.
+Una dylib puente ([`memstatus_shim.c`](https://github.com/BertoProjectt/legacy/blob/main/macos-catalina/phonebox/memstatus_shim.c)) intercepta `sysctlnametomib`, `sysctl` y `sysctlbyname` con la sección `__DATA,__interpose` de dyld. Si alguien pide `kern.memorystatus_level`, devuelve el porcentaje de memoria disponible calculado con `host_statistics64`; todo lo demás pasa al sistema tal cual. Se carga con `DYLD_INSERT_LIBRARIES` desde el plist de launchd. Funciona porque el agente no está firmado con *hardened runtime* (`codesign -dv` → `flags=0x0(none)`), así que no hace falta tocar ni volver a firmar el binario oficial.
 
 ## Paso a paso
 
