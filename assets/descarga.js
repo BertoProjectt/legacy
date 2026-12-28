@@ -72,10 +72,12 @@
       p.appendChild(enlace('', 'tras-pasos', '#' + ancla.id, tipo === 'tbz' ? (es ? 'Ver los pasos' : 'See the steps') : (es ? 'Luego, bloquea las actualizaciones' : 'Then block updates')));
     }
     go.className = 'tras__go';
-    go.appendChild(enlace('btn btn--primary', 'tras-apps', d[0], d[1]));
-    var don = enlace('donar-paso__btn', 'cafe-tras', 'https://ko-fi.com/bertoproject', es ? 'Donar' : 'Donate');
+    // Donar va primero y en azul: es la acción principal; abre la ventana de Ko-fi sin salir de la guía (donar.js)
+    var don = enlace('btn btn--donar', 'cafe-tras', 'https://ko-fi.com/bertoproject', es ? 'Donar' : 'Donate');
     don.setAttribute('data-donar', '');
+    don.insertAdjacentHTML('afterbegin', '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3l-1.2-1.1C6.4 15.2 3.5 12.6 3.5 9.4 3.5 6.8 5.5 4.8 8.1 4.8c1.5 0 2.9.7 3.9 1.8 1-1.1 2.4-1.8 3.9-1.8 2.6 0 4.6 2 4.6 4.6 0 3.2-2.9 5.8-7.3 9.8z"/></svg>');
     go.appendChild(don);
+    go.appendChild(enlace('btn btn--ghost', 'tras-apps', d[0], d[1]));
     x.type = 'button'; x.className = 'tras__x'; x.textContent = '×';
     x.setAttribute('aria-label', es ? 'Cerrar' : 'Close');
     x.addEventListener('click', cerrar);
