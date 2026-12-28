@@ -20,6 +20,9 @@ try {
 {% include_relative copiar.js %}
 } catch (e) { setTimeout(function () { throw e; }); }
 try {
+{% include_relative descarga.js %}
+} catch (e) { setTimeout(function () { throw e; }); }
+try {
 {% include_relative aviso.js %}
 } catch (e) { setTimeout(function () { throw e; }); }
 try {

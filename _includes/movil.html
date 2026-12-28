@@ -1,0 +1,5 @@
+{%- comment -%} Solo en teléfonos: quien abre la guía desde el móvil (casi siempre desde ChatGPT) no puede usar la descarga ahí.
+El botón abre el menú de compartir (AirDrop, Notas, correo…) o copia el enlace. El enlace lleva ?ref=desde-movil para saber cuántos
+llegan luego al ordenador. El script va pegado a la caja para que salga a la vez que el texto y no empuje la página. {%- endcomment -%}
+<div class="movil" id="movil" hidden><p>{% if include.es %}<strong>Esto se instala en el {% if include.win %}PC{% else %}Mac{% endif %}.</strong> Pásate la guía y ábrela allí.{% else %}<strong>You install this on a {% if include.win %}PC{% else %}Mac{% endif %}.</strong> Send yourself the guide and open it there.{% endif %}</p><button type="button" class="btn btn--primary" data-cta="movil" data-ok="{% if include.es %}Enlace copiado{% else %}Link copied{% endif %}">{% if include.es %}Enviar{% else %}Send{% endif %}</button></div>
+<script>if(/iPhone|iPod|Android.*Mobile/.test(navigator.userAgent))document.getElementById('movil').hidden=false</script>

@@ -77,6 +77,7 @@
       <span aria-hidden="true">·</span>
       <a href="https://github.com/BertoProjectt/legacy/blob/main/{{ page.path }}">{% if es %}Ver en GitHub y descargar los scripts{% else %}View on GitHub and download the scripts{% endif %}</a>
     </p>
+    {%- if pair and dir contains "/" and page.dir != "/mac-antiguo/que-funciona/" %}{% if section == "windows-antiguo" %}{% include movil.html es=es win=true %}{% elsif section == "mac-antiguo" or section == "macos-catalina" %}{% include movil.html es=es %}{% endif %}{% endif %}
     <!--indice-->
     {% endcapture -%}
     {%- assign aviso = false -%}

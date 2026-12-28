@@ -603,6 +603,24 @@ code, pre, kbd { font-family: var(--mono); }
 .doc .script-ayuda__ver { font-size: 15px; }
 main:not(.doc) > .idioma-aviso { width: min(1132px, calc(100% - 48px)); margin: 16px auto 0; }
 
+/* Enviar la guía al ordenador, solo en teléfonos (_includes/movil.html) */
+.movil { display: flex; align-items: center; margin: 0 0 18px; padding: 14px 14px 14px 18px; background: var(--surface); border-radius: var(--radius-lg); box-shadow: 0 1px 0 var(--line); }
+.movil[hidden] { display: none; }
+.doc .movil p { flex: 1; margin: 0 14px 0 0; font-size: 15px; line-height: 1.4; color: var(--muted); }
+.movil strong { display: block; color: var(--ink); font-weight: 600; }
+.movil .btn { flex: none; font-family: inherit; min-height: 44px; padding: 0 20px; font-size: 15px; }
+/* Tarjeta al pulsar una descarga (assets/descarga.js) */
+.tras { position: fixed; right: 20px; bottom: 20px; z-index: 24; width: 370px; max-width: calc(100vw - 40px); padding: 18px 20px; background: var(--surface); border-radius: var(--radius-lg); box-shadow: 0 0 0 1px rgba(29, 29, 31, .07), 0 18px 44px -14px rgba(29, 29, 31, .35); font-size: 15px; line-height: 1.45; }
+.tras p { margin: 0 0 14px; color: var(--muted); }
+.tras strong { display: block; margin: 0 34px 2px 0; font-size: 17px; font-weight: 600; color: var(--ink); }
+.tras p a { color: var(--accent); }
+.tras__go { display: flex; flex-wrap: wrap; align-items: center; }
+.tras__go .btn { min-height: 40px; margin-right: 10px; padding: 0 18px; font-size: 15px; }
+.tras__x { position: absolute; top: 8px; right: 8px; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 999px; background: none; color: var(--muted); font-size: 22px; line-height: 1; cursor: pointer; }
+.tras__x:hover { background: rgba(29, 29, 31, .06); }
+@media (prefers-reduced-motion: no-preference) { .tras { animation: tras-in .3s var(--ease); } }
+@keyframes tras-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+
 /* Navegadores muy antiguos (Safari 13-14 en High Sierra, Mojave y Catalina, Chrome <88): sin aspect-ratio ni gap en flex */
 @supports not (aspect-ratio: 1 / 1) {
   .mac::before { content: ""; display: block; padding-top: 86%; }
