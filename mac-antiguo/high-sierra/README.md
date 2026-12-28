@@ -12,8 +12,8 @@
 |---|---|
 | **Claude Code** (pide oficialmente macOS 13) | ❌ Difícil: pide Node 18, que en High Sierra se cierra con `___chkstk_darwin` ([ver](../claude-code/)) |
 | **Claude Desktop** (oficial pide macOS 13) | ❌ No hay port: Electron 32 pide 10.15. Usa claude.ai en Firefox 115 ESR ([ver](../claude-desktop/)) |
-| **Google Chrome** | 116.0.5845.187 · [.dmg de Google](https://dl.google.com/release2/chrome/acmm55cy3sg73rcub4rfcdfjjmza_116.0.5845.187/GoogleChrome-116.0.5845.187.dmg) ([ver](../navegadores/)) |
-| **Firefox** | 115 ESR (parches hasta marzo de 2027) · [.dmg](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/mac/es-ES/Firefox%20115.47.0esr.dmg) |
+| **Google Chrome** | 116.0.5845.187 · [Descargar de Google](https://dl.google.com/release2/chrome/acmm55cy3sg73rcub4rfcdfjjmza_116.0.5845.187/GoogleChrome-116.0.5845.187.dmg) ([ver](../navegadores/)) |
+| **Firefox** | 115 ESR (parches hasta marzo de 2027) · [Descargar](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/mac/es-ES/Firefox%20115.47.0esr.dmg) |
 | **VS Code** | 1.85.2 ([ver](../vscode/)) · [Intel](https://update.code.visualstudio.com/1.85.2/darwin/stable) |
 | **Spotify** | **1.2.20.1218** ([ver](../spotify/)) |
 | **GitHub Desktop** | **3.3.13** ([ver](../github/)) · [.zip](https://desktop.githubusercontent.com/releases/3.3.13-1b0804db/GitHubDesktop-x64.zip) |
@@ -21,14 +21,14 @@
 | **[Codex CLI](../codex/)** (OpenAI) | ❔ **0.94.0**, sin probar |
 | **[LibreOffice](../libreoffice/)** | **7.4.7** (la 7.5 pide 10.14) |
 | **[Microsoft Office](../office/)** (Word, Excel, PowerPoint) | **16.43** (la 16.44 pide 10.14) |
-| **[Discord](../discord/)** | **0.0.297** (la 0.0.298 pide 10.15) · [.dmg](https://dl.discordapp.net/apps/osx/0.0.297/Discord.dmg) |
+| **[Discord](../discord/)** | **0.0.297** (la 0.0.298 pide 10.15) · [Descargar](https://dl.discordapp.net/apps/osx/0.0.297/Discord.dmg) |
 | **[Zoom](../zoom/)** | 6.7.6, ya no entra en reuniones (usa el cliente web) |
 | **[Telegram](../telegram/)** | La actual (pide 10.13) |
 | **[Photoshop](../photoshop/)** | **21 (2020)** |
 | **[Microsoft Teams](../teams/)** | ❌ No: ningún navegador llega al mínimo |
 | **[Minecraft Java](../minecraft/)** | ❌ No: el lanzador ya no tiene soporte |
 | **[Docker Desktop](../docker/)** | Sin datos |
-| **[OBS Studio](../obs/)** | **27.2.4** · [.dmg](https://cdn-fastly.obsproject.com/downloads/obs-mac-27.2.4.dmg) |
+| **[OBS Studio](../obs/)** | **27.2.4** · [Descargar](https://cdn-fastly.obsproject.com/downloads/obs-mac-27.2.4.dmg) |
 | **[Steam](../steam/)** | ❌ No: el cliente ya no tiene soporte |
 | **[Slack](../slack/)** | ❌ No: ningún navegador llega al mínimo |
 | **[Blender (Intel)](../blender/)** | **3.4** · [Intel](https://download.blender.org/release/Blender3.4/blender-3.4.1-macos-x64.dmg) |
@@ -37,33 +37,33 @@
 | **[HandBrake](../vlc/)** | Actual (1.12.0) |
 | **[Dropbox](../dropbox-google-drive/)** | App simplificada |
 | **[Google Drive para ordenador](../dropbox-google-drive/)** | ❌ Ya no (usa la web) |
-| **[Brave](../brave/)** | **1.57.64** · [.dmg](https://github.com/brave/brave-browser/releases/download/v1.57.64/Brave-Browser-universal.dmg) |
+| **[Brave](../brave/)** | **1.57.64** · [Descargar](https://github.com/brave/brave-browser/releases/download/v1.57.64/Brave-Browser-universal.dmg) |
 | **[Microsoft Edge](../edge/)** | **116** · [.pkg](https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/c88cf1ac-b566-4541-b160-048cb0fefadc/MicrosoftEdge-116.0.1938.81.pkg) |
-| **[Opera](../opera-vivaldi/)** | **102** · [.dmg](https://get.geo.opera.com/pub/opera/desktop/102.0.4880.78/mac/Opera_102.0.4880.78_Setup.dmg) |
+| **[Opera](../opera-vivaldi/)** | **102** · [Descargar](https://get.geo.opera.com/pub/opera/desktop/102.0.4880.78/mac/Opera_102.0.4880.78_Setup.dmg) |
 | **[Vivaldi](../opera-vivaldi/)** | **6.2** |
-| **[Bitwarden](../1password-bitwarden/)** | **2023.12.1** · [.dmg](https://github.com/bitwarden/clients/releases/download/desktop-v2023.12.1/Bitwarden-2023.12.1-universal.dmg) |
+| **[Bitwarden](../1password-bitwarden/)** | **2023.12.1** · [Descargar](https://github.com/bitwarden/clients/releases/download/desktop-v2023.12.1/Bitwarden-2023.12.1-universal.dmg) |
 | **[1Password](../1password-bitwarden/)** | **1Password 7** |
 | **[Safari](../safari/)** | **13.1.2** |
 | **[TeamViewer](../teamviewer/)** | **15.2** |
 | **[VirtualBox](../virtualbox-parallels/)** | **6.1** |
 | **[Parallels Desktop](../virtualbox-parallels/)** | **17** |
-| **[calibre](../calibre-anki/)** | **3.48.0** · [.dmg](https://download.calibre-ebook.com/3.48.0/calibre-3.48.0.dmg) |
-| **[Anki](../calibre-anki/)** | **24.11 (qt5)** · [.dmg](https://github.com/ankitects/anki/releases/download/24.11/anki-24.11-mac-intel-qt5.dmg) |
-| **[Transmission](../transmission-qbittorrent/)** | **4.0.6** · [.dmg](https://github.com/transmission/transmission/releases/download/4.0.6/Transmission-4.0.6.dmg) |
+| **[calibre](../calibre-anki/)** | **3.48.0** · [Descargar](https://download.calibre-ebook.com/3.48.0/calibre-3.48.0.dmg) |
+| **[Anki](../calibre-anki/)** | **24.11 (qt5)** · [Descargar](https://github.com/ankitects/anki/releases/download/24.11/anki-24.11-mac-intel-qt5.dmg) |
+| **[Transmission](../transmission-qbittorrent/)** | **4.0.6** · [Descargar](https://github.com/transmission/transmission/releases/download/4.0.6/Transmission-4.0.6.dmg) |
 | **[qBittorrent](../transmission-qbittorrent/)** | **4.3.2** |
 | **[iTerm2](../utilidades/)** | **3.3.12** · [.zip](https://iterm2.com/downloads/stable/iTerm2-3_3_12.zip) |
-| **[Rectangle](../utilidades/)** | **0.74** · [.dmg](https://github.com/rxhanson/Rectangle/releases/download/v0.74/Rectangle0.74.dmg) |
+| **[Rectangle](../utilidades/)** | **0.74** · [Descargar](https://github.com/rxhanson/Rectangle/releases/download/v0.74/Rectangle0.74.dmg) |
 | **[Karabiner-Elements](../utilidades/)** | **12.10.0** |
-| **[IINA](../utilidades/)** | **1.3.5** · [.dmg](https://github.com/iina/iina/releases/download/v1.3.5/IINA.v1.3.5.dmg) |
+| **[IINA](../utilidades/)** | **1.3.5** · [Descargar](https://github.com/iina/iina/releases/download/v1.3.5/IINA.v1.3.5.dmg) |
 | **[Tailscale](../vpn/)** | **1.44.0** |
 | **[Cursor](../cursor-zed/)** | ❌ Pide macOS 11 |
 | **[Zed](../cursor-zed/)** | ❌ Pide 10.15.7 |
 | **[GIMP](../gimp-inkscape-krita/)** | **2.10.38** |
 | **[Inkscape](../gimp-inkscape-krita/)** | **1.4.2** |
-| **[Krita](../gimp-inkscape-krita/)** | **5.2.2** · [.dmg](https://download.kde.org/stable/krita/5.2.2/krita-5.2.2.dmg) |
+| **[Krita](../gimp-inkscape-krita/)** | **5.2.2** · [Descargar](https://download.kde.org/stable/krita/5.2.2/krita-5.2.2.dmg) |
 | **[WhatsApp](../whatsapp/)** | ❔ Web en Firefox 115 ESR, sin probar |
 | **[Signal](../signal/)** | ❌ Las versiones antiguas caducan |
-| **[Obsidian](../obsidian/)** | **1.5.3** · [.dmg](https://github.com/obsidianmd/obsidian-releases/releases/download/v1.5.3/Obsidian-1.5.3-universal.dmg) |
+| **[Obsidian](../obsidian/)** | **1.5.3** · [Descargar](https://github.com/obsidianmd/obsidian-releases/releases/download/v1.5.3/Obsidian-1.5.3-universal.dmg) |
 | **[Electron](../electron/)** (para apps propias) | 26 (desde Electron 27 pide 10.15) |
 | **[Node.js](../node/)** (binarios oficiales) | 16 |
 | **[DisplayLink](../displaylink/)** (monitores USB) | **4.3.1** |

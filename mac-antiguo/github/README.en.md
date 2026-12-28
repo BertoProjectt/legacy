@@ -47,11 +47,11 @@ Which **GitHub Desktop** and which **GitHub CLI (`gh`)** run on **OS X 10.11 El 
 
    | Version | Official link (Intel) |
    |---|---|
-   | 3.1.7 (El Capitan, Sierra) | `https://desktop.githubusercontent.com/releases/3.1.7-97eef004/GitHubDesktop-x64.zip` |
-   | 3.3.13 (High Sierra, Mojave) | `https://desktop.githubusercontent.com/releases/3.3.13-1b0804db/GitHubDesktop-x64.zip` |
-   | 3.4.16 (Catalina) ✅ | `https://desktop.githubusercontent.com/releases/3.4.16-ba997388/GitHubDesktop-x64.zip` |
-   | 3.5.2 (Big Sur) | `https://desktop.githubusercontent.com/releases/3.5.2-14087268/GitHubDesktop-x64.zip` |
-   | 3.6.7 (Monterey) | `https://desktop.githubusercontent.com/releases/3.6.7-dbc92f97/GitHubDesktop-x64.zip` |
+   | 3.1.7 (El Capitan, Sierra) | [`3.1.7-97eef004`](https://desktop.githubusercontent.com/releases/3.1.7-97eef004/GitHubDesktop-x64.zip) |
+   | 3.3.13 (High Sierra, Mojave) | [`3.3.13-1b0804db`](https://desktop.githubusercontent.com/releases/3.3.13-1b0804db/GitHubDesktop-x64.zip) |
+   | 3.4.16 (Catalina) ✅ | [`3.4.16-ba997388`](https://desktop.githubusercontent.com/releases/3.4.16-ba997388/GitHubDesktop-x64.zip) |
+   | 3.5.2 (Big Sur) | [`3.5.2-14087268`](https://desktop.githubusercontent.com/releases/3.5.2-14087268/GitHubDesktop-x64.zip) |
+   | 3.6.7 (Monterey) | [`3.6.7-dbc92f97`](https://desktop.githubusercontent.com/releases/3.6.7-dbc92f97/GitHubDesktop-x64.zip) |
 
    We downloaded and checked the Catalina one; the others are built the same way from the official tags. Before opening any of them, check GitHub's signature:
 

@@ -10,10 +10,10 @@
 
 | macOS | Last Discord | Official download | First version that no longer opens |
 |---|---|---|---|
-| macOS 10.13 High Sierra / 10.14 Mojave | **0.0.297** (March 2024) | `https://dl.discordapp.net/apps/osx/0.0.297/Discord.dmg` | 0.0.298 needs 10.15 |
-| **macOS 10.15 Catalina** | **0.0.336** ✅ tested (February 2025) | `https://dl.discordapp.net/apps/osx/0.0.336/Discord.dmg` | 0.0.337 needs macOS 11 |
-| macOS 11 Big Sur | **0.0.402** (July 2026) | `https://dl.discordapp.net/apps/osx/0.0.402/Discord.dmg` | 0.0.403 needs macOS 12 |
-| macOS 12 Monterey | **0.0.419** (October 2026) | `https://dl.discordapp.net/apps/osx/0.0.419/Discord.dmg` | 0.0.420 needs macOS 13 |
+| macOS 10.13 High Sierra / 10.14 Mojave | **0.0.297** (March 2024) | [Download](https://dl.discordapp.net/apps/osx/0.0.297/Discord.dmg) | 0.0.298 needs 10.15 |
+| **macOS 10.15 Catalina** | **0.0.336** ✅ tested (February 2025) | [Download](https://dl.discordapp.net/apps/osx/0.0.336/Discord.dmg) | 0.0.337 needs macOS 11 |
+| macOS 11 Big Sur | **0.0.402** (July 2026) | [Download](https://dl.discordapp.net/apps/osx/0.0.402/Discord.dmg) | 0.0.403 needs macOS 12 |
+| macOS 12 Monterey | **0.0.419** (October 2026) | [Download](https://dl.discordapp.net/apps/osx/0.0.419/Discord.dmg) | 0.0.420 needs macOS 13 |
 | macOS 13 or later | Current (0.0.427) | [discord.com/download](https://discord.com/download) | — |
 
 **What about your Mac's other apps?** Pick your macOS in [What runs on your Mac](../que-funciona/README.en.md) and see the last version of each one.

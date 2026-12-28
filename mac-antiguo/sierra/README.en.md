@@ -10,8 +10,8 @@
 
 | App | macOS 10.12 Sierra | OS X 10.11 El Capitan |
 |---|---|---|
-| **Firefox** | **115 ESR** (patches until March 2027) · [.dmg](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/mac/en-US/Firefox%20115.47.0esr.dmg) | **78.15 ESR** (no patches since October 2021) · [.dmg](https://releases.mozilla.org/pub/firefox/releases/78.15.0esr/mac/en-US/Firefox%2078.15.0esr.dmg) |
-| **Google Chrome** | **103** (Chrome 104 needs 10.13) · [.dmg from Google](https://dl.google.com/release2/chrome/fnc67wptv5dybsdbrounkk36mu_103.0.5060.134/GoogleChrome-103.0.5060.134.dmg) | **103** · [.dmg](https://dl.google.com/release2/chrome/fnc67wptv5dybsdbrounkk36mu_103.0.5060.134/GoogleChrome-103.0.5060.134.dmg) |
+| **Firefox** | **115 ESR** (patches until March 2027) · [Download](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/mac/en-US/Firefox%20115.47.0esr.dmg) | **78.15 ESR** (no patches since October 2021) · [Download](https://releases.mozilla.org/pub/firefox/releases/78.15.0esr/mac/en-US/Firefox%2078.15.0esr.dmg) |
+| **Google Chrome** | **103** (Chrome 104 needs 10.13) · [Download from Google](https://dl.google.com/release2/chrome/fnc67wptv5dybsdbrounkk36mu_103.0.5060.134/GoogleChrome-103.0.5060.134.dmg) | **103** · [Download](https://dl.google.com/release2/chrome/fnc67wptv5dybsdbrounkk36mu_103.0.5060.134/GoogleChrome-103.0.5060.134.dmg) |
 | **[Spotify](../spotify/README.en.md)** | **1.1.89.862** | **1.1.89.862** |
 | **[VS Code](../vscode/README.en.md)** | **1.77.3** · [Intel](https://update.code.visualstudio.com/1.77.3/darwin/stable) (last one on Electron 19) | **1.77.3** · [Intel](https://update.code.visualstudio.com/1.77.3/darwin/stable) |
 | **[GitHub Desktop](../github/README.en.md)** | **3.1.7** (last one on Electron 19) | **3.1.7** |

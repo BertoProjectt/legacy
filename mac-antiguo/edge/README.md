@@ -11,8 +11,8 @@
 | OS X 10.11 / macOS 10.12 | 103 | Sin enlace comprobado |
 | macOS 10.13 / 10.14 | **116.0.1938.81** | [.pkg](https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/c88cf1ac-b566-4541-b160-048cb0fefadc/MicrosoftEdge-116.0.1938.81.pkg) |
 | **macOS 10.15 Catalina** | **128.0.2739.79** | [.pkg](https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/28b1932d-413c-4868-b79f-f72482800efb/MicrosoftEdge-128.0.2739.79.pkg) |
-| macOS 11 Big Sur | **138.0.3351.121** | [.dmg](https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/157da964-2596-4b50-a0fb-b959727db5ae/MicrosoftEdge-138.0.3351.121.dmg) |
-| macOS 12 Monterey | **150.0.4078.105** | [.dmg](https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/91f7c352-7e04-44c0-bafe-101ee6d44bba/MicrosoftEdge-150.0.4078.105.dmg) |
+| macOS 11 Big Sur | **138.0.3351.121** | [Descargar](https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/157da964-2596-4b50-a0fb-b959727db5ae/MicrosoftEdge-138.0.3351.121.dmg) |
+| macOS 12 Monterey | **150.0.4078.105** | [Descargar](https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/91f7c352-7e04-44c0-bafe-101ee6d44bba/MicrosoftEdge-150.0.4078.105.dmg) |
 | macOS 13 Ventura o posterior | Actual | [microsoft.com/edge](https://www.microsoft.com/edge/download) |
 
 **¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y mira la última versión de cada una.

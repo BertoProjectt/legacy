@@ -10,8 +10,8 @@
 |---|---|---|
 | OS X 10.11 El Capitan | **21.1.1** | OBS 24 pide Sierra según su tabla |
 | macOS 10.12 Sierra | **24.0.6** | Las siguientes piden 10.13 |
-| macOS 10.13 High Sierra | **27.2.4** · [.dmg](https://cdn-fastly.obsproject.com/downloads/obs-mac-27.2.4.dmg) | OBS 28 pasó a Qt 6, que ya no admite 10.13 ni 10.14 |
-| macOS 10.14 Mojave | **27.2.4** · [.dmg](https://cdn-fastly.obsproject.com/downloads/obs-mac-27.2.4.dmg) | Igual que High Sierra |
+| macOS 10.13 High Sierra | **27.2.4** · [Descargar](https://cdn-fastly.obsproject.com/downloads/obs-mac-27.2.4.dmg) | OBS 28 pasó a Qt 6, que ya no admite 10.13 ni 10.14 |
+| macOS 10.14 Mojave | **27.2.4** · [Descargar](https://cdn-fastly.obsproject.com/downloads/obs-mac-27.2.4.dmg) | Igual que High Sierra |
 | **macOS 10.15 Catalina** | **29.0.2** · [Intel](https://cdn-fastly.obsproject.com/downloads/obs-studio-29.0.2-macos-x86_64.dmg) | Es la que OBS indica para Catalina |
 | macOS 11 Big Sur | **31.0.4** · [Intel](https://cdn-fastly.obsproject.com/downloads/OBS-Studio-31.0.4-macOS-Intel.dmg) · [M1](https://cdn-fastly.obsproject.com/downloads/OBS-Studio-31.0.4-macOS-Apple.dmg) | OBS 31.1 pide macOS 12 |
 | macOS 12 Monterey | **32.1.2** · [Intel](https://cdn-fastly.obsproject.com/downloads/obs-studio-32.1.2-macos-intel.dmg) · [M1/M2](https://cdn-fastly.obsproject.com/downloads/obs-studio-32.1.2-macos-apple.dmg) | OBS 32.2 no se abre en Monterey |

@@ -222,7 +222,7 @@ code, pre, kbd { font-family: var(--mono); }
 .doc tr:last-child td { border-bottom: 0; }
 .doc th { font-size: 14px; font-weight: 600; color: var(--muted); }
 /* en el móvil las columnas no se aplastan: la tabla se desliza dentro de su panel */
-@media (max-width: 640px) { .tabla td:nth-child(n+2) { min-width: 132px; } .tabla td:nth-child(n+3) { min-width: 158px; } }
+@media (max-width: 640px) { .tabla { padding: 4px; } .doc .tabla th, .doc .tabla td { padding: 11px 8px; } .tabla td:nth-child(n+2) { min-width: 104px; } .tabla td:nth-child(n+3) { min-width: 132px; } }
 .doc th code { color: #48484d; }
 .doc img[src*="shields.io"] { display: inline; margin: 2px 2px 0 0; }
 
