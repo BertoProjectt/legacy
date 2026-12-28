@@ -30,6 +30,11 @@
   en: Chrome and Firefox on an old Mac
   es_txt: La última versión para cada macOS.
   en_txt: The last version for each macOS.
+- dir: macos-catalina/tapa-cerrada
+  es: "Mac despierto con la tapa cerrada"
+  en: "Mac awake with the lid closed"
+  es_txt: "Que no se duerma mientras Claude trabaja."
+  en_txt: "It stays awake while Claude works."
 - dir: macos-catalina/vscode
   es: VS Code en Catalina
   en: VS Code on Catalina
@@ -50,6 +55,11 @@
   en: Python and Homebrew on an old Mac
   es_txt: Python 3.12 con uv y paquetes con MacPorts.
   en_txt: Python 3.12 with uv and packages with MacPorts.
+- dir: macos-catalina/control-desde-movil
+  es: "Controla tu Mac desde el móvil"
+  en: "Control your Mac from your phone"
+  es_txt: "Claude Remote Control en un Mac con Catalina."
+  en_txt: "Claude Remote Control on a Catalina Mac."
 - dir: mac-antiguo/github
   es: GitHub Desktop en cualquier macOS
   en: GitHub Desktop on any macOS
@@ -70,6 +80,11 @@
   en: Last Xcode for each macOS
   es_txt: Y las Command Line Tools que piden Homebrew y MacPorts.
   en_txt: And the Command Line Tools Homebrew and MacPorts need.
+- dir: macos-catalina/skills-claude-code
+  es: "Skills para Claude Code"
+  en: "Skills for Claude Code"
+  es_txt: "Cómo instalar un paquete de skills en Catalina."
+  en_txt: "How to install a skills pack on Catalina."
 - dir: mac-antiguo/libreoffice
   es: Última LibreOffice
   en: Last LibreOffice
@@ -90,6 +105,11 @@
   en: "Last Photoshop for your Mac"
   es_txt: "El de cada macOS: 2022 en Catalina, 2021 en Mojave."
   en_txt: "The one for each macOS: 2022 on Catalina, 2021 on Mojave."
+- dir: macos-catalina/iconos-apps
+  es: "Iconos modernos en Catalina"
+  en: "Modern app icons on Catalina"
+  es_txt: "Pon a tus apps el estilo de iconos actual de macOS."
+  en_txt: "Give your apps the Big Sur icon style."
 - dir: mac-antiguo/teams
   es: "Teams en Mac antiguo"
   en: "Teams on an old Mac"
@@ -110,6 +130,11 @@
   en: Last OBS for your Mac
   es_txt: "La de cada macOS: 29.0.2 en Catalina, 27.2.4 en Mojave."
   en_txt: "The one for each macOS: 29.0.2 on Catalina, 27.2.4 on Mojave."
+- dir: macos-catalina/uv-python-graphify
+  es: "uv y Python 3.12 en Catalina"
+  en: "uv and Python 3.12 on Catalina"
+  es_txt: "Python moderno y graphify en Catalina."
+  en_txt: "Modern Python and graphify on Catalina."
 - dir: mac-antiguo/steam
   es: Steam en Mac antiguo
   en: Steam on an old Mac
@@ -130,6 +155,11 @@
   en: Audacity on an old Mac
   es_txt: "La 3.7.9, y qué .dmg elegir en Mojave."
   en_txt: "3.7.9, and which .dmg to pick on Mojave."
+- dir: macos-catalina/subtitulos-vosk
+  es: "Subtítulos automáticos en Catalina"
+  en: "Automatic subtitles on Catalina"
+  es_txt: "Con Vosk y sin conexión, si Whisper no se instala."
+  en_txt: "Offline with Vosk, when Whisper won’t install."
 - dir: mac-antiguo/vlc
   es: VLC y HandBrake
   en: VLC and HandBrake
@@ -150,6 +180,11 @@
   en: Last Office for your Mac
   es_txt: Word, Excel y PowerPoint de cada macOS; 16.66 en Catalina.
   en_txt: Word, Excel and PowerPoint for each macOS; 16.66 on Catalina.
+- dir: macos-catalina/red-y-dns
+  es: "Red, DNS y TLS en Catalina"
+  en: "Network, DNS and TLS on Catalina"
+  es_txt: "Fallos de conexión en Catalina y cómo resolverlos."
+  en_txt: "Connection problems on Catalina and how to solve them."
 - dir: macos-catalina/whatsapp
   es: WhatsApp en Catalina
   en: WhatsApp on Catalina
@@ -170,6 +205,11 @@
   en: Current Discord on Catalina
   es_txt: Discord 0.0.421 (pide macOS 13) adaptado con dylibs puente, probado.
   en_txt: Discord 0.0.421 (needs macOS 13) adapted with bridge dylibs, tested.
+- dir: macos-catalina/displaylink
+  es: "Monitor DisplayLink en Catalina"
+  en: "DisplayLink monitor on Catalina"
+  es_txt: "Un monitor USB a 1080p y 60 Hz, con algún tirón."
+  en_txt: "A USB monitor at 1080p and 60 Hz, with some stutter."
 - dir: macos-catalina/obsidian-actual
   es: Obsidian en Catalina
   en: Obsidian on Catalina
@@ -210,6 +250,11 @@
   en: DeepSeek on Catalina
   es_txt: El chat oficial de DeepSeek en una app propia con Electron 32, probado.
   en_txt: DeepSeek's official chat in an app of its own with Electron 32, tested.
+- dir: macos-catalina/echo-dot-alexa
+  es: "Echo Dot y Alexa con Catalina"
+  en: "Echo Dot and Alexa with Catalina"
+  es_txt: "Dos formas de sacar el sonido del Mac por el Echo."
+  en_txt: "Two ways to play your Mac’s sound on the Echo."
 - dir: mac-antiguo/chatgpt-intel
   es: "ChatGPT en Mac Intel"
   en: "ChatGPT on Intel Macs"
@@ -230,6 +275,11 @@
   en: "Brave on an old Mac"
   es_txt: "Última versión y descarga oficial para cada macOS."
   en_txt: "Last version and official download for each macOS."
+- dir: macos-catalina/ffmpeg
+  es: "FFmpeg en Catalina"
+  en: "FFmpeg on Catalina"
+  es_txt: "La versión 9.0.2, instalada con MacPorts."
+  en_txt: "Version 9.0.2, installed with MacPorts."
 - dir: mac-antiguo/edge
   es: "Microsoft Edge en Mac antiguo"
   en: "Microsoft Edge on an old Mac"
@@ -250,6 +300,11 @@
   en: "Signal on an old Mac"
   es_txt: "Por qué caduca y qué puedes usar en cada macOS."
   en_txt: "Why it expires and what you can use on each macOS."
+- dir: macos-catalina/phonebox
+  es: "PhoneBox en Catalina"
+  en: "PhoneBox on Catalina"
+  es_txt: "Un móvil Android viejo como panel de tu Mac."
+  en_txt: "An old Android phone as a panel for your Mac."
 - dir: mac-antiguo/notion
   es: "Notion en Mac antiguo"
   en: "Notion on an old Mac"
