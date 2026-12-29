@@ -4,19 +4,6 @@
 
 > **Estado: 📚 según el fabricante, sin probar en un PC.** En Windows 7 y 8.1, Claude solo va en la **web**. En **Windows 10** funcionan también la app y Claude Code.
 
-<details class="ficha" markdown="1">
-<summary>Ficha y más detalles</summary>
-
-**Claude Code** pide **Windows 10 1809** y **Claude Desktop**, **Windows 10**. En **Windows 7 y 8.1** no se instalan: queda la web, claude.ai, en Firefox 115 ESR. En Windows 10 puedes usar los modelos actuales, **Opus 5.6** y **Sonnet 5.6** incluidos.
-
-| Ficha | |
-|---|---|
-| Estado | 📚 Referencia · ❔ sin probar en un PC real |
-| Origen | Documentación de Anthropic y OpenAI, consultada el 21 de diciembre de 2026 |
-| Seguridad | Claude Code ejecuta comandos en tu PC: en un Windows sin parches, no lo uses con datos delicados |
-
-</details>
-
 ## La tabla
 
 | | Windows 7 | Windows 8.1 | Windows 10 |
@@ -25,9 +12,22 @@
 | **Claude Desktop** | ❌ | ❌ | ✅ |
 | **Claude Code** | ❌ | ❌ | ✅ Desde la 1809, con 4 GB de RAM |
 | **ChatGPT (web)** | Firefox 115 ESR | Firefox 115 ESR | ✅ |
-| **App de ChatGPT** | ❌ | ❌ | ✅ La clásica, desde la 1809 (17763) |
+| **App de ChatGPT** | ❌ | ❌ | ✅ La clásica, desde la 1809, hasta el 30 de enero de 2027; después, la nueva |
 
 Para saber tu versión, pulsa `Windows + R` y escribe `winver`.
+
+<details class="ficha" markdown="1">
+<summary>Ficha y más detalles</summary>
+
+**Claude Code** pide **Windows 10 1809** y **Claude Desktop**, **Windows 10**. En **Windows 7 y 8.1** no se instalan: queda la web, claude.ai, en Firefox 115 ESR. En Windows 10 puedes usar los modelos actuales, **Opus 5.6** y **Sonnet 5.6** incluidos.
+
+| Ficha | |
+|---|---|
+| Estado | 📚 Referencia · ❔ sin probar en un PC real |
+| Origen | Documentación de Anthropic y OpenAI, consultada el 21 y el 29 de diciembre de 2026 |
+| Seguridad | Claude Code ejecuta comandos en tu PC: en un Windows sin parches, no lo uses con datos delicados |
+
+</details>
 
 ## Instalar Claude Code en Windows 10
 
@@ -49,6 +49,8 @@ Git para Windows es opcional: añade Git Bash, que Claude Code usa para sus coma
 
 ## ¿Y en Windows 7 u 8.1?
 
+Descarga [Firefox 115 ESR](../navegadores/), el navegador que ahí sigue con parches, y entra en [claude.ai](https://claude.ai) o en [chatgpt.com](https://chatgpt.com).
+
 La última Claude Code en JavaScript puro, la **2.1.112**, es la que usamos para empezar en [macOS Catalina](../../macos-catalina/claude-code/). Pide Node.js 18. En **Windows 8.1**, Node.js 18 figura como «experimental», así que es una vía por probar. En **Windows 7** la última rama de Node.js es la 13 y no llega. Con la 2.1.112 tampoco tendrías Opus 5.6 ni Sonnet 5.6: el servidor pide versiones más nuevas.
 
 ## Preguntas frecuentes
@@ -65,11 +67,14 @@ Sí, según los requisitos oficiales: necesitas Claude Code 2.1.354 o posterior,
 **¿Hay app de ChatGPT para Windows 7 u 8.1?**
 No. La app clásica pide Windows 10 17763 (1809) o posterior. Queda la web.
 
+**¿Qué pasa con ChatGPT Classic en Windows 10?**
+OpenAI la retira el 30 de enero de 2027. La sustituye la nueva app de ChatGPT para Windows, que junta Chat, Work y Codex. La web sigue igual.
+
 ## Fuentes
 
 - [Requisitos de Claude Code](https://code.claude.com/docs/en/setup) y [notas de versión](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) (Anthropic)
 - [Instalar Claude Desktop](https://support.claude.com/en/articles/10065433-install-claude-desktop) (Anthropic)
-- [App de ChatGPT para Windows](https://help.openai.com/en/articles/9982051-using-the-chatgpt-windows-app) (OpenAI)
+- [App de ChatGPT para Windows](https://help.openai.com/en/articles/9982051-using-the-chatgpt-windows-app) y [el cambio a la nueva app](https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app) (OpenAI)
 - [Plataformas de Node.js 18](https://github.com/nodejs/node/blob/v18.20.8/BUILDING.md#platform-list)
 
 [← Última versión de cada app para Windows](../)

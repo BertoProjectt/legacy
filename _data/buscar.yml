@@ -8,8 +8,8 @@ paginas:
   - {dir: mac-antiguo/big-sur, es: "macOS 11 Big Sur", en: "macOS 11 Big Sur"}
   - {dir: mac-antiguo/monterey, es: "macOS 12 Monterey", en: "macOS 12 Monterey"}
   - {dir: mac-antiguo/ventura, es: "macOS 13 Ventura", en: "macOS 13 Ventura"}
-  - {dir: windows-antiguo, es: "Windows 7, 8.1 y 10", en: "Windows 7, 8.1 and 10", logo: windows}
-  - {dir: windows-antiguo/navegadores, es: "Navegadores en Windows antiguo", en: "Browsers on old Windows", logo: windows, k: "chrome firefox edge opera"}
+  - {dir: windows-antiguo, es: "Windows 7, 8.1 y 10", en: "Windows 7, 8.1 and 10", logo: windows, k: "spotify whatsapp vlc obs gimp itunes office libreoffice discord zoom steam telegram thunderbird"}
+  - {dir: windows-antiguo/navegadores, es: "Chrome 109 y Firefox 115 para Windows antiguo", en: "Chrome 109 and Firefox 115 for old Windows", logo: windows, k: "chrome firefox edge opera"}
   - {dir: windows-antiguo/claude, es: "Claude en Windows antiguo", en: "Claude on old Windows", logo: windows, k: "chatgpt codex"}
   - {dir: windows-antiguo/programar, es: "Programar en Windows antiguo", en: "Coding on old Windows", logo: windows, k: "vscode node python git"}
   - {dir: mac-antiguo/chatgpt-intel, es: "ChatGPT en Mac Intel: qué cambia en 2027", en: "ChatGPT on Intel Macs: what changes in 2027", logo: chatgpt, k: "openai"}

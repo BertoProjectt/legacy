@@ -2044,7 +2044,11 @@ windows-antiguo/README.md:
 - q: ¿Qué navegador puedo usar en Windows 7 en 2026?
   a: Firefox 115 ESR. Mozilla mantiene sus parches de seguridad para Windows 7, 8 y 8.1 hasta marzo de 2027. Chrome y Edge se quedaron en la 109 y no reciben parches.
 - q: ¿Cuál es la última versión de Spotify para Windows 7?
-  a: Los usuarios del foro de Spotify citan la 1.2.5.1006, pero Spotify no publica una lista oficial. Hoy pide Windows 10 de 64 bits o Windows 11.
+  a: La 1.2.5.1006, también en Windows 8 y 8.1, según los usuarios del foro de Spotify y la cronología de versiones de SpotX. Spotify no publica una lista oficial ni ofrece esa descarga en su web. Hoy pide Windows 10 de 64 bits o Windows 11.
+- q: ¿Funciona WhatsApp en Windows 7 u 8.1?
+  a: 'La app no: pide Windows 10 versión 1903 o posterior, de 64 bits. WhatsApp remite al resto de sistemas a WhatsApp Web, desde el navegador.'
+- q: ¿Se puede instalar Office en Windows 7?
+  a: 'Microsoft 365 ya no: desde enero de 2022 la instalación nueva de la versión 2002, la última para Windows 7, da error. Lo que ya estaba instalado sigue ahí, sin parches. LibreOffice 25.2.7 es gratis, admite Windows 7 y abre documentos de Word, Excel y PowerPoint.'
 - q: ¿Funciona Discord en Windows 7?
   a: La app no tiene soporte desde el 15 de marzo de 2024. Discord dice que puedes seguir usándolo en el navegador si este cumple sus requisitos.
 - q: ¿Funciona Zoom en Windows 7 u 8.1?
@@ -2057,7 +2061,11 @@ windows-antiguo/README.en.md:
 - q: Which browser can I use on Windows 7 in 2026?
   a: Firefox 115 ESR. Mozilla keeps patching it on Windows 7, 8 and 8.1 until March 2027. Chrome and Edge stopped at 109 and get no patches.
 - q: What is the last Spotify version for Windows 7?
-  a: Users on Spotify's forum name 1.2.5.1006, but Spotify publishes no official list. Today it needs 64-bit Windows 10 or Windows 11.
+  a: 1.2.5.1006, on Windows 8 and 8.1 too, going by users on Spotify's forum and SpotX's version timeline. Spotify publishes no official list and doesn't offer that download on its site. Today it needs 64-bit Windows 10 or Windows 11.
+- q: Does WhatsApp work on Windows 7 or 8.1?
+  a: 'Not the app: it needs 64-bit Windows 10 version 1903 or later. WhatsApp sends every other system to WhatsApp Web, in the browser.'
+- q: Can I install Office on Windows 7?
+  a: 'Not Microsoft 365: since January 2022, new installs of version 2002, the last one for Windows 7, fail. A copy that was already installed stays there, without patches. LibreOffice 25.2.7 is free, supports Windows 7 and opens Word, Excel and PowerPoint documents.'
 - q: Does Discord work on Windows 7?
   a: The app has been unsupported since 15 March 2024. Discord says you can keep using it in the browser if yours meets its requirements.
 - q: Does Zoom work on Windows 7 or 8.1?
@@ -2067,10 +2075,18 @@ windows-antiguo/README.en.md:
 - q: Did you test these versions?
   a: No. The Mac guides on this site are tested on a real Mac, but this section comes from official requirements. If you try one on your PC, tell us on GitHub and we'll add it.
 windows-antiguo/navegadores/README.md:
+- q: ¿Dónde descargo Firefox para Windows 7?
+  a: 'De los servidores de Mozilla: la primera tabla de esta página enlaza Firefox 115.47.0 ESR de 64 y de 32 bits. Es la última rama para Windows 7, 8 y 8.1 y después se actualiza sola.'
 - q: ¿De dónde se descarga Chrome 109 para Windows 7?
   a: Del propio servidor de Google. La tabla de esta página tiene los enlaces de 32 y 64 bits para Windows 7 y para Windows 8 y 8.1, con el SHA-256 que da Google para comprobar cada archivo. No hace falta usar webs de descargas.
 - q: ¿Cuál es la última versión de Chrome para Windows 7?
   a: Chrome 109.0.5414.120, de enero de 2023. En Windows 8 y 8.1 es la 109.0.5414.168. Sigue abriéndose, pero no recibe parches.
+- q: ¿Es seguro usar Chrome 109 en 2026?
+  a: Tiene fallos conocidos sin arreglar desde 2023, así que no lo uses para el banco, el correo ni las compras. Para eso, en Windows 7 y 8.1 está Firefox 115 ESR.
+- q: ¿Sirven Edge, Opera o Brave en Windows 7?
+  a: 'Se abren, pero están parados: Edge en la 109, Opera en la 95 y Brave en la 1.47. Ninguno recibe parches.'
+- q: ¿Existe un Chrome actual para Windows 7?
+  a: De Google, no. Supermium es un proyecto independiente que adapta Chromium a Windows antiguos y publica versiones basadas en Chromium 150. No es de Google ni lo hemos revisado, así que aquí no lo enlazamos para descargar.
 - q: ¿Hasta cuándo funciona Firefox en Windows 7?
   a: Mozilla ha ampliado los parches de Firefox 115 ESR hasta marzo de 2027 y luego volverá a decidir. Antes la fecha era agosto de 2026.
 - q: ¿Chrome va a dejar Windows 10?
@@ -2078,10 +2094,18 @@ windows-antiguo/navegadores/README.md:
 - q: ¿Por qué algunas webs fallan en Firefox 115?
   a: Porque es una versión de 2023 con parches de seguridad, sin las funciones web nuevas. Las webs que solo aceptan navegadores muy recientes pueden avisar o verse mal.
 windows-antiguo/navegadores/README.en.md:
+- q: Where can I download Firefox for Windows 7?
+  a: 'From Mozilla''s own servers: the first table on this page links to Firefox 115.47.0 ESR, 64 and 32-bit. It is the last branch for Windows 7, 8 and 8.1, and it updates itself afterwards.'
 - q: Where can I download Chrome 109 for Windows 7?
   a: From Google's own server. The table on this page has the 32 and 64-bit links for Windows 7 and for Windows 8 and 8.1, with the SHA-256 Google gives to check each file. You don't need any download site.
 - q: What is the last Chrome version for Windows 7?
   a: Chrome 109.0.5414.120, from January 2023. On Windows 8 and 8.1 it is 109.0.5414.168. It still opens but gets no patches.
+- q: Is Chrome 109 safe to use in 2026?
+  a: It has known flaws left unfixed since 2023, so don't use it for banking, email or shopping. On Windows 7 and 8.1, use Firefox 115 ESR for that.
+- q: Do Edge, Opera or Brave work on Windows 7?
+  a: 'They open, but they are frozen: Edge at 109, Opera at 95 and Brave at 1.47. None gets patches.'
+- q: Is there a current Chrome for Windows 7?
+  a: Not from Google. Supermium is an independent project that adapts Chromium to old Windows and publishes builds based on Chromium 150. It isn't made by Google and we haven't reviewed it, so we don't link it as a download.
 - q: How long will Firefox work on Windows 7?
   a: Mozilla has extended patches for Firefox 115 ESR to March 2027 and will decide again after that. The date used to be August 2026.
 - q: Is Chrome dropping Windows 10?
@@ -2097,6 +2121,8 @@ windows-antiguo/claude/README.md:
   a: 'Sí, según los requisitos oficiales: necesitas Claude Code 2.1.354 o posterior, que funciona desde Windows 10 1809. Nosotros no lo hemos ejecutado en un PC con Windows 10.'
 - q: ¿Hay app de ChatGPT para Windows 7 u 8.1?
   a: No. La app clásica pide Windows 10 17763 (1809) o posterior. Queda la web.
+- q: ¿Qué pasa con ChatGPT Classic en Windows 10?
+  a: OpenAI la retira el 30 de enero de 2027. La sustituye la nueva app de ChatGPT para Windows, que junta Chat, Work y Codex. La web sigue igual.
 windows-antiguo/claude/README.en.md:
 - q: Does Claude Code work on Windows 7?
   a: No. It needs Windows 10 version 1809 or later. On Windows 7 you can use Claude on the web with Firefox 115 ESR.
@@ -2106,25 +2132,27 @@ windows-antiguo/claude/README.en.md:
   a: 'Yes, going by the official requirements: you need Claude Code 2.1.354 or later, which runs from Windows 10 1809. We haven''t run it on a Windows 10 PC.'
 - q: Is there a ChatGPT app for Windows 7 or 8.1?
   a: No. The classic app needs Windows 10 17763 (1809) or later. The website is what's left.
+- q: What happens to ChatGPT Classic on Windows 10?
+  a: OpenAI plans to retire it on 30 January 2027. The new ChatGPT app for Windows, which brings Chat, Work and Codex together, replaces it. The website stays the same.
 windows-antiguo/programar/README.md:
 - q: ¿Cuál es la última versión de VS Code para Windows 7?
-  a: La 1.70.3. Desde la 1.71 (agosto de 2022) ya no arranca en Windows 7. En Windows 8 y 8.1 la última es la 1.79.
+  a: La 1.70.3, aunque Microsoft ya solo deja descargar la 1.70.2. Desde la 1.71 (agosto de 2022) ya no arranca en Windows 7. En Windows 8 y 8.1 la última es la 1.79.
 - q: ¿Cuál es el último Node.js para Windows 7?
   a: Node 13.14.0, según los requisitos de cada rama. Desde Node 14 hace falta Windows 8.1, y desde Node 18, Windows 10.
 - q: ¿Qué Python instalo en Windows 7?
   a: Python 3.8.10. Desde Python 3.9 hace falta Windows 8.1.
 - q: ¿Qué Python instalo en Windows 8.1?
-  a: La documentación de Python recomienda la 3.12. Python 3.14 pide Windows 10.
+  a: La documentación de Python recomienda la 3.12; la última con instalador es la 3.12.10. Python 3.14 pide Windows 10.
 - q: ¿Qué Git funciona en Windows 7 y 8.1?
   a: 'Git para Windows 2.46.2 en Windows 7 y 8. En Windows 8.1, hasta la rama 2.55: la 2.56 dejó ese sistema.'
 windows-antiguo/programar/README.en.md:
 - q: What is the last VS Code version for Windows 7?
-  a: 1.70.3. From 1.71 (August 2022) it no longer starts on Windows 7. On Windows 8 and 8.1 the last one is 1.79.
+  a: 1.70.3, though Microsoft now only lets you download 1.70.2. From 1.71 (August 2022) it no longer starts on Windows 7. On Windows 8 and 8.1 the last one is 1.79.
 - q: What is the last Node.js for Windows 7?
   a: Node 13.14.0, going by each branch's requirements. Node 14 and later need Windows 8.1, and Node 18 and later need Windows 10.
 - q: Which Python should I install on Windows 7?
   a: Python 3.8.10. From Python 3.9 you need Windows 8.1.
 - q: Which Python should I install on Windows 8.1?
-  a: Python's documentation recommends 3.12. Python 3.14 needs Windows 10.
+  a: Python's documentation recommends 3.12; the last one with an installer is 3.12.10. Python 3.14 needs Windows 10.
 - q: Which Git works on Windows 7 and 8.1?
   a: 'Git for Windows 2.46.2 on Windows 7 and 8. On Windows 8.1, up to the 2.55 branch: 2.56 dropped that system.'

@@ -1,7 +1,7 @@
 // Dos ayudas que salen de las estadísticas del 28-12-2026.
 // 1) En el teléfono solo hace algo 1 de cada 5 personas: el botón de _includes/movil.html envía la guía al ordenador.
 // 2) Tres de cada cuatro personas que descargan no hacen nada más: al pulsar una descarga sale abajo una tarjeta con lo que
-//    toca hacer con el archivo y las demás apps de su macOS (el de la fila pulsada). Una vez por página; se cierra con × o Esc.
+//    toca hacer con el archivo y las demás apps de su macOS (el de la fila pulsada) o de su Windows. Una vez por página; se cierra con × o Esc.
 (function () {
   var es = (document.documentElement.lang || '').slice(0, 2) === 'es';
   var movil = document.getElementById('movil');
@@ -17,7 +17,8 @@
       }, function () {});
     });
   }
-  if (location.pathname.indexOf('/mac-antiguo/') !== 0 || /iPhone|iPod|Android/.test(navigator.userAgent)) return;
+  var win = location.pathname.indexOf('/windows-antiguo/') === 0;
+  if ((location.pathname.indexOf('/mac-antiguo/') !== 0 && !win) || /iPhone|iPod|Android/.test(navigator.userAgent)) return;
 
   var fin = es ? '' : 'README.en.html';
   // El orden importa: «High Sierra» antes que «Sierra»
@@ -25,6 +26,11 @@
     ['Catalina', 'macos-catalina'], ['Big Sur', 'mac-antiguo/big-sur'], ['Monterey', 'mac-antiguo/monterey'], ['Ventura', 'mac-antiguo/ventura']];
   // Página con las apps del macOS de esa fila; si la fila habla de varios, el buscador
   function destino(a) {
+    if (win) {
+      return /^\/windows-antiguo\/(README\.en\.html)?$/.test(location.pathname)
+        ? ['/windows-antiguo/navegadores/' + fin, es ? 'Navegador con parches' : 'Browser with patches']
+        : ['/windows-antiguo/' + fin, es ? 'Más apps para tu Windows' : 'More apps for your Windows'];
+    }
     var tr = a.closest('tr'), t = tr && tr.cells[0] ? tr.cells[0].textContent : '', si = [];
     macs.forEach(function (m) {
       if (t.indexOf(m[0]) === -1) return;
@@ -37,6 +43,7 @@
     return ['/mac-antiguo/que-funciona/' + fin, es ? 'Más apps para tu Mac' : 'More apps for your Mac'];
   }
   function pasos(tipo) {
+    if (tipo === 'exe' || tipo === 'msi') return es ? 'Cuando termine, abre el archivo y sigue el instalador.' : 'When it finishes, open the file and follow the installer.';
     if (tipo === 'pkg') return es ? 'Cuando termine, abre el archivo y sigue el instalador.' : 'When it finishes, open the file and follow the installer.';
     if (tipo === 'tbz') return es ? 'Este archivo no se abre con doble clic: sigue los pasos de esta guía.' : "This file doesn't open with a double click: follow the steps in this guide.";
     if (tipo === 'zip') return es ? 'Cuando termine, ábrelo y arrastra la app a Aplicaciones.' : 'When it finishes, open it and drag the app to Applications.';
@@ -53,7 +60,7 @@
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('.doc a[href]');
     if (!a || a.host === location.host || hecha) return;
-    var m = /\.(dmg|pkg|zip|tbz)$/i.exec(a.pathname);
+    var m = /\.(dmg|pkg|zip|tbz|exe|msi)$/i.exec(a.pathname);
     if (!m) return;
     hecha = true;
     var tipo = m[1].toLowerCase(), d = destino(a);

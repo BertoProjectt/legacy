@@ -5,6 +5,10 @@ sitemap: false
 ---
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#f5f5f7">
+<script>
+/* ChatGPT y otras apps pegan a veces signos al final del enlace (README.en.html**) o le quitan la extensión: se va a la página buena. */
+(function(){var p=location.pathname,n=p.replace(/(?:[*)\]>"'`.,;:!]|%(?:2A|29|5D|3E|22|60|E2%80%9D))+$/i,'').replace(/\/README$/,'/').replace(/\/README\.md$/,'/').replace(/\/README\.en(?:\.md)?$/,'/README.en.html');if(n&&n!==p)location.replace(n+location.search+location.hash)})();
+</script>
 <title>Page not found · legacy</title><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
 {% capture hoja %}{% include css/site.css %}{% endcapture %}<style>{% include css.html hoja=hoja quita="@buscador" %}</style></head>
 <body class="guide" data-404>

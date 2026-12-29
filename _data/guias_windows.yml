@@ -2,13 +2,13 @@
 - dir: windows-antiguo
   es: La tabla completa
   en: The full table
-  es_txt: 18 apps en Windows 7, 8.1 y 10.
-  en_txt: 18 apps on Windows 7, 8.1 and 10.
+  es_txt: 24 apps con su descarga oficial.
+  en_txt: 24 apps with their official download.
 - dir: windows-antiguo/navegadores
-  es: Navegadores
-  en: Browsers
-  es_txt: Cuál sigue recibiendo parches.
-  en_txt: Which ones still get patches.
+  es: Chrome 109 y Firefox 115
+  en: Chrome 109 and Firefox 115
+  es_txt: Descarga oficial, y cuál tiene parches.
+  en_txt: Official downloads, and which one is patched.
 - dir: windows-antiguo/claude
   es: Claude y ChatGPT
   en: Claude and ChatGPT

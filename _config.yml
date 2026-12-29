@@ -1360,28 +1360,28 @@ defaults:
       title: "Last Chrome, Spotify, VS Code and more for Windows 7, 8.1, 10"
       lang: en
       locale: en_US
-      description: "Windows 7, 8.1 and 10: the last version of Chrome, Firefox, Spotify, Discord, VS Code, Python and Node.js for each one, from official requirements."
+      description: "Windows 7, 8.1 and 10: the last Chrome, Firefox, Spotify, WhatsApp, VLC, OBS, Office and VS Code for each one, with official download links."
   - scope:
       path: "windows-antiguo/README.md"
     values:
       title: "Windows 7, 8.1 y 10: última versión de cada app y descarga"
       lang: es
       locale: es_ES
-      description: "Windows 7, 8.1 y 10: la última versión de Chrome, Firefox, Spotify, Discord, VS Code, Python y Node.js para cada uno, según los requisitos oficiales."
+      description: "Windows 7, 8.1 y 10: el último Chrome, Firefox, Spotify, WhatsApp, VLC, OBS, Office y VS Code para cada uno, con enlaces de descarga oficiales."
   - scope:
       path: "windows-antiguo/navegadores/README.en.md"
     values:
       title: "Chrome 109 for Windows 7 and 8.1: official download, and safer options"
       lang: en
       locale: en_US
-      description: "Chrome 109 from Google's own server for Windows 7, 8 and 8.1 (32 and 64-bit), with SHA-256, and the browser that still gets patches there until 2027."
+      description: "Chrome 109 from Google's server and Firefox 115 ESR from Mozilla's for Windows 7, 8 and 8.1, 32 and 64-bit. Firefox still gets patches until 2027."
   - scope:
       path: "windows-antiguo/navegadores/README.md"
     values:
       title: "Chrome 109 para Windows 7 y 8.1: descarga oficial y alternativas"
       lang: es
       locale: es_ES
-      description: "Chrome 109 desde el servidor de Google para Windows 7, 8 y 8.1 (32 y 64 bits), con su SHA-256, y el navegador que allí sigue con parches hasta 2027."
+      description: "Chrome 109 desde Google y Firefox 115 ESR desde Mozilla para Windows 7, 8 y 8.1, de 32 y 64 bits. Firefox sigue con parches hasta 2027."
   - scope:
       path: "windows-antiguo/claude/README.en.md"
     values:
@@ -1402,14 +1402,14 @@ defaults:
       title: "Last VS Code, Node.js and Python for Windows 7 and 8.1"
       lang: en
       locale: en_US
-      description: "VS Code 1.70.3, Node.js 13.14.0 and Python 3.8.10 on Windows 7; 1.79.2, 16.20.2 and 3.12 on Windows 8.1. With official links and the last Git."
+      description: "Direct official downloads: VS Code 1.70, Node.js 13.14.0 and Python 3.8.10 for Windows 7; 1.79.2, 16.20.2 and 3.12.10 for Windows 8.1. Plus Git."
   - scope:
       path: "windows-antiguo/programar/README.md"
     values:
       title: "Último VS Code, Node.js y Python para Windows 7 y 8.1"
       lang: es
       locale: es_ES
-      description: "VS Code 1.70.3, Node.js 13.14.0 y Python 3.8.10 en Windows 7; 1.79.2, 16.20.2 y 3.12 en Windows 8.1. Con enlaces oficiales y el último Git."
+      description: "Descargas oficiales: VS Code 1.70, Node.js 13.14.0 y Python 3.8.10 para Windows 7; 1.79.2, 16.20.2 y 3.12.10 para Windows 8.1. También Git."
   - scope:
       path: "AGENTS.md"
     values:

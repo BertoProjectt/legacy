@@ -1,8 +1,31 @@
-# Navegador para Windows 7, 8.1 y 10: cuál sigue teniendo parches
+# Chrome 109 y Firefox 115 para Windows 7 y 8.1: descarga oficial
 
 [English version](README.en.md)
 
-> **Estado: 📚 según el fabricante, sin probar en un PC.** En Windows 7 y 8.1 usa **Firefox 115 ESR**: es el que sigue recibiendo parches, hasta marzo de 2027.
+> **Estado: 📚 según el fabricante, sin probar en un PC.** Descárgalos aquí, desde los servidores de Mozilla y de Google. **Firefox 115 ESR** es el único de los dos con parches, hasta marzo de 2027.
+
+## Descargas para Windows 7, 8 y 8.1
+
+| Tu Windows | Tipo | Firefox 115 ESR (con parches) | Chrome 109 (sin parches) |
+|---|---|---|---|
+| **Windows 7** | 64 bits | [**Descargar Firefox 115**](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/win64/es-ES/Firefox%20Setup%20115.47.0esr.exe) | [Descargar Chrome 109](https://dl.google.com/release2/chrome/czao2hrvpk5wgqrkz4kks5r734_109.0.5414.120/109.0.5414.120_chrome_installer.exe) |
+| **Windows 7** | 32 bits | [**Descargar Firefox 115**](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/win32/es-ES/Firefox%20Setup%20115.47.0esr.exe) | [Descargar Chrome 109](https://dl.google.com/release2/chrome/acihtkcueyye3ymoj2afvv7ulzxa_109.0.5414.120/109.0.5414.120_chrome_installer.exe) |
+| **Windows 8 / 8.1** | 64 bits | [**Descargar Firefox 115**](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/win64/es-ES/Firefox%20Setup%20115.47.0esr.exe) | [Descargar Chrome 109](https://dl.google.com/release2/chrome/nvwf3mhcdg76ot6qwp75ovmh2u_109.0.5414.168/109.0.5414.168_chrome_installer.exe) |
+| **Windows 8 / 8.1** | 32 bits | [**Descargar Firefox 115**](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/win32/es-ES/Firefox%20Setup%20115.47.0esr.exe) | [Descargar Chrome 109](https://dl.google.com/release2/chrome/p5iizujxrjjggjfl7d4kvj5e5i_109.0.5414.168/109.0.5414.168_chrome_installer.exe) |
+
+**¿32 o 64 bits?** Clic derecho en **Equipo → Propiedades** y mira «Tipo de sistema». Si dudas, el de 32 bits se abre en los dos.
+
+**¿Cuál elijo?** Firefox 115 para el día a día. Chrome 109 solo para una web que falle en Firefox: no recibe parches desde 2023. Puedes tener los dos a la vez.
+
+## Qué navegadores siguen recibiendo parches
+
+| Navegador | Última en Windows 7, 8 y 8.1 | ¿Recibe parches? | Windows 10 |
+|---|---|---|---|
+| **Firefox** | **115 ESR** | ✅ Hasta marzo de 2027 | ✅ Actual |
+| **Chrome** | [109](#descargar-chrome-109-desde-google) (enero de 2023) | ❌ | ✅ Actual, sin fecha de fin |
+| **Edge** | 109 (enero de 2023) | ❌ | ✅ Actual |
+| **Opera** | 95.0.4635.90 · [64 bits](https://get.opera.com/pub/opera/desktop/95.0.4635.90/win/Opera_95.0.4635.90_Setup_x64.exe) · [32 bits](https://get.opera.com/pub/opera/desktop/95.0.4635.90/win/Opera_95.0.4635.90_Setup.exe) | ❌ | ✅ Actual |
+| **Brave** | 1.47 (principios de 2023) | ❌ | ✅ Actual |
 
 <details class="ficha" markdown="1">
 <summary>Ficha y más detalles</summary>
@@ -12,32 +35,22 @@ En **Windows 7, 8 y 8.1** el navegador con parches de seguridad es **Firefox 115
 | Ficha | |
 |---|---|
 | Estado | 📚 Referencia · ❔ sin probar en un PC real |
-| Origen | Páginas de soporte de Mozilla, Google, Microsoft, Opera y Brave, consultadas el 21 de diciembre de 2026 |
+| Origen | Páginas de soporte de Mozilla, Google, Microsoft, Opera y Brave, consultadas el 21 y el 29 de diciembre de 2026 |
 | Seguridad | El navegador es la app más expuesta: no uses Chrome 109 para el banco o el correo |
 
 </details>
 
-## La tabla
-
-| Navegador | Última en Windows 7, 8 y 8.1 | ¿Recibe parches? | Windows 10 |
-|---|---|---|---|
-| **Firefox** | **115 ESR** · [64 bits](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/win64/es-ES/Firefox%20Setup%20115.47.0esr.exe) · [32 bits](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/win32/es-ES/Firefox%20Setup%20115.47.0esr.exe) | ✅ Hasta marzo de 2027 | ✅ Actual |
-| **Chrome** | [109](#descargar-chrome-109-desde-google) (enero de 2023) | ❌ | ✅ Actual, sin fecha de fin |
-| **Edge** | 109 (enero de 2023) | ❌ | ✅ Actual |
-| **Opera** | 95 (febrero de 2023) | ❌ | ✅ Actual |
-| **Brave** | 1.47 (principios de 2023) | ❌ | ✅ Actual |
-
 ## Cómo instalar Firefox 115 ESR en Windows 7 u 8.1
 
-1. Entra en la [página de Mozilla para Windows 7, 8 y 8.1](https://support.mozilla.org/en-US/kb/firefox-users-windows-7-8-and-81-moving-extended-support).
-2. Descarga **Firefox ESR 115** en tu idioma, de 32 o 64 bits según tu Windows.
-3. Instálalo y mira **Ayuda → Acerca de Firefox**: debe decir `115.x esr`. Desde ahí se actualiza solo dentro de la rama 115.
+1. Descarga el tuyo: [español, 64 bits](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/win64/es-ES/Firefox%20Setup%20115.47.0esr.exe) o [español, 32 bits](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/win32/es-ES/Firefox%20Setup%20115.47.0esr.exe). También está en [español de México](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/win64/es-MX/Firefox%20Setup%20115.47.0esr.exe) y [de Argentina](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/win64/es-AR/Firefox%20Setup%20115.47.0esr.exe), de 64 bits, y en [los demás idiomas](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/).
+2. Ábrelo y sigue el instalador.
+3. Mira **Ayuda → Acerca de Firefox**: debe decir `115.x esr`. Desde ahí se actualiza solo dentro de la rama 115.
 
 Si ya tenías Firefox en ese PC, Mozilla lo pasó a la rama ESR con las actualizaciones: comprueba la versión antes de reinstalar.
 
 ## Descargar Chrome 109 desde Google
 
-La página de Google solo muestra el Chrome actual, que no se instala en Windows 7, 8 ni 8.1. Pero su servidor de actualizaciones sigue dando el último para esos sistemas. Esto es lo que respondió el 25 de diciembre de 2026:
+La página de Google solo muestra el Chrome actual, que no se instala en Windows 7, 8 ni 8.1. Pero su servidor de actualizaciones sigue dando el último para esos sistemas. Esto es lo que respondió el 29 de diciembre de 2026:
 
 | Sistema | Windows de | Instalador oficial | SHA-256 que da Google |
 |---|---|---|---|
@@ -59,11 +72,23 @@ No hemos instalado estos archivos: los enlaces y los SHA-256 salen de la respues
 
 ## Preguntas frecuentes
 
+**¿Dónde descargo Firefox para Windows 7?**
+De los servidores de Mozilla: la primera tabla de esta página enlaza Firefox 115.47.0 ESR de 64 y de 32 bits. Es la última rama para Windows 7, 8 y 8.1 y después se actualiza sola.
+
 **¿De dónde se descarga Chrome 109 para Windows 7?**
 Del propio servidor de Google. La tabla de esta página tiene los enlaces de 32 y 64 bits para Windows 7 y para Windows 8 y 8.1, con el SHA-256 que da Google para comprobar cada archivo. No hace falta usar webs de descargas.
 
 **¿Cuál es la última versión de Chrome para Windows 7?**
 Chrome 109.0.5414.120, de enero de 2023. En Windows 8 y 8.1 es la 109.0.5414.168. Sigue abriéndose, pero no recibe parches.
+
+**¿Es seguro usar Chrome 109 en 2026?**
+Tiene fallos conocidos sin arreglar desde 2023, así que no lo uses para el banco, el correo ni las compras. Para eso, en Windows 7 y 8.1 está Firefox 115 ESR.
+
+**¿Sirven Edge, Opera o Brave en Windows 7?**
+Se abren, pero están parados: Edge en la 109, Opera en la 95 y Brave en la 1.47. Ninguno recibe parches.
+
+**¿Existe un Chrome actual para Windows 7?**
+De Google, no. Supermium es un proyecto independiente que adapta Chromium a Windows antiguos y publica versiones basadas en Chromium 150. No es de Google ni lo hemos revisado, así que aquí no lo enlazamos para descargar.
 
 **¿Hasta cuándo funciona Firefox en Windows 7?**
 Mozilla ha ampliado los parches de Firefox 115 ESR hasta marzo de 2027 y luego volverá a decidir. Antes la fecha era agosto de 2026.
@@ -76,10 +101,11 @@ Porque es una versión de 2023 con parches de seguridad, sin las funciones web n
 
 ## Fuentes
 
-- Enlaces y SHA-256 de Chrome 109: servicio de actualizaciones de Google (`update.googleapis.com`), preguntado el 25 de diciembre de 2026
+- Enlaces y SHA-256 de Chrome 109: servicio de actualizaciones de Google (`update.googleapis.com`), preguntado el 25 y el 29 de diciembre de 2026
 - [Firefox en Windows 7, 8 y 8.1](https://support.mozilla.org/en-US/kb/firefox-users-windows-7-8-and-81-moving-extended-support) (Mozilla)
+- [Archivos de Firefox 115.47.0 ESR y sus SHA-256](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/) (Mozilla) · [Supermium](https://github.com/win32ss/supermium/releases)
 - [Requisitos de Chrome](https://support.google.com/chrome/a/answer/7100626?hl=en) y [Chrome en Windows 10](https://support.google.com/chrome/a/thread/332420301/support-for-chrome-and-windows-10-update) (Google)
 - [Ciclo de vida de Edge](https://learn.microsoft.com/lifecycle/products/microsoft-edge) (Microsoft)
-- [Opera 95](https://blogs.opera.com/desktop/2023/02/opera-95-stable/) · [Brave en Windows 7 y 8](https://support.brave.app/hc/en-us/articles/11197967945613-Sunsetting-support-for-Windows-7-and-8-8-1)
+- [Opera 95](https://blogs.opera.com/desktop/2023/02/opera-95-stable/) y [sus archivos](https://get.opera.com/pub/opera/desktop/95.0.4635.90/win/) · [Brave en Windows 7 y 8](https://support.brave.app/hc/en-us/articles/11197967945613-Sunsetting-support-for-Windows-7-and-8-8-1)
 
 [← Última versión de cada app para Windows](../)
