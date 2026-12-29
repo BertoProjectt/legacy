@@ -384,7 +384,7 @@ Más detalle de este sistema: [macOS 10.14 Mojave](../mojave/).
 | [Inkscape](../gimp-inkscape-krita/) | **1.4.2** | 📚 Según el fabricante |
 | [Krita](../gimp-inkscape-krita/) | **Actual** | 📚 Según el fabricante |
 
-Todas las guías paso a paso de Catalina: [macOS Catalina](../../macos-catalina/).
+Todas las guías paso a paso de Catalina: [macOS Catalina](../../macos-catalina/). ¿Necesitas el instalador? [Descargar macOS Catalina](../../macos-catalina/descargar-catalina/).
 
 ## macOS 11 Big Sur
 

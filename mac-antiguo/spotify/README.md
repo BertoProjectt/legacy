@@ -17,7 +17,7 @@
 | macOS 12 Monterey | **1.2.98.301** (la más nueva que se puede descargar es la **1.2.83.461**) | [Script](#instalarla-con-un-comando-de-el-capitan-a-monterey) o archivo original: [Intel](https://web.archive.org/web/20260228112455id_/https://upgrade.scdn.co/upgrade/client/osx-x86_64/spotify-autoupdate-1.2.83.461.g4d9c3dae-802.tbz) · [M1 o posterior, 1.2.82.428](https://web.archive.org/web/20260131152802id_/https://upgrade.scdn.co/upgrade/client/osx-arm64/spotify-autoupdate-1.2.82.428.g0ac8be2b-1212.tbz) | La 1.2.98.301, según SpotX-Bash. Las dos descargas piden macOS 12.0 (comprobado) |
 | macOS 13 o posterior | La actual (1.3.x) | [spotify.com](https://www.spotify.com/es/download/mac/) | La 1.3.11 pide macOS 13.0 (comprobado) |
 
-**¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una.
+**¿Y las demás apps de tu Mac?** Elige tu macOS en [Qué funciona en tu Mac](../que-funciona/) y verás la última versión de cada una. Si vas a reinstalar el Mac, aquí está [el instalador de Catalina y de otros macOS](../../macos-catalina/descargar-catalina/).
 
 <details class="ficha" markdown="1">
 <summary>Más apps para tu macOS</summary>
