@@ -56,7 +56,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple Silicon
 | **[Photoshop](photoshop/)** (el actual pide macOS 14) | 21 (2020) en High Sierra · 22 (2021) en Mojave | 23 (2022) | 25 (2024) | 25 (2024) | 26 (2025) |
 | **[Microsoft Teams](teams/)** (la app pide un macOS reciente) | ❌ | En Firefox | En Firefox | En Firefox | En la web, con Firefox o Chrome |
 | **[Minecraft Java](minecraft/)** (el actual pide macOS 12) | ❌ | ❔ Lanzador sí; el juego, sin garantía | ❔ Lanzador sí; el juego, sin garantía | Actual, con Vulkan 1.3 | Actual, con gráfica compatible con Vulkan 1.3 |
-| **[Docker Desktop](docker/)** (el actual pide macOS 14) | 4.11.1 en Mojave | 4.15.0 | 4.24.2 | 4.41.2 | 4.48.0 |
+| **[Docker Desktop](docker/)** (el actual pide macOS 14) | 2.3.0.5 en High Sierra · 4.11.1 en Mojave | 4.15.0 | 4.24.2 | 4.41.2 | 4.48.0 |
 | **[OBS Studio](obs/)** (el actual pide macOS 13) | 27.2.4 | 29.0.2 | 31.0.4 | 32.1.2 | Actual (33.0) |
 | **[Steam](steam/)** | ❌ | ❌ Desde febrero de 2025 | ❌ Desde octubre de 2025 | Actual | Actual |
 | **[Slack](slack/)** (la app pide macOS 14) | ❌ | En Firefox | En Firefox | En Firefox o Chrome | En la web, con Firefox o Chrome |
@@ -88,7 +88,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple Silicon
 | **[Krita](gimp-inkscape-krita/)** | 5.2.2 en High Sierra · 5.2.3 en Mojave | Actual | Actual | Actual | Actual |
 | **[WhatsApp](whatsapp/)** | ❔ Web en Firefox 115 ESR, sin probar | ✅ WhatsApp Web en app propia (Electron 32) | En la web, con Firefox actual | App oficial (pide 12.1) | App oficial |
 | **[Signal](signal/)** | ❌ Las versiones antiguas caducan | ✅ 8.38 adaptado | ❔ Sin probar; el método de Catalina debería servir | ❔ Sin probar; el método de Catalina debería servir | Actual (8.39) |
-| **[Notion (app)](notion/)** | Sin datos | ✅ 7.48 adaptado (la última oficial es la 4.1.2) | 6.4.0 | 7.37.1 | Actual (7.48) |
+| **[Notion (app)](notion/)** | 2.3.2 | ✅ 7.48 adaptado (la última oficial es la 3.18.0) | 6.4.0 | 7.37.1 | Actual (7.48) |
 | **[Obsidian](obsidian/)** | 1.5.3 | ✅ 1.15 adaptado (el último oficial es el 1.7.7) | 1.10.6 | 1.15.1 | Actual (1.16) |
 | **[Postman](postman-insomnia/)** | Sin datos | ✅ 12.41 adaptado (el último oficial es el 11.63.0) | 12.34.0 | Actual | Actual (12.42) |
 | **[Python y Homebrew](python-homebrew/)** | Homebrew ❌ · Python con `uv` | Homebrew ❌ · ✅ `uv` + Python 3.12 y MacPorts | Homebrew nivel 3 · `uv` | Homebrew nivel 3 · `uv` | uv · Homebrew nivel 3 |

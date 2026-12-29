@@ -21,7 +21,7 @@
 | **GitHub Desktop** | **3.3.13** ([see](../github/README.en.md)) · [.zip](https://desktop.githubusercontent.com/releases/3.3.13-1b0804db/GitHubDesktop-x64.zip) |
 | **GitHub CLI (`gh`)** | ❔ Untested (Go 1.21 and later officially need 10.15) |
 | **[Codex CLI](../codex/README.en.md)** (OpenAI) | ❔ **0.152.1**, untested |
-| **[LibreOffice](../libreoffice/README.en.md)** | **7.5.9** (7.6 needs 10.15) |
+| **[LibreOffice](../libreoffice/README.en.md)** | **7.5.9** · [Download](https://downloadarchive.documentfoundation.org/libreoffice/old/7.5.9.2/mac/x86_64/LibreOffice_7.5.9.2_MacOS_x86-64.dmg) |
 | **[Microsoft Office](../office/README.en.md)** (Word, Excel, PowerPoint) | **16.54** (16.55 needs 10.15) |
 | **[Discord](../discord/README.en.md)** | **0.0.297** (0.0.298 needs 10.15) · [Download](https://dl.discordapp.net/apps/osx/0.0.297/Discord.dmg) |
 | **[Zoom](../zoom/README.en.md)** | 6.7.6, can no longer join meetings (use the web client) |
@@ -66,6 +66,7 @@
 | **[Krita](../gimp-inkscape-krita/README.en.md)** | **5.2.3** · [Download](https://download.kde.org/stable/krita/5.2.3/krita-5.2.3.dmg) |
 | **[WhatsApp](../whatsapp/README.en.md)** | ❔ Web in Firefox 115 ESR, untested |
 | **[Signal](../signal/README.en.md)** | ❌ Old versions expire |
+| **[Notion (app)](../notion/README.en.md)** | **2.3.2** · [Download](https://desktop-release.notion-static.com/Notion-2.3.2.dmg) |
 | **[Obsidian](../obsidian/README.en.md)** | **1.5.3** · [Download](https://github.com/obsidianmd/obsidian-releases/releases/download/v1.5.3/Obsidian-1.5.3-universal.dmg) |
 | **[Electron](../electron/README.en.md)** (for your own apps) | 26 (Electron 27 and later need 10.15) |
 | **[Node.js](../node/README.en.md)** (official binaries) | 16 |

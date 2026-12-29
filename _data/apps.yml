@@ -378,11 +378,11 @@ apps:
     ref: notion
     guia: notion-actual
     v:
-      el-capitan: {s: none}
-      sierra: {s: none}
-      high-sierra: {s: none}
-      mojave: {s: none}
-      catalina: {s: ok, es: "7.48 adaptado (la última oficial es la 4.1.2)", en: "7.48 adapted (the last official one is 4.1.2)"}
+      el-capitan: {s: doc, t: "2.1.15"}
+      sierra: {s: doc, t: "2.1.15"}
+      high-sierra: {s: doc, t: "2.3.2"}
+      mojave: {s: doc, t: "2.3.2"}
+      catalina: {s: ok, es: "7.48 adaptado (la última oficial es la 3.18.0)", en: "7.48 adapted (the last official one is 3.18.0)"}
       big-sur: {s: doc, t: "6.4.0"}
       monterey: {s: doc, t: "7.37.1"}
       ventura: {s: doc, es: "Actual (7.48)", en: "Current (7.48)"}
@@ -474,7 +474,7 @@ apps:
     v:
       el-capitan: {s: none}
       sierra: {s: none}
-      high-sierra: {s: none}
+      high-sierra: {s: doc, t: "2.3.0.5"}
       mojave: {s: doc, t: "4.11.1"}
       catalina: {s: doc, t: "4.15.0"}
       big-sur: {s: doc, t: "4.24.2"}
