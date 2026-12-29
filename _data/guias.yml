@@ -30,6 +30,11 @@
   en: Chrome and Firefox on an old Mac
   es_txt: La última versión para cada macOS.
   en_txt: The last version for each macOS.
+- dir: macos-catalina/descargar-catalina
+  es: "Descargar macOS Catalina"
+  en: "Download macOS Catalina"
+  es_txt: "Enlaces oficiales de Apple, USB y errores."
+  en_txt: "Apple's official links, USB and fixes."
 - dir: macos-catalina/tapa-cerrada
   es: "Mac despierto con la tapa cerrada"
   en: "Mac awake with the lid closed"

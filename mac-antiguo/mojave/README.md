@@ -6,6 +6,8 @@
 
 **Las 67 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1014-mojave).
 
+**¿Necesitas el instalador de Mojave?** Están los [enlaces oficiales de Apple](../../macos-catalina/descargar-catalina/#descargar-otro-macos-antiguo).
+
 ## Última versión de cada app en Mojave
 
 | App | Última versión en macOS 10.14 Mojave |

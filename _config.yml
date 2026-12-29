@@ -107,6 +107,20 @@ defaults:
       locale: es_ES
       description: "Apps modernas en macOS 10.15 Catalina sin actualizar: qué versiones funcionan, las técnicas que se repiten y todas las guías probadas para Mac Intel antiguos."
   - scope:
+      path: "macos-catalina/descargar-catalina/README.en.md"
+    values:
+      title: "Download macOS Catalina (10.15.7): Apple's official links"
+      lang: en
+      locale: en_US
+      description: "Download macOS Catalina free from Apple: which way to use on your Mac, compatible models, bootable USB, going back to it and fixes for the usual errors."
+  - scope:
+      path: "macos-catalina/descargar-catalina/README.md"
+    values:
+      title: "Descargar macOS Catalina (10.15.7): enlaces oficiales de Apple"
+      lang: es
+      locale: es_ES
+      description: "Descarga macOS Catalina gratis de Apple: qué método usar en tu Mac, modelos compatibles, USB de instalación, cómo volver a ella y errores habituales."
+  - scope:
       path: "macos-catalina/claude-code/README.en.md"
     values:
       title: "How to install Claude Code on macOS Catalina (Opus 5.6, 5.5)"

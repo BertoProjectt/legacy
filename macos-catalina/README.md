@@ -4,7 +4,9 @@
 
 > **Estado: ✅ probado en un Mac real de 2013.** Elige tu app: cada guía lleva los comandos y cómo deshacerlos.
 
-[¿Tienes otro macOS? Elige el tuyo](../mac-antiguo/que-funciona/)
+[¿Tienes otro macOS? Elige el tuyo](../mac-antiguo/que-funciona/) · [Descargar macOS Catalina](descargar-catalina/)
+
+> **¿Usas iMessage o FaceTime?** Apple sacó la [10.15.8](descargar-catalina/#instala-la-10158-antes-de-que-acabe-enero-de-2027) para que sigan funcionando después de enero de 2027. Sigues en Catalina.
 
 <details class="ficha" markdown="1">
 <summary>Cómo se ha probado</summary>
@@ -101,6 +103,9 @@ sw_vers; uname -m               # 10.15.7, x86_64
 ```
 
 ## Preguntas frecuentes
+
+**¿Dónde descargo macOS Catalina?**
+En la App Store de Apple, gratis: el instalador es el 10.15.7. Enlaces, Mac compatibles, USB y errores en [descargar macOS Catalina](descargar-catalina/).
 
 **¿Se puede seguir usando macOS Catalina en 2026?**
 Sí. Apple ya no publica parches de seguridad para Catalina, pero muchas apps siguen funcionando: Firefox, Zoom, Telegram y LibreOffice abren tal cual, y otras (Claude Code, Claude Desktop, VS Code, Chrome, Discord) funcionan adaptándolas. Usa un navegador que todavía reciba parches: ver [navegadores en un Mac antiguo](../mac-antiguo/navegadores/).

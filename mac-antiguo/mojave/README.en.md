@@ -6,6 +6,8 @@
 
 **All 67 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1014-mojave).
 
+**Need the Mojave installer?** Here are [Apple's official links](../../macos-catalina/descargar-catalina/README.en.md#download-another-old-macos).
+
 ## Last version of each app on Mojave
 
 | App | Last version on macOS 10.14 Mojave |

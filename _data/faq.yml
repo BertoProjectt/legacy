@@ -1470,6 +1470,36 @@ mac-antiguo/gimp-inkscape-krita/README.en.md:
   a: 1.4.2. Sources disagree about the minimum macOS of later ones.
 - q: Is there a free Photoshop for an old Mac?
   a: GIMP is the closest thing and opens many PSD files. If you need Photoshop, its own guide shows which version your macOS accepts.
+macos-catalina/descargar-catalina/README.md:
+- q: ¿Se puede descargar macOS Catalina en 2026?
+  a: Sí. Apple la sigue ofreciendo gratis en la App Store, versión 10.15.7. Así estaba el 29 de diciembre de 2026. El Mac desde el que la descargas tiene que ser compatible con Catalina.
+- q: ¿Hay un .dmg o un .iso oficial de macOS Catalina?
+  a: No. Apple da el instalador como una app desde la App Store o la Terminal. Los .dmg oficiales son los de Sierra, El Capitan, Yosemite, Mountain Lion y Lion. Los .iso de otras webs no son de Apple.
+- q: ¿Cuánto ocupa macOS Catalina?
+  a: El instalador completo de la 10.15.7 son 8,75 GB. La App Store dice 4,9 GB, pero en los servidores de Apple sus archivos suman 8,75. Para instalarlo, Apple pide 12,5 GB libres si vienes de OS X 10.11.5 o posterior.
+- q: ¿Cuál es la última versión de macOS Catalina?
+  a: 'La 10.15.8 (19H2036), del 2 de febrero de 2026. No tiene instalador completo: se instala la 10.15.7 y después se actualiza desde Actualización de software.'
+- q: ¿Puedo descargar Catalina desde Windows?
+  a: Apple no ofrece ninguna descarga para Windows. Lo más seguro es hacer el USB en un Mac compatible, aunque sea prestado.
+- q: ¿Se puede instalar Catalina en un Mac con M1?
+  a: No. Los Mac con chip de Apple empiezan en macOS 11 Big Sur.
+- q: ¿Pierdo mis archivos al instalar Catalina?
+  a: 'Si subes desde un macOS anterior o reinstalas encima, no deberían borrarse, pero haz antes una copia. Si vuelves desde Big Sur o posterior, sí: hay que borrar el disco.'
+macos-catalina/descargar-catalina/README.en.md:
+- q: Can I still download macOS Catalina in 2026?
+  a: Yes. Apple still offers it free in the App Store, version 10.15.7. That was the case on December 29, 2026. The Mac you download it from has to be compatible with Catalina.
+- q: Is there an official macOS Catalina .dmg or .iso?
+  a: No. Apple provides the installer as an app, from the App Store or Terminal. The official .dmg files are for Sierra, El Capitan, Yosemite, Mountain Lion and Lion. The .iso files on other sites aren't Apple's.
+- q: How big is macOS Catalina?
+  a: The full 10.15.7 installer is 8.75 GB. The App Store says 4.9 GB, but its files on Apple's servers add up to 8.75. To install it, Apple asks for 12.5 GB of free space if you come from OS X 10.11.5 or later.
+- q: What is the last version of macOS Catalina?
+  a: '10.15.8 (19H2036), from February 2, 2026. It has no full installer: you install 10.15.7 and then update from Software Update.'
+- q: Can I download Catalina from Windows?
+  a: Apple has no download for Windows. The safest way is to make the USB on a compatible Mac, even a borrowed one.
+- q: Can I install Catalina on an M1 Mac?
+  a: No. Macs with Apple silicon start at macOS 11 Big Sur.
+- q: Will I lose my files when I install Catalina?
+  a: 'If you move up from an earlier macOS or reinstall on top, they shouldn''t be erased, but back up first. If you go back from Big Sur or later, yes: you have to erase the disk.'
 macos-catalina/claude-code/README.md:
 - q: ¿Funciona Claude Code en macOS Catalina?
   a: Sí. La versión oficial pide macOS 13, pero en macOS 10.15.7 Catalina el binario nativo oficial (probado con la 2.1.355, diciembre de 2026) funciona enlazado a tres dylibs puente que actualizar-claude-code.sh compila en tu propio Mac, y responde con Claude Opus 5.6. Sin actualizar macOS y sin tocar SIP.
@@ -2019,6 +2049,8 @@ macos-catalina/deepseek/README.en.md:
 - q: Can I sign in with Google?
   a: The app lets Google's window open inside, which is what's needed. We tested it up to the sign-in screen, not with an account.
 macos-catalina/README.md:
+- q: ¿Dónde descargo macOS Catalina?
+  a: 'En la App Store de Apple, gratis: el instalador es el 10.15.7. Enlaces, Mac compatibles, USB y errores en descargar macOS Catalina.'
 - q: ¿Se puede seguir usando macOS Catalina en 2026?
   a: 'Sí. Apple ya no publica parches de seguridad para Catalina, pero muchas apps siguen funcionando: Firefox, Zoom, Telegram y LibreOffice abren tal cual, y otras (Claude Code, Claude Desktop, VS Code, Chrome, Discord) funcionan adaptándolas. Usa un navegador que todavía reciba parches: ver navegadores en un Mac antiguo.'
 - q: ¿Qué apps funcionan en macOS 10.15.7?
@@ -2030,6 +2062,8 @@ macos-catalina/README.md:
 - q: ¿Hace falta cambiar algo de la seguridad del Mac?
   a: No. Ninguna guía desactiva SIP ni Gatekeeper. Las apps adaptadas se firman en tu propio Mac y los scripts que las adaptan comprueban antes la firma o la huella de la app original.
 macos-catalina/README.en.md:
+- q: Where do I download macOS Catalina?
+  a: 'From Apple''s App Store, free: the installer is 10.15.7. Links, compatible Macs, USB and errors in download macOS Catalina.'
 - q: Can I still use macOS Catalina in 2026?
   a: 'Yes. Apple no longer ships security patches for Catalina, but many apps still work: Firefox, Zoom, Telegram and LibreOffice open as they are, and others (Claude Code, Claude Desktop, VS Code, Chrome, Discord) work once adapted. Use a browser that still gets patches: see browsers on an old Mac.'
 - q: Which apps work on macOS 10.15.7?

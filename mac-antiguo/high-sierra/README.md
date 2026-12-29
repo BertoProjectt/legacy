@@ -6,6 +6,8 @@
 
 **Las 67 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1013-high-sierra).
 
+**¿Necesitas el instalador de High Sierra?** Están los [enlaces oficiales de Apple](../../macos-catalina/descargar-catalina/#descargar-otro-macos-antiguo).
+
 ## Última versión de cada app en High Sierra
 
 | App | Última versión en macOS 10.13 High Sierra |
