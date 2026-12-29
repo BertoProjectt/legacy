@@ -1,10 +1,10 @@
-# Claude and ChatGPT on Windows 7, 8.1 and 10
+# Claude Code, Claude and ChatGPT on Windows 7, 8.1 and 10
 
 [Versión en español](README.md)
 
-> **Status: 📚 per the vendor, not tested on a PC.** On Windows 7 and 8.1, Claude only runs on the **web**. On **Windows 10** the app and Claude Code work too.
+> **Status: 📚 per the vendor, not tested on a PC.** **Claude Code** and the Claude app need **Windows 10**. On Windows 7 and 8.1, Claude only runs on the **web**.
 
-## The table
+## What works on each Windows
 
 | | Windows 7 | Windows 8.1 | Windows 10 |
 |---|---|---|---|

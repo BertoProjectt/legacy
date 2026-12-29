@@ -87,6 +87,8 @@ Everything goes into `/opt/local`, apart from the system. A package with many de
 
 So on Catalina and older: **MacPorts for packages and `uv` for Python**.
 
+**On an old Windows PC?** See the [last Python for Windows 7 and 8.1](../../windows-antiguo/programar/README.en.md).
+
 ## FAQ
 
 **Does Homebrew work on macOS Catalina?**

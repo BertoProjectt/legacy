@@ -57,6 +57,8 @@ En Big Sur debería funcionar igual, porque su Electron admite macOS 10.15 o pos
 
 La WhatsApp de escritorio anterior (la 2.2335.9, de agosto de 2023) era otra app, y Meta la retiró: avisa de que hay que actualizar y no deja seguir. **Desconfía de las webs que ofrecen «WhatsApp para Catalina» o «WhatsApp para Mojave»**: les estarías dando acceso a tus chats.
 
+**¿Tienes un PC con Windows antiguo?** Mira [WhatsApp y otras apps en Windows 7, 8.1 y 10](../../windows-antiguo/README.md).
+
 ## Preguntas frecuentes
 
 **¿Funciona WhatsApp en macOS Catalina?**

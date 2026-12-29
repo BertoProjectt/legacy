@@ -72,6 +72,8 @@ It must print exactly this code, taken from Homebrew's history:
 | OBS 32.1.2 (Intel) | `f7febee4c52e97930ffa9d8bcae79ee4c60c411827688cfbe36bc53edc51616e` |
 | OBS 32.1.2 (M1, M2) | `2aeb3aaa99544fefd557f10ac6550e73df71540dd57528b2a1e6f39a55ebacfb` |
 
+**On an old Windows PC?** See the [last OBS and other apps for Windows 7 and 8.1](../../windows-antiguo/README.en.md).
+
 ## FAQ
 
 **OBS updated itself to 32.2 and won't open on Monterey. What do I do?**

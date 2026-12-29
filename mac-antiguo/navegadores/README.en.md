@@ -103,6 +103,8 @@ All of them except Safari are Chromium inside, so they drop your macOS along wit
 
 Claude Desktop, VS Code, Spotify, Slack, Discord and WhatsApp use Chromium/Electron inside, so they drop your macOS at the same time as Chrome. See the [apps by macOS version table](../README.en.md), [Claude Desktop](../claude-desktop/README.en.md) and [VS Code](../vscode/README.en.md).
 
+**On an old Windows PC?** See [Chrome 109 and Firefox 115 for Windows 7 and 8.1](../../windows-antiguo/navegadores/README.en.md).
+
 ## FAQ
 
 **What is the last Chrome version for Catalina?**

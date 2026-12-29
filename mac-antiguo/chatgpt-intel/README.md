@@ -100,6 +100,8 @@ Si usas `codex exec` en tareas programadas en un Mac Intel, OpenAI recomienda pa
 
 Por esto, no. ChatGPT en la web no cambia, y la app y el Codex que ya tienes no se desactivan. Lo que pierdes con el tiempo son los arreglos oficiales. Si quieres una app de IA en un Mac Intel antiguo, [Claude Desktop](../claude-desktop/) y [Claude Code](../claude-code/) también funcionan en Catalina con las guías de esta web.
 
+**¿Tienes un PC con Windows antiguo?** Mira [ChatGPT y Claude en Windows 7, 8.1 y 10](../../windows-antiguo/claude/README.md).
+
 ## Preguntas frecuentes
 
 **¿ChatGPT dejará de funcionar en los Mac Intel el 15 de enero de 2027?**

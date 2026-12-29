@@ -121,6 +121,8 @@ Si la descarga falla en Terminal (puede pasar en El Capitan y Sierra, que no rec
    Si no bloqueas las actualizaciones, Spotify se actualiza solo a una versión que ya no abre. Son los mismos pasos que probamos en Catalina; en los demás sistemas están sin probar.
 4. **Con Claude Code**: pega el [prompt para adaptar las guías](../adaptar/) y pídele que adapte la guía de Spotify a tu sistema.
 
+**¿Tienes un PC con Windows antiguo?** Mira el [último Spotify y otras apps para Windows 7, 8.1 y 10](../../windows-antiguo/README.md).
+
 ## Preguntas frecuentes
 
 **¿Por qué Spotify dice «Tu sistema operativo está desactualizado»?**

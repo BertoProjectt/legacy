@@ -87,6 +87,8 @@ Lo instala todo en `/opt/local`, separado del sistema. Si un paquete arrastra mu
 
 Por eso, en Catalina y anteriores, **MacPorts para paquetes y `uv` para Python**.
 
+**¿Tienes un PC con Windows antiguo?** Mira el [último Python para Windows 7 y 8.1](../../windows-antiguo/programar/README.md).
+
 ## Preguntas frecuentes
 
 **¿Funciona Homebrew en macOS Catalina?**

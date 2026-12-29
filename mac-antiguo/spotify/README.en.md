@@ -121,6 +121,8 @@ If the download fails in Terminal (it can happen on El Capitan and Sierra, which
    Without the last block, Spotify updates itself to a version that won't open. These are the same steps we tested on Catalina; on the other systems they are untested.
 4. **With Claude Code**: paste the [prompt to adapt the guides](../adaptar/README.en.md) and ask it to adapt the Spotify guide to your system.
 
+**On an old Windows PC?** See the [last Spotify and other apps for Windows 7, 8.1 and 10](../../windows-antiguo/README.en.md).
+
 ## FAQ
 
 **Why does Spotify say "Your operating system is out of date"?**

@@ -55,6 +55,8 @@ Los Mac antiguos no descodifican por hardware los formatos nuevos: el vídeo **H
 
 ¿Prefieres la Terminal? Mira [cómo instalar ffmpeg sin Homebrew](../ffmpeg/).
 
+**¿Tienes un PC con Windows antiguo?** Mira [VLC y otras apps para Windows 7 y 8.1](../../windows-antiguo/README.md).
+
 ## Preguntas frecuentes
 
 **¿Funciona VLC en macOS Catalina?**

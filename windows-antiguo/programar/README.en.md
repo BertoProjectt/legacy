@@ -4,7 +4,7 @@
 
 > **Status: 📚 per the vendor, not tested on a PC.** The last VS Code, Node.js, Python and Git for **Windows 7 and 8.1**. On Windows 10 almost everything is current.
 
-## The table
+## Last VS Code, Node.js, Python and Git for each Windows
 
 | Tool | Windows 7 SP1 | Windows 8.1 | Windows 10 |
 |---|---|---|---|

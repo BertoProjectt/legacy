@@ -57,6 +57,8 @@ Don't use the `.pkg` installer from nodejs.org's front page: it is always the cu
 
 Since **Node 24**, the official macOS binaries are built for **macOS 13.5** or later. Node 22 asks for 11.0 and Node 18/20 for 10.15. If you run a newer `node` than your Mac supports you get errors like `dyld: Symbol not found` or *"built for Mac OS X 13.5"*.
 
+**On an old Windows PC?** See the [last Node.js for Windows 7 and 8.1](../../windows-antiguo/programar/README.en.md).
+
 ## FAQ
 
 **What is the last Node.js for macOS Catalina?**

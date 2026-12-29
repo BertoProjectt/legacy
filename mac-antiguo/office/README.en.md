@@ -77,6 +77,8 @@ So the fix isn't upgrading macOS: it's installing the last version Microsoft rel
 
 **What we saw on Catalina with 16.66:** the official link is still live (2,089,740,834 bytes), the package requires `os-version min="10.15"`, ships Word, Excel, PowerPoint, OneNote and Outlook 16.66, OneDrive 22.181 and AutoUpdate 4.52, and is universal (Intel and Apple Silicon). Microsoft's certificate expired in May 2023, but the package carries a trusted timestamp from 9 October 2022, so macOS still accepts it as notarized.
 
+**On an old Windows PC?** See [Office and LibreOffice on Windows 7, 8.1 and 10](../../windows-antiguo/README.en.md).
+
 ## FAQ
 
 **What is the last version of Office for macOS Catalina?**

@@ -171,7 +171,7 @@
         "datePublished": "{{ f_pub }}",
         "dateModified": "{{ f_mod }}",
         "mainEntityOfPage": "{{ page.url | absolute_url }}",
-        "proficiencyLevel": "Expert",
+        "proficiencyLevel": "{% if section == "windows-antiguo" %}Beginner{% else %}Expert{% endif %}",
         "about": [{% if section == "mac-antiguo" %}{"@type": "Thing", "name": "macOS 10.13 High Sierra"}, {"@type": "Thing", "name": "macOS 10.14 Mojave"}, {"@type": "Thing", "name": "macOS 10.15 Catalina"}, {"@type": "Thing", "name": "macOS 11 Big Sur"}, {"@type": "Thing", "name": "macOS 12 Monterey"}{% elsif section == "windows-antiguo" %}{"@type": "Thing", "name": "Windows 7"}, {"@type": "Thing", "name": "Windows 8.1"}, {"@type": "Thing", "name": "Windows 10"}{% else %}{"@type": "Thing", "name": "macOS 10.15 Catalina"}{% endif %}],
         "author": {"@type": "Person", "name": "BertoProject", "url": "https://bertoproject.com"},
         "publisher": {"@type": "Organization", "name": "BertoProject", "url": "https://bertoproject.com", "logo": {"@type": "ImageObject", "url": "{{ '/assets/icon-512.png' | absolute_url }}"}},

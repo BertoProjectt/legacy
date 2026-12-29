@@ -77,6 +77,8 @@ Por eso la solución no es actualizar macOS: es instalar la última versión que
 
 **Lo que vimos en Catalina con 16.66:** el enlace oficial sigue activo (2.089.740.834 bytes), el paquete pide `os-version min="10.15"`, trae Word, Excel, PowerPoint, OneNote y Outlook 16.66, OneDrive 22.181 y AutoUpdate 4.52, y es universal (Intel y Apple Silicon). El certificado de Microsoft caducó en mayo de 2023, pero el paquete lleva una marca de tiempo de confianza del 9 de octubre de 2022, así que macOS lo sigue aceptando como notarizado.
 
+**¿Tienes un PC con Windows antiguo?** Mira [Office y LibreOffice en Windows 7, 8.1 y 10](../../windows-antiguo/README.md).
+
 ## Preguntas frecuentes
 
 **¿Cuál es la última versión de Office para macOS Catalina?**

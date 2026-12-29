@@ -57,6 +57,8 @@ It should work the same on Big Sur, because its Electron supports macOS 10.15 or
 
 The previous desktop WhatsApp (2.2335.9, from August 2023) was a different app and Meta retired it: it tells you to update and won't let you go on. **Don't trust sites offering "WhatsApp for Catalina" or "WhatsApp for Mojave"**: you would be giving them access to your chats.
 
+**On an old Windows PC?** See [WhatsApp and other apps on Windows 7, 8.1 and 10](../../windows-antiguo/README.en.md).
+
 ## FAQ
 
 **Does WhatsApp work on macOS Catalina?**

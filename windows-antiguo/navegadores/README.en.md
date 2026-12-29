@@ -15,6 +15,8 @@
 
 **32 or 64-bit?** Right-click **Computer → Properties** and look at "System type". If in doubt, the 32-bit one opens on both.
 
+**Offline installers.** Each link is the complete program (Chrome is about 90 MB), so you can download it on another computer and carry it over on a USB stick.
+
 **Which one?** Firefox 115 for everyday use. Chrome 109 only for a site that fails in Firefox: it has had no patches since 2023. You can keep both installed.
 
 ## Which browsers still get patches
@@ -70,13 +72,28 @@ certutil -hashfile "%USERPROFILE%\Downloads\109.0.5414.120_chrome_installer.exe"
 
 We haven't installed these files: the links and the SHA-256 come from Google's reply. **Chrome 109 has had no patches since 2023**: use it only for what fails in Firefox 115.
 
+## If it won't install
+
+| What you see | What to do |
+|---|---|
+| Chrome's own website gives you an installer that won't run | It is the current Chrome, which needs Windows 10. Use the [109 links](#download-chrome-109-from-google) above |
+| "Not a valid Win32 application" | You have a 64-bit file on a 32-bit Windows, or the download is incomplete. Get the 32-bit one |
+| Firefox shows an orange or yellow "unknown publisher" warning on Windows 7 | Microsoft's update **KB4474419** is missing. [Mozilla says](https://support.mozilla.org/en-US/kb/firefox-version-100-on-windows-7) Firefox still installs and works, but it's better to have the update. Check it in **Control Panel → Programs and Features → View installed updates** |
+| "To get future Google Chrome updates, you'll need Windows 10 or later" | It's only a notice: Chrome 109 keeps opening, without new patches. For everyday browsing, move to Firefox 115 |
+
 ## FAQ
+
+**What is the best browser for Windows 7, 32 or 64-bit?**
+Firefox 115 ESR. It has a version for each, and it is the only big browser still getting security patches on Windows 7, until March 2027.
 
 **Where can I download Firefox for Windows 7?**
 From Mozilla's own servers: the first table on this page links to Firefox 115.47.0 ESR, 64 and 32-bit. It is the last branch for Windows 7, 8 and 8.1, and it updates itself afterwards.
 
 **Where can I download Chrome 109 for Windows 7?**
 From Google's own server. The table on this page has the 32 and 64-bit links for Windows 7 and for Windows 8 and 8.1, with the SHA-256 Google gives to check each file. You don't need any download site.
+
+**Is there an offline installer of Chrome 109?**
+Yes. The Google links on this page are the full installer, about 90 MB, not the small one that downloads the rest later. Pick 32 or 64-bit, and Windows 7 or Windows 8 and 8.1.
 
 **What is the last Chrome version for Windows 7?**
 Chrome 109.0.5414.120, from January 2023. On Windows 8 and 8.1 it is 109.0.5414.168. It still opens but gets no patches.
@@ -99,11 +116,15 @@ Google hasn't set a date. For companies on extended Windows 10 support, it says 
 **Why do some sites fail in Firefox 115?**
 Because it's a 2023 version with security patches, without newer web features. Sites that only accept very recent browsers may show a warning or look wrong.
 
+**What is the last Chrome and Firefox for Windows XP and Vista?**
+Chrome 49 and Firefox 52.9.0 ESR. Neither has had patches for years, so don't use them for anything private.
+
 ## Sources
 
 - Chrome 109 links and SHA-256: Google's update service (`update.googleapis.com`), asked on December 25 and 29, 2026
 - [Firefox on Windows 7, 8 and 8.1](https://support.mozilla.org/en-US/kb/firefox-users-windows-7-8-and-81-moving-extended-support) (Mozilla)
 - [Firefox 115.47.0 ESR files and their SHA-256](https://releases.mozilla.org/pub/firefox/releases/115.47.0esr/) (Mozilla) · [Supermium](https://github.com/win32ss/supermium/releases)
+- [Firefox and update KB4474419 on Windows 7](https://support.mozilla.org/en-US/kb/firefox-version-100-on-windows-7) and [Firefox on Windows XP and Vista](https://support.mozilla.org/en-US/kb/end-support-windows-xp-and-vista) (Mozilla) · [Chrome 50 dropped XP and Vista](https://www.pcworld.com/article/414477/chrome-50-ends-support-for-windows-xp-vista-and-earlier-versions-of-mac-os-x.html) (PCWorld)
 - [Chrome requirements](https://support.google.com/chrome/a/answer/7100626?hl=en) and [Chrome on Windows 10](https://support.google.com/chrome/a/thread/332420301/support-for-chrome-and-windows-10-update) (Google)
 - [Edge lifecycle](https://learn.microsoft.com/lifecycle/products/microsoft-edge) (Microsoft)
 - [Opera 95](https://blogs.opera.com/desktop/2023/02/opera-95-stable/) and [its files](https://get.opera.com/pub/opera/desktop/95.0.4635.90/win/) · [Brave on Windows 7 and 8](https://support.brave.app/hc/en-us/articles/11197967945613-Sunsetting-support-for-Windows-7-and-8-8-1)

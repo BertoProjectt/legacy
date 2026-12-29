@@ -4,7 +4,7 @@
 
 > **Status: 📚 per the vendor, not tested on a PC.** The last version of 24 apps for **Windows 7, 8.1 and 10**, with the official download.
 
-## The table
+## Downloads for Windows 7, 8.1 and 10, app by app
 
 | App | Windows 7 | Windows 8.1 | Windows 10 |
 |---|---|---|---|

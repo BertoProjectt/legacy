@@ -103,6 +103,8 @@ Todos menos Safari son Chromium por dentro: dejan tu macOS a la vez que Chrome. 
 
 Claude Desktop, VS Code, Spotify, Slack, Discord y WhatsApp usan Chromium/Electron por dentro, así que dejan tu macOS al mismo tiempo que Chrome. Ver la [tabla de apps por versión de macOS](../), [Claude Desktop](../claude-desktop/) y [VS Code](../vscode/).
 
+**¿Tienes un PC con Windows antiguo?** Mira [Chrome 109 y Firefox 115 para Windows 7 y 8.1](../../windows-antiguo/navegadores/README.md).
+
 ## Preguntas frecuentes
 
 **¿Cuál es la última versión de Chrome para Catalina?**

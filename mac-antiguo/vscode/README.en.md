@@ -86,6 +86,8 @@ Otherwise VS Code updates itself into a version that won't open. In `~/Library/A
 
 The `anthropic.claude-code` 2.x extension ships the native Claude Code binary built for macOS 13, so on any older macOS the panel dies with `Claude Code process terminated by signal SIGABRT`. On Catalina, **1.0.31** works: the last one without a native binary, which uses the `claude` in your terminal. You also have to stop the CLI from reinstalling 2.x on its own. All the steps: [VS Code on Catalina](../../macos-catalina/vscode/README.en.md) and [Claude Code on an old Mac](../claude-code/README.en.md).
 
+**On an old Windows PC?** See the [last VS Code, Node.js and Python for Windows 7 and 8.1](../../windows-antiguo/programar/README.en.md).
+
 ## FAQ
 
 **What is the last VS Code for macOS Catalina?**

@@ -100,6 +100,8 @@ If you run `codex exec` in scheduled jobs on an Intel Mac, OpenAI recommends mov
 
 Not for this. ChatGPT on the web doesn't change, and the app and Codex you already have aren't disabled. What you lose over time is official fixes. If you want an AI app on an old Intel Mac, [Claude Desktop](../claude-desktop/README.en.md) and [Claude Code](../claude-code/README.en.md) also run on Catalina with this site's guides.
 
+**On an old Windows PC?** See [ChatGPT and Claude on Windows 7, 8.1 and 10](../../windows-antiguo/claude/README.en.md).
+
 ## FAQ
 
 **Will ChatGPT stop working on Intel Macs on January 15, 2027?**

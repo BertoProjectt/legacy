@@ -72,6 +72,8 @@ Tiene que salir exactamente este código, que viene del historial de Homebrew:
 | OBS 32.1.2 (Intel) | `f7febee4c52e97930ffa9d8bcae79ee4c60c411827688cfbe36bc53edc51616e` |
 | OBS 32.1.2 (M1, M2) | `2aeb3aaa99544fefd557f10ac6550e73df71540dd57528b2a1e6f39a55ebacfb` |
 
+**¿Tienes un PC con Windows antiguo?** Mira el [último OBS y otras apps para Windows 7 y 8.1](../../windows-antiguo/README.md).
+
 ## Preguntas frecuentes
 
 **OBS se actualizó a la 32.2 y ya no abre en Monterey. ¿Qué hago?**

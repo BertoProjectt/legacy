@@ -55,6 +55,8 @@ Old Macs can't decode newer formats in hardware: with **HEVC (H.265)**, **AV1** 
 
 Prefer the Terminal? See [how to install ffmpeg without Homebrew](../ffmpeg/README.en.md).
 
+**On an old Windows PC?** See [VLC and other apps for Windows 7 and 8.1](../../windows-antiguo/README.en.md).
+
 ## FAQ
 
 **Does VLC work on macOS Catalina?**
