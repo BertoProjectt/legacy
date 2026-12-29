@@ -21,7 +21,7 @@
 | **GitHub Desktop** | **3.3.13** ([see](../github/README.en.md)) · [.zip](https://desktop.githubusercontent.com/releases/3.3.13-1b0804db/GitHubDesktop-x64.zip) |
 | **GitHub CLI (`gh`)** | ❔ Untested (Go 1.21 and later officially need 10.15) |
 | **[Codex CLI](../codex/README.en.md)** (OpenAI) | ❔ **0.94.0**, untested |
-| **[LibreOffice](../libreoffice/README.en.md)** | **7.4.7** (7.5 needs 10.14) |
+| **[LibreOffice](../libreoffice/README.en.md)** | **7.4.7** · [Download](https://downloadarchive.documentfoundation.org/libreoffice/old/7.4.7.2/mac/x86_64/LibreOffice_7.4.7.2_MacOS_x86-64.dmg) |
 | **[Microsoft Office](../office/README.en.md)** (Word, Excel, PowerPoint) | **16.43** (16.44 needs 10.14) |
 | **[Discord](../discord/README.en.md)** | **0.0.297** (0.0.298 needs 10.15) · [Download](https://dl.discordapp.net/apps/osx/0.0.297/Discord.dmg) |
 | **[Zoom](../zoom/README.en.md)** | 6.7.6, can no longer join meetings (use the web client) |
@@ -29,7 +29,7 @@
 | **[Photoshop](../photoshop/README.en.md)** | **21 (2020)** |
 | **[Microsoft Teams](../teams/README.en.md)** | ❌ No: no browser meets the minimum |
 | **[Minecraft Java](../minecraft/README.en.md)** | ❌ No: the launcher is no longer supported |
-| **[Docker Desktop](../docker/README.en.md)** | No data |
+| **[Docker Desktop](../docker/README.en.md)** | **2.3.0.5** · [Download](https://desktop.docker.com/mac/stable/48029/Docker.dmg) |
 | **[OBS Studio](../obs/README.en.md)** | **27.2.4** · [Download](https://cdn-fastly.obsproject.com/downloads/obs-mac-27.2.4.dmg) |
 | **[Steam](../steam/README.en.md)** | ❌ No: the client is no longer supported |
 | **[Slack](../slack/README.en.md)** | ❌ No: no browser meets the minimum |
@@ -65,6 +65,7 @@
 | **[Krita](../gimp-inkscape-krita/README.en.md)** | **5.2.2** · [Download](https://download.kde.org/stable/krita/5.2.2/krita-5.2.2.dmg) |
 | **[WhatsApp](../whatsapp/README.en.md)** | ❔ Web in Firefox 115 ESR, untested |
 | **[Signal](../signal/README.en.md)** | ❌ Old versions expire |
+| **[Notion (app)](../notion/README.en.md)** | **2.3.2** · [Download](https://desktop-release.notion-static.com/Notion-2.3.2.dmg) |
 | **[Obsidian](../obsidian/README.en.md)** | **1.5.3** · [Download](https://github.com/obsidianmd/obsidian-releases/releases/download/v1.5.3/Obsidian-1.5.3-universal.dmg) |
 | **[Electron](../electron/README.en.md)** (for your own apps) | 26 (Electron 27 and later need 10.15) |
 | **[Node.js](../node/README.en.md)** (official binaries) | 16 |

@@ -93,8 +93,8 @@
 - dir: mac-antiguo/libreoffice
   es: Última LibreOffice
   en: Last LibreOffice
-  es_txt: La de cada macOS; 25.8.7 probada en Catalina.
-  en_txt: The one for each macOS; 25.8.7 tested on Catalina.
+  es_txt: "Descarga directa: 25.8.7 en Catalina, 7.5.9 en Mojave."
+  en_txt: "Direct download: 25.8.7 on Catalina, 7.5.9 on Mojave."
 - dir: mac-antiguo/discord
   es: Último Discord para tu Mac
   en: Last Discord for your Mac
@@ -128,8 +128,8 @@
 - dir: mac-antiguo/docker
   es: "Último Docker para tu Mac"
   en: "Last Docker for your Mac"
-  es_txt: "El de cada macOS: 4.15.0 en Catalina, 4.24.2 en Big Sur."
-  en_txt: "The one for each macOS: 4.15.0 on Catalina, 4.24.2 on Big Sur."
+  es_txt: "Descarga directa: 4.41.2 en Monterey, 4.24.2 en Big Sur."
+  en_txt: "Direct download: 4.41.2 on Monterey, 4.24.2 on Big Sur."
 - dir: mac-antiguo/obs
   es: Último OBS para tu Mac
   en: Last OBS for your Mac
@@ -243,8 +243,8 @@
 - dir: macos-catalina/chatgpt-actual
   es: La app de ChatGPT en Catalina
   en: The ChatGPT app on Catalina
-  es_txt: ChatGPT 26.12 (pide macOS 13) adaptado con dylibs puente, probado.
-  en_txt: ChatGPT 26.12 (needs macOS 13) adapted with bridge dylibs, tested.
+  es_txt: La app actual (26.12), adaptada en tu Mac con dos scripts.
+  en_txt: The current app (26.12), adapted on your Mac with two scripts.
 - dir: macos-catalina/claude-desktop-actual
   es: Claude Desktop actual en Catalina
   en: Current Claude Desktop on Catalina
@@ -313,8 +313,8 @@
 - dir: mac-antiguo/notion
   es: "Notion en Mac antiguo"
   en: "Notion on an old Mac"
-  es_txt: "La última app para tu macOS y la opción de la web."
-  en_txt: "The last app for your macOS and the browser option."
+  es_txt: "Descarga directa: 7.37.1 en Monterey, 3.18.0 en Catalina."
+  en_txt: "Direct download: 7.37.1 on Monterey, 3.18.0 on Catalina."
 - dir: mac-antiguo/ventura
   es: "Apps para macOS 13 Ventura"
   en: "Apps for macOS 13 Ventura"

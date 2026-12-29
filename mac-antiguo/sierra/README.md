@@ -20,7 +20,7 @@
 | **[DisplayLink](../displaylink/)** (monitores USB) | **4.3.1** | **4.3.1** |
 | **[Claude](../claude/)** | ❔ claude.ai en Firefox 115 ESR: sin probar en Sierra | ❔ Firefox 78 es de 2020; sin probar |
 | **Claude Code / Claude Desktop** | ❌ Demasiado lejos: necesitan Node 18 / Electron 32, que piden 10.15 | ❌ |
-| **[LibreOffice](../libreoffice/)** | **7.3.7** (la 7.4 pide 10.13) | **7.2.7** (la 7.3 pide 10.12) |
+| **[LibreOffice](../libreoffice/)** | **7.3.7** · [Descargar](https://downloadarchive.documentfoundation.org/libreoffice/old/7.3.7.2/mac/x86_64/LibreOffice_7.3.7.2_MacOS_x86-64.dmg) | **7.2.7** · [Descargar](https://downloadarchive.documentfoundation.org/libreoffice/old/7.2.7.2/mac/x86_64/LibreOffice_7.2.7.2_MacOS_x86-64.dmg) |
 | **[Microsoft Office](../office/)** (Word, Excel, PowerPoint) | **16.30** (la 16.31 pide 10.13) | Sin datos |
 | **[Telegram](../telegram/)** | **4.9.9** (oficial, de Telegram) | **2.4.4** (oficial, de Telegram) |
 | **[Zoom](../zoom/)** | ❌ Zoom lo dejó en 2024 | ❌ |
@@ -47,6 +47,7 @@
 | **[Cursor](../cursor-zed/)** | ❌ Pide macOS 11 | ❌ Pide macOS 11 |
 | **[Zed](../cursor-zed/)** | ❌ Pide 10.15.7 | ❌ Pide 10.15.7 |
 | **[WhatsApp](../whatsapp/)** | ❔ Web en Firefox 115 ESR, sin probar | Sin datos |
+| **[Notion (app)](../notion/)** | **2.1.15** · [Descargar](https://desktop-release.notion-static.com/Notion-2.1.15.dmg) | **2.1.15** · [Descargar](https://desktop-release.notion-static.com/Notion-2.1.15.dmg) |
 | **[Obsidian](../obsidian/)** | **1.1.8** | **1.1.8** |
 | **[Electron](../electron/)** (para tus apps) | 19 (desde Electron 20 pide 10.13) | 19 |
 

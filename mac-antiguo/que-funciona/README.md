@@ -44,7 +44,7 @@ La última versión de cada app para el macOS que ya tienes.
 | [Electron (para tus apps)](../electron/) | **19** | 📚 Según el fabricante |
 | [Obsidian](../obsidian/) | **1.1.8** | 📚 Según el fabricante |
 | [Signal](../signal/) | Sin datos | — Sin datos |
-| [Notion (app)](../notion/) | Sin datos | — Sin datos |
+| [Notion (app)](../notion/) | **2.1.15** | 📚 Según el fabricante |
 | [Brave](../brave/) | **1.41.100** | 📚 Según el fabricante |
 | [Postman](../postman-insomnia/) | Sin datos | — Sin datos |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin datos | — Sin datos |
@@ -118,7 +118,7 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [Electron (para tus apps)](../electron/) | **19** | 📚 Según el fabricante |
 | [Obsidian](../obsidian/) | **1.1.8** | 📚 Según el fabricante |
 | [Signal](../signal/) | Sin datos | — Sin datos |
-| [Notion (app)](../notion/) | Sin datos | — Sin datos |
+| [Notion (app)](../notion/) | **2.1.15** | 📚 Según el fabricante |
 | [Brave](../brave/) | **1.41.100** | 📚 Según el fabricante |
 | [Postman](../postman-insomnia/) | Sin datos | — Sin datos |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin datos | — Sin datos |
@@ -192,14 +192,14 @@ Más detalle de este sistema: [Sierra y El Capitan](../sierra/).
 | [Electron (para tus apps)](../electron/) | **26** | 📚 Según el fabricante |
 | [Obsidian](../obsidian/) | **1.5.3** | 📚 Según el fabricante |
 | [Signal](../signal/) | Las versiones antiguas caducan | ❌ No funciona |
-| [Notion (app)](../notion/) | Sin datos | — Sin datos |
+| [Notion (app)](../notion/) | **2.3.2** | 📚 Según el fabricante |
 | [Brave](../brave/) | **1.57.64** | 📚 Según el fabricante |
 | [Postman](../postman-insomnia/) | Sin datos | — Sin datos |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin datos | — Sin datos |
 | [Photoshop](../photoshop/) | **21 (2020)** | 📚 Según el fabricante |
 | [Microsoft Teams](../teams/) | No: ningún navegador llega al mínimo | ❌ No funciona |
 | [Minecraft Java](../minecraft/) | No: el lanzador ya no tiene soporte | ❌ No funciona |
-| [Docker Desktop](../docker/) | Sin datos | — Sin datos |
+| [Docker Desktop](../docker/) | **2.3.0.5** | 📚 Según el fabricante |
 | [OBS Studio](../obs/) | **27.2.4** | 📚 Según el fabricante |
 | [Steam](../steam/) | No: el cliente ya no tiene soporte | ❌ No funciona |
 | [Slack](../slack/) | No: ningún navegador llega al mínimo | ❌ No funciona |
@@ -266,7 +266,7 @@ Más detalle de este sistema: [macOS 10.13 High Sierra](../high-sierra/).
 | [Electron (para tus apps)](../electron/) | **26** | 📚 Según el fabricante |
 | [Obsidian](../obsidian/) | **1.5.3** | 📚 Según el fabricante |
 | [Signal](../signal/) | Las versiones antiguas caducan | ❌ No funciona |
-| [Notion (app)](../notion/) | Sin datos | — Sin datos |
+| [Notion (app)](../notion/) | **2.3.2** | 📚 Según el fabricante |
 | [Brave](../brave/) | **1.57.64** | 📚 Según el fabricante |
 | [Postman](../postman-insomnia/) | Sin datos | — Sin datos |
 | [DeepSeek](../../macos-catalina/deepseek/) | Sin datos | — Sin datos |
@@ -340,7 +340,7 @@ Más detalle de este sistema: [macOS 10.14 Mojave](../mojave/).
 | [Electron (para tus apps)](../electron/) | **32 (32.3.3 probado)** | ✅ Probado |
 | [Obsidian](../../macos-catalina/obsidian-actual/) | **1.15 adaptado (el último oficial es el 1.7.7)** | ✅ Probado |
 | [Signal](../../macos-catalina/signal-actual/) | **8.38 adaptado** | ✅ Probado |
-| [Notion (app)](../../macos-catalina/notion-actual/) | **7.48 adaptado (la última oficial es la 4.1.2)** | ✅ Probado |
+| [Notion (app)](../../macos-catalina/notion-actual/) | **7.48 adaptado (la última oficial es la 3.18.0)** | ✅ Probado |
 | [Brave](../../macos-catalina/brave-actual/) | **1.101 adaptado (el último oficial es el 1.69.168)** | ✅ Probado |
 | [Postman](../../macos-catalina/postman-actual/) | **12.41 adaptado (el último oficial es el 11.63.0)** | ✅ Probado |
 | [DeepSeek](../../macos-catalina/deepseek/) | **Chat oficial en app propia (Electron 32)** | ✅ Probado |

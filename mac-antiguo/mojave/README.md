@@ -21,7 +21,7 @@
 | **GitHub Desktop** | **3.3.13** ([ver](../github/)) · [.zip](https://desktop.githubusercontent.com/releases/3.3.13-1b0804db/GitHubDesktop-x64.zip) |
 | **GitHub CLI (`gh`)** | ❔ Sin probar (Go 1.21 y posteriores piden 10.15 oficialmente) |
 | **[Codex CLI](../codex/)** (OpenAI) | ❔ **0.152.1**, sin probar |
-| **[LibreOffice](../libreoffice/)** | **7.5.9** (la 7.6 pide 10.15) |
+| **[LibreOffice](../libreoffice/)** | **7.5.9** · [Descargar](https://downloadarchive.documentfoundation.org/libreoffice/old/7.5.9.2/mac/x86_64/LibreOffice_7.5.9.2_MacOS_x86-64.dmg) |
 | **[Microsoft Office](../office/)** (Word, Excel, PowerPoint) | **16.54** (la 16.55 pide 10.15) |
 | **[Discord](../discord/)** | **0.0.297** (la 0.0.298 pide 10.15) · [Descargar](https://dl.discordapp.net/apps/osx/0.0.297/Discord.dmg) |
 | **[Zoom](../zoom/)** | 6.7.6, ya no entra en reuniones (usa el cliente web) |
@@ -66,6 +66,7 @@
 | **[Krita](../gimp-inkscape-krita/)** | **5.2.3** · [Descargar](https://download.kde.org/stable/krita/5.2.3/krita-5.2.3.dmg) |
 | **[WhatsApp](../whatsapp/)** | ❔ Web en Firefox 115 ESR, sin probar |
 | **[Signal](../signal/)** | ❌ Las versiones antiguas caducan |
+| **[Notion (app)](../notion/)** | **2.3.2** · [Descargar](https://desktop-release.notion-static.com/Notion-2.3.2.dmg) |
 | **[Obsidian](../obsidian/)** | **1.5.3** · [Descargar](https://github.com/obsidianmd/obsidian-releases/releases/download/v1.5.3/Obsidian-1.5.3-universal.dmg) |
 | **[Electron](../electron/)** (para apps propias) | 26 (desde Electron 27 pide 10.15) |
 | **[Node.js](../node/)** (binarios oficiales) | 16 |

@@ -56,7 +56,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple silicon
 | **[Photoshop](photoshop/README.en.md)** (current needs macOS 14) | 21 (2020) on High Sierra · 22 (2021) on Mojave | 23 (2022) | 25 (2024) | 25 (2024) | 26 (2025) |
 | **[Microsoft Teams](teams/README.en.md)** (the app needs a recent macOS) | ❌ | In Firefox | In Firefox | In Firefox | On the web, in Firefox or Chrome |
 | **[Minecraft Java](minecraft/README.en.md)** (current needs macOS 12) | ❌ | ❔ Launcher yes; game, no guarantee | ❔ Launcher yes; game, no guarantee | Current, with Vulkan 1.3 | Current, with a Vulkan 1.3 graphics card |
-| **[Docker Desktop](docker/README.en.md)** (current needs macOS 14) | 4.11.1 on Mojave | 4.15.0 | 4.24.2 | 4.41.2 | 4.48.0 |
+| **[Docker Desktop](docker/README.en.md)** (current needs macOS 14) | 2.3.0.5 on High Sierra · 4.11.1 on Mojave | 4.15.0 | 4.24.2 | 4.41.2 | 4.48.0 |
 | **[OBS Studio](obs/README.en.md)** (current needs macOS 13) | 27.2.4 | 29.0.2 | 31.0.4 | 32.1.2 | Current (33.0) |
 | **[Steam](steam/README.en.md)** | ❌ | ❌ Since February 2025 | ❌ Since October 2025 | Current | Current |
 | **[Slack](slack/README.en.md)** (the app needs macOS 14) | ❌ | In Firefox | In Firefox | In Firefox or Chrome | On the web, in Firefox or Chrome |
@@ -88,7 +88,7 @@ uname -m                  # x86_64 = Intel, arm64 = Apple silicon
 | **[Krita](gimp-inkscape-krita/README.en.md)** | 5.2.2 on High Sierra · 5.2.3 on Mojave | Current | Current | Current | Current |
 | **[WhatsApp](whatsapp/README.en.md)** | ❔ Web in Firefox 115 ESR, untested | ✅ WhatsApp Web in its own app (Electron 32) | On the web, in current Firefox | Official app (needs 12.1) | Official app |
 | **[Signal](signal/README.en.md)** | ❌ Old versions expire | ✅ 8.38 adapted | ❔ Untested; the Catalina method should work | ❔ Untested; the Catalina method should work | Current (8.39) |
-| **[Notion (app)](notion/README.en.md)** | No data | ✅ 7.48 adapted (the last official one is 4.1.2) | 6.4.0 | 7.37.1 | Current (7.48) |
+| **[Notion (app)](notion/README.en.md)** | 2.3.2 | ✅ 7.48 adapted (the last official one is 3.18.0) | 6.4.0 | 7.37.1 | Current (7.48) |
 | **[Obsidian](obsidian/README.en.md)** | 1.5.3 | ✅ 1.15 adapted (the last official one is 1.7.7) | 1.10.6 | 1.15.1 | Current (1.16) |
 | **[Postman](postman-insomnia/README.en.md)** | No data | ✅ 12.41 adapted (the last official one is 11.63.0) | 12.34.0 | Current | Current (12.42) |
 | **[Python and Homebrew](python-homebrew/README.en.md)** | Homebrew ❌ · Python via `uv` | Homebrew ❌ · ✅ `uv` + Python 3.12 and MacPorts | Homebrew tier 3 · `uv` | Homebrew tier 3 · `uv` | uv · Homebrew tier 3 |

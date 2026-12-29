@@ -646,22 +646,32 @@ mac-antiguo/libreoffice/README.md:
 - q: ¿Cuál es la última versión de LibreOffice para Catalina?
   a: La 25.8.7 (25.8.7.3). Desde la 26.2, LibreOffice pide macOS 11 Big Sur. La probamos en un MacBook Pro de 2013 con macOS 10.15.7.
 - q: ¿Cuál es la última LibreOffice para Mojave o High Sierra?
-  a: La 7.5.9 en Mojave y la 7.4.7 en High Sierra, según el código fuente de LibreOffice. No las hemos probado en esos sistemas.
+  a: La 7.5.9 en Mojave y la 7.4.7 en High Sierra, según el código fuente de LibreOffice. Las dos se descargan del archivo oficial con los enlaces de la tabla.
 - q: ¿Y para El Capitan o Sierra?
   a: La 7.2.7 en El Capitan y la 7.3.7 en Sierra. Las dos están en el archivo oficial de The Document Foundation.
 - q: ¿Dónde descargo una versión antigua de LibreOffice de forma segura?
   a: 'Del archivo oficial, downloadarchive.documentfoundation.org/libreoffice/old/. Comprueba la firma con codesign: debe ser de The Document Foundation (7P5S3ZLCN7).'
+- q: ¿LibreOffice abre archivos de Word y Excel?
+  a: Sí. Abre y guarda documentos de Word (.docx), Excel (.xlsx) y PowerPoint (.pptx). Es gratis y no pide cuenta.
+- q: ¿Cómo pongo LibreOffice en español?
+  a: Instala primero la app y después el paquete de idioma español de la misma versión, que está en la tabla de esta página.
+- q: ¿Qué LibreOffice descargo en Big Sur, Monterey o Ventura?
+  a: La actual, desde libreoffice.org. La 26.8 pide macOS 11 o posterior.
 - q: ¿Es seguro usar una LibreOffice antigua?
   a: Para tus propios documentos, sí. Las versiones antiguas no reciben parches de seguridad, así que ten cuidado con documentos que te mande gente desconocida.
 mac-antiguo/libreoffice/README.en.md:
 - q: What is the last LibreOffice version for Catalina?
   a: 25.8.7 (25.8.7.3). From 26.2 on, LibreOffice needs macOS 11 Big Sur. We tested it on a 2013 MacBook Pro with macOS 10.15.7.
 - q: What is the last LibreOffice for Mojave or High Sierra?
-  a: 7.5.9 on Mojave and 7.4.7 on High Sierra, according to LibreOffice's source code. We haven't tested them on those systems.
+  a: 7.5.9 on Mojave and 7.4.7 on High Sierra, according to LibreOffice's source code. Both download from the official archive with the links in the table.
 - q: And for El Capitan or Sierra?
   a: 7.2.7 on El Capitan and 7.3.7 on Sierra. Both are on The Document Foundation's official archive.
 - q: Where can I safely download an old LibreOffice version?
   a: 'From the official archive, downloadarchive.documentfoundation.org/libreoffice/old/. Check the signature with codesign: it must be The Document Foundation''s (7P5S3ZLCN7).'
+- q: Does LibreOffice open Word and Excel files?
+  a: Yes. It opens and saves Word (.docx), Excel (.xlsx) and PowerPoint (.pptx) documents. It is free and needs no account.
+- q: Which LibreOffice do I download on Big Sur, Monterey or Ventura?
+  a: The current one, from libreoffice.org. Version 26.8 needs macOS 11 or later.
 - q: Is it safe to use an old LibreOffice?
   a: For your own documents, yes. Old versions get no security patches, so be careful with documents from people you don't know.
 mac-antiguo/office/README.md:
@@ -837,6 +847,10 @@ mac-antiguo/docker/README.md:
   a: El 4.24.2. Desde la 4.25.0 hace falta macOS 12.
 - q: ¿Qué Docker Desktop instalo en macOS Monterey?
   a: El 4.41.2. La 4.42.0 pide macOS 13.3.
+- q: ¿Qué Docker Desktop instalo en macOS Ventura?
+  a: El 4.48.0. Desde la 4.49.0 hace falta macOS 14.
+- q: ¿Qué Docker Desktop funciona en High Sierra?
+  a: El 2.3.0.5, de septiembre de 2020. Fue el último antes de que Docker retirara macOS 10.13, y su descarga sigue en el servidor de Docker.
 - q: ¿Funciona Docker Desktop en Mojave?
   a: 'La última con soporte es la 4.11.1: la 4.12.0 subió el mínimo a macOS 10.15.'
 - q: ¿Por qué Docker dice que mi macOS es incompatible?
@@ -848,6 +862,10 @@ mac-antiguo/docker/README.en.md:
   a: 4.24.2. From 4.25.0 on you need macOS 12.
 - q: Which Docker Desktop should I install on macOS Monterey?
   a: 4.41.2. Version 4.42.0 needs macOS 13.3.
+- q: Which Docker Desktop should I install on macOS Ventura?
+  a: 4.48.0. From 4.49.0 on you need macOS 14.
+- q: Which Docker Desktop works on High Sierra?
+  a: 2.3.0.5, from September 2020. It was the last one before Docker dropped macOS 10.13, and its download is still on Docker's server.
 - q: Does Docker Desktop work on Mojave?
   a: 'The last one with support is 4.11.1: 4.12.0 raised the minimum to macOS 10.15.'
 - q: Why does Docker say my macOS is incompatible?
@@ -1194,9 +1212,13 @@ mac-antiguo/notion/README.md:
 - q: ¿Cuál es la última versión de Notion para macOS Monterey?
   a: La 7.37.1, de octubre de 2026. La 7.38.1 ya pide macOS 13.
 - q: ¿Cuál es la última versión de Notion para macOS Big Sur?
-  a: La 6.4.0. La 7.0.0, de enero de 2026, pide macOS 12.
+  a: La 6.4.0, de enero de 2026. La 7.0.0, de una semana después, pide macOS 12.
 - q: ¿Funciona Notion en macOS Catalina?
-  a: Sí. La última app oficial es la 4.1.2, en Firefox va la web, y además hemos adaptado la 7.48 en Catalina.
+  a: 'Sí. La última app oficial es la 3.18.0, de octubre de 2024: la 4.0.0 ya pide macOS 11. En Firefox va la web, y con nuestra guía de Notion actual puedes adaptar la 7.48 en tu Mac.'
+- q: ¿Qué Notion funciona en Mojave o High Sierra?
+  a: La 2.3.2, de noviembre de 2023. La 3.0.0 pide macOS 10.15.
+- q: ¿Y en Sierra o El Capitan?
+  a: La 2.1.15, de abril de 2023, que pide OS X 10.11.
 - q: ¿Pierdo mis páginas si cambio de versión?
   a: No. Están en los servidores de Notion. Solo asegúrate de que lo último que escribiste sin conexión se haya sincronizado.
 - q: ¿Y Notion Calendar?
@@ -1205,9 +1227,13 @@ mac-antiguo/notion/README.en.md:
 - q: What is the last Notion version for macOS Monterey?
   a: 7.37.1, from October 2026. 7.38.1 already needs macOS 13.
 - q: What is the last Notion version for macOS Big Sur?
-  a: 6.4.0. 7.0.0, from January 2026, needs macOS 12.
+  a: 6.4.0, from January 2026. 7.0.0, a week later, needs macOS 12.
 - q: Does Notion work on macOS Catalina?
-  a: Yes. The last official app is 4.1.2, the web version runs in Firefox, and we also adapted 7.48 on Catalina.
+  a: 'Yes. The last official app is 3.18.0, from October 2024: 4.0.0 already needs macOS 11. The web version runs in Firefox, and our current Notion guide adapts 7.48 on your Mac.'
+- q: Which Notion works on Mojave or High Sierra?
+  a: 2.3.2, from November 2023. 3.0.0 needs macOS 10.15.
+- q: And on Sierra or El Capitan?
+  a: 2.1.15, from April 2023, which needs OS X 10.11.
 - q: Do I lose my pages if I change versions?
   a: No. They are on Notion's servers. Just make sure the last thing you wrote offline has synced.
 - q: What about Notion Calendar?
@@ -2004,14 +2030,30 @@ macos-catalina/postman-actual/README.en.md:
   a: 'Run build.sh and install.sh again: they always download the latest Postman.'
 macos-catalina/chatgpt-actual/README.md:
 - q: ¿Se puede usar la app de ChatGPT en macOS Catalina?
-  a: 'Sí. La app oficial pide macOS 13, pero los scripts de esta carpeta la adaptan en tu Mac. La probamos en un MacBook Pro de 2013 con macOS 10.15.7: arranca, entra con tu cuenta y va fluida. Solo pierde el uso del ordenador y dos extras nativos.'
+  a: Sí. La app oficial no abre en Catalina, pero los scripts de esta carpeta la adaptan en tu Mac. En un MacBook Pro de 2013 con macOS 10.15.7 arranca, entra con tu cuenta y va fluida. Solo pierde el uso del ordenador y dos extras nativos.
+- q: ¿Puedo usar ChatGPT en un Mac antiguo sin instalar nada?
+  a: 'Sí. Abre chatgpt.com en un navegador que siga al día: Firefox actual desde Catalina, o Firefox 115 ESR en Sierra, High Sierra y Mojave.'
+- q: ¿Qué macOS pide la app de ChatGPT?
+  a: OpenAI pide macOS 14. El instalador para Intel declara macOS 13.0 como mínimo, así que en Catalina, Big Sur y Monterey la oficial no abre.
+- q: ¿Dejará de funcionar ChatGPT en los Mac Intel?
+  a: El 15 de enero de 2027 acaba el soporte oficial de la app en Intel, pero OpenAI dice que no piensa desactivar lo ya instalado. La web no cambia. Los detalles están en ChatGPT en Mac Intel.
+- q: ¿Es seguro?
+  a: El script descarga la app del servidor de OpenAI y comprueba su firma antes de cambiar nada. Todo se hace en tu Mac y no se toca el sistema. La app adaptada pierde la firma de OpenAI y no se actualiza sola.
 - q: ¿Y Microsoft Teams?
   a: 'No se puede adaptar así: el Teams actual es nativo en SwiftUI y Swift 6, y le faltan unos 200 símbolos del runtime de Swift y de SwiftUI que no existen en 10.15. Úsalo en el navegador, con el Chrome actual o el Brave actual.'
 - q: ¿Por qué no está el uso del ordenador?
   a: Porque está hecho en SwiftUI para macOS 26 y usa Swift Concurrency, que el runtime de Swift de Catalina no tiene.
 macos-catalina/chatgpt-actual/README.en.md:
 - q: Can I use the ChatGPT app on macOS Catalina?
-  a: 'Yes. The official app needs macOS 13, but the scripts in this folder adapt it on your Mac. We tested it on a 2013 MacBook Pro with macOS 10.15.7: it launches, signs in and runs smoothly. It only loses computer use and two native extras.'
+  a: Yes. The official app won't open on Catalina, but the scripts in this folder adapt it on your Mac. On a 2013 MacBook Pro with macOS 10.15.7 it launches, signs in and runs smoothly. It only loses computer use and two native extras.
+- q: Can I use ChatGPT on an old Mac without installing anything?
+  a: 'Yes. Open chatgpt.com in a browser that is still up to date: current Firefox from Catalina on, or Firefox 115 ESR on Sierra, High Sierra and Mojave.'
+- q: Which macOS does the ChatGPT app need?
+  a: OpenAI asks for macOS 14. The Intel installer declares macOS 13.0 as its minimum, so on Catalina, Big Sur and Monterey the official app won't open.
+- q: Will ChatGPT stop working on Intel Macs?
+  a: Official support for the app on Intel ends on January 15, 2027, but OpenAI says it doesn't plan to disable what is already installed. The web version doesn't change. Details in ChatGPT on Intel Macs.
+- q: Is it safe?
+  a: The script downloads the app from OpenAI's server and checks its signature before changing anything. Everything happens on your Mac and the system isn't touched. The adapted app loses OpenAI's signature and doesn't update itself.
 - q: What about Microsoft Teams?
   a: It can't be adapted this way. Current Teams is native SwiftUI and Swift 6, and it's missing about 200 symbols from the Swift runtime and SwiftUI that don't exist on 10.15. Use it in the browser with current Chrome or current Brave.
 - q: Why is computer use missing?

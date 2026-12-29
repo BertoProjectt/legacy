@@ -1,8 +1,20 @@
-# ChatGPT for Mac (current app, 26.12) on macOS 10.15 Catalina
+# ChatGPT on macOS Catalina: the current app (26.12) on an old Mac
 
 [Versión en español](README.md) · Just want Codex in the terminal? See [Codex on Catalina](../codex/README.en.md)
 
-> **Status: ✅ works, without computer use.** The official ChatGPT app, which needs macOS 13, **adapted on your Mac**.
+> **Status: ✅ the current app works on Catalina, without computer use.** The official one needs macOS 14, says OpenAI. On Catalina you adapt it on your own Mac with two scripts, in about 10 minutes plus the download (760 MB).
+
+## ChatGPT on each macOS
+
+| macOS | ChatGPT app | What to use |
+|---|---|---|
+| macOS 10.12 Sierra to 10.14 Mojave | Won't open | [chatgpt.com](https://chatgpt.com) in [Firefox 115 ESR](../../mac-antiguo/navegadores/README.en.md) |
+| **macOS 10.15 Catalina** | **✅ The current one (26.12), adapted** | [The two scripts in this guide](#install) or chatgpt.com in current Firefox |
+| macOS 11 Big Sur / 12 Monterey | The official one won't open | chatgpt.com in current Firefox |
+| macOS 13 Ventura | The Intel installer accepts 13.0, but OpenAI asks for macOS 14 | [Official download](https://chatgpt.com/download/), unsupported, or the web |
+| macOS 14 or later | Official | [Official download](https://chatgpt.com/download/) |
+
+**In short:** to chat with ChatGPT, [chatgpt.com](https://chatgpt.com) in an [up-to-date browser](../../mac-antiguo/navegadores/README.en.md) is enough, with nothing to install. The app gives you its own window in the Dock, notifications and Codex.
 
 > **On an Intel Mac?** OpenAI ends support for ChatGPT and Codex on Intel on January 15, 2027. What keeps working and what to save now: [ChatGPT on Intel Macs](../../mac-antiguo/chatgpt-intel/README.en.md).
 
@@ -23,7 +35,44 @@ The ChatGPT desktop app (now the same app as Codex) needs **macOS 13 Ventura**. 
 
 </details>
 
-## The problem
+## Install
+
+You need about 3 GB free and Apple's Command Line Tools. If you don't have them, open **Terminal**, paste this and accept the window that appears:
+
+```bash
+xcode-select --install
+```
+
+**1. Download the scripts and build the app.** It takes about 6 minutes, plus a 760 MB download: it downloads ChatGPT from OpenAI, checks its signature and adapts it.
+
+```bash
+git clone --depth 1 https://github.com/BertoProjectt/legacy.git
+cd legacy/macos-catalina/chatgpt-actual
+bash build.sh
+```
+
+**2. Install it.** When it says `Listo` (done), paste this in the same window. ChatGPT goes to Applications:
+
+```bash
+bash install.sh
+```
+
+**3. Open it** from Applications and sign in. If you already use [Codex in the terminal](../codex/README.en.md), it reuses that session (`~/.codex`) and opens signed in.
+
+To read the scripts before running them, see them [on GitHub](https://github.com/BertoProjectt/legacy/tree/main/macos-catalina/chatgpt-actual).
+
+## If something fails
+
+| What you see | What to do |
+|---|---|
+| `xcrun: error: invalid active developer path` | The Command Line Tools are missing: `xcode-select --install` |
+| `fatal: destination path 'legacy' already exists` | You already have the scripts. Update them with `cd ~/legacy && git pull` (if you downloaded them to another folder, go there) and continue with `cd macos-catalina/chatgpt-actual` |
+| `build.sh: No such file or directory` | You aren't in the folder: repeat the `cd` line from step 1 |
+| The download stops, or `URL inesperada` (unexpected address) | Download the [official Intel zip](https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1218.51550.zip) yourself and give it to the script: `bash build.sh ~/Downloads/ChatGPT-darwin-x64-26.1218.51550.zip` |
+| `Firma no válida` (invalid signature) or `No es de OpenAI` (not from OpenAI) | The file is incomplete or isn't the original. Delete it and download it again |
+| `GPU process isn't usable` | That copy is missing the sandbox fix. Run `build.sh` and `install.sh` again |
+
+## Why the official app won't open on Catalina
 
 The ChatGPT app isn't native anymore: since late 2026 it's the same app as Codex, built on OpenAI's Chromium engine. The core is like Chrome and can be adapted. Its native helpers can't:
 
@@ -31,21 +80,6 @@ The ChatGPT app isn't native anymore: since late 2026 it's the same app as Codex
 - Three other small Swift helpers: keyboard shortcuts, the audio spectrum and Launch Services.
 
 `build.sh` removes those pieces. The rest works, but the GPU sandbox uses two rules that 10.15 doesn't know, as in Chrome. Without the fix, the app quits with `GPU process isn't usable`.
-
-## Install
-
-You need the Command Line Tools (`xcode-select --install`) and about 3 GB free.
-
-```bash
-git clone --depth 1 https://github.com/BertoProjectt/legacy.git
-cd legacy/macos-catalina/chatgpt-actual
-bash build.sh                 # about 6 minutes -> dist/ChatGPT.app
-bash install.sh               # -> /Applications/ChatGPT.app
-```
-
-To read the scripts before running them, stop before the line that runs them and type `less build.sh install.sh` (press `q` to quit).
-
-If you already use [Codex in the terminal](../codex/README.en.md), the app reuses that session (`~/.codex`) and opens signed in.
 
 ## What `build.sh` does
 
@@ -76,16 +110,38 @@ If you already use [Codex in the terminal](../codex/README.en.md), the app reuse
 
 ```bash
 mv "/Applications/ChatGPT.app" ~/.Trash/
-mv "$HOME/Library/Application Support/Codex" ~/.Trash/   # optional: app data (your terminal Codex isn't touched)
+mv "$HOME/Library/Application Support/Codex" ~/.Trash/
 ```
+
+The second line is optional: it removes the app's data. Your terminal Codex isn't touched.
 
 ## FAQ
 
 **Can I use the ChatGPT app on macOS Catalina?**
-Yes. The official app needs macOS 13, but the scripts in this folder adapt it on your Mac. We tested it on a 2013 MacBook Pro with macOS 10.15.7: it launches, signs in and runs smoothly. It only loses computer use and two native extras.
+Yes. The official app won't open on Catalina, but the scripts in this folder adapt it on your Mac. On a 2013 MacBook Pro with macOS 10.15.7 it launches, signs in and runs smoothly. It only loses computer use and two native extras.
+
+**Can I use ChatGPT on an old Mac without installing anything?**
+Yes. Open chatgpt.com in a browser that is still up to date: current Firefox from Catalina on, or Firefox 115 ESR on Sierra, High Sierra and Mojave.
+
+**Which macOS does the ChatGPT app need?**
+OpenAI asks for macOS 14. The Intel installer declares macOS 13.0 as its minimum, so on Catalina, Big Sur and Monterey the official app won't open.
+
+**Will ChatGPT stop working on Intel Macs?**
+Official support for the app on Intel ends on January 15, 2027, but OpenAI says it doesn't plan to disable what is already installed. The web version doesn't change. Details in [ChatGPT on Intel Macs](../../mac-antiguo/chatgpt-intel/README.en.md).
+
+**Is it safe?**
+The script downloads the app from OpenAI's server and checks its signature before changing anything. Everything happens on your Mac and the system isn't touched. The adapted app loses OpenAI's signature and doesn't update itself.
 
 **What about Microsoft Teams?**
 It can't be adapted this way. Current Teams is native SwiftUI and Swift 6, and it's missing about 200 symbols from the Swift runtime and SwiftUI that don't exist on 10.15. Use it in the browser with [current Chrome](../chrome-actual/README.en.md) or [current Brave](../brave-actual/README.en.md).
 
 **Why is computer use missing?**
 Because it's built with SwiftUI for macOS 26 and uses Swift Concurrency, which Catalina's Swift runtime doesn't have.
+
+## Sources
+
+- [OpenAI: requirements for the ChatGPT macOS app](https://help.openai.com/en/articles/9275200-downloading-the-chatgpt-macos-app)
+- [OpenAI: End of Intel Mac support](https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex)
+- Minimum of the Intel installer: `LSMinimumSystemVersion` 13.0, read inside ChatGPT 26.1218
+
+More for your Mac: [Codex on Catalina](../codex/README.en.md) · [Claude Desktop](../claude-desktop/README.en.md) · [current Chrome](../chrome-actual/README.en.md) · [every Catalina app](../README.en.md) · [ChatGPT, Gemini and Claude on other macOS versions](../../mac-antiguo/ia/README.en.md).

@@ -44,7 +44,7 @@ Not sure which one you have? Apple menu → **About This Mac**.
 | [Electron (for your apps)](../electron/README.en.md) | **19** | 📚 Per the vendor |
 | [Obsidian](../obsidian/README.en.md) | **1.1.8** | 📚 Per the vendor |
 | [Signal](../signal/README.en.md) | No data | — No data |
-| [Notion (app)](../notion/README.en.md) | No data | — No data |
+| [Notion (app)](../notion/README.en.md) | **2.1.15** | 📚 Per the vendor |
 | [Brave](../brave/README.en.md) | **1.41.100** | 📚 Per the vendor |
 | [Postman](../postman-insomnia/README.en.md) | No data | — No data |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | No data | — No data |
@@ -118,7 +118,7 @@ More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 | [Electron (for your apps)](../electron/README.en.md) | **19** | 📚 Per the vendor |
 | [Obsidian](../obsidian/README.en.md) | **1.1.8** | 📚 Per the vendor |
 | [Signal](../signal/README.en.md) | No data | — No data |
-| [Notion (app)](../notion/README.en.md) | No data | — No data |
+| [Notion (app)](../notion/README.en.md) | **2.1.15** | 📚 Per the vendor |
 | [Brave](../brave/README.en.md) | **1.41.100** | 📚 Per the vendor |
 | [Postman](../postman-insomnia/README.en.md) | No data | — No data |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | No data | — No data |
@@ -192,14 +192,14 @@ More on this system: [Sierra and El Capitan](../sierra/README.en.md).
 | [Electron (for your apps)](../electron/README.en.md) | **26** | 📚 Per the vendor |
 | [Obsidian](../obsidian/README.en.md) | **1.5.3** | 📚 Per the vendor |
 | [Signal](../signal/README.en.md) | Old versions expire | ❌ Doesn't work |
-| [Notion (app)](../notion/README.en.md) | No data | — No data |
+| [Notion (app)](../notion/README.en.md) | **2.3.2** | 📚 Per the vendor |
 | [Brave](../brave/README.en.md) | **1.57.64** | 📚 Per the vendor |
 | [Postman](../postman-insomnia/README.en.md) | No data | — No data |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | No data | — No data |
 | [Photoshop](../photoshop/README.en.md) | **21 (2020)** | 📚 Per the vendor |
 | [Microsoft Teams](../teams/README.en.md) | No: no browser meets the minimum | ❌ Doesn't work |
 | [Minecraft Java](../minecraft/README.en.md) | No: the launcher is no longer supported | ❌ Doesn't work |
-| [Docker Desktop](../docker/README.en.md) | No data | — No data |
+| [Docker Desktop](../docker/README.en.md) | **2.3.0.5** | 📚 Per the vendor |
 | [OBS Studio](../obs/README.en.md) | **27.2.4** | 📚 Per the vendor |
 | [Steam](../steam/README.en.md) | No: the client is no longer supported | ❌ Doesn't work |
 | [Slack](../slack/README.en.md) | No: no browser meets the minimum | ❌ Doesn't work |
@@ -266,7 +266,7 @@ More on this system: [macOS 10.13 High Sierra](../high-sierra/README.en.md).
 | [Electron (for your apps)](../electron/README.en.md) | **26** | 📚 Per the vendor |
 | [Obsidian](../obsidian/README.en.md) | **1.5.3** | 📚 Per the vendor |
 | [Signal](../signal/README.en.md) | Old versions expire | ❌ Doesn't work |
-| [Notion (app)](../notion/README.en.md) | No data | — No data |
+| [Notion (app)](../notion/README.en.md) | **2.3.2** | 📚 Per the vendor |
 | [Brave](../brave/README.en.md) | **1.57.64** | 📚 Per the vendor |
 | [Postman](../postman-insomnia/README.en.md) | No data | — No data |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | No data | — No data |
@@ -340,7 +340,7 @@ More on this system: [macOS 10.14 Mojave](../mojave/README.en.md).
 | [Electron (for your apps)](../electron/README.en.md) | **32 (32.3.3 tested)** | ✅ Tested |
 | [Obsidian](../../macos-catalina/obsidian-actual/README.en.md) | **1.15 adapted (the last official one is 1.7.7)** | ✅ Tested |
 | [Signal](../../macos-catalina/signal-actual/README.en.md) | **8.38 adapted** | ✅ Tested |
-| [Notion (app)](../../macos-catalina/notion-actual/README.en.md) | **7.48 adapted (the last official one is 4.1.2)** | ✅ Tested |
+| [Notion (app)](../../macos-catalina/notion-actual/README.en.md) | **7.48 adapted (the last official one is 3.18.0)** | ✅ Tested |
 | [Brave](../../macos-catalina/brave-actual/README.en.md) | **1.101 adapted (the last official one is 1.69.168)** | ✅ Tested |
 | [Postman](../../macos-catalina/postman-actual/README.en.md) | **12.41 adapted (the last official one is 11.63.0)** | ✅ Tested |
 | [DeepSeek](../../macos-catalina/deepseek/README.en.md) | **Official chat in its own app (Electron 32)** | ✅ Tested |

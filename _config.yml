@@ -81,17 +81,17 @@ defaults:
   - scope:
       path: "macos-catalina/chatgpt-actual/README.en.md"
     values:
-      title: "Current ChatGPT app (26.12) on macOS Catalina, tested"
+      title: "ChatGPT for macOS Catalina: get the current app (26.12)"
       lang: en
       locale: en_US
-      description: "The ChatGPT desktop app now needs macOS 13. Two scripts adapt the official current app on your Catalina Mac with bridge dylibs. Tested: launches and signs in."
+      description: "The official ChatGPT app won’t open on Catalina. Two scripts adapt the current one on your Mac, step by step, plus what to use on every other macOS."
   - scope:
       path: "macos-catalina/chatgpt-actual/README.md"
     values:
-      title: "La app de ChatGPT actual (26.12) en macOS Catalina, probado"
+      title: "ChatGPT en macOS Catalina: cómo tener la app actual (26.12)"
       lang: es
       locale: es_ES
-      description: "La app de ChatGPT pide macOS 13. Dos scripts adaptan la app oficial actual en tu Mac con Catalina. Probado: arranca e inicia sesión."
+      description: "La app oficial de ChatGPT no abre en Catalina. Dos scripts adaptan la actual en tu Mac, paso a paso, y qué usar en los demás macOS."
   - scope:
       path: "macos-catalina/README.en.md"
     values:
@@ -571,17 +571,17 @@ defaults:
   - scope:
       path: "mac-antiguo/docker/README.en.md"
     values:
-      title: "Last Docker Desktop for Catalina, Big Sur and Monterey"
+      title: "Docker Desktop for Monterey, Big Sur, Catalina: old downloads"
       lang: en
       locale: en_US
-      description: "The last Docker Desktop for each macOS: 4.15.0 on Catalina, 4.24.2 on Big Sur, 4.41.2 on Monterey, 4.11.1 on Mojave. Where to download it."
+      description: "Official links to the last Docker Desktop for each macOS, Intel and M1: 4.41.2 on Monterey, 4.24.2 on Big Sur, 4.15.0 on Catalina, 4.48.0 on Ventura."
   - scope:
       path: "mac-antiguo/docker/README.md"
     values:
-      title: "Último Docker Desktop para Catalina, Big Sur y Monterey"
+      title: "Docker Desktop para Monterey, Big Sur y Catalina: descarga"
       lang: es
       locale: es_ES
-      description: "La última versión de Docker Desktop para cada macOS: 4.15.0 en Catalina, 4.24.2 en Big Sur, 4.41.2 en Monterey y 4.11.1 en Mojave. De dónde bajarla."
+      description: "Enlaces oficiales al último Docker Desktop de cada macOS, Intel y M1: 4.41.2 en Monterey, 4.24.2 en Big Sur, 4.15.0 en Catalina y 4.48.0 en Ventura."
   - scope:
       path: "mac-antiguo/obs/README.en.md"
     values:
@@ -725,17 +725,17 @@ defaults:
   - scope:
       path: "mac-antiguo/notion/README.en.md"
     values:
-      title: "Notion for old Macs: last version for each macOS + download"
+      title: "Notion for Monterey, Big Sur, Catalina: old version downloads"
       lang: en
       locale: en_US
-      description: "The Notion app needs macOS 13. The last version for Catalina, Big Sur and Monterey, with official link and SHA-256, and how to run the current one on Catalina."
+      description: "Official links to the last Notion app for each old macOS: 7.37.1 on Monterey, 6.4.0 on Big Sur, 3.18.0 on Catalina, 2.3.2 on Mojave, with SHA-256."
   - scope:
       path: "mac-antiguo/notion/README.md"
     values:
-      title: "Notion en Mac antiguo: la última versión para cada macOS"
+      title: "Notion para Monterey, Big Sur y Catalina: descarga"
       lang: es
       locale: es_ES
-      description: "La app de Notion pide macOS 13. La última versión para Catalina, Big Sur y Monterey, con enlace oficial y SHA-256, y cómo tener la actual en Catalina."
+      description: "Enlaces oficiales a la última app de Notion de cada macOS antiguo: 7.37.1 en Monterey, 6.4.0 en Big Sur, 3.18.0 en Catalina y 2.3.2 en Mojave."
   - scope:
       path: "mac-antiguo/ventura/README.en.md"
     values:
@@ -1131,17 +1131,17 @@ defaults:
   - scope:
       path: "mac-antiguo/libreoffice/README.en.md"
     values:
-      title: "Last LibreOffice for old Macs: Catalina, Mojave, High Sierra"
+      title: "LibreOffice for Catalina, Mojave, High Sierra: old downloads"
       lang: en
       locale: en_US
-      description: "The last LibreOffice for each macOS: 7.2.7 El Capitan, 7.3.7 Sierra, 7.4.7 High Sierra, 7.5.9 Mojave, 25.8.7 Catalina (tested). 26.2+ needs macOS 11."
+      description: "Official download links to the last LibreOffice for each old macOS: 25.8.7 on Catalina, 7.5.9 on Mojave, 7.4.7 on High Sierra, with SHA-256."
   - scope:
       path: "mac-antiguo/libreoffice/README.md"
     values:
-      title: "Última LibreOffice para Mac antiguo: Catalina, Mojave, High Sierra"
+      title: "LibreOffice para Catalina, Mojave y High Sierra: descarga"
       lang: es
       locale: es_ES
-      description: "La última LibreOffice para cada macOS: 7.2.7 El Capitan, 7.3.7 Sierra, 7.4.7 High Sierra, 7.5.9 Mojave, 25.8.7 Catalina (probada). La 26.2 pide macOS 11."
+      description: "Enlaces oficiales a la última LibreOffice de cada macOS antiguo: 25.8.7 en Catalina, 7.5.9 en Mojave y 7.4.7 en High Sierra, y cómo ponerla en español."
   - scope:
       path: "mac-antiguo/node/README.en.md"
     values:

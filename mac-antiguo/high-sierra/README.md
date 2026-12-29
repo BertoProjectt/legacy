@@ -21,7 +21,7 @@
 | **GitHub Desktop** | **3.3.13** ([ver](../github/)) · [.zip](https://desktop.githubusercontent.com/releases/3.3.13-1b0804db/GitHubDesktop-x64.zip) |
 | **GitHub CLI (`gh`)** | ❔ Sin probar (Go 1.21 y posteriores piden 10.15 oficialmente) |
 | **[Codex CLI](../codex/)** (OpenAI) | ❔ **0.94.0**, sin probar |
-| **[LibreOffice](../libreoffice/)** | **7.4.7** (la 7.5 pide 10.14) |
+| **[LibreOffice](../libreoffice/)** | **7.4.7** · [Descargar](https://downloadarchive.documentfoundation.org/libreoffice/old/7.4.7.2/mac/x86_64/LibreOffice_7.4.7.2_MacOS_x86-64.dmg) |
 | **[Microsoft Office](../office/)** (Word, Excel, PowerPoint) | **16.43** (la 16.44 pide 10.14) |
 | **[Discord](../discord/)** | **0.0.297** (la 0.0.298 pide 10.15) · [Descargar](https://dl.discordapp.net/apps/osx/0.0.297/Discord.dmg) |
 | **[Zoom](../zoom/)** | 6.7.6, ya no entra en reuniones (usa el cliente web) |
@@ -29,7 +29,7 @@
 | **[Photoshop](../photoshop/)** | **21 (2020)** |
 | **[Microsoft Teams](../teams/)** | ❌ No: ningún navegador llega al mínimo |
 | **[Minecraft Java](../minecraft/)** | ❌ No: el lanzador ya no tiene soporte |
-| **[Docker Desktop](../docker/)** | Sin datos |
+| **[Docker Desktop](../docker/)** | **2.3.0.5** · [Descargar](https://desktop.docker.com/mac/stable/48029/Docker.dmg) |
 | **[OBS Studio](../obs/)** | **27.2.4** · [Descargar](https://cdn-fastly.obsproject.com/downloads/obs-mac-27.2.4.dmg) |
 | **[Steam](../steam/)** | ❌ No: el cliente ya no tiene soporte |
 | **[Slack](../slack/)** | ❌ No: ningún navegador llega al mínimo |
@@ -65,6 +65,7 @@
 | **[Krita](../gimp-inkscape-krita/)** | **5.2.2** · [Descargar](https://download.kde.org/stable/krita/5.2.2/krita-5.2.2.dmg) |
 | **[WhatsApp](../whatsapp/)** | ❔ Web en Firefox 115 ESR, sin probar |
 | **[Signal](../signal/)** | ❌ Las versiones antiguas caducan |
+| **[Notion (app)](../notion/)** | **2.3.2** · [Descargar](https://desktop-release.notion-static.com/Notion-2.3.2.dmg) |
 | **[Obsidian](../obsidian/)** | **1.5.3** · [Descargar](https://github.com/obsidianmd/obsidian-releases/releases/download/v1.5.3/Obsidian-1.5.3-universal.dmg) |
 | **[Electron](../electron/)** (para apps propias) | 26 (desde Electron 27 pide 10.15) |
 | **[Node.js](../node/)** (binarios oficiales) | 16 |

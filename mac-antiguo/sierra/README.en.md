@@ -20,7 +20,7 @@
 | **[DisplayLink](../displaylink/README.en.md)** (USB monitors) | **4.3.1** | **4.3.1** |
 | **[Claude](../claude/README.en.md)** | ❔ claude.ai in Firefox 115 ESR: untested on Sierra | ❔ Firefox 78 is from 2020; untested |
 | **Claude Code / Claude Desktop** | ❌ Too far: they need Node 18 / Electron 32, which need 10.15 | ❌ |
-| **[LibreOffice](../libreoffice/README.en.md)** | **7.3.7** (7.4 needs 10.13) | **7.2.7** (7.3 needs 10.12) |
+| **[LibreOffice](../libreoffice/README.en.md)** | **7.3.7** · [Download](https://downloadarchive.documentfoundation.org/libreoffice/old/7.3.7.2/mac/x86_64/LibreOffice_7.3.7.2_MacOS_x86-64.dmg) | **7.2.7** · [Download](https://downloadarchive.documentfoundation.org/libreoffice/old/7.2.7.2/mac/x86_64/LibreOffice_7.2.7.2_MacOS_x86-64.dmg) |
 | **[Microsoft Office](../office/README.en.md)** (Word, Excel, PowerPoint) | **16.30** (16.31 needs 10.13) | No data |
 | **[Telegram](../telegram/README.en.md)** | **4.9.9** (official, from Telegram) | **2.4.4** (official, from Telegram) |
 | **[Zoom](../zoom/README.en.md)** | ❌ Zoom dropped it in 2024 | ❌ |
@@ -47,6 +47,7 @@
 | **[Cursor](../cursor-zed/README.en.md)** | ❌ Needs macOS 11 | ❌ Needs macOS 11 |
 | **[Zed](../cursor-zed/README.en.md)** | ❌ Needs 10.15.7 | ❌ Needs 10.15.7 |
 | **[WhatsApp](../whatsapp/README.en.md)** | ❔ Web in Firefox 115 ESR, untested | No data |
+| **[Notion (app)](../notion/README.en.md)** | **2.1.15** · [Download](https://desktop-release.notion-static.com/Notion-2.1.15.dmg) | **2.1.15** · [Download](https://desktop-release.notion-static.com/Notion-2.1.15.dmg) |
 | **[Obsidian](../obsidian/README.en.md)** | **1.1.8** | **1.1.8** |
 | **[Electron](../electron/README.en.md)** (for your own apps) | 19 (Electron 20 and later need 10.13) | 19 |
 
