@@ -109,17 +109,17 @@ defaults:
   - scope:
       path: "macos-catalina/descargar-catalina/README.en.md"
     values:
-      title: "Download macOS Catalina (10.15.7): Apple's official links"
+      title: "macOS Catalina download (10.15.7): full installer, DMG and USB"
       lang: en
       locale: en_US
-      description: "Download macOS Catalina free from Apple: which way to use on your Mac, compatible models, bootable USB, going back to it and fixes for the usual errors."
+      description: "Download macOS Catalina 10.15.7 free from Apple, with or without the App Store. Compatible Macs, DMG and ISO, bootable USB, downgrade and error fixes."
   - scope:
       path: "macos-catalina/descargar-catalina/README.md"
     values:
-      title: "Descargar macOS Catalina (10.15.7): enlaces oficiales de Apple"
+      title: "Descargar macOS Catalina 10.15.7: instalador, DMG, ISO y USB"
       lang: es
       locale: es_ES
-      description: "Descarga macOS Catalina gratis de Apple: qué método usar en tu Mac, modelos compatibles, USB de instalación, cómo volver a ella y errores habituales."
+      description: "Descarga macOS Catalina 10.15.7 gratis de Apple, con o sin App Store. Mac compatibles, DMG e ISO, USB de instalación, volver a Catalina y errores."
   - scope:
       path: "macos-catalina/claude-code/README.en.md"
     values:

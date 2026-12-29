@@ -384,7 +384,7 @@ More on this system: [macOS 10.14 Mojave](../mojave/README.en.md).
 | [Inkscape](../gimp-inkscape-krita/README.en.md) | **1.4.2** | 📚 Per the vendor |
 | [Krita](../gimp-inkscape-krita/README.en.md) | **Current** | 📚 Per the vendor |
 
-Every step-by-step Catalina guide: [macOS Catalina](../../macos-catalina/README.en.md).
+Every step-by-step Catalina guide: [macOS Catalina](../../macos-catalina/README.en.md). Need the installer? [Download macOS Catalina](../../macos-catalina/descargar-catalina/README.en.md).
 
 ## macOS 11 Big Sur
 

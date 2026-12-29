@@ -31,7 +31,7 @@ T = {
         "legend": "✅ Probado en un Mac real · 📚 Según el fabricante · ❔ Sin probar · ❌ No funciona",
         "col": ("App", "Última versión", "Estado"),
         "more": "Más detalle de este sistema: [{name}]({link}).",
-        "catalina_more": "Todas las guías paso a paso de Catalina: [macOS Catalina]({link}).",
+        "catalina_more": "Todas las guías paso a paso de Catalina: [macOS Catalina]({link}). ¿Necesitas el instalador? [Descargar macOS Catalina]({link2}).",
         "status": {"ok": "✅ Probado", "doc": "📚 Según el fabricante", "maybe": "❔ Sin probar",
                    "no": "❌ No funciona", "none": "— Sin datos"},
         "nodata": "Sin datos",
@@ -73,7 +73,7 @@ T = {
         "legend": "✅ Tested on a real Mac · 📚 Per the vendor · ❔ Untested · ❌ Doesn't work",
         "col": ("App", "Last version", "Status"),
         "more": "More on this system: [{name}]({link}).",
-        "catalina_more": "Every step-by-step Catalina guide: [macOS Catalina]({link}).",
+        "catalina_more": "Every step-by-step Catalina guide: [macOS Catalina]({link}). Need the installer? [Download macOS Catalina]({link2}).",
         "status": {"ok": "✅ Tested", "doc": "📚 Per the vendor", "maybe": "❔ Untested",
                    "no": "❌ Doesn't work", "none": "— No data"},
         "nodata": "No data",
@@ -146,7 +146,7 @@ def page(lang):
             out.append(f"| [{a[lang]}]({link(lang, target)}) | {text} | {t['status'][v['s']]} |")
         out.append("")
         if sid == "catalina":
-            out.append(t["catalina_more"].format(link=link(lang, "../macos-catalina")))
+            out.append(t["catalina_more"].format(link=link(lang, "../macos-catalina"), link2=link(lang, "../macos-catalina/descargar-catalina")))
         else:
             name = {"sierra": "Sierra y El Capitan" if lang == "es" else "Sierra and El Capitan"}.get(s["page"], s[lang])
             out.append(t["more"].format(name=name, link=link(lang, s["page"])))

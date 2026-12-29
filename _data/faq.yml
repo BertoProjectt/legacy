@@ -1499,14 +1499,24 @@ mac-antiguo/gimp-inkscape-krita/README.en.md:
 macos-catalina/descargar-catalina/README.md:
 - q: ¿Se puede descargar macOS Catalina en 2026?
   a: Sí. Apple la sigue ofreciendo gratis en la App Store, versión 10.15.7. Así estaba el 29 de diciembre de 2026. El Mac desde el que la descargas tiene que ser compatible con Catalina.
-- q: ¿Hay un .dmg o un .iso oficial de macOS Catalina?
-  a: No. Apple da el instalador como una app desde la App Store o la Terminal. Los .dmg oficiales son los de Sierra, El Capitan, Yosemite, Mountain Lion y Lion. Los .iso de otras webs no son de Apple.
+- q: ¿Hay un DMG o una ISO oficial de macOS Catalina?
+  a: Del instalador completo, no. Apple da el instalador como una app desde la App Store o la Terminal. Los DMG de Catalina que tiene Apple son actualizaciones. Instaladores completos en DMG solo hay de Sierra, El Capitan, Yosemite, Mountain Lion y Lion. Las ISO de otras webs no son de Apple.
 - q: ¿Cuánto ocupa macOS Catalina?
   a: El instalador completo de la 10.15.7 son 8,75 GB. La App Store dice 4,9 GB, pero en los servidores de Apple sus archivos suman 8,75. Para instalarlo, Apple pide 12,5 GB libres si vienes de OS X 10.11.5 o posterior.
 - q: ¿Cuál es la última versión de macOS Catalina?
   a: 'La 10.15.8 (19H2036), del 2 de febrero de 2026. No tiene instalador completo: se instala la 10.15.7 y después se actualiza desde Actualización de software.'
-- q: ¿Puedo descargar Catalina desde Windows?
-  a: Apple no ofrece ninguna descarga para Windows. Lo más seguro es hacer el USB en un Mac compatible, aunque sea prestado.
+- q: ¿Cómo descargo Catalina sin la App Store?
+  a: 'Con la Terminal, si el Mac ya tiene Catalina o un macOS posterior: softwareupdate --fetch-full-installer --full-installer-version 10.15.7. En High Sierra o Mojave, Apple solo la ofrece por la App Store.'
+- q: ¿Se puede instalar Catalina directamente desde High Sierra?
+  a: Sí, si el Mac es compatible. Apple permite pasar a Catalina desde OS X 10.9 Mavericks o posterior, sin instalar antes Mojave.
+- q: ¿Se puede instalar Catalina en un Mac no compatible?
+  a: 'Apple no lo permite, y aquí no recomendamos los parches que lo fuerzan. Mira antes qué apps funcionan en el macOS que ya tienes: casi siempre hay una versión que abre.'
+- q: ¿macOS Catalina sigue sirviendo en 2026?
+  a: Sí, para casi todo. Apple ya no corrige sus fallos de seguridad, pero Firefox actual funciona y muchas apps modernas también, con las guías de esta web.
+- q: ¿Cuándo salió macOS Catalina y cuánto cuesta?
+  a: Salió el 7 de octubre de 2019 y es gratis. Si una web te cobra por descargarla, no es Apple.
+- q: ¿Puedo descargar Catalina o crear el USB desde Windows?
+  a: Apple no ofrece ninguna descarga ni herramienta para Windows. Lo más seguro es hacer el USB en un Mac compatible, aunque sea prestado.
 - q: ¿Se puede instalar Catalina en un Mac con M1?
   a: No. Los Mac con chip de Apple empiezan en macOS 11 Big Sur.
 - q: ¿Pierdo mis archivos al instalar Catalina?
@@ -1514,14 +1524,24 @@ macos-catalina/descargar-catalina/README.md:
 macos-catalina/descargar-catalina/README.en.md:
 - q: Can I still download macOS Catalina in 2026?
   a: Yes. Apple still offers it free in the App Store, version 10.15.7. That was the case on December 29, 2026. The Mac you download it from has to be compatible with Catalina.
-- q: Is there an official macOS Catalina .dmg or .iso?
-  a: No. Apple provides the installer as an app, from the App Store or Terminal. The official .dmg files are for Sierra, El Capitan, Yosemite, Mountain Lion and Lion. The .iso files on other sites aren't Apple's.
+- q: Is there an official macOS Catalina DMG or ISO?
+  a: Not of the full installer. Apple provides the installer as an app, from the App Store or Terminal. Apple's Catalina DMG files are updates. Full installers as a DMG only exist for Sierra, El Capitan, Yosemite, Mountain Lion and Lion. The ISO files on other sites aren't Apple's.
 - q: How big is macOS Catalina?
   a: The full 10.15.7 installer is 8.75 GB. The App Store says 4.9 GB, but its files on Apple's servers add up to 8.75. To install it, Apple asks for 12.5 GB of free space if you come from OS X 10.11.5 or later.
 - q: What is the last version of macOS Catalina?
   a: '10.15.8 (19H2036), from February 2, 2026. It has no full installer: you install 10.15.7 and then update from Software Update.'
-- q: Can I download Catalina from Windows?
-  a: Apple has no download for Windows. The safest way is to make the USB on a compatible Mac, even a borrowed one.
+- q: How do I download Catalina without the App Store?
+  a: 'With Terminal, if the Mac already runs Catalina or a later macOS: softwareupdate --fetch-full-installer --full-installer-version 10.15.7. On High Sierra or Mojave, Apple only offers it through the App Store.'
+- q: Can I upgrade directly from High Sierra to Catalina?
+  a: Yes, if the Mac is compatible. Apple lets you move to Catalina from OS X 10.9 Mavericks or later, without installing Mojave first.
+- q: Can I install Catalina on an unsupported Mac?
+  a: 'Apple doesn''t allow it, and we don''t recommend the patchers that force it. First check which apps run on the macOS you already have: there is almost always a version that opens.'
+- q: Is macOS Catalina still usable in 2026?
+  a: Yes, for most things. Apple no longer fixes its security flaws, but current Firefox works and so do many modern apps, with the guides on this site.
+- q: When was macOS Catalina released, and how much does it cost?
+  a: It came out on October 7, 2019 and it's free. If a site charges you to download it, it isn't Apple.
+- q: Can I download Catalina or make the USB on Windows?
+  a: Apple has no download or tool for Windows. The safest way is to make the USB on a compatible Mac, even a borrowed one.
 - q: Can I install Catalina on an M1 Mac?
   a: No. Macs with Apple silicon start at macOS 11 Big Sur.
 - q: Will I lose my files when I install Catalina?
