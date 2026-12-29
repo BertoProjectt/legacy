@@ -6,6 +6,8 @@
 
 **All 67 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-11-big-sur).
 
+**Need the Big Sur installer?** Here are [Apple's official links](../../macos-catalina/descargar-catalina/README.en.md#download-another-old-macos).
+
 > **Want the current Chrome, Discord or ChatGPT?** On Catalina [we adapted them](../../macos-catalina/README.en.md). To try it on Big Sur, use [the prompt that adapts a guide](../adaptar/README.en.md).
 
 ## Last version of each app on Big Sur

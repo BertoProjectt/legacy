@@ -6,6 +6,8 @@
 
 **Las 67 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-1012-sierra).
 
+**¿Necesitas el instalador de Sierra o El Capitan?** Están los [enlaces oficiales de Apple](../../macos-catalina/descargar-catalina/#descargar-otro-macos-antiguo).
+
 ## Última versión de cada app en Sierra y El Capitan
 
 | App | macOS 10.12 Sierra | OS X 10.11 El Capitan |

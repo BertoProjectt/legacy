@@ -55,6 +55,7 @@
 | Un **Android viejo como panel** del Mac (CPU, RAM, música, sesiones de Claude Code) | **PhoneBox 0.10.20** (.NET 10) con una dylib puente para `kern.memorystatus_level` | [phonebox](macos-catalina/phonebox/) |
 | Controlar el Mac **desde el móvil** | Claude Remote Control (no «Dispositivos»: sin Secure Enclave) | [control-desde-movil](macos-catalina/control-desde-movil/) |
 | Seguir trabajando con la **tapa cerrada** (portátil en la mochila) mientras Claude trabaja | Hooks de Claude Code que activan y quitan `pmset disablesleep`, con protecciones de calor, batería y 10 horas | [tapa-cerrada](macos-catalina/tapa-cerrada/) |
+| **Descargar macOS Catalina** (reinstalar, USB) | Enlaces oficiales de Apple, Mac compatibles, USB de instalación y errores | [descargar-catalina](macos-catalina/descargar-catalina/) |
 | **¿Qué funciona en mi Mac?** Elige tu macOS | Una lista por sistema (10.11 a 12) con la última versión de cada app, marcada como probada, según el fabricante o sin probar | [que-funciona](mac-antiguo/que-funciona/) |
 | Otra versión de macOS (El Capitan, Sierra, High Sierra, Mojave, Big Sur, Monterey) | Última versión de Claude Code, Claude Desktop, Chrome, Firefox, VS Code, Spotify y GitHub Desktop para cada una, con fuentes | [mac-antiguo](mac-antiguo/) |
 | **GitHub Desktop** en cualquier macOS antiguo | La última versión oficial para cada sistema (de la 3.1.7 a la 3.6.7), firmada por GitHub | [mac-antiguo/github](mac-antiguo/github/) |
@@ -202,7 +203,7 @@ mac-antiguo/               # qué funciona en cada macOS antiguo (10.11 a 12): i
 macos-catalina/            # una carpeta por app: README.md (ES) + README.en.md (EN) + scripts
   claude-code/  claude-desktop/  vscode/  github/  spotify/  ffmpeg/  codex/  subtitulos-vosk/
   uv-python-graphify/  control-desde-movil/  tapa-cerrada/  skills-claude-code/  displaylink/
-  echo-dot-alexa/  iconos-apps/  gather/  red-y-dns/  phonebox/  whatsapp/  vscode-actual/  chrome-actual/  discord-actual/  obsidian-actual/  signal-actual/  notion-actual/  brave-actual/  postman-actual/  chatgpt-actual/  claude-desktop-actual/  deepseek/
+  echo-dot-alexa/  iconos-apps/  gather/  red-y-dns/  phonebox/  whatsapp/  vscode-actual/  chrome-actual/  discord-actual/  obsidian-actual/  signal-actual/  notion-actual/  brave-actual/  postman-actual/  chatgpt-actual/  claude-desktop-actual/  deepseek/  descargar-catalina/
 windows-antiguo/            # Windows 7, 8.1 y 10: última versión de cada app (referencia, sin probar)
 educaandos/                 # Linux (EducaandOS, ordenadores de instituto) — pequeña, en preparación
 AGENTS.md                  # instrucciones universales para cualquier agente de IA

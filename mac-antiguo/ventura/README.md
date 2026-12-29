@@ -6,6 +6,8 @@
 
 **Las 67 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-13-ventura).
 
+**¿Necesitas el instalador de Ventura?** Están los [enlaces oficiales de Apple](../../macos-catalina/descargar-catalina/#descargar-otro-macos-antiguo).
+
 ## Última versión de cada app en Ventura
 
 | App | Última versión en macOS 13 Ventura |

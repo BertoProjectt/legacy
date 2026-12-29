@@ -6,6 +6,8 @@
 
 **Las 67 apps de tu sistema en una sola lista:** [Qué funciona en tu Mac](../que-funciona/#macos-12-monterey).
 
+**¿Necesitas el instalador de Monterey?** Están los [enlaces oficiales de Apple](../../macos-catalina/descargar-catalina/#descargar-otro-macos-antiguo).
+
 > **¿Quieres la versión actual de Chrome, Discord o ChatGPT?** En Catalina [las hemos adaptado](../../macos-catalina/). Para probarlo en Monterey, usa [el prompt para adaptar](../adaptar/).
 
 ## Última versión de cada app en Monterey

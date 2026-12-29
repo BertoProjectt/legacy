@@ -6,6 +6,8 @@
 
 **All 67 apps for your system in one list:** [What runs on your Mac](../que-funciona/README.en.md#macos-1012-sierra).
 
+**Need the Sierra or El Capitan installer?** Here are [Apple's official links](../../macos-catalina/descargar-catalina/README.en.md#download-another-old-macos).
+
 ## Last version of each app on Sierra and El Capitan
 
 | App | macOS 10.12 Sierra | OS X 10.11 El Capitan |

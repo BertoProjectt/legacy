@@ -5,6 +5,7 @@ paginas:
   - {dir: mac-antiguo/high-sierra, es: "macOS 10.13 High Sierra", en: "macOS 10.13 High Sierra"}
   - {dir: mac-antiguo/mojave, es: "macOS 10.14 Mojave", en: "macOS 10.14 Mojave"}
   - {dir: macos-catalina, es: "macOS 10.15 Catalina", en: "macOS 10.15 Catalina"}
+  - {dir: macos-catalina/descargar-catalina, es: "Descargar macOS Catalina", en: "Download macOS Catalina", k: "instalador installer usb dmg iso 10.15.7 10.15.8 instalar install mojave big sur"}
   - {dir: mac-antiguo/big-sur, es: "macOS 11 Big Sur", en: "macOS 11 Big Sur"}
   - {dir: mac-antiguo/monterey, es: "macOS 12 Monterey", en: "macOS 12 Monterey"}
   - {dir: mac-antiguo/ventura, es: "macOS 13 Ventura", en: "macOS 13 Ventura"}

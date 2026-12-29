@@ -85,6 +85,7 @@ Key facts: official Claude Code and Claude Desktop need macOS 13. On Catalina, C
 ## macOS 10.15 Catalina guides (tested)
 
 - [Catalina overview and recurring techniques](https://getlegacy.dev/macos-catalina/README.en.html)
+- [Download macOS Catalina from Apple: the full installer is 10.15.7 (19H15, 8.75 GB, App Store or softwareupdate), 10.15.8 is update-only and keeps iMessage and FaceTime working after January 2027; compatible Macs, bootable USB, errors, and official links for Yosemite to Ventura (as of December 29, 2026)](https://getlegacy.dev/macos-catalina/descargar-catalina/README.en.html)
 - [Claude Code with Opus 5.6 on Catalina](https://getlegacy.dev/macos-catalina/claude-code/README.en.html)
 - [Claude Desktop on Catalina (Electron 32 port)](https://getlegacy.dev/macos-catalina/claude-desktop/README.en.html)
 - [VS Code + Claude Code extension on Catalina](https://getlegacy.dev/macos-catalina/vscode/README.en.html)

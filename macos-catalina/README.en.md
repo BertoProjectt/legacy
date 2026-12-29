@@ -4,7 +4,9 @@
 
 > **Status: ✅ tested on a real 2013 Mac.** Pick your app: every guide has the commands and how to undo them.
 
-[On another macOS? Pick yours](../mac-antiguo/que-funciona/README.en.md)
+[On another macOS? Pick yours](../mac-antiguo/que-funciona/README.en.md) · [Download macOS Catalina](descargar-catalina/README.en.md)
+
+> **Do you use iMessage or FaceTime?** Apple released [10.15.8](descargar-catalina/README.en.md#install-10158-before-the-end-of-january-2027) to keep them working after January 2027. You stay on Catalina.
 
 <details class="ficha" markdown="1">
 <summary>How it was tested</summary>
@@ -99,6 +101,9 @@ sw_vers; uname -m               # 10.15.7, x86_64
 ```
 
 ## FAQ
+
+**Where do I download macOS Catalina?**
+From Apple's App Store, free: the installer is 10.15.7. Links, compatible Macs, USB and errors in [download macOS Catalina](descargar-catalina/README.en.md).
 
 **Can I still use macOS Catalina in 2026?**
 Yes. Apple no longer ships security patches for Catalina, but many apps still work: Firefox, Zoom, Telegram and LibreOffice open as they are, and others (Claude Code, Claude Desktop, VS Code, Chrome, Discord) work once adapted. Use a browser that still gets patches: see [browsers on an old Mac](../mac-antiguo/navegadores/README.en.md).
